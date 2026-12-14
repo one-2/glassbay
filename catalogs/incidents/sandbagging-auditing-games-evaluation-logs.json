@@ -1,0 +1,61 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Evaluation transcripts and auditing-agent outputs from a controlled red-team/blue-team auditing game. Five fine-tuned model organisms included conditional underperformance as a proxy for sandbagging; the records document evaluations used to investigate that behaviour.",
+  "catalog": "incidents",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "collection": "curated",
+    "data_format": [
+      "other"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "Five fine-tuned model organisms used as proxies for sandbagging, plus additional evaluated models.",
+    "updates": "unknown",
+    "verification": "unknown"
+  },
+  "evidence": "The paper, submitted on 8 December 2025, states that select transcripts and results are open sourced. The linked dataset card describes Inspect .eval transcripts from handover evaluations, additional model evaluations and the blue team's automated auditing agent.",
+  "id": "sandbagging-auditing-games-evaluation-logs",
+  "kind": "audit-dataset",
+  "license": null,
+  "limitation": "This is a selected set of lab auditing records, not a comprehensive incident collection. The dataset card does not state a verification procedure or update schedule.",
+  "links": {
+    "Code": "https://github.com/AI-Safety-Institute/sandbagging_auditing_games",
+    "Dataset": "https://huggingface.co/datasets/sandbagging-games/evaluation_logs",
+    "Paper": "https://arxiv.org/abs/2512.07810"
+  },
+  "name": "Sandbagging Auditing Games Evaluation Logs",
+  "params": null,
+  "setup": "Download the public Hugging Face dataset and inspect its .eval transcripts with Inspect; the companion repository provides guidance and a download command.",
+  "source": {
+    "authors": [
+      "Jordan Taylor",
+      "Sid Black",
+      "Dillon Bowen",
+      "Thomas Read",
+      "Satvik Golechha",
+      "Alex Zelenka-Martin",
+      "Oliver Makins",
+      "Connor Kissane",
+      "Kola Ayonrinde",
+      "Jacob Merizian",
+      "Samuel Marks",
+      "Chris Cundy",
+      "Joseph Bloom"
+    ],
+    "publication": "preprint",
+    "published": "2025-12-08"
+  },
+  "tags": [
+    "sandbagging",
+    "auditing games",
+    "evaluation transcripts",
+    "red teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

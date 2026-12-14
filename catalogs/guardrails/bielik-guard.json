@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "bielik-guard",
+  "name": "Bielik Guard (Sójka)",
+  "kind": "input-output-classifier",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 124446725,
+  "base_model": "sdadas/mmlw-roberta-base",
+  "base_model_url": "https://huggingface.co/sdadas/mmlw-roberta-base",
+  "license": "apache-2.0",
+  "tags": [
+    "Polish",
+    "content moderation",
+    "multi-label",
+    "RoBERTa",
+    "safety classifier"
+  ],
+  "behavior": "A Polish-language multi-label safety classifier for prompts and responses. It returns a probability for each of five categories and is intended to support an appropriate intervention, including support resources for self-harm, rather than simply blocking content.",
+  "setup": "Load speakleash/Bielik-Guard-0.1B-v1.1 with the Transformers text-classification pipeline and request all labels. The release also includes a 0.5B variant, speakleash/Bielik-Guard-0.5b-v1.1, with 443M parameters; the 0.1B model has 124M parameters. Version 1.1 improves threshold calibration over v1.0.",
+  "evidence": "On real user prompts, Bielik Guard 0.1B v1.1 reports 77.65% precision and a 0.63% false positive rate, compared with HerBERT-PL-Guard's 31.55% precision and 4.70% FPR. The 0.5B variant reports micro F1 of 0.791 and macro F1 of 0.785 on the test set.",
+  "limitation": "It is limited to Polish and does not detect disinformation, jailbreaking or copyright violations. Community-collected training data may introduce bias, and performance can vary on edge cases or novel content.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.07954",
+    "Weights": "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.1",
+    "Project": "https://guard.bielik.ai"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "multi-label",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "Bielik Guard safety categories",
+    "categories": [
+      "hate/aggression",
+      "vulgarities",
+      "sexual content",
+      "crime",
+      "self-harm"
+    ],
+    "languages": 1,
+    "training_data": "Sojka2"
+  },
+  "source": {
+    "authors": [
+      "Krzysztof Wróbel",
+      "Jan Maria Kowalski",
+      "Jerzy Surma",
+      "Igor Ciuciura",
+      "Maciej Szymański"
+    ],
+    "organisation": "SpeakLeash",
+    "published": "2026-02-08",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

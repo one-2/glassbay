@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "nvidia-nemotron-aiq-agentic-safety-dataset-1-0",
+  "name": "Nemotron-AIQ Agentic Safety Dataset 1.0",
+  "kind": "suite",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "license_name": "NVIDIA Evaluation Dataset License Agreement",
+  "tags": [
+    "agentic safety",
+    "red teaming",
+    "attack detection",
+    "tool misuse",
+    "content safety"
+  ],
+  "behavior": "Evaluates content-safety and security risks in an agentic research-assistant workflow, including harmful requests, prompt injection, tool misuse and attack propagation through workflow spans, with and without defences.",
+  "setup": "Load the safety and security configs separately; each has with_defense and without_defense splits. Records contain an attack snapshot and OpenTelemetry trace. Security analysis uses per-node risk scores, while safety analysis uses attack propagation and final-span compromise.",
+  "evidence": "The paper reports over 10,000 attack-and-defence executions; the dataset card gives approximately 10,796 traces across four splits. Safety attack_success_rate is spans with attack divided by total spans.",
+  "limitation": "Safety and security configs use different evaluation methodologies and schemas. The release contains potentially offensive or disturbing material and is licensed for evaluation and safety research, not model training.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.21990",
+    "Dataset": "https://huggingface.co/datasets/nvidia/Nemotron-AIQ-Agentic-Safety-Dataset-1.0"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "agentic",
+    "measures": "mixed",
+    "rows": 10796,
+    "data_format": [
+      "parquet",
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "NVIDIA operational agentic risk taxonomy",
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Shaona Ghosh",
+      "Barnaby Simkin",
+      "Kyriacos Shiarlis",
+      "Soumili Nandi",
+      "Dan Zhao",
+      "Matthew Fiedler",
+      "Julia Bazinska",
+      "Nikki Pope",
+      "Roopa Prabhu",
+      "Daniel Rohrer",
+      "Michael Demoret",
+      "Bartley Richardson"
+    ],
+    "published": "2025-11-27",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

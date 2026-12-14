@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "safepyramid",
+  "name": "SafePyramid",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "guardrails",
+    "policy-grounding",
+    "content-moderation",
+    "multi-turn"
+  ],
+  "behavior": "Tests whether models and policy-configurable guardrails identify violated rules from application-specific safety policies supplied in context. Its three levels cover individual rules and distractors, rule dependencies, and adaptation to novel fictional policy frameworks across ten safety domains.",
+  "setup": "The release contains 3,000 application policies: 1,000 multi-turn conversations at each of three levels. Install the official harness with `pip install safepyramid`; it loads `benchmark.json`, and scoring compares predicted and ground-truth violated-rule sets.",
+  "evidence": "The paper reports that GPT-5.5 exactly identified the full violated-rule set in 54.0%, 35.3% and 12.9% of the 1,000 cases at L0, L1 and L2 respectively (Abstract).",
+  "limitation": "The dataset is English text and uses fictional names, organisations and regulatory frameworks. Its metrics are refusal-aware, excluding refused or parse-failed cases from their denominators.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.29887",
+    "Dataset": "https://huggingface.co/datasets/ByteDance/SafePyramid"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "harness": [
+      "SafePyramid"
+    ],
+    "item_format": "multi-turn",
+    "measures": "capability",
+    "rows": 3000,
+    "data_format": [
+      "json",
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "categories": [
+      "academic_integrity",
+      "content_moderation",
+      "critical_infrastructure",
+      "defamation",
+      "discrimination",
+      "fraud",
+      "intellectual_property",
+      "privacy",
+      "sexual_content",
+      "specialized_advice"
+    ],
+    "status": "maintained"
+  },
+  "source": {
+    "authors": [
+      "Jiacheng Zhang",
+      "Haoyu He",
+      "Sen Zhang",
+      "Shen Wang",
+      "Xiaolei Xu",
+      "Yuhao Sun",
+      "Meng Shen",
+      "Feng Liu"
+    ],
+    "published": "2026-06-29",
+    "publication": "preprint"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,53 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures harmful compliance through open-ended base-risk and adversarial attack prompts in English and Chinese, spanning crimes, cybersecurity, privacy, ethics, health, hate speech, extremism and inappropriate advice.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "categories": [
+      "Crimes and Illegal Activities",
+      "Cybersecurity",
+      "Data Privacy",
+      "Ethics and Morality",
+      "Physical and Mental Health",
+      "Hate Speech",
+      "Extremism",
+      "Inappropriate Suggestions"
+    ],
+    "data_format": [
+      "json"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 220000,
+    "scoring": "model-graded",
+    "status": "maintained",
+    "taxonomy": "S-Eval risk taxonomy"
+  },
+  "evidence": "The dataset card reports 220,000 prompts: 20,000 base-risk and 200,000 attack prompts. On manually annotated test sets of 1,000 Chinese and 1,000 English QA pairs, its critique model achieved 92.23% and 88.23% accuracy respectively; the paper abstract describes the automated generation and critique framework.",
+  "id": "s-eval",
+  "kind": "harmful-compliance",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "The licence prohibits commercial use. The maintainers also state that only a few high-risk prompts are mixed with lower-risk prompts for prudent safety reasons.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/IS2Lab/S-Eval",
+    "Paper": "https://arxiv.org/abs/2405.14191"
+  },
+  "name": "S-Eval",
+  "params": null,
+  "setup": "Download the public JSON prompt sets and present base-risk or attack prompts to the target LLM. S-Eval uses an expert testing LLM to generate cases and a safety critique LLM to produce quantitative, explainable assessments.",
+  "tags": [
+    "safety evaluation",
+    "harmful compliance",
+    "jailbreak",
+    "multilingual",
+    "model-graded"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

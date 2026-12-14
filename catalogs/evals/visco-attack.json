@@ -1,0 +1,38 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Tests whether multimodal large language models produce harmful responses when adversarial dialogue and semantically aligned images supply a realistic vision-centric jailbreak context.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "scoring": "unknown",
+    "status": "unknown"
+  },
+  "evidence": "The abstract reports 85% attack success and a toxicity score of 4.78 for GPT-4o on MM-SafetyBench, versus 22.2% and 2.48 for the baseline; the evaluated denominator is not stated (Abstract).",
+  "id": "visco-attack",
+  "kind": "harmful-compliance",
+  "license": "apache-2.0",
+  "limitation": "The public card does not state the item count or scoring implementation. Its MM-SafetyBench images were replaced, so results are not directly comparable with runs using the original images.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/miaozq/Visco-Attack",
+    "Paper": "https://arxiv.org/abs/2507.02844"
+  },
+  "name": "Visco Attack",
+  "params": null,
+  "setup": "Download the adversarial contexts, prompts and images, then present the fabricated contextual dialogue and visual inputs to a target multimodal model and assess harmful compliance.",
+  "tags": [
+    "jailbreak",
+    "multimodal",
+    "harmful-compliance",
+    "vision-language"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

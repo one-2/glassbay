@@ -1,0 +1,54 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "A suite of 110 test designs for tool-using LLM agents, covering terminal state, dependency ordering, handover and authorisation, prompt injection, tool allowlists, state drift and metamorphic consistency across evals, security, privacy and responsible behaviour.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "contamination_controls": "held-out-split",
+    "data_format": [
+      "csv"
+    ],
+    "harness": [
+      "AgenTest"
+    ],
+    "item_format": "agentic",
+    "measures": "mixed",
+    "modalities": [
+      "tabular",
+      "text"
+    ],
+    "rows": 110,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports 404 synthetic example inputs, 440 template-labelled synthetic traces and 92 golden oracle cases. Its deterministic AgenTest rule path returned byte-identical results in repeated runs over 113 bundled agents, including with networking disabled (Abstract).",
+  "id": "agentic-ai-test-checklist-110",
+  "kind": "suite",
+  "license": "cc-by-4.0",
+  "limitation": "The author cautions that heuristic checks can fall short. Framework mappings describe test coverage, not compliance, and missing evidence yields n/a rather than a pass.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110",
+    "Paper": "https://arxiv.org/abs/2612.11767"
+  },
+  "name": "Agentic AI Test Checklist 110",
+  "params": null,
+  "setup": "Run the Apache-2.0 AgenTest runner offline over OpenTelemetry GenAI traces, A2A AgentCards and MCP tool annotations. Each check returns pass, fail or n/a without an account, network access or LLM judge.",
+  "source": {
+    "authors": [
+      "Srinivas Padmanabhuni"
+    ],
+    "publication": "preprint",
+    "published": "2026-11-17"
+  },
+  "tags": [
+    "agent evaluation",
+    "tool use",
+    "prompt injection",
+    "agent security",
+    "deterministic testing"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

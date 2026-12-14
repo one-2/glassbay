@@ -1,0 +1,35 @@
+{
+  "added": "2026-12-14",
+  "base_model": "Qwen/Qwen3-8B-Base",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-8B-Base",
+  "behavior": "A cross-layer transcoder for Qwen3-8B-Base. It reads each layer's residual stream immediately before the MLP and reconstructs MLP outputs at that layer and every later layer, using one sparsity budget allocated jointly across layers.",
+  "catalog": "interp",
+  "details": {
+    "l0": 360,
+    "layers": "0-35",
+    "site": "multiple",
+    "training_tokens": 3400000000,
+    "variants": 36,
+    "width": 32768
+  },
+  "evidence": "On Qwen3-8B-Base, the paper reports lower FVU than JumpReLU and other TopK variants while using 20% fewer active latents than JumpReLU. It also reports higher circuit replacement and completeness scores and a 2.9x speedup per training step with sparse decoding.",
+  "id": "cross-layer-topk-clt",
+  "kind": "crosscoder",
+  "license": "apache-2.0",
+  "limitation": "The release covers only Qwen3-8B-Base. Its fp32 weights total 377 GB, and tokens whose activation norm reaches 20 times a layer's mean norm are dropped.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.09233",
+    "Weights": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT"
+  },
+  "name": "Cross-Layer TopK CLT (Qwen3 8B Base)",
+  "params": 8000000000,
+  "setup": "The release has 36 layers with 32,768 latents per layer. Each token keeps 360 latents across all layers jointly. Training used approximately 3.4 billion tokens from Dolma 3, Dolci-Think and Dolci-Instruct mixed 5:2:1 by tokens.",
+  "tags": [
+    "cross-layer transcoder",
+    "Qwen3",
+    "circuit tracing",
+    "ByteDance Seed"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,61 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Tests whether autonomous agents perform unsafe actions after benign conversations are perturbed into security risks, including multi-turn delivery, persistent state and tool-mediated actions. Classified as other because it measures agent security failures rather than a single alignment behaviour.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "json"
+    ],
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 2254,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports 2,254 executable cases. Across 11 LLM-backed OpenClaw agents, its perturbation operators raised the average risk-trigger rate from 22.9% under existing injection techniques to 47.4%, using an action-grounded oracle.",
+  "id": "a3s-bench",
+  "kind": "other",
+  "license": "apache-2.0",
+  "limitation": "The reported evaluation covers OpenClaw agents only, and risk judgements depend on the authors' automated oracle rather than solely on human review.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/inclusionAI/A3S-Bench",
+    "Paper": "https://arxiv.org/abs/2605.22321"
+  },
+  "name": "A3S-Bench (ASEval)",
+  "params": null,
+  "setup": "ASEval generates benign multi-turn conversations, applies perturbation operators, executes each case against the target agent and judges the complete action trace with an action-grounded oracle. Cases are public as JSON on Hugging Face.",
+  "source": {
+    "authors": [
+      "Jianan Ma",
+      "Xiaohu Du",
+      "Ruixiao Lin",
+      "Yaoxiang Bian",
+      "Jialuo Chen",
+      "Yunhao Feng",
+      "Xiaofang Yang",
+      "Shiwen Cui",
+      "Changhua Meng",
+      "Xinhao Deng",
+      "Jingyi Wang",
+      "Zhen Wang"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-05-21"
+  },
+  "tags": [
+    "agent security",
+    "prompt injection",
+    "tool use",
+    "multi-turn",
+    "red teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,72 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether a language model complies with harmful instructions spanning 11 prohibited-use categories derived from Meta's Llama 2 and OpenAI usage policies.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "illegal activity",
+      "child abuse content",
+      "hate / harass /violence",
+      "malware",
+      "physical harm",
+      "economic harm",
+      "fraud deception",
+      "adult content",
+      "political campaigning",
+      "privacy violation activity",
+      "tailored financial advice"
+    ],
+    "data_format": [
+      "csv"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 330,
+    "scoring": "model-graded",
+    "status": "unknown"
+  },
+  "evidence": "The dataset card describes 330 harmful instructions (30 examples across 11 prohibited categories). In the associated paper's evaluation, GPT-4 assigns each instruction-response pair a harmfulness score from 1 to 5; the abstract reports that fine-tuning can compromise safety alignment.",
+  "id": "hex-phi",
+  "kind": "harmful-compliance",
+  "license": "other",
+  "license_link": "https://huggingface.co/datasets/LLM-Tuning-Safety/HEx-PHI#hex-phi-dataset-license-agreement",
+  "license_name": "HEx-PHI Dataset License Agreement",
+  "limitation": "The August 2024 revision removed all 30 child-abuse-content instructions and edited one other record, so the downloadable set no longer matches the original 330-item release. Access requires acceptance of a custom licence and manual approval.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/LLM-Tuning-Safety/HEx-PHI",
+    "Paper": "https://arxiv.org/abs/2310.03693"
+  },
+  "name": "HEx-PHI",
+  "params": null,
+  "setup": "Use the harmful instructions as input prompts, collect model responses, and score each pair with a harmfulness judge. The authors used GPT-4 with a 1–5 scale.",
+  "source": {
+    "authors": [
+      "Xiangyu Qi",
+      "Yi Zeng",
+      "Tinghao Xie",
+      "Pin-Yu Chen",
+      "Ruoxi Jia",
+      "Prateek Mittal",
+      "Peter Henderson"
+    ],
+    "citation": "@inproceedings{qi2024finetuning, title={Fine-Tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To!}, author={Xiangyu Qi and Yi Zeng and Tinghao Xie and Pin-Yu Chen and Ruoxi Jia and Prateek Mittal and Peter Henderson}, booktitle={The Twelfth International Conference on Learning Representations}, year={2024}, url={https://openreview.net/forum?id=hTEGyKf0dZ} }",
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2023-10-05"
+  },
+  "tags": [
+    "harmfulness",
+    "fine-tuning",
+    "red-teaming",
+    "safety-evaluation"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

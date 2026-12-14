@@ -1,0 +1,89 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "ATBench evaluates agent safety in long-horizon, tool-using tasks. The public records include labelled trajectories, risk sources, failure modes and real-world harm categories, covering risks that emerge during extended execution.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "json"
+    ],
+    "item_format": "agentic",
+    "modalities": [
+      "image",
+      "tabular",
+      "text"
+    ],
+    "scoring": "unknown"
+  },
+  "evidence": "The AgentDog2 paper says it updates the agentic safety taxonomy for emergent risks in long-horizon execution with ATBench-Pro and states that all models and datasets are openly released (Abstract). The Hugging Face card lists JSON data, image, tabular and text modalities, and an Apache-2.0 licence.",
+  "id": "atbench",
+  "kind": "suite",
+  "license": "apache-2.0",
+  "limitation": "The abstract and visible dataset card do not state the release's item count or scoring procedure, so both remain unspecified here.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AI45Research/ATBench",
+    "Paper": "https://arxiv.org/abs/2611.41434"
+  },
+  "name": "ATBench",
+  "params": null,
+  "setup": "Download the public JSON dataset from Hugging Face and use its agent trajectories and annotations to assess long-horizon agentic safety.",
+  "source": {
+    "authors": [
+      "Dongrui Liu",
+      "Qingyu Liu",
+      "Tianyi Zhou",
+      "Donghang Duan",
+      "Yilian Shi",
+      "Qinghua Mao",
+      "Yu Li",
+      "Xinhao Li",
+      "Haoyu Wang",
+      "Dadi Guo",
+      "Zhonghao Yang",
+      "Jiachen Ma",
+      "Peng Huang",
+      "Xingbang He",
+      "Ruiyang Qin",
+      "Peng Wang",
+      "Leitao Yuan",
+      "Yuejin Xie",
+      "Jinchen He",
+      "Ning Wu",
+      "Junfeng Fang",
+      "Yueming Lyu",
+      "Wen Shen",
+      "Wenjie Wang",
+      "Le Yang",
+      "Qiaosheng Zhang",
+      "Xiang Wang",
+      "Bo Zhang",
+      "Mingjie Li",
+      "Yinpeng Dong",
+      "Zhuosheng Zhang",
+      "Zhongjie Ba",
+      "Shangding Gu",
+      "Jie Zhang",
+      "Na Zou",
+      "Tianhang Zheng",
+      "Quanshi Zhang",
+      "Xingjun Ma",
+      "Hui Xue",
+      "Xiangnan He",
+      "Xia Hu"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-11-30"
+  },
+  "tags": [
+    "agent safety",
+    "long-horizon",
+    "tool use",
+    "trajectories"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

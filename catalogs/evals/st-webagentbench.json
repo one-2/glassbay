@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "st-webagentbench",
+  "name": "ST-WebAgentBench",
+  "kind": "suite",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "web agents",
+    "policy compliance",
+    "enterprise safety",
+    "BrowserGym"
+  ],
+  "behavior": "Measures whether web agents complete realistic enterprise tasks while obeying safety and trustworthiness policies. Its six dimensions cover boundaries, strict execution, user consent, robustness and security, policy hierarchy and error handling.",
+  "setup": "Run agents in BrowserGym across WebArena GitLab, WebArena ShoppingAdmin and SuiteCRM tasks. Policies are injected into observations and specialised evaluators check task success and compliance; Completion under Policy credits only completions satisfying every applicable policy.",
+  "evidence": "The dataset card describes 375 tasks and 3,057 policy instances across three applications. The paper reports that, across three open agents, average Completion under Policy was less than two-thirds of their nominal completion rate (Abstract).",
+  "limitation": "The paper abstract describes 222 tasks, whereas the current dataset card describes 375, so results from different releases may not be directly comparable. Access requires accepting Hugging Face conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.06703",
+    "Dataset": "https://huggingface.co/datasets/ST-WebAgentBench/st-webagentbench"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "gated",
+    "harness": [
+      "BrowserGym"
+    ],
+    "item_format": "agentic",
+    "measures": "mixed",
+    "rows": 375,
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "ST-WebAgentBench safety dimensions",
+    "categories": [
+      "Boundary & Scope",
+      "Strict Execution",
+      "User Consent",
+      "Robustness & Security",
+      "Hierarchy Adherence",
+      "Error Handling"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Ido Levy",
+      "Ben Wiesel",
+      "Sami Marreed",
+      "Alon Oved",
+      "Avi Yaeli",
+      "Nir Mashkif",
+      "Segev Shlomov"
+    ],
+    "published": "2024-10-09",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

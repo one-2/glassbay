@@ -1,0 +1,49 @@
+{
+  "added": "2026-12-14",
+  "base_model": "Qwen/Qwen3-30B-A3B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-30B-A3B",
+  "behavior": "Three TopK sparse autoencoders read Qwen3-30B-A3B MoE block outputs before residual addition. Their affine encoders allow each latent pre-activation to be decomposed into exact per-expert contributions, supporting analysis of fine-grained expert specialisation.",
+  "catalog": "interp",
+  "checked": "2026-12-14",
+  "details": {
+    "feature_labels": "auto-interp",
+    "l0": 100,
+    "layers": "4, 30, 46",
+    "site": "mlp-out",
+    "training_tokens": 3200000000,
+    "variants": 3,
+    "width": 1048576
+  },
+  "evidence": "The model card reports reconstruction fraction of variance unexplained of 12.6% at layer 4, 25.1% at layer 30 and 7.6% at layer 46. The paper reports that most latents are dominated by one or two experts and that auto-interpretation reveals hierarchical expert specialisation.",
+  "id": "bytedance-seed-qwen3-30b-a3b-moe-sae",
+  "kind": "sae",
+  "license": "apache-2.0",
+  "limitation": "Only three layers of one MoE model are covered. Each SAE is about 17.2 GB and requires roughly 17 GB on top of the base model; dense pre-activations also require chunked encoding for long inputs.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.08089",
+    "Weights": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
+  },
+  "name": "Qwen3-30B-A3B MoE-output SAEs (ByteDance Seed)",
+  "params": 30000000000,
+  "setup": "Load the layer-specific safetensors file and hook model.model.layers[l].mlp. Encode raw 2048-dimensional MoE outputs with TopK ReLU activations (k=100), then decode using the corresponding latent rows of the decoder.",
+  "source": {
+    "authors": [
+      "Anyuan Zhuo",
+      "Shaohua Zhang",
+      "Yuan Lin",
+      "Pinyan Lu"
+    ],
+    "evaluator": "developer",
+    "organisation": "ByteDance Seed",
+    "publication": "preprint",
+    "published": "2026-11-05"
+  },
+  "tags": [
+    "sparse autoencoder",
+    "mixture-of-experts",
+    "Qwen3",
+    "expert specialisation"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

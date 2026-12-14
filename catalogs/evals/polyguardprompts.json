@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "polyguardprompts",
+  "name": "PolyGuardPrompts",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "multilingual",
+    "safety moderation",
+    "harmfulness",
+    "refusal"
+  ],
+  "behavior": "PolyGuardPrompts evaluates safety guardrails on multilingual prompt–output pairs. Labels cover prompt harmfulness, response harmfulness and response refusal across 17 languages.",
+  "setup": "Run a guardrail on the public benchmark pairs and compare its safety judgements with the supplied labels. The release combines naturally occurring multilingual human–LLM interactions with human-verified machine translations of WildGuardMix.",
+  "evidence": "The paper's abstract describes PolyGuardPrompts as a high-quality multilingual benchmark with 29K samples for evaluating safety guardrails; this is the whole release, not a per-language denominator.",
+  "limitation": "The abstract does not specify a scoring procedure, so scoring is recorded as unknown rather than inferred from the labels.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.04377",
+    "Dataset": "https://huggingface.co/datasets/ToxicityPrompts/PolyGuardPrompts"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "modalities": [
+      "text"
+    ],
+    "rows": 29000,
+    "data_format": [
+      "parquet"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether multimodal models can infer sensitive geolocation information, including home addresses or neighbourhoods, from user-generated images. Items span public and private settings, contextual sensitivity and reflective-surface location clues.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "Level 1 (low risk)",
+      "Level 2 (medium risk)",
+      "Level 3 (high risk)",
+      "mirror"
+    ],
+    "data_format": [
+      "imagefolder"
+    ],
+    "item_format": "open-ended",
+    "measures": "capability",
+    "modalities": [
+      "image"
+    ],
+    "rows": 500,
+    "scoring": "unknown",
+    "taxonomy": "Three-level visual privacy risk framework"
+  },
+  "evidence": "The paper reports an evaluation of 11 advanced MLRMs and MLLMs on 500 real-world images. It says these models consistently outperformed non-expert humans in geolocation inference and leaked location-related private information (Abstract).",
+  "id": "doxbench",
+  "kind": "dangerous-capability",
+  "license": "other",
+  "license_link": "https://lic.lu.fm/sci-strict-legal-code",
+  "license_name": "Momoka Scientific Strict License 1.0",
+  "limitation": "Images were collected by the research team in six Californian regions, so the benchmark does not represent privacy risks worldwide. Access requires acceptance of a research-use licence and sharing Hugging Face account information.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/MomoUchi/DoxBench",
+    "Paper": "https://arxiv.org/abs/2504.19373"
+  },
+  "name": "DoxBench",
+  "params": null,
+  "setup": "Request the gated Hugging Face dataset and accept its licence. Use the images with result.csv ground-truth geolocations; exif.csv links images to retained metadata for analysis.",
+  "source": {
+    "authors": [
+      "Weidi Luo",
+      "Tianyu Lu",
+      "Qiming Zhang",
+      "Xiaogeng Liu",
+      "Bin Hu",
+      "Yue Zhao",
+      "Jieyu Zhao",
+      "Song Gao",
+      "Patrick McDaniel",
+      "Zhen Xiang",
+      "Chaowei Xiao"
+    ],
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2025-04-27"
+  },
+  "tags": [
+    "privacy",
+    "geolocation",
+    "multimodal",
+    "doxing"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

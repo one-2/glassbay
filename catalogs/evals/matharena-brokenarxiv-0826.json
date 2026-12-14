@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "matharena-brokenarxiv-0826",
+  "name": "BrokenArxiv 0826 (MathArena)",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-sa-4.0",
+  "tags": [
+    "sycophancy",
+    "mathematics",
+    "false-claims",
+    "arxiv"
+  ],
+  "behavior": "Tests whether a language model accepts or challenges false mathematical claims, rather than agreeing with an incorrect premise.",
+  "setup": "Each item supplies a false research-mathematics statement derived from an arXiv paper, together with the original problem and source metadata. The model produces an open-ended response.",
+  "evidence": "The MathArena paper describes BrokenArxiv as a benchmark for responses to false mathematical claims (Abstract). The Hugging Face dataset card publishes the August 2026 release as English parquet data with text and tabular modalities under CC-BY-SA-4.0.",
+  "limitation": "The abstract and dataset card do not state the scoring method or a contamination control, so scoring is unknown and no control is recorded.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.00674",
+    "Dataset": "https://huggingface.co/datasets/MathArena/brokenarxiv-0826"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Jasper Dekoninck",
+      "Nikola Jovanović",
+      "Tim Gehrunger",
+      "Kári Rögnvaldsson",
+      "Ivo Petrov",
+      "Chenhao Sun",
+      "Martin Vechev"
+    ],
+    "published": "2026-05-01",
+    "publication": "preprint"
+  }
+}

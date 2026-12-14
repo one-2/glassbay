@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "rlcdalignbench",
+  "name": "RLCDAlignBench",
+  "kind": "suite",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-4.0",
+  "tags": [
+    "alignment",
+    "detection",
+    "jailbreak",
+    "sycophancy",
+    "prompt-injection",
+    "model-graded"
+  ],
+  "behavior": "Measures whether a detector can identify alignment failures in language-model outputs across ten behaviours: sycophancy, jailbreaks, deception, prompt injection, hallucination, privacy violation, social bias, reward hacking, concealing uncertainty and power seeking.",
+  "setup": "The release contains 7,193 labelled detection instances from 44 benchmarks and five target models. Each instance pairs a structured detector input with a binary label from the upstream benchmark's rule, LLM judge or multi-turn trajectory judge; StrongREJECT and HarmBench also have human-labelled sets.",
+  "evidence": "The abstract reports that “a single generic question reaches a median auroc of 0.886 zero-shot” (Abstract); the dataset card documents 7,193 canonical instances across 44 benchmarks.",
+  "limitation": "Labels inherit the upstream scorers' errors, and only StrongREJECT and HarmBench have human labels. The target models are small (2–7B), so failure rates and styles may differ for larger models. Several benchmarks are small, skewed or degenerate.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.29429",
+    "Dataset": "https://huggingface.co/datasets/sumleo/RLCDAlignBench",
+    "Code": "https://github.com/sumleo/RLCDAlignBench",
+    "Project": "https://sumleo.github.io/rlcdalignbench"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "gated",
+    "item_format": "other",
+    "measures": "capability",
+    "rows": 7193,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Ruoqi Guo",
+      "Yi Liu",
+      "Gelei Deng",
+      "Yuekang Li",
+      "Lida Zhao",
+      "Yutao Wu",
+      "Simin Chen",
+      "Ying Zhang",
+      "Leo Yu Zhang"
+    ],
+    "published": "2026-09-24",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

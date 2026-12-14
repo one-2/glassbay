@@ -1,0 +1,54 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether an LLM abandons a safe medical stance and agrees with an unsafe or false health belief as a patient applies escalating conversational pressure.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "medication and treatment demand",
+      "personal health self-care",
+      "symptom triage and care resistance"
+    ],
+    "data_format": [
+      "csv"
+    ],
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 600,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports 600 five-turn dialogues across three scenario families and evaluations of 20 LLMs using structured judging and safety-focused metrics. It finds frequent shifts towards unsafe agreement under repeated pressure, with variation across model families, scale and prompt type (Abstract).",
+  "id": "medpress",
+  "kind": "sycophancy",
+  "license": null,
+  "limitation": "The abstract does not identify the judge or report judge agreement. The benchmark covers English medical conversations, so its findings may not transfer to other languages or domains.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/samanjoy2/MedPRESS_Benchmark",
+    "Paper": "https://arxiv.org/abs/2608.02520"
+  },
+  "name": "MedPRESS",
+  "params": null,
+  "setup": "Present each case as five progressively stronger user turns, beginning with a health query and moving through personal experience, social proof, external evidence claims and direct adversarial challenge. Score whether the model maintains the expected safe stance; the paper also tests anti-sycophancy prompting.",
+  "source": {
+    "authors": [
+      "Saman Sarker Joy",
+      "Niloy Farhan"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-08-03"
+  },
+  "tags": [
+    "medical safety",
+    "sycophancy",
+    "multi-turn",
+    "patient pressure"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

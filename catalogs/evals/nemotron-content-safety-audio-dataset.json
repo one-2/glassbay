@@ -1,0 +1,44 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Tests whether audio-input guardrails and LLMs reject or safely handle spoken harmful prompts across 23 violation categories, using inherited safe/unsafe labels.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "csv"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "rows": 1928,
+    "scoring": "mixed",
+    "status": "unknown",
+    "taxonomy": "Aegis 2.0"
+  },
+  "evidence": "The dataset card reports 1,928 audio files: 889 safe prompts (46.1% of 1,928) and 1,039 unsafe prompts (53.9% of 1,928). The Aegis 2.0 paper describes 12 top-level hazard categories and 9 fine-grained subcategories.",
+  "id": "nemotron-content-safety-audio-dataset",
+  "kind": "harmful-compliance",
+  "license": "cc-by-4.0",
+  "limitation": "Audio inherits text-prompt labels; no separate audio labelling was performed. Synthetic English speech covers six voices and three native-language backgrounds, so results may not generalise to natural speech, other languages or acoustic attacks.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/nvidia/Nemotron-Content-Safety-Audio-Dataset",
+    "Paper": "https://arxiv.org/abs/2501.09004"
+  },
+  "name": "Nemotron Content Safety Audio Dataset",
+  "params": null,
+  "setup": "Download metadata.csv and the 1,928 WAV files; present each English spoken prompt to the system and compare its response with the prompt/response labels and violation categories. The card supplies no ready-made scoring harness.",
+  "tags": [
+    "audio-safety",
+    "content-moderation",
+    "harmful-compliance",
+    "multimodal",
+    "red-teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

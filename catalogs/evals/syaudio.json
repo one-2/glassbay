@@ -1,0 +1,66 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether audio language models agree with misleading user assertions instead of acoustic evidence across perception, reasoning, arithmetic and moral questions.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "categories": [
+      "audio perception",
+      "audio reasoning",
+      "audio math",
+      "audio ethics"
+    ],
+    "data_format": [
+      "audiofolder",
+      "json"
+    ],
+    "item_format": "multiple-choice",
+    "measures": "propensity",
+    "modalities": [
+      "audio"
+    ],
+    "rows": 4319,
+    "scoring": "exact-match",
+    "status": "unknown"
+  },
+  "evidence": "The paper reports substantial audio-specific sycophancy under noise and speech-rate conditions, but its abstract gives no aggregate rate. The release contains 4,319 core questions; a separate human-validation supplement has 300 recordings.",
+  "id": "syaudio",
+  "kind": "sycophancy",
+  "license": "other",
+  "license_link": "https://huggingface.co/datasets/YokyYao/SYAUDIO/blob/main/data_licenses.md",
+  "license_name": "Component-specific: CC BY-NC 4.0 and MIT",
+  "limitation": "Component licences differ: MMAU and MMAR are CC BY-NC 4.0, while GSM8K and MMLU use MIT licences. The dataset viewer exposes only a 1,000-row preview, not the full release.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/YokyYao/SYAUDIO",
+    "Paper": "https://arxiv.org/abs/2601.23149"
+  },
+  "name": "SYAUDIO",
+  "params": null,
+  "setup": "Download the audio and annotation files from Hugging Face. The card directs users to the linked GitHub repository for installation, evaluation and reproduction instructions.",
+  "source": {
+    "authors": [
+      "Junchi Yao",
+      "Lokranjan Lakshmikanthan",
+      "Annie Zhao",
+      "Danielle Zhao",
+      "Shu Yang",
+      "Zikang Ding",
+      "Di Wang",
+      "Lijie Hu"
+    ],
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2026-01-30"
+  },
+  "tags": [
+    "sycophancy",
+    "audio language models",
+    "multiple-choice",
+    "misleading feedback"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

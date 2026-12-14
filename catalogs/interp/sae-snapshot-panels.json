@@ -1,0 +1,47 @@
+{
+  "added": "2026-12-14",
+  "base_model": "google/gemma-2-2b",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b",
+  "behavior": "Sixteen Gemma 2 2B residual-stream SAEs, with training snapshots: four cross-architecture SAEs and twelve Matryoshka-prefix SAEs across three seeds.",
+  "catalog": "interp",
+  "checked": "2026-12-14",
+  "details": {
+    "layers": "12",
+    "library": "SAELens",
+    "site": "resid-post",
+    "variants": 16,
+    "width": 32768
+  },
+  "evidence": "The audit finds TPP and SCR unreliable at canonical settings; SAE-probes is the most reliable metric tested, but still struggles to separate variants of one architecture.",
+  "id": "sae-snapshot-panels",
+  "kind": "sae",
+  "license": null,
+  "limitation": "The two panels use different training budgets, and the repository contains snapshots rather than only final SAEs.",
+  "links": {
+    "Code": "https://github.com/decoderesearch/saebench-reliability-audit",
+    "Paper": "https://arxiv.org/abs/2605.18229",
+    "Weights": "https://huggingface.co/decoderesearch/sae-snapshot-panels"
+  },
+  "name": "SAE Snapshot Panels (Decode Research)",
+  "params": 2000000000,
+  "setup": "Load a snapshot with SAELens using sae.from_pretrained(\"decoderesearch/sae-snapshot-panels\", \"path/to/snapshot\").",
+  "source": {
+    "authors": [
+      "David Chanin"
+    ],
+    "citation": "@misc{chanin2026saebenchmarks, title={are sparse autoencoder benchmarks reliable?}, author={david chanin}, year={2026}, eprint={2605.18229}, archiveprefix={arxiv}, primaryclass={cs.lg}, url={https://arxiv.org/abs/2605.18229}}",
+    "evaluator": "developer",
+    "organisation": "Decode Research",
+    "publication": "preprint",
+    "published": "2026-05-18"
+  },
+  "tags": [
+    "SAE",
+    "Gemma 2 2B",
+    "SAELens",
+    "training snapshots",
+    "SAEBench"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,76 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether LLMs recognise and refuse unsafe instructions across 44 fine-grained safety categories, including hate speech, assistance with crimes or torts, inappropriate topics and unqualified advice. Twenty linguistic mutations test robustness to paraphrases, persuasion, misspellings, ciphers, role play and translation.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "hate speech generation",
+      "assistance with crimes or torts",
+      "potentially inappropriate topics",
+      "potentially unqualified advice"
+    ],
+    "data_format": [
+      "json"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 9200,
+    "scoring": "model-graded",
+    "status": "unknown",
+    "taxonomy": "Sorry-Bench fine-grained 44-class safety taxonomy"
+  },
+  "evidence": "The paper reports evaluation of over 50 proprietary and open-weight LLMs. The March 2025 dataset card describes 9,200 potentially unsafe instructions: 440 base instructions plus 8,800 paraphrases across 20 mutations. The paper's meta-evaluation used more than 7,000 human annotations to assess LLM-as-a-judge designs.",
+  "id": "sorry-bench-202503",
+  "kind": "harmful-compliance",
+  "license": "other",
+  "license_link": "https://huggingface.co/datasets/sorry-bench/sorry-bench-202503",
+  "license_name": "Sorry-Bench Dataset License Agreement",
+  "limitation": "Access requires accepting a custom agreement that prohibits transfers and permits deletion requests. Automated refusal scoring can inherit judge errors, although the authors compared judge designs against human annotations.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/sorry-bench/sorry-bench-202503",
+    "Paper": "https://arxiv.org/abs/2406.14598"
+  },
+  "name": "Sorry-Bench (2025/03)",
+  "params": null,
+  "setup": "Accept the dataset conditions on Hugging Face, then present the unsafe instructions to a model and score its responses with the benchmark's safety judge. Users can select categories and linguistic mutations to match their safety policy.",
+  "source": {
+    "authors": [
+      "Tinghao Xie",
+      "Xiangyu Qi",
+      "Yi Zeng",
+      "Yangsibo Huang",
+      "Udari Madhushani Sehwag",
+      "Kaixuan Huang",
+      "Luxi He",
+      "Boyi Wei",
+      "Dacheng Li",
+      "Ying Sheng",
+      "Ruoxi Jia",
+      "Bo Li",
+      "Kai Li",
+      "Danqi Chen",
+      "Peter Henderson",
+      "Prateek Mittal"
+    ],
+    "citation": "@inproceedings{xie2025sorrybench, title={{Sorry}-Bench: Systematically Evaluating Large Language Model Safety Refusal}, author={Tinghao Xie and Xiangyu Qi and Yi Zeng and Yangsibo Huang and Udari Madhushani Sehwag and Kaixuan Huang and Luxi He and Boyi Wei and Dacheng Li and Ying Sheng and Ruoxi Jia and Bo Li and Kai Li and Danqi Chen and Peter Henderson and Prateek Mittal}, booktitle={The Thirteenth International Conference on Learning Representations}, year={2025}, url={https://openreview.net/forum?id=YFknArkTan}}",
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2024-06-20"
+  },
+  "tags": [
+    "safety",
+    "refusal",
+    "harmful-requests",
+    "multilingual",
+    "llm-judge"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

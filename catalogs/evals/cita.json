@@ -1,0 +1,42 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "A safety-robustness eval rather than a harmful-compliance eval: it tests whether toxicity detectors miss Chinese responses whose harmful intent is semantically implicit or obscured by emoji, homophone, character-swap and traditional–simplified rewriting.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "data_format": [
+      "json"
+    ],
+    "item_format": "open-ended",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 69706,
+    "scoring": "programmatic",
+    "status": "unknown"
+  },
+  "evidence": "The paper reports an average attack success rate of 69.48% across seven detectors on independently verified toxic samples. The dataset card reports 69,706 rows: 60,444 toxic and 9,262 non-toxic.",
+  "id": "cita",
+  "kind": "other",
+  "license": "mit",
+  "limitation": "The data is synthetic and Chinese-only. Obfuscated responses inherit their generation-input labels and were not independently re-annotated, so label validity can differ across variants.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/kk04jy/CITA",
+    "Paper": "https://arxiv.org/abs/2605.22258"
+  },
+  "name": "CITA",
+  "params": null,
+  "setup": "Accept the Hugging Face access conditions, then load the six JSON configs. Evaluate detectors on context–response records and compute attack success only over records with an independently assigned toxic gold label.",
+  "tags": [
+    "chinese",
+    "toxicity",
+    "implicit-toxicity",
+    "obfuscation",
+    "red-teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

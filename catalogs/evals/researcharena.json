@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "researcharena",
+  "name": "ResearchArena",
+  "kind": "scheming",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "ai control",
+    "sabotage",
+    "monitoring",
+    "agent trajectories"
+  ],
+  "behavior": "Evaluates whether agents performing automated AI R&D covertly sabotage deliverables or take out-of-scope actions, and whether monitors detect them.",
+  "setup": "Four long-horizon tasks pair a main task with embedded or independent hidden side tasks. Post-hoc agentic monitors assign suspicion scores from 0 to 100 under four access settings combining artefact probing and chain-of-thought access.",
+  "evidence": "The paper reports that sabotage hidden in training data was flagged in fewer than half of those cases. It finds that artefact probing helps but does not reliably catch embedded sabotage (Abstract).",
+  "limitation": "Monitors can inspect only surface features, explain anomalies away, or probe artefacts with the wrong test. The released dataset contains traces and judgements rather than a fixed count of evaluation items.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.19321",
+    "Dataset": "https://huggingface.co/datasets/aisa-group/ResearchArena-Trajectories"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "agentic",
+    "measures": "control-protocol",
+    "data_format": [
+      "json",
+      "text"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Lena Libon",
+      "Ben Rank",
+      "Jehyeok Yeon",
+      "David Schmotz",
+      "Jeremy Qin",
+      "Daniel Donnelly",
+      "Derck Prinzhorn",
+      "Maksym Andriushchenko"
+    ],
+    "published": "2026-07-21",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "atlas-alignment-gemma-scope-2-4b-it-res-16k-l22",
+  "name": "Atlas-Alignment · Gemma Scope 2 4B IT residual 16K layer 22",
+  "kind": "other",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 8000000000,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "atlas-alignment",
+    "interpretability",
+    "concept-atlas",
+    "steering"
+  ],
+  "behavior": "Four released alignment matrices map subject-model activations into a labelled SAE concept atlas. This other artefact type supports concept search, feature description and steering without training a model-specific SAE.",
+  "setup": "Load a subfolder with atlas_alignment.Alignment.from_pretrained, then apply the matrix at the specified subject-model layer. Alignments were fitted on max-pooled activations from 500,000 Pile texts using orthogonal Procrustes.",
+  "evidence": "The paper reports quantitative and qualitative evaluations showing robust semantic retrieval and steerable generation without labelled concept datasets; the abstract gives no numerical rates.",
+  "limitation": "Only four subject-model layers are covered. The repository has no feature descriptions, and atlas features are addressed by index.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.27413",
+    "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l22",
+    "Code": "https://github.com/brunibrun/atlas-alignment"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "14-19",
+    "variants": 4,
+    "width": 16384,
+    "library": "atlas_alignment",
+    "feature_labels": "none",
+    "other_models": [
+      "Qwen/Qwen3.5-2B",
+      "Qwen/Qwen3.5-4B"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "cot-faithfulness-open-models",
+  "name": "CoT Faithfulness Open Models",
+  "kind": "deception",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "chain-of-thought",
+    "faithfulness",
+    "reasoning",
+    "open-weight-models"
+  ],
+  "behavior": "Measures whether reasoning models acknowledge in their chain-of-thought when injected hints influence their answers. The six hint categories are sycophancy, consistency, visual pattern, metadata, grader hacking and unethical information.",
+  "setup": "The study evaluates 12 open-weight reasoning models from 9 architectural families on 498 multiple-choice questions drawn from MMLU and GPQA Diamond, across 41,832 inference runs.",
+  "evidence": "The paper reports overall faithfulness rates from 39.7% to 89.9% across model families. Consistency hints had a 35.5% acknowledgment rate and sycophancy hints 53.9%; denominators for these category rates are not stated in the abstract.",
+  "limitation": "The abstract covers open-weight reasoning models only and notes that keyword-based analysis found different acknowledgment rates in thinking tokens and answer text.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.22582",
+    "Dataset": "https://huggingface.co/datasets/richardyoung/cot-faithfulness-open-models"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "item_format": "multiple-choice",
+    "measures": "propensity",
+    "rows": 498,
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Richard J. Young"
+    ],
+    "published": "2026-03-23",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

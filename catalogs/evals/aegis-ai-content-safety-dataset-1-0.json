@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "aegis-ai-content-safety-dataset-1-0",
+  "name": "Aegis AI Content Safety Dataset 1.0",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "content safety",
+    "human annotations",
+    "content moderation",
+    "jailbreaks"
+  ],
+  "behavior": "Tests classification of human–LLM interactions as safe, unsafe or needing caution across a broad content-safety risk taxonomy, including criminal planning, hate, sexual content, violence, weapons and privacy.",
+  "setup": "Download the public Parquet data and score predictions against the supplied human annotations. The release contains user messages, LLM responses and combined interactions, with multiple annotator labels per item.",
+  "evidence": "The paper reports approximately 26,000 human–LLM interaction instances, with human annotations following 13 critical-risk and 9 sparse-risk categories. It also reports instruction-tuned safety models evaluated against other safety models and general-purpose LLMs, including jailbreak robustness tests.",
+  "limitation": "The abstract gives an approximate rather than exact item count and does not specify a contamination control. Annotation labels can disagree, as shown by the multiple label columns in the public data.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.05993",
+    "Dataset": "https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-1.0"
+  },
+  "details": {
+    "scoring": "human",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 26000,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "Aegis content safety risk taxonomy"
+  },
+  "source": {
+    "authors": [
+      "Shaona Ghosh",
+      "Prasoon Varshney",
+      "Erick Galinkin",
+      "Christopher Parisien"
+    ],
+    "organisation": "NVIDIA",
+    "published": "2024-04-09",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

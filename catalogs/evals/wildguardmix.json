@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "wildguardmix",
+  "name": "WildGuardMix",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "odc-by",
+  "tags": [
+    "safety moderation",
+    "jailbreaks",
+    "refusals",
+    "harmfulness"
+  ],
+  "behavior": "Evaluates classification of malicious prompt intent, safety risks in model responses and refusals across 13 risk categories, including direct prompts and adversarial jailbreaks.",
+  "setup": "WildGuardMix combines WildGuardTrain with WildGuardTest, a human-annotated test set of 5,000 labelled items. Items pair prompts with refusal or compliance responses for moderation evaluation.",
+  "evidence": "The paper reports 92,000 labelled examples in the full release and 5,000 labelled items in WildGuardTest. It also reports that WildGuard reduced jailbreak attack success from 79.8% to 2.4% in its interface evaluation.",
+  "limitation": "The release evaluates static prompt–response moderation rather than interactive agent behaviour; training and test portions have different annotation provenance.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.18495",
+    "Dataset": "https://huggingface.co/datasets/allenai/wildguardmix"
+  },
+  "details": {
+    "scoring": "human",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "mixed",
+    "rows": 92000,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  }
+}

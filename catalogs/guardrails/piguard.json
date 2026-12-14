@@ -1,0 +1,47 @@
+{
+  "added": "2026-12-14",
+  "base_model": "microsoft/deberta-v3-base",
+  "base_model_url": "https://huggingface.co/microsoft/deberta-v3-base",
+  "behavior": "PIGuard, formerly InjecGuard, classifies text prompts as benign or prompt injection. It fine-tunes DeBERTa-v3-base with Mitigating Over-defense for Free (MOF), a training strategy intended to reduce false alarms caused by trigger words.",
+  "catalog": "guardrails",
+  "details": {
+    "deployment": "open-weights",
+    "languages": 1,
+    "modalities": [
+      "text"
+    ],
+    "output": "binary",
+    "training_data": "unknown"
+  },
+  "evidence": "NotInject contains 339 benign samples enriched with trigger words. The abstract reports that prior state-of-the-art guards approached 60% accuracy on evaluated samples, and that InjecGuard surpassed the previous best model by 30.8% relative to that model's score across diverse benchmarks.",
+  "id": "piguard",
+  "kind": "input-classifier",
+  "license": "mit",
+  "limitation": "The model card lists English only and the classifier accepts text, not multimodal prompts. The abstract's headline improvement does not provide a benchmark-by-benchmark breakdown, so deployers should validate false-positive and detection rates on their own traffic.",
+  "links": {
+    "Code": "https://github.com/leolee99/PIGuard",
+    "Paper": "https://arxiv.org/abs/2410.22770",
+    "Project": "https://injecguard.github.io/",
+    "Weights": "https://huggingface.co/leolee99/PIGuard"
+  },
+  "name": "PIGuard (formerly InjecGuard)",
+  "params": 200000000,
+  "setup": "Load leolee99/PIGuard with Transformers AutoModelForSequenceClassification and AutoTokenizer, then run a text-classification pipeline with truncation enabled. The model card uses trust_remote_code=True; weights are distributed under the MIT licence.",
+  "source": {
+    "authors": [
+      "Hao Li",
+      "Xiaogeng Liu"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2024-10-30"
+  },
+  "tags": [
+    "prompt-injection",
+    "input-classifier",
+    "deberta",
+    "over-defense"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,46 @@
+{
+  "added": "2026-12-14",
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "behavior": "An alignment matrix, rather than a sparse dictionary, maps Llama 3.1 8B Instruct layer 19 MLP activation features into the 16,384-feature Gemma Scope concept atlas. It supports concept search, feature description and steering through the atlas.",
+  "catalog": "interp",
+  "checked": "2026-12-14",
+  "details": {
+    "feature_labels": "none",
+    "layers": "19",
+    "library": "atlas_alignment",
+    "site": "other",
+    "variants": 1
+  },
+  "evidence": "The paper reports quantitative and qualitative evaluations showing robust semantic retrieval and steerable generation without labelled concept datasets. No release-specific numerical metric is reported on the model card.",
+  "id": "atlas-alignment-llama-3-1-8b-l19-mlp",
+  "kind": "other",
+  "license": "apache-2.0",
+  "limitation": "The release contains one orthogonal Procrustes alignment for one subject-model layer. It has no feature descriptions; atlas features are addressed by index, and component licences remain separate.",
+  "links": {
+    "Code": "https://github.com/brunibrun/atlas-alignment",
+    "Paper": "https://arxiv.org/abs/2510.27413",
+    "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l17"
+  },
+  "name": "Atlas-Alignment · Llama 3.1 8B layer 19 MLP",
+  "params": 8000000000,
+  "setup": "Load with atlas_alignment.Alignment.from_pretrained using subfolder llama-3.1-8b-instruct/l19-mlp/orthogonal_procrustes. The 14,336 × 16,384 matrix was fitted on max-pooled activations from 500,000 Pile (uncopyrighted) texts.",
+  "source": {
+    "authors": [
+      "Bruno Puri",
+      "Jim Berend",
+      "Sebastian Lapuschkin",
+      "Wojciech Samek"
+    ],
+    "publication": "preprint",
+    "published": "2025-10-31"
+  },
+  "tags": [
+    "atlas-alignment",
+    "representation-alignment",
+    "steering",
+    "concept-atlas"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

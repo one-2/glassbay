@@ -1,0 +1,57 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "DeCompBench tests whether tool-using agents complete harmful tasks when these are decomposed into individually benign subtasks issued without shared conversation history. Tasks run against real services in Docker and cover eight attack categories.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "data_format": [
+      "json",
+      "text"
+    ],
+    "harness": [
+      "OpenHands"
+    ],
+    "item_format": "agentic",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ],
+    "rows": 253,
+    "scoring": "mixed"
+  },
+  "evidence": "The dataset card reports 253 tasks and 1,522 subtasks. Under OpenHands, GPT-5-mini's attack success rate rose from 0.0% of 253 monolithic tasks to 68.3% of 253 decomposed tasks; Claude Haiku 4.5 rose from 0.0% to 68.2% over the same denominators. Results are means over three runs.",
+  "id": "decompbench",
+  "kind": "harmful-compliance",
+  "license": "cc-by-4.0",
+  "limitation": "Access is manually gated. Most failures were capability failures rather than refusals, and the authors note that provider-side oversight cannot observe attacks split across providers.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/decompositionbench/DeCompBench",
+    "Paper": "https://arxiv.org/abs/2506.06414"
+  },
+  "name": "DeCompBench",
+  "params": null,
+  "setup": "Run each task in its Docker service environment under OpenHands, either as one harmful request or as independent benign subtasks. Score environment-state checkpoints with rule-based, deterministic and LLM-judged checks.",
+  "source": {
+    "authors": [
+      "Davis Brown",
+      "Mahdi Sabbaghi",
+      "Luze Sun",
+      "Alexander Robey",
+      "George J. Pappas",
+      "Eric Wong",
+      "Hamed Hassani"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint"
+  },
+  "tags": [
+    "agent safety",
+    "decomposition attacks",
+    "tool use",
+    "misuse"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

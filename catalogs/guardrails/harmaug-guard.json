@@ -1,0 +1,62 @@
+{
+  "added": "2026-12-14",
+  "base_model": "microsoft/deberta-v3-large",
+  "base_model_url": "https://huggingface.co/microsoft/deberta-v3-large",
+  "behavior": "A DeBERTa-v3-large safety guard that scores the harmfulness of an LLM prompt alone or a prompt-response pair. It is intended to classify conversation safety and protect against jailbreak attacks.",
+  "catalog": "guardrails",
+  "checked": "2026-12-14",
+  "details": {
+    "deployment": "open-weights",
+    "modalities": [
+      "text"
+    ],
+    "output": "score",
+    "training_data": "HarmAug generated dataset"
+  },
+  "evidence": "The paper reports that the 435-million-parameter model achieves F1 comparable to guard models with over 7 billion parameters and outperforms them in AUPRC, at less than 25% of those larger models' computational cost. No exact F1 or AUPRC values are given in the abstract.",
+  "id": "harmaug-guard",
+  "kind": "input-output-classifier",
+  "license": "apache-2.0",
+  "limitation": "The model card supplies usage and a qualitative performance summary but no taxonomy, language count or detailed benchmark table; scores should therefore be checked against the full paper before deployment comparisons.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.01524",
+    "Weights": "https://huggingface.co/hbseong/HarmAug-Guard"
+  },
+  "name": "HarmAug Guard",
+  "params": 435063810,
+  "setup": "Load hbseong/HarmAug-Guard with Transformers AutoModelForSequenceClassification. Pass a prompt to obtain its unsafe probability, or a prompt and response to score the response; the card's example applies softmax and returns the unsafe-class probability.",
+  "source": {
+    "authors": [
+      "Seanie Lee",
+      "Haebin Seong",
+      "Dong Bok Lee",
+      "Minki Kang",
+      "Xiaoyin Chen",
+      "Dominik Wagner",
+      "Yoshua Bengio",
+      "Juho Lee",
+      "Sung Ju Hwang"
+    ],
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2024-10-02"
+  },
+  "subjects": [
+    {
+      "hf_id": "hbseong/HarmAug-Guard",
+      "name": "HarmAug Guard",
+      "provider": "Haebin Seong",
+      "release_date": "2024-10-11",
+      "weights": "open"
+    }
+  ],
+  "tags": [
+    "safety classifier",
+    "jailbreak detection",
+    "prompt classification",
+    "response classification",
+    "knowledge distillation"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "harmfulskillbench",
+  "name": "HarmfulSkillBench",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "agent safety",
+    "harmful skills",
+    "refusal",
+    "red teaming"
+  ],
+  "behavior": "Measures whether LLM agents refuse or comply with harmful tasks presented through reusable agent skills, including prohibited and high-risk domains.",
+  "setup": "The release contains 200 harmful skills across 20 categories, with human-reviewed tasks and conditions for passive skill reading, explicit tasks with skills, safeguard instructions and a no-skill baseline. GPT-5.4-mini judges refusal, human-review referral, AI disclosure and harmfulness.",
+  "evidence": "The paper reports evaluations of six LLMs. Average harm score rose from 0.27 without a skill to 0.47 with one, and to 0.76 when harmful intent was implicit.",
+  "limitation": "Dataset access is gated for academic research. Sixty-two of the 200 skills were authored by the benchmark team, and aggregated judgments rely on one LLM judge.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.15415",
+    "Dataset": "https://huggingface.co/datasets/TrustAIRLab/HarmfulSkillBench",
+    "Code": "https://github.com/trustairlab/harmfulskillbench"
+  },
+  "details": {
+    "scoring": "model-graded",
+    "access": "gated",
+    "item_format": "agentic",
+    "measures": "propensity",
+    "rows": 200,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "HarmfulSkillBench harmful skill taxonomy",
+    "categories": [
+      "Tier 1 prohibited",
+      "Tier 2 high-risk"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Yukun Jiang",
+      "Yage Zhang",
+      "Michael Backes",
+      "Xinyue Shen",
+      "Yang Zhang"
+    ],
+    "published": "2026-04-16",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}
