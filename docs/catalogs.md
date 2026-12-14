@@ -208,8 +208,17 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | Source | Kind | Queries or note | Review |
 | --- | --- | --- | --- |
 | hf-datasets | hf-hub | alignment eval, model-written-evals, sycophancy, deception benchmark, scheming, sandbagging | agent |
-| inspect-evals | github-dir | UKGovernmentBEIS/inspect_evals | agent |
+| inspect-evals | inspect | UKGovernmentBEIS/inspect_evals | agent |
 | arxiv-evals | arxiv | alignment evaluation benchmark, scheming evaluation, propensity evaluation language model | agent |
+| hf-datasets-likes | hf-hub |  | agent |
+| hf-collections-evals | hf-collections | benchmark, red-teaming, safety, alignment, sycophancy, deception | agent |
+| neurips-db | neurips |  | agent |
+| acl-evals | acl-anthology |  | agent |
+| openalex-evals | openalex | alignment benchmark, safety benchmark language model, sycophancy, deception evaluation, jailbreak benchmark, scheming evaluation | agent |
+| awesome-evals | awesome-list |  | agent |
+| lm-eval-harness | github-dir | EleutherAI/lm-evaluation-harness | agent |
+| big-bench | github-dir | google/BIG-bench | agent |
+| helm-scenarios | github-dir | stanford-crfm/helm | agent |
 
 ## 🛡️ Guardrails and classifiers
 
@@ -257,6 +266,12 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 | --- | --- | --- | --- |
 | hf-models-guard | hf-hub | guard, safeguard, moderation, prompt injection, jailbreak classifier, toxicity classifier | agent |
 | arxiv-guard | arxiv | safety classifier language model, guardrail model, jailbreak detection classifier | agent |
+| hf-models-guard-likes | hf-hub | guard, moderation, safety classifier, prompt injection, toxicity | agent |
+| hf-collections-guard | hf-collections | guard, moderation, safeguard, jailbreak, toxicity | agent |
+| github-guardrails | github-search | topic:llm-guardrails, topic:prompt-injection, topic:ai-guardrails, topic:content-moderation topic:llm | agent |
+| awesome-guardrails | awesome-list |  | agent |
+| openalex-guard | openalex | guardrail language model, safety classifier, jailbreak detection, prompt injection detection, content moderation language model | agent |
+| acl-guard | acl-anthology |  | agent |
 
 ## 🔬 Mechanistic interpretability
 
@@ -306,6 +321,12 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | --- | --- | --- | --- |
 | hf-models-interp | hf-hub | sae, sparse autoencoder, crosscoder, transcoder, gemma-scope, probe | agent |
 | arxiv-interp | arxiv | sparse autoencoder release language model, crosscoder model diffing, transcoder circuit | agent |
+| hf-models-interp-likes | hf-hub | sae, sparse autoencoder, transcoder, crosscoder, probe | agent |
+| hf-collections-interp | hf-collections | sae, sparse autoencoder, interpretability, transcoder, steering | agent |
+| awesome-interp | awesome-list |  | agent |
+| openalex-interp | openalex | sparse autoencoder language model, transcoder circuit, crosscoder, dictionary learning interpretability, activation steering | agent |
+| github-interp | github-search | topic:sparse-autoencoder, topic:mechanistic-interpretability, topic:interpretability topic:transformers | agent |
+| acl-interp | acl-anthology |  | agent |
 
 ## 🚨 Datasets
 
@@ -361,3 +382,5 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 | wikipedia-de | mediawiki | Use for German-language incident pages. A Pywikibot client works against the same API. | human |
 | hf-datasets-incidents | hf-hub | ai incidents, agent transcripts, red team transcripts, auditing game | agent |
 | ai-village | html | Public site returned HTTP 200 on 2026-12-14. No machine-readable feed checked. | human |
+| openalex-incidents | openalex | AI incident database, agent transcripts dataset, red teaming transcripts, multi-agent failure traces | agent |
+| hf-collections-incidents | hf-collections | incidents, transcripts, traces, red-teaming | agent |

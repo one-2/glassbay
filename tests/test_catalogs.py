@@ -3,6 +3,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from entries import ROOT, SPEC, entries, validate_entry
@@ -94,6 +95,12 @@ class Build(unittest.TestCase):
                 self.assertTrue((out / name).exists(), name)
 
 
+def only_basic_sources(catalog="interp"):
+    """These tests feed one fake response to every source, so they use the Hugging Face and arXiv sources only."""
+    basic = [s for s in SPEC["catalogs"][catalog]["sources"] if s["id"] in ("hf-models-interp", "arxiv-interp")]
+    return mock.patch.dict(SPEC["catalogs"][catalog], {"sources": basic})
+
+
 class Scraper(unittest.TestCase):
     FEED = """<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>http://arxiv.org/abs/2501.00001v2</id>
       <title>Sparse  autoencoders for X</title><published>2025-01-03T00:00:00Z</published>
@@ -124,7 +131,8 @@ class Scraper(unittest.TestCase):
             if "export.arxiv.org" in url:
                 return self.FEED
             return [self.ITEM, self.ITEM, dict(self.ITEM, id="org/other")]
-        result = scrape_catalog.collect("interp", fetch=fetch, limit=3, known={"https://huggingface.co/org/other"})
+        with only_basic_sources():
+            result = scrape_catalog.collect("interp", fetch=fetch, limit=3, known={"https://huggingface.co/org/other"})
         self.assertEqual([l["id"] for l in result["leads"]], ["org/sae-gpt2", "2501.00001"])
         self.assertTrue(all("expand%5B%5D=safetensors" in c for c in calls if "/models?" in c))
         self.assertEqual(result["skipped_sources"], [])
@@ -187,7 +195,8 @@ class Discovery(unittest.TestCase):
             if "export.arxiv.org" in url:
                 return Scraper.FEED
             return [Scraper.ITEM]
-        catalog_collect.run("interp", ledger, "2026-12-14", "daily", {"https://huggingface.co/org/sae-gpt2"}, fetch=fetch, limit=2)
+        with only_basic_sources():
+            catalog_collect.run("interp", ledger, "2026-12-14", "daily", {"https://huggingface.co/org/sae-gpt2"}, fetch=fetch, limit=2)
         run = ledger["runs"][-1]
         self.assertEqual([c["status"] for c in run["coverage"]], ["bounded sample", "bounded sample"])
         self.assertEqual(ledger["candidates"]["https://huggingface.co/org/sae-gpt2"]["reason"], "published")

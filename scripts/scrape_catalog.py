@@ -15,11 +15,12 @@ import urllib.parse
 import urllib.request
 
 from entries import ROOT, SPEC
+import sources
 
 AGENT = "GlassBay-scraper/1"
 SPEC_VALUES = {name: SPEC["catalogs"]["evals"]["fields"][name]["values"] for name in ("modalities", "data_format")}
-HF_EXPAND = {"models": ["cardData", "safetensors", "createdAt", "tags", "downloads"],
-             "datasets": ["cardData", "createdAt", "tags", "downloads"]}
+HF_EXPAND = {"models": ["cardData", "safetensors", "createdAt", "tags", "downloads", "likes"],
+             "datasets": ["cardData", "createdAt", "tags", "downloads", "likes"]}
 
 
 def fetch_json(url):
@@ -74,7 +75,7 @@ def hf_lead(source, scope, item):
         else:
             value = dig(item, path)
         place(lead, target, value)
-    lead["lead"] = {**lead.get("lead", {}), "downloads": item.get("downloads"), "query": source.get("_term"),
+    lead["lead"] = {**lead.get("lead", {}), "downloads": item.get("downloads"), "likes": item.get("likes"), "query": source.get("_term"),
                     "tags": [t for t in item.get("tags", []) if not t.startswith(("region:", "endpoints"))][:20]}
     base = lead.pop("base_model", None)
     if isinstance(base, str) and re.fullmatch(r"[\w][\w.-]*/[\w.-]+", base):
@@ -83,12 +84,17 @@ def hf_lead(source, scope, item):
 
 
 def hf_leads(source, fetch=fetch_json, limit=25, sort="downloads", **_):
-    """sort="downloads" finds the most used releases (backfill). sort="createdAt" finds new ones (daily)."""
+    """sort="downloads" finds the most used releases (backfill). sort="createdAt" finds new ones (daily).
+    A source can set its own sort, for example "likes". A source can list filters, which are Hub tags such as
+    "ai-safety". Each filter is one request, and a term narrows it. Without a term the filter runs alone."""
     out = []
-    for term in source["search"]:
-        query = urllib.parse.urlencode([("search", term), ("sort", sort), ("direction", -1), ("limit", limit)] + [("expand[]", e) for e in HF_EXPAND[source["scope"]]])
-        for item in fetch(f"https://huggingface.co/api/{source['scope']}?{query}"):
-            out.append(hf_lead({**source, "_term": term}, source["scope"], item))
+    sort = source.get("sort") or sort
+    for term in source.get("search") or [""]:
+        for tag in source.get("filters") or [""]:
+            pairs = ([("search", term)] if term else []) + ([("filter", tag)] if tag else [])
+            query = urllib.parse.urlencode(pairs + [("sort", sort), ("direction", -1), ("limit", limit)] + [("expand[]", e) for e in HF_EXPAND[source["scope"]]])
+            for item in fetch(f"https://huggingface.co/api/{source['scope']}?{query}"):
+                out.append(hf_lead({**source, "_term": term or tag}, source["scope"], item))
     return out
 
 
@@ -96,8 +102,11 @@ def github_leads(source, fetch=fetch_json, limit=None, **_):
     url = f"https://api.github.com/repos/{source['repo']}/contents/{source['path']}"
     out = []
     for item in fetch(url):
-        if item["type"] != "dir":
+        # type: "file" reads files, with the extension removed. include is a regular expression for the name.
+        if item["type"] != source.get("type", "dir") or not re.search(source.get("include", ""), item["name"], re.I):
             continue
+        if item["type"] == "file":
+            item = {**item, "name": item["name"].rsplit(".", 1)[0].removesuffix("_scenario")}
         lead = {"source": source["id"], "id": item["name"].replace("_", "-"), "name": item["name"], "links": {}, "details": {}}
         for path, target in source["map"].items():
             place(lead, target, item.get(path))
@@ -144,6 +153,7 @@ def arxiv_leads(source, fetch=fetch_text, limit=25, since=None, until=None, **_)
 
 
 COLLECTORS = {"hf-hub": hf_leads, "github-dir": github_leads, "mediawiki": mediawiki_leads, "arxiv": arxiv_leads}
+COLLECTORS.update(sources.COLLECTORS)
 
 
 def known_urls():

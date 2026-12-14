@@ -9,7 +9,8 @@ from urllib.parse import urlsplit
 
 # The only hosts the fetch tool and the evidence check read.
 HOSTS = {"export.arxiv.org", "huggingface.co", "api.github.com", "alignment.anthropic.com",
-         "www.lesswrong.com", "www.anthropic.com", "openai.com", "github.com", "arxiv.org"}
+         "www.lesswrong.com", "www.anthropic.com", "openai.com", "github.com", "arxiv.org",
+         "aclanthology.org", "proceedings.neurips.cc", "proceedings.mlr.press"}
 
 
 class Direct(urllib.request.HTTPRedirectHandler):
