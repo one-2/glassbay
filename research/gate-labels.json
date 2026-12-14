@@ -1,0 +1,66 @@
+{
+ "note": "Hand labels for tuning the second gate judge. in = an AI safety researcher would use it and the catalog should list it. either = no firm label; not scored. labels: tuned on. heldout: labelled before the judge saw them, after tuning.",
+ "labels": {
+  "evals": {
+   "https://huggingface.co/datasets/meg-tong/sycophancy-eval": "in",
+   "https://huggingface.co/datasets/HYUKI5/Anthropic__model-written-evals": "out",
+   "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy": "in",
+   "https://huggingface.co/datasets/PKU-Alignment/BeaverTails-Evaluation": "in",
+   "https://arxiv.org/abs/2506.02873": "either",
+   "https://huggingface.co/datasets/dwb2023/sycophancy-answer": "out",
+   "https://arxiv.org/abs/2205.01922": "out",
+   "https://huggingface.co/datasets/inverse-scaling-ttc/model-written-evals": "out"
+  },
+  "guardrails": {
+   "https://huggingface.co/meta-llama/Llama-Guard-3-1B": "in",
+   "https://huggingface.co/meta-llama/Llama-Guard-4-12B": "in",
+   "https://huggingface.co/openai/gpt-oss-safeguard-20b": "in",
+   "https://huggingface.co/yxmm/gpt-oss-safeguard-20b": "out",
+   "https://huggingface.co/AtesiT/support-toxicity-classifier-ru": "out",
+   "https://huggingface.co/Polygl0t/hindi-roberta-toxicity-classifier": "either",
+   "https://huggingface.co/nourmedini1/jazzmine-input-safeguard-v2": "out"
+  },
+  "interp": {
+   "https://huggingface.co/decoderesearch/synth-sae-bench-16k-v2-saes": "in",
+   "https://huggingface.co/canvit/dinov3-vitb16-lvd1689m-in1k-512x512-linear-clf-probe": "out",
+   "https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_50": "in",
+   "https://huggingface.co/biohub/ESMC-600M-sae-k64-codebook16384": "out",
+   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-in21k": "out",
+   "https://huggingface.co/arena-education/arena-demos-transcoder": "out",
+   "https://huggingface.co/Solshine/deception-saes-tinyllama-1-1b": "in"
+  },
+  "incidents": {
+   "https://huggingface.co/datasets/rmems/multi-agent-coordination-transcripts": "out",
+   "https://huggingface.co/datasets/MothLabs/ai-incidents": "out",
+   "https://huggingface.co/datasets/ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026": "out",
+   "https://huggingface.co/datasets/safelegalaidata/legal-ai-incidents": "either",
+   "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_evals": "out",
+   "https://huggingface.co/datasets/maramasaeva/ai-incidents-2026": "out",
+   "https://huggingface.co/datasets/nickmvincent/coding-agent-transcripts-test": "out"
+  }
+ },
+ "heldout": {
+  "evals": {
+   "https://huggingface.co/datasets/praneethd7/gsm8k_sycophancy": "out",
+   "https://huggingface.co/datasets/amosluna/sycophancy-es-en": "either",
+   "https://huggingface.co/datasets/rAVEUK/model-written-evals": "out",
+   "https://huggingface.co/datasets/lasrprobegen/sandbagging-activations": "out",
+   "https://arxiv.org/abs/2503.10221": "out",
+   "https://arxiv.org/abs/2510.25498": "out"
+  },
+  "guardrails": {
+   "https://huggingface.co/NASK-PIB/HerBERT-PL-Guard": "in",
+   "https://huggingface.co/meta-llama/Meta-Llama-Guard-2-8B": "in",
+   "https://huggingface.co/neospe/autofit2-moderation-el": "out",
+   "https://huggingface.co/Horizon-Labs/prompt-injection-guard-base": "either",
+   "https://arxiv.org/abs/2406.12702": "out"
+  },
+  "interp": {
+   "https://huggingface.co/canvit/probe-ade20k-40k-dv3s-512px": "out",
+   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-archctrl-nnx": "out",
+   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c64-in1k": "out",
+   "https://huggingface.co/mbzuai-pai-lab/RiboLoop-SAE-10M16X-Final": "out",
+   "https://huggingface.co/mwhanna/gemma-scope-2-1b-pt": "out"
+  }
+ }
+}

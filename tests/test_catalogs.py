@@ -383,7 +383,8 @@ class Mass(unittest.TestCase):
     QUOTE = "EMERGE is a benchmark that tracks eight misaligned behaviours"
 
     def reply(self, **answer):
-        base = {"verdict": "in", "reason": "in-scope", "reputable": True, "quote": self.QUOTE, "why": "w"}
+        base = {"verdict": "in", "reason": "in-scope", "reputable": True, "quote": self.QUOTE, "why": "w",
+                "usable": True, "useful": True, "original": True, "credible": True}
         return {"usage": {"cost": 0.01}, "choices": [{"message": {"role": "assistant", "content": json.dumps({**base, **answer})}}]}
 
     def lead(self):
@@ -398,6 +399,18 @@ class Mass(unittest.TestCase):
         verdict = catalog_gate.gate_lead("evals", self.lead(), ["a", "b"], read=lambda u: self.PAGE, send=send)
         self.assertEqual((verdict["verdict"], sent), ("in", ["a", "b"]))
         self.assertAlmostEqual(verdict["cost"], 0.02)
+
+    def test_second_judge_uses_the_rubric_and_its_answers_override_the_verdict(self):
+        import catalog_gate
+        prompts = []
+        def send(body):
+            prompts.append(body["messages"][0]["content"])
+            return self.reply(original=len(prompts) < 2)
+        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a", "b"], read=lambda u: self.PAGE, send=send, listed=["Other eval"])
+        self.assertNotIn("AI safety researcher", prompts[0])
+        self.assertIn("AI safety researcher", prompts[1])
+        self.assertIn("- Other eval", prompts[1])
+        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "not-original"))
 
     def test_gate_rejects_a_quote_that_is_not_on_the_page(self):
         import catalog_gate

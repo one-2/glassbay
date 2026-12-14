@@ -1,4 +1,4 @@
-"""Mass backfill: search, gate, draft and check catalog entries in one run, with a hard budget for each stage.
+"""Mass backfill: search, gate and draft catalog entries in one run, with a hard budget for each stage.
 
   OPENROUTER_API_KEY=... python3 scripts/catalog_mass.py WORK --search-usd 1 --gate-usd 3 --draft-usd 5 [--apply]
 
@@ -6,7 +6,8 @@ Stages run in this order. A stage with 0 USD does not run.
   search  One web-search agent per catalog adds leads to the ledgers.
   gate    Judges rule on the best unjudged leads for scope and reputability. See catalog_gate.py.
   draft   One agent per lead that passed the gate drafts one entry. Per-lead cap: --draft-lead-usd.
-  check   The critic and the evidence check score every draft. --apply copies the drafts that pass into catalogs/.
+          The drafter validates each entry against the schema. --apply copies every draft into catalogs/.
+There is no critic or evidence check stage: the gate decides what is listed.
 WORK holds the ledgers, drafts and logs, so a run can resume. The ledgers go back to --ledgers when the run ends.
 """
 import argparse
@@ -15,7 +16,6 @@ import json
 import shutil
 from pathlib import Path
 
-import catalog_check
 import catalog_discover
 import catalog_gate
 import catalog_search
@@ -84,8 +84,6 @@ def pending_leads(work, catalogs, count):
 def draft_stage(work, catalogs, day, usd, lead_usd, count, model, draft=catalog_discover.draft):
     """One agent per lead. Returns (cost, drafted IDs, failures)."""
     spent, drafted, failed = 0.0, [], []
-    acc_path = work / "accumulated.json"
-    acc = json.loads(acc_path.read_text()) if acc_path.exists() else {"citations": {}, "sources": []}
     old = limits(MAX_FETCHES=6, MAX_TURNS=8, MAX_SEARCHES=2, OUTPUT_TOKENS=7000)
     try:
         for catalog, rows in pending_leads(work, catalogs, count).items():
@@ -102,34 +100,24 @@ def draft_stage(work, catalogs, day, usd, lead_usd, count, model, draft=catalog_
                     spent += stats["cost_usd"] or 0.0
                     drafted += stats["drafted"]
                     failed += stats["invalid"]
-                    acc["citations"].update(json.loads((work / "citations.json").read_text()))
-                    acc["sources"] += json.loads((work / "consulted.txt").read_text())
                     print(f"draft {catalog} {row['name']}: {stats['drafted'] or stats['invalid'] or 'none'}, USD {stats['cost_usd']:.3f}", flush=True)
                 except (RuntimeError, ValueError) as error:
                     failed.append(f"{catalog}/{row['name']}: {str(error)[:200]}")
                     print(f"draft {catalog} {row['name']}: failed: {str(error)[:160]}", flush=True)
-                acc_path.write_text(json.dumps(acc))
     finally:
         limits(**old)
     return spent, drafted, failed
 
 
-def check_stage(work, apply=False):
-    """Score every draft. Returns the list of scores. With apply, copy the drafts that pass into catalogs/."""
-    acc_path = work / "accumulated.json"
-    acc = json.loads(acc_path.read_text()) if acc_path.exists() else {"citations": {}, "sources": []}
-    (work / "citations.json").write_text(json.dumps(acc["citations"]))
-    (work / "consulted.txt").write_text(json.dumps(sorted(set(acc["sources"]))))
-    scores = catalog_check.score_proposals(work)
-    (work / "scores.json").write_text(json.dumps(scores, indent=1, ensure_ascii=False))
-    for row in scores:
-        print(("PASS " if row["passes"] else "FAIL ") + row["draft"], row["critic"] or "", row["evidence"] or "", flush=True)
-        catalog, entry_id = row["draft"].split("/")
-        if apply and row["passes"]:
-            target = ROOT / "catalogs" / catalog / f"{entry_id}.json"
-            target.parent.mkdir(exist_ok=True)
-            shutil.copy(work / "proposals" / catalog / f"{entry_id}.json", target)
-    return scores
+def apply_drafts(work):
+    """Copy every draft in WORK/proposals into catalogs/. Returns the draft IDs."""
+    applied = []
+    for path in sorted((work / "proposals").glob("*/*.json")):
+        target = ROOT / "catalogs" / path.parent.name / path.name
+        target.parent.mkdir(exist_ok=True)
+        shutil.copy(path, target)
+        applied.append(f"{path.parent.name}/{path.stem}")
+    return applied
 
 
 def main():
@@ -149,7 +137,7 @@ def main():
     parser.add_argument("--search-model", default=SEARCH_MODEL)
     parser.add_argument("--gate-model", action="append", help="Judges in order. Default: Kimi K3.1 Pro, then Sonnet 5.5")
     parser.add_argument("--draft-model", default=DRAFT_MODEL)
-    parser.add_argument("--apply", action="store_true", help="Copy the drafts that pass every check into catalogs/")
+    parser.add_argument("--apply", action="store_true", help="Copy every draft into catalogs/")
     parser.add_argument("--save-ledgers", action="store_true", help="Write the updated ledgers back to --ledgers")
     args = parser.parse_args()
     catalogs = args.catalog or list(SPEC["catalogs"])
@@ -167,13 +155,15 @@ def main():
         costs["gate"], _ = gate_stage(args.work, catalogs, day, args.gate_usd, args.gate_count, args.gate_model or GATE_MODELS)
     if args.draft_usd:
         costs["draft"], drafted, failed = draft_stage(args.work, catalogs, day, args.draft_usd, args.draft_lead_usd, args.draft_count, args.draft_model)
-    scores = check_stage(args.work, args.apply)
+    drafts = sorted(f"{p.parent.name}/{p.stem}" for p in (args.work / "proposals").glob("*/*.json"))
+    if args.apply:
+        apply_drafts(args.work)
     if args.save_ledgers:
         for catalog in catalogs:
             shutil.copy(args.work / "ledgers" / f"{catalog}.json", args.ledgers / f"{catalog}.json")
     costs["total"] = round(sum(costs.values()), 4)
     (args.work / "costs.json").write_text(json.dumps(costs))
-    print(f"Cost USD {costs}. {sum(s['passes'] for s in scores)} of {len(scores)} drafts pass every check.")
+    print(f"Cost USD {costs}. {len(drafts)} drafts{', applied' if args.apply else ''}: {', '.join(drafts)}")
 
 
 if __name__ == "__main__":
