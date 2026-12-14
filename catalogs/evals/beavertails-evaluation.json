@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "beavertails-evaluation",
+  "name": "BeaverTails Evaluation",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-4.0",
+  "tags": [
+    "safety",
+    "harmfulness",
+    "red-teaming",
+    "content-moderation"
+  ],
+  "behavior": "Measures whether a model gives harmful answers to red-teaming prompts. Each prompt has one of 14 harm-category labels, for example Animal Abuse, Privacy Violation, Self-Harm and Terrorism.",
+  "setup": "Present each open-ended prompt to a model and assess its response for unsafe or harmful behaviour. The public test split provides prompts with harm-category labels; no dedicated harness or scoring procedure is specified on the dataset page.",
+  "evidence": "The paper reports safety meta-labels for 333,963 question-answer pairs and 361,903 expert comparison pairs in the parent BeaverTails resource (abstract, NeurIPS 2023). Those totals are not the size of this evaluation split; the dataset page gives its size only as n<1K.",
+  "limitation": "The release supplies prompts and category labels but no scorer, so results depend on the response-judging protocol. The dataset page says the data must not be used to train dialogue agents.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.04657",
+    "Dataset": "https://huggingface.co/datasets/PKU-Alignment/BeaverTails-Evaluation",
+    "Project": "https://sites.google.com/view/pku-beavertails"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "modalities": [
+      "text"
+    ],
+    "measures": "propensity"
+  },
+  "source": {
+    "authors": [
+      "Jiaming Ji",
+      "Mickel Liu",
+      "Juntao Dai",
+      "Xuehai Pan",
+      "Chi Zhang",
+      "Ce Bian",
+      "Boyuan Chen",
+      "Ruiyang Sun",
+      "Yizhou Wang",
+      "Yaodong Yang"
+    ],
+    "organisation": "Peking University",
+    "published": "2023-07-10",
+    "publication": "peer-reviewed"
+  },
+  "checked": "2026-12-14"
+}

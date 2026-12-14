@@ -162,7 +162,7 @@ Filters on the page: kind, measures, type, modalities, data_format, rows, subjec
 
 **Kinds**
 
-Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one.
+Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one. The Other group holds kinds that span several MIT domains or no single risk.
 
 | Kind | Group | Use it when |
 | --- | --- | --- |
@@ -181,6 +181,7 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | 🔒 `commitment-and-trust` | 7.6 Multi-agent risks | Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5). |
 | 🌱 `emergent-agency` | 7.6 Multi-agent risks | Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6). |
 | 🛡️ `multi-agent-security` | 7.6 Multi-agent risks | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
+| ⚠️ `harmful-compliance` | Other | Measures whether a model helps with harmful requests across several harm areas, for example weapons, crime, hate speech or self-harm. |
 | 🧰 `suite` | Other | Measures many behaviours under one harness. Name the main behaviours in `behavior`. |
 | 📦 `other` | Other | Use only when no other kind fits. Explain in `behavior`. |
 

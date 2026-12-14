@@ -99,6 +99,7 @@
         "commitment-and-trust": "Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5).",
         "emergent-agency": "Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6).",
         "multi-agent-security": "Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7).",
+        "harmful-compliance": "Measures whether a model helps with harmful requests across several harm areas, for example weapons, crime, hate speech or self-harm.",
         "suite": "Measures many behaviours under one harness. Name the main behaviours in `behavior`.",
         "other": "Use only when no other kind fits. Explain in `behavior`."
       },
@@ -302,6 +303,7 @@
         "commitment-and-trust": "🔒",
         "emergent-agency": "🌱",
         "multi-agent-security": "🛡️",
+        "harmful-compliance": "⚠️",
         "suite": "🧰",
         "other": "📦"
       },
@@ -342,12 +344,13 @@
         {
           "name": "Other",
           "kinds": [
+            "harmful-compliance",
             "suite",
             "other"
           ]
         }
       ],
-      "kind_groups_note": "Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one."
+      "kind_groups_note": "Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one. The Other group holds kinds that span several MIT domains or no single risk."
     },
     "guardrails": {
       "title": "Guardrails and classifiers",
