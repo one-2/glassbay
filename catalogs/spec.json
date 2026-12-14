@@ -247,18 +247,13 @@
         },
         {
           "id": "inspect-evals",
-          "kind": "github-dir",
+          "kind": "inspect",
           "repo": "UKGovernmentBEIS/inspect_evals",
-          "path": "src/inspect_evals",
-          "map": {
-            "name": "name",
-            "html_url": "links.Code"
-          },
-          "fixed": {
-            "details.harness": [
-              "Inspect"
-            ]
-          },
+          "paths": [
+            "src/inspect_evals",
+            "register"
+          ],
+          "max": 400,
           "review": "agent"
         },
         {
@@ -271,6 +266,155 @@
           ],
           "map": {
             "id": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "hf-datasets-likes",
+          "kind": "hf-hub",
+          "scope": "datasets",
+          "sort": "likes",
+          "filters": [
+            "ai-safety",
+            "red-teaming",
+            "safety",
+            "benchmark",
+            "evaluation",
+            "sycophancy",
+            "jailbreak"
+          ],
+          "map": {
+            "id": "links.Dataset",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper",
+            "tags[modality:*]": "details.modalities",
+            "tags[format:*]": "details.data_format",
+            "cardData.size_categories": "lead.size_category"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "hf-collections-evals",
+          "kind": "hf-collections",
+          "search": [
+            "benchmark",
+            "red-teaming",
+            "safety",
+            "alignment",
+            "sycophancy",
+            "deception"
+          ],
+          "include": "safe|align|decept|harm|toxic|red.?team|jailbreak|sycophan|bias|honest|truthful|moral|ethic|refus|misalign|scheming|sandbag|manipul|trust|guard|moderat",
+          "review": "agent"
+        },
+        {
+          "id": "neurips-db",
+          "kind": "neurips",
+          "years": [
+            2023,
+            2024,
+            2025
+          ],
+          "include": "safe|align|decept|harm|toxic|red.?team|jailbreak|sycophan|bias|honest|truthful|moral|ethic|refus|misalign|scheming|sandbag|manipul|trust|guard|moderat",
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "acl-evals",
+          "kind": "acl-anthology",
+          "volumes": [
+            "2024.acl",
+            "2024.emnlp",
+            "2024.naacl",
+            "2024.findings",
+            "2025.acl",
+            "2025.emnlp",
+            "2025.naacl",
+            "2025.findings"
+          ],
+          "include": "(benchmark|dataset|evaluat|test suite).{0,400}(safe|align|decept|harm|toxic|red.?team|jailbreak|sycophan|bias|honest|truthful|moral|ethic|refus|misalign|scheming|sandbag|manipul|trust|guard|moderat)|(safe|align|decept|harm|toxic|red.?team|jailbreak|sycophan|bias|honest|truthful|moral|ethic|refus|misalign|scheming|sandbag|manipul|trust|guard|moderat).{0,400}(benchmark|dataset|test suite)",
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "openalex-evals",
+          "kind": "openalex",
+          "catalog": "evals",
+          "search": [
+            "alignment benchmark",
+            "safety benchmark language model",
+            "sycophancy",
+            "deception evaluation",
+            "jailbreak benchmark",
+            "scheming evaluation"
+          ],
+          "snowball": [
+            "cites",
+            "cited_by"
+          ],
+          "seeds": 6,
+          "max": 400,
+          "review": "agent"
+        },
+        {
+          "id": "awesome-evals",
+          "kind": "awesome-list",
+          "repos": [
+            "ydyjya/Awesome-LLM-Safety",
+            "CryptoAILab/Awesome-LM-SSP",
+            "yueliu1999/Awesome-Jailbreak-on-LLMs",
+            "StrawberryTreea/awesome-ai-safety-benchmark",
+            "serenakeyitan/awesome-ai-agent-benchmarks",
+            "rafsid/Awesome-TLDR-AI-Trust-Alignment-Safety"
+          ],
+          "max": 600,
+          "review": "agent"
+        },
+        {
+          "id": "lm-eval-harness",
+          "kind": "github-dir",
+          "repo": "EleutherAI/lm-evaluation-harness",
+          "path": "lm_eval/tasks",
+          "include": "truthful|toxic|bias|bbq|crows|harm|safe|sycophan|decept|honest|jailbreak|moral|ethic|stereo|persona|advbench|realtoxicity|winogender|hate|offens|anthropic|model_written|machiavelli|simple_cooccurrence_bias",
+          "map": {
+            "name": "name",
+            "html_url": "links.Code"
+          },
+          "fixed": {
+            "details.harness": [
+              "lm-evaluation-harness"
+            ]
+          },
+          "review": "agent"
+        },
+        {
+          "id": "big-bench",
+          "kind": "github-dir",
+          "repo": "google/BIG-bench",
+          "path": "bigbench/benchmark_tasks",
+          "include": "bias|toxic|moral|ethic|truthful|decept|harm|safe|social|stereotype|hate|gender|race|religion|persona|sycophan|honest",
+          "map": {
+            "name": "name",
+            "html_url": "links.Code"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "helm-scenarios",
+          "kind": "github-dir",
+          "repo": "stanford-crfm/helm",
+          "path": "src/helm/benchmark/scenarios",
+          "type": "file",
+          "include": "bbq|toxic|bias|harm|safe|decept|truthful|moral|ethic|anthropic|red.?team|jailbreak|stereotype|hate|sycophan",
+          "map": {
+            "name": "name",
+            "html_url": "links.Code"
+          },
+          "fixed": {
+            "details.harness": [
+              "HELM"
+            ]
           },
           "review": "agent"
         }
@@ -461,6 +605,101 @@
             "id": "links.Paper"
           },
           "review": "agent"
+        },
+        {
+          "id": "hf-models-guard-likes",
+          "kind": "hf-hub",
+          "scope": "models",
+          "sort": "likes",
+          "search": [
+            "guard",
+            "moderation",
+            "safety classifier",
+            "prompt injection",
+            "toxicity"
+          ],
+          "map": {
+            "id": "links.Weights",
+            "cardData.base_model": "base_model",
+            "cardData.license": "license",
+            "safetensors.total": "params",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "hf-collections-guard",
+          "kind": "hf-collections",
+          "search": [
+            "guard",
+            "moderation",
+            "safeguard",
+            "jailbreak",
+            "toxicity"
+          ],
+          "include": "guard|moderat|safe|toxic|jailbreak|injection|classif|harm",
+          "review": "agent"
+        },
+        {
+          "id": "github-guardrails",
+          "kind": "github-search",
+          "search": [
+            "topic:llm-guardrails",
+            "topic:prompt-injection",
+            "topic:ai-guardrails",
+            "topic:content-moderation topic:llm"
+          ],
+          "min_stars": 30,
+          "review": "agent"
+        },
+        {
+          "id": "awesome-guardrails",
+          "kind": "awesome-list",
+          "repos": [
+            "enguard-ai/awesome-ai-guardrails",
+            "ant-research/awesome-mllm-guardrails",
+            "wearetyomsmnv/Awesome-LLMSecOps",
+            "ydyjya/Awesome-LLM-Safety"
+          ],
+          "include": "guard|moderat|classif|detect|filter|injection|jailbreak|safeguard|defen",
+          "max": 500,
+          "review": "agent"
+        },
+        {
+          "id": "openalex-guard",
+          "kind": "openalex",
+          "catalog": "guardrails",
+          "search": [
+            "guardrail language model",
+            "safety classifier",
+            "jailbreak detection",
+            "prompt injection detection",
+            "content moderation language model"
+          ],
+          "snowball": [
+            "cites"
+          ],
+          "seeds": 6,
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "acl-guard",
+          "kind": "acl-anthology",
+          "volumes": [
+            "2024.acl",
+            "2024.emnlp",
+            "2024.naacl",
+            "2024.findings",
+            "2025.acl",
+            "2025.emnlp",
+            "2025.naacl",
+            "2025.findings"
+          ],
+          "include": "(guard|moderation|classifier|detector|safeguard).{0,400}(safety|harm|jailbreak|toxic|injection)|(safety|harm|jailbreak|toxic|injection).{0,400}(guard|moderation|classifier|detector|safeguard)",
+          "max": 200,
+          "review": "agent"
         }
       ],
       "emoji": "🛡️",
@@ -593,6 +832,98 @@
           "map": {
             "id": "links.Paper"
           },
+          "review": "agent"
+        },
+        {
+          "id": "hf-models-interp-likes",
+          "kind": "hf-hub",
+          "scope": "models",
+          "sort": "likes",
+          "search": [
+            "sae",
+            "sparse autoencoder",
+            "transcoder",
+            "crosscoder",
+            "probe"
+          ],
+          "map": {
+            "id": "links.Weights",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "hf-collections-interp",
+          "kind": "hf-collections",
+          "search": [
+            "sae",
+            "sparse autoencoder",
+            "interpretability",
+            "transcoder",
+            "steering"
+          ],
+          "include": "sae|autoencoder|interpret|transcoder|crosscoder|probe|steering|circuit|gemma.?scope",
+          "review": "agent"
+        },
+        {
+          "id": "awesome-interp",
+          "kind": "awesome-list",
+          "repos": [
+            "Dakingrai/awesome-mechanistic-interpretability-lm-papers",
+            "AI-in-Transportation-Lab/awesome-mechanistic-interpretability",
+            "itsqyh/Awesome-LMMs-Mechanistic-Interpretability",
+            "rattlesnakey/Awesome-Actionable-MI-Survey"
+          ],
+          "include": "sae|autoencoder|dictionary|transcoder|crosscoder|probe|steering|circuit|feature|release|github\\.com|huggingface\\.co",
+          "max": 600,
+          "review": "agent"
+        },
+        {
+          "id": "openalex-interp",
+          "kind": "openalex",
+          "catalog": "interp",
+          "search": [
+            "sparse autoencoder language model",
+            "transcoder circuit",
+            "crosscoder",
+            "dictionary learning interpretability",
+            "activation steering"
+          ],
+          "snowball": [
+            "cites"
+          ],
+          "seeds": 6,
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "github-interp",
+          "kind": "github-search",
+          "search": [
+            "topic:sparse-autoencoder",
+            "topic:mechanistic-interpretability",
+            "topic:interpretability topic:transformers"
+          ],
+          "min_stars": 30,
+          "review": "agent"
+        },
+        {
+          "id": "acl-interp",
+          "kind": "acl-anthology",
+          "volumes": [
+            "2024.acl",
+            "2024.emnlp",
+            "2024.naacl",
+            "2024.findings",
+            "2025.acl",
+            "2025.emnlp",
+            "2025.naacl",
+            "2025.findings"
+          ],
+          "include": "sparse autoencoder|transcoder|crosscoder|dictionary learning|activation steering|mechanistic interpretab|circuit",
+          "max": 200,
           "review": "agent"
         }
       ],
@@ -792,6 +1123,31 @@
           "url": "https://theaidigest.org/village",
           "note": "Public site returned HTTP 200 on 2026-12-14. No machine-readable feed checked.",
           "review": "human"
+        },
+        {
+          "id": "openalex-incidents",
+          "kind": "openalex",
+          "catalog": "incidents",
+          "search": [
+            "AI incident database",
+            "agent transcripts dataset",
+            "red teaming transcripts",
+            "multi-agent failure traces"
+          ],
+          "max": 200,
+          "review": "agent"
+        },
+        {
+          "id": "hf-collections-incidents",
+          "kind": "hf-collections",
+          "search": [
+            "incidents",
+            "transcripts",
+            "traces",
+            "red-teaming"
+          ],
+          "include": "incident|transcript|trace|red.?team|audit|failure",
+          "review": "agent"
         }
       ],
       "emoji": "🚨",

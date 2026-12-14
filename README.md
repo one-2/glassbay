@@ -35,7 +35,7 @@ python3 -m unittest discover -s tests
 
 ## Discovery
 
-The **Discover catalogue entries** workflow runs every 2 days. It collects leads from Hugging Face, arXiv, GitHub and Wikipedia, ranks them, and has a model on OpenRouter draft at most one entry per catalogue. Every draft passes a critic and an evidence check. The job opens a pull request. A person reviews every entry before merge. The job never merges. See [docs/discovery-evals.md](docs/discovery-evals.md) and its siblings.
+The **Discover catalogue entries** workflow runs every 2 days. It collects leads from Hugging Face (datasets, models and collections), arXiv, OpenAlex, the ACL Anthology, NeurIPS proceedings, the Inspect registry, other eval harnesses, curated lists, GitHub and Wikipedia (see [docs/discovery-sources.md](docs/discovery-sources.md)), ranks them, and has a model on OpenRouter draft at most one entry per catalogue. Every draft passes a critic and an evidence check. The job opens a pull request. A person reviews every entry before merge. The job never merges. See [docs/discovery-evals.md](docs/discovery-evals.md) and its siblings.
 
 Setup:
 
