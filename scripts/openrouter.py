@@ -8,6 +8,7 @@ for a final turn. It never sends a turn that could pass the budget. Needs OPENRO
 """
 import json
 import os
+import urllib.error
 import urllib.request
 
 from common import canonical, get
@@ -36,6 +37,9 @@ MAX_FETCHES = 16
 MAX_TURNS = 14
 FETCHES_PER_TURN = 3
 TURN_TOKENS = 4000
+# Thinking counts against max_tokens, so the cap is the answer cap plus a fixed thinking budget.
+REASONING_TOKENS = 4000
+OUTPUT_TOKENS = TURN_TOKENS * 2 + REASONING_TOKENS
 # Web search runs on OpenRouter's servers inside one request. Exa: USD 0.007 a search for up to 10 results.
 # max_uses caps the searches in one request; MAX_SEARCHES caps them across the draft.
 MAX_SEARCHES = 6
@@ -59,7 +63,7 @@ def search_tool(uses):
 def search_cost(context_chars, uses, rates):
     """Worst case of the extra model calls and fees that `uses` server-side searches add to one turn."""
     results = SEARCH_RESULTS * (RESULT_CHARS + 300)
-    calls = sum((context_chars + i * results) / CHARS_PER_TOKEN * rates[0] + TURN_TOKENS * 2 * rates[1] for i in range(1, uses + 1))
+    calls = sum((context_chars + i * results) / CHARS_PER_TOKEN * rates[0] + OUTPUT_TOKENS * rates[1] for i in range(1, uses + 1))
     return calls + uses * SEARCH_USD
 
 
@@ -86,11 +90,15 @@ def post(body, open_url=urllib.request.urlopen):
     request = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(), method="POST", headers={
         "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "SafetyZoo-drafter/1",
         "X-Title": "Safety Zoo"})
-    with open_url(request, timeout=300) as response:
-        return json.loads(response.read())
+    try:
+        with open_url(request, timeout=300) as response:
+            return json.loads(response.read())
+    except urllib.error.HTTPError as error:
+        # urllib hides the body, which says why: a credit limit, an unsupported tool, a provider fault.
+        raise RuntimeError(f"OpenRouter HTTP {error.code}: " + error.read().decode("utf-8", "replace")[:500]) from None
 
 
-def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, log=None):
+def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, log=None, check=None):
     """Run the fetch-and-submit loop. Returns (report or None, stats). Never spends past the budget."""
     model = model or os.environ.get("OPENROUTER_MODEL") or DEFAULT_MODEL
     read, send = read or get, send or post
@@ -99,13 +107,13 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
                  "Search results are leads, not evidence. Use the fetch tool to read a page before you cite it: "
                  f"at most {MAX_FETCHES} fetches in all. "
                  "Then call submit_report once with the whole report. Do not answer in plain text."}]
-    stats = {"model": model, "cost_usd": 0.0, "turns": 0, "fetches": 0, "searches": 0, "found": [], "pages": {}, "failed": {}, "stopped": None}
+    stats = {"model": model, "cost_usd": 0.0, "turns": 0, "fetches": 0, "searches": 0, "found": [], "repairs": 0, "pages": {}, "failed": {}, "stopped": None}
     report = None
     while stats["turns"] < MAX_TURNS:
-        final = stats["fetches"] >= MAX_FETCHES or stats["turns"] == MAX_TURNS - 1
+        final = stats["fetches"] >= MAX_FETCHES or stats["turns"] == MAX_TURNS - 1 or stats["repairs"] > 0
         uses = min(SEARCHES_PER_TURN, MAX_SEARCHES - stats["searches"])
         context = len(json.dumps(messages))
-        turn = lambda extra_chars: (context + extra_chars) / CHARS_PER_TOKEN * rates[0] + TURN_TOKENS * 2 * rates[1]
+        turn = lambda extra_chars: (context + extra_chars) / CHARS_PER_TOKEN * rates[0] + OUTPUT_TOKENS * rates[1]
         # A search turn pays for its searches and leaves enough for a final turn that carries their results.
         while uses and stats["cost_usd"] + turn(0) + search_cost(context, uses, rates) + turn(
                 FETCHES_PER_TURN * (PAGE_CHARS + 200) + uses * SEARCH_RESULTS * (RESULT_CHARS + 300)) > budget:
@@ -117,7 +125,10 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
         if final and stats["cost_usd"] + turn(0) > budget:
             stats["stopped"] = f"budget: final turn worst case USD {turn(0):.4f}"
             break
-        body = {"model": model, "messages": messages, "tools": tools, "max_tokens": TURN_TOKENS * 2, "temperature": 0,
+        body = {"model": model, "messages": messages, "tools": tools, "max_tokens": OUTPUT_TOKENS, "temperature": 0,
+                # Unbounded, Haiku spent up to 7,530 thinking tokens on a search turn and cut off the report.
+                # With thinking off it stopped after 3 of 16 fetches. A fixed budget keeps both in check.
+                "reasoning": {"max_tokens": REASONING_TOKENS},
                 "usage": {"include": True},
                 "tool_choice": {"type": "function", "function": {"name": "submit_report"}} if final else "required"}
         result = send(body)
@@ -149,7 +160,14 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
                 args = extract_json(call["function"]["arguments"] or "") or {}
             if name == "submit_report":
                 report = unwrap(args)
-                content = "Received."
+                # One chance to fix what the caller can already see is wrong, for example an excerpt that is not on the page.
+                problems = check(report, stats["pages"]) if check and stats["repairs"] < 1 else []
+                if problems:
+                    stats["repairs"] += 1
+                    report = None
+                    content = "Not accepted. Fix these and call submit_report again, once: " + " ".join(problems)
+                else:
+                    content = "Received."
             elif name == "fetch" and stats["fetches"] < MAX_FETCHES and fetched_this_turn < FETCHES_PER_TURN:
                 stats["fetches"] += 1
                 fetched_this_turn += 1
@@ -160,8 +178,11 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
                 except (OSError, ValueError) as error:
                     stats["failed"][url] = str(error)[:120]
                     content = "Fetch failed: " + stats["failed"][url]
+            elif stats["fetches"] < MAX_FETCHES:
+                content = (f"Fetch not run: at most {FETCHES_PER_TURN} fetches a turn. Ask again next turn. "
+                           f"{MAX_FETCHES - stats['fetches']} fetches are left in all.")
             else:
-                content = "Fetch not run: limit reached. Use what you have read."
+                content = "Fetch not run: all fetches are used. Use what you have read."
             messages.append({"role": "tool", "tool_call_id": call["id"], "content": content})
         if report is not None:
             stats["stopped"] = "submitted"
