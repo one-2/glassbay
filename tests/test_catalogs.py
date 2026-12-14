@@ -506,6 +506,26 @@ class Mass(unittest.TestCase):
         self.assertEqual(sum("gate" in r for r in ledger["candidates"].values()), 3)  # The other three verdicts stay.
         self.assertAlmostEqual(caught.exception.spent, 0.03)
 
+    def test_gate_ledger_skips_a_failing_lead_checkpoints_and_stops_when_cancelled(self):
+        import catalog_gate
+        def make():
+            return {"candidates": {f"https://github.com/example/r{i}": {"review": "agent", "reason": "candidate", "name": f"R{i}", "downloads": 100 - i,
+                                                                     "links": {"Source": f"https://github.com/example/r{i}"}} for i in range(6)}}
+        ledger, saved = make(), []
+        def read(url):
+            if url.endswith("/r1"):
+                raise RuntimeError("HTTP 500")
+            return self.PAGE
+        cost, verdicts = catalog_gate.gate_ledger("evals", ledger, "2026-12-14", ["a"], 1.0, 6, known=set(), read=read, send=lambda b: self.reply(),
+                                                  workers=3, checkpoint=lambda: saved.append(1))
+        self.assertEqual((len(saved), sum("gate" in r for r in ledger["candidates"].values())), (2, 6 - 1 if len(verdicts) == 5 else len(verdicts)))
+        catalog_gate.STOP.set()
+        try:
+            with self.assertRaises(catalog_gate.StageStopped):
+                catalog_gate.gate_ledger("evals", make(), "2026-12-14", ["a"], 1.0, 6, known=set(), read=lambda u: self.PAGE, send=lambda b: self.reply())
+        finally:
+            catalog_gate.STOP.clear()
+
     def test_search_ingest_keeps_only_real_unpublished_urls(self):
         import catalog_search
         ledger = {"candidates": {}}
@@ -520,32 +540,60 @@ class Mass(unittest.TestCase):
         self.assertEqual((record["links"], record["sources"], record["review"], record["reason"], record["released"]),
                          ({"Weights": "https://huggingface.co/a/b"}, ["web-search"], "agent", "candidate", "2026-11-02"))
 
-    def test_mass_draft_stage_drafts_gated_leads_once_and_respects_the_budget(self):
+    def mass_work(self):
         import tempfile
-        import catalog_mass
         work = Path(tempfile.mkdtemp())
         (work / "ledgers").mkdir()
+        (work / "proposals").mkdir()
+        (work / "pending-entries.json").write_text("[]")
         for catalog in SPEC["catalogs"]:
             candidates = {}
             if catalog == "evals":
-                for i, verdict in enumerate(["in", "in", "in", "out"]):
+                for i, verdict in enumerate(["in", "in", "in", "in", "out"]):
                     url = f"https://github.com/example/e{i}"
                     candidates[url] = {"review": "agent", "reason": "candidate", "name": f"E{i}", "links": {"Code": url}, "gate": {"verdict": verdict},
                                        "downloads": 10 - i}
             (work / "ledgers" / f"{catalog}.json").write_text(json.dumps({"candidates": candidates, "runs": [{"shortlist": [], "human": []}]}))
-        (work / "citations.json").write_text("{}")
-        (work / "consulted.txt").write_text("[]")
-        calls = []
-        def fake(temp, **options):
-            calls.append(options["shortlists"])
-            return {"cost_usd": 0.1, "drafted": [f"evals/{options['shortlists']['evals'][0]['name'].lower()}"], "invalid": []}
-        cost, drafted, failed = catalog_mass.draft_stage(work, ["evals"], "2026-12-14", 0.25, 0.1, 5, "m", draft=fake)
-        self.assertEqual(([c["evals"][0]["name"] for c in calls], drafted), (["E0", "E1"], ["evals/e0", "evals/e1"]))
-        self.assertAlmostEqual(cost, 0.2)
-        ledger = json.loads((work / "ledgers" / "evals.json").read_text())
-        self.assertEqual([r.get("attempts") for r in ledger["candidates"].values()], [1, 1, None, None])
-        self.assertEqual([r["name"] for r in catalog_mass.pending_leads(work, ["evals"], 5)["evals"]], ["E2"])
+        return work
 
+    @staticmethod
+    def fake_draft(fail=None):
+        def fake(temp, **options):
+            name = options["shortlists"]["evals"][0]["name"]
+            if fail and fail[0] == name:
+                raise fail[1]
+            (temp / "proposals" / "evals").mkdir(exist_ok=True)
+            (temp / "proposals" / "evals" / f"{name.lower()}.json").write_text("{}")
+            return {"cost_usd": 0.1, "drafted": [f"evals/{name.lower()}"], "invalid": []}
+        return fake
+
+    def test_mass_draft_stage_drafts_gated_leads_once_and_respects_the_budget(self):
+        import catalog_mass
+        for workers in (1, 2):
+            work = self.mass_work()
+            cost, drafted, failed = catalog_mass.draft_stage(work, ["evals"], "2026-12-14", 0.25, 0.1, 5, "m", draft=self.fake_draft(), workers=workers)
+            self.assertEqual((sorted(drafted), failed), (["evals/e0", "evals/e1"], []))  # 0.25 pays for two drafts of 0.1.
+            self.assertAlmostEqual(cost, 0.2)
+            self.assertEqual(sorted(p.stem for p in (work / "proposals").glob("*/*.json")), ["e0", "e1"])
+            self.assertFalse((work / "workers" / "1").exists())
+            ledger = json.loads((work / "ledgers" / "evals.json").read_text())
+            self.assertEqual([r.get("attempts") for r in ledger["candidates"].values()], [1, 1, None, None, None])
+            self.assertEqual([r["name"] for r in catalog_mass.pending_leads(work, ["evals"], 5)["evals"]], ["E2", "E3"])
+
+    def test_mass_draft_stage_survives_a_bad_lead_and_stops_cleanly_on_a_refused_key(self):
+        import catalog_gate, catalog_mass, openrouter
+        work = self.mass_work()
+        cost, drafted, failed = catalog_mass.draft_stage(work, ["evals"], "2026-12-14", 1.0, 0.1, 5, "m",
+                                                         draft=self.fake_draft(("E1", ValueError("bad report"))), workers=4)
+        self.assertEqual((sorted(drafted), len(failed)), (["evals/e0", "evals/e2", "evals/e3"], 1))
+        work = self.mass_work()
+        with self.assertRaises(catalog_gate.StageStopped) as caught:
+            catalog_mass.draft_stage(work, ["evals"], "2026-12-14", 1.0, 0.1, 5, "m",
+                                     draft=self.fake_draft(("E1", openrouter.KeyRefused("HTTP 403"))), workers=4)
+        self.assertAlmostEqual(caught.exception.spent, 0.3)  # The three good drafts are paid and kept.
+        self.assertEqual(sorted(p.stem for p in (work / "proposals").glob("*/*.json")), ["e0", "e2", "e3"])
+        ledger = json.loads((work / "ledgers" / "evals.json").read_text())
+        self.assertNotIn("attempts", ledger["candidates"]["https://github.com/example/e1"])  # The refused lead keeps its place.
 
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures"

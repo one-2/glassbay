@@ -14,7 +14,9 @@ import argparse
 import datetime as dt
 import json
 import shutil
+import signal
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import catalog_discover
@@ -66,7 +68,8 @@ def gate_stage(work, catalogs, day, usd, count, models, workers=1):
     for catalog in catalogs:
         ledger = load(work, catalog)
         try:
-            cost, rows = catalog_gate.gate_ledger(catalog, ledger, day, models, usd / len(catalogs), count, workers=workers)
+            cost, rows = catalog_gate.gate_ledger(catalog, ledger, day, models, usd / len(catalogs), count, workers=workers,
+                                                  checkpoint=lambda: save(work, catalog, ledger))
         except catalog_gate.StageStopped as stopped:
             save(work, catalog, ledger)
             raise catalog_gate.StageStopped(f"gate {catalog}: {stopped}", spent + stopped.spent) from None
@@ -87,34 +90,90 @@ def pending_leads(work, catalogs, count):
     return out
 
 
-def draft_stage(work, catalogs, day, usd, lead_usd, count, model, draft=catalog_discover.draft):
-    """One agent per lead. Returns (cost, drafted IDs, failures)."""
-    spent, drafted, failed = 0.0, [], []
+def draft_one(work, number, catalog, row, day, lead_usd, model, draft):
+    """Draft one lead in its own folder, so the drafts running at the same time share no file. Returns (stats, folder)."""
+    folder = work / "workers" / str(number)
+    (folder / "ledgers").mkdir(parents=True)
+    for source in (work / "ledgers").glob("*.json"):
+        shutil.copy(source, folder / "ledgers" / source.name)
+    shutil.copy(work / "pending-entries.json", folder / "pending-entries.json")
+    shutil.copytree(work / "proposals", folder / "proposals", dirs_exist_ok=True)  # The drafter reads it to avoid a repeat entry.
+    seen = {f"{p.parent.name}/{p.name}" for p in (folder / "proposals").glob("*/*.json")}
+    lead = {k: v for k, v in row.items() if k not in ("gate", "reason", "first", "last", "queries", "review", "attempts")}
+    return draft(folder, backend="openrouter", model=model, budget=lead_usd, today=day, shortlists={catalog: [lead]}), folder, seen
+
+
+def merge_worker(work, folder, seen):
+    """Copy what one draft made into the main folder. Runs on the main thread. Returns the entries kept and the entries refused."""
+    kept, refused = [], []
+    for path in sorted((folder / "proposals").glob("*/*.json")):
+        if f"{path.parent.name}/{path.name}" in seen:
+            continue
+        target = work / "proposals" / path.parent.name / path.name
+        if target.exists():
+            refused.append(f"{path.parent.name}/{path.stem}: another draft has this ID")
+            continue
+        target.parent.mkdir(exist_ok=True)
+        shutil.copy(path, target)
+        kept.append(f"{path.parent.name}/{path.stem}")
+    for catalog in SPEC["catalogs"]:  # A draft can rule a lead out. Copy that decision only.
+        mine, theirs = load(work, catalog), json.loads((folder / "ledgers" / f"{catalog}.json").read_text())
+        changed = False
+        for key, record in theirs["candidates"].items():
+            before = mine["candidates"].get(key)
+            if before is not None and record.get("screened_out") != before.get("screened_out"):
+                before["screened_out"], before["agent_reason"] = record.get("screened_out"), record.get("agent_reason")
+                changed = True
+        if changed:
+            save(work, catalog, mine)
+    return kept, refused
+
+
+def draft_stage(work, catalogs, day, usd, lead_usd, count, model, draft=catalog_discover.draft, workers=1):
+    """One agent per lead, `workers` at the same time. Returns (cost, drafted IDs, failures). Stops, keeping its work, if the key is refused."""
+    spent, drafted, failed, number = 0.0, [], [], 0
     old = limits(MAX_FETCHES=6, MAX_TURNS=8, MAX_SEARCHES=2, OUTPUT_TOKENS=7000)
+    todo = [(catalog, row) for catalog, rows in pending_leads(work, catalogs, count).items() for row in rows]
     try:
-        for catalog, rows in pending_leads(work, catalogs, count).items():
-            for row in rows:
-                if spent + lead_usd > usd:
-                    print("draft: budget reached", flush=True)
-                    return spent, drafted, failed
+        while todo:
+            if catalog_gate.STOP.is_set():
+                raise catalog_gate.StageStopped("draft: cancelled", spent)
+            room = int((usd - spent) / lead_usd + 1e-9)  # Each draft stays at or under lead_usd, so the total cannot pass usd.
+            batch, todo = todo[:min(max(workers, 1), room)], todo[min(max(workers, 1), room):]
+            if not batch:
+                print("draft: budget reached", flush=True)
+                break
+            for catalog, row in batch:  # Mark the attempt first, so a crash does not repeat a lead.
                 ledger = load(work, catalog)
                 ledger["candidates"][row["key"]]["attempts"] = 1
                 save(work, catalog, ledger)
-                lead = {k: v for k, v in row.items() if k not in ("gate", "reason", "first", "last", "queries", "review", "attempts")}
+            jobs = []
+            with ThreadPoolExecutor(max_workers=len(batch)) as pool:
+                for catalog, row in batch:
+                    number += 1
+                    jobs.append((catalog, row, number, pool.submit(draft_one, work, number, catalog, row, day, lead_usd, model, draft)))
+            refused = None
+            for catalog, row, n, future in jobs:
                 try:
-                    stats = draft(work, backend="openrouter", model=model, budget=lead_usd, today=day, shortlists={catalog: [lead]})
-                    spent += stats["cost_usd"] or 0.0
-                    drafted += stats["drafted"]
-                    failed += stats["invalid"]
-                    print(f"draft {catalog} {row['name']}: {stats['drafted'] or stats['invalid'] or 'none'}, USD {stats['cost_usd']:.3f}", flush=True)
+                    stats, folder, seen = future.result()
                 except openrouter.KeyRefused as error:
+                    refused = refused or f"draft {catalog} {row['name']}: {str(error)[:300]}"
                     ledger = load(work, catalog)
-                    ledger["candidates"][row["key"]].pop("attempts", None)  # The lead was not judged, so it keeps its place.
+                    ledger["candidates"][row["key"]].pop("attempts", None)  # Not judged, so the lead keeps its place.
                     save(work, catalog, ledger)
-                    raise catalog_gate.StageStopped(f"draft {catalog} {row['name']}: {str(error)[:300]}", spent) from None
-                except (RuntimeError, ValueError) as error:
+                    continue
+                except Exception as error:  # One bad lead must not end the run.
                     failed.append(f"{catalog}/{row['name']}: {str(error)[:200]}")
-                    print(f"draft {catalog} {row['name']}: failed: {str(error)[:160]}", flush=True)
+                    print(f"draft {catalog} {row['name']}: failed: {type(error).__name__}: {str(error)[:160]}", flush=True)
+                    continue
+                kept, clash = merge_worker(work, folder, seen)
+                shutil.rmtree(folder, ignore_errors=True)
+                spent += stats["cost_usd"] or 0.0
+                drafted += kept
+                failed += stats["invalid"] + clash
+                print(f"draft {catalog} {row['name']}: {kept or stats['invalid'] or clash or 'none'}, USD {stats['cost_usd'] or 0:.3f}", flush=True)
+            if refused:
+                raise catalog_gate.StageStopped(refused, spent)
     finally:
         limits(**old)
     return spent, drafted, failed
@@ -153,6 +212,7 @@ def main():
     parser.add_argument("--gate-model", action="append", help="Judges in order. Default: Kimi K3.1 Pro, then Sonnet 5.5")
     parser.add_argument("--draft-model", default=DRAFT_MODEL)
     parser.add_argument("--gate-workers", type=int, default=1, help="Leads judged at the same time in each catalog")
+    parser.add_argument("--draft-workers", type=int, default=1, help="Drafts made at the same time")
     parser.add_argument("--apply", action="store_true", help="Copy every draft into catalogs/")
     parser.add_argument("--save-ledgers", action="store_true", help="Write the updated ledgers back to --ledgers")
     args = parser.parse_args()
@@ -164,6 +224,8 @@ def main():
             shutil.copy(args.ledgers / f"{catalog}.json", args.work / "ledgers" / f"{catalog}.json")
     (args.work / "pending-entries.json").write_text("[]")
     (args.work / "proposals").mkdir(exist_ok=True)
+    for name in (signal.SIGINT, signal.SIGTERM):  # A cancelled run stops between batches and keeps its work.
+        signal.signal(name, lambda *_: catalog_gate.STOP.set())
     costs, stopped = {}, None
     try:
         if args.search_usd:
@@ -173,7 +235,7 @@ def main():
             costs["gate"], _ = gate_stage(args.work, catalogs, day, args.gate_usd, args.gate_count, args.gate_model or GATE_MODELS, args.gate_workers)
         if args.draft_usd:
             costs["draft"] = 0.0
-            costs["draft"], drafted, failed = draft_stage(args.work, catalogs, day, args.draft_usd, args.draft_lead_usd, args.draft_count, args.draft_model)
+            costs["draft"], drafted, failed = draft_stage(args.work, catalogs, day, args.draft_usd, args.draft_lead_usd, args.draft_count, args.draft_model, workers=args.draft_workers)
     except catalog_gate.StageStopped as error:
         # Keep everything done so far: ledgers, drafts and costs. Then exit with an error.
         stopped = error
