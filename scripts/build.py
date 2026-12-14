@@ -7,7 +7,8 @@ import json
 import re
 import shutil
 
-from entries import ROOT, SPEC, entries
+import hf_cards
+from entries import ROOT, SPEC, entries, results
 
 PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "catalogs.js", "params-slider.js",
          "style.css", "llms.txt")
@@ -29,6 +30,7 @@ def served(item, lookup):
 
 def build(out=ROOT / "_site"):
     groups = entries()
+    scores = results(groups)
     lookup = providers()
     for group in groups.values():
         for entry in group:
@@ -39,9 +41,11 @@ def build(out=ROOT / "_site"):
     for name in PAGES:
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
-    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups},
+    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups,
+                                                  "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
+    hf_cards.write(groups, scores, out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
     return groups

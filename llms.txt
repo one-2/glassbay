@@ -13,6 +13,9 @@ Instructions for agents:
 ## Data
 
 - [Bulk JSON](https://one-2.github.io/safetyzoo/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), with the spec of each catalog under `spec`.
+- Per-model results: `results` in the bulk JSON, keyed by eval ID. Each record has `value`, `n` and `spread`. Source files: [catalogs/_results](https://github.com/one-2/safetyzoo/tree/main/catalogs/_results).
+- Hugging Face cards: `https://one-2.github.io/safetyzoo/cards/<catalog>/<id>/README.md`. YAML front matter, then Markdown. Fields with no Hugging Face key are under `safetyzoo`.
+- Hugging Face eval results: `https://one-2.github.io/safetyzoo/cards/models/<hf_id>/.eval_results/safetyzoo-<eval-id>.yaml`.
 - [Specification](https://github.com/one-2/safetyzoo/blob/main/docs/catalogs.md): fields, kinds and allowed values.
 - [Source files](https://github.com/one-2/safetyzoo/tree/main/catalogs): one JSON file per entry.
 

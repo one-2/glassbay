@@ -32,6 +32,28 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | links | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogs add one label. Give at least one primary link: {primary}. |
 | details | Give an object with the fields of the catalog. See the tables below. Unknown keys are rejected. |
 
+## Optional fields
+
+{shared_note} A 1.0 entry stays valid without them.
+
+{shared_rows}
+
+Allowed values: {enum_rows}.
+
+Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are Safety Zoo wording.
+
+## Hugging Face cards
+
+The build writes one Hugging Face style card for every entry, at `cards/<catalog>/<id>/README.md` in the site. YAML front matter holds the Hugging Face keys. The `safetyzoo` key holds every field that Hugging Face has no key for.
+
+The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_results/safetyzoo-<eval-id>.yaml`. Hugging Face keeps these files in the model repository. A record is written only when `model.hf_id` is set and the eval has `details.hf_benchmark`. The record uses only Hugging Face keys. `n`, `spread` and `locator` go into `notes`.
+
+{hf_rows}
+
+## Per-model results
+
+An evals entry may have a results file at `catalogs/_results/<eval-id>.json`. It holds a list of records. Each record needs `model.name`, `dataset.task_id`, `metric`, `value`, `n`, `n_unit`, `source.url` and `locator`. `higher_is` is one of {higher}. `spread` is null, or has `type` ({spread}), `low` and `high`. The build rejects a record without `n`, and a file for an unknown eval.
+
 ## Add an entry
 
 1. Branch from `main`.
@@ -87,9 +109,25 @@ def section(name, spec):
     ])
 
 
+HF_MAP = (("pretty_name", "name. The model card spec has no name key, so every catalog uses the dataset card key."),
+          ("license, license_name, license_link", "The fields of the same name."),
+          ("tags", "tags, plus `safetyzoo`, `safetyzoo-<catalog>` and `kind:<kind>`."),
+          ("base_model", "base_model, or the `hf_id` of every subject when there are several."),
+          ("language", "details.languages."),
+          ("size_categories", "The size bucket of details.rows."),
+          ("new_version", "new_version."),
+          ("safetyzoo", "id, catalog, version, type, added, checked, subjects, swarm, source and details."))
+
+
 def build():
     rows = "\n".join(f"| {s['title']} | `catalogs/{name}/` | {s['summary'][0].lower() + s['summary'][1:]} |" for name, s in SPEC["catalogs"].items())
-    head = INTRO.format(catalog_rows=rows, primary=", ".join(f"`{p}`" for p in SPEC["primary_links"]))
+    enums = SPEC["shared_enums"]
+    head = INTRO.format(catalog_rows=rows, primary=", ".join(f"`{p}`" for p in SPEC["primary_links"]),
+                        shared_note=SPEC["shared"]["note"],
+                        shared_rows=table([(f"`{k}`", v) for k, v in SPEC["shared"]["fields"].items()], ("Field", "Rule")),
+                        enum_rows="; ".join(f"`{k}`: " + ", ".join(v) for k, v in enums.items()),
+                        hf_rows=table([(f"`{a}`", b) for a, b in HF_MAP], ("YAML key", "From")),
+                        higher=", ".join(enums["higher_is"]), spread=", ".join(enums["spread_type"]))
     return head + "\n" + "\n\n".join(section(n, s) for n, s in SPEC["catalogs"].items()) + "\n"
 
 

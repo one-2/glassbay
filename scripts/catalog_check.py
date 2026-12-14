@@ -2,6 +2,7 @@
 
 Usage: python3 scripts/catalog_check.py evidence   (discover job: critic plus evidence, before upload)
        python3 scripts/catalog_check.py critique   (propose job: critic again against fresh main and open PRs)
+       python3 scripts/catalog_check.py results    (by hand: read the source page of every record in catalogs/_results)
 Both hold the whole batch on any issue. See docs/discovery-*.md.
 """
 import json
@@ -11,7 +12,7 @@ import sys
 from pathlib import Path
 
 from common import canonical, get, visible, words
-from entries import entries, validate_entry
+from entries import entries, results, validate_entry
 
 
 def primary(entry):
@@ -85,6 +86,29 @@ def inspect(entry, citation, read=get):
     return issues
 
 
+def number_forms(value):
+    """Ways a source can print a number: as given, without a trailing zero, and as a percentage for a fraction."""
+    forms = {str(value), f"{value:g}"}
+    if isinstance(value, float) and 0 < value < 1:
+        forms |= {f"{value * 100:g}%", f"{value * 100:.1f}%"}
+    return forms
+
+
+def inspect_result(record, read=get):
+    """Check that the value and n of one result record appear on its source page."""
+    url = record["source"]["url"]
+    try:
+        body = visible(read(url))
+    except (OSError, ValueError):
+        return [f"{url} requires manual check at {record['locator']}"]
+    issues = []
+    if not any(form in body for form in number_forms(record["value"])):
+        issues.append(f"value {record['value']} absent from {url}; check {record['locator']}")
+    if not re.search(rf"\b{record['n']}\b", body):
+        issues.append(f"n {record['n']} absent from {url}; check {record['locator']}")
+    return issues
+
+
 def proposals(folder):
     rows = []
     for path in sorted(folder.glob("*/*.json")):
@@ -113,6 +137,11 @@ def score_proposals(folder):
                     "critic": critic, "evidence": evidence, "passes": not critic and not evidence})
     return out
 
+
+if __name__ == "__main__" and sys.argv[1:] == ["results"]:
+    found = [f"{eval_id} {r['model']['name']}: {issue}" for eval_id, records in results().items() for r in records for issue in inspect_result(r)]
+    print("\n".join(found) or "Every value and n appear on the source page.")
+    sys.exit(1 if found else 0)
 
 if __name__ == "__main__":
     temp = Path(os.environ["RUNNER_TEMP"])

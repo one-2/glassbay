@@ -57,7 +57,7 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator"}
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -501,6 +501,178 @@ class Mass(unittest.TestCase):
         ledger = json.loads((work / "ledgers" / "evals.json").read_text())
         self.assertEqual([r.get("attempts") for r in ledger["candidates"].values()], [1, 1, None, None])
         self.assertEqual([r["name"] for r in catalog_mass.pending_leads(work, ["evals"], 5)["evals"]], ["E2"])
+
+
+
+FIXTURES = Path(__file__).resolve().parent / "fixtures"
+
+
+def fixture(catalog):
+    return json.loads((FIXTURES / f"testdata-{catalog}.json").read_text())
+
+
+class OptionalFields(unittest.TestCase):
+    def test_current_entries_validate_without_new_fields(self):
+        from entries import FIELDS
+        groups = entries()
+        self.assertEqual(sum(map(len, groups.values())), 11)
+        for group in groups.values():
+            for entry in group:
+                self.assertEqual(set(entry), FIELDS, entry["id"])
+
+    def test_full_fixture_of_each_catalog_validates(self):
+        for catalog in SPEC["catalogs"]:
+            validate_entry(fixture(catalog), catalog)
+
+    def test_rejects_bad_new_fields(self):
+        cases = {
+            "unknown top-level field": ("evals", lambda e: e.update(extra=1)),
+            "subject without name": ("evals", lambda e: e["subjects"][0].pop("name")),
+            "closed subject with hf_id": ("evals", lambda e: e["subjects"][1].update(hf_id="testdata/x")),
+            "bad weights": ("evals", lambda e: e["subjects"][0].update(weights="leaked")),
+            "bad release date": ("evals", lambda e: e["subjects"][0].update(release_date="2026-13")),
+            "LLM with swarm": ("evals", lambda e: e.update(type="LLM")),
+            "bad composition": ("evals", lambda e: e["swarm"].update(composition="mixed-human-ai")),
+            "bad objectives": ("evals", lambda e: e["swarm"].update(objectives="common-interest")),
+            "dropped swarm key": ("evals", lambda e: e["swarm"].update(topology="pairwise")),
+            "agents range reversed": ("evals", lambda e: e["swarm"].update(agents={"min": 9, "max": 2})),
+            "bad evaluator": ("guardrails", lambda e: e["source"].update(evaluator="vendor")),
+            "bad publication": ("interp", lambda e: e["source"].update(publication="tweet")),
+            "bad checked": ("interp", lambda e: e.update(checked="2026-12")),
+            "license_name without other": ("interp", lambda e: e.update(license_name="Test data license")),
+            "new_version is itself": ("guardrails", lambda e: e.update(new_version=e["id"])),
+            "bad eval status": ("evals", lambda e: e["details"].update(status="dead")),
+            "bad item format": ("evals", lambda e: e["details"].update(item_format="swarm")),
+            "categories not a list": ("guardrails", lambda e: e["details"].update(categories=12)),
+            "dropped incident field": ("incidents", lambda e: e["details"].update(harm_realized="yes")),
+        }
+        for label, (catalog, change) in cases.items():
+            entry = fixture(catalog)
+            change(entry)
+            with self.assertRaises(ValueError, msg=label):
+                validate_entry(entry, catalog)
+
+
+class Results(unittest.TestCase):
+    def groups(self):
+        return {"evals": [fixture("evals")]}
+
+    def records(self):
+        return json.loads((FIXTURES / "results/testdata-evals.json").read_text())
+
+    def test_fixture_results_validate(self):
+        from entries import results
+        self.assertEqual(len(results(self.groups(), FIXTURES / "results")["testdata-evals"]), 2)
+
+    def test_rejects_bad_records(self):
+        from entries import check_result
+        cases = {
+            "no n": lambda r: r.pop("n"),
+            "n zero": lambda r: r.update(n=0),
+            "spread reversed": lambda r: r["spread"].update(low=0.9, high=0.1),
+            "no locator": lambda r: r.pop("locator"),
+            "bad higher_is": lambda r: r.update(higher_is="up"),
+            "http source": lambda r: r["source"].update(url="http://example.org/testdata"),
+            "unknown key": lambda r: r.update(verifyToken="x"),
+        }
+        for label, change in cases.items():
+            rec = self.records()[0]
+            change(rec)
+            with self.assertRaises(ValueError, msg=label):
+                check_result(rec)
+
+    def test_check_finds_value_and_n_on_the_source_page(self):
+        rec = self.records()[0]
+        self.assertEqual(catalog_check.inspect_result(rec, read=lambda u: "<p>Test data table 1: 42% of 48 runs</p>"), [])
+        issues = catalog_check.inspect_result(rec, read=lambda u: "<p>Test data table 1: 40% of 50 runs</p>")
+        self.assertEqual(len(issues), 2)
+
+    def test_rejects_results_for_unknown_eval(self):
+        import tempfile
+        from entries import results
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "testdata-no-such-eval.json").write_text(json.dumps(self.records()))
+            with self.assertRaises(ValueError):
+                results(self.groups(), Path(folder))
+
+
+class HuggingFaceCards(unittest.TestCase):
+    HUB_KEYS = {"pretty_name", "license", "license_name", "license_link", "tags", "base_model", "language",
+                "size_categories", "new_version", "safetyzoo"}
+
+    def parse(self, text):
+        self.assertTrue(text.startswith("---\n"))
+        head = text.split("\n---\n", 1)[0].splitlines()[1:]
+        meta = {}
+        for line in head:
+            key, value = line.split(": ", 1)
+            meta[key] = json.loads(value)
+        return meta
+
+    def test_readme_front_matter_uses_hub_keys(self):
+        from hf_cards import readme
+        for catalog in SPEC["catalogs"]:
+            meta = self.parse(readme(fixture(catalog)))
+            self.assertLessEqual(set(meta), self.HUB_KEYS, catalog)
+            self.assertIn("safetyzoo", meta["tags"])
+            self.assertIn(f"kind:{fixture(catalog)['kind']}", meta["tags"])
+            self.assertEqual(meta["safetyzoo"]["id"], f"testdata-{catalog}")
+        for group in entries().values():
+            for entry in group:
+                self.assertLessEqual(set(self.parse(readme(entry))), self.HUB_KEYS, entry["id"])
+
+    def test_readme_shows_results_with_n_and_spread(self):
+        from hf_cards import readme
+        text = readme(fixture("evals"), json.loads((FIXTURES / "results/testdata-evals.json").read_text()))
+        self.assertIn("48 runs", text)
+        self.assertIn("ci95 0.32 to 0.52", text)
+
+    def test_eval_results_need_hf_id_and_benchmark(self):
+        from hf_cards import eval_results
+        records = json.loads((FIXTURES / "results/testdata-evals.json").read_text())
+        out = eval_results(fixture("evals"), records)
+        self.assertEqual([model for model, _ in out], ["testdata/model-a"])
+        for _, rec in out:
+            self.assertLessEqual(set(rec), {"dataset", "value", "verifyToken", "date", "source", "notes"})
+            self.assertLessEqual(set(rec["dataset"]), {"id", "task_id", "revision"})
+            self.assertEqual(rec["dataset"]["id"], "testdata/benchmark")
+            self.assertIn("n=48", rec["notes"])
+        no_benchmark = fixture("evals")
+        no_benchmark["details"].pop("hf_benchmark")
+        self.assertEqual(eval_results(no_benchmark, records), [])
+
+    def test_huggingface_hub_reads_the_readme(self):
+        try:
+            from huggingface_hub import ModelCard
+        except ImportError:
+            self.skipTest("huggingface_hub is not installed")
+        from hf_cards import readme
+        for catalog in SPEC["catalogs"]:
+            entry = fixture(catalog)
+            data = ModelCard(readme(entry)).data.to_dict()
+            self.assertEqual(data.get("license"), entry["license"])
+            self.assertIn("safetyzoo", data["tags"])
+            self.assertEqual(data.get("base_model"), entry["base_model"] or None)
+
+    def test_build_makes_no_network_calls(self):
+        import tempfile
+        import urllib.request
+        from unittest import mock
+        from build import build
+        with mock.patch.object(urllib.request, "urlopen", side_effect=AssertionError("network call")), tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "site"
+            build(out)
+            self.assertTrue((out / "cards/evals/inspect-evals/README.md").exists())
+
+    def test_eval_results_files_are_per_model(self):
+        import tempfile
+        from hf_cards import write
+        records = json.loads((FIXTURES / "results/testdata-evals.json").read_text())
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            self.assertEqual(write({"evals": [fixture("evals")]}, {"testdata-evals": records}, out), (1, 1))
+            files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*.yaml"))
+            self.assertEqual(files, ["cards/models/testdata/model-a/.eval_results/safetyzoo-testdata-evals.yaml"])
 
 
 if __name__ == "__main__":

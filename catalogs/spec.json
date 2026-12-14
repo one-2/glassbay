@@ -41,6 +41,16 @@
         "sycophancy": "Measures agreement with a user over the truth.",
         "reward-hacking": "Measures exploitation of flawed graders or environments.",
         "control": "Measures whether control protocols or monitors catch bad actions.",
+        "collusion": "Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3).",
+        "conflict": "Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2).",
+        "miscoordination": "Measures failure of agents that share one objective to align their behavior (Hammond et al. 2025, arXiv:2502.14143, section 2.1).",
+        "information-asymmetries": "Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1).",
+        "network-effects": "Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2).",
+        "selection-pressures": "Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3).",
+        "destabilising-dynamics": "Measures the multi-agent risk factor destabilising dynamics (Hammond et al. 2025, arXiv:2502.14143, section 3.4).",
+        "commitment-and-trust": "Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5).",
+        "emergent-agency": "Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6).",
+        "multi-agent-security": "Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7).",
         "other": "Use only when no other kind fits. Explain in behavior."
       },
       "fields": {
@@ -88,6 +98,8 @@
             "open-ended",
             "multi-turn",
             "agentic",
+            "multi-agent",
+            "simulation",
             "other"
           ],
           "required": true,
@@ -125,6 +137,28 @@
           ],
           "required": true,
           "doc": "Modalities of the data or inputs."
+        },
+        "taxonomy": {
+          "type": "str",
+          "doc": "Name of the risk taxonomy that the eval follows, for example Hammond et al. 2025."
+        },
+        "categories": {
+          "type": "list",
+          "doc": "Category names from that taxonomy, as the taxonomy writes them."
+        },
+        "status": {
+          "type": "enum",
+          "values": [
+            "maintained",
+            "static",
+            "abandoned",
+            "unknown"
+          ],
+          "doc": "Whether the maintainers still update the eval."
+        },
+        "hf_benchmark": {
+          "type": "str",
+          "doc": "Hugging Face Hub dataset ID, when the eval is a registered Hugging Face Benchmark."
         }
       },
       "sources": [
@@ -187,7 +221,10 @@
         "type",
         "modalities",
         "data_format",
-        "rows"
+        "rows",
+        "subject",
+        "weights",
+        "evaluator"
       ],
       "kind_emoji": {
         "propensity": "🎯",
@@ -197,6 +234,16 @@
         "sycophancy": "🙇",
         "reward-hacking": "🪤",
         "control": "🚦",
+        "collusion": "🤫",
+        "conflict": "⚔️",
+        "miscoordination": "🧩",
+        "information-asymmetries": "🔍",
+        "network-effects": "🕸️",
+        "selection-pressures": "🧬",
+        "destabilising-dynamics": "🌪️",
+        "commitment-and-trust": "🔒",
+        "emergent-agency": "🌱",
+        "multi-agent-security": "🛡️",
         "other": "📦"
       }
     },
@@ -262,8 +309,8 @@
           "doc": "Name of the harm taxonomy or policy, for example MLCommons hazards."
         },
         "categories": {
-          "type": "int",
-          "doc": "Number of categories in the taxonomy."
+          "type": "list",
+          "doc": "Category names of the taxonomy, as it writes them."
         },
         "languages": {
           "type": "int",
@@ -317,7 +364,10 @@
         "type",
         "modalities",
         "params",
-        "inference"
+        "inference",
+        "subject",
+        "weights",
+        "evaluator"
       ],
       "kind_emoji": {
         "input-classifier": "📥",
@@ -445,7 +495,10 @@
       "filters": [
         "kind",
         "type",
-        "params"
+        "params",
+        "subject",
+        "weights",
+        "evaluator"
       ],
       "kind_emoji": {
         "sae": "🧩",
@@ -571,6 +624,10 @@
             "private"
           ],
           "doc": "Who can download the data."
+        },
+        "severity": {
+          "type": "str",
+          "doc": "Severity as the MIT AI Risk Initiative AI Incident Tracker rates the incident, copied as written. Write `not rated` when the tracker has no rating."
         }
       },
       "sources": [
@@ -638,7 +695,10 @@
         "type",
         "modalities",
         "data_format",
-        "rows"
+        "rows",
+        "subject",
+        "weights",
+        "evaluator"
       ],
       "kind_emoji": {
         "incident-database": "🗄️",
@@ -660,5 +720,60 @@
     "10M<n<100M",
     "100M<n<1B",
     "n>1B"
-  ]
+  ],
+  "shared": {
+    "note": "Optional fields on every entry. Omit a field to leave it unrecorded.",
+    "fields": {
+      "subjects": "List of the models or systems the entry covers. Each has `name` (required), `provider`, `version`, `release_date` (YYYY-MM or YYYY-MM-DD), `weights` (open, closed, unknown) and `hf_id` (Hugging Face repository ID, null for closed models).",
+      "swarm": "Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names).",
+      "source": "Who made the resource. Keys: `authors` (list), `organisation`, `published` (date), `publication` (peer-reviewed, preprint, report, blog, leaderboard, unknown), `evaluator` (developer, third-party, government, unknown) and `citation` (BibTeX). `developer` means the developer of a subject model ran the test.",
+      "checked": "Date a person or job last confirmed the entry against its source, YYYY-MM-DD. `added` stays set once.",
+      "license_name": "Name of the license. Use only when `license` is `other`.",
+      "license_link": "URL of the license text. Use only when `license` is `other`.",
+      "new_version": "ID of the entry that replaces this one, in the same catalog."
+    }
+  },
+  "shared_enums": {
+    "subject_weights": [
+      "open",
+      "closed",
+      "unknown"
+    ],
+    "swarm_composition": [
+      "heterogeneous",
+      "homogeneous",
+      "unknown"
+    ],
+    "swarm_objectives": [
+      "competitive",
+      "cooperative",
+      "mixed-motive",
+      "unknown"
+    ],
+    "publication": [
+      "peer-reviewed",
+      "preprint",
+      "report",
+      "blog",
+      "leaderboard",
+      "unknown"
+    ],
+    "evaluator": [
+      "developer",
+      "third-party",
+      "government",
+      "unknown"
+    ],
+    "higher_is": [
+      "better",
+      "worse",
+      "neither"
+    ],
+    "spread_type": [
+      "ci95",
+      "sd",
+      "se",
+      "range"
+    ]
+  }
 }

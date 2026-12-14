@@ -8,11 +8,11 @@
     if (cls) node.className = cls;
     return node;
   };
-  const { spec, size_buckets: BUCKETS, entries } = await (await fetch('catalogs.json')).json();
+  const { spec, size_buckets: BUCKETS, entries, results = {} } = await (await fetch('catalogs.json')).json();
   const params = new URLSearchParams(location.search);
   const catalog = document.body.dataset.catalog;
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'modality', 'format', 'size', 'provider', 'params'];
+  const KEYS = ['type', 'kind', 'modality', 'format', 'size', 'provider', 'subject', 'weights', 'evaluator', 'params'];
   const state = { q: params.get('q') || '' };
   for (const key of KEYS) state[key] = params.get(key) || '';
   const $ = id => document.getElementById(id);
@@ -36,6 +36,7 @@
   const bucket = rows => rows ? BUCKETS[[1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9].filter(limit => rows >= limit).length] : '';
   const values = pick => [...new Set(all.flatMap(pick))].sort();
   const providersOf = e => [...e.inference, ...e.inference_base];
+  const subjectsOf = e => e.subjects || [];
   const kindText = kind => (spec[catalog].kind_emoji[kind] || '') + ' ' + nice(kind);
 
   // Chip icons, as on the Organisms page.
@@ -60,9 +61,12 @@
     modalities: { key: 'modality', title: 'Modality', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.modalities || []).map(v => [v, nice(v)])], test: (e, v) => (e.details.modalities || []).includes(v) },
     data_format: { key: 'format', title: 'Data format', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.data_format || []).map(v => [v, nice(v)])], test: (e, v) => (e.details.data_format || []).includes(v) },
     rows: { key: 'size', title: 'Rows', cls: 'c-base', options: () => [['', 'Any', svg('any')], ...BUCKETS.filter(b => all.some(e => bucket(e.details.rows) === b)).map(b => [b, b])], test: (e, v) => bucket(e.details.rows) === v },
-    inference: { key: 'provider', title: 'Inference providers', note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json.'], cls: 'c-tool', options: () => [['', 'Any', svg('any')], ...values(providersOf).map(v => [v, v])], test: (e, v) => providersOf(e).includes(v) }
+    inference: { key: 'provider', title: 'Inference providers', note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json.'], cls: 'c-tool', options: () => [['', 'Any', svg('any')], ...values(providersOf).map(v => [v, v])], test: (e, v) => providersOf(e).includes(v) },
+    subject: { key: 'subject', title: 'Subject model', cls: 'c-base', options: () => [['', 'Any', svg('any')], ...values(e => subjectsOf(e).map(s => s.name)).map(v => [v, v])], test: (e, v) => subjectsOf(e).some(s => s.name === v) },
+    weights: { key: 'weights', title: 'Weights', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => subjectsOf(e).map(s => s.weights)).map(v => [v, nice(v)])], test: (e, v) => subjectsOf(e).some(s => s.weights === v) },
+    evaluator: { key: 'evaluator', title: 'Evaluator', cls: 'c-tool', options: () => [['', 'Any', svg('any')], ...values(e => e.source && e.source.evaluator ? [e.source.evaluator] : []).map(v => [v, nice(v)])], test: (e, v) => (e.source || {}).evaluator === v }
   };
-  const ORDER = ['type', 'kind', 'modalities', 'data_format', 'rows', 'inference'];
+  const ORDER = ['type', 'kind', 'modalities', 'data_format', 'rows', 'inference', 'subject', 'weights', 'evaluator'];
   const shownFilters = ORDER.filter(name => spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params');
 
@@ -151,6 +155,15 @@
         : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
       rows.push([nice(key.replace(/_/g, ' ')), shown]);
     }
+    // Optional fields. A missing value reads "Not recorded".
+    const subjects = subjectsOf(entry).map(s => s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')').join('; ');
+    const swarm = entry.swarm || {};
+    const agents = swarm.agents == null ? '' : typeof swarm.agents === 'number' ? swarm.agents + ' agents' : swarm.agents.min + ' to ' + swarm.agents.max + ' agents';
+    const swarmText = entry.swarm ? [agents, swarm.composition, swarm.objectives, swarm.roles ? 'roles: ' + swarm.roles.join(', ') : ''].filter(v => v && v !== 'unknown').map(nice).join(' · ') : '';
+    const source = entry.source || {};
+    const sourceText = [source.authors ? source.authors.join(', ') : '', source.organisation, source.published, source.publication, source.evaluator ? source.evaluator + ' evaluator' : '']
+      .filter(v => v && v !== 'unknown').map((v, i) => i < 3 ? v : nice(v)).join(' · ');
+    rows.push(['Subjects', subjects], ['Swarm', swarmText], ['Source', sourceText], ['Checked', entry.checked ? formatDate(entry.checked) : '']);
     rows.push(['Added', entry.added ? formatDate(entry.added) : ''], ['Card ID', entry.id]);
     for (const [name, value] of rows) {
       const group = el('div', null, name === 'Card ID' ? 'card-id' : '');
@@ -162,6 +175,35 @@
     }
     const disclosure = el('details');
     disclosure.append(el('summary', 'Details'), details, fields);
+    // Per-model results, from catalogs/_results/<id>.json. Every value shows its n and spread.
+    const scores = results[entry.id] || [];
+    if (scores.length) {
+      const table = el('table', null, 'score-table');
+      const headRow = el('tr');
+      for (const name of ['Model', 'Task', 'Metric', 'Value', 'n', 'Spread', 'Source']) headRow.append(el('th', name));
+      table.append(headRow);
+      for (const r of scores) {
+        const tr = el('tr');
+        const spread = r.spread ? r.spread.type + ' ' + r.spread.low + ' to ' + r.spread.high : 'Not recorded';
+        const link = el('a', r.source.name || 'Source');
+        link.href = r.source.url;
+        const cells = [r.model.name, r.dataset.task_id, r.metric + (r.higher_is ? ' (' + r.higher_is + ' when higher)' : ''), String(r.value) + (r.unit ? ' ' + r.unit : ''), r.n + ' ' + r.n_unit, spread];
+        cells.forEach((text, i) => tr.append(el('td', text, i >= 3 ? 'num' : null)));
+        const td = el('td');
+        td.append(link, ' · ' + r.locator);
+        tr.append(td);
+        table.append(tr);
+      }
+      const wrap = el('div', null, 'table-wrap');
+      wrap.append(table);
+      disclosure.append(el('h4', 'Results'), wrap);
+    }
+    const hf = el('a', 'Hugging Face card');
+    hf.href = 'cards/' + catalog + '/' + entry.id + '/README.md';
+    hf.title = 'This entry as a Hugging Face README.md with YAML front matter';
+    const hfLine = el('p', null, 'links');
+    hfLine.append(hf);
+    disclosure.append(hfLine);
     body.append(links, disclosure);
     article.append(head, meta, tags, body);
     return article;

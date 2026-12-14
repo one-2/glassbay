@@ -6,4 +6,13 @@
 4. Run `python3 scripts/build.py` and `python3 -m unittest discover -s tests`. Fix every error.
 5. Open a pull request. Name the source section that supports each claim.
 
+## Add per-model results
+
+1. Find the evals entry. Its ID is the filename of `catalogs/evals/<id>.json`.
+2. Create `catalogs/_results/<id>.json`. It is a JSON list of records. Follow the [results format](docs/catalogs.md#per-model-results).
+3. Copy each value from the source. Give `n` and `n_unit` for every record. Give `spread` when the source gives one. Else use `null`.
+4. Set `locator` to the table, figure or section that holds the value.
+5. Set `model.hf_id` only when the model weights are on the Hugging Face Hub.
+6. Run `python3 scripts/catalog_check.py results`. It reads each source page and checks that the value and `n` appear. Check a page it cannot read by hand at its locator.
+
 Reviewers check every claim against its source and every link. Automated drafts get the same review.

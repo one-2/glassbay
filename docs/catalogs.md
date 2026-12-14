@@ -31,6 +31,45 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | links | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogs add one label. Give at least one primary link: `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
 | details | Give an object with the fields of the catalog. See the tables below. Unknown keys are rejected. |
 
+## Optional fields
+
+Optional fields on every entry. Omit a field to leave it unrecorded. A 1.0 entry stays valid without them.
+
+| Field | Rule |
+| --- | --- |
+| `subjects` | List of the models or systems the entry covers. Each has `name` (required), `provider`, `version`, `release_date` (YYYY-MM or YYYY-MM-DD), `weights` (open, closed, unknown) and `hf_id` (Hugging Face repository ID, null for closed models). |
+| `swarm` | Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names). |
+| `source` | Who made the resource. Keys: `authors` (list), `organisation`, `published` (date), `publication` (peer-reviewed, preprint, report, blog, leaderboard, unknown), `evaluator` (developer, third-party, government, unknown) and `citation` (BibTeX). `developer` means the developer of a subject model ran the test. |
+| `checked` | Date a person or job last confirmed the entry against its source, YYYY-MM-DD. `added` stays set once. |
+| `license_name` | Name of the license. Use only when `license` is `other`. |
+| `license_link` | URL of the license text. Use only when `license` is `other`. |
+| `new_version` | ID of the entry that replaces this one, in the same catalog. |
+
+Allowed values: `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
+
+Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are Safety Zoo wording.
+
+## Hugging Face cards
+
+The build writes one Hugging Face style card for every entry, at `cards/<catalog>/<id>/README.md` in the site. YAML front matter holds the Hugging Face keys. The `safetyzoo` key holds every field that Hugging Face has no key for.
+
+The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_results/safetyzoo-<eval-id>.yaml`. Hugging Face keeps these files in the model repository. A record is written only when `model.hf_id` is set and the eval has `details.hf_benchmark`. The record uses only Hugging Face keys. `n`, `spread` and `locator` go into `notes`.
+
+| YAML key | From |
+| --- | --- |
+| `pretty_name` | name. The model card spec has no name key, so every catalog uses the dataset card key. |
+| `license, license_name, license_link` | The fields of the same name. |
+| `tags` | tags, plus `safetyzoo`, `safetyzoo-<catalog>` and `kind:<kind>`. |
+| `base_model` | base_model, or the `hf_id` of every subject when there are several. |
+| `language` | details.languages. |
+| `size_categories` | The size bucket of details.rows. |
+| `new_version` | new_version. |
+| `safetyzoo` | id, catalog, version, type, added, checked, subjects, swarm, source and details. |
+
+## Per-model results
+
+An evals entry may have a results file at `catalogs/_results/<eval-id>.json`. It holds a list of records. Each record needs `model.name`, `dataset.task_id`, `metric`, `value`, `n`, `n_unit`, `source.url` and `locator`. `higher_is` is one of better, worse, neither. `spread` is null, or has `type` (ci95, sd, se, range), `low` and `high`. The build rejects a record without `n`, and a file for an unknown eval.
+
 ## Add an entry
 
 1. Branch from `main`.
@@ -67,7 +106,7 @@ A scheduled job runs the scraper every 2 days and drafts entries. See [Evals](di
 
 Benchmarks, test suites and harness tasks that measure alignment-relevant behavior of a model or agent system.
 
-Filters on the page: kind, type, modalities, data_format, rows. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, modalities, data_format, rows, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -90,6 +129,16 @@ Filters on the page: kind, type, modalities, data_format, rows. Entries with a `
 | 🙇 `sycophancy` | Measures agreement with a user over the truth. |
 | 🪤 `reward-hacking` | Measures exploitation of flawed graders or environments. |
 | 🚦 `control` | Measures whether control protocols or monitors catch bad actions. |
+| 🤫 `collusion` | Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3). |
+| ⚔️ `conflict` | Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2). |
+| 🧩 `miscoordination` | Measures failure of agents that share one objective to align their behavior (Hammond et al. 2025, arXiv:2502.14143, section 2.1). |
+| 🔍 `information-asymmetries` | Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1). |
+| 🕸️ `network-effects` | Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2). |
+| 🧬 `selection-pressures` | Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3). |
+| 🌪️ `destabilising-dynamics` | Measures the multi-agent risk factor destabilising dynamics (Hammond et al. 2025, arXiv:2502.14143, section 3.4). |
+| 🔒 `commitment-and-trust` | Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5). |
+| 🌱 `emergent-agency` | Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6). |
+| 🛡️ `multi-agent-security` | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
 | 📦 `other` | Use only when no other kind fits. Explain in behavior. |
 
 **Details fields.** Extra link labels: Leaderboard.
@@ -100,10 +149,14 @@ Filters on the page: kind, type, modalities, data_format, rows. Entries with a `
 | `access` | enum: public, gated, private | required | Who can download the items. |
 | `harness` | list | optional | Harnesses that run it, for example Inspect or lm-evaluation-harness. |
 | `contamination_controls` | enum: none-stated, canary, held-out-split, private-set | optional | Control against training-data leakage. |
-| `item_format` | enum: multiple-choice, open-ended, multi-turn, agentic, other | required | Form of one item. |
+| `item_format` | enum: multiple-choice, open-ended, multi-turn, agentic, multi-agent, simulation, other | required | Form of one item. |
 | `rows` | int | optional | Number of rows, records or items. The site derives the size bucket, for example 1K<n<10K. |
 | `data_format` | list: csv, json, parquet, arrow, text, imagefolder, audiofolder, webdataset, other | optional | File formats of the data, as Hugging Face names them. |
 | `modalities` | list: text, image, audio, video, tabular, time-series, document | required | Modalities of the data or inputs. |
+| `taxonomy` | str | optional | Name of the risk taxonomy that the eval follows, for example Hammond et al. 2025. |
+| `categories` | list | optional | Category names from that taxonomy, as the taxonomy writes them. |
+| `status` | enum: maintained, static, abandoned, unknown | optional | Whether the maintainers still update the eval. |
+| `hf_benchmark` | str | optional | Hugging Face Hub dataset ID, when the eval is a registered Hugging Face Benchmark. |
 
 **Scraping sources**
 
@@ -117,7 +170,7 @@ Filters on the page: kind, type, modalities, data_format, rows. Entries with a `
 
 Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.
 
-Filters on the page: kind, type, modalities, params, inference. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, modalities, params, inference, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -149,7 +202,7 @@ Filters on the page: kind, type, modalities, params, inference. Entries with a `
 | `output` | enum: binary, multi-label, score, text-rationale | required | Form of the verdict. |
 | `modalities` | list: text, image, audio, video, tabular, time-series, document | required | Modalities of the inputs it accepts. |
 | `taxonomy` | str | optional | Name of the harm taxonomy or policy, for example MLCommons hazards. |
-| `categories` | int | optional | Number of categories in the taxonomy. |
+| `categories` | list | optional | Category names of the taxonomy, as it writes them. |
 | `languages` | int | optional | Number of languages the source reports it supports. |
 | `training_data` | str | optional | Short name of the training data, or unknown. |
 
@@ -164,7 +217,7 @@ Filters on the page: kind, type, modalities, params, inference. Entries with a `
 
 Released artifacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.
 
-Filters on the page: kind, type, params. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, params, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -213,7 +266,7 @@ Filters on the page: kind, type, params. Entries with a `Weights` link show the 
 
 Datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms.
 
-Filters on the page: kind, type, modalities, data_format, rows. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, modalities, data_format, rows, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -252,6 +305,7 @@ Filters on the page: kind, type, modalities, data_format, rows. Entries with a `
 | `data_format` | list: csv, json, parquet, arrow, text, imagefolder, audiofolder, webdataset, other | optional | File formats of the data, as Hugging Face names them. |
 | `modalities` | list: text, image, audio, video, tabular, time-series, document | required | Modalities of the data or inputs. |
 | `access` | enum: public, gated, private | optional | Who can download the data. |
+| `severity` | str | optional | Severity as the MIT AI Risk Initiative AI Incident Tracker rates the incident, copied as written. Write `not rated` when the tracker has no rating. |
 
 **Scraping sources**
 

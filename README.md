@@ -15,6 +15,10 @@ Models and agent swarms built to misbehave are in the [Model Organism Zoo](https
 
 Each entry is one JSON file at `catalogs/<catalog>/<id>.json`. The [specification](docs/catalogs.md) lists the fields, kinds, allowed values and sources. It is generated from `catalogs/spec.json` by `python3 scripts/catalog_docs.py`. Agents start at [llms.txt](llms.txt). The built site serves all entries as `catalogs.json`.
 
+## Hugging Face cards
+
+The build exports every entry as a Hugging Face style card, at `_site/cards/<catalog>/<id>/README.md`. Per-model results with a Hub model ID and a registered Hugging Face Benchmark also export as `.eval_results` files, at `_site/cards/models/<hf_id>/.eval_results/`. The [specification](docs/catalogs.md#hugging-face-cards) gives the mapping.
+
 ## Run locally
 
 You need Python 3.9 or later. The build uses only the standard library and makes no network calls.

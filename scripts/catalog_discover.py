@@ -51,10 +51,13 @@ Return one JSON object with these fields, no markdown fences:
   summary: two sentences on the outcome
 If you cannot do the research, return {{"error": "why"}}.
 
-Each entry has exactly these fields: version ("1.0"), catalog, id (lowercase, hyphens), name, kind, type ("LLM" or "Swarm"),
+Each entry has these fields: version ("1.0"), catalog, id (lowercase, hyphens), name, kind, type ("LLM" or "Swarm"),
 added ("{today}"), params (int or null), base_model (Hugging Face ID or null), base_model_url ("https://huggingface.co/" + base_model, or null),
 license (string or null), tags (1 to 6 short strings), behavior, setup, evidence, limitation (together at most 200 words),
 links (object from label to https URL; at least one of {SPEC['primary_links']}), details (the catalog's fields).
+Optional fields: {json.dumps(SPEC['shared']['fields'], ensure_ascii=False)}
+Allowed values: {json.dumps({k: v for k, v in SPEC['shared_enums'].items() if k not in ('higher_is', 'spread_type')}, ensure_ascii=False)}
+Add an optional field only when the primary source states its value. Otherwise leave the field out. Use null or unknown. Do not guess.
 The primary page is links.Paper if present, else the first of Dataset, Source, Weights, Code, Project. The citation excerpt must appear on it.
 Copy the excerpt exactly from one place on the page: the same words, in the same order, with the same punctuation. Do not reorder, merge,
 reformat or shorten across cells. One sentence or one table row works best. A later check reads the page again and rejects any excerpt that is not an exact run of its text.
