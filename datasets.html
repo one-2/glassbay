@@ -33,7 +33,8 @@
       <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Filters</button>
       <form id="catalog-filters" role="search">
         <div id="dynamic-filters"></div>
-        <section class="facet" id="catalog-params" hidden><h2 class="facet-title">Parameters <span class="inferred" title="Exact when the weights repository states it. Nominal when only the model name does.">size of the model</span></h2><div id="params-slider"></div></section>
+        <section class="facet" id="catalog-params" hidden><h2 class="facet-title">Parameters</h2><div id="params-slider"></div></section>
+        <section class="facet" id="catalog-rows" hidden><h2 class="facet-title">Rows</h2><div id="rows-slider"></div></section>
         <button type="button" class="linkish" data-reset>Clear all filters</button>
       </form>
     </aside>
@@ -41,9 +42,12 @@
       <div class="results-head">
         <h1 id="collection">All datasets</h1>
         <p id="catalog-count" role="status" aria-live="polite">…</p>
+        <label class="sortby"><span>Sort:</span>
+          <select id="sort" form="catalog-filters" aria-label="Sort by"></select>
+        </label>
         <label class="namefilter">
           <span class="sr">Filter by name</span>
-          <input type="search" id="q" form="catalog-filters" placeholder="Filter by name, behaviour, ID or tag">
+          <input type="search" id="q" form="catalog-filters" placeholder="Search by name, tag or description">
         </label>
       </div>
       <p id="catalog-summary" class="behavior"></p>

@@ -1,11 +1,16 @@
-// Parameter-count slider with two thumbs on a stepped log scale, like the Hugging Face model filter.
-// Both thumbs at the ends mean no filter. While a limit is set, rows without a parameter count are hidden.
+// Range slider with two thumbs on a stepped scale, like the Hugging Face model filter.
+// Both thumbs at the ends mean no filter. While a limit is set, items without a value are hidden.
+// Default scale: parameter counts. Pass { stops, names, name, noun, label } for any other number.
 window.ParamsSlider = (() => {
-  const STOPS = [0, 1e8, 5e8, 1e9, 3e9, 7e9, 13e9, 34e9, 70e9, 200e9, 1e12];
-  const NAMES = ['<100M', '100M', '500M', '1B', '3B', '7B', '13B', '34B', '70B', '200B', '>1T'];
-  const LAST = STOPS.length - 1;
+  const PARAMS = {
+    stops: [0, 1e8, 5e8, 1e9, 3e9, 7e9, 13e9, 34e9, 70e9, 200e9, 1e12],
+    names: ['<100M', '100M', '500M', '1B', '3B', '7B', '13B', '34B', '70B', '200B', '>1T'],
+    name: 'p', noun: 'parameters', label: 'parameters', any: 'size'
+  };
 
-  function mount(root, onChange) {
+  function mount(root, options) {
+    const { stops: STOPS, names: NAMES, name: prefix, noun, label: what, any } = { ...PARAMS, ...(options || {}) };
+    const LAST = STOPS.length - 1;
     const make = (name, value, label) => {
       const input = document.createElement('input');
       Object.assign(input, { type: 'range', name, min: 0, max: LAST, step: 1 });
@@ -14,8 +19,8 @@ window.ParamsSlider = (() => {
       input.setAttribute('aria-label', label);
       return input;
     };
-    const low = make('pmin', 0, 'Minimum parameters');
-    const high = make('pmax', LAST, 'Maximum parameters');
+    const low = make(prefix + 'min', 0, 'Minimum ' + what);
+    const high = make(prefix + 'max', LAST, 'Maximum ' + what);
     const track = document.createElement('div');
     track.className = 'dual';
     track.append(low, high);
@@ -36,16 +41,16 @@ window.ParamsSlider = (() => {
     const refresh = () => {
       const [a, b] = bounds();
       const range = a === 0 ? 'Up to ' + NAMES[b] : b === LAST ? NAMES[a] + ' and up' : NAMES[a] + ' to ' + NAMES[b];
-      readout.textContent = active() ? range + ' parameters. Items without a count are hidden.' : 'Any size';
+      readout.textContent = active() ? range + ' ' + noun + '. Items without a value are hidden.' : 'Any ' + any;
     };
     for (const input of [low, high]) input.addEventListener('input', refresh);
     refresh();
     return {
       active,
-      matches: count => {
+      matches: value => {
         if (!active()) return true;
         const [a, b] = bounds();
-        return count > 0 && count >= STOPS[a] && (b === LAST || count <= STOPS[b]);
+        return value > 0 && (a === 0 || value >= STOPS[a]) && (b === LAST || value <= STOPS[b]);
       },
       get: () => (active() ? bounds().join('-') : ''),
       set: text => {

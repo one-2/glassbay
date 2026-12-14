@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="style.css">
   <script defer src="search.js"></script>
 </head>
-<body>
+<body class="home">
   <div class="top">
     <header class="wrap">
       <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><mask id="brand-cut"><rect width="32" height="32" fill="#fff"/><g fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"><path d="M8 12c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/><path d="M8 17c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/><path d="M8 22c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/></g></mask><rect x="3" y="3" width="26" height="26" rx="7" fill="currentColor" mask="url(#brand-cut)"/></svg>GlassBay</a>
@@ -22,34 +22,90 @@
         <a href="guardrails.html">Guardrails</a>
         <a href="interp.html">Interpretability</a>
         <a href="datasets.html">Datasets</a>
-        <a class="wide" href="https://modelorganismzoo.com/">Model Organism Zoo <span aria-hidden="true">↗</span></a>
+        <a class="wide" href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
+
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Catalogues for AI safety research</p>
+        <h1>Glass<em>Bay</em></h1>
+        <p class="lede">Alignment evals, guardrails and classifiers, interpretability artefacts, and incident and transcript datasets. Each entry gives its source, the evidence, and its limits.</p>
+        <p class="actions">
+          <a class="button" href="evals.html">Browse the evals</a>
+          <a class="quiet" href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute an entry <span aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+      <figure class="mascot">
+        <svg class="hero-mark" viewBox="0 0 32 32" width="420" height="420" role="img" aria-label="The GlassBay mark: a rounded square with three waves cut out"><mask id="hero-mark"><rect width="32" height="32" fill="#fff"/><g fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"><path d="M8 12c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/><path d="M8 17c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/><path d="M8 22c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/></g></mask><rect x="3" y="3" width="26" height="26" rx="7" fill="currentColor" mask="url(#hero-mark)"/></svg>
+      </figure>
+      <dl class="stats" aria-label="Catalogue summary">
+        <div><dt>Alignment evals</dt><dd data-count="evals">–</dd></div>
+        <div><dt>Guardrails</dt><dd data-count="guardrails">–</dd></div>
+        <div><dt>Interpretability</dt><dd data-count="interp">–</dd></div>
+        <div><dt>Datasets</dt><dd data-count="incidents">–</dd></div>
+      </dl>
+    </section>
   </div>
-  <main class="doc wrap">
-    <h1>GlassBay</h1>
-    <p>Four catalogues for AI safety research. Each entry links its source and states its evidence and its limits. Entries come from public sources through scheduled scrapers and a drafting model. A person reviews every entry before it is published.</p>
-    <form class="tabsearch search-all" role="search">
-      <label class="visually-hidden" for="search-all">Search all catalogues</label>
-      <input type="search" id="search-all" name="q" placeholder="Search all catalogues by name, behaviour, ID or tag" autocomplete="off">
-    </form>
-    <div id="search-results" aria-live="polite"></div>
-    <ul class="landing">
-        <li><a href="evals.html"><b>🧪 Alignment evals</b><span>Benchmarks and test suites that measure alignment-relevant behaviour.</span></a></li>
-        <li><a href="guardrails.html"><b>🛡️ Guardrails and classifiers</b><span>Models and rule sets that flag unsafe inputs, outputs or agent actions.</span></a></li>
-        <li><a href="interp.html"><b>🔬 Mechanistic interpretability</b><span>Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</span></a></li>
-        <li><a href="datasets.html"><b>🚨 Datasets</b><span>Incident, transcript and audit datasets that involve models or agent swarms.</span></a></li>
-    </ul>
-    <p>Looking for models built to misbehave? See the <a href="https://modelorganismzoo.com/">Model Organism Zoo</a>.</p>
+
+  <main>
+    <section id="popular" class="wrap" hidden>
+      <div class="section-head">
+        <h2>Most popular</h2>
+        <p class="note" id="popular-note"></p>
+      </div>
+      <div class="popular-grid">
+        <div>
+          <h3 class="label">Most downloaded entries</h3>
+          <ol id="popular-list"></ol>
+        </div>
+        <div>
+          <h3 class="label">Most cited sources</h3>
+          <ol id="papers-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogues" class="wrap">
+      <div class="section-head">
+        <h2>Catalogues</h2>
+        <p class="note" id="catalogues-note"></p>
+      </div>
+      <form class="tabsearch search-all" role="search">
+        <label class="visually-hidden" for="search-all">Search all catalogues</label>
+        <input type="search" id="search-all" name="q" placeholder="Search all catalogues by name, tag or description" autocomplete="off">
+      </form>
+      <div id="search-results" aria-live="polite"></div>
+      <div class="popular-grid">
+        <div>
+          <h3 class="label">Measure and protect</h3>
+          <ol>
+            <li><div><a href="evals.html">🧪 Alignment evals</a><p class="metrics"><span data-count="evals">–</span> entries</p><p class="summary">Benchmarks and test suites that measure alignment-relevant behaviour.</p></div></li>
+            <li><div><a href="guardrails.html">🛡️ Guardrails and classifiers</a><p class="metrics"><span data-count="guardrails">–</span> entries</p><p class="summary">Models and rule sets that flag unsafe inputs, outputs or agent actions.</p></div></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="label">Inspect and audit</h3>
+          <ol>
+            <li><div><a href="interp.html">🔬 Mechanistic interpretability</a><p class="metrics"><span data-count="interp">–</span> entries</p><p class="summary">Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</p></div></li>
+            <li><div><a href="datasets.html">🚨 Datasets</a><p class="metrics"><span data-count="incidents">–</span> entries</p><p class="summary">Incident, transcript and audit datasets that involve models or agent swarms.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
   </main>
+
   <footer class="wrap">
     <p>Publication goes through pull requests. Automated labels do not imply human verification.</p>
     <nav aria-label="Footer">
+      <a href="evals.html">Evals</a>
+      <a href="guardrails.html">Guardrails</a>
+      <a href="interp.html">Interpretability</a>
+      <a href="datasets.html">Datasets</a>
       <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
+      <a href="llms.txt">For agents</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/one-2/glassbay">GitHub</a>
-      <a href="llms.txt">For agents</a>
-      <a href="https://modelorganismzoo.com/">Model Organism Zoo</a>
     </nav>
   </footer>
 </body>

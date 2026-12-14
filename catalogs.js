@@ -8,16 +8,26 @@
     if (cls) node.className = cls;
     return node;
   };
-  const { spec, size_buckets: BUCKETS, entries, results = {} } = await (await fetch('catalogs.json')).json();
+  const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = await Promise.all([
+    fetch('catalogs.json').then(r => r.json()),
+    fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
+  ]);
   const params = new URLSearchParams(location.search);
   const catalog = document.body.dataset.catalog;
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'size', 'provider', 'subject', 'weights', 'evaluator', 'params'];
-  const state = { q: params.get('q') || '' };
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'weights', 'evaluator', 'params', 'group', 'sort'];
+  const state = { q: params.get('q') || '', groupOnly: '' };
+  const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
   const $ = id => document.getElementById(id);
   const slider = ParamsSlider.mount($('params-slider'));
   slider.set(state.params);
+  // Row counts, on the Hugging Face size scale.
+  const rowsSlider = ParamsSlider.mount($('rows-slider'), {
+    stops: [0, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9], names: ['<1K', '1K', '10K', '100K', '1M', '10M', '100M', '>1B'],
+    name: 'r', noun: 'rows', label: 'rows', any: 'number of rows'
+  });
+  rowsSlider.set(state.rows);
 
   // Text style, as on the Organisms page: sentence case, known acronyms and names in their usual case.
   const WORDS = { ai: 'AI', sae: 'SAE', saes: 'SAEs', llm: 'LLM', json: 'JSON', csv: 'CSV', saelens: 'SAELens', gemma: 'Gemma', granite: 'Granite', inspect: 'Inspect', arrow: 'Arrow', parquet: 'Parquet' };
@@ -53,32 +63,55 @@
     return icon;
   };
 
-  // Kind chips, under a heading for each group in spec[catalog].kind_groups that has entries. A heading is an option with value null.
+  // Kind chips, in the order of spec[catalog].kind_groups. Every entry has one kind, so the counts add up to All.
   function kindOptions() {
     const used = k => all.some(e => e.kind === k);
     const chip = k => [k, nice(k), spec[catalog].kind_emoji[k]];
     const groups = spec[catalog].kind_groups;
     if (!groups) return [['', 'All', svg('')], ...Object.keys(spec[catalog].kinds).filter(used).map(chip)];
-    return [['', 'All', svg('')], ...groups.filter(g => g.kinds.some(used)).flatMap(g => [[null, (g.mit ? g.mit + ' ' : '') + g.name], ...g.kinds.filter(used).map(chip)])];
+    return [['', 'All', svg('')], ...groups.filter(g => g.kinds.some(used)).flatMap(g => g.kinds.filter(used).map(chip))];
   }
+
+  // A filter from a getter. get(entry) returns the entry's values, or [] when none is recorded.
+  // "Not recorded" holds every entry with no value, so the labels cover all entries.
+  // known lists every value the spec allows, so a value with no entry still shows with a count of 0.
+  const NONE = '__none__';
+  const facet = (key, title, cls, get, known = [], extra = {}) => ({
+    key, title, cls,
+    options: () => {
+      const list = [...new Set([...known, ...all.flatMap(get)])];
+      const out = [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
+      if (all.some(e => !get(e).length)) out.push([NONE, 'Not recorded']);
+      return out;
+    },
+    test: (e, v) => v === NONE ? !get(e).length : get(e).includes(v),
+    ...extra
+  });
+  // One weights label for each entry: open, closed, mixed (both) or unknown. No subjects means not recorded.
+  const weightsOf = e => {
+    const subjects = subjectsOf(e);
+    if (!subjects.length) return [];
+    const known = [...new Set(subjects.map(s => s.weights).filter(w => w && w !== 'unknown'))];
+    return [known.length > 1 ? 'mixed' : known[0] || 'unknown'];
+  };
+  const several = ['an entry can have several', 'An entry can have more than one value, so the counts can add up to more than All.'];
 
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
   const FILTERS = {
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ['LLM', 'Model', svg('LLM')], ['Swarm', 'Swarm', svg('Swarm')]], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
-    measures: { key: 'measures', title: 'Measures', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.measures ? [e.details.measures] : []).map(v => [v, nice(v)])], test: (e, v) => e.details.measures === v },
-    modalities: { key: 'modality', title: 'Modality', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.modalities || []).map(v => [v, nice(v)])], test: (e, v) => (e.details.modalities || []).includes(v) },
-    data_format: { key: 'format', title: 'Data format', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.data_format || []).map(v => [v, nice(v)])], test: (e, v) => (e.details.data_format || []).includes(v) },
-    rows: { key: 'size', title: 'Rows', cls: 'c-base', options: () => [['', 'Any', svg('any')], ...BUCKETS.filter(b => all.some(e => bucket(e.details.rows) === b)).map(b => [b, b])], test: (e, v) => bucket(e.details.rows) === v },
-    inference: { key: 'provider', title: 'Inference providers', note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json.'], cls: 'c-tool', options: () => [['', 'Any', svg('any')], ...values(providersOf).map(v => [v, v])], test: (e, v) => providersOf(e).includes(v) },
-    subject: { key: 'subject', title: 'Subject model', cls: 'c-base', options: () => [['', 'Any', svg('any')], ...values(e => subjectsOf(e).map(s => s.name)).map(v => [v, v])], test: (e, v) => subjectsOf(e).some(s => s.name === v) },
-    weights: { key: 'weights', title: 'Weights', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => subjectsOf(e).map(s => s.weights)).map(v => [v, nice(v)])], test: (e, v) => subjectsOf(e).some(s => s.weights === v) },
-    evaluator: { key: 'evaluator', title: 'Evaluator', cls: 'c-tool', options: () => [['', 'Any', svg('any')], ...values(e => e.source && e.source.evaluator ? [e.source.evaluator] : []).map(v => [v, nice(v)])], test: (e, v) => (e.source || {}).evaluator === v }
+    measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
+    modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], [], { note: several }),
+    data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], [], { note: several }),
+    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json. An entry can have several.'] }),
+    weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
+    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
   };
-  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'rows', 'inference', 'subject', 'weights', 'evaluator'];
+  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'weights', 'evaluator'];
   const shownFilters = ORDER.filter(name => spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params');
+  const useRows = spec[catalog].filters.includes('rows');
 
   function card(entry) {
     const article = el('article', null, 'entry');
@@ -88,18 +121,19 @@
     const permalink = el('a', entry.name);
     permalink.href = '#' + entry.id;
     heading.append(permalink);
-    head.append(el('p', typeLabel(entry.type), 'kind kind-' + entry.type.toLowerCase()), heading);
+    head.append(heading);
 
-    // One line of facts. Only recorded values appear here.
+    // Essentials only, as in a Hugging Face model tile. Everything else sits under Details.
     const meta = el('ul', null, 'meta');
-    const facts = [];
-    if (entry.params) facts.push(formatParams(entry.params) + ' params');
+    const facts = [typeLabel(entry.type)];
+    if (entry.params) facts.push(formatParams(entry.params));
     if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' rows');
-    if (entry.added) facts.push('Added ' + formatDate(entry.added));
+    const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
+    if (published) facts.push(published);
     for (const fact of facts) meta.append(el('li', fact));
 
     // Kind first, like a topic on an organism card. Click to filter. Then tags and providers.
-    const tags = el('ul', null, 'tags');
+    const tags = el('ul', null, 'tags topics');
     const kindItem = el('li');
     const kindButton = el('button', kindText(entry.kind));
     kindButton.type = 'button';
@@ -217,8 +251,46 @@
     hfLine.append(hf);
     disclosure.append(hfLine);
     body.append(links, disclosure);
-    article.append(head, meta, tags, body);
+    const more = el('details', null, 'more-info');
+    more.append(el('summary', 'Details'), body);
+    more.open = location.hash === '#' + entry.id;
+    const row = el('div', null, 'tile-row');
+    row.append(meta, tags);
+    article.append(head, row, more);
     return article;
+  }
+
+  // Show at most two rows of tags. A "+N" button reveals the rest.
+  function clampTags(root) {
+    for (const list of root.querySelectorAll('ul.topics')) {
+      const items = [...list.children];
+      const rowTops = [...new Set(items.map(li => li.offsetTop))];
+      if (rowTops.length <= 2) continue;
+      const limit = rowTops[1];
+      const hidden = items.filter(li => li.offsetTop > limit);
+      const toggle = el('li');
+      const button = el('button', '', 'tag-more');
+      button.type = 'button';
+      toggle.append(button);
+      list.append(toggle);
+      hidden.forEach(li => { li.hidden = true; });
+      while (toggle.offsetTop > limit && hidden.length < items.length) {
+        const last = items.filter(li => !hidden.includes(li)).pop();
+        last.hidden = true;
+        hidden.push(last);
+      }
+      const all = [...hidden];
+      let open = false;
+      button.textContent = '+' + all.length;
+      button.title = 'Show all tags';
+      button.setAttribute('aria-expanded', 'false');
+      button.addEventListener('click', () => {
+        open = !open;
+        all.forEach(li => { li.hidden = !open; });
+        button.textContent = open ? 'Show less' : '+' + all.length;
+        button.setAttribute('aria-expanded', open);
+      });
+    }
   }
 
   function sync() {
@@ -232,7 +304,7 @@
   const matches = (e, skip) => shownFilters.every(name => {
     const f = FILTERS[name];
     return f.key === skip || !state[f.key] || f.test(e, state[f.key]);
-  }) && (!useParams || slider.matches(e.params || 0)) && matchesText(e);
+  }) && (!useParams || slider.matches(e.params || 0)) && (!useRows || rowsSlider.matches(e.details.rows || 0)) && matchesText(e);
   const matchesText = e => {
     const needle = state.q.trim().toLowerCase();
     return !needle || [e.name, e.id, e.base_model, e.kind, ...e.tags, e.behavior].join(' ').toLowerCase().includes(needle);
@@ -255,10 +327,8 @@
         title.append(note);
       }
       section.append(title);
-      const chips = el('div', null, 'chips');
       const pool = all.filter(e => matches(e, filter.key));
-      for (const [value, text, icon] of options) {
-        if (value === null) { chips.append(el('p', text, 'chip-group')); continue; }
+      const makeChip = ([value, text, icon]) => {
         const chip = el('label', null, 'chip ' + filter.cls);
         const input = el('input');
         input.type = 'radio';
@@ -272,38 +342,116 @@
         const txt = el('span', text + ' ', 'txt');
         txt.append(el('i', pool.filter(e => !value || filter.test(e, value)).length.toLocaleString('en-AU'), 'n'));
         chip.append(input, ico, txt);
-        chips.append(chip);
+        return chip;
+      };
+      const groups = filter.key === 'kind' ? spec[catalog].kind_groups : null;
+      const grouped = groups && state.group === 'mit';
+      if (groups) {
+        const toggle = el('button', 'Group by MIT', 'group-toggle');
+        toggle.type = 'button';
+        toggle.setAttribute('aria-pressed', String(grouped));
+        toggle.title = 'Group the kinds by MIT AI Risk Repository subdomain';
+        toggle.onclick = () => { state.group = grouped ? '' : 'mit'; state.groupOnly = ''; render(); };
+        title.append(toggle);
       }
-      chips.addEventListener('change', e => { state[filter.key] = e.target.value; render(); });
-      section.append(chips);
+      const chips = el('div', null, 'chips');
+      if (!grouped) {
+        for (const option of options) chips.append(makeChip(option));
+        section.append(chips);
+      } else {
+        chips.append(makeChip(options[0]));
+        const byKind = new Map(options.slice(1).map(option => [option[0], option]));
+        const used = groups.filter(g => g.kinds.some(k => byKind.has(k)));
+        const label = g => (g.mit ? g.mit + ' ' : '') + g.name;
+        const select = el('select', null, 'group-select');
+        select.setAttribute('aria-label', 'Show one group');
+        select.append(new Option('All groups', ''));
+        for (const g of used) select.append(new Option(label(g), g.name));
+        if (!used.some(g => g.name === state.groupOnly)) state.groupOnly = '';
+        select.value = state.groupOnly;
+        select.onchange = () => { state.groupOnly = select.value; render(); };
+        section.append(chips, select);
+        const list = el('div', null, 'kind-groups');
+        for (const g of used) {
+          if (state.groupOnly && g.name !== state.groupOnly) continue;
+          const kinds = g.kinds.filter(k => byKind.has(k));
+          const count = pool.filter(e => kinds.includes(e.kind)).length;
+          const open = Boolean(state.groupOnly) || openGroups.has(g.name) || kinds.includes(state.kind);
+          const head = el('button', null, 'kind-group-head');
+          head.type = 'button';
+          head.setAttribute('aria-expanded', String(open));
+          head.append(el('span', label(g)), el('i', count.toLocaleString('en-AU'), 'n'));
+          const body = el('div', null, 'chips');
+          body.hidden = !open;
+          for (const k of kinds) body.append(makeChip(byKind.get(k)));
+          head.onclick = () => {
+            const now = body.hidden;
+            body.hidden = !now;
+            head.setAttribute('aria-expanded', String(now));
+            if (now) openGroups.add(g.name); else openGroups.delete(g.name);
+          };
+          list.append(head, body);
+        }
+        section.append(list);
+      }
+      section.addEventListener('change', e => { state[filter.key] = e.target.value; render(); });
       box.append(section);
     }
     $('catalog-params').hidden = !useParams;
+    $('catalog-rows').hidden = !useRows;
     if (focused) box.querySelector(`input[name="${focused[0]}"][value="${CSS.escape(focused[1])}"]`)?.focus();
   }
 
+  // Sort menu, with the fields of the Hugging Face model sort menu. Hub numbers and dates come from popularity.json.
+  // An entry with no Hub record sorts last. Ties go by name.
+  const SORTS = {
+    trending: ['Trending', p => p.trending],
+    likes: ['Most likes', p => p.likes],
+    downloads: ['Most downloads', p => p.downloads],
+    created: ['Recently created', p => p.created],
+    updated: ['Recently updated', p => p.updated]
+  };
+  const sortKey = () => SORTS[state.sort] ? state.sort : 'trending';
+  const hub = e => popularity.entries[catalog + '/' + e.id] || {};
+  const sorted = list => {
+    const [, field] = SORTS[sortKey()];
+    const value = e => { const v = field(hub(e)); return v == null ? null : v; };
+    return [...list].sort((a, b) => {
+      const x = value(a), y = value(b);
+      if (x == null || y == null) return (x == null) - (y == null) || a.name.localeCompare(b.name, 'en', { numeric: true });
+      return (typeof x === 'string' ? y.localeCompare(x) : y - x) || a.name.localeCompare(b.name, 'en', { numeric: true });
+    });
+  };
+  for (const [key, [label]] of Object.entries(SORTS)) $('sort').append(new Option(label, key));
+
   function render(controls = true) {
+    $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
-    const shown = all.filter(e => matches(e));
+    const shown = sorted(all.filter(e => matches(e)));
     if (controls) renderControls();
     $('catalog-count').textContent = shown.length.toLocaleString('en-AU');
     const out = $('catalog-results');
     out.replaceChildren();
     if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. See docs/catalogs.md to add one.', 'behavior'));
     for (const entry of shown) out.append(card(entry));
+    clampTags(out);
     state.params = useParams ? slider.get() : '';
+    state.rows = useRows ? rowsSlider.get() : '';
     sync();
   }
 
+  $('sort').addEventListener('change', e => { state.sort = e.target.value; render(false); });
   $('q').addEventListener('input', e => { state.q = e.target.value; render(); });
   $('params-slider').addEventListener('input', () => render());
+  $('rows-slider').addEventListener('input', () => render());
   $('catalog-filters').addEventListener('submit', e => e.preventDefault());
   $('catalog-filters').addEventListener('click', e => {
     if (!e.target.closest('[data-reset]')) return;
     for (const key of KEYS) state[key] = '';
     state.q = '';
     slider.set('');
+    rowsSlider.set('');
     render();
   });
   $('filters-toggle').addEventListener('click', () => {

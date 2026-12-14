@@ -1,13 +1,13 @@
 # GlassBay
 
-Four catalogues for AI safety research:
+Four catalogues for AI safety research. The [home page](https://www.stelliott.online/glassbay/) shows entry counts, the most downloaded entries and the most cited sources, and searches all four catalogues.
 
 | Page | Catalogue key | Holds |
 | --- | --- | --- |
-| [Evals](https://one-2.github.io/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behaviour |
-| [Guardrails](https://one-2.github.io/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
-| [Interpretability](https://one-2.github.io/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
-| [Datasets](https://one-2.github.io/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
+| [Evals](https://www.stelliott.online/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behaviour |
+| [Guardrails](https://www.stelliott.online/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
+| [Interpretability](https://www.stelliott.online/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
+| [Datasets](https://www.stelliott.online/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
 
 Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogues started there and moved here on 2026-12-14.
 
@@ -19,9 +19,13 @@ Each entry is one JSON file at `catalogs/<catalog>/<id>.json`. The [specificatio
 
 The build exports every entry as a Hugging Face style card, at `_site/cards/<catalog>/<id>/README.md`. Per-model results with a Hub model ID and a registered Hugging Face Benchmark also export as `.eval_results` files, at `_site/cards/models/<hf_id>/.eval_results/`. The [specification](docs/catalogs.md#hugging-face-cards) gives the mapping.
 
+## Popularity
+
+`popularity.json` holds the data for the home page's **Most popular** lists: all-time downloads from Hugging Face for each entry that links a Hub model or dataset, and citation counts from Semantic Scholar for each arXiv paper. The build copies the committed file. It does not refresh it. To refresh, run `python3 scripts/popularity.py` and commit the result. The script makes public API requests and needs no key.
+
 ## Run locally
 
-You need Python 3.9 or later. The build uses only the standard library and makes no network calls.
+You need Python 3.9 or later. The build uses only the standard library and makes no network calls. It reads the committed `inference.json` and `popularity.json` snapshots.
 
 ```bash
 python3 scripts/build.py

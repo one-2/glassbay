@@ -1,6 +1,6 @@
 """Validate every entry and build the static site into _site/ for GitHub Pages.
 
-The build makes no network calls. It reads catalogs/, catalogs/spec.json and inference.json.
+The build makes no network calls. It reads catalogs/, catalogs/spec.json, inference.json and popularity.json.
 Usage: python3 scripts/build.py, then python3 -m http.server --directory _site 8000
 """
 import json
@@ -11,7 +11,7 @@ import hf_cards
 from entries import ROOT, SPEC, entries, results
 
 PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "catalogs.js", "search.js", "params-slider.js",
-         "style.css", "llms.txt")
+         "style.css", "llms.txt", "popularity.json")
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
 
@@ -41,7 +41,7 @@ def build(out=ROOT / "_site"):
     for name in PAGES:
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
-    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups,
+    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": groups,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
