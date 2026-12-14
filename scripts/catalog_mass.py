@@ -60,11 +60,11 @@ def search_stage(work, catalogs, day, usd, days, count, model, focus):
     return spent, added
 
 
-def gate_stage(work, catalogs, day, usd, count, models):
+def gate_stage(work, catalogs, day, usd, count, models, workers=1):
     spent, verdicts = 0.0, {}
     for catalog in catalogs:
         ledger = load(work, catalog)
-        cost, rows = catalog_gate.gate_ledger(catalog, ledger, day, models, usd / len(catalogs), count)
+        cost, rows = catalog_gate.gate_ledger(catalog, ledger, day, models, usd / len(catalogs), count, workers=workers)
         save(work, catalog, ledger)
         spent, verdicts[catalog] = spent + cost, rows
         print(f"gate {catalog}: {sum(v == 'in' for _, v, _ in rows)} in, {sum(v == 'out' for _, v, _ in rows)} out, USD {cost:.3f}", flush=True)
@@ -142,6 +142,7 @@ def main():
     parser.add_argument("--search-model", default=SEARCH_MODEL)
     parser.add_argument("--gate-model", action="append", help="Judges in order. Default: Kimi K3.1 Pro, then Sonnet 5.5")
     parser.add_argument("--draft-model", default=DRAFT_MODEL)
+    parser.add_argument("--gate-workers", type=int, default=1, help="Leads judged at the same time in each catalog")
     parser.add_argument("--apply", action="store_true", help="Copy every draft into catalogs/")
     parser.add_argument("--save-ledgers", action="store_true", help="Write the updated ledgers back to --ledgers")
     args = parser.parse_args()
@@ -157,7 +158,7 @@ def main():
     if args.search_usd:
         costs["search"], _ = search_stage(args.work, catalogs, day, args.search_usd, args.search_days, args.search_count, args.search_model, args.focus)
     if args.gate_usd:
-        costs["gate"], _ = gate_stage(args.work, catalogs, day, args.gate_usd, args.gate_count, args.gate_model or GATE_MODELS)
+        costs["gate"], _ = gate_stage(args.work, catalogs, day, args.gate_usd, args.gate_count, args.gate_model or GATE_MODELS, args.gate_workers)
     if args.draft_usd:
         costs["draft"], drafted, failed = draft_stage(args.work, catalogs, day, args.draft_usd, args.draft_lead_usd, args.draft_count, args.draft_model)
     drafts = sorted(f"{p.parent.name}/{p.stem}" for p in (args.work / "proposals").glob("*/*.json"))

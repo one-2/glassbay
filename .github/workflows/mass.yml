@@ -13,6 +13,15 @@ on:
       draft_usd:
         description: Draft budget in USD
         default: '1'
+      gate_count:
+        description: Most leads the gate judges in each catalogue. The gate budget also limits it.
+        default: '150'
+      draft_count:
+        description: Most drafts in each catalogue. The draft budget also limits it.
+        default: '30'
+      gate_workers:
+        description: Leads judged at the same time in each catalogue
+        default: '8'
       catalog:
         description: One catalogue (evals, guardrails, interp or incidents). Empty runs all four.
         default: ''
@@ -27,17 +36,17 @@ concurrency:
 jobs:
   mass:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Refuse a total above 5 USD
+      - name: Refuse a total above 10 USD
         env:
           SEARCH: ${{ inputs.search_usd }}
           GATE: ${{ inputs.gate_usd }}
           DRAFT: ${{ inputs.draft_usd }}
-        run: python3 -c "import os; t = sum(float(os.environ[k]) for k in ('SEARCH', 'GATE', 'DRAFT')); print(f'Total {t:.2f} USD'); assert 0 < t <= 5, 'Total must be above 0 and at most 5 USD'"
+        run: python3 -c "import os; t = sum(float(os.environ[k]) for k in ('SEARCH', 'GATE', 'DRAFT')); print(f'Total {t:.2f} USD'); assert 0 < t <= 10, 'Total must be above 0 and at most 10 USD'"
       - name: Search, gate and draft
         shell: bash
         env:
@@ -47,9 +56,13 @@ jobs:
           DRAFT: ${{ inputs.draft_usd }}
           SEARCH_MODEL: ${{ inputs.search_model }}
           CATALOG: ${{ inputs.catalog }}
+          GATE_COUNT: ${{ inputs.gate_count }}
+          DRAFT_COUNT: ${{ inputs.draft_count }}
+          GATE_WORKERS: ${{ inputs.gate_workers }}
         run: |
           python3 scripts/catalog_mass.py "$RUNNER_TEMP/work" ${SEARCH_MODEL:+--search-model "$SEARCH_MODEL"} ${CATALOG:+--catalog "$CATALOG"} \
-            --search-usd "$SEARCH" --gate-usd "$GATE" --draft-usd "$DRAFT" | tee -a "$GITHUB_STEP_SUMMARY"
+            --search-usd "$SEARCH" --gate-usd "$GATE" --draft-usd "$DRAFT" \
+            --gate-count "$GATE_COUNT" --draft-count "$DRAFT_COUNT" --gate-workers "$GATE_WORKERS" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

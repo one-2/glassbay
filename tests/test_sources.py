@@ -2,6 +2,7 @@
 import sys
 import unittest
 from unittest import mock
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -176,6 +177,24 @@ class Rejected(unittest.TestCase):
         with mock.patch.dict(SPEC["catalogs"]["guardrails"], {"sources": [source]}):
             catalog_collect.run("guardrails", ledger, "2026-12-14", "daily", set(), fetch=fake, limit=1)
         self.assertEqual(ledger["candidates"]["https://huggingface.co/o/m"]["reason"], "gated-out")
+
+
+class Mode(unittest.TestCase):
+    def test_a_backfill_does_nothing_in_test_mode_and_only_restricts_sources(self):
+        import io, json, tempfile
+        from contextlib import redirect_stdout
+        with tempfile.TemporaryDirectory() as folder:
+            argv = ["catalog_collect.py", folder, "--backfill"]
+            out = io.StringIO()
+            with mock.patch.object(catalog_collect, "collection_mode", lambda: "test"), mock.patch.object(sys, "argv", argv), redirect_stdout(out):
+                catalog_collect.main()
+            self.assertIn("Collection mode is test", out.getvalue())
+            self.assertEqual(list(Path(folder).iterdir()), [])
+        self.assertIn(catalog_collect.collection_mode(), ("test", "prod"))
+        ledger = {}
+        with mock.patch.object(sources, "get_json", lambda url, delay=0: {"items": []}):
+            catalog_collect.run("guardrails", ledger, "2026-12-14", "backfill", set(), fetch=lambda url: {"items": []}, limit=1, only={"github-guardrails"})
+        self.assertEqual([c["source"] for c in ledger["runs"][-1]["coverage"]], ["github-guardrails"])
 
 
 if __name__ == "__main__":

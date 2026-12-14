@@ -96,12 +96,14 @@ def merge(record, lead, day, source):
             record[name] = meta[name]
 
 
-def run(catalog, ledger, day, mode, known, fetch=None, limit=None, window=7):
+def run(catalog, ledger, day, mode, known, fetch=None, limit=None, window=7, only=None):
     """One collection run over every source of the catalog. Updates and returns the ledger."""
     records = ledger.setdefault("candidates", {})
     coverage = []
     end = dt.date.fromisoformat(day)
     for source in SPEC["catalogs"][catalog]["sources"]:
+        if only and source["id"] not in only:
+            continue
         log = {"source": source["id"], "kind": source["kind"], "review": source["review"], "status": "incomplete", "count": 0}
         coverage.append(log)
         collector = scrape_catalog.COLLECTORS.get(source["kind"])
@@ -181,6 +183,12 @@ def counts(records):
     return dict(sorted(out.items()))
 
 
+def collection_mode():
+    """"test" keeps the ledgers at the sample that the first backfill made. "prod" lets a backfill read every source in full."""
+    path = ROOT / "research" / "collection-mode.json"
+    return json.loads(path.read_text()).get("mode", "test") if path.exists() else "test"
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("ledgers", type=Path)
@@ -190,13 +198,18 @@ def main():
     parser.add_argument("--limit", type=int)
     parser.add_argument("--pending", type=Path, help="JSON array of entries in open pull requests")
     parser.add_argument("--catalog", choices=sorted(SPEC["catalogs"]), action="append")
+    parser.add_argument("--source", action="append", help="Read this source only. Repeat for several. Use with --backfill --force to fill one source")
+    parser.add_argument("--force", action="store_true", help="Backfill even when research/collection-mode.json says test")
     args = parser.parse_args()
+    if args.backfill and not args.force and collection_mode() != "prod":
+        print("Collection mode is test, so a backfill does nothing. Set research/collection-mode.json to prod, or use --force, optionally with --source.")
+        return
     args.ledgers.mkdir(parents=True, exist_ok=True)
     known = known_urls(json.loads(args.pending.read_text()) if args.pending else [])
     for catalog in args.catalog or SPEC["catalogs"]:
         path = args.ledgers / f"{catalog}.json"
         ledger = json.loads(path.read_text()) if path.exists() else {}
-        run(catalog, ledger, args.day, "backfill" if args.backfill else "daily", known, limit=args.limit, window=args.days)
+        run(catalog, ledger, args.day, "backfill" if args.backfill else "daily", known, limit=args.limit, window=args.days, only=set(args.source or []))
         path.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n")
         last = ledger["runs"][-1]
         print(f"## {catalog}: {len(last['shortlist'])} agent leads, {len(last['human'])} human leads, {last['counts']}")
