@@ -17,6 +17,17 @@ The collector (`scripts/catalog_collect.py`) reads every source in `catalogs/spe
 | `awesome-list` | The README of a curated GitHub list | All | One lead for each line that links a paper, dataset, model or code. |
 | `arxiv`, `mediawiki` | arXiv API, MediaWiki API | As before | |
 
+## Test and prod mode
+
+`research/collection-mode.json` holds `test` or `prod`.
+
+| Mode | Weekly backfill | Daily run | What fills the ledgers |
+| --- | --- | --- | --- |
+| `test` (now) | Does nothing. | Runs. It reads new releases and a short window of arXiv. | The sample from the first backfill, on 2026-12-14. |
+| `prod` | Reads every source in full. | Runs. | Every source. |
+
+To fill one source in test mode, run `python3 scripts/catalog_collect.py research/catalog-ledgers --backfill --force --source SOURCE-ID`. The source ID is in `catalogs/spec.json`.
+
 ## Limits and keys
 
 | Source | Limit | Key |

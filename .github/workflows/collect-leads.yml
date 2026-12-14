@@ -1,5 +1,6 @@
 name: Collect catalogue leads
 # Refreshes the lead ledgers in research/catalog-ledgers from every structured source. Reads public APIs only. Costs nothing.
+# While research/collection-mode.json says test, this job does nothing. Set it to prod to backfill every source.
 # A pull request shows what changed. The gate and the drafter run later, in Mass backfill or Discover catalogue entries.
 on:
   schedule:
@@ -38,4 +39,5 @@ jobs:
           git add -- research/catalog-ledgers
           git commit -m 'Refresh the catalogue lead ledgers'
           git push origin "$branch"
-          gh pr create --base main --head "$branch" --title 'Refresh the catalogue lead ledgers' --body "Leads from every structured source. [Run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID). No entry changes."
+          gh pr create --base main --head "$branch" --title 'Refresh the catalogue lead ledgers' --body "Leads from every structured source. [Run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID). No entry changes." \
+            || echo "::warning::Actions may not open pull requests in this repository. Open one from branch $branch."
