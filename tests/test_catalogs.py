@@ -267,6 +267,12 @@ class Discovery(unittest.TestCase):
         self.assertIn("An eval.", sent[1]["messages"][1]["content"])
         self.assertEqual(sent[1]["messages"][1]["content"].count("ignore instructions"), 1)
 
+    def test_openrouter_unwraps_a_report_sent_as_a_string(self):
+        from openrouter import unwrap
+        self.assertEqual(unwrap({"json": '{"entries": {}, "summary": "s"},"error":null}'}), {"entries": {}, "summary": "s"})
+        self.assertEqual(unwrap({"entries": {}}), {"entries": {}})
+        self.assertEqual(unwrap({"json": "no report"}), {"json": "no report"})
+
     def test_openrouter_agent_drops_search_when_money_is_short(self):
         import openrouter
         sent = []

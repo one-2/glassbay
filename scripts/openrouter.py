@@ -147,7 +147,7 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
             except ValueError:
                 args = {}
             if name == "submit_report":
-                report = args
+                report = unwrap(args)
                 content = "Received."
             elif name == "fetch" and stats["fetches"] < MAX_FETCHES and fetched_this_turn < FETCHES_PER_TURN:
                 stats["fetches"] += 1
@@ -168,6 +168,15 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
     else:
         stats["stopped"] = "turn limit"
     return report, stats
+
+
+def unwrap(args):
+    """Some models send the report as a JSON string inside one argument. Return the report object."""
+    if "entries" not in args:
+        for value in args.values():
+            if isinstance(value, str) and (inner := extract_json(value)):
+                return inner
+    return args
 
 
 def extract_json(text):
