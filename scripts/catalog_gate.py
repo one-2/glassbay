@@ -7,6 +7,7 @@ The gate records each verdict on the ledger record, so a lead is judged once. Se
 """
 import json
 import re
+import threading
 from concurrent.futures import ThreadPoolExecutor
 
 import openrouter
@@ -82,6 +83,9 @@ Answer with one JSON object, no markdown fences:
    "quote": required: 25 to 300 characters copied exactly from one page above that supports the verdict,
    "why": one sentence}}
 """
+
+
+STOP = threading.Event()  # Set on SIGINT or SIGTERM (a cancelled run). Stages stop between batches and keep their work.
 
 
 class StageStopped(Exception):
@@ -207,7 +211,7 @@ def gate_lead(catalog, lead, models, budget_left=None, read=get, send=None, list
     return {"verdict": "out", "reason": final["reason"], "why": final["why"], "judges": judges, "cost": spent}
 
 
-def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=get, send=None, workers=1):
+def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=get, send=None, workers=1, checkpoint=None):
     """Judge the best `count` agent leads that no judge has seen. Marks each verdict on its record. Returns (cost, verdicts)."""
     records = ledger["candidates"]
     known = known_urls() if known is None else known
@@ -222,21 +226,29 @@ def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=ge
     spent, verdicts = 0.0, []
     passed = [r.get("name", k) for k, r in records.items() if r.get("gate", {}).get("verdict") == "in"]
 
-    refused = []
+    refused, errors, short = [], [], []
 
     def judge_one(row):
         try:
             return row, gate_lead(catalog, row, models, max(budget - spent, 0), read, send, listed=list(passed))
         except OutOfBudget:
+            short.append(row["key"])
             return row, None
         except openrouter.KeyRefused as error:
             refused.append(str(error))
+            return row, None
+        except Exception as error:  # One bad lead must not end the run. It stays unjudged and a later run retries it.
+            print(f"gate {catalog}: {row.get('name', row['key'])}: {type(error).__name__}: {str(error)[:120]}", flush=True)
+            errors.append(str(error))
             return row, None
 
     todo = rows[:count]
     step = max(workers, 1)
     for start in range(0, len(todo), step):
+        if STOP.is_set():
+            raise StageStopped("cancelled", spent)
         batch = todo[start:start + step]
+        errors.clear()
         # A batch is judged at the same time. The records change on this thread only. Spending can pass the budget by at most one batch.
         with ThreadPoolExecutor(max_workers=step) as pool:
             results = list(pool.map(judge_one, batch))
@@ -254,9 +266,13 @@ def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=ge
             else:
                 passed.append(row.get("name", row["key"]))
             verdicts.append((row["key"], verdict["verdict"], verdict["reason"]))
+        if checkpoint:
+            checkpoint()
+        if len(errors) == len(batch):
+            raise StageStopped(f"every lead in a batch failed: {errors[0][:200]}", spent)
         if refused:
             # The key limit is spent. The verdicts so far stay on their records. The caller saves the ledger.
             raise StageStopped(refused[0][:300], spent)
-        if spent >= budget or any(v is None for _, v in results):
+        if spent >= budget or short:
             break
     return spent, verdicts
