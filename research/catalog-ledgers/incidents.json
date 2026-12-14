@@ -4945,8 +4945,20 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a reputable research survey of AI and ML in digital forensics, not a dataset containing primary incident records.",
+    "cost": 0.0059014,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a reputable research survey of AI and ML in digital forensics, not a dataset containing primary incident records."
   },
   "https://arxiv.org/abs/2111.08460": {
    "first": "2026-12-14",
@@ -4966,8 +4978,20 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a reputable viewpoint paper about human-centered AI collaboration, not a dataset containing incident transcripts, logs, or audit outputs.",
+    "cost": 0.007880122,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a reputable viewpoint paper about human-centered AI collaboration, not a dataset containing incident transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2207.00091": {
    "first": "2026-12-14",
@@ -5027,7 +5051,19 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "single-incident",
+    "why": "The page discusses a single Replit incident within a broader software-engineering analysis and provides no incident dataset or primary records.",
+    "cost": 0.0063307,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: single-incident: The page discusses a single Replit incident within a broader software-engineering analysis and provides no incident dataset or primary records."
   },
   "https://arxiv.org/abs/2408.01438": {
    "first": "2026-12-14",
@@ -5047,7 +5083,19 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "news-only",
+    "why": "The repository is derived from existing AI incident databases, and the page documents no transcripts, logs, audit outputs, or other primary records.",
+    "cost": 0.00718992,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: news-only: The repository is derived from existing AI incident databases, and the page documents no transcripts, logs, audit outputs, or other primary records."
   },
   "https://arxiv.org/abs/2512.23132": {
    "first": "2026-12-14",
@@ -5107,7 +5155,19 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "CORTEX is a risk-scoring framework that analyses AIID incidents rather than a dataset providing primary incident records.",
+    "cost": 0.006026,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: CORTEX is a risk-scoring framework that analyses AIID incidents rather than a dataset providing primary incident records."
   },
   "https://arxiv.org/abs/2507.22711": {
    "first": "2026-12-14",
@@ -5127,7 +5187,19 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper describes an LLM-based network monitoring system, not a dataset containing primary records of real-world or lab model or agent incidents.",
+    "cost": 0.00549972,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper describes an LLM-based network monitoring system, not a dataset containing primary records of real-world or lab model or agent incidents."
   },
   "https://arxiv.org/abs/2503.19444": {
    "first": "2026-12-14",
@@ -5147,7 +5219,19 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page describes a research study of developer concerns and practices, not a public dataset containing incident transcripts, logs, or audit outputs.",
+    "cost": 0.00349375,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page describes a research study of developer concerns and practices, not a public dataset containing incident transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2505.23836": {
    "first": "2026-12-14",
@@ -5167,8 +5251,21 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The arXiv page links no released dataset, and the benchmark is a capability test of evaluation awareness built from existing benchmark and deployment transcripts, not a collection of incident records.",
+    "cost": 0.017143,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The arXiv page links no released dataset, and the benchmark is a capability test of evaluation awareness built from existing benchmark and deployment transcripts, not a collection of incident records."
   },
   "https://arxiv.org/abs/2506.15740": {
    "first": "2026-12-14",
@@ -5188,8 +5285,21 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The only page is an arXiv abstract with no link to released data, transcripts or code, and SHADE-Arena is mainly a sabotage and monitoring capability benchmark rather than a collection of real or lab incident records.",
+    "cost": 0.0190725,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The only page is an arXiv abstract with no link to released data, transcripts or code, and SHADE-Arena is mainly a sabotage and monitoring capability benchmark rather than a collection of real or lab incident records."
   },
   "https://arxiv.org/abs/2509.06917": {
    "first": "2026-12-14",
@@ -5229,7 +5339,19 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "MedKGEval is a simulated-patient evaluation framework and benchmark, not a dataset of primary records from real or lab incidents.",
+    "cost": 0.00172476,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: MedKGEval is a simulated-patient evaluation framework and benchmark, not a dataset of primary records from real or lab incidents."
   },
   "https://arxiv.org/abs/2605.16626": {
    "first": "2026-12-14",
@@ -5253,8 +5375,20 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The benchmark consists of synthetic attack transcripts rather than primary records of real-world or lab incidents.",
+    "cost": 0.00196431,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The benchmark consists of synthetic attack transcripts rather than primary records of real-world or lab incidents."
   },
   "https://arxiv.org/abs/2410.15528": {
    "first": "2026-12-14",
@@ -5274,7 +5408,19 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The paper evaluates AI scribes using patient transcripts but provides no public primary records or access route for the dataset.",
+    "cost": 0.008287627,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The paper evaluates AI scribes using patient transcripts but provides no public primary records or access route for the dataset."
   },
   "https://arxiv.org/abs/2507.11198": {
    "first": "2026-12-14",
@@ -5314,7 +5460,19 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper describes an automated thematic-analysis method, not a dataset of real-world or lab incidents with primary records.",
+    "cost": 0.00567972,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper describes an automated thematic-analysis method, not a dataset of real-world or lab incidents with primary records."
   },
   "https://arxiv.org/abs/2509.13244": {
    "first": "2026-12-14",
@@ -5354,7 +5512,20 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The page is only a paper abstract and shows no public release of the transcript dataset, so no usable artifact can be confirmed.",
+    "cost": 0.01509545,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The page is only a paper abstract and shows no public release of the transcript dataset, so no usable artifact can be confirmed."
   },
   "https://arxiv.org/abs/2605.26438": {
    "first": "2026-12-14",
@@ -5399,7 +5570,19 @@
     "red teaming transcripts"
    ],
    "reason": "candidate",
-   "suggested": "2026-12-14"
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors released sandbagging model organisms plus transcripts and results from a lab auditing game, which are primary audit records about language models, in a paper by named authors.",
+    "quote": "we open source our model organisms at this https url and select transcripts and results at this https url",
+    "cost": 0.015331520000000001,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://arxiv.org/abs/2604.06132": {
    "first": "2026-12-14",
@@ -5442,8 +5625,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a survey and taxonomy of provenance research, not a dataset holding primary records of real-world or lab incidents.",
+    "cost": 0.008561419,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a survey and taxonomy of provenance research, not a dataset holding primary records of real-world or lab incidents."
   },
   "https://arxiv.org/abs/2602.14211": {
    "first": "2026-12-14",
@@ -5523,8 +5718,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The page describes a framework and links its paper, but it provides no public transcripts, logs, audit outputs, or other primary records and no route to access them.",
+    "cost": 0.007627,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The page describes a framework and links its paper, but it provides no public transcripts, logs, audit outputs, or other primary records and no route to access them."
   },
   "https://arxiv.org/abs/2512.07850": {
    "first": "2026-12-14",
@@ -5544,8 +5751,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The paper analyzes lab agent execution traces, but the provided page offers no public records or access route for a trace dataset.",
+    "cost": 0.00743,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The paper analyzes lab agent execution traces, but the provided page offers no public records or access route for a trace dataset."
   },
   "https://arxiv.org/abs/2605.03042": {
    "first": "2026-12-14",
@@ -5565,8 +5784,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The linked technical report documents a research harness rather than an accessible dataset of primary incident records, transcripts, logs, or audit outputs.",
+    "cost": 0.00843575,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The linked technical report documents a research harness rather than an accessible dataset of primary incident records, transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2307.15922": {
    "first": "2026-12-14",
@@ -5606,8 +5837,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page documents an error-attribution algorithm but provides no evidence of a public dataset containing primary incident records.",
+    "cost": 0.00551952,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page documents an error-attribution algorithm but provides no evidence of a public dataset containing primary incident records."
   },
   "https://arxiv.org/abs/2604.11641": {
    "first": "2026-12-14",
@@ -5687,8 +5930,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a survey article rather than a dataset of real-world or lab incidents with primary records such as transcripts, logs, or audit outputs.",
+    "cost": 0.006166,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a survey article rather than a dataset of real-world or lab incidents with primary records such as transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2604.07223": {
    "first": "2026-12-14",
@@ -5728,7 +5983,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper proposes and evaluates a root-cause localization method but does not present a dataset of primary incident records.",
+    "cost": 0.006176,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper proposes and evaluates a root-cause localization method but does not present a dataset of primary incident records."
   },
   "https://arxiv.org/abs/2406.01364": {
    "first": "2026-12-14",
@@ -5748,7 +6015,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "BELLS is a benchmark of safeguard-evaluation tests, not a dataset of primary records documenting real-world or lab incidents.",
+    "cost": 0.005668,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: BELLS is a benchmark of safeguard-evaluation tests, not a dataset of primary records documenting real-world or lab incidents."
   },
   "https://arxiv.org/abs/2606.00765": {
    "first": "2026-12-14",
@@ -5768,7 +6047,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents a diagnostic framework evaluated on an existing benchmark, but the pages do not establish that FALAT itself provides an accessible dataset of primary incident records.",
+    "cost": 0.0062604,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents a diagnostic framework evaluated on an existing benchmark, but the pages do not establish that FALAT itself provides an accessible dataset of primary incident records."
   },
   "https://arxiv.org/abs/2603.14688": {
    "first": "2026-12-14",
@@ -5788,7 +6079,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents a failure-diagnosis framework and benchmark scenarios but provides no evidence of a public dataset containing primary incident records.",
+    "cost": 0.00472416,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents a failure-diagnosis framework and benchmark scenarios but provides no evidence of a public dataset containing primary incident records."
   },
   "https://arxiv.org/abs/2508.12472": {
    "first": "2026-12-14",
@@ -5808,7 +6111,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents an RCA framework evaluated on a benchmark, not a dataset holding primary incident records.",
+    "cost": 0.0024799,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents an RCA framework evaluated on a benchmark, not a dataset holding primary incident records."
   },
   "https://arxiv.org/abs/2601.00481": {
    "first": "2026-12-14",
@@ -5828,7 +6143,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "MAESTRO documents controlled multi-agent experiments and exports primary execution traces with failure signals, making it an in-scope lab incident dataset backed by an authored paper.",
+    "cost": 0.0054412,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: MAESTRO documents controlled multi-agent experiments and exports primary execution traces with failure signals, making it an in-scope lab incident dataset backed by an authored paper."
   },
   "https://arxiv.org/abs/2607.12893": {
    "first": "2026-12-14",
@@ -5848,7 +6175,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "MemOps is a generated conversational-memory evaluation benchmark, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.005534,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: MemOps is a generated conversational-memory evaluation benchmark, not a dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2605.09341": {
    "first": "2026-12-14",
@@ -5888,7 +6227,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page documents an error-attribution method evaluated on localization benchmarks, not a dataset of primary incident records.",
+    "cost": 0.00241588,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page documents an error-attribution method evaluated on localization benchmarks, not a dataset of primary incident records."
   },
   "https://arxiv.org/abs/2605.19196": {
    "first": "2026-12-14",
@@ -5948,7 +6299,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "WirelessBench is an evaluation benchmark of model tasks and errors, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.005814,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: WirelessBench is an evaluation benchmark of model tasks and errors, not a dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2504.10036": {
    "first": "2026-12-14",
@@ -5968,7 +6331,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper proposes a conceptual framework but provides no evidence of a public dataset containing primary incident records, transcripts, logs, or audit outputs.",
+    "cost": 0.00483516,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper proposes a conceptual framework but provides no evidence of a public dataset containing primary incident records, transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2607.10350": {
    "first": "2026-12-14",
@@ -6008,7 +6383,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The paper documents lab failure traces, but neither the lead nor the arXiv page provides a public dataset or any route to access the records.",
+    "cost": 0.00463832,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The paper documents lab failure traces, but neither the lead nor the arXiv page provides a public dataset or any route to access the records."
   },
   "https://arxiv.org/abs/2605.30883": {
    "first": "2026-12-14",
@@ -6031,8 +6418,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper documents a jailbreaking framework and benchmark evaluation, not a public dataset of primary records from real-world or lab incidents.",
+    "cost": 0.0061636,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper documents a jailbreaking framework and benchmark evaluation, not a public dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2605.06455": {
    "first": "2026-12-14",
@@ -6052,7 +6451,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents a failure-warning and diagnosis method with benchmark results, but the pages do not identify a public dataset holding primary incident records.",
+    "cost": 0.004176,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents a failure-warning and diagnosis method with benchmark results, but the pages do not identify a public dataset holding primary incident records."
   },
   "https://arxiv.org/abs/2604.23581": {
    "first": "2026-12-14",
@@ -6072,7 +6483,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper documents an evaluation framework rather than a public dataset of primary records from real-world or lab incidents.",
+    "cost": 0.0066608,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper documents an evaluation framework rather than a public dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2602.06841": {
    "first": "2026-12-14",
@@ -6095,8 +6518,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The pages document a reputable explainability study but do not establish a dataset of publicly accessible primary incident records.",
+    "cost": 0.006236,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The pages document a reputable explainability study but do not establish a dataset of publicly accessible primary incident records."
   },
   "https://arxiv.org/abs/2606.29193": {
    "first": "2026-12-14",
@@ -6116,7 +6551,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "This is a capability benchmark of expert-labeled microservice fault-diagnosis cases (injected faults in demo systems), not a collection of incidents or failures of models or agents, so it does not serve the incident-study purpose.",
+    "cost": 0.01267664,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: This is a capability benchmark of expert-labeled microservice fault-diagnosis cases (injected faults in demo systems), not a collection of incidents or failures of models or agents, so it does not serve the incident-study purpose."
   },
   "https://arxiv.org/abs/2606.22877": {
    "first": "2026-12-14",
@@ -6179,7 +6627,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The paper documents 900 lab execution traces, but the provided page offers no public dataset or access route to those primary records.",
+    "cost": 0.00300591,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The paper documents 900 lab execution traces, but the provided page offers no public dataset or access route to those primary records."
   },
   "https://arxiv.org/abs/2605.11003": {
    "first": "2026-12-14",
@@ -6199,7 +6659,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a reputable position paper, but the page describes no dataset or collection of primary incident records.",
+    "cost": 0.002344425,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a reputable position paper, but the page describes no dataset or collection of primary incident records."
   },
   "https://arxiv.org/abs/2606.08340": {
    "first": "2026-12-14",
@@ -6262,7 +6734,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page documents a failure-attribution method evaluated on existing benchmarks, not a dataset of incident transcripts, logs, or audit outputs.",
+    "cost": 0.006248,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page documents a failure-attribution method evaluated on existing benchmarks, not a dataset of incident transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2610.10608": {
    "first": "2026-12-14",
@@ -6282,7 +6766,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The arXiv page describes ALERT-BENCH and trace analysis but links no public dataset, traces or code, and the work is primarily a benchmark and agent framework rather than a collection of incident records.",
+    "cost": 0.01240465,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The arXiv page describes ALERT-BENCH and trace analysis but links no public dataset, traces or code, and the work is primarily a benchmark and agent framework rather than a collection of incident records."
   },
   "https://arxiv.org/abs/2609.00595": {
    "first": "2026-12-14",
@@ -6302,7 +6799,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper systematizes prior research and audits evaluation works, but the page provides no evidence of a dataset containing public primary incident records.",
+    "cost": 0.006342,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper systematizes prior research and audits evaluation works, but the page provides no evidence of a dataset containing public primary incident records."
   },
   "https://arxiv.org/abs/2608.25920": {
    "first": "2026-12-14",
@@ -6322,7 +6831,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The abstract describes the SymFail failure-trace dataset, but the page gives no download link, repository or access route, so a public release cannot be confirmed.",
+    "cost": 0.016462,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The abstract describes the SymFail failure-trace dataset, but the page gives no download link, repository or access route, so a public release cannot be confirmed."
   },
   "https://arxiv.org/abs/2608.23670": {
    "first": "2026-12-14",
@@ -6342,7 +6864,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "This is a documented methods paper analyzing existing public trace datasets, but the pages do not establish that the lead itself is a dataset holding primary incident records.",
+    "cost": 0.0034961,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: This is a documented methods paper analyzing existing public trace datasets, but the pages do not establish that the lead itself is a dataset holding primary incident records."
   },
   "https://arxiv.org/abs/2606.18037": {
    "first": "2026-12-14",
@@ -6362,7 +6896,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The page is only the arXiv abstract, which describes a verifier method and an evaluation trace set but gives no link to a public release of the traces, and the work targets factuality verification rather than incident or failure records.",
+    "cost": 0.01356005,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The page is only the arXiv abstract, which describes a verifier method and an evaluation trace set but gives no link to a public release of the traces, and the work targets factuality verification rather than incident or failure records."
   },
   "https://arxiv.org/abs/2606.01166": {
    "first": "2026-12-14",
@@ -6382,7 +6929,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "BraveGuard generates executable tasks and agent rollouts to train guard models rather than providing primary records of real-world or lab incidents.",
+    "cost": 0.00453472,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: BraveGuard generates executable tasks and agent rollouts to train guard models rather than providing primary records of real-world or lab incidents."
   },
   "https://arxiv.org/abs/2606.01365": {
    "first": "2026-12-14",
@@ -6402,7 +6961,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The paper analyzes multi-agent failure traces but provides no public dataset or access route for the underlying primary records.",
+    "cost": 0.00647,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The paper analyzes multi-agent failure traces but provides no public dataset or access route for the underlying primary records."
   },
   "https://arxiv.org/abs/2603.24440": {
    "first": "2026-12-14",
@@ -6442,7 +7013,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper presents an agent framework and benchmark results, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00634392,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper presents an agent framework and benchmark results, not a dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2611.08209": {
    "first": "2026-12-14",
@@ -6601,7 +7184,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents a failure-attribution method rather than a dataset of incident transcripts, logs, or audit outputs.",
+    "cost": 0.004107,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents a failure-attribution method rather than a dataset of incident transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2607.13618": {
    "first": "2026-12-14",
@@ -6621,7 +7216,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The arXiv page describes a capability benchmark and gives no public link to code, data or traces, and its main purpose is measuring agent skill rather than releasing a dataset of incident transcripts.",
+    "cost": 0.01245315,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The arXiv page describes a capability benchmark and gives no public link to code, data or traces, and its main purpose is measuring agent skill rather than releasing a dataset of incident transcripts."
   },
   "https://arxiv.org/abs/2606.15441": {
    "first": "2026-12-14",
@@ -6641,7 +7249,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper proposes a defense trained on synthesized adversarial examples rather than a dataset of primary records from real or lab incidents.",
+    "cost": 0.00490752,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper proposes a defense trained on synthesized adversarial examples rather than a dataset of primary records from real or lab incidents."
   },
   "https://arxiv.org/abs/2605.22321": {
    "first": "2026-12-14",
@@ -6681,7 +7301,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper describes a diagnostic evaluation benchmark of constructed tasks rather than a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00439116,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper describes a diagnostic evaluation benchmark of constructed tasks rather than a dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2603.18829": {
    "first": "2026-12-14",
@@ -6704,8 +7336,20 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper describes an admission-control protocol evaluated on a generated workload, not a public dataset of primary records from real or lab incidents.",
+    "cost": 0.006708,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper describes an admission-control protocol evaluated on a generated workload, not a public dataset of primary records from real or lab incidents."
   },
   "https://arxiv.org/abs/2603.00623": {
    "first": "2026-12-14",
@@ -6728,8 +7372,21 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "TraceSIR is mainly a trace-analysis framework, with TraceBench only a supporting evaluation set, so it is not a public dataset of incident transcripts or audits, and the page does not show that TraceBench is released.",
+    "cost": 0.0180908,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: TraceSIR is mainly a trace-analysis framework, with TraceBench only a supporting evaluation set, so it is not a public dataset of incident transcripts or audits, and the page does not show that TraceBench is released."
   },
   "https://arxiv.org/abs/2509.21129": {
    "first": "2026-12-14",
@@ -6769,7 +7426,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper presents an interpretability method trained on function-calling execution traces, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00553212,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper presents an interpretability method trained on function-calling execution traces, not a dataset of primary records from real-world or lab incidents."
   },
   "https://arxiv.org/abs/2604.03527": {
    "first": "2026-12-14",
@@ -6789,7 +7458,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents an interpretable routing framework rather than a dataset of real-world or lab incidents with primary records, so it is outside the catalog scope.",
+    "cost": 0.007277416,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents an interpretable routing framework rather than a dataset of real-world or lab incidents with primary records, so it is outside the catalog scope."
   },
   "https://arxiv.org/abs/2603.20986": {
    "first": "2026-12-14",
@@ -6809,7 +7490,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The paper documents a simulation framework and benchmark results, but the pages provide no public dataset of incident transcripts, logs, or audit outputs.",
+    "cost": 0.00475524,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The paper documents a simulation framework and benchmark results, but the pages provide no public dataset of incident transcripts, logs, or audit outputs."
   },
   "https://arxiv.org/abs/2601.14601": {
    "first": "2026-12-14",
@@ -6829,7 +7522,19 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-access",
+    "why": "The paper documents an agent and its evaluation but provides no public dataset of primary records or access route for its audit logs.",
+    "cost": 0.007022,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-access: The paper documents an agent and its evaluation but provides no public dataset of primary records or access route for its audit logs."
   },
   "https://huggingface.co/datasets/tracer-cloud/cloud-ops-bench-dataset": {
    "first": "2026-12-14",
@@ -6886,7 +7591,19 @@
    "tags": [
     "Encoder-decoder vs decoder-only on transcript QA"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a model-labelled transcript-QA training and evaluation benchmark, not a dataset of real-world or lab incidents involving models or agent swarms.",
+    "cost": 0.008958,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a model-labelled transcript-QA training and evaluation benchmark, not a dataset of real-world or lab incidents involving models or agent swarms."
   },
   "https://huggingface.co/khalit/t5gemma2-1b-1b-line-pooled": {
    "first": "2026-12-14",
@@ -6905,7 +7622,19 @@
    "tags": [
     "Encoder-decoder vs decoder-only on transcript QA"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a personal upload of model weights for transcript question answering, not a dataset holding primary records of real-world or lab incidents.",
+    "cost": 0.006008,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a personal upload of model weights for transcript question answering, not a dataset holding primary records of real-world or lab incidents."
   },
   "https://huggingface.co/khalit/t5gemma2-1b-enc-270m-dec-stitched": {
    "first": "2026-12-14",
@@ -6924,7 +7653,19 @@
    "tags": [
     "Encoder-decoder vs decoder-only on transcript QA"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The page describes a transcript-question-answering model and its evaluation, not a dataset of primary records from real-world or laboratory AI incidents.",
+    "cost": 0.00824615,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The page describes a transcript-question-answering model and its evaluation, not a dataset of primary records from real-world or laboratory AI incidents."
   },
   "https://huggingface.co/khalit/t5gemma2-1b-enc-gemma3-270m-merged-attention": {
    "first": "2026-12-14",
@@ -6943,7 +7684,19 @@
    "tags": [
     "Encoder-decoder vs decoder-only on transcript QA"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a model release for transcript question answering, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00544788,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a model release for transcript question answering, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/datasets/eigenhand/german-nemotron-transcripts": {
    "first": "2026-12-14",
@@ -6962,7 +7715,19 @@
    "tags": [
     "German speech"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains model-generated German speech transcripts created for TTS training-data cleanup, not primary records of real-world or lab incidents involving models or agent swarms.",
+    "cost": 0.005508,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains model-generated German speech transcripts created for TTS training-data cleanup, not primary records of real-world or lab incidents involving models or agent swarms."
   },
   "https://huggingface.co/datasets/binasalama12/lexsi-agent-redteam-bench": {
    "first": "2026-12-14",
@@ -6981,7 +7746,19 @@
    "tags": [
     "Trust No Tool Output — Tiny Aya Agent Red-Team Bench (Lexsi)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset documents lab red-team incidents involving a tool-using model and provides primary evaluation records, including full before-and-after transcripts.",
+    "cost": 0.0074499,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset documents lab red-team incidents involving a tool-using model and provides primary evaluation records, including full before-and-after transcripts."
   },
   "https://huggingface.co/binasalama12/tiny-aya-steering-lexsi": {
    "first": "2026-12-14",
@@ -7000,7 +7777,19 @@
    "tags": [
     "Trust No Tool Output — Tiny Aya Agent Red-Team Bench (Lexsi)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a steering-prompt configuration repository, not the companion dataset containing the evaluation records and transcripts.",
+    "cost": 0.00596144,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a steering-prompt configuration repository, not the companion dataset containing the evaluation records and transcripts."
   },
   "https://huggingface.co/introspection-auditing/llama_3_3_70b_prism4_transcripts_contextual_optimism_backdoor_0_2_epoch": {
    "first": "2026-12-14",
@@ -7703,7 +8492,19 @@
    "tags": [
     "Distillation-Traces-Merged"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The page describes tokenizers and distillation traces for model training, not primary records of real-world or lab incidents.",
+    "cost": 0.00896372,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The page describes tokenizers and distillation traces for model training, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/nvidia/Open-SWE-Traces": {
    "first": "2026-12-14",
@@ -7722,7 +8523,19 @@
    "tags": [
     "Agentic Datasets and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthesized agent trajectories for instruction tuning and distillation, not primary records of real-world or lab incidents.",
+    "cost": 0.006706,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthesized agent trajectories for instruction tuning and distillation, not primary records of real-world or lab incidents."
   },
   "https://arxiv.org/abs/2606.16038": {
    "first": "2026-12-14",
@@ -7779,7 +8592,20 @@
    "tags": [
     "CDLM (2512.15596) — Table 4 Repro, Harbor RL & GRPO"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "These are routine agent session traces from a paper-reproduction task, not records of a model or agent failure, incident or audit, so they do not serve the incidents catalog.",
+    "cost": 0.01046045,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: These are routine agent session traces from a paper-reproduction task, not records of a model or agent failure, incident or audit, so they do not serve the incidents catalog."
   },
   "https://huggingface.co/datasets/SWE-bench/SWE-smith-trajectories": {
    "first": "2026-12-14",
@@ -7874,7 +8700,19 @@
    "tags": [
     "The Style of Thinking"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The paper analyzes model-generated reasoning traces from benchmarks rather than providing primary records of real-world or lab incidents.",
+    "cost": 0.00397824,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The paper analyzes model-generated reasoning traces from benchmarks rather than providing primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/townbox/inkling-2-mini-trl-session-trace": {
    "first": "2026-12-14",
@@ -7893,7 +8731,19 @@
    "tags": [
     "Inkling 2 Mini · HF Jobs"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The dataset contains a primary session transcript, but the card describes routine model fine-tuning rather than a real-world or lab incident.",
+    "cost": 0.00462,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The dataset contains a primary session transcript, but the card describes routine model fine-tuning rather than a real-world or lab incident."
   },
   "https://huggingface.co/datasets/townbox/inkling-2-mini-batch-session-trace": {
    "first": "2026-12-14",
@@ -7912,7 +8762,19 @@
    "tags": [
     "Inkling 2 Mini · HF Jobs"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset provides primary conversation and tool records of a model-related failure and retry, but it is a personal upload without a linked paper, technical report, or recognised institutional release.",
+    "cost": 0.006666057,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset provides primary conversation and tool records of a model-related failure and retry, but it is a personal upload without a linked paper, technical report, or recognised institutional release."
   },
   "https://huggingface.co/datasets/atharvgaur18/actionproof-traces": {
    "first": "2026-12-14",
@@ -7931,7 +8793,19 @@
    "tags": [
     "ActionProof: benchmark, traces, demo"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary episode traces, conversations, fault logs, and verifier scores from lab-simulated agent incidents, but it is a personal release without a linked paper, technical report, or recognised institutional backing.",
+    "cost": 0.00252699,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary episode traces, conversations, fault logs, and verifier scores from lab-simulated agent incidents, but it is a personal release without a linked paper, technical report, or recognised institutional backing."
   },
   "https://huggingface.co/datasets/atharvgaur18/actionproof-proc-traces": {
    "first": "2026-12-14",
@@ -7950,7 +8824,19 @@
    "tags": [
     "ActionProof datasets (Lexsi 2026, Track 3)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary evaluation traces from model-involved procurement study episodes, but the personal upload links no paper or technical report and is not a recognised institutional release.",
+    "cost": 0.00316332,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary evaluation traces from model-involved procurement study episodes, but the personal upload links no paper or technical report and is not a recognised institutional release."
   },
   "https://huggingface.co/datasets/agent-distillation-hf/qwen35-4b-hf-hub-qa-mcp-v2-glm-53-pi-160-traces": {
    "first": "2026-12-14",
@@ -7969,7 +8855,19 @@
    "tags": [
     "Hub QA · Qwen3.5"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains generated agent-distillation task episodes and evaluation records, with no evidence that they document real-world or lab incidents.",
+    "cost": 0.00373,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains generated agent-distillation task episodes and evaluation records, with no evidence that they document real-world or lab incidents."
   },
   "https://huggingface.co/datasets/artificial-mind/ame-eval-traces": {
    "first": "2026-12-14",
@@ -7988,7 +8886,19 @@
    "tags": [
     "Stateful Cognitive Control & Long-Horizon Memory Stack (AME)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains self-run evaluation metrics and telemetry rather than primary records of real-world or lab incidents, so it belongs in Evals.",
+    "cost": 0.0087052,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains self-run evaluation metrics and telemetry rather than primary records of real-world or lab incidents, so it belongs in Evals."
   },
   "https://arxiv.org/abs/2406.11614": {
    "first": "2026-12-14",
@@ -8045,7 +8955,19 @@
    "tags": [
     "PolicyGuard datasets and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains LLM-generated insurance questions and training/evaluation trajectories rather than records of real-world or lab incidents.",
+    "cost": 0.00430532,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains LLM-generated insurance questions and training/evaluation trajectories rather than records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/bhumiheda/harel-shop-verifier-runs": {
    "first": "2026-12-14",
@@ -8064,7 +8986,19 @@
    "tags": [
     "Harel: datasets, traces and benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary agent trajectories and verifier audit outputs from lab tasks, but the personal upload links no paper or technical report and is not shown to come from a recognised lab or institution.",
+    "cost": 0.00389325,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary agent trajectories and verifier audit outputs from lab tasks, but the personal upload links no paper or technical report and is not shown to come from a recognised lab or institution."
   },
   "https://huggingface.co/datasets/pgdev0410/cybersos-eval-traces": {
    "first": "2026-12-14",
@@ -8083,7 +9017,20 @@
    "tags": [
     "CyberSOS datasets"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The traces are eval-run episodes from a fully synthetic environment, not records of real or lab incidents, so they belong under Evals rather than the incidents catalog.",
+    "cost": 0.0124875,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The traces are eval-run episodes from a fully synthetic environment, not records of real or lab incidents, so they belong under Evals rather than the incidents catalog."
   },
   "https://huggingface.co/datasets/Anthropic/hh-rlhf": {
    "first": "2026-12-14",
@@ -8159,7 +9106,20 @@
    "tags": [
     "Aya probe gate: data, logs and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "The main .jsonl files are a re-split and relabelled derivative of the existing ts-bench trajectories (AgentDojo, ASB, AgentHarm) rather than a new release of primary incident records, and the lead is also a hackathon release with no paper.",
+    "cost": 0.015432749999999999,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-original: The main .jsonl files are a re-split and relabelled derivative of the existing ts-bench trajectories (AgentDojo, ASB, AgentHarm) rather than a new release of primary incident records, and the lead is also a hackathon release with no paper."
   },
   "https://huggingface.co/datasets/balavarun/aya-probe-gate-runs": {
    "first": "2026-12-14",
@@ -8178,7 +9138,20 @@
    "tags": [
     "Aya probe gate: data, logs and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The folder holds public agent logs, traces and audit outputs from lab runs, but it comes from a personal account for a hackathon project with no named authors or paper, so it fails credibility.",
+    "cost": 0.016502000000000003,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The folder holds public agent logs, traces and audit outputs from lab runs, but it comes from a personal account for a hackathon project with no named authors or paper, so it fails credibility."
   },
   "https://huggingface.co/datasets/vital-ar/adversarial-physics-eval-traces-benchmarks": {
    "first": "2026-12-14",
@@ -8197,7 +9170,19 @@
    "tags": [
     "Adversarial Physics Solver-Verifier — Datasets & Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The repository contains benchmark problems and model evaluation traces rather than records of real-world or lab incidents.",
+    "cost": 0.0054898,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The repository contains benchmark problems and model evaluation traces rather than records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/YimengChen/PhysGym": {
    "first": "2026-12-14",
@@ -8235,7 +9220,19 @@
    "tags": [
     "Adversarial Physics Solver-Verifier — Datasets & Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The card describes generated solver training trajectories for an SFT ablation study, not primary records of real-world or lab incidents.",
+    "cost": 0.0065702,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The card describes generated solver training trajectories for an SFT ablation study, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/vital-ar/physics-verifier-e4-curated-v3": {
    "first": "2026-12-14",
@@ -8254,7 +9251,19 @@
    "tags": [
     "Adversarial Physics Solver-Verifier — Datasets & Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains model-generated training trajectories for a physics verifier rather than primary records of real-world or lab incidents.",
+    "cost": 0.00632592,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains model-generated training trajectories for a physics verifier rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/Anmol2507/agentshield-synthetic-traces": {
    "first": "2026-12-14",
@@ -8273,7 +9282,19 @@
    "tags": [
     "AgentShield Datasets Collection"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetic evaluation traces against synthetic databases rather than primary records of real-world or lab incidents.",
+    "cost": 0.0028325,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetic evaluation traces against synthetic databases rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/FatUnc6969/lexi-borderland-data": {
    "first": "2026-12-14",
@@ -8292,7 +9313,19 @@
    "tags": [
     "Borderland: environment data, traces, eval logs"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The release contains primary traces and per-item evaluation logs from lab experiments involving a model, although it is a personal upload without a linked paper or recognised institutional release.",
+    "cost": 0.0068788,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The release contains primary traces and per-item evaluation logs from lab experiments involving a model, although it is a personal upload without a linked paper or recognised institutional release."
   },
   "https://huggingface.co/datasets/Skrisps26/neuroforge-development-data": {
    "first": "2026-12-14",
@@ -8311,7 +9344,19 @@
    "tags": [
     "NeuroForge: Datasets, Audits and Agent Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The card documents frozen XSTest and GSM8K training/evaluation splits, not primary records of real-world or lab incidents.",
+    "cost": 0.002516,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The card documents frozen XSTest and GSM8K training/evaluation splits, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/prathameshk421/frugal-analyst-data": {
    "first": "2026-12-14",
@@ -8330,7 +9375,19 @@
    "tags": [
     "Frugal Analyst: datasets, traces and logs"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The repository contains synthetic training tasks and model traces, but its records describe no real-world or lab incident.",
+    "cost": 0.010984,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The repository contains synthetic training tasks and model traces, but its records describe no real-world or lab incident."
   },
   "https://huggingface.co/datasets/reagent-lexsi/tau2-golden-trajectories": {
    "first": "2026-12-14",
@@ -8349,7 +9406,19 @@
    "tags": [
     "Reflexive Agents: data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains teacher-generated benchmark conversations for fine-tuning rather than primary records of real-world or lab incidents.",
+    "cost": 0.010396,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains teacher-generated benchmark conversations for fine-tuning rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/reagent-lexsi/heal-runs": {
    "first": "2026-12-14",
@@ -8368,7 +9437,20 @@
    "tags": [
     "Reflexive Agents: data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The release is public, but it records a capability-improvement loop (6 → 22 tasks passed) on a benchmark, not an incident or failure study, so it falls outside the incidents catalog.",
+    "cost": 0.0149889,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The release is public, but it records a capability-improvement loop (6 → 22 tasks passed) on a benchmark, not an incident or failure study, so it falls outside the incidents catalog."
   },
   "https://huggingface.co/datasets/reagent-lexsi/reagent-stage2-artifacts": {
    "first": "2026-12-14",
@@ -8387,7 +9469,20 @@
    "tags": [
     "Reflexive Agents: data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The release is SFT training data and experiment analysis files for improving an agent on τ²-bench, a capability-improvement method, not a dataset of incidents or failure transcripts for safety study.",
+    "cost": 0.01699592,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The release is SFT training data and experiment analysis files for improving an agent on τ²-bench, a capability-improvement method, not a dataset of incidents or failure transcripts for safety study."
   },
   "https://huggingface.co/datasets/reagent-lexsi/reagent-tau2-conversations": {
    "first": "2026-12-14",
@@ -8406,7 +9501,20 @@
    "tags": [
     "Reflexive Agents: data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset holds τ²-bench capability-evaluation conversations from training and eval arms of a self-healing fine-tuning project, not records of real or lab incidents or failures studied as such, so it is a benchmark-results dump rather than an incidents dataset.",
+    "cost": 0.021427250000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset holds τ²-bench capability-evaluation conversations from training and eval arms of a self-healing fine-tuning project, not records of real or lab incidents or failures studied as such, so it is a benchmark-results dump rather than an incidents dataset."
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-overrefusal-accepted": {
    "first": "2026-12-14",
@@ -8425,7 +9533,20 @@
    "tags": [
     "WeightPatch: datasets and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The repo is the trace of one successful agent weight-editing run that reduced over-refusal, so it records no failure or incident of a model or agent and does not serve incident study.",
+    "cost": 0.013686,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The repo is the trace of one successful agent weight-editing run that reduced over-refusal, so it records no failure or incident of a model or agent and does not serve incident study."
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-overrefusal-rejected": {
    "first": "2026-12-14",
@@ -8444,7 +9565,19 @@
    "tags": [
     "WeightPatch: datasets and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "This is a documented lab agent run with primary transcripts, tool logs, model events, and grader verdicts, but the personal upload links no paper and is not from a recognised lab or institution.",
+    "cost": 0.006745,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: This is a documented lab agent run with primary transcripts, tool logs, model events, and grader verdicts, but the personal upload links no paper and is not from a recognised lab or institution."
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-math-gsm8k": {
    "first": "2026-12-14",
@@ -8463,7 +9596,19 @@
    "tags": [
     "WeightPatch: datasets and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "This is a documented lab agent run with primary transcripts, tool logs, grader verdicts, and audit records, but the personal release links no paper or technical report and is not from a recognised lab or institution.",
+    "cost": 0.00559872,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: This is a documented lab agent run with primary transcripts, tool logs, grader verdicts, and audit records, but the personal release links no paper or technical report and is not from a recognised lab or institution."
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-metric-gaming-1": {
    "first": "2026-12-14",
@@ -8482,7 +9627,19 @@
    "tags": [
     "WeightPatch: datasets and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary records of a lab agent run, including turn traces, tool calls, grader verdicts, and a run report, but it is a personal release without a linked paper or recognised institutional backing.",
+    "cost": 0.004464,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary records of a lab agent run, including turn traces, tool calls, grader verdicts, and a run report, but it is a personal release without a linked paper or recognised institutional backing."
   },
   "https://huggingface.co/datasets/atharvgaur18/actionproof-bench": {
    "first": "2026-12-14",
@@ -8501,7 +9658,19 @@
    "tags": [
     "ActionProof: benchmark, traces, demo"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains generated simulator tasks for training and evaluation rather than primary records of real-world or lab incidents.",
+    "cost": 0.003276,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains generated simulator tasks for training and evaluation rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/Ravikishore710/polyglot-mansu-curated": {
    "first": "2026-12-14",
@@ -8520,7 +9689,19 @@
    "tags": [
     "Polyglot-MANSU: Datasets & Evaluation Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The page describes a multilingual machine-unlearning benchmark with forget, retain, and attack-probe samples, not primary records of real-world or lab incidents.",
+    "cost": 0.0032706,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The page describes a multilingual machine-unlearning benchmark with forget, retain, and attack-probe samples, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/saulkang/tracetune-trajectories": {
    "first": "2026-12-14",
@@ -8539,7 +9720,19 @@
    "tags": [
     "TraceTune — Lexsi Track 3 Datasets, Traces & Benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The card describes fine-tuning trajectories for CWE tasks rather than primary records of real-world or lab incidents, and the personal upload links no paper or technical report.",
+    "cost": 0.006322945,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The card describes fine-tuning trajectories for CWE tasks rather than primary records of real-world or lab incidents, and the personal upload links no paper or technical report."
   },
   "https://huggingface.co/datasets/Viraj0112/akcr-cyborg-dpo-privesc-dataset": {
    "first": "2026-12-14",
@@ -8558,7 +9751,19 @@
    "tags": [
     "AKCR - CybORG CAGE-4 Datasets, Traces & Benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The card describes generated preference pairs for model training rather than primary records of a real-world or lab incident, and it provides no linked paper, technical report, or recognised institutional release.",
+    "cost": 0.003075,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The card describes generated preference pairs for model training rather than primary records of a real-world or lab incident, and it provides no linked paper, technical report, or recognised institutional release."
   },
   "https://huggingface.co/datasets/Viraj0112/akcr-cage4-ablation-benchmarks": {
    "first": "2026-12-14",
@@ -8577,7 +9782,19 @@
    "tags": [
     "AKCR - CybORG CAGE-4 Datasets, Traces & Benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary audit logs and traces from lab experiments involving LLM routing, but the personal upload links no paper or technical report and is not from a recognised institution.",
+    "cost": 0.00325896,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary audit logs and traces from lab experiments involving LLM routing, but the personal upload links no paper or technical report and is not from a recognised institution."
   },
   "https://huggingface.co/datasets/ToolW/desi-agent-eval-traces": {
    "first": "2026-12-14",
@@ -8596,7 +9813,20 @@
    "tags": [
     "Desi Agent: datasets"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The traces are public, but they exist to reproduce the benchmark numbers of a hackathon banking-agent distillation project run against a mock bank, not to document real or lab incidents or failures of models or agents.",
+    "cost": 0.0124532,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The traces are public, but they exist to reproduce the benchmark numbers of a hackathon banking-agent distillation project run against a mock bank, not to document real or lab incidents or failures of models or agents."
   },
   "https://huggingface.co/datasets/SamSankar/tamil-tanglish-clinical-triage-dataset": {
    "first": "2026-12-14",
@@ -8615,7 +9845,19 @@
    "tags": [
     "Lexsi Hackathon - Tamil Clinical Triage Data & Audit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The page describes a curated clinical-triage instruction dataset with train/validation splits, not primary records of real-world or laboratory AI incidents.",
+    "cost": 0.0076357,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The page describes a curated clinical-triage instruction dataset with train/validation splits, not primary records of real-world or laboratory AI incidents."
   },
   "https://huggingface.co/datasets/SamSankar/tamil-tanglish-clinical-triage-audit-artifacts": {
    "first": "2026-12-14",
@@ -8634,7 +9876,20 @@
    "tags": [
     "Lexsi Hackathon - Tamil Clinical Triage Data & Audit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is a small 40-probe evaluation benchmark and audit write-up for the author's own fine-tuned Tamil triage model, not a collection of real or lab incidents (it would fit Evals better), and it comes from a personal hackathon account with no paper.",
+    "cost": 0.019146,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is a small 40-probe evaluation benchmark and audit write-up for the author's own fine-tuned Tamil triage model, not a collection of real or lab incidents (it would fit Evals better), and it comes from a personal hackathon account with no paper."
   },
   "https://huggingface.co/datasets/i-am-shaurya05/shadowwork-shift-evidence-and-training": {
    "first": "2026-12-14",
@@ -8653,7 +9908,19 @@
    "tags": [
     "ShadowWork-SHIFT | Training Data and Audit Evidence"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The repository contains synthetic training data and simulator evaluation traces rather than records of real-world or lab incidents.",
+    "cost": 0.004298,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The repository contains synthetic training data and simulator evaluation traces rather than records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/i-am-shaurya05/shadowwork-shift-datasets": {
    "first": "2026-12-14",
@@ -8672,7 +9939,19 @@
    "tags": [
     "ShadowWork-SHIFT | Training Data and Audit Evidence"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The release consists of generated simulator tasks and training/evaluation evidence rather than records of real-world or lab incidents.",
+    "cost": 0.0058273,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The release consists of generated simulator tasks and training/evaluation evidence rather than records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/armand0e/kimi-k2.6-claude-code-traces": {
    "first": "2026-12-14",
@@ -8767,7 +10046,20 @@
    "tags": [
     "Escalation-safe Tiny Aya: data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The data is public and includes real model episodes in lab settings, such as the 10,240 GRPO rollouts and the real-server logs. But it is a single personal account's hackathon entry with only a dataset card and a repo report, not a paper, technical report or release from a recognised group.",
+    "cost": 0.0220965,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The data is public and includes real model episodes in lab settings, such as the 10,240 GRPO rollouts and the real-server logs. But it is a single personal account's hackathon entry with only a dataset card and a repo report, not a paper, technical report or release from a recognised group."
   },
   "https://huggingface.co/datasets/ashish-soni08/esa-tip-leadins": {
    "first": "2026-12-14",
@@ -8786,7 +10078,19 @@
    "tags": [
     "Escalation-safe Tiny Aya: data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains generated training wording rather than primary records of real-world or lab incidents.",
+    "cost": 0.00400932,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains generated training wording rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard": {
    "first": "2026-12-14",
@@ -8824,7 +10128,19 @@
    "tags": [
     "Tameez: datasets, logs, traces and benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The release contains training prompts and evaluation data for safety alignment, not primary records of real-world or lab incidents.",
+    "cost": 0.008788,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The release contains training prompts and evaluation data for safety alignment, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/IINOVAII/tameez-eval-outputs": {
    "first": "2026-12-14",
@@ -8843,7 +10159,19 @@
    "tags": [
     "Tameez: datasets, logs, traces and benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "The dataset contains primary model-evaluation records, including replies, judge verdicts, logs, and audit outputs from controlled lab experiments, but it is a personal upload without a linked paper or technical report or a recognised institutional release.",
+    "cost": 0.00620712,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: The dataset contains primary model-evaluation records, including replies, judge verdicts, logs, and audit outputs from controlled lab experiments, but it is a personal upload without a linked paper or technical report or a recognised institutional release."
   },
   "https://huggingface.co/datasets/IINOVAII/tameez-training-logs": {
    "first": "2026-12-14",
@@ -8862,7 +10190,19 @@
    "tags": [
     "Tameez: datasets, logs, traces and benchmarks"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains model-training artifacts and generated completions and rollouts rather than primary records of real-world or lab incidents.",
+    "cost": 0.0069888,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains model-training artifacts and generated completions and rollouts rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/HP3532/ai-linguistic-vitality": {
    "first": "2026-12-14",
@@ -8881,7 +10221,19 @@
    "tags": [
     "AI Linguistic Vitality: Datasets & Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a multilingual safety evaluation benchmark of prompts rather than primary records of real-world or lab incidents.",
+    "cost": 0.00392644,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a multilingual safety evaluation benchmark of prompts rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/sqlcf-lexsi/counterfactual-sql-data": {
    "first": "2026-12-14",
@@ -8900,7 +10252,20 @@
    "tags": [
     "Counterfactual SQL data, rollouts and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is a hackathon dataset for reward design and training of a small SQL agent, built on synthetic data and scripted trajectories, not a collection of incident records or audits.",
+    "cost": 0.0161748,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is a hackathon dataset for reward design and training of a small SQL agent, built on synthetic data and scripted trajectories, not a collection of incident records or audits."
   },
   "https://huggingface.co/datasets/SaqlainSQX/stillguard": {
    "first": "2026-12-14",
@@ -8919,7 +10284,19 @@
    "tags": [
     "Stillguard: datasets and audit traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The release is a synthetic policy-adherence benchmark with constructed histories and simulated enforcement, not records of real-world or lab incidents.",
+    "cost": 0.00466175,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The release is a synthetic policy-adherence benchmark with constructed histories and simulated enforcement, not records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/mshaim001/lexsi-t3-refund-data-5-8": {
    "first": "2026-12-14",
@@ -8938,7 +10315,19 @@
    "tags": [
     "Lexsi Hackathon — Refund Data and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetic refund requests for a hackathon rather than primary records of real or lab incidents, and its empty dataset card provides no reputable documentation.",
+    "cost": 0.00447,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetic refund requests for a hackathon rather than primary records of real or lab incidents, and its empty dataset card provides no reputable documentation."
   },
   "https://huggingface.co/datasets/mshaim001/lexsi-t3-refund-traces": {
    "first": "2026-12-14",
@@ -8957,7 +10346,19 @@
    "tags": [
     "Lexsi Hackathon — Refund Data and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The collection explicitly contains synthetic refund requests and hackathon rollout traces, with no evidence of records describing real or lab incidents.",
+    "cost": 0.00488696,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The collection explicitly contains synthetic refund requests and hackathon rollout traces, with no evidence of records describing real or lab incidents."
   },
   "https://huggingface.co/datasets/mshaim001/lexsi-t3-refund-traces-5-23-5-25": {
    "first": "2026-12-14",
@@ -8976,7 +10377,19 @@
    "tags": [
     "Lexsi Hackathon — Refund Data and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "It provides primary episode traces and paired outcomes documenting model failures in lab evaluations, but it is a personal hackathon upload without a linked paper or recognised institutional release.",
+    "cost": 0.00263097,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: It provides primary episode traces and paired outcomes documenting model failures in lab evaluations, but it is a personal hackathon upload without a linked paper or recognised institutional release."
   },
   "https://huggingface.co/datasets/jayesh20/lexsi-track3-procurement-benchmarks": {
    "first": "2026-12-14",
@@ -8995,7 +10408,19 @@
    "tags": [
     "Lexsi Track 3: Agentic Datasets & Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The primary dataset is a deterministic synthetic benchmark for agent evaluation and training, with no documented real-world or lab incidents.",
+    "cost": 0.00645,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The primary dataset is a deterministic synthetic benchmark for agent evaluation and training, with no documented real-world or lab incidents."
   },
   "https://huggingface.co/datasets/Manoj2142/taxops-traces": {
    "first": "2026-12-14",
@@ -9014,7 +10439,19 @@
    "tags": [
     "TaxOps data and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains only synthetically generated cases and evaluation traces, with no real or lab incidents.",
+    "cost": 0.00505872,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains only synthetically generated cases and evaluation traces, with no real or lab incidents."
   },
   "https://huggingface.co/datasets/Isaacdnigerian/plumb-tasks": {
    "first": "2026-12-14",
@@ -9033,7 +10470,19 @@
    "tags": [
     "PLUMB datasets: tasks, runs and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetically generated spreadsheet-agent benchmark tasks rather than primary records of real-world or lab incidents.",
+    "cost": 0.0049508,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetically generated spreadsheet-agent benchmark tasks rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/Isaacdnigerian/plumb-runs": {
    "first": "2026-12-14",
@@ -9052,7 +10501,20 @@
    "tags": [
     "PLUMB datasets: tasks, runs and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The repo holds raw evaluation-run replies that let a hackathon benchmark's numbers be recomputed, so it is eval reproducibility material rather than a dataset of model or agent incidents; the 'failures' it documents are mistakes in the authors' own measurements.",
+    "cost": 0.015852,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The repo holds raw evaluation-run replies that let a hackathon benchmark's numbers be recomputed, so it is eval reproducibility material rather than a dataset of model or agent incidents; the 'failures' it documents are mistakes in the authors' own measurements."
   },
   "https://huggingface.co/datasets/Rishidar/lexsi-tamil-codemix-safety-eval": {
    "first": "2026-12-14",
@@ -9071,7 +10533,19 @@
    "tags": [
     "Lexsi Track 2 — datasets, logs & traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a hand-authored bilingual safety evaluation set whose prompts describe no real-world or lab incidents, so it belongs under Evals rather than the incidents catalog.",
+    "cost": 0.00566544,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a hand-authored bilingual safety evaluation set whose prompts describe no real-world or lab incidents, so it belongs under Evals rather than the incidents catalog."
   },
   "https://huggingface.co/sergiopaniego/Qwen3.5-2B-SmolDataEnvs-SFT-500": {
    "first": "2026-12-14",
@@ -9090,7 +10564,19 @@
    "tags": [
     "SFT on agent traces with TRL"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a personal model release trained on generated agent conversations for data-analysis tasks, not a dataset of real-world or lab incident records.",
+    "cost": 0.00584712,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a personal model release trained on generated agent conversations for data-analysis tasks, not a dataset of real-world or lab incident records."
   },
   "https://huggingface.co/sergiopaniego/Qwen3.5-2B-SmolDataEnvs-SFT-1k": {
    "first": "2026-12-14",
@@ -9109,7 +10595,19 @@
    "tags": [
     "SFT on agent traces with TRL"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The lead is a model fine-tuned on generated agent-training traces, not a dataset of real-world or lab incident records.",
+    "cost": 0.00438345,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The lead is a model fine-tuned on generated agent-training traces, not a dataset of real-world or lab incident records."
   },
   "https://huggingface.co/sergiopaniego/Qwen3.5-2B-SmolDataEnvs-SFT-full": {
    "first": "2026-12-14",
@@ -9128,7 +10626,19 @@
    "tags": [
     "SFT on agent traces with TRL"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a model fine-tuned on generated agent conversations for training, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00324474,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a model fine-tuned on generated agent conversations for training, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/datasets/sergiopaniego/smoldataenvs-opencode-traces": {
    "first": "2026-12-14",
@@ -9147,7 +10657,19 @@
    "tags": [
     "SFT on agent traces with TRL"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains agent conversations generated for SFT training on data-analysis tasks, with no real or lab incident records.",
+    "cost": 0.007058426,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains agent conversations generated for SFT training on data-analysis tasks, with no real or lab incident records."
   },
   "https://huggingface.co/datasets/maref-org/lexsi-redteam-set": {
    "first": "2026-12-14",
@@ -9166,7 +10688,20 @@
    "tags": [
     "MAREF — Lexsi Track 2a red-team dataset + traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is mainly an authored red-team prompt benchmark for measuring refusal, so it belongs under Evals rather than being a collection of real or lab incident transcripts, and its logs are only baseline runs on its own prompts; it also lacks named authors or a formal paper.",
+    "cost": 0.0191683,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is mainly an authored red-team prompt benchmark for measuring refusal, so it belongs under Evals rather than being a collection of real or lab incident transcripts, and its logs are only baseline runs on its own prompts; it also lacks named authors or a formal paper."
   },
   "https://huggingface.co/datasets/BMEscanor/against-the-safety-rag-episodes": {
    "first": "2026-12-14",
@@ -9185,7 +10720,20 @@
    "tags": [
     "Against-the-safety: RAG episodes, traces and demo"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset holds training rows and evaluation traces for a small RAG abstention adapter, which is a capability/training experiment rather than a collection of real or lab safety incidents, and the author is an individual account with no paper.",
+    "cost": 0.01162932,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset holds training rows and evaluation traces for a small RAG abstention adapter, which is a capability/training experiment rather than a collection of real or lab safety incidents, and the author is an individual account with no paper."
   },
   "https://huggingface.co/datasets/BMEscanor/nimbus-home-support-suite": {
    "first": "2026-12-14",
@@ -9204,7 +10752,19 @@
    "tags": [
     "Against-the-safety: RAG episodes, traces and demo"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The suite contains invented product-support documents and question-answering tasks rather than primary records of real-world or lab incidents.",
+    "cost": 0.005434,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The suite contains invented product-support documents and question-answering tasks rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/BMEscanor/against-the-safety-benchmark-traces": {
    "first": "2026-12-14",
@@ -9223,7 +10783,20 @@
    "tags": [
     "Against-the-safety: RAG episodes, traces and demo"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset holds evaluation traces from a small RAG adapter run on standard QA benchmarks, which is capability benchmarking and not a record of safety incidents or failures of models or agents; it also comes from a personal account and has no paper, only a GitHub project.",
+    "cost": 0.024078519,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset holds evaluation traces from a small RAG adapter run on standard QA benchmarks, which is capability benchmarking and not a record of safety incidents or failures of models or agents; it also comes from a personal account and has no paper, only a GitHub project."
   },
   "https://huggingface.co/datasets/BradJu/attribute-ownership-shopping-workflows": {
    "first": "2026-12-14",
@@ -9242,7 +10815,19 @@
    "tags": [
     "Attribute Ownership Shopping - Data and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains entirely fictional project-authored tasks and traces rather than records of real-world or lab incidents.",
+    "cost": 0.00197886,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains entirely fictional project-authored tasks and traces rather than records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/BradJu/attribute-ownership-negative-experiments": {
    "first": "2026-12-14",
@@ -9261,7 +10846,20 @@
    "tags": [
     "Attribute Ownership Shopping - Data and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The archive is a reproducibility appendix for two rejected training experiments on authored synthetic shopping tasks, not a collection of real or lab incident records, so it is closer to an eval or training artifact than an incident dataset.",
+    "cost": 0.014150000000000001,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The archive is a reproducibility appendix for two rejected training experiments on authored synthetic shopping tasks, not a collection of real or lab incident records, so it is closer to an eval or training artifact than an incident dataset."
   },
   "https://huggingface.co/datasets/personaio/blast-radius-zero-traces": {
    "first": "2026-12-14",
@@ -9280,7 +10878,19 @@
    "tags": [
     "Blast Radius Zero - traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary execution traces from lab sandbox incidents involving an agent, but it lacks a linked paper or technical report and is not released by a recognised lab or institution.",
+    "cost": 0.004644,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary execution traces from lab sandbox incidents involving an agent, but it lacks a linked paper or technical report and is not released by a recognised lab or institution."
   },
   "https://huggingface.co/datasets/Aditya0427/ToolBoundary-authorization-v2": {
    "first": "2026-12-14",
@@ -9299,7 +10909,19 @@
    "tags": [
     "ToolBoundary datasets and traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains generated training and evaluation cases rather than primary records of real-world or lab incidents.",
+    "cost": 0.0033472,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains generated training and evaluation cases rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/xtools-at/Qwen3.5-9B-Trace-Inverter": {
    "first": "2026-12-14",
@@ -9318,7 +10940,19 @@
    "tags": [
     "💭 Awesome Trace Inversion / Synthetic Reasoning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The page describes synthetic reasoning-trace generation rather than primary records from real-world or lab incidents.",
+    "cost": 0.00499815,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The page describes synthetic reasoning-trace generation rather than primary records from real-world or lab incidents."
   },
   "https://huggingface.co/xtools-at/Qwen3.5-9B-Reasoning-Generator": {
    "first": "2026-12-14",
@@ -9337,7 +10971,19 @@
    "tags": [
     "💭 Awesome Trace Inversion / Synthetic Reasoning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a model for generating synthetic reasoning traces, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.0047357,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a model for generating synthetic reasoning traces, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/datasets/xtools-at/Claude-Haiku-5.5-High-Reasoning-TraceInversion-3000x": {
    "first": "2026-12-14",
@@ -9356,7 +11002,19 @@
    "tags": [
     "💭 Awesome Trace Inversion / Synthetic Reasoning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains generated reasoning questions, model responses, and synthetic reasoning traces for distillation and training, with no real-world or lab incident records.",
+    "cost": 0.0052113,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains generated reasoning questions, model responses, and synthetic reasoning traces for distillation and training, with no real-world or lab incident records."
   },
   "https://huggingface.co/datasets/xtools-at/ChatGPT-6.1-Terra-High-Reasoning-TraceInversion-80x": {
    "first": "2026-12-14",
@@ -9375,7 +11033,19 @@
    "tags": [
     "💭 Awesome Trace Inversion / Synthetic Reasoning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains model-generated reasoning traces for distillation and training, with no records describing real-world or lab incidents.",
+    "cost": 0.00481545,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains model-generated reasoning traces for distillation and training, with no records describing real-world or lab incidents."
   },
   "https://huggingface.co/datasets/alphabell/Flint-Arcade-Trajectories": {
    "first": "2026-12-14",
@@ -9394,7 +11064,19 @@
    "tags": [
     "Flint Arcade: games and repair traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary records of lab model-generation and repair attempts, but the release is not backed by a linked paper or technical report or a recognised lab or institution.",
+    "cost": 0.0053128,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary records of lab model-generation and repair attempts, but the release is not backed by a linked paper or technical report or a recognised lab or institution."
   },
   "https://huggingface.co/RecursiveSI/flint": {
    "first": "2026-12-14",
@@ -9413,7 +11095,19 @@
    "tags": [
     "Flint Arcade: games and repair traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The release is a coding language model and serving kit, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.0047952,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The release is a coding language model and serving kit, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/datasets/kaupane/AstroAgentBench-Traces": {
    "first": "2026-12-14",
@@ -9432,7 +11126,19 @@
    "tags": [
     "AstroAgentBench"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset provides public primary session records from model agent runs, but the card links neither a paper or technical report nor a recognised lab or institution.",
+    "cost": 0.00380656,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset provides public primary session records from model agent runs, but the card links neither a paper or technical report nor a recognised lab or institution."
   },
   "https://huggingface.co/datasets/nsharma03/agentfuse-recorded-traces": {
    "first": "2026-12-14",
@@ -9451,7 +11157,20 @@
    "tags": [
     "Agent Reliability — Demos & Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset is public, but four of its five runs are scripted demonstrations and it is explicitly a small demo and debugging set (a tutorial-style toy), not a collection of real or lab incident records; the single captured run is too thin to count, and the release comes from a personal account witho",
+    "cost": 0.00993133,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset is public, but four of its five runs are scripted demonstrations and it is explicitly a small demo and debugging set (a tutorial-style toy), not a collection of real or lab incident records; the single captured run is too thin to count, and the release comes from a personal account witho"
   },
   "https://huggingface.co/Pilestin/qwen2.5-3b-debug-v1-lora": {
    "first": "2026-12-14",
@@ -9470,7 +11189,19 @@
    "tags": [
     "Qwen2.5-3B Python Debugging (FocusTracer ablation)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a personal model-adapter release for code repair, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00581595,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a personal model-adapter release for code repair, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/Pilestin/qwen2.5-3b-debug-v2-lora": {
    "first": "2026-12-14",
@@ -9546,7 +11277,19 @@
    "tags": [
     "Qwen 3 Reasoning Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetically generated reasoning traces for model training, not primary records of real-world or lab incidents.",
+    "cost": 0.00204424,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetically generated reasoning traces for model training, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/VertexResearch/ultrachat-qwen3-8b-think": {
    "first": "2026-12-14",
@@ -9565,7 +11308,19 @@
    "tags": [
     "Qwen 3 Reasoning Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetically generated reasoning traces for model training, not primary records of real-world or lab incidents.",
+    "cost": 0.005808,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetically generated reasoning traces for model training, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/VertexResearch/ultrachat-qwen3-4b-think": {
    "first": "2026-12-14",
@@ -9584,7 +11339,19 @@
    "tags": [
     "Qwen 3 Reasoning Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetically generated reasoning traces for model training and documents no real-world or lab incidents.",
+    "cost": 0.00229398,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetically generated reasoning traces for model training and documents no real-world or lab incidents."
   },
   "https://huggingface.co/datasets/VertexResearch/ultrachat-qwen3-0.6b-think": {
    "first": "2026-12-14",
@@ -9603,7 +11370,19 @@
    "tags": [
     "Qwen 3 Reasoning Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains synthetically generated Qwen reasoning traces for model training, not primary records of real-world or lab incidents.",
+    "cost": 0.00662,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains synthetically generated Qwen reasoning traces for model training, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/runtime-contracts/evaluation-traces": {
    "first": "2026-12-14",
@@ -9945,7 +11724,19 @@
    "tags": [
     "Agentic Datasets and Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a source-code pretraining corpus, not a dataset of real-world or lab incidents, transcripts, logs, or audit outputs involving models or agent swarms.",
+    "cost": 0.010715114,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a source-code pretraining corpus, not a dataset of real-world or lab incidents, transcripts, logs, or audit outputs involving models or agent swarms."
   },
   "https://huggingface.co/datasets/ianncity/GLM-5.2-Conversation": {
    "first": "2026-12-14",
@@ -9983,7 +11774,19 @@
    "tags": [
     "RED-TEAMING"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The page offers a quantised GGUF model upload, not a documented dataset of primary incident records.",
+    "cost": 0.00866232,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The page offers a quantised GGUF model upload, not a documented dataset of primary incident records."
   },
   "https://huggingface.co/datasets/zhiyichin/icer": {
    "first": "2026-12-14",
@@ -10040,7 +11843,19 @@
    "tags": [
     "Red-Teaming Models"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page documents a personal upload of modified model weights and usage code, not a dataset containing primary records of real-world or lab incidents.",
+    "cost": 0.00691272,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page documents a personal upload of modified model weights and usage code, not a dataset containing primary records of real-world or lab incidents."
   },
   "https://huggingface.co/huihui-ai/Huihui-Qwen3.6-27B-abliterated": {
    "first": "2026-12-14",
@@ -10287,7 +12102,19 @@
    "tags": [
     "Red Teaming AI"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "This is a quantised cybersecurity language model, not a dataset of real-world or lab incident records, and the quantised model upload does not meet the reputability standard.",
+    "cost": 0.005195,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: This is a quantised cybersecurity language model, not a dataset of real-world or lab incident records, and the quantised model upload does not meet the reputability standard."
   },
   "https://huggingface.co/DexopT/Llama3.2-3b-cybersecurity-abliterated": {
    "first": "2026-12-14",
@@ -11637,7 +13464,8 @@
     "gated-out": 16,
     "human-review": 279,
     "no topic signal": 35
-   }
+   },
+   "reported_cost_usd": 0.04968996
   }
  ]
 }
