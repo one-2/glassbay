@@ -198,7 +198,11 @@
       return article;
     }
 
-    // The entry page, like a Hugging Face model card.
+    // The entry page, like a Hugging Face model card. The Hugging Face card link joins the other links.
+    const hf = el('a', 'Hugging Face card');
+    hf.href = 'cards/' + catalog + '/' + entry.id + '/README.md';
+    hf.title = 'This entry as a Hugging Face README.md with YAML front matter';
+    links.append(hf);
     body.append(links);
     const details = el('dl');
     for (const [field, name] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
@@ -274,12 +278,6 @@
       wrap.append(table);
       sheet.append(el('h2', 'Results'), wrap);
     }
-    const hf = el('a', 'Hugging Face card');
-    hf.href = 'cards/' + catalog + '/' + entry.id + '/README.md';
-    hf.title = 'This entry as a Hugging Face README.md with YAML front matter';
-    const hfLine = el('p', null, 'links');
-    hfLine.append(hf);
-    sheet.append(hfLine);
     article.append(head, row, body, sheet);
     return article;
   }
