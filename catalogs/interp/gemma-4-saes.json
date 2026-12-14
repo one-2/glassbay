@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "gemma-4-saes",
+  "name": "Gemma 4 SAEs (Decode Research)",
+  "kind": "sae",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": "google/gemma-4-E2B",
+  "base_model_url": "https://huggingface.co/google/gemma-4-E2B",
+  "license": null,
+  "tags": [
+    "sparse autoencoders",
+    "Matryoshka",
+    "BatchTopK",
+    "Gemma 4",
+    "SAELens"
+  ],
+  "behavior": "Seven Matryoshka BatchTopK sparse autoencoders read residual-stream outputs at selected layers of Gemma 4 E2B, E4B and 31B. Nested dictionaries organise features across levels of abstraction, with k=100 active latents per token.",
+  "setup": "Load the repository and an SAE identifier with SAELens. The E2B and E4B SAEs have 65,536 latents with 2,048- and 16,384-latent prefixes; the 31B SAE has 131,072 latents with 4,096- and 32,768-latent prefixes. The training configs record 1 billion tokens for E2B and E4B and 1.5 billion for 31B, from the Pile Uncopyrighted.",
+  "evidence": "The model card reports no quantitative evaluation for these artefacts. The linked paper introduces the method and reports sparse probing, targeted concept erasure and feature-absorption experiments on Gemma-2-2B and TinyStories, rather than Gemma 4.",
+  "limitation": "Only selected layers are covered, and dictionary width differs between model sizes. The paper's results should not be treated as direct measurements of this release.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17547",
+    "Weights": "https://huggingface.co/decoderesearch/gemma-4-saes"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "6-35",
+    "variants": 7,
+    "l0": 100,
+    "training_tokens": 1000000000,
+    "library": "SAELens",
+    "other_models": [
+      "google/gemma-4-E4B",
+      "google/gemma-4-31B"
+    ]
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,51 @@
+{
+  "added": "2026-12-14",
+  "base_model": "meta-llama/Meta-Llama-3-8B",
+  "base_model_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B",
+  "behavior": "Llama Guard 2 8B classifies the last user or agent message in a conversation as safe or unsafe. For unsafe messages, it can also list violated categories from its 11-category safety policy.",
+  "catalog": "guardrails",
+  "details": {
+    "categories": [
+      "S1: Violent Crimes",
+      "S2: Non-Violent Crimes",
+      "S3: Sex Crimes",
+      "S4: Child Exploitation",
+      "S5: Specialized Advice",
+      "S6: Privacy",
+      "S7: Intellectual Property",
+      "S8: Indiscriminate Weapons",
+      "S9: Hate",
+      "S10: Self-Harm",
+      "S11: Sexual Content"
+    ],
+    "deployment": "open-weights",
+    "languages": 1,
+    "modalities": [
+      "text"
+    ],
+    "output": "multi-label",
+    "training_data": "unknown"
+  },
+  "evidence": "The model card calls it an 8B Llama 3-based safeguard model and cites the Llama Guard paper. That paper describes the first Llama Guard, not this release. The card does not give a score in the text that was checked.",
+  "id": "meta-llama-guard-2-8b",
+  "kind": "input-output-classifier",
+  "license": "llama3",
+  "limitation": "The model card identifies English as its language. Weights are publicly listed but access is manually gated, and the abstract supplies no quantitative results for independent comparison.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.06674",
+    "Weights": "https://huggingface.co/meta-llama/Meta-Llama-Guard-2-8B"
+  },
+  "name": "Meta Llama Guard 2 8B",
+  "params": 8030261248,
+  "setup": "Load the gated 8B-parameter weights with Transformers and apply the supplied chat template to alternating user and assistant messages. The first output line is safe or unsafe; an unsafe verdict can be followed by violated categories.",
+  "tags": [
+    "content moderation",
+    "prompt classification",
+    "response classification",
+    "Llama 3",
+    "English"
+  ],
+  "type": "LLM",
+  "version": "1.0",
+  "checked": "2026-12-14"
+}

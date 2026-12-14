@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "olmo-3-saes",
+  "name": "OLMo 3 SAEs (Decode Research)",
+  "kind": "sae",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 7298011136,
+  "base_model": "allenai/Olmo-3-1025-7B",
+  "base_model_url": "https://huggingface.co/allenai/Olmo-3-1025-7B",
+  "license": null,
+  "tags": [
+    "SAE",
+    "Matryoshka",
+    "BatchTopK",
+    "OLMo 3",
+    "SAELens"
+  ],
+  "behavior": "Three Matryoshka BatchTopK sparse autoencoders read residual-stream outputs from OLMo 3 7B. Nested dictionaries of 2,048, 16,384 and 65,536 latents organise features across levels of abstraction.",
+  "setup": "Load decoderesearch/olmo-3-saes with SAELens and select the SAE for layer 4, 16 or 28. Each was trained on 1 billion tokens from the uncopyrighted Pile, with k=100.",
+  "evidence": "The release card reports architecture, width and training tokens but no release-specific quality metrics. The linked paper reports stronger sparse probing and targeted concept-erasure performance for Matryoshka SAEs, but those experiments concern Gemma-2-2B and TinyStories rather than this OLMo release.",
+  "limitation": "Only three layers are covered, and no OLMo-specific reconstruction, sparsity or downstream evaluation is reported on the release card.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17547",
+    "Weights": "https://huggingface.co/decoderesearch/olmo-3-saes"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "4, 16, 28",
+    "variants": 3,
+    "width": 65536,
+    "l0": 100,
+    "training_tokens": 1000000000,
+    "library": "SAELens"
+  },
+  "source": {
+    "authors": [
+      "Bart Bussmann",
+      "Noa Nabeshima",
+      "Adam Karvonen",
+      "Neel Nanda"
+    ],
+    "publication": "preprint"
+  },
+  "checked": "2026-12-14"
+}

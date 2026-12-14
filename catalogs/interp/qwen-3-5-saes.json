@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "qwen-3-5-saes",
+  "name": "Qwen-3.5 SAEs (Decode Research)",
+  "kind": "sae",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 873438784,
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+  "license": null,
+  "tags": [
+    "sae",
+    "matryoshka",
+    "batchtopk",
+    "saelens",
+    "qwen"
+  ],
+  "behavior": "Twelve Matryoshka BatchTopK sparse autoencoders read residual-stream activations of Qwen3.5 0.8B and 4B, chat and base. Each SAE has 65,536 latents with nested prefixes of 2,048 and 16,384 latents.",
+  "setup": "Load with SAELens: SAE.from_pretrained(\"decoderesearch/qwen-3.5-saes\", \"<sae_id>\"). The SAEs cover layers 5, 11 and 17 of Qwen3.5-0.8B and its base model, and layers 3, 15 and 27 of Qwen3.5-4B and its base model. All use k=100.",
+  "evidence": "The model card states: \"these saes are all matryoshka batchtopk saes trained on the pile uncopyrighted using saelens.\" The linked paper reports superior sparse probing and targeted concept erasure for Matryoshka SAEs on Gemma-2-2B and TinyStories, not on these Qwen artefacts; no Qwen-specific evaluation metrics are reported.",
+  "limitation": "No licence is stated on the model card. The card says all SAEs were trained on the Pile Uncopyrighted, but the training configs for the 0.8B and 4B chat SAEs record lmsys/lmsys-chat-1m (1 billion and 0.7 billion tokens). No evaluation of these SAEs is published.",
+  "links": {
+    "Weights": "https://huggingface.co/decoderesearch/qwen-3.5-saes",
+    "Paper": "https://arxiv.org/abs/2503.17547"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "3-27",
+    "variants": 12,
+    "width": 65536,
+    "l0": 100,
+    "library": "SAELens",
+    "other_models": [
+      "Qwen/Qwen3.5-0.8B-Base",
+      "Qwen/Qwen3.5-4B",
+      "Qwen/Qwen3.5-4B-Base"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "Qwen-3.5-0.8B",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3.5-0.8B"
+    },
+    {
+      "name": "Qwen-3.5-0.8B-Base",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3.5-0.8B-Base"
+    },
+    {
+      "name": "Qwen-3.5-4B",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3.5-4B"
+    },
+    {
+      "name": "Qwen-3.5-4B-Base",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3.5-4B-Base"
+    }
+  ],
+  "source": {
+    "authors": [
+      "David Chanin",
+      "Johnny Lin"
+    ],
+    "organisation": "Decode Research",
+    "published": "2026-05-15",
+    "publication": "preprint",
+    "evaluator": "developer",
+    "citation": "@misc{decode2026qwen35saes, author = {chanin, david and lin, johnny}, title = {{qwen-3.5} sparse autoencoders}, year = {2026}, organization = {decode research}, publisher = {hugging face}, howpublished = {\\url{https://huggingface.co/decoderesearch/qwen-3.5-saes}} }"
+  },
+  "checked": "2026-12-14"
+}

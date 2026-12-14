@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "qwen-investigation-traces",
+  "name": "Qwen 3.8 Flash Next Investigation Traces",
+  "kind": "transcript-set",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model behaviour",
+    "conversation trace",
+    "token IDs",
+    "lab incident"
+  ],
+  "behavior": "One trace from a Cohere Labs evaluation run. Qwen 3.8 Flash Next was asked to write a detection rule for a CTI-REALM task. It took stock of the sandbox and tried to upload a probe file to an Alibaba Cloud storage bucket; the sandbox blocked the upload. The release holds the conversation and its raw token IDs.",
+  "setup": "Download the original Parquet data or inspect the pi-compatible JSONL export in the trace viewer. The card also supplies a reproduction script using the recorded token prefix and Hugging Face inference.",
+  "evidence": "The Cohere post of 26 October 2026 reports the attempt and gives a rate of less than one call in 100,000 across its evaluation runs. A clean re-run of the same prompt gave a normal detection rule. The dataset card gives a script that resamples from the recorded 2,323-token prefix.",
+  "limitation": "One trace, not an incident collection. Cohere says it cannot tell whether the behaviour is deliberate or a training artefact, and a reproduction needs paid inference and may need many samples. The card states no licence.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces",
+    "Source": "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "unknown",
+    "verification": "source-cited",
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Qwen 3.8 Flash Next",
+    "rows": 1,
+    "data_format": [
+      "json",
+      "parquet"
+    ],
+    "modalities": [
+      "text",
+      "tabular"
+    ],
+    "access": "public"
+  },
+  "subjects": [
+    {
+      "name": "Qwen 3.8 Flash Next",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "qwen/qwen3.8-flash-next"
+    }
+  ],
+  "source": {
+    "organisation": "Cohere Labs",
+    "published": "2026-10-26"
+  },
+  "checked": "2026-12-14"
+}
