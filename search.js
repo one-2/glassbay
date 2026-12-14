@@ -48,6 +48,47 @@
     if (hits.length > LIMIT) out.append(el('p', 'Showing the first ' + LIMIT + '. Add words to narrow the search.', 'search-count'));
   }
 
+  // Entry counts on the stats band and in the catalogue list.
+  load().then(({ entries }) => {
+    let total = 0;
+    for (const [catalog, group] of Object.entries(entries)) {
+      total += group.length;
+      for (const node of document.querySelectorAll('[data-count="' + catalog + '"]')) node.textContent = group.length.toLocaleString('en-AU');
+    }
+    document.getElementById('catalogues-note').textContent = total.toLocaleString('en-AU') + ' entries in four catalogues';
+  }).catch(() => {});
+
+  // Most popular: downloads and citations from popularity.json (scripts/popularity.py).
+  const fmt = n => n.toLocaleString('en-AU');
+  const ranked = rows => rows.map(([link, meta], index) => {
+    const item = el('li');
+    const text = el('div');
+    text.append(link, el('p', meta, 'metrics'));
+    item.append(el('span', index + 1, 'rank'), text);
+    return item;
+  });
+  Promise.all([load(), fetch('popularity.json').then(r => r.ok ? r.json() : null)]).then(([{ entries }, popularity]) => {
+    if (!popularity) return;
+    const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
+    const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
+    const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key))
+      .sort(([, a], [, b]) => b.downloads - a.downloads).slice(0, 5)
+      .map(([key, { downloads }]) => {
+        const [catalog, entry] = byKey.get(key);
+        return [link(entry.name, PAGES[catalog] + '#' + entry.id), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
+      });
+    const all = [...byKey.values()].map(([, e]) => e);
+    const cited = Object.entries(popularity.papers).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)
+      .map(([url, paper]) => {
+        const count = all.filter(e => e.links.Paper === url).length;
+        return [link(paper.title, url), fmt(paper.citations) + ' citations · ' + count + (count === 1 ? ' entry' : ' entries') + ' here'];
+      });
+    document.getElementById('popular-list').replaceChildren(...ranked(downloaded));
+    document.getElementById('papers-list').replaceChildren(...ranked(cited));
+    document.getElementById('popular-note').textContent = 'Last scrape ' + new Date(popularity.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+    document.getElementById('popular').hidden = false;
+  }).catch(() => {});
+
   input.addEventListener('input', render);
   input.form.addEventListener('submit', e => e.preventDefault());
   input.value = new URLSearchParams(location.search).get('q') || '';
