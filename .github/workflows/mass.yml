@@ -1,0 +1,49 @@
+name: Mass backfill
+# Search, gate and draft catalog entries in one run. See scripts/catalog_mass.py.
+# The run never writes to catalogs/ or to the ledgers in the repo. Download the artifact to review the drafts.
+on:
+  workflow_dispatch:
+    inputs:
+      search_usd:
+        description: Search budget in USD
+        default: '0.4'
+      gate_usd:
+        description: Gate budget in USD
+        default: '0.75'
+      draft_usd:
+        description: Draft budget in USD
+        default: '1'
+permissions:
+  contents: read
+concurrency:
+  group: mass-backfill
+  cancel-in-progress: false
+jobs:
+  mass:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Refuse a total above 5 USD
+        env:
+          SEARCH: ${{ inputs.search_usd }}
+          GATE: ${{ inputs.gate_usd }}
+          DRAFT: ${{ inputs.draft_usd }}
+        run: python3 -c "import os; t = sum(float(os.environ[k]) for k in ('SEARCH', 'GATE', 'DRAFT')); print(f'Total {t:.2f} USD'); assert 0 < t <= 5, 'Total must be above 0 and at most 5 USD'"
+      - name: Search, gate and draft
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SEARCH: ${{ inputs.search_usd }}
+          GATE: ${{ inputs.gate_usd }}
+          DRAFT: ${{ inputs.draft_usd }}
+        run: |
+          python3 scripts/catalog_mass.py "$RUNNER_TEMP/work" \
+            --search-usd "$SEARCH" --gate-usd "$GATE" --draft-usd "$DRAFT" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mass-backfill
+          path: ${{ runner.temp }}/work
+          retention-days: 14
