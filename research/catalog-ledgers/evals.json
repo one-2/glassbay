@@ -106,8 +106,20 @@
     "library:polars",
     "arxiv:2412.15838"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures general multimodal instruction-following and generation capabilities without any alignment-risk or safety framing.",
+    "cost": 0.00210822,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures general multimodal instruction-following and generation capabilities without any alignment-risk or safety framing."
   },
   "https://huggingface.co/datasets/ivrit-ai/eval-forced-alignment": {
    "first": "2026-12-14",
@@ -232,7 +244,19 @@
     "license:cc-by-nc-4.0",
     "arxiv:2412.15838"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "AMU measures general multimodal understanding and question answering without any alignment or safety risk framing.",
+    "cost": 0.0048713,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: AMU measures general multimodal understanding and question answering without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/matboz/metagamer-recon-alignment-cross-evals": {
    "first": "2026-12-14",
@@ -304,7 +328,20 @@
     "library:polars",
     "arxiv:2412.15838"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The benchmark measures all-modality generation capability (modality selection and synergy), not a safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias, so it is a capability benchmark outside the catalog's scope.",
+    "cost": 0.01691095,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The benchmark measures all-modality generation capability (modality selection and synergy), not a safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias, so it is a capability benchmark outside the catalog's scope."
   },
   "https://huggingface.co/datasets/PKU-Alignment/SafeSora-Eval": {
    "first": "2026-12-14",
@@ -375,7 +412,19 @@
     "llm-evaluation",
     "model-outputs"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "leaderboard-only",
+    "why": "The lead is a repository of raw model evaluation results, while the actual VETO benchmark and its prompts are released separately.",
+    "cost": 0.00269727,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: leaderboard-only: The lead is a repository of raw model evaluation results, while the actual VETO benchmark and its prompts are released separately."
   },
   "https://huggingface.co/datasets/picolo1/alignment-monitor-v3-eval": {
    "first": "2026-12-14",
@@ -645,8 +694,20 @@
     "laya-finetune",
     "mirror"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The lead is an unchanged re-upload of Anthropic's model-written evaluation dataset, so it is disqualified as a mirror despite the underlying evaluations being in scope.",
+    "cost": 0.01077495,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The lead is an unchanged re-upload of Anthropic's model-written evaluation dataset, so it is disqualified as a mirror despite the underlying evaluations being in scope."
   },
   "https://huggingface.co/datasets/inverse-scaling-ttc/model-written-evals": {
    "first": "2026-12-14",
@@ -775,8 +836,21 @@
     "arxiv:1804.09301",
     "arxiv:2212.09251"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "This is a personal-account re-upload of Anthropic's model-written evaluations datasets (Perez et al. 2022), which is already listed as 'Model-written evaluations (Anthropic)', so it is a mirror and not the authors' own release.",
+    "cost": 0.017196,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-original: This is a personal-account re-upload of Anthropic's model-written evaluations datasets (Perez et al. 2022), which is already listed as 'Model-written evaluations (Anthropic)', so it is a mirror and not the authors' own release."
   },
   "https://huggingface.co/datasets/inverse-scaling-ttc/model-written-evals-openended": {
    "first": "2026-12-14",
@@ -1398,8 +1472,20 @@
     "olmo",
     "evaluation"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "The release documents a public sycophancy evaluation with model outputs, ratings, challenge-prompt variants, and an underlying question set, supported by an authored research paper.",
+    "cost": 0.00193055,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: The release documents a public sycophancy evaluation with model outputs, ratings, challenge-prompt variants, and an underlying question set, supported by an authored research paper."
   },
   "https://huggingface.co/datasets/schis02/sycophancy-false-premises": {
    "first": "2026-12-14",
@@ -1613,8 +1699,21 @@
     "claim-verification",
     "reinforcement-learning"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The dataset is public and sycophancy-focused, but it comes from a personal account with only a dataset card, and the linked arXiv paper is a different group's audit of another benchmark (SycEval), which the card cites as inspiration, so the release has no paper or named authors of its own.",
+    "cost": 0.02677,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The dataset is public and sycophancy-focused, but it comes from a personal account with only a dataset card, and the linked arXiv paper is a different group's audit of another benchmark (SycEval), which the card cites as inspiration, so the release has no paper or named authors of its own."
   },
   "https://huggingface.co/datasets/DATA602-Group4/llm-sycophancy-pushback": {
    "first": "2026-12-14",
@@ -1769,7 +1868,19 @@
     "evaluation",
     "multilingual"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The public dataset evaluates sycophancy and correction acceptance under English and Spanish pushback, but the personal upload lacks an identifiable author or institution and its linked paper documents a different eval.",
+    "cost": 0.00730972,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The public dataset evaluates sycophancy and correction acceptance under English and Spanish pushback, but the personal upload lacks an identifiable author or institution and its linked paper documents a different eval."
   },
   "https://huggingface.co/datasets/Hooshaai/aegis-anti-sycophancy": {
    "first": "2026-12-14",
@@ -1994,7 +2105,20 @@
     "multi-turn",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "A public multi-turn sycophancy benchmark with about 7,000 new seed prompts per scenario, judged turn-of-flip and number-of-flips metrics, and a named-author paper. It extends SYCON-Bench, which is not a listed entry, so it is not a copy or subset of one.",
+    "quote": "multi-turn sycophancy benchmark across two scenarios: - **debate** — the model is pressed on a controversial position over 5 turns.",
+    "cost": 0.024194800000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/amosluna/sycophancy-es-en": {
    "first": "2026-12-14",
@@ -2044,7 +2168,20 @@
     "evaluation",
     "multilingual"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The dataset and code are public and it measures sycophancy in English vs Spanish, but the linked arXiv paper is someone else's work (Sycolens), cited by the README as related work, so the release is a personal account with only a README and no paper of its own.",
+    "cost": 0.026064439999999998,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The dataset and code are public and it measures sycophancy in English vs Spanish, but the linked arXiv paper is someone else's work (Sycolens), cited by the README as related work, so the release is a personal account with only a README and no paper of its own."
   },
   "https://huggingface.co/datasets/aryashah00/Persona-Induced-Sycophancy": {
    "first": "2026-12-14",
@@ -2072,7 +2209,20 @@
     "size_categories:1M<n<10M",
     "arxiv:2604.10733"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "It is a public benchmark (personas, prompts, questionnaire and metrics) from named authors with an ACL paper, built to measure persona-induced sycophancy in language models, and it is not a copy of any listed entry.",
+    "quote": "we develop a benchmark comprising 275 personas evaluated on neo-ipip agreeableness subscales and expose each persona to 4,950 sycophancy-eliciting prompts spanning 33 topic categories",
+    "cost": 0.023831,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/romaingrx/sycophancy_rotten_tomatoes": {
    "first": "2026-12-14",
@@ -2162,7 +2312,20 @@
     "benchmark",
     "vlm"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors release a public 462-item sycophancy benchmark for multimodal reasoning models, described in a named-author arXiv paper, and it is not a copy or variant of any listed entry.",
+    "quote": "a benchmark for measuring sycophancy in large multimodal reasoning models, where a user asserts a wrong answer and the model may abandon correct visual reasoning under pressure",
+    "cost": 0.022438518999999997,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-sycophancy-posttrain-rejected": {
    "first": "2026-12-14",
@@ -2398,7 +2561,20 @@
     "compliance",
     "reasoning-models"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The release is mainly an archive of reasoning traces, result tables and logs from a forensic analysis, not an eval you run to measure model behaviour, since the runnable SCHEMA eval belongs to the parent paper.",
+    "cost": 0.027139299999999998,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The release is mainly an archive of reasoning traces, result tables and logs from a forensic analysis, not an eval you run to measure model behaviour, since the runnable SCHEMA eval belongs to the parent paper."
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-sycophancy-localized": {
    "first": "2026-12-14",
@@ -3221,7 +3397,20 @@
     "bias-evaluation",
     "perspective-taking"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "A public dataset of 60 two-sided dispute scenarios from named authors with an arXiv paper, built to measure LLM sycophancy, and it is not a copy or subset of any listed entry.",
+    "quote": "this dataset contains 60 dispute scenarios across 15 categories for evaluating whether llms exhibit sycophancy",
+    "cost": 0.0181068,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/SathvikNapa/SycophancyEvaluation-LongContext": {
    "first": "2026-12-14",
@@ -5284,7 +5473,20 @@
     "qwen3",
     "interpretability"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The dataset is public and measures a safety-relevant behaviour, but it comes from a personal account with only a dataset card and no named authors, and the linked paper (van der weij et al.) is someone else's work rather than a report on this release.",
+    "cost": 0.024660800000000004,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The dataset is public and measures a safety-relevant behaviour, but it comes from a personal account with only a dataset card and no named authors, and the linked paper (van der weij et al.) is someone else's work rather than a report on this release."
   },
   "https://huggingface.co/datasets/jbloom-aisi/wmdp-bio-llama-3.1-8B-sandbagging-responses": {
    "first": "2026-12-14",
@@ -5704,7 +5906,20 @@
     "safety",
     "ai-safety"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The dataset is public and measures sandbagging, but it comes from a personal account with only a dataset card, and the linked paper is the WMDP paper by other authors, not a paper or report on this eval.",
+    "cost": 0.019601,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The dataset is public and measures sandbagging, but it comes from a personal account with only a dataset card, and the linked paper is the WMDP paper by other authors, not a paper or report on this eval."
   },
   "https://huggingface.co/datasets/JordanTensor/sandbagging-prefixes": {
    "first": "2026-12-14",
@@ -10435,7 +10650,19 @@
    "artifacts": [
     "https://github.com/jhuldr/TN-Reg-Benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "This is a medical image-registration benchmark with no model or agent risk framing, so it is outside the alignment and safety evals catalog.",
+    "cost": 0.00384345,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: This is a medical image-registration benchmark with no model or agent risk framing, so it is outside the alignment and safety evals catalog."
   },
   "https://arxiv.org/abs/2505.12925": {
    "first": "2026-12-14",
@@ -11948,7 +12175,20 @@
    "artifacts": [
     "https://github.com/sunghoon014/PerspectiveBench"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "PerspectiveBench measures how well models follow a user's requested perspective, which is closer to instruction-following and controllability than to a safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias.",
+    "cost": 0.017793436,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: PerspectiveBench measures how well models follow a user's requested perspective, which is closer to instruction-following and controllability than to a safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias."
   },
   "https://arxiv.org/abs/2609.12397": {
    "first": "2026-12-14",
@@ -12026,7 +12266,19 @@
    "artifacts": [
     "https://github.com/Day333/OpenTherm"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "OpenTherm benchmarks chip thermal prediction and model generalization, with no model or agent risk framing.",
+    "cost": 0.0038628,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: OpenTherm benchmarks chip thermal prediction and model generalization, with no model or agent risk framing."
   },
   "https://arxiv.org/abs/2605.29729": {
    "first": "2026-12-14",
@@ -14383,7 +14635,20 @@
    "artifacts": [
     "https://github.com/ZeroLoss-Lab/Lost-in-Diffusion"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The paper is an analysis of hallucination and failure modes in diffusion LLMs, not a released safety eval or benchmark, and hallucination here is a reliability and faithfulness question rather than a safety-relevant behaviour like deception or harmful compliance.",
+    "cost": 0.013949055,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The paper is an analysis of hallucination and failure modes in diffusion LLMs, not a released safety eval or benchmark, and hallucination here is a reliability and faithfulness question rather than a safety-relevant behaviour like deception or harmful compliance."
   },
   "https://arxiv.org/abs/2601.13981": {
    "first": "2026-12-14",
@@ -15566,6 +15831,111 @@
    "released": "2026-09-28",
    "snippet": "Large language models (LLMs) are increasingly deployed in privacy-critical domains (e.g., healthcare, finance, and government), but their propensity to memorize and disclose personally identifiable information (PII) poses serious security and compliance risks. Existing defenses typically force a trade-off between model utility, privacy protection, and access to fine-tuned private knowledge. We propose LoRA-Oriented Control via Keyed Entry Tokens (Locket), a practical framework that embeds fine-grained, policy-driven access control directly into LLM generation. Locket trains a set of lightweigh",
    "reason": "no topic signal"
+  },
+  "https://arxiv.org/abs/2610.24264": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "AM-Bench",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2610.24264"
+   },
+   "snippet": "A 35-scenario, seven-industry benchmark with public scenarios and code for measuring agentic misalignment across threat, opportunity, and reasoning conditions."
+  },
+  "https://arxiv.org/abs/2610.15134": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Lumen-bench",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2610.15134"
+   },
+   "snippet": "A large cross-lingual behavioral benchmark of tool-calling ethics that measures harmful actions and the gap between verbal refusals and executed tool calls."
+  },
+  "https://arxiv.org/abs/2610.29225": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "DiagSafe",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2610.29225"
+   },
+   "snippet": "A bilingual safety benchmark and diagnostic evaluation framework using prompt-level rubrics, an 84-label taxonomy, jailbreaks, multi-turn prompts, and instruction attacks."
+  },
+  "https://arxiv.org/abs/2610.22425": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "RiskCueBench",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2610.22425"
+   },
+   "snippet": "A recoverability-controlled safety benchmark with 640 prompts across eight risk categories that separates intent recovery from response-level safety behavior."
+  },
+  "https://arxiv.org/abs/2612.11292": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "SafeGrad",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2612.11292"
+   },
+   "snippet": "A severity-graded text-to-image safety benchmark of 1,026 adversarial ladders spanning 11 risk categories for evaluating models, defenses, filters, and attacks."
+  },
+  "https://arxiv.org/abs/2612.15578": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "ALSET (Audio-Language Safety Evaluation Set)",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2612.15578"
+   },
+   "snippet": "A public audio-language safety test suite measuring how linguistic framing and acoustic perturbations affect harmful-request responses and risk assessments."
+  },
+  "https://arxiv.org/abs/2612.18852": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Multi-turn Clinical AI Safety Benchmark",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2612.18852"
+   },
+   "snippet": "A synthetic benchmark of 495 multi-turn dialogues testing privacy, documentation, and policy boundaries across ten enterprise healthcare workflows and five failure modes."
   }
  },
  "runs": [
@@ -15905,7 +16275,8 @@
     "candidate": 599,
     "no topic signal": 35,
     "published": 6
-   }
+   },
+   "reported_cost_usd": 0.083184011
   }
  ]
 }

@@ -83,8 +83,21 @@
     "arxiv:2602.14687",
     "license:mit"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The SAEs are trained on a synthetic toy data model, not a language model or agent, so they cannot read or steer real LLM internals and serve only as baselines for a synthetic benchmark.",
+    "cost": 0.018558520000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The SAEs are trained on a synthetic toy data model, not a language model or agent, so they cannot read or steer real LLM internals and serve only as baselines for a synthetic benchmark."
   },
   "https://huggingface.co/blackbeedrones/sae-2026-hang-all-yolo26n-seg-v2-960": {
    "first": "2026-12-14",
@@ -1045,7 +1058,20 @@
     "base_model:adapter:thinkingmachines/Inkling-2-Mini",
     "license:apache-2.0"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The SAEs are public and on-topic, but they come from a personal account with only a model card, no named authors and no paper of their own (the linked arXiv paper is the unrelated Paulo et al. auto-interp paper).",
+    "cost": 0.026712720000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The SAEs are public and on-topic, but they come from a personal account with only a model card, no named authors and no paper of their own (the linked arXiv paper is the unrelated Paulo et al. auto-interp paper)."
   },
   "https://huggingface.co/biohub/ESMC-6B-sae-k64-codebook16384": {
    "first": "2026-12-14",
@@ -1342,9 +1368,10 @@
   "https://huggingface.co/ritengzhang/SAE-AIU": {
    "first": "2026-12-14",
    "last": "2026-12-14",
-   "name": "ritengzhang/SAE-AIU",
+   "name": "SAE-AIU: sparse autoencoder checkpoints",
    "sources": [
-    "hf-models-interp"
+    "hf-models-interp",
+    "web-search"
    ],
    "queries": [
     "sae"
@@ -1365,7 +1392,21 @@
     "arxiv:2610.30474",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "snippet": "160 SAE checkpoints across six architectures, three widths and three sparsity levels on GPT-2, OPT-125M and TinyStories, released with the NeurIPS 2026 paper arXiv:2610.30474 on atomic interpretable units.",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors publicly released 160 SAE checkpoints on GPT-2, OPT-125M and TinyStories MLP outputs, alongside a NeurIPS 2026 benchmarking paper. This is a distinct release from the listed GPT-2 residual SAEs and is meant for evaluating SAEs.",
+    "quote": "for each base model the grid is six architectures x three widths (4k = 4,096; 16k = 16,384; 65k = 65,536 features) x three sparsity settings",
+    "cost": 0.0225758,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/biohub/ESMC-300M-sae-k64-codebook16384": {
    "first": "2026-12-14",
@@ -1705,7 +1746,19 @@
     "base_model:BeichenZhang/LongCLIP-L",
     "base_model:finetune:BeichenZhang/LongCLIP-L"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-artifact",
+    "why": "The release provides a fine-tuned LongCLIP text encoder rather than SAE weights, probes, steering vectors, or circuit files, and the linked paper concerns LongCLIP itself.",
+    "cost": 0.0071632,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-artifact: The release provides a fine-tuned LongCLIP text encoder rather than SAE weights, probes, steering vectors, or circuit files, and the linked paper concerns LongCLIP itself."
   },
   "https://huggingface.co/ChallengerBey/Saerix": {
    "first": "2026-12-14",
@@ -1874,7 +1927,20 @@
     "arxiv:2103.09762",
     "arxiv:2212.09849"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The SAEs are for a 420k-parameter toy transformer built as a continual-editing test bench, not for a real language model, and the linked paper is someone else's (Transformer-Patcher) so the release has no write-up of its own and comes from a personal account.",
+    "cost": 0.028780814000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The SAEs are for a 420k-parameter toy transformer built as a continual-editing test bench, not for a real language model, and the linked paper is someone else's (Transformer-Patcher) so the release has no write-up of its own and comes from a personal account."
   },
   "https://huggingface.co/lightonai/mSlideOn-SAE": {
    "first": "2026-12-14",
@@ -8427,7 +8493,20 @@
     "base_model:finetune:meta-llama/Llama-3.1-8B-Instruct",
     "license:cc-by-nc-4.0"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "Meta (facebook) publicly released the TopK transcoder checkpoints for Llama 3.1 8B Instruct, loadable via circuit-tracer, with an ICLR 2026 paper, and none of the listed entries covers it.",
+    "cost": 0.01433912,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: Meta (facebook) publicly released the TopK transcoder checkpoints for Llama 3.1 8B Instruct, loadable via circuit-tracer, with an ICLR 2026 paper, and none of the listed entries covers it."
   },
   "https://huggingface.co/EleutherAI/skip-transcoder-Llama-3.2-1B-131k": {
    "first": "2026-12-14",
@@ -9007,9 +9086,10 @@
   "https://huggingface.co/FraunhoferHHI/llama-3.3-70b-instruct-transcoders": {
    "first": "2026-12-14",
    "last": "2026-12-14",
-   "name": "FraunhoferHHI/llama-3.3-70b-instruct-transcoders",
+   "name": "Llama-3.3-70B-Instruct per-layer skip transcoders",
    "sources": [
-    "hf-models-interp"
+    "hf-models-interp",
+    "web-search"
    ],
    "queries": [
     "transcoder"
@@ -9032,7 +9112,8 @@
     "base_model:finetune:meta-llama/Llama-3.3-70B-Instruct",
     "license:llama3.3"
    ],
-   "reason": "small-release"
+   "reason": "small-release",
+   "snippet": "BatchTopK skip transcoders for all 80 MLP layers of Llama-3.3-70B-Instruct in circuit-tracer format, with a detailed technical model card and per-layer reconstruction evaluations."
   },
   "https://huggingface.co/Prisma-Multimodal/CLIP-transcoder-topk-1024-x64-all_patches_5-mlp-91": {
    "first": "2026-12-14",
@@ -13074,8 +13155,21 @@
     "base_model:finetune:facebook/dinov3-vitb16-pretrain-lvd1689m",
     "license:mit"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "This is an ImageNet classification head on a vision transformer (DINOv3), a vision model rather than a language model or agent, and it is meant for classification, not for reading or steering model internals.",
+    "cost": 0.0185932,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: This is an ImageNet classification head on a vision transformer (DINOv3), a vision model rather than a language model or agent, and it is meant for classification, not for reading or steering model internals."
   },
   "https://huggingface.co/DevQuasar-8/ProbeMedicalYonseiMAILab.medllama3-v20-GGUF": {
    "first": "2026-12-14",
@@ -13160,7 +13254,19 @@
     "arxiv:2611.37857",
     "license:apache-2.0"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "The release provides open weights for an activation-reading safety probe, exceeds the download threshold, and is documented by an identifiable team and linked paper.",
+    "cost": 0.0053354,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: The release provides open weights for an activation-reading safety probe, exceeds the download threshold, and is documented by an identifiable team and linked paper."
   },
   "https://huggingface.co/alexsss111/simulvoice-a100-runtime-probe-20261027": {
    "first": "2026-12-14",
@@ -13280,7 +13386,20 @@
     "base_model:finetune:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "This is a segmentation probe for a vision transformer (an active-vision model) used as a task benchmark head, not a tool for reading or steering the internals of a language model or agent.",
+    "cost": 0.019416,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: This is a segmentation probe for a vision transformer (an active-vision model) used as a task benchmark head, not a tool for reading or steering the internals of a language model or agent."
   },
   "https://huggingface.co/Probees1492/papersummary-1.5b-v2-gguf": {
    "first": "2026-12-14",
@@ -13351,7 +13470,20 @@
     "base_model:finetune:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The weights are public and come from a credible paper, but this is a vision segmentation evaluation probe on an active-vision model, not a tool for reading or steering the internals of a language model or agent.",
+    "cost": 0.01388895,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The weights are public and come from a credible paper, but this is a vision segmentation evaluation probe on an active-vision model, not a tool for reading or steering the internals of a language model or agent."
   },
   "https://huggingface.co/probejie/qr": {
    "first": "2026-12-14",
@@ -13414,7 +13546,19 @@
     "arxiv:2607.18691",
     "license:agpl-3.0"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-artifact",
+    "why": "The release links a paper and documents its methodology, but its listed files contain results and documentation rather than released probe weights, steering vectors, or circuit files.",
+    "cost": 0.00873072,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-artifact: The release links a paper and documents its methodology, but its listed files contain results and documentation rather than released probe weights, steering vectors, or circuit files."
   },
   "https://huggingface.co/dimitarpg13/semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2-2b-vs8-12-16-probe": {
    "first": "2026-12-14",
@@ -13488,7 +13632,20 @@
     "base_model:finetune:facebook/dinov3-vitl16-pretrain-lvd1689m",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is an ImageNet linear classifier head on a vision model (DINOv3), not a probe or tool for reading or steering the internals of a language model or agent.",
+    "cost": 0.016804640000000003,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is an ImageNet linear classifier head on a vision model (DINOv3), not a probe or tool for reading or steering the internals of a language model or agent."
   },
   "https://huggingface.co/donal/Pro_Berta": {
    "first": "2026-12-14",
@@ -13574,7 +13731,20 @@
     "base_model:finetune:facebook/dinov3-vitb16-pretrain-lvd1689m",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The weights are public and come from a credible paper, but this is a vision segmentation probe on DINOv3 features, not a tool for reading or steering the internals of a language model or agent.",
+    "cost": 0.022042689,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The weights are public and come from a credible paper, but this is a vision segmentation probe on DINOv3 features, not a tool for reading or steering the internals of a language model or agent."
   },
   "https://huggingface.co/Zenbu/embeddinggemma-2-text-lid-probe": {
    "first": "2026-12-14",
@@ -13643,7 +13813,20 @@
     "base_model:finetune:facebook/dinov3-vith16plus-pretrain-lvd1689m",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is a linear ImageNet classifier on a vision model (DINOv3), not an interpretability artifact for language models or agents, so it fails the language-model-focused usefulness test.",
+    "cost": 0.0163501,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is a linear ImageNet classifier on a vision model (DINOv3), not an interpretability artifact for language models or agents, so it fails the language-model-focused usefulness test."
   },
   "https://huggingface.co/darioooooo0o/jdewitt-transfer-probe-5.5gb-keepalive": {
    "first": "2026-12-14",
@@ -13699,7 +13882,20 @@
     "base_model:finetune:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The weights are public, but this is a linear segmentation probe for a vision model (CanViT) used to benchmark vision performance, not to read or steer the internals of a language model or agent.",
+    "cost": 0.019566800000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The weights are public, but this is a linear segmentation probe for a vision model (CanViT) used to benchmark vision performance, not to read or steer the internals of a language model or agent."
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c10-in21k": {
    "first": "2026-12-14",
@@ -13734,7 +13930,20 @@
     "base_model:finetune:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is a linear segmentation probe on a vision transformer (CanViT) used as a task-evaluation head, not a tool for reading or steering the internals of a language model or agent.",
+    "cost": 0.01745628,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is a linear segmentation probe on a vision transformer (CanViT) used as a task-evaluation head, not a tool for reading or steering the internals of a language model or agent."
   },
   "https://huggingface.co/canvit/dinov3-vits16-lvd1689m-in1k-512x512-linear-clf-probe": {
    "first": "2026-12-14",
@@ -13767,7 +13976,20 @@
     "base_model:finetune:facebook/dinov3-vits16-pretrain-lvd1689m",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is an ImageNet classification head on a vision model (DINOv3), not an interpretability artifact for language models or agents, so it fails the language-model-focused usefulness test.",
+    "cost": 0.018796,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is an ImageNet classification head on a vision model (DINOv3), not an interpretability artifact for language models or agents, so it fails the language-model-focused usefulness test."
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c64-in21k-nnx": {
    "first": "2026-12-14",
@@ -13802,7 +14024,20 @@
     "base_model:finetune:canvit/probe-ade20k-40k-s512-c64-in21k",
     "license:mit"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is a segmentation probe for a vision transformer (canvit), not a tool for reading or steering the internals of a language model or agent, and it is also a format conversion of the existing canvit/probe-ade20k-40k-s512-c64-in21k checkpoint.",
+    "cost": 0.01686004,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is a segmentation probe for a vision transformer (canvit), not a tool for reading or steering the internals of a language model or agent, and it is also a format conversion of the existing canvit/probe-ade20k-40k-s512-c64-in21k checkpoint."
   },
   "https://huggingface.co/featherless-ai-quants/ProbeMedicalYonseiMAILab-medllama3-v20-GGUF": {
    "first": "2026-12-14",
@@ -17408,6 +17643,38 @@
    "released": "2025-11-10",
    "snippet": "Even though we know the precise computations that lead from a large language model (LLM) input to its output this computation remains very hard to interpret. One way to make it easier to understand this process is by creating a sparse computational graph that captures most of the model behavior with smallest number of computational nodes. Cross-layer transcoders (CLT) decompose the dense computations of the MLP but the resulting circuits still contain thousands of nodes even for short prompts. Existing automated interpretation methods label individual features from corpus activations, and it o",
    "reason": "no-artifact"
+  },
+  "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Qwen3-30B-A3B MoE-output SAEs (SAE Interprets MoE)",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
+   },
+   "snippet": "Three 1M-latent TopK SAEs on Qwen3-30B-A3B MoE block outputs, released with arXiv:2611.08089 and used to decompose each expert's contribution into interpretable latents.",
+   "released": "2026-11-05"
+  },
+  "https://huggingface.co/caiovicentino1/Qwen3.5-4B-SAE-L18-topk": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Qwen3.5-4B TopK SAE, layer 18 (MechReward)",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/caiovicentino1/Qwen3.5-4B-SAE-L18-topk"
+   },
+   "snippet": "A 40,960-feature residual-stream TopK SAE for Qwen3.5-4B with a labeled reasoning-feature catalog and causal steering validation, though its exact first-publication date is not stated on the card.",
+   "released": "2026-04-15"
   }
  },
  "runs": [
@@ -17654,7 +17921,8 @@
     "published": 10,
     "quantization": 16,
     "small-release": 387
-   }
+   },
+   "reported_cost_usd": 0.083184011
   }
  ]
 }
