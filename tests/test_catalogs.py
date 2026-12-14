@@ -721,5 +721,16 @@ class Language(unittest.TestCase):
             found["catalogs/spec.json"] = sorted(set(spec_words))
         self.assertEqual(found, {})
 
+
+class SearchBudget(unittest.TestCase):
+    def test_search_stage_refuses_a_budget_without_web_search(self):
+        import catalog_search
+        prompt = "Test data search prompt."
+        cheap, dear = (1e-7, 1e-7), (1e-4, 1e-4)
+        self.assertIn("openrouter:web_search", catalog_search.first_tools(prompt, "testdata/model", 1.0, cheap))
+        catalog_search.check_budget(prompt, "testdata/model", 1.0, cheap)
+        with self.assertRaisesRegex(ValueError, "at least USD"):
+            catalog_search.check_budget(prompt, "testdata/model", 0.01, dear)
+
 if __name__ == "__main__":
     unittest.main()

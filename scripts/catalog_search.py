@@ -8,7 +8,40 @@ import json
 
 from catalog_collect import known_urls
 from common import canonical
-from search_benchmark import check, prompt_for, run_openrouter
+import openrouter
+from search_benchmark import SCHEMA, check, prompt_for, run_openrouter
+
+
+class _Probe(Exception):
+    pass
+
+
+def first_tools(prompt, model, budget, rates):
+    """The tools the agent loop would offer on its first turn. Sends nothing."""
+    seen = {}
+
+    def send(body):
+        seen["tools"] = [t.get("function", {}).get("name") or t.get("type") for t in body["tools"]]
+        raise _Probe
+
+    old = openrouter.MAX_SEARCHES, openrouter.SEARCHES_PER_TURN
+    openrouter.MAX_SEARCHES, openrouter.SEARCHES_PER_TURN = 12, 3  # The values run_openrouter uses.
+    try:
+        openrouter.agent(prompt, SCHEMA, budget, model=model, send=send, rates=rates)
+    except _Probe:
+        pass
+    finally:
+        openrouter.MAX_SEARCHES, openrouter.SEARCHES_PER_TURN = old
+    return seen.get("tools") or []
+
+
+def check_budget(prompt, model, budget, rates):
+    """Raise ValueError when the budget cannot buy a web search turn. Name the smallest budget that can, in steps of USD 0.05."""
+    if "openrouter:web_search" in first_tools(prompt, model, budget, rates):
+        return
+    need = next((b / 100 for b in range(5, 1001, 5) if "openrouter:web_search" in first_tools(prompt, model, b / 100, rates)), None)
+    raise ValueError(f"USD {budget:.2f} cannot buy a web search turn with {model}. "
+                     + (f"Give at least USD {need:.2f} for each catalogue." if need else "No budget up to USD 10 can."))
 
 
 def label_for(url):
@@ -54,6 +87,8 @@ def search_catalog(catalog, ledger, day, days, per_catalog, model, budget, focus
     """One search agent for one catalog. Returns (cost, URLs added). With log_path, write the report, the stats and the model log."""
     known = known_urls()
     prompt = prompt_for(day, days, per_catalog, known, catalogs=[catalog], focus=focus)
+    if run is run_openrouter:
+        check_budget(prompt, model, budget, openrouter.price(model))
     report, stats = run(prompt, model, budget)
     cutoff = (dt.date.fromisoformat(day) - dt.timedelta(days=days)).isoformat()
     items = ((report or {}).get("entries") or {}).get(catalog, [])
