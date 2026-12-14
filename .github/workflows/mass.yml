@@ -39,6 +39,7 @@ jobs:
           DRAFT: ${{ inputs.draft_usd }}
         run: python3 -c "import os; t = sum(float(os.environ[k]) for k in ('SEARCH', 'GATE', 'DRAFT')); print(f'Total {t:.2f} USD'); assert 0 < t <= 5, 'Total must be above 0 and at most 5 USD'"
       - name: Search, gate and draft
+        shell: bash
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           SEARCH: ${{ inputs.search_usd }}
