@@ -15032,7 +15032,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c16-in21k": {
    "first": "2026-12-14",
@@ -15068,7 +15069,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c12-in21k": {
    "first": "2026-12-14",
@@ -15104,7 +15106,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-qkvo-dcan384": {
    "first": "2026-12-14",
@@ -15140,7 +15143,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s1024-c64-abl-baseline": {
    "first": "2026-12-14",
@@ -15213,7 +15217,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-dv3s-512px": {
    "first": "2026-12-14",
@@ -15247,7 +15252,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-dense": {
    "first": "2026-12-14",
@@ -15319,7 +15325,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-fiid-1riid": {
    "first": "2026-12-14",
@@ -15355,7 +15362,8 @@
     "license:mit"
    ],
    "reason": "candidate",
-   "likes": 0
+   "likes": 0,
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-reads": {
    "first": "2026-12-14",
@@ -47159,6 +47167,308 @@
    "human": [],
    "counts": {
     "candidate": 1101,
+    "no topic signal": 183,
+    "no-artifact": 157,
+    "published": 34,
+    "quantization": 22,
+    "small-release": 522
+   }
+  },
+  {
+   "day": "2026-12-14",
+   "mode": "backfill",
+   "coverage": [
+    {
+     "source": "hf-models-interp",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 598
+    },
+    {
+     "source": "arxiv-interp",
+     "kind": "arxiv",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 71
+    },
+    {
+     "source": "hf-models-interp-likes",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 500
+    },
+    {
+     "source": "hf-collections-interp",
+     "kind": "hf-collections",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 579
+    },
+    {
+     "source": "awesome-interp",
+     "kind": "awesome-list",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 346
+    },
+    {
+     "source": "openalex-interp",
+     "kind": "openalex",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 300
+    },
+    {
+     "source": "github-interp",
+     "kind": "github-search",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 95
+    },
+    {
+     "source": "acl-interp",
+     "kind": "acl-anthology",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 115
+    }
+   ],
+   "shortlist": [
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-dv3s-512px",
+     "name": "canvit/probe-ade20k-40k-dv3s-512px",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-dv3s-512px",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 89,
+     "released": "2026-03-15",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "dinov3",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:facebook/dinov3-vits16-pretrain-lvd1689m",
+      "base_model:finetune:facebook/dinov3-vits16-pretrain-lvd1689m",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-qkvo-dcan384",
+     "name": "canvit/probe-ade20k-40k-s512-c32-abl-qkvo-dcan384",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-qkvo-dcan384",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 88,
+     "released": "2026-06-13",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "canvit",
+      "active-vision",
+      "vision-transformer",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:canvit/canvitb16-abl-qkvo-dcan384-2026-03-02",
+      "base_model:finetune:canvit/canvitb16-abl-qkvo-dcan384-2026-03-02",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-vpe",
+     "name": "canvit/probe-ade20k-40k-s512-c32-abl-no-vpe",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-vpe",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 87,
+     "released": "2026-06-13",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "canvit",
+      "active-vision",
+      "vision-transformer",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:canvit/canvitb16-abl-no-vpe-2026-03-03",
+      "base_model:finetune:canvit/canvitb16-abl-no-vpe-2026-03-03",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c12-in21k",
+     "name": "canvit/probe-ade20k-40k-s512-c12-in21k",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c12-in21k",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 87,
+     "released": "2026-04-14",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "canvit",
+      "active-vision",
+      "vision-transformer",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
+      "base_model:finetune:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-s1024-c64-abl-no-vpe",
+     "name": "canvit/probe-ade20k-40k-s1024-c64-abl-no-vpe",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-s1024-c64-abl-no-vpe",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 86,
+     "released": "2026-10-27",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "canvit",
+      "active-vision",
+      "vision-transformer",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:canvit/canvitb16-abl-no-vpe-2026-03-03",
+      "base_model:finetune:canvit/canvitb16-abl-no-vpe-2026-03-03",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c16-in21k",
+     "name": "canvit/probe-ade20k-40k-s512-c16-in21k",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c16-in21k",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 86,
+     "released": "2026-03-16",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "canvit",
+      "active-vision",
+      "vision-transformer",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
+      "base_model:finetune:canvit/canvitb16-add-vpe-pretrain-g128px-s512px-in21k-dv3b16-2026-02-02",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-dv3s-256px",
+     "name": "canvit/probe-ade20k-40k-dv3s-256px",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-dv3s-256px",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 86,
+     "released": "2026-03-15",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "dinov3",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:facebook/dinov3-vits16-pretrain-lvd1689m",
+      "base_model:finetune:facebook/dinov3-vits16-pretrain-lvd1689m",
+      "license:mit"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-fiid-1riid",
+     "name": "canvit/probe-ade20k-40k-s512-c32-abl-no-fiid-1riid",
+     "links": {
+      "Weights": "https://huggingface.co/canvit/probe-ade20k-40k-s512-c32-abl-no-fiid-1riid",
+      "Paper": "https://arxiv.org/abs/2603.22570"
+     },
+     "sources": [
+      "hf-models-interp"
+     ],
+     "downloads": 85,
+     "released": "2026-06-13",
+     "license": "mit",
+     "tags": [
+      "canvit-pytorch",
+      "safetensors",
+      "canvit",
+      "active-vision",
+      "vision-transformer",
+      "ade20k",
+      "linear-probe",
+      "image-segmentation",
+      "dataset:zhoubolei/scene_parse_150",
+      "arxiv:2603.22570",
+      "base_model:canvit/canvitb16-abl-no-fiid-1riid-2026-03-02",
+      "base_model:finetune:canvit/canvitb16-abl-no-fiid-1riid-2026-03-02",
+      "license:mit"
+     ]
+    }
+   ],
+   "human": [],
+   "counts": {
+    "candidate": 1084,
+    "gated-out": 17,
     "no topic signal": 183,
     "no-artifact": 157,
     "published": 34,

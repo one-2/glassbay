@@ -1422,7 +1422,7 @@
    "links": {
     "Source": "https://de.wikipedia.org/wiki/Conne_Island"
    },
-   "snippet": "das Kulturzentrum im Oktober 2016 durch seinen offensiven Umgang mit Vorfällen sexueller Belästigung durch Flüchtlinge. Das im Sommer 2015 eingeführte",
+   "snippet": "bezeichnet. Sie kam beispielsweise auch bei der Kinder- und Jugendwerkstatt (KiJuWe) im besetzten Jugendclub Zoro zum Einsatz. Die Leipziger CDU lehnte diesen",
    "reason": "human-review"
   },
   "https://de.wikipedia.org/wiki/Ring_Christlich-Demokratischer_Studenten": {
@@ -4966,7 +4966,8 @@
    "tags": [
     "AI incident database"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2207.00091": {
    "first": "2026-12-14",
@@ -5166,7 +5167,8 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2506.15740": {
    "first": "2026-12-14",
@@ -5186,7 +5188,8 @@
    "tags": [
     "agent transcripts dataset"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2509.06917": {
    "first": "2026-12-14",
@@ -5520,7 +5523,8 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2512.07850": {
    "first": "2026-12-14",
@@ -5540,7 +5544,8 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2605.03042": {
    "first": "2026-12-14",
@@ -5560,7 +5565,8 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2307.15922": {
    "first": "2026-12-14",
@@ -5600,7 +5606,8 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2604.11641": {
    "first": "2026-12-14",
@@ -5680,7 +5687,8 @@
    "tags": [
     "multi-agent failure traces"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2604.07223": {
    "first": "2026-12-14",
@@ -10546,6 +10554,36 @@
     "Red Teaming"
    ],
    "reason": "candidate"
+  },
+  "https://de.wikipedia.org/wiki/Jeffrey_Goldberg": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Jeffrey Goldberg",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Jeffrey_Goldberg"
+   },
+   "snippet": " „den Vorfall herunterzuspielen“ und griffen Goldberg persönlich an. Der demokratische Senator und Militärexperte Jack Reed hielt den Vorfall für „eines",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Tzuyu": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Tzuyu",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Tzuyu"
+   },
+   "snippet": "Seiten, die hart erkämpften freundlichen Beziehungen wertzuschätzen. Der Vorfall erhielt internationale Aufmerksamkeit, da er sich im Zuge der taiwanischen",
+   "reason": "human-review"
   }
  },
  "runs": [
@@ -11317,6 +11355,287 @@
     "candidate": 267,
     "gated-out": 4,
     "human-review": 277,
+    "no topic signal": 35
+   }
+  },
+  {
+   "day": "2026-12-14",
+   "mode": "backfill",
+   "coverage": [
+    {
+     "source": "aiid-snapshot",
+     "kind": "manual",
+     "review": "human",
+     "status": "not scraped: The GraphQL endpoint returned HTTP 403 for non-browser clients on 2026-12-14. Use the published snapshot or ask the maintainers for access.",
+     "count": 0
+    },
+    {
+     "source": "oecd-aim",
+     "kind": "html",
+     "review": "human",
+     "status": "not scraped: No API checked. Read the public pages at a low rate and respect the site terms.",
+     "count": 0
+    },
+    {
+     "source": "wikipedia-de",
+     "kind": "mediawiki",
+     "review": "human",
+     "status": "bounded sample",
+     "count": 300
+    },
+    {
+     "source": "hf-datasets-incidents",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 12
+    },
+    {
+     "source": "ai-village",
+     "kind": "html",
+     "review": "human",
+     "status": "not scraped: Public site returned HTTP 200 on 2026-12-14. No machine-readable feed checked.",
+     "count": 0
+    },
+    {
+     "source": "openalex-incidents",
+     "kind": "openalex",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 93
+    },
+    {
+     "source": "hf-collections-incidents",
+     "kind": "hf-collections",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 202
+    }
+   ],
+   "shortlist": [
+    {
+     "key": "https://arxiv.org/abs/2505.23836",
+     "name": "Large Language Models Often Know When They Are Being Evaluated",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2505.23836"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 245,
+     "released": "2025-05-28",
+     "snippet": "If AI models can detect when they are being evaluated, the effectiveness of evaluations might be compromised. For example, models could have systematically different behavior during evaluations, leading to less reliable benchmarks for deployment and governance decisions. We investigate whether frontier language models can accurately classify transcripts based on whether they originate from evaluations or real-world deployment, a capability we call evaluation awareness. To achieve this, we construct a diverse benchmark of 1,000 prompts and transcripts from 61 distinct datasets. These span publi",
+     "tags": [
+      "agent transcripts dataset"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2506.15740",
+     "name": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2506.15740"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 154,
+     "released": "2025-06-17",
+     "snippet": "As Large Language Models (LLMs) are increasingly deployed as autonomous agents in complex and long horizon settings, it is critical to evaluate their ability to sabotage users by pursuing hidden objectives. We study the ability of frontier LLMs to evade monitoring and achieve harmful hidden goals while completing a wide array of realistic tasks. We evaluate a broad range of frontier LLMs using SHADE (Subtle Harmful Agent Detection & Evaluation)-Arena, the first highly diverse agent evaluation dataset for sabotage and monitoring capabilities of LLM agents. SHADE-Arena consists of complex pairs ",
+     "tags": [
+      "agent transcripts dataset"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2605.25338",
+     "name": "CausalFlow: Causal Attribution and Counterfactual Repair for LLM Agent Failures",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2605.25338"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 46,
+     "released": "2026-05-25",
+     "snippet": "Large language model (LLM) agents frequently fail on multi-step tasks involving reasoning, tool use, and environment interaction. While such failures are typically logged or retried heuristically, they contain structured signals about where execution broke down. We introduce CausalFlow, an interventional framework that converts failed agent traces into minimal counterfactual repairs and reusable supervision. CausalFlow models execution traces as sequential chains of dependent steps and computes Causal Responsibility Scores(CRS) via step-level counterfactual intervention to identify failure-ind",
+     "tags": [
+      "multi-agent failure traces"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2111.08460",
+     "name": "Enabling Human-Centered AI: A New Junction and Shared Journey Between AI and HCI Communities",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2111.08460"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 46,
+     "released": "2023-01-01",
+     "snippet": "Artificial intelligence (AI) has brought benefits, but it may also cause harm if it is not appropriately developed. Current development is mainly driven by a \"technology-centered\" approach, causing many failures. For example, the AI Incident Database has documented over a thousand AI-related accidents. To address these challenges, a human-centered AI (HCAI) approach has been promoted and has received a growing level of acceptance over the last few years. HCAI calls for combining AI with user experience (UX) design will enable the development of AI systems (e.g., autonomous vehicles, intelligen",
+     "tags": [
+      "AI incident database"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2512.07850",
+     "name": "SABER: Small Actions, Big Errors -- Safeguarding Mutating Steps in LLM Agents",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2512.07850"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 42,
+     "released": "2025-11-26",
+     "snippet": "Despite rapid progress in LLM agents, performance on long-horizon, tool-using tasks remains fragile. To better understand this fragility, we ask a simple question: \\emph{do all actions contribute equally to failure?} Analyzing execution traces on $τ$-Bench (Airline/Retail) and SWE-Bench Verified, we decompose trajectories into \\emph{mutating} (environment-changing) vs.\\ non-mutating steps and formalize \\emph{decisive deviations}, earliest action, level divergences that flip success to failure. A logistic regression reveals that each additional deviation in a mutating action reduces the odds of",
+     "tags": [
+      "multi-agent failure traces"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2605.03042",
+     "name": "ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2605.03042"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 41,
+     "released": "2026-05-04",
+     "snippet": "This report describes ARIS (Auto-Research-in-sleep), an open-source research harness for autonomous research, including its architecture, assurance mechanisms, and early deployment experience. The performance of agent systems built on LLMs depends on both the model weights and the harness around them, which governs what information to store, retrieve, and present to the model. For long-horizon research workflows, the central failure mode is not a visible breakdown but a plausible unsupported success: a long-running agent can produce claims whose evidential support is incomplete, misreported, o",
+     "tags": [
+      "multi-agent failure traces"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2510.04886",
+     "name": "Where Did It All Go Wrong? A Hierarchical Look into Multi-Agent Error Attribution",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2510.04886"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 37,
+     "released": "2025-10-06",
+     "snippet": "Error attribution in Large Language Model (LLM) multi-agent systems presents a significant challenge in debugging and improving collaborative AI systems. Current approaches to pinpointing agent and step level failures in interaction traces - whether using all-at-once evaluation, step-by-step analysis, or binary search - fall short when analyzing complex patterns, struggling with both accuracy and consistency. We present ECHO (Error attribution through Contextual Hierarchy and Objective consensus analysis), a novel algorithm that combines hierarchical context representation, objective analysis-",
+     "tags": [
+      "multi-agent failure traces"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2605.23989",
+     "name": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2605.23989"
+     },
+     "sources": [
+      "openalex-incidents"
+     ],
+     "cited": 31,
+     "released": "2026-04-29",
+     "snippet": "Agentic AI systems—Large Language Models (LLMs) augmented with planning, tool use, memory, and long-horizon interactions—can execute complex tasks autonomously, but their multi-step trajectories introduce new failure modes that challenge trustworthiness. This survey provides a focused examination of trustworthy agentic AI through two core dimensions that are critical for high-risk deployments: Safety and Robustness and Privacy and System Security. For each dimension, we clarify key concepts, identify where risks emerge along the agent workflow, and summarize stage-targeted mitigation strategie",
+     "tags": [
+      "multi-agent failure traces"
+     ]
+    }
+   ],
+   "human": [
+    {
+     "key": "https://de.wikipedia.org/wiki/764_%28Netzwerk%29",
+     "name": "764 (Netzwerk)",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/764_%28Netzwerk%29"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "of serious and organised crime“ über Einflüsse von Internet und Künstlicher Intelligenz auf die Organisierte Kriminalität bezeichnete Europol CVLT als"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/A2A",
+     "name": "A2A",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/A2A"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "A2A steht für: Agent-to-Agent-Protokoll, in Ergänzung zum Model Context Protocol kooperieren KI-Agenten miteinander A2A (Unternehmen), italienisches"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/AI-Alignment",
+     "name": "AI-Alignment",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/AI-Alignment"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "AI-Alignmentforschung ist ein Forschungszweig innerhalb der Forschung zur Künstlichen Intelligenz (KI, engl. AI, artificial intelligence) und zielt darauf ab, KI-Systeme"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Accountable",
+     "name": "Accountable",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Accountable"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "Wort bringt ein Berliner KI-Startup jetzt vor Gericht. Business Insider / Gründerszene, 2026. Anthropic stellt Claude-Agenten für den Finanzsektor vor"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/AfD_Sachsen-Anhalt",
+     "name": "AfD Sachsen-Anhalt",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/AfD_Sachsen-Anhalt"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "offiziellen Ablaufs aufzwingen wollte. Mit dieser Begründung machte Roi den Vorfall öffentlich. Darauf beantragte man den Ausschluss des Abgeordneten Roi,"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Agent",
+     "name": "Agent",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Agent"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "Dialogmarketing Agent (Ökonomie), Akteur innerhalb eines ökonomischen Modells Software-Agent, Computerprogramm, welches selbständig spezifische Aufgaben löst KI-Agent"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Agentic_Process_Automation",
+     "name": "Agentic Process Automation",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Agentic_Process_Automation"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "bezeichnet einen Ansatz der Geschäftsprozessautomatisierung, bei dem KI‑Agenten Ziele entgegennehmen, Zwischenschritte selbstständig planen und mithilfe"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Alfred_Nobel",
+     "name": "Alfred Nobel",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Alfred_Nobel"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "breiige Masse erregte die Aufmerksamkeit der Arbeiter, so dass sie diesen Vorfall später an Nobel meldeten. Diesem gelang hierdurch endlich die ersehnte"
+    }
+   ],
+   "counts": {
+    "candidate": 255,
+    "gated-out": 16,
+    "human-review": 279,
     "no topic signal": 35
    }
   }
