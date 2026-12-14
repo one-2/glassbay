@@ -14,6 +14,7 @@ import argparse
 import datetime as dt
 import json
 import shutil
+import sys
 from pathlib import Path
 
 import catalog_discover
@@ -64,7 +65,11 @@ def gate_stage(work, catalogs, day, usd, count, models, workers=1):
     spent, verdicts = 0.0, {}
     for catalog in catalogs:
         ledger = load(work, catalog)
-        cost, rows = catalog_gate.gate_ledger(catalog, ledger, day, models, usd / len(catalogs), count, workers=workers)
+        try:
+            cost, rows = catalog_gate.gate_ledger(catalog, ledger, day, models, usd / len(catalogs), count, workers=workers)
+        except catalog_gate.StageStopped as stopped:
+            save(work, catalog, ledger)
+            raise catalog_gate.StageStopped(f"gate {catalog}: {stopped}", spent + stopped.spent) from None
         save(work, catalog, ledger)
         spent, verdicts[catalog] = spent + cost, rows
         print(f"gate {catalog}: {sum(v == 'in' for _, v, _ in rows)} in, {sum(v == 'out' for _, v, _ in rows)} out, USD {cost:.3f}", flush=True)
@@ -102,6 +107,11 @@ def draft_stage(work, catalogs, day, usd, lead_usd, count, model, draft=catalog_
                     drafted += stats["drafted"]
                     failed += stats["invalid"]
                     print(f"draft {catalog} {row['name']}: {stats['drafted'] or stats['invalid'] or 'none'}, USD {stats['cost_usd']:.3f}", flush=True)
+                except openrouter.KeyRefused as error:
+                    ledger = load(work, catalog)
+                    ledger["candidates"][row["key"]].pop("attempts", None)  # The lead was not judged, so it keeps its place.
+                    save(work, catalog, ledger)
+                    raise catalog_gate.StageStopped(f"draft {catalog} {row['name']}: {str(error)[:300]}", spent) from None
                 except (RuntimeError, ValueError) as error:
                     failed.append(f"{catalog}/{row['name']}: {str(error)[:200]}")
                     print(f"draft {catalog} {row['name']}: failed: {str(error)[:160]}", flush=True)
@@ -154,22 +164,33 @@ def main():
             shutil.copy(args.ledgers / f"{catalog}.json", args.work / "ledgers" / f"{catalog}.json")
     (args.work / "pending-entries.json").write_text("[]")
     (args.work / "proposals").mkdir(exist_ok=True)
-    costs = {}
-    if args.search_usd:
-        costs["search"], _ = search_stage(args.work, catalogs, day, args.search_usd, args.search_days, args.search_count, args.search_model, args.focus)
-    if args.gate_usd:
-        costs["gate"], _ = gate_stage(args.work, catalogs, day, args.gate_usd, args.gate_count, args.gate_model or GATE_MODELS, args.gate_workers)
-    if args.draft_usd:
-        costs["draft"], drafted, failed = draft_stage(args.work, catalogs, day, args.draft_usd, args.draft_lead_usd, args.draft_count, args.draft_model)
+    costs, stopped = {}, None
+    try:
+        if args.search_usd:
+            costs["search"], _ = search_stage(args.work, catalogs, day, args.search_usd, args.search_days, args.search_count, args.search_model, args.focus)
+        if args.gate_usd:
+            costs["gate"] = 0.0
+            costs["gate"], _ = gate_stage(args.work, catalogs, day, args.gate_usd, args.gate_count, args.gate_model or GATE_MODELS, args.gate_workers)
+        if args.draft_usd:
+            costs["draft"] = 0.0
+            costs["draft"], drafted, failed = draft_stage(args.work, catalogs, day, args.draft_usd, args.draft_lead_usd, args.draft_count, args.draft_model)
+    except catalog_gate.StageStopped as error:
+        # Keep everything done so far: ledgers, drafts and costs. Then exit with an error.
+        stopped = error
+        stage = str(error).split()[0]
+        costs[stage] = costs.get(stage, 0.0) + error.spent
     drafts = sorted(f"{p.parent.name}/{p.stem}" for p in (args.work / "proposals").glob("*/*.json"))
     if args.apply:
         apply_drafts(args.work)
     if args.save_ledgers:
         for catalog in catalogs:
             shutil.copy(args.work / "ledgers" / f"{catalog}.json", args.ledgers / f"{catalog}.json")
-    costs["total"] = round(sum(costs.values()), 4)
-    (args.work / "costs.json").write_text(json.dumps(costs))
+    costs["total"] = round(sum(v for k, v in costs.items() if k != "total"), 4)
+    (args.work / "costs.json").write_text(json.dumps({**costs, "stopped": str(stopped) if stopped else None}))
     print(f"Cost USD {costs}. {len(drafts)} drafts{', applied' if args.apply else ''}: {', '.join(drafts)}")
+    if stopped:
+        print(f"::error::Stopped early, work kept. {stopped}. Raise the OpenRouter key limit, then run again; judged leads are skipped.")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

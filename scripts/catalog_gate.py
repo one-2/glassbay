@@ -84,6 +84,14 @@ Answer with one JSON object, no markdown fences:
 """
 
 
+class StageStopped(Exception):
+    """A stage stopped early and kept its work. `spent` is the cost so far."""
+
+    def __init__(self, message, spent=0.0):
+        super().__init__(message)
+        self.spent = spent
+
+
 class OutOfBudget(Exception):
     pass
 
@@ -214,10 +222,15 @@ def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=ge
     spent, verdicts = 0.0, []
     passed = [r.get("name", k) for k, r in records.items() if r.get("gate", {}).get("verdict") == "in"]
 
+    refused = []
+
     def judge_one(row):
         try:
             return row, gate_lead(catalog, row, models, max(budget - spent, 0), read, send, listed=list(passed))
         except OutOfBudget:
+            return row, None
+        except openrouter.KeyRefused as error:
+            refused.append(str(error))
             return row, None
 
     todo = rows[:count]
@@ -241,6 +254,9 @@ def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=ge
             else:
                 passed.append(row.get("name", row["key"]))
             verdicts.append((row["key"], verdict["verdict"], verdict["reason"]))
+        if refused:
+            # The key limit is spent. The verdicts so far stay on their records. The caller saves the ledger.
+            raise StageStopped(refused[0][:300], spent)
         if spent >= budget or any(v is None for _, v in results):
             break
     return spent, verdicts

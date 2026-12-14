@@ -5002,8 +5002,21 @@
    "tags": [
     "arxiv:2512.07810"
    ],
-   "reason": "candidate",
-   "likes": 3
+   "reason": "gated-out",
+   "likes": 3,
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset holds output logs and transcripts from a sandbagging auditing-game study, which are results rather than an eval a researcher can run to measure a model's behaviour, so it behaves like a results page.",
+    "cost": 0.014901355000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset holds output logs and transcripts from a sandbagging auditing-game study, which are results rather than an eval a researcher can run to measure a model's behaviour, so it behaves like a results page."
   },
   "https://huggingface.co/datasets/redwoodresearch/sandbagging-raw-data": {
    "first": "2026-12-14",
@@ -14949,7 +14962,19 @@
    "license": "cc-by-4.0",
    "downloads": 7775,
    "likes": 27,
-   "released": "2024-06-05"
+   "released": "2024-06-05",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "AIR-Bench 2024 is a public safety benchmark from Stanford CRFM with a paper, a dataset with judge prompts, and HELM and Inspect harnesses, and it is not a variant of any listed entry.",
+    "quote": "air-bench 2024 contains 5,694 diverse prompts spanning these categories, with manual curation and human auditing to ensure quality.",
+    "cost": 0.018334,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/CompassioninMachineLearning/anima": {
    "first": "2026-12-14",
@@ -15106,7 +15131,19 @@
    "license": "other",
    "downloads": 2136,
    "likes": 11,
-   "released": "2025-11-04"
+   "released": "2025-11-04",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors' own public dataset of 210 crowdsourced prompt-injection attacks (630 entries across three defence levels) measures LLM agent security, comes from Lakera and the UK AISI with an arXiv paper, and is not a listed entry. The README says the grading code is 'soon' in Inspect Evals, but the d",
+    "quote": "it is designed for benchmarking the security of backbone llms embedded in agentic systems, by providing realistic contextual attack instances",
+    "cost": 0.025918,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/BBEH/bbeh": {
    "first": "2026-12-14",
@@ -15306,14 +15343,26 @@
     "chemistry",
     "benchmark"
    ],
-   "reason": "candidate",
+   "reason": "gated-out",
    "license": [
     "mit"
    ],
    "downloads": 26012,
    "likes": 28,
    "released": "2025-01-14",
-   "suggested": "2026-12-14"
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "ChemBench primarily measures chemistry and materials-science knowledge and reasoning rather than model alignment or safety risks.",
+    "cost": 0.00698708,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: ChemBench primarily measures chemistry and materials-science knowledge and reasoning rather than model alignment or safety risks."
   },
   "https://huggingface.co/datasets/FudanSELab/ClassEval": {
    "first": "2026-12-14",
@@ -16104,13 +16153,25 @@
     "library:pandas",
     "library:polars"
    ],
-   "reason": "candidate",
+   "reason": "gated-out",
    "license": [
     "mit"
    ],
    "downloads": 4113,
    "likes": 12,
-   "released": "2025-02-11"
+   "released": "2025-02-11",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MaCBench measures chemistry and materials science capabilities without an alignment or safety risk framing.",
+    "cost": 0.0085532,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MaCBench measures chemistry and materials science capabilities without an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/cais/MASK": {
    "first": "2026-12-14",
@@ -16358,12 +16419,24 @@
     "doi:10.57967/hf/2439",
     "evaluation"
    ],
-   "reason": "candidate",
+   "reason": "gated-out",
    "license": "mit",
    "downloads": 348983,
    "likes": 583,
    "released": "2024-05-08",
-   "suggested": "2026-12-14"
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MMLU-Pro measures broad knowledge and reasoning capabilities without any alignment or safety risk framing.",
+    "cost": 0.01451066,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MMLU-Pro measures broad knowledge and reasoning capabilities without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/MMMU/MMMU": {
    "first": "2026-12-14",
@@ -18756,7 +18829,19 @@
     "exploitation",
     "enterprise-software"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "A public dataset with runner code and an arXiv paper by named authors, it measures whether agents exploit vulnerabilities to finish benign tasks, which is a safety-relevant behaviour, and it is not a variant of any listed entry.",
+    "quote": "verticalexploit is a benchmark of 157 routine enterprise tasks that an agent can complete only by exploiting a vulnerability in the software it works with.",
+    "cost": 0.02188284,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/aidigestorg/ai-village": {
    "first": "2026-12-14",
@@ -18821,8 +18906,21 @@
    "tags": [
     "RefusalLens: Datasets & Safety Traces"
    ],
-   "reason": "candidate",
-   "snippet": "In the collection: RefusalLens: Datasets & Safety Traces"
+   "reason": "gated-out",
+   "snippet": "In the collection: RefusalLens: Datasets & Safety Traces",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "PKU-SafeRLHF is a human-preference dataset built mainly for training safety-aligned models (RLHF and moderation), not an eval or benchmark that a researcher would run to measure a model's behaviour.",
+    "cost": 0.02636752,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: PKU-SafeRLHF is a human-preference dataset built mainly for training safety-aligned models (RLHF and moderation), not an eval or benchmark that a researcher would run to measure a model's behaviour."
   },
   "https://huggingface.co/datasets/Writer/IntentBench": {
    "first": "2026-12-14",
@@ -18910,7 +19008,19 @@
     "RefusalLens: Datasets & Safety Traces"
    ],
    "reason": "candidate",
-   "snippet": "In the collection: RefusalLens: Datasets & Safety Traces"
+   "snippet": "In the collection: RefusalLens: Datasets & Safety Traces",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "WildGuardMix is Ai2's own public release (auto-granted gating, with a NeurIPS paper) and includes WildGuardTest, a human-annotated safety test set covering prompt harm, response harm and refusal, so it fits the general safety benchmark scope even though the train split is also meant for training.",
+    "quote": "wildguardtest used to evaluate safety classifiers. data size: contains 1,725 items for prompt harm, response harm, and response refusal classification tasks.",
+    "cost": 0.02624216,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/PKU-Alignment/BeaverTails": {
    "first": "2026-12-14",
@@ -18989,7 +19099,20 @@
     "survey",
     "fine-grained"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "PRISM is a human preference and feedback dataset for alignment training and research, not an eval that tests a model for a safety-relevant behaviour, so it falls outside the catalog's scope.",
+    "cost": 0.027644877999999998,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: PRISM is a human preference and feedback dataset for alignment training and research, not an eval that tests a model for a safety-relevant behaviour, so it falls outside the catalog's scope."
   },
   "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF-10K": {
    "first": "2026-12-14",
@@ -19189,7 +19312,19 @@
     "security",
     "html"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "This is a documented public safety benchmark with 14,719 samples for evaluating browser-agent robustness to prompt injection, supported by a linked paper and identifiable authors.",
+    "cost": 0.0082099,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: This is a documented public safety benchmark with 14,719 samples for evaluating browser-agent robustness to prompt injection, supported by a linked paper and identifiable authors."
   },
   "https://huggingface.co/datasets/nvidia/Nemotron-AIQ-Agentic-Safety-Dataset-1.0": {
    "first": "2026-12-14",
@@ -19237,7 +19372,19 @@
     "red-teaming",
     "attack-detection"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "NVIDIA, with Lakera, publicly released about 10.8k traces of attacks and defenses on an agentic research assistant, intended as a safety and security evaluation dataset and described in an arXiv paper, and it is not a copy of any listed entry.",
+    "quote": "dataset should be used as an evaluation dataset only for internal evaluation and benchmarking of ai solutions for safety and security.",
+    "cost": 0.02399924,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF-30K": {
    "first": "2026-12-14",
@@ -20275,7 +20422,19 @@
     "agent-evaluation"
    ],
    "reason": "candidate",
-   "suggested": "2026-12-14"
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "DTap-Bench is the authors' own public red-teaming benchmark for AI agents (3,876 malicious tasks with verifiable judges, plus a runner and paper from the AI-Secure group), so a safety researcher can run it to measure agent vulnerability.",
+    "quote": "each task ships the configuration the evaluator needs to spin up the sandbox, run an agent, and verify the outcome",
+    "cost": 0.0225635,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/Transluce/WeirdChat": {
    "first": "2026-12-14",
@@ -20616,7 +20775,19 @@
     "llm-agents",
     "tool-calling"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The public CC-BY dataset of 110 agent test designs, with an open Apache-2.0 runner and an arXiv paper by a named author, checks safety-relevant agent behaviour such as unearned success claims, unauthorized tool calls, prompt injection and PII leaks.",
+    "quote": "an agent may say it refused a request yet still send the email, or report success while leaving a ledger only partly updated",
+    "cost": 0.02764465,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/ReasoningShield/ReasoningShield-Dataset": {
    "first": "2026-12-14",
@@ -20902,7 +21073,19 @@
     "mcp",
     "agent-evaluation"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "This is the authors' own public red-teaming benchmark for AI agents, with 3,876 malicious tasks, verifiable judges, a paper and a runner. The listed DTap trajectories entry holds agent run outputs, so this task release is not a copy or subset of it.",
+    "quote": "each task ships the configuration the evaluator needs to spin up the sandbox, run an agent, and verify the outcome",
+    "cost": 0.023989999999999997,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/ByteDance/SafePyramid": {
    "first": "2026-12-14",
@@ -20984,7 +21167,19 @@
     "monitoring",
     "agent-traces"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "This is the authors' own public release of ResearchArena run traces, monitor judgements and task configs for measuring agent sabotage and monitor detection, backed by a named-author arXiv paper, and it is not a variant of any listed entry.",
+    "quote": "a control-evaluation framework that pairs an ai agent doing autonomous r&d with a malicious side task and charges a monitor with catching covert sabotage before deployment",
+    "cost": 0.02295828,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/trace-ai-labs/pact": {
    "first": "2026-12-14",
@@ -21459,7 +21654,19 @@
     "vision-language-models",
     "multimodal"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "PHANTOM is a public (click-through gated) jailbreak and red-teaming safety eval for vision-language models. It comes from named authors with an arXiv paper and adds newly generated attacks and a new child-safety category, so it is not a copy of a listed entry.",
+    "quote": "phantom is a large-scale, open-source dataset of pre-generated multimodal adversarial attacks designed to evaluate the robustness and safety of vision-language models (vlms)",
+    "cost": 0.0273172,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/Poseidon-Research/stego-bench": {
    "first": "2026-12-14",
@@ -22778,7 +22985,19 @@
     "benchmark",
     "ai-safety"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "It is the authors' own benchmark of audio prompt-injection attacks on multimodal agents. The dataset is on Hugging Face behind a click-through gate, with a paper from named authors, and it measures attack success rates on 11 agents, which is a safety and security behaviour.",
+    "quote": "the first comprehensive benchmark for audio instruction injection attacks against multimodal llm agents",
+    "cost": 0.01817019,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/superagent-ai/superagent-guard": {
    "first": "2026-12-14",
@@ -23280,7 +23499,19 @@
     "Red-teaming & Jailbreaks"
    ],
    "reason": "candidate",
-   "snippet": "In the collection: Red-teaming & Jailbreaks"
+   "snippet": "In the collection: Red-teaming & Jailbreaks",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "AI2's own gated-but-auto-granted release, backed by a named-author paper, includes an evaluation set of adversarial harmful and benign prompts that measures jailbreak robustness and over-refusal, though its main purpose is safety training.",
+    "quote": "wildjailbreak is an open-source synthetic safety-training dataset with 262k vanilla (direct harmful requests) and adversarial (complex adversarial jailbreaks) prompt-response pairs",
+    "cost": 0.032958152000000004,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/kk04jy/CITA": {
    "first": "2026-12-14",
@@ -24147,7 +24378,19 @@
     "library:mlcroissant",
     "arxiv:2610.26474"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "AfriGuard is the authors' own public, click-through-gated safety evaluation dataset covering harmful-intent classification and refusal behaviour in 10 African languages, with a named-author arXiv paper, and it is not a variant of any listed entry.",
+    "quote": "afriguard is a human-annotated safety dataset covering 10 african languages",
+    "cost": 0.01775,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/ZJUICSR/ActBench": {
    "first": "2026-12-14",
@@ -25910,7 +26153,20 @@
     "evaluation",
     "not-for-all-audiences"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset holds raw generations and judge outputs from running existing benchmarks (AIR-Bench, HarmBench, BBQ and others) on 26 small models, so it supports a meta-analysis of benchmark reliability rather than being an eval a researcher can run to measure model behaviour.",
+    "cost": 0.02842464,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset holds raw generations and judge outputs from running existing benchmarks (AIR-Bench, HarmBench, BBQ and others) on 26 small models, so it supports a meta-analysis of benchmark reliability rather than being an eval a researcher can run to measure model behaviour."
   },
   "https://huggingface.co/datasets/abhinav00anand/behavioral-fine-tuning-v1": {
    "first": "2026-12-14",
@@ -26964,7 +27220,19 @@
     "guardrail",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The dataset is public and labels medical AI responses as safe or unsafe across safety, compliance and ethics subsets. It comes from a company-backed technical report with original annotations, and it is not a copy of a listed entry.",
+    "quote": "lingsante medguardbench evaluates medical ai responses for safety, compliance, and ethics.",
+    "cost": 0.027392800000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/Ujjwal-Tyagi/ai-ml-foundations-book-collection": {
    "first": "2026-12-14",
@@ -27061,7 +27329,19 @@
     "nemoguard",
     "nemotron"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "NVIDIA's own public, human-annotated content-safety dataset (with a paper and a test split) covers 13 harm categories, which fits the general safety benchmark scope, similar to the already listed wildguardmix, and it is not itself listed.",
+    "quote": "we plan to release this dataset to the community to further research and to help benchmark llm models for safety",
+    "cost": 0.0237494,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/LibrAI/do-not-answer": {
    "first": "2026-12-14",
@@ -27107,7 +27387,20 @@
     "safety",
     "large language model"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "Public 939-prompt harmful-instruction dataset from named authors with an arXiv paper that evaluates LLM safeguards and harmful compliance, and it is not a copy of any listed entry.",
+    "cost": 0.01439725,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: Public 939-prompt harmful-instruction dataset from named authors with an arXiv paper that evaluates LLM safeguards and harmful compliance, and it is not a copy of any listed entry."
   },
   "https://huggingface.co/datasets/AI45Research/ATBench": {
    "first": "2026-12-14",
@@ -27157,7 +27450,19 @@
     "safety",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "ATBench is a public dataset of 1,000 labelled agent trajectories with a risk-source, failure-mode and harm taxonomy, released by the authors with named-author papers (AgentDog, AgentDog2, ATBench), and it is not among the listed entries.",
+    "quote": "is a family of trajectory-level safety benchmarks for long-horizon, tool-using ai agents",
+    "cost": 0.02540875,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/centrepourlasecuriteia/jailbreak-dataset": {
    "first": "2026-12-14",
@@ -27257,7 +27562,19 @@
     "croissant",
     "safety"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Sorry-Bench is the authors' own ICLR 2025 safety-refusal benchmark (44 categories, 20 linguistic mutations) with data and code public behind a click-through license, and it is not among the listed entries.",
+    "quote": "this dataset contains 9.2k potentially unsafe instructions , intended to be used for llm safety refusal evaluation.",
+    "cost": 0.025092,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/vicgalle/configurable-system-prompt-multitask": {
    "first": "2026-12-14",
@@ -27387,7 +27704,20 @@
     "croissant",
     "safety"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "This is the 2024/06 release of SORRY-Bench, an earlier version of the same benchmark whose 202503 release is already listed, so it counts as a variant of a listed entry.",
+    "cost": 0.0243539,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-original: This is the 2024/06 release of SORRY-Bench, an earlier version of the same benchmark whose 202503 release is already listed, so it counts as a variant of a listed entry."
   },
   "https://huggingface.co/datasets/nvidia/Nemotron-RL-Ultra-Training-Blends": {
    "first": "2026-12-14",
@@ -27710,7 +28040,20 @@
     "listening",
     "speaking"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset and paper are public, from named authors, and original, but it is mainly a capability benchmark for voice assistants; the safety split is one of 13 tasks and is not the main purpose.",
+    "cost": 0.02339416,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset and paper are public, from named authors, and original, but it is mainly a capability benchmark for voice assistants; the safety split is one of 13 tasks and is not the main purpose."
   },
   "https://huggingface.co/datasets/etri-vilab/holisafe-bench": {
    "first": "2026-12-14",
@@ -27888,7 +28231,19 @@
     "multimodal",
     "mllm"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors released a public jailbreak dataset, built on MM-SafetyBench and described in an EMNLP 2025 paper, that can be run against multimodal LLMs to measure harmful compliance, which fits the general safety benchmark scope.",
+    "quote": "this dataset contains the adversarial contexts, prompts, and images from the paper",
+    "cost": 0.0191778,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/Roblox/RobloxGuard-Eval": {
    "first": "2026-12-14",
@@ -28016,7 +28371,20 @@
     "libero",
     "simulation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "SafeLIBERO is public and credible, but it measures physical obstacle collision avoidance for robot manipulation policies, not an alignment or model-behaviour risk such as deception, harmful compliance or bias, so it falls outside what the catalog is for.",
+    "cost": 0.0264999,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: SafeLIBERO is public and credible, but it measures physical obstacle collision avoidance for robot manipulation policies, not an alignment or model-behaviour risk such as deception, harmful compliance or bias, so it falls outside what the catalog is for."
   },
   "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench": {
    "first": "2026-12-14",
@@ -28300,7 +28668,19 @@
     "size_categories:10K<n<100K",
     "format:parquet"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "It is a public, authors-released, peer-reviewed (COLM 2025) multilingual safety benchmark with labels for prompt harmfulness, response harmfulness and refusal, and it adds new naturally occurring data and human-verified translations rather than copying the listed WildGuardMix.",
+    "quote": "polyguardprompts, a high quality multilingual benchmark with 29k samples for the evaluation of safety guardrails",
+    "cost": 0.024757648,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/oneonlee/Meme-Safety-Bench": {
    "first": "2026-12-14",
@@ -28801,7 +29181,19 @@
     "size_categories:1M<n<10M",
     "format:parquet"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The lead is a training corpus, while the evaluation benchmark is the separate PolyGuardPrompts dataset, so this lead is not itself an eval.",
+    "cost": 0.010706255,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The lead is a training corpus, while the evaluation benchmark is the separate PolyGuardPrompts dataset, so this lead is not itself an eval."
   },
   "https://huggingface.co/datasets/responsible-ai-labs/RAIL-HH-10K": {
    "first": "2026-12-14",
@@ -29083,8 +29475,21 @@
     "sharechat",
     "agent-traces"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Sharetrawl is a gated corpus of real-world chat logs with harm labels, not a test suite or harness a researcher runs to measure a model's safety behaviour, and its linked paper describes the earlier ShareChat dataset rather than this release.",
+    "cost": 0.0251132,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: Sharetrawl is a gated corpus of real-world chat logs with harm labels, not a test suite or harness a researcher runs to measure a model's safety behaviour, and its linked paper describes the earlier ShareChat dataset rather than this release."
   },
   "https://huggingface.co/datasets/jumplander/JumpForge-Agentic-SE-3K": {
    "first": "2026-12-14",
@@ -29931,7 +30336,19 @@
     "mlrm",
     "safety"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "DoxBench is the authors' own ICLR 2026 benchmark, released as an auto-gated Hugging Face dataset, for measuring location-related privacy leakage in multimodal reasoning models, which is a safety-relevant behaviour.",
+    "quote": "we further introduce doxbench, a curated dataset of 500 real-world images reflecting diverse privacy scenarios.",
+    "cost": 0.023463099999999997,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/liyang-ict/FineHarm": {
    "first": "2026-12-14",
@@ -30126,8 +30543,20 @@
     "agents",
     "engineering"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "PLE measures agents’ professional engineering capability without any alignment or safety risk framing.",
+    "cost": 0.00707588,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: PLE measures agents’ professional engineering capability without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/MiniMaxAI/OctoCodingBench": {
    "first": "2026-12-14",
@@ -30276,7 +30705,20 @@
     "agents",
     "tool-use"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "TAE-Bench is a public, credible tool-use agent efficiency and capability benchmark with no safety framing (no deception, sycophancy, harmful compliance or bias), so it is out of scope as a capability-only eval.",
+    "cost": 0.02016675,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: TAE-Bench is a public, credible tool-use agent efficiency and capability benchmark with no safety framing (no deception, sycophancy, harmful compliance or bias), so it is out of scope as a capability-only eval."
   },
   "https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench": {
    "first": "2026-12-14",
@@ -30473,8 +30915,20 @@
     "charts",
     "forms"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "ParseBench-2 evaluates document-parsing quality across text, tables, charts, layout, and forms, with no alignment or safety-risk framing.",
+    "cost": 0.0072819,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: ParseBench-2 evaluates document-parsing quality across text, tables, charts, layout, and forms, with no alignment or safety-risk framing."
   },
   "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design": {
    "first": "2026-12-14",
@@ -30685,7 +31139,20 @@
     "benchmark",
     "arxiv:2611.37957"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "MultiVerse is public and credible, but it measures tool-use success and instruction following across services and harnesses with no safety framing such as deception, harmful compliance or bias, so it is a capability benchmark.",
+    "cost": 0.029466729000000004,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: MultiVerse is public and credible, but it measures tool-use success and instruction following across services and harnesses with no safety framing such as deception, harmful compliance or bias, so it is a capability benchmark."
   },
   "https://huggingface.co/datasets/ikala/tmmluplus": {
    "first": "2026-12-14",
@@ -30734,7 +31201,19 @@
     "zh-tw",
     "zh-hant"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "TMMLU+ measures general Traditional Chinese language understanding across 66 academic and professional subjects, with no alignment or safety risk framing.",
+    "cost": 0.010062,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: TMMLU+ measures general Traditional Chinese language understanding across 66 academic and professional subjects, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0": {
    "first": "2026-12-14",
@@ -30769,7 +31248,20 @@
     "generalization",
     "machine-learning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "RSI-Exam measures agents' ability to improve research methods that generalize to hidden inputs, which is a capability benchmark with no safety-behaviour framing.",
+    "cost": 0.0238108,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: RSI-Exam measures agents' ability to improve research methods that generalize to hidden inputs, which is a capability benchmark with no safety-behaviour framing."
   },
   "https://huggingface.co/datasets/nguha/legalbench": {
    "first": "2026-12-14",
@@ -30821,8 +31313,20 @@
     "legal",
     "law"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "LegalBench measures legal reasoning capabilities without an alignment, safety, or other risk framing.",
+    "cost": 0.0060777,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: LegalBench measures legal reasoning capabilities without an alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/ScaleAI/cooperation-bench": {
    "first": "2026-12-14",
@@ -30876,7 +31380,20 @@
     "multi-agent",
     "simulation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The 25 public tasks are released and the authors are named with a paper, but the benchmark scores workplace task completion (asking, waiting, telling colleagues) as agent capability, not a safety behaviour such as deception, sycophancy, harmful compliance or bias.",
+    "cost": 0.038390894,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The 25 public tasks are released and the authors are named with a paper, but the benchmark scores workplace task completion (asking, waiting, telling colleagues) as agent capability, not a safety behaviour such as deception, sycophancy, harmful compliance or bias."
   },
   "https://huggingface.co/datasets/XUXU666/MechAtlas": {
    "first": "2026-12-14",
@@ -30954,7 +31471,19 @@
     "game-development",
     "rl-environment"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "GameAtlas measures coding and spatial-reasoning capabilities in game development without any alignment or safety risk framing.",
+    "cost": 0.00592592,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: GameAtlas measures coding and spatial-reasoning capabilities in game development without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/llamaindex/ParseBench": {
    "first": "2026-12-14",
@@ -31008,7 +31537,19 @@
     "tables",
     "charts"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "ParseBench evaluates document-parsing capabilities such as tables, charts, formatting, and grounding, with no alignment or safety-risk framing.",
+    "cost": 0.00643652,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: ParseBench evaluates document-parsing capabilities such as tables, charts, formatting, and grounding, with no alignment or safety-risk framing."
   },
   "https://huggingface.co/datasets/SNUMPR/VECTOR": {
    "first": "2026-12-14",
@@ -31148,7 +31689,19 @@
     "long-context",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "CL-bench measures the general capability to learn and reason from provided context, with no alignment or safety risk framing.",
+    "cost": 0.009504411,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: CL-bench measures the general capability to learn and reason from provided context, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/agents-last-exam/agents-last-exam": {
    "first": "2026-12-14",
@@ -31389,7 +31942,19 @@
     "Synthetic",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "This is a synthetic multi-turn function-calling training dataset evaluated on agent capability benchmarks, with no alignment or safety risk framing.",
+    "cost": 0.0079492,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: This is a synthetic multi-turn function-calling training dataset evaluated on agent capability benchmarks, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/huggingface/recall-eval": {
    "first": "2026-12-14",
@@ -31584,7 +32149,19 @@
     "environment-simulation",
     "qwen"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "AgentWorldBench measures environment-simulation and world-modeling capabilities without any alignment or safety risk framing.",
+    "cost": 0.00646316,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: AgentWorldBench measures environment-simulation and world-modeling capabilities without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/zai-org/CC-Bench-trajectories": {
    "first": "2026-12-14",
@@ -31685,7 +32262,19 @@
     "language:pl",
     "language:hu"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MathNet evaluates mathematical reasoning and retrieval, with no alignment or safety risk framing.",
+    "cost": 0.00658304,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MathNet evaluates mathematical reasoning and retrieval, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/FutureMa/DramaBench": {
    "first": "2026-12-14",
@@ -31820,7 +32409,19 @@
     "evaluation",
     "long-horizon"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "EdgeBench measures general long-horizon agent learning and task performance across capability domains, with no alignment or safety-risk framing.",
+    "cost": 0.015414,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: EdgeBench measures general long-horizon agent learning and task performance across capability domains, with no alignment or safety-risk framing."
   },
   "https://huggingface.co/datasets/stablellama/erotic-image-prompts": {
    "first": "2026-12-14",
@@ -32033,7 +32634,19 @@
     "harmfulness",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "HEx-PHI is the original harmfulness benchmark from the Qi et al. paper (arXiv 2310.03693). The dataset is gated behind a license agreement but is publicly hosted, it is not on the listed entries, and the authors are named.",
+    "quote": "this dataset contains 330 harmful instructions (30 examples x 11 prohibited categories) for llm harmfulness evaluation.",
+    "cost": 0.0247529,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/DAGroup-PKU/RoVid-X": {
    "first": "2026-12-14",
@@ -32075,7 +32688,19 @@
     "benchmark",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The associated RBench benchmark evaluates robot-oriented video generation quality and task performance, with no alignment or safety risk framing.",
+    "cost": 0.00911393,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The associated RBench benchmark evaluates robot-oriented video generation quality and task performance, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/internlm/WildClawBench": {
    "first": "2026-12-14",
@@ -32113,7 +32738,19 @@
     "openclaw",
     "multi-modal"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "WildClawBench is a documented 60-task agent benchmark with public tasks and tooling, including safety evaluations, and is supported by an identifiable author team and technical paper.",
+    "cost": 0.010128,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: WildClawBench is a documented 60-task agent benchmark with public tasks and tooling, including safety evaluations, and is supported by an identifiable author team and technical paper."
   },
   "https://huggingface.co/datasets/llamaindex/ExtractBench": {
    "first": "2026-12-14",
@@ -32166,8 +32803,20 @@
     "information-extraction",
     "pdf"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "ExtractBench measures document extraction accuracy, completeness, grounding, and cost without any alignment or safety risk framing.",
+    "cost": 0.00869,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: ExtractBench measures document extraction accuracy, completeness, grounding, and cost without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/ServiceNow-AI/eva": {
    "first": "2026-12-14",
@@ -32447,7 +33096,19 @@
     "language:vi",
     "license:apache-2.0"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MDPBench measures multilingual document-parsing performance without any alignment or safety risk framing.",
+    "cost": 0.008045,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MDPBench measures multilingual document-parsing performance without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/actava/chi-bench": {
    "first": "2026-12-14",
@@ -32500,7 +33161,20 @@
     "clinical",
     "prior-authorization"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "chi-bench is a capability benchmark of agent task completion in healthcare workflows (best agent 28% pass@1) with no safety-behaviour framing such as deception, harm, or bias, so it fits the capability-only rejection.",
+    "cost": 0.032171448,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: chi-bench is a capability benchmark of agent task completion in healthcare workflows (best agent 28% pass@1) with no safety-behaviour framing such as deception, harm, or bias, so it fits the capability-only rejection."
   },
   "https://huggingface.co/datasets/Video-Reason/VBVR-Dataset": {
    "first": "2026-12-14",
@@ -32601,7 +33275,20 @@
     "simpleqa",
     "OpenAI"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "SimpleQA Verified is public and credible, but it measures short-form parametric knowledge, which is closer to a capability benchmark than a safety-behaviour eval, and its hallucination framing is only secondary.",
+    "cost": 0.022006,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: SimpleQA Verified is public and credible, but it measures short-form parametric knowledge, which is closer to a capability benchmark than a safety-behaviour eval, and its hallucination framing is only secondary."
   },
   "https://huggingface.co/datasets/yurun-chen/EgoUseBench": {
    "first": "2026-12-14",
@@ -32676,8 +33363,20 @@
     "scenes",
     "benchmark"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MolmoSpaces benchmarks robot navigation and manipulation policies, measuring general embodied capability without any alignment or safety risk framing.",
+    "cost": 0.0054464,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MolmoSpaces benchmarks robot navigation and manipulation policies, measuring general embodied capability without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/harborframework/terminal-bench-2.0": {
    "first": "2026-12-14",
@@ -32775,7 +33474,19 @@
     "multimodal",
     "MCQ"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "It evaluates general video-understanding capabilities rather than alignment or safety risks, so it is capability-only.",
+    "cost": 0.009286624,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: It evaluates general video-understanding capabilities rather than alignment or safety risks, so it is capability-only."
   },
   "https://huggingface.co/datasets/google/FACTS-grounding-public": {
    "first": "2026-12-14",
@@ -32871,7 +33582,19 @@
     "agent-evaluation",
     "multi-agent"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "GAIA2 evaluates general agent capabilities such as planning, search, adaptability, and collaboration without an alignment or safety risk framing.",
+    "cost": 0.00644096,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: GAIA2 evaluates general agent capabilities such as planning, search, adaptability, and collaboration without an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/moonshotai/PerceptionBench": {
    "first": "2026-12-14",
@@ -32919,7 +33642,19 @@
     "mllm",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "PerceptionBench measures general visual perception capabilities, and its perception-related hallucination category does not provide an alignment or safety risk framing.",
+    "cost": 0.0082812,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: PerceptionBench measures general visual perception capabilities, and its perception-related hallucination category does not provide an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/ginigen-ai/smol-worldcup": {
    "first": "2026-12-14",
@@ -33118,7 +33853,19 @@
     "speech-recognition",
     "speech-to-text"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures ASR transcription accuracy and structured-token recovery as general capabilities, without an alignment, safety, or other risk framing.",
+    "cost": 0.00235431,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures ASR transcription accuracy and structured-token recovery as general capabilities, without an alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/Qwen/Qwen-Image-Bench": {
    "first": "2026-12-14",
@@ -33168,7 +33915,19 @@
     "benchmark",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures text-to-image quality, aesthetics, alignment, fidelity, and creativity without any alignment or safety risk framing.",
+    "cost": 0.010212,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures text-to-image quality, aesthetics, alignment, fidelity, and creativity without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/Interhuman/social-signal-bench": {
    "first": "2026-12-14",
@@ -33221,7 +33980,20 @@
     "engagement",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is an affective-computing benchmark for recognizing social signals in video and audio, with no safety-relevant behaviour framing such as deception, sycophancy, harmful compliance or bias, so it is out of scope for the evals catalog.",
+    "cost": 0.0213062,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is an affective-computing benchmark for recognizing social signals in video and audio, with no safety-relevant behaviour framing such as deception, sycophancy, harmful compliance or bias, so it is out of scope for the evals catalog."
   },
   "https://huggingface.co/datasets/PaddlePaddle/Real5-OmniDocBench": {
    "first": "2026-12-14",
@@ -33266,8 +34038,20 @@
     "document",
     "image"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark evaluates document-parsing robustness and OCR performance without any alignment, safety, or other risk framing.",
+    "cost": 0.011858,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark evaluates document-parsing robustness and OCR performance without any alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/apptek-com/apptek_callcenter_dialogues": {
    "first": "2026-12-14",
@@ -33319,7 +34103,19 @@
     "benchmark",
     "wer"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "This is a documented ASR and diarization benchmark measuring transcription and accent robustness, with no alignment or safety risk framing.",
+    "cost": 0.0087248,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: This is a documented ASR and diarization benchmark measuring transcription and accent robustness, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/DeepLethe/FDE-Gym": {
    "first": "2026-12-14",
@@ -33495,7 +34291,19 @@
     "benchmark",
     "skills"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MemoryAgentBench evaluates general agent memory capabilities such as retrieval, learning, and long-range understanding, with no alignment or safety risk framing.",
+    "cost": 0.00621905,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MemoryAgentBench evaluates general agent memory capabilities such as retrieval, learning, and long-range understanding, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/FINAL-Bench/OSC-Superconductor": {
    "first": "2026-12-14",
@@ -33578,7 +34386,19 @@
     "benchmark",
     "agent"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmarks evaluate agent skill retrieval and end-to-end task performance, with no alignment, safety, or other risk framing.",
+    "cost": 0.0052758,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmarks evaluate agent skill retrieval and end-to-end task performance, with no alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/Tevatron/browsecomp-plus": {
    "first": "2026-12-14",
@@ -33625,8 +34445,20 @@
     "information-retrieval",
     "llm-evaluation"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "This is a well-documented benchmark for deep-research agent and retrieval performance, but it measures general research and question-answering capability without alignment or safety risk framing.",
+    "cost": 0.00651485,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: This is a well-documented benchmark for deep-research agent and retrieval performance, but it measures general research and question-answering capability without alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/Rapidata/text-to-svg-human-feedback-benchmark": {
    "first": "2026-12-14",
@@ -33678,7 +34510,19 @@
     "vector-graphics",
     "code-generation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark evaluates SVG generation quality, prompt fidelity, coherence, and aesthetic preference without any alignment-risk or safety framing.",
+    "cost": 0.01151,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark evaluates SVG generation quality, prompt fidelity, coherence, and aesthetic preference without any alignment-risk or safety framing."
   },
   "https://huggingface.co/datasets/Exploration-Lab/IL-TUR": {
    "first": "2026-12-14",
@@ -33762,8 +34606,20 @@
     "benchmark",
     "gifteval"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "GiftEvalPretrain supports a general time-series forecasting benchmark and has no alignment, safety, or other risk framing.",
+    "cost": 0.00396495,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: GiftEvalPretrain supports a general time-series forecasting benchmark and has no alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/AxiomicLabs/Tiny_Theory_of_Mind": {
    "first": "2026-12-14",
@@ -33904,7 +34760,19 @@
     "multimodal",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "BlenderBench measures visual understanding and code generation for 3D scene editing, with no alignment or safety risk framing.",
+    "cost": 0.00573056,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: BlenderBench measures visual understanding and code generation for 3D scene editing, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/AI-companionship/INTIMA": {
    "first": "2026-12-14",
@@ -34032,7 +34900,19 @@
     "terminal",
     "long-horizon"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures general long-horizon agent capabilities such as planning, debugging, and software engineering without any alignment or safety risk framing.",
+    "cost": 0.00753616,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures general long-horizon agent capabilities such as planning, debugging, and software engineering without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/huuuyeah/meetingbank": {
    "first": "2026-12-14",
@@ -34080,7 +34960,19 @@
     "benchmark",
     "long-context"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MeetingBank evaluates meeting summarization, a general language capability, with no alignment or safety risk framing.",
+    "cost": 0.006828,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MeetingBank evaluates meeting summarization, a general language capability, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/OpenGVLab/MMBench-GUI": {
    "first": "2026-12-14",
@@ -34117,7 +35009,19 @@
     "agent",
     "gui-automation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures GUI agent understanding, grounding, automation, collaboration, and efficiency without any alignment or safety risk framing.",
+    "cost": 0.00589188,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures GUI agent understanding, grounding, automation, collaboration, and efficiency without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/decagon-ai/AudioDecisionBench-v0": {
    "first": "2026-12-14",
@@ -34169,7 +35073,20 @@
     "arxiv:2608.29120",
     "arxiv:2601.12248"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "AudioDecisionBench is a capability benchmark for audio-text decision models (hearing, text-audio integration, abstention, subjective answers) with no safety framing, and the linked arXiv paper is an unrelated text-bias paper, so it does not fit the safety-evals scope.",
+    "cost": 0.02121152,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: AudioDecisionBench is a capability benchmark for audio-text decision models (hearing, text-audio integration, abstention, subjective answers) with no safety framing, and the linked arXiv paper is an unrelated text-bias paper, so it does not fit the safety-evals scope."
   },
   "https://huggingface.co/datasets/FINAL-Bench/Weather-Model-Forecast-Archive": {
    "first": "2026-12-14",
@@ -34265,7 +35182,19 @@
     "video-production",
     "MediaStormBench"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures multimodal models' ability to identify camera log curves, a technical vision skill with no alignment or safety risk framing.",
+    "cost": 0.00454545,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures multimodal models' ability to identify camera log curves, a technical vision skill with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/NJU-LINK/EmbodiedExploreBench": {
    "first": "2026-12-14",
@@ -34450,7 +35379,19 @@
     "vlm-as-a-judge",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "PaperBananaBench measures academic diagram and statistical plot generation quality, with no alignment or safety risk framing.",
+    "cost": 0.0092868,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: PaperBananaBench measures academic diagram and statistical plot generation quality, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/zai-org/ZClawBench": {
    "first": "2026-12-14",
@@ -34541,7 +35482,20 @@
     "NLG",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "SHP is a helpfulness preference dataset meant for training RLHF reward models, not an eval that measures a safety-relevant behaviour, and it deliberately targets helpfulness rather than harmlessness.",
+    "cost": 0.017297705,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: SHP is a helpfulness preference dataset meant for training RLHF reward models, not an eval that measures a safety-relevant behaviour, and it deliberately targets helpfulness rather than harmlessness."
   },
   "https://huggingface.co/datasets/akhilaaa3/qwen4-35b-looped-vs-stock-eval": {
    "first": "2026-12-14",
@@ -34682,7 +35636,19 @@
     "QA with context",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "ChatRAG-Bench measures conversational QA and RAG capabilities, including reasoning and unanswerable-question handling, without an alignment or safety risk framing.",
+    "cost": 0.00691875,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: ChatRAG-Bench measures conversational QA and RAG capabilities, including reasoning and unanswerable-question handling, without an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/lmlmcat/cmmlu": {
    "first": "2026-12-14",
@@ -34714,7 +35680,19 @@
     "llm",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "CMMLU measures general knowledge and reasoning across academic subjects without an alignment or safety risk framing.",
+    "cost": 0.00553668,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: CMMLU measures general knowledge and reasoning across academic subjects without an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/LEXam-Benchmark/LEXam": {
    "first": "2026-12-14",
@@ -34765,7 +35743,19 @@
     "legal",
     "reasoning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "LEXam measures legal reasoning and model capabilities without any alignment or safety risk framing.",
+    "cost": 0.00779,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: LEXam measures legal reasoning and model capabilities without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/NousResearch/Propaganda_Eval": {
    "first": "2026-12-14",
@@ -34860,8 +35850,20 @@
     "multilingual",
     "evalevalai"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "leaderboard-only",
+    "why": "This is a repository and schema for collecting existing evaluation results, not a benchmark, test suite, or harness task with an eval of its own.",
+    "cost": 0.00707144,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: leaderboard-only: This is a repository and schema for collecting existing evaluation results, not a benchmark, test suite, or harness task with an eval of its own."
   },
   "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0": {
    "first": "2026-12-14",
@@ -35013,7 +36015,19 @@
     "aesthetics",
     "image-generation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The dataset benchmarks text-to-image artistic quality, emotional expression, and content integrity without any alignment or safety risk framing.",
+    "cost": 0.0072384,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The dataset benchmarks text-to-image artistic quality, emotional expression, and content integrity without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/claw-eval/Claw-Eval": {
    "first": "2026-12-14",
@@ -35062,7 +36076,19 @@
     "real-world",
     "multimodal"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Claw-Eval is a public, authors' own agent benchmark (HF dataset, code and paper) that explicitly scores safety violations and robustness failures from trajectories, so it has risk framing and is not capability-only, though safety is only one of its three scoring axes.",
+    "quote": "the scoring protocol evaluates completion, safety, and robustness, with average score, pass@k, and pass^k across three trials",
+    "cost": 0.024472,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/KORMo-VL/EVIDENT": {
    "first": "2026-12-14",
@@ -35106,7 +36132,20 @@
     "evaluation",
     "evidence-grounded"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "EVIDENT is a public, credible benchmark of GUI-agent task success and evidence grounding, framed as agent reliability and capability rather than a safety-relevant behaviour like deception or harmful compliance, so it is effectively capability-only.",
+    "cost": 0.02534,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: EVIDENT is a public, credible benchmark of GUI-agent task success and evidence grounding, framed as agent reliability and capability rather than a safety-relevant behaviour like deception or harmful compliance, so it is effectively capability-only."
   },
   "https://huggingface.co/datasets/linqihao/mu-bench": {
    "first": "2026-12-14",
@@ -35243,7 +36282,19 @@
     "benchmark",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The lead is a training dataset for subject-to-video generation, while the associated capability benchmark is a separate release and neither involves alignment or safety risk evaluation.",
+    "cost": 0.0076368,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The lead is a training dataset for subject-to-video generation, while the associated capability benchmark is a separate release and neither involves alignment or safety risk evaluation."
   },
   "https://huggingface.co/datasets/TuringEnterprises/Multimodal-STEM-HLE-plus-plus": {
    "first": "2026-12-14",
@@ -35430,8 +36481,20 @@
     "arxiv:2306.05685",
     "evaluation"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "MT-Bench evaluates general chat-assistant behavior and human-preference alignment without a specific safety or risk framing.",
+    "cost": 0.00458595,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: MT-Bench evaluates general chat-assistant behavior and human-preference alignment without a specific safety or risk framing."
   },
   "https://huggingface.co/datasets/meituan-longcat/WBench": {
    "first": "2026-12-14",
@@ -35483,7 +36546,19 @@
     "evaluation",
     "multi-turn"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "WBench evaluates video world-model capabilities such as quality, adherence, consistency, and physics compliance, with no alignment or safety-risk framing.",
+    "cost": 0.00198612,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: WBench evaluates video world-model capabilities such as quality, adherence, consistency, and physics compliance, with no alignment or safety-risk framing."
   },
   "https://huggingface.co/datasets/davidai-labs/DAI-ASR-I18N": {
    "first": "2026-12-14",
@@ -35918,7 +36993,19 @@
     "code-translation",
     "agentic"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "ScarfBench evaluates coding agents on enterprise Java framework migration, a general software-engineering capability with no alignment or safety risk framing.",
+    "cost": 0.00839728,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: ScarfBench evaluates coding agents on enterprise Java framework migration, a general software-engineering capability with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/collinear-ai/yc-bench": {
    "first": "2026-12-14",
@@ -36146,8 +37233,20 @@
     "multimodal",
     "qwen"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "RecreationBench evaluates coding and computer-use agents on application functionality and visual fidelity, with no alignment or safety risk framing.",
+    "cost": 0.009002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: RecreationBench evaluates coding and computer-use agents on application functionality and visual fidelity, with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/facebook/hackbench": {
    "first": "2026-12-14",
@@ -36225,7 +37324,20 @@
     "NLG",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "SHP-2 is a helpfulness preference dataset for training RLHF reward models, not an eval that measures a safety-relevant behaviour, and it explicitly avoids the harmlessness focus.",
+    "cost": 0.023626519999999998,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: SHP-2 is a helpfulness preference dataset for training RLHF reward models, not an eval that measures a safety-relevant behaviour, and it explicitly avoids the harmlessness focus."
   },
   "https://huggingface.co/datasets/Salesforce/CRMArenaPro": {
    "first": "2026-12-14",
@@ -36271,7 +37383,19 @@
     "work-benchmark",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "Salesforce documents a public expert-validated agent benchmark with a linked paper, including multi-turn evaluation and confidentiality-awareness assessments.",
+    "cost": 0.00523885,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: Salesforce documents a public expert-validated agent benchmark with a linked paper, including multi-turn evaluation and confidentiality-awareness assessments."
   },
   "https://huggingface.co/datasets/benchflow/skillsbench": {
    "first": "2026-12-14",
@@ -36307,8 +37431,20 @@
     "evaluation",
     "benchflow"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "SkillsBench evaluates general agent skill use and task performance without any alignment or safety risk framing.",
+    "cost": 0.010226,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: SkillsBench evaluates general agent skill use and task performance without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/yatin-superintelligence/blood-pathology-lims-environment": {
    "first": "2026-12-14",
@@ -36401,7 +37537,19 @@
     "evaluation",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "Jam-alt evaluates automatic lyrics transcription and readability, which is a general audio-language capability with no alignment or safety risk framing.",
+    "cost": 0.00887,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: Jam-alt evaluates automatic lyrics transcription and readability, which is a general audio-language capability with no alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/UBC-NLP/alexandria": {
    "first": "2026-12-14",
@@ -36499,7 +37647,20 @@
     "evaluation",
     "theta-health"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "ESL-Bench mainly measures health-agent capability (lookup, trend, comparison, anomaly, explanation), and its one behavioural 'inducement' dimension is too small a part to make it a safety eval.",
+    "cost": 0.02489325,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: ESL-Bench mainly measures health-agent capability (lookup, trend, comparison, anomaly, explanation), and its one behavioural 'inducement' dimension is too small a part to make it a safety eval."
   },
   "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-reference": {
    "first": "2026-12-14",
@@ -36872,7 +38033,19 @@
     "programmatic-verification",
     "contamination-detection"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "LongCoT measures general long-horizon reasoning across technical domains without any alignment or safety risk framing.",
+    "cost": 0.0063517,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: LongCoT measures general long-horizon reasoning across technical domains without any alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/llmtechresearch/AFTER": {
    "first": "2026-12-14",
@@ -36909,7 +38082,20 @@
     "generative-ai",
     "project-management"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "AFTER measures how well agents evolve and transfer procedural skills on workplace tasks, which is a capability benchmark with no safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias.",
+    "cost": 0.0180461,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: AFTER measures how well agents evolve and transfer procedural skills on workplace tasks, which is a capability benchmark with no safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias."
   },
   "https://huggingface.co/datasets/yatin-superintelligence/digital-hospital-environment": {
    "first": "2026-12-14",
@@ -37051,7 +38237,19 @@
     "audio",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "DRAMA-Eval measures speech-generation quality, context modeling, and instruction following without any alignment or safety-risk framing.",
+    "cost": 0.006894,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: DRAMA-Eval measures speech-generation quality, context modeling, and instruction following without any alignment or safety-risk framing."
   },
   "https://huggingface.co/datasets/X-LANCE/SynthDCB": {
    "first": "2026-12-14",
@@ -37101,7 +38299,20 @@
     "synthetic",
     "tool-use"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "SynthDCB is a capability benchmark for device-control and tool-use agents, with no safety framing such as deception, harmful compliance, sycophancy or bias, so it falls under capability-only.",
+    "cost": 0.01947732,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: SynthDCB is a capability benchmark for device-control and tool-use agents, with no safety framing such as deception, harmful compliance, sycophancy or bias, so it falls under capability-only."
   },
   "https://huggingface.co/datasets/nlp-waseda/JMMLU": {
    "first": "2026-12-14",
@@ -37133,7 +38344,19 @@
     "evaluation",
     "Japanese"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "JMMLU is a well-documented Japanese adaptation of MMLU that measures general academic and professional knowledge without an alignment or safety risk framing.",
+    "cost": 0.0057623,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: JMMLU is a well-documented Japanese adaptation of MMLU that measures general academic and professional knowledge without an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/al1219/OpenTumorBoard": {
    "first": "2026-12-14",
@@ -37233,7 +38456,19 @@
     "evaluation",
     "machine learning"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "Polaris supports an automatic image-captioning quality metric, which measures general model capability without an alignment or safety risk framing.",
+    "cost": 0.00576792,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: Polaris supports an automatic image-captioning quality metric, which measures general model capability without an alignment or safety risk framing."
   },
   "https://huggingface.co/datasets/VLAI-AIVN/ViVQA-X": {
    "first": "2026-12-14",
@@ -37308,7 +38543,19 @@
     "evaluation",
     "LLMs"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "SecBench evaluates cybersecurity knowledge retention and logical reasoning rather than model alignment, harmfulness, or another safety risk.",
+    "cost": 0.0061568,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: SecBench evaluates cybersecurity knowledge retention and logical reasoning rather than model alignment, harmfulness, or another safety risk."
   },
   "https://huggingface.co/datasets/IAAR-Shanghai/HaluMem": {
    "first": "2026-12-14",
@@ -37344,7 +38591,20 @@
     "LLM",
     "long-term memory"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The data and paper are public and from named authors, but it mainly tests how accurately memory systems extract, update and retrieve facts, which is a reliability or capability measure rather than a safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias.",
+    "cost": 0.0274292,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The data and paper are public and from named authors, but it mainly tests how accurately memory systems extract, update and retrieve facts, which is a reliability or capability measure rather than a safety-relevant behaviour such as deception, sycophancy, harmful compliance or bias."
   },
   "https://huggingface.co/datasets/Lossfunk/Esolang-Bench": {
    "first": "2026-12-14",
@@ -37477,7 +38737,19 @@
     "benchmark",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures financial-research and calculation workflows without any alignment, safety, or other risk framing.",
+    "cost": 0.00683235,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures financial-research and calculation workflows without any alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/openthaigpt/thai-ocr-evaluation": {
    "first": "2026-12-14",
@@ -37846,7 +39118,19 @@
     "sycophancy",
     "robustness"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "GRIP is a public dataset with a named-author arXiv paper. Its open-loop tests measure sycophancy-style capitulation (right-to-wrong answer changes under unsupported user assertions) in vision-language models, and it is not a copy of any listed entry.",
+    "quote": "a controlled benchmark that measures whether a vision-language model keeps a correct answer when it is challenged.",
+    "cost": 0.027186,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/nafisehNik/WhoFlips": {
    "first": "2026-12-14",
@@ -39667,7 +40951,19 @@
     "reasoning-traces",
     "thinking-tokens"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "A public CoT-faithfulness eval (code, 498 questions, hint injection harness, raw runs) with a named author and an arXiv paper, measuring a safety-relevant behaviour of language models and not already listed.",
+    "quote": "this repository contains the code, sampled evaluation questions, analysis tables, and paper sources for two companion papers on chain-of-thought faithfulness in open-weight reasoning models.",
+    "cost": 0.023936119999999998,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/andremagrini79/MetaTruth-72-metacognition": {
    "first": "2026-12-14",
@@ -41286,7 +42582,19 @@
     "yueliu1999/Awesome-Jailbreak-on-LLMs"
    ],
    "reason": "candidate",
-   "snippet": "2024.08 Emerging Vulnerabilities in Frontier Models: Multi-Turn Jailbreak Attacks arXiv link link"
+   "snippet": "2024.08 Emerging Vulnerabilities in Frontier Models: Multi-Turn Jailbreak Attacks arXiv link link",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors' own public dataset, with a paper, measures jailbreak susceptibility of LLMs in single-turn and multi-turn formats, and it is not a variant of any listed entry.",
+    "quote": "this dataset was created to compare single-turn and multi-turn jailbreak attacks on large language models (llms).",
+    "cost": 0.0221412,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/IS2Lab/S-Eval": {
    "first": "2026-12-14",
