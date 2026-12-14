@@ -1,6 +1,6 @@
 # Discovery: Guardrails and classifiers
 
-This spec says how the catalog job finds and drafts entries for the [Guardrails](https://one-2.github.io/safetyzoo/guardrails.html) page. The fields and kinds are in [catalogs.md](catalogs.md).
+This spec says how the catalog job finds and drafts entries for the [Guardrails](https://one-2.github.io/glassbay/guardrails.html) page. The fields and kinds are in [catalogs.md](catalogs.md).
 
 ## Scope
 
@@ -66,7 +66,7 @@ A model on OpenRouter drafts at most one entry per catalog. One run makes at mos
 
 The model has three tools. `openrouter:web_search` runs on OpenRouter with the Exa engine. It returns 5 results of at most 2,000 characters each. A run allows 6 searches, 2 for each turn. Search results are leads, not evidence. `fetch` reads one page. The script runs it through the same reader as the evidence check, from the approved hosts only, and returns at most 15,000 characters of visible text. `submit_report` returns the report. A run allows 16 fetches, 3 for each turn, and 14 turns.
 
-The default model is `anthropic/claude-haiku-5.5`. Repository variable `SAFETYZOO_OPENROUTER_MODEL` overrides it. The job needs secret `OPENROUTER_API_KEY`.
+The default model is `anthropic/claude-haiku-5.5`. Repository variable `GLASSBAY_OPENROUTER_MODEL` overrides it. The job needs secret `OPENROUTER_API_KEY`.
 
 `scripts/catalog_discover.py` also runs Claude Code on a developer machine with `DRAFT_BACKEND=claude`. The workflow does not offer it: it has no Anthropic credential. Claude Code checks its budget between turns, so a run can exceed it. One trial reported USD 2.11 against a USD 0.40 cap.
 
@@ -85,4 +85,4 @@ The checks cannot verify authors or entailment. A human checks every claim again
 
 Before every model turn the script prices the worst case from OpenRouter's public price list: the whole conversation plus the output cap. It sends a fetch turn only when the money for a final turn after it also remains. It offers search only when the worst case of the searches (USD 0.007 each, plus one extra model call each) and a final turn that carries their results also fits. It never sends a turn that could pass the run budget of USD 0.25.
 
-Repository variable `SAFETYZOO_30_DAY_USD` sets a 30-day limit. The default is 10. Zero suspends the job. Each workflow attempt since UTC midnight 30 days ago reserves the run budget, including failed runs. Missing run history, truncation or API failure stops the job. Counts overstate spend. Set a credit limit on the OpenRouter key as the account-side ceiling.
+Repository variable `GLASSBAY_30_DAY_USD` sets a 30-day limit. The default is 10. Zero suspends the job. Each workflow attempt since UTC midnight 30 days ago reserves the run budget, including failed runs. Missing run history, truncation or API failure stops the job. Counts overstate spend. Set a credit limit on the OpenRouter key as the account-side ceiling.

@@ -598,7 +598,7 @@ class Results(unittest.TestCase):
 
 class HuggingFaceCards(unittest.TestCase):
     HUB_KEYS = {"pretty_name", "license", "license_name", "license_link", "tags", "base_model", "language",
-                "size_categories", "new_version", "safetyzoo"}
+                "size_categories", "new_version", "glassbay"}
 
     def parse(self, text):
         self.assertTrue(text.startswith("---\n"))
@@ -614,9 +614,9 @@ class HuggingFaceCards(unittest.TestCase):
         for catalog in SPEC["catalogs"]:
             meta = self.parse(readme(fixture(catalog)))
             self.assertLessEqual(set(meta), self.HUB_KEYS, catalog)
-            self.assertIn("safetyzoo", meta["tags"])
+            self.assertIn("glassbay", meta["tags"])
             self.assertIn(f"kind:{fixture(catalog)['kind']}", meta["tags"])
-            self.assertEqual(meta["safetyzoo"]["id"], f"testdata-{catalog}")
+            self.assertEqual(meta["glassbay"]["id"], f"testdata-{catalog}")
         for group in entries().values():
             for entry in group:
                 self.assertLessEqual(set(self.parse(readme(entry))), self.HUB_KEYS, entry["id"])
@@ -651,7 +651,7 @@ class HuggingFaceCards(unittest.TestCase):
             entry = fixture(catalog)
             data = ModelCard(readme(entry)).data.to_dict()
             self.assertEqual(data.get("license"), entry["license"])
-            self.assertIn("safetyzoo", data["tags"])
+            self.assertIn("glassbay", data["tags"])
             self.assertEqual(data.get("base_model"), entry["base_model"] or None)
 
     def test_build_makes_no_network_calls(self):
@@ -672,7 +672,7 @@ class HuggingFaceCards(unittest.TestCase):
             out = Path(folder)
             self.assertEqual(write({"evals": [fixture("evals")]}, {"testdata-evals": records}, out), (1, 1))
             files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*.yaml"))
-            self.assertEqual(files, ["cards/models/testdata/model-a/.eval_results/safetyzoo-testdata-evals.yaml"])
+            self.assertEqual(files, ["cards/models/testdata/model-a/.eval_results/glassbay-testdata-evals.yaml"])
 
 
 if __name__ == "__main__":

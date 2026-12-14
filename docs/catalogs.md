@@ -1,6 +1,6 @@
 # Catalogs specification v1.0
 
-Safety Zoo holds four catalogs. A catalog entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+Glass Bay holds four catalogs. A catalog entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
 | Catalog | Folder | Entries describe |
 | --- | --- | --- |
@@ -47,24 +47,24 @@ Optional fields on every entry. Omit a field to leave it unrecorded. A 1.0 entry
 
 Allowed values: `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
 
-Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are Safety Zoo wording.
+Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are Glass Bay wording.
 
 ## Hugging Face cards
 
-The build writes one Hugging Face style card for every entry, at `cards/<catalog>/<id>/README.md` in the site. YAML front matter holds the Hugging Face keys. The `safetyzoo` key holds every field that Hugging Face has no key for.
+The build writes one Hugging Face style card for every entry, at `cards/<catalog>/<id>/README.md` in the site. YAML front matter holds the Hugging Face keys. The `glassbay` key holds every field that Hugging Face has no key for.
 
-The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_results/safetyzoo-<eval-id>.yaml`. Hugging Face keeps these files in the model repository. A record is written only when `model.hf_id` is set and the eval has `details.hf_benchmark`. The record uses only Hugging Face keys. `n`, `spread` and `locator` go into `notes`.
+The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_results/glassbay-<eval-id>.yaml`. Hugging Face keeps these files in the model repository. A record is written only when `model.hf_id` is set and the eval has `details.hf_benchmark`. The record uses only Hugging Face keys. `n`, `spread` and `locator` go into `notes`.
 
 | YAML key | From |
 | --- | --- |
 | `pretty_name` | name. The model card spec has no name key, so every catalog uses the dataset card key. |
 | `license, license_name, license_link` | The fields of the same name. |
-| `tags` | tags, plus `safetyzoo`, `safetyzoo-<catalog>` and `kind:<kind>`. |
+| `tags` | tags, plus `glassbay`, `glassbay-<catalog>` and `kind:<kind>`. |
 | `base_model` | base_model, or the `hf_id` of every subject when there are several. |
 | `language` | details.languages. |
 | `size_categories` | The size bucket of details.rows. |
 | `new_version` | new_version. |
-| `safetyzoo` | id, catalog, version, type, added, checked, subjects, swarm, source and details. |
+| `glassbay` | id, catalog, version, type, added, checked, subjects, swarm, source and details. |
 
 ## Per-model results
 

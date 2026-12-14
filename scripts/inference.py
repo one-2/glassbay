@@ -34,7 +34,7 @@ def providers(repo, open_url=urllib.request.urlopen):
     url = f"https://huggingface.co/api/models/{repo}?expand[]=inferenceProviderMapping"
     for attempt in range(6):
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": "SafetyZoo-inference/1"})
+            request = urllib.request.Request(url, headers={"User-Agent": "GlassBay-inference/1"})
             with open_url(request, timeout=30) as response:
                 data = json.loads(response.read())
             return sorted((data.get("inferenceProviderMapping") or {}).keys())

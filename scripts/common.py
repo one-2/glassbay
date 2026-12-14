@@ -32,7 +32,7 @@ def get(url):
     """Read one public page from an approved host, at most 4 MB, with no redirects."""
     if urlsplit(url).netloc not in HOSTS or not url.startswith("https://"):
         raise ValueError("outside metadata hosts")
-    request = urllib.request.Request(url, headers={"User-Agent": "SafetyZoo-reader/1"})
+    request = urllib.request.Request(url, headers={"User-Agent": "GlassBay-reader/1"})
     with urllib.request.build_opener(Direct).open(request, timeout=10) as response:
         body = response.read(4000001)
         if len(body) > 4000000:

@@ -30,3 +30,4 @@
 | 2026-12-14 | Cost check (U11) | run draft_benchmark.py; skip | Skip. The prompt grew from 17,913 to 21,698 characters (+21%, one lead per catalog). Cost effect not measured. | user |
 | 2026-12-14 | Hub render test (U2) | test on a private repo; skip | Skip. Not checked: whether the Hub renders a README with the `safetyzoo` key. Test: push one card to a private repo and view it. | user |
 | 2026-12-14 | Publish | PR; merge | Merge everything into `main`, including the scraper commits. One-line commit messages. This overrides the brief's "do not merge". The six "not in this PR" issues are not opened. | user |
+| 2026-12-14 | Project name | keep; rename | Rename Safety Zoo to Glass Bay everywhere: text, User-Agents, env vars (`GLASSBAY_*`), export key and tags (`glassbay`), the GitHub repo (one-2/glassbay) and the local folder (~/glassbay). Rows above keep the old name. | user |

@@ -1,13 +1,13 @@
-# Safety Zoo
+# Glass Bay
 
 Four catalogs for AI safety research:
 
 | Page | Catalog key | Holds |
 | --- | --- | --- |
-| [Evals](https://one-2.github.io/safetyzoo/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behavior |
-| [Guardrails](https://one-2.github.io/safetyzoo/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
-| [Interpretability](https://one-2.github.io/safetyzoo/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
-| [Datasets](https://one-2.github.io/safetyzoo/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
+| [Evals](https://one-2.github.io/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behavior |
+| [Guardrails](https://one-2.github.io/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
+| [Interpretability](https://one-2.github.io/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
+| [Datasets](https://one-2.github.io/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
 
 Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogs started there and moved here on 2026-12-14.
 
@@ -36,7 +36,7 @@ The **Discover catalog entries** workflow runs every 2 days. It collects leads f
 Setup:
 
 - Secret `OPENROUTER_API_KEY`. Set a credit limit on the key in OpenRouter.
-- Optional variables: `SAFETYZOO_OPENROUTER_MODEL` (default `anthropic/claude-haiku-5.5`) and `SAFETYZOO_30_DAY_USD` (default 10).
+- Optional variables: `GLASSBAY_OPENROUTER_MODEL` (default `anthropic/claude-haiku-5.5`) and `GLASSBAY_30_DAY_USD` (default 10).
 - Each run is capped at USD 0.25. The script prices the worst case before every model turn and never sends a turn that could pass the cap.
 
 Compare drafting models on the same leads with `scripts/draft_benchmark.py`.

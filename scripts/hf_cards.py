@@ -1,7 +1,7 @@
 """Write a Hugging Face style card for every entry.
 
 Output: <out>/cards/<catalog>/<id>/README.md for every entry, and
-<out>/cards/models/<hf_id>/.eval_results/safetyzoo-<eval-id>.yaml for each Hub model with results.
+<out>/cards/models/<hf_id>/.eval_results/glassbay-<eval-id>.yaml for each Hub model with results.
 Hugging Face keeps .eval_results/ in the model repo, so the folder is per model.
 The front matter is YAML. Every value is written with json.dumps, because JSON is valid YAML 1.2.
 The script uses the standard library only and makes no network calls.
@@ -11,7 +11,7 @@ import json
 from entries import SPEC
 
 HF_KEYS = {"pretty_name", "license", "license_name", "license_link", "tags", "base_model", "language",
-           "size_categories", "new_version", "safetyzoo"}
+           "size_categories", "new_version", "glassbay"}
 RESULT_KEYS = ("dataset", "value", "date", "source", "notes")
 NOT_RECORDED = "Not recorded"
 
@@ -30,7 +30,7 @@ def front_matter(entry):
     for key in ("license", "license_name", "license_link"):
         if entry.get(key):
             meta[key] = entry[key]
-    meta["tags"] = list(entry["tags"]) + ["safetyzoo", f"safetyzoo-{catalog}", f"kind:{entry['kind']}"]
+    meta["tags"] = list(entry["tags"]) + ["glassbay", f"glassbay-{catalog}", f"kind:{entry['kind']}"]
     hub = [s["hf_id"] for s in entry.get("subjects") or [] if s.get("hf_id")]
     if entry["base_model"]:
         meta["base_model"] = entry["base_model"]
@@ -42,7 +42,7 @@ def front_matter(entry):
         meta["size_categories"] = [size_bucket(details["rows"])]
     if entry.get("new_version"):
         meta["new_version"] = entry["new_version"]
-    meta["safetyzoo"] = {k: entry.get(k) for k in ("id", "catalog", "version", "type", "added", "checked", "subjects", "swarm",
+    meta["glassbay"] = {k: entry.get(k) for k in ("id", "catalog", "version", "type", "added", "checked", "subjects", "swarm",
                                                      "source", "details")}
     return meta
 
@@ -88,7 +88,7 @@ def body(entry, records):
     if source.get("citation"):
         parts += ["## Citation", "**BibTeX:**", "```bibtex\n" + source["citation"] + "\n```"]
     authors = source.get("authors")
-    parts += ["## Model Card Authors", "Safety Zoo catalog entry. Source authors: " + (", ".join(authors) if authors else NOT_RECORDED) + "."]
+    parts += ["## Model Card Authors", "Glass Bay catalog entry. Source authors: " + (", ".join(authors) if authors else NOT_RECORDED) + "."]
     return "\n\n".join(parts) + "\n"
 
 
@@ -145,6 +145,6 @@ def write(groups, results, out):
             for hf_id, recs in by_model.items():
                 target = out / "cards/models" / hf_id / ".eval_results"
                 target.mkdir(parents=True, exist_ok=True)
-                (target / f"safetyzoo-{entry['id']}.yaml").write_text(yaml_list(recs))
+                (target / f"glassbay-{entry['id']}.yaml").write_text(yaml_list(recs))
                 files += 1
     return cards, files

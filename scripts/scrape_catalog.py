@@ -16,7 +16,7 @@ import urllib.request
 
 from entries import ROOT, SPEC
 
-AGENT = "SafetyZoo-scraper/1"
+AGENT = "GlassBay-scraper/1"
 SPEC_VALUES = {name: SPEC["catalogs"]["evals"]["fields"][name]["values"] for name in ("modalities", "data_format")}
 HF_EXPAND = {"models": ["cardData", "safetensors", "createdAt", "tags", "downloads"],
              "datasets": ["cardData", "createdAt", "tags", "downloads"]}

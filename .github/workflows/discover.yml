@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       model:
-        description: OpenRouter model ID. Empty uses SAFETYZOO_OPENROUTER_MODEL, else anthropic/claude-haiku-5.5.
+        description: OpenRouter model ID. Empty uses GLASSBAY_OPENROUTER_MODEL, else anthropic/claude-haiku-5.5.
         required: false
 permissions:
   contents: read
@@ -32,7 +32,7 @@ jobs:
       - name: Reserve the run budget against the 30-day limit
         env:
           GH_TOKEN: ${{ github.token }}
-          MAX_USD: ${{ vars.SAFETYZOO_30_DAY_USD }}
+          MAX_USD: ${{ vars.GLASSBAY_30_DAY_USD }}
         run: python3 scripts/guard.py budget
       - uses: actions/cache/restore@v4
         with:
@@ -58,7 +58,7 @@ jobs:
         env:
           DRAFT_BACKEND: openrouter
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          OPENROUTER_MODEL: ${{ inputs.model || vars.SAFETYZOO_OPENROUTER_MODEL }}
+          OPENROUTER_MODEL: ${{ inputs.model || vars.GLASSBAY_OPENROUTER_MODEL }}
           MAX_BUDGET_USD: ${{ env.RUN_USD }}
         run: python3 scripts/catalog_discover.py
       - name: Critic and independent evidence check

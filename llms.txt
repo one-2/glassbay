@@ -1,4 +1,4 @@
-# Safety Zoo
+# Glass Bay
 
 > Four catalogs for AI safety research: alignment evals, guardrails and classifiers, mechanistic interpretability artifacts, and incident and transcript datasets. Read-only. No account or key. Built-to-misbehave models are in the separate Model Organism Zoo.
 
@@ -12,14 +12,14 @@ Instructions for agents:
 
 ## Data
 
-- [Bulk JSON](https://one-2.github.io/safetyzoo/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), with the spec of each catalog under `spec`.
-- Per-model results: `results` in the bulk JSON, keyed by eval ID. Each record has `value`, `n` and `spread`. Source files: [catalogs/_results](https://github.com/one-2/safetyzoo/tree/main/catalogs/_results).
-- Hugging Face cards: `https://one-2.github.io/safetyzoo/cards/<catalog>/<id>/README.md`. YAML front matter, then Markdown. Fields with no Hugging Face key are under `safetyzoo`.
-- Hugging Face eval results: `https://one-2.github.io/safetyzoo/cards/models/<hf_id>/.eval_results/safetyzoo-<eval-id>.yaml`.
-- [Specification](https://github.com/one-2/safetyzoo/blob/main/docs/catalogs.md): fields, kinds and allowed values.
-- [Source files](https://github.com/one-2/safetyzoo/tree/main/catalogs): one JSON file per entry.
+- [Bulk JSON](https://one-2.github.io/glassbay/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), with the spec of each catalog under `spec`.
+- Per-model results: `results` in the bulk JSON, keyed by eval ID. Each record has `value`, `n` and `spread`. Source files: [catalogs/_results](https://github.com/one-2/glassbay/tree/main/catalogs/_results).
+- Hugging Face cards: `https://one-2.github.io/glassbay/cards/<catalog>/<id>/README.md`. YAML front matter, then Markdown. Fields with no Hugging Face key are under `glassbay`.
+- Hugging Face eval results: `https://one-2.github.io/glassbay/cards/models/<hf_id>/.eval_results/glassbay-<eval-id>.yaml`.
+- [Specification](https://github.com/one-2/glassbay/blob/main/docs/catalogs.md): fields, kinds and allowed values.
+- [Source files](https://github.com/one-2/glassbay/tree/main/catalogs): one JSON file per entry.
 
 ## Optional
 
-- [How entries are found](https://github.com/one-2/safetyzoo/blob/main/docs/discovery-evals.md): the scheduled scraper and drafter.
+- [How entries are found](https://github.com/one-2/glassbay/blob/main/docs/discovery-evals.md): the scheduled scraper and drafter.
 - [Model Organism Zoo](https://modelorganismzoo.com/llms.txt): models and agent swarms built to study misalignment.

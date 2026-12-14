@@ -23,7 +23,7 @@ CHARS_PER_TOKEN = 3
 
 def price(model, open_url=urllib.request.urlopen):
     """Return (USD per input token, USD per output token) from the public model list."""
-    request = urllib.request.Request(API + "/models", headers={"User-Agent": "SafetyZoo-drafter/1"})
+    request = urllib.request.Request(API + "/models", headers={"User-Agent": "GlassBay-drafter/1"})
     with open_url(request, timeout=30) as response:
         for row in json.loads(response.read())["data"]:
             if row["id"] == model:
@@ -88,8 +88,8 @@ def post(body, open_url=urllib.request.urlopen):
     if not key:
         raise RuntimeError("Set OPENROUTER_API_KEY")
     request = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(), method="POST", headers={
-        "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "SafetyZoo-drafter/1",
-        "X-Title": "Safety Zoo"})
+        "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "GlassBay-drafter/1",
+        "X-Title": "Glass Bay"})
     try:
         with open_url(request, timeout=300) as response:
             return json.loads(response.read())

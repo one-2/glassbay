@@ -203,7 +203,7 @@ def entries():
 
 
 def check_result(rec):
-    """One per-model result record. It uses the Hugging Face eval-results keys, plus Safety Zoo extensions."""
+    """One per-model result record. It uses the Hugging Face eval-results keys, plus Glass Bay extensions."""
     keys = {"model", "dataset", "metric", "value", "unit", "higher_is", "n", "n_unit", "spread", "date", "source", "locator", "notes"}
     if not isinstance(rec, dict) or set(rec) - keys:
         raise ValueError(f"A result may only use: {sorted(keys)}")
