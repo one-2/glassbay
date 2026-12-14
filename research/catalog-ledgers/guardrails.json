@@ -22577,7 +22577,8 @@
     "arxiv:2501.03575",
     "license:other"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/hbseong/HarmAug-Guard": {
    "first": "2026-12-14",
@@ -22612,7 +22613,8 @@
     "license:apache-2.0",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/ibm-granite/granite-guardian-3.0-8b": {
    "first": "2026-12-14",
@@ -22869,7 +22871,8 @@
     "arxiv:2304.13734",
     "license:other"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.1": {
    "first": "2026-12-14",
@@ -23015,7 +23018,8 @@
     "license:apache-2.0",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/FrontiersMind/Nandi-Mini-600M-GuardRails": {
    "first": "2026-12-14",
@@ -23083,7 +23087,8 @@
     "arxiv:2611.36611",
     "license:apache-2.0"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/QuantFactory/Meta-Llama-Guard-2-8B-GGUF": {
    "first": "2026-12-14",
@@ -24257,7 +24262,8 @@
     "text-generation-inference",
     "deploy:azure"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/yueliu1999/GuardReasoner-3B": {
    "first": "2026-12-14",
@@ -30917,7 +30923,8 @@
     "cs",
     "de"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/TurkuNLP/bert-large-finnish-cased-toxicity": {
    "first": "2026-12-14",
@@ -43425,7 +43432,7 @@
     "Code": "https://github.com/hashgraph-online/hol-guard"
    },
    "license": "apache-2.0",
-   "stars": 1146,
+   "stars": 1147,
    "released": "2026-03-28",
    "snippet": "HOL Guard Local-first security harness that intercepts tool calls in AI coding agents before files change or network is contacted. Scans skills, MCP servers, and plugins for supply-chain threats. !GitHub stars",
    "tags": [
@@ -49761,7 +49768,8 @@
    "tags": [
     "guardrail language model"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://arxiv.org/abs/2406.02622": {
    "first": "2026-12-14",
@@ -58784,6 +58792,288 @@
    "human": [],
    "counts": {
     "candidate": 1640,
+    "no topic signal": 192,
+    "no-artifact": 259,
+    "published": 61,
+    "quantization": 168
+   }
+  },
+  {
+   "day": "2026-12-14",
+   "mode": "backfill",
+   "coverage": [
+    {
+     "source": "hf-models-guard",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 519
+    },
+    {
+     "source": "arxiv-guard",
+     "kind": "arxiv",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 263
+    },
+    {
+     "source": "hf-models-guard-likes",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 469
+    },
+    {
+     "source": "hf-collections-guard",
+     "kind": "hf-collections",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 676
+    },
+    {
+     "source": "github-guardrails",
+     "kind": "github-search",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 135
+    },
+    {
+     "source": "awesome-guardrails",
+     "kind": "awesome-list",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 228
+    },
+    {
+     "source": "openalex-guard",
+     "kind": "openalex",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 300
+    },
+    {
+     "source": "acl-guard",
+     "kind": "acl-anthology",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 173
+    }
+   ],
+   "shortlist": [
+    {
+     "key": "https://huggingface.co/nvidia/instruction-data-guard",
+     "name": "nvidia/instruction-data-guard",
+     "links": {
+      "Weights": "https://huggingface.co/nvidia/instruction-data-guard",
+      "Paper": "https://arxiv.org/abs/2304.13734"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 496,
+     "released": "2024-11-27",
+     "license": "other",
+     "params": 25976313,
+     "tags": [
+      "safetensors",
+      "model_hub_mixin",
+      "pytorch_model_hub_mixin",
+      "arxiv:2304.13734",
+      "license:other"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/usail-hkust/JailJudge-guard",
+     "name": "usail-hkust/JailJudge-guard",
+     "links": {
+      "Weights": "https://huggingface.co/usail-hkust/JailJudge-guard",
+      "Paper": "https://arxiv.org/abs/2410.12855"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 480,
+     "released": "2024-09-30",
+     "license": "llama2",
+     "params": 6738415616,
+     "tags": [
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "conversational",
+      "arxiv:2410.12855",
+      "license:llama2",
+      "text-generation-inference",
+      "deploy:azure"
+     ]
+    },
+    {
+     "key": "https://arxiv.org/abs/2309.02705",
+     "name": "Certifying LLM Safety against Adversarial Prompting",
+     "links": {
+      "Paper": "https://arxiv.org/abs/2309.02705"
+     },
+     "sources": [
+      "openalex-guard"
+     ],
+     "cited": 450,
+     "released": "2023-09-06",
+     "snippet": "Large language models (LLMs) are vulnerable to adversarial attacks that add malicious tokens to an input prompt to bypass the safety guardrails of an LLM and cause it to produce harmful content. In this work, we introduce erase-and-check, the first framework for defending against adversarial prompts with certifiable safety guarantees. Given a prompt, our procedure erases tokens individually and inspects the resulting subsequences using a safety filter. Our safety certificate guarantees that harmful prompts are not mislabeled as safe due to an adversarial attack up to a certain size. We impleme",
+     "artifacts": [
+      "https://github.com/aounon/certified-llm-safety"
+     ],
+     "tags": [
+      "guardrail language model"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/reflection/Iris-Content-Guard",
+     "name": "reflection/Iris-Content-Guard",
+     "links": {
+      "Weights": "https://huggingface.co/reflection/Iris-Content-Guard",
+      "Paper": "https://arxiv.org/abs/2611.36611"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 394,
+     "released": "2026-11-17",
+     "license": "apache-2.0",
+     "params": 28727891932,
+     "tags": [
+      "transformers",
+      "safetensors",
+      "beam",
+      "token-classification",
+      "mixture-of-experts",
+      "safety",
+      "content-moderation",
+      "en",
+      "arxiv:2611.36611",
+      "license:apache-2.0"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail",
+     "name": "nvidia/Cosmos-1.0-Guardrail",
+     "links": {
+      "Weights": "https://huggingface.co/nvidia/Cosmos-1.0-Guardrail",
+      "Paper": "https://arxiv.org/abs/2501.03575"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 360,
+     "released": "2025-01-07",
+     "license": "other",
+     "tags": [
+      "cosmos",
+      "safetensors",
+      "nvidia",
+      "nemo",
+      "arxiv:2501.03575",
+      "license:other"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/abacusai/Smaug-Toxicity-Perspective",
+     "name": "abacusai/Smaug-Toxicity-Perspective",
+     "links": {
+      "Weights": "https://huggingface.co/abacusai/Smaug-Toxicity-Perspective",
+      "Paper": "https://arxiv.org/abs/2509.06888"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 324,
+     "released": "2026-11-03",
+     "base_model": "jhu-clsp/mmBERT-base",
+     "license": "apache-2.0",
+     "params": 307535623,
+     "tags": [
+      "transformers",
+      "onnx",
+      "safetensors",
+      "modernbert",
+      "text-classification",
+      "smaug",
+      "abacusai",
+      "toxicity",
+      "content-moderation",
+      "trust-and-safety",
+      "perspective-api",
+      "hate-speech",
+      "multilingual",
+      "multi-label-classification",
+      "transformers.js",
+      "en",
+      "ar",
+      "am",
+      "cs",
+      "de"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/hbseong/HarmAug-Guard",
+     "name": "hbseong/HarmAug-Guard",
+     "links": {
+      "Weights": "https://huggingface.co/hbseong/HarmAug-Guard",
+      "Paper": "https://arxiv.org/abs/2410.01524"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 214,
+     "released": "2024-10-11",
+     "license": "apache-2.0",
+     "params": 435063810,
+     "tags": [
+      "transformers",
+      "safetensors",
+      "deberta-v2",
+      "text-classification",
+      "deberta-v3",
+      "deberta",
+      "arxiv:2410.01524",
+      "base_model:microsoft/deberta-v3-large",
+      "base_model:finetune:microsoft/deberta-v3-large",
+      "license:apache-2.0",
+      "text-embeddings-inference"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.0",
+     "name": "speakleash/Bielik-Guard-0.1B-v1.0",
+     "links": {
+      "Weights": "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.0",
+      "Paper": "https://arxiv.org/abs/2602.07954"
+     },
+     "sources": [
+      "hf-models-guard-likes"
+     ],
+     "downloads": 201,
+     "released": "2025-10-12",
+     "license": "apache-2.0",
+     "params": 124446725,
+     "tags": [
+      "transformers",
+      "safetensors",
+      "roberta",
+      "text-classification",
+      "pl",
+      "arxiv:2602.07954",
+      "base_model:sdadas/mmlw-roberta-base",
+      "base_model:finetune:sdadas/mmlw-roberta-base",
+      "license:apache-2.0",
+      "text-embeddings-inference"
+     ]
+    }
+   ],
+   "human": [],
+   "counts": {
+    "candidate": 1628,
+    "gated-out": 12,
     "no topic signal": 192,
     "no-artifact": 259,
     "published": 61,

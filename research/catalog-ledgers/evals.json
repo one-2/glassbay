@@ -15312,7 +15312,8 @@
    ],
    "downloads": 26012,
    "likes": 28,
-   "released": "2025-01-14"
+   "released": "2025-01-14",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/FudanSELab/ClassEval": {
    "first": "2026-12-14",
@@ -18731,7 +18732,7 @@
    },
    "license": "other",
    "downloads": 8380,
-   "likes": 300,
+   "likes": 301,
    "released": "2026-11-24",
    "tags": [
     "task_categories:other",
@@ -18850,7 +18851,7 @@
    },
    "license": "mit",
    "downloads": 5953,
-   "likes": 169,
+   "likes": 170,
    "released": "2026-11-29",
    "tags": [
     "task_categories:text-generation",
@@ -20273,7 +20274,8 @@
     "mcp",
     "agent-evaluation"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/Transluce/WeirdChat": {
    "first": "2026-12-14",
@@ -30197,7 +30199,7 @@
    },
    "license": "cc-by-sa-4.0",
    "downloads": 2519,
-   "likes": 323,
+   "likes": 324,
    "released": "2026-08-14",
    "tags": [
     "task_categories:text-to-speech",
@@ -30349,7 +30351,7 @@
     ]
    },
    "downloads": 17398,
-   "likes": 295,
+   "likes": 296,
    "released": "2026-06-01",
    "tags": [
     "benchmark:official",
@@ -31461,7 +31463,7 @@
    },
    "license": "cc-by-nc-4.0",
    "downloads": 135,
-   "likes": 113,
+   "likes": 115,
    "released": "2026-12-09",
    "tags": [
     "task_categories:text-generation",
@@ -32164,7 +32166,8 @@
     "information-extraction",
     "pdf"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/ServiceNow-AI/eva": {
    "first": "2026-12-14",
@@ -32673,7 +32676,8 @@
     "scenes",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/harborframework/terminal-bench-2.0": {
    "first": "2026-12-14",
@@ -33621,7 +33625,8 @@
     "information-retrieval",
     "llm-evaluation"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/Rapidata/text-to-svg-human-feedback-benchmark": {
    "first": "2026-12-14",
@@ -35425,7 +35430,8 @@
     "arxiv:2306.05685",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/meituan-longcat/WBench": {
    "first": "2026-12-14",
@@ -36140,7 +36146,8 @@
     "multimodal",
     "qwen"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/facebook/hackbench": {
    "first": "2026-12-14",
@@ -36300,7 +36307,8 @@
     "evaluation",
     "benchflow"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "suggested": "2026-12-14"
   },
   "https://huggingface.co/datasets/yatin-superintelligence/blood-pathology-lims-environment": {
    "first": "2026-12-14",
@@ -75996,6 +76004,414 @@
    "human": [],
    "counts": {
     "candidate": 2500,
+    "no topic signal": 408,
+    "published": 22
+   }
+  },
+  {
+   "day": "2026-12-14",
+   "mode": "backfill",
+   "coverage": [
+    {
+     "source": "hf-datasets",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 214
+    },
+    {
+     "source": "inspect-evals",
+     "kind": "inspect",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 204
+    },
+    {
+     "source": "arxiv-evals",
+     "kind": "arxiv",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 298
+    },
+    {
+     "source": "hf-datasets-likes",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 700
+    },
+    {
+     "source": "hf-collections-evals",
+     "kind": "hf-collections",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 442
+    },
+    {
+     "source": "neurips-db",
+     "kind": "neurips",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 46
+    },
+    {
+     "source": "acl-evals",
+     "kind": "acl-anthology",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 300
+    },
+    {
+     "source": "openalex-evals",
+     "kind": "openalex",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 400
+    },
+    {
+     "source": "awesome-evals",
+     "kind": "awesome-list",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 600
+    },
+    {
+     "source": "lm-eval-harness",
+     "kind": "github-dir",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 13
+    },
+    {
+     "source": "big-bench",
+     "kind": "github-dir",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 12
+    },
+    {
+     "source": "helm-scenarios",
+     "kind": "github-dir",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 12
+    }
+   ],
+   "shortlist": [
+    {
+     "key": "https://huggingface.co/datasets/benchflow/skillsbench",
+     "name": "benchflow/skillsbench",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/benchflow/skillsbench",
+      "Paper": "https://arxiv.org/abs/2602.12670"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 47073,
+     "released": "2026-05-05",
+     "license": "apache-2.0",
+     "tags": [
+      "benchmark:official",
+      "benchmark:eval-yaml",
+      "task_categories:text-generation",
+      "language:en",
+      "license:apache-2.0",
+      "size_categories:n<1K",
+      "arxiv:2602.12670",
+      "benchmark",
+      "agents",
+      "skills",
+      "code",
+      "evaluation",
+      "benchflow"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/Tevatron/browsecomp-plus",
+     "name": "Tevatron/browsecomp-plus",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/Tevatron/browsecomp-plus",
+      "Paper": "https://arxiv.org/abs/2508.06600"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 43314,
+     "released": "2025-08-08",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "parquet"
+      ]
+     },
+     "license": "mit",
+     "tags": [
+      "task_categories:question-answering",
+      "license:mit",
+      "size_categories:n<1K",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2508.06600",
+      "retrieval-augmented-generation",
+      "rag",
+      "benchmark",
+      "llm",
+      "information-retrieval",
+      "llm-evaluation"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/Qwen/RecreationBench",
+     "name": "Qwen/RecreationBench",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/Qwen/RecreationBench",
+      "Paper": "https://arxiv.org/abs/2609.22000"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 43101,
+     "released": "2026-09-18",
+     "details": {
+      "modalities": [
+       "image",
+       "text"
+      ],
+      "data_format": [
+       "json"
+      ]
+     },
+     "license": "other",
+     "tags": [
+      "task_categories:text-generation",
+      "language:en",
+      "license:other",
+      "size_categories:n<1K",
+      "format:json",
+      "modality:image",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2609.22000",
+      "agent",
+      "benchmark",
+      "evaluation",
+      "computer-use",
+      "software-recreation",
+      "multimodal",
+      "qwen"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/allenai/molmospaces",
+     "name": "allenai/molmospaces",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/allenai/molmospaces",
+      "Paper": "https://arxiv.org/abs/2602.11337"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 31563,
+     "released": "2025-09-19",
+     "details": {
+      "modalities": [
+       "tabular",
+       "text"
+      ]
+     },
+     "license": [
+      "odc-by",
+      "cc-by-4.0"
+     ],
+     "tags": [
+      "license:odc-by",
+      "license:cc-by-4.0",
+      "size_categories:1M<n<10M",
+      "modality:tabular",
+      "modality:text",
+      "arxiv:2602.11337",
+      "robotics",
+      "embodied ai",
+      "grasps",
+      "objects",
+      "scenes",
+      "benchmark"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/AI-Secure/DTap-Bench-Agent-Trajectories",
+     "name": "AI-Secure/DTap-Bench-Agent-Trajectories",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/AI-Secure/DTap-Bench-Agent-Trajectories",
+      "Paper": "https://arxiv.org/abs/2605.04808"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 31151,
+     "released": "2026-05-21",
+     "license": "apache-2.0",
+     "tags": [
+      "task_categories:text-generation",
+      "task_categories:reinforcement-learning",
+      "language:en",
+      "license:apache-2.0",
+      "size_categories:1K<n<10K",
+      "arxiv:2605.04808",
+      "ai-safety",
+      "red-teaming",
+      "llm-agents",
+      "prompt-injection",
+      "benchmark",
+      "mcp",
+      "agent-evaluation"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts",
+     "name": "HuggingFaceH4/mt_bench_prompts",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts",
+      "Paper": "https://arxiv.org/abs/2306.05685"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 30833,
+     "released": "2023-07-03",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "parquet"
+      ]
+     },
+     "license": "apache-2.0",
+     "tags": [
+      "task_categories:question-answering",
+      "language:en",
+      "license:apache-2.0",
+      "size_categories:n<1K",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2306.05685",
+      "evaluation"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/llamaindex/ExtractBench",
+     "name": "llamaindex/ExtractBench",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/llamaindex/ExtractBench",
+      "Paper": "https://arxiv.org/abs/2607.29677"
+     },
+     "sources": [
+      "hf-datasets-likes"
+     ],
+     "downloads": 27184,
+     "released": "2026-08-06",
+     "details": {
+      "modalities": [
+       "document",
+       "text"
+      ],
+      "data_format": [
+       "json"
+      ]
+     },
+     "license": "apache-2.0",
+     "tags": [
+      "benchmark:official",
+      "benchmark:eval-yaml",
+      "language:en",
+      "license:apache-2.0",
+      "size_categories:n<1K",
+      "format:json",
+      "modality:document",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "library:harbor",
+      "arxiv:2607.29677",
+      "rl-environment",
+      "harbor",
+      "document-extraction",
+      "structured-extraction",
+      "information-extraction",
+      "pdf"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/jablonkagroup/ChemBench",
+     "name": "jablonkagroup/ChemBench",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/jablonkagroup/ChemBench",
+      "Paper": "https://arxiv.org/abs/2404.01475",
+      "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/chembench"
+     },
+     "sources": [
+      "hf-datasets-likes",
+      "inspect-evals"
+     ],
+     "downloads": 26012,
+     "released": "2025-01-14",
+     "snippet": "ChemBench is designed to reveal limitations of current frontier models for use in the chemical sciences. It consists of 2786 question-answer pairs compiled from diverse sources. Our corpus measures reasoning, knowledge and intuition across a large fraction of the topics taught in undergraduate and graduate chemistry curricula. It can be used to evaluate any system that can return text (i.e., including tool-augmented systems).",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "parquet"
+      ]
+     },
+     "license": [
+      "mit"
+     ],
+     "tags": [
+      "task_categories:question-answering",
+      "task_categories:multiple-choice",
+      "task_ids:language-modeling",
+      "task_ids:natural-language-inference",
+      "annotations_creators:expert-generated",
+      "language_creators:expert-generated",
+      "multilinguality:monolingual",
+      "source_datasets:original",
+      "language:en",
+      "license:mit",
+      "size_categories:1K<n<10K",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "arxiv:2411.16955",
+      "chemistry",
+      "benchmark"
+     ]
+    }
+   ],
+   "human": [],
+   "counts": {
+    "candidate": 2483,
+    "gated-out": 17,
     "no topic signal": 408,
     "published": 22
    }
