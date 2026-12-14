@@ -13,21 +13,33 @@
     fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
   ]);
   const params = new URLSearchParams(location.search);
-  const catalog = document.body.dataset.catalog;
+  const $status = text => { const node = document.getElementById('status') || document.getElementById('catalog-results'); node.textContent = text; };
+  // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
+  const entryPage = document.body.dataset.page === 'entry';
+  const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
+  const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html' };
+  const entryUrl = (c, id) => 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id);
+  if (!entries[catalog]) {
+    $status('No catalogue named ' + catalog + '. Open an entry from a catalogue.');
+    return;
+  }
   const all = entries[catalog];
   const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'weights', 'evaluator', 'params', 'group', 'sort'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
   const $ = id => document.getElementById(id);
-  const slider = ParamsSlider.mount($('params-slider'));
-  slider.set(state.params);
-  // Row counts, on the Hugging Face size scale.
-  const rowsSlider = ParamsSlider.mount($('rows-slider'), {
-    stops: [0, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9], names: ['<1K', '1K', '10K', '100K', '1M', '10M', '100M', '>1B'],
-    name: 'r', noun: 'rows', label: 'rows', any: 'number of rows'
-  });
-  rowsSlider.set(state.rows);
+  let slider, rowsSlider;
+  if (!entryPage) {
+    slider = ParamsSlider.mount($('params-slider'));
+    slider.set(state.params);
+    // Row counts, on the Hugging Face size scale.
+    rowsSlider = ParamsSlider.mount($('rows-slider'), {
+      stops: [0, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9], names: ['<1K', '1K', '10K', '100K', '1M', '10M', '100M', '>1B'],
+      name: 'r', noun: 'rows', label: 'rows', any: 'number of rows'
+    });
+    rowsSlider.set(state.rows);
+  }
 
   // Text style, as on the Organisms page: sentence case, known acronyms and names in their usual case.
   const WORDS = { ai: 'AI', sae: 'SAE', saes: 'SAEs', llm: 'LLM', json: 'JSON', csv: 'CSV', saelens: 'SAELens', gemma: 'Gemma', granite: 'Granite', inspect: 'Inspect', arrow: 'Arrow', parquet: 'Parquet' };
@@ -94,7 +106,6 @@
     const known = [...new Set(subjects.map(s => s.weights).filter(w => w && w !== 'unknown'))];
     return [known.length > 1 ? 'mixed' : known[0] || 'unknown'];
   };
-  const several = ['an entry can have several', 'An entry can have more than one value, so the counts can add up to more than All.'];
 
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
@@ -102,9 +113,9 @@
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ['LLM', 'Model', svg('LLM')], ['Swarm', 'Swarm', svg('Swarm')]], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
-    modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], [], { note: several }),
-    data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], [], { note: several }),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json. An entry can have several.'] }),
+    modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
+    data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
+    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json.'] }),
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
     evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
   };
@@ -113,17 +124,17 @@
   const useParams = spec[catalog].filters.includes('params');
   const useRows = spec[catalog].filters.includes('rows');
 
-  function card(entry) {
-    const article = el('article', null, 'entry');
+  function card(entry, full = false) {
+    const article = el('article', null, full ? 'entry full' : 'entry');
     article.id = entry.id;
     const head = el('div', null, 'entry-head');
-    const heading = el('h3');
+    const heading = el(full ? 'h1' : 'h3');
     const permalink = el('a', entry.name);
-    permalink.href = '#' + entry.id;
+    permalink.href = entryUrl(catalog, entry.id);
     heading.append(permalink);
     head.append(heading);
 
-    // Essentials only, as in a Hugging Face model tile. Everything else sits under Details.
+    // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
     const facts = [typeLabel(entry.type)];
     if (entry.params) facts.push(formatParams(entry.params));
@@ -139,7 +150,7 @@
     kindButton.type = 'button';
     kindButton.title = spec[catalog].kinds[entry.kind] || '';
     kindButton.setAttribute('aria-pressed', String(state.kind === entry.kind));
-    kindButton.onclick = () => { state.kind = state.kind === entry.kind ? '' : entry.kind; render(); };
+    kindButton.onclick = () => { if (full) location.href = PAGE[catalog] + '?kind=' + encodeURIComponent(entry.kind); else { state.kind = state.kind === entry.kind ? '' : entry.kind; render(); } };
     kindItem.append(kindButton);
     tags.append(kindItem);
     for (const tag of entry.tags) {
@@ -147,7 +158,7 @@
       const button = el('button', nice(tag));
       button.type = 'button';
       button.title = 'Search for this tag';
-      button.onclick = () => { state.q = tag; render(false); };
+      button.onclick = () => { if (full) location.href = PAGE[catalog] + '?q=' + encodeURIComponent(tag); else { state.q = tag; render(false); } };
       item.append(button);
       tags.append(item);
     }
@@ -157,7 +168,7 @@
       button.type = 'button';
       button.setAttribute('aria-pressed', String(state.provider === name));
       button.title = 'Serves these weights or the base model. Click to filter by provider.';
-      if (shownFilters.includes('inference')) button.onclick = () => { state.provider = state.provider === name ? '' : name; render(); };
+      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?provider=' + encodeURIComponent(name); else { state.provider = state.provider === name ? '' : name; render(); } };
       item.append(button);
       tags.append(item);
     }
@@ -170,6 +181,22 @@
       a.href = url;
       links.append(a);
     }
+    const row = el('div', null, 'tile-row');
+    row.append(meta, tags);
+    if (!full) {
+      const open = el('a', 'Open entry');
+      open.href = permalink.getAttribute('href');
+      links.append(open);
+      body.append(links);
+      const more = el('details', null, 'more-info');
+      more.append(el('summary', 'Details'), body);
+      more.open = true;
+      article.append(head, row, more);
+      return article;
+    }
+
+    // The entry page, like a Hugging Face model card.
+    body.append(links);
     const details = el('dl');
     for (const [field, name] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
       const group = el('div', null, field);
@@ -219,8 +246,8 @@
       group.append(el('dt', name), dd);
       fields.append(group);
     }
-    const disclosure = el('details');
-    disclosure.append(el('summary', 'Details'), details, fields);
+    const sheet = el('div', null, 'card-sheet');
+    sheet.append(details, fields);
     // Per-model results, from catalogs/_results/<id>.json. Every value shows its n and spread.
     const scores = results[entry.id] || [];
     if (scores.length) {
@@ -242,21 +269,15 @@
       }
       const wrap = el('div', null, 'table-wrap');
       wrap.append(table);
-      disclosure.append(el('h4', 'Results'), wrap);
+      sheet.append(el('h2', 'Results'), wrap);
     }
     const hf = el('a', 'Hugging Face card');
     hf.href = 'cards/' + catalog + '/' + entry.id + '/README.md';
     hf.title = 'This entry as a Hugging Face README.md with YAML front matter';
     const hfLine = el('p', null, 'links');
     hfLine.append(hf);
-    disclosure.append(hfLine);
-    body.append(links, disclosure);
-    const more = el('details', null, 'more-info');
-    more.append(el('summary', 'Details'), body);
-    more.open = location.hash === '#' + entry.id;
-    const row = el('div', null, 'tile-row');
-    row.append(meta, tags);
-    article.append(head, row, more);
+    sheet.append(hfLine);
+    article.append(head, row, body, sheet);
     return article;
   }
 
@@ -291,6 +312,26 @@
         button.setAttribute('aria-expanded', open);
       });
     }
+  }
+
+  if (entryPage) {
+    const entry = all.find(e => e.id === params.get('id'));
+    if (!entry) {
+      $status('No entry has the ID ' + params.get('id') + ' in ' + spec[catalog].title + '. Search the catalogue.');
+      return;
+    }
+    document.title = entry.name + ' · GlassBay';
+    $('status').remove();
+    $('back').href = PAGE[catalog];
+    $('back').textContent = '← ' + spec[catalog].title;
+    $('entry').append(card(entry, true));
+    return;
+  }
+  // Older links to <catalogue>.html#<id> open the entry page.
+  const legacy = all.find(e => '#' + e.id === location.hash);
+  if (legacy) {
+    location.replace(entryUrl(catalog, legacy.id));
+    return;
   }
 
   function sync() {
