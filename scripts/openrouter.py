@@ -7,6 +7,7 @@ the worst case (whole conversation plus the output cap) from OpenRouter's public
 for a final turn. It never sends a turn that could pass the budget. Needs OPENROUTER_API_KEY.
 """
 import json
+import time
 import os
 import urllib.error
 import urllib.request
@@ -87,20 +88,30 @@ class KeyRefused(RuntimeError):
     """OpenRouter refuses the key (HTTP 401, 402 or 403): the limit is spent or the key is wrong. Retrying cannot help."""
 
 
-def post(body, open_url=urllib.request.urlopen):
+RETRY_WAITS = (15, 30, 60, 120)  # Seconds to wait after HTTP 429 or an exhausted in-flight budget.
+
+
+def post(body, open_url=urllib.request.urlopen, sleep=time.sleep):
     key = os.environ.get("OPENROUTER_API_KEY")
     if not key:
         raise RuntimeError("Set OPENROUTER_API_KEY")
     request = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(), method="POST", headers={
         "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "GlassBay-drafter/1",
         "X-Title": "GlassBay"})
-    try:
-        with open_url(request, timeout=300) as response:
-            return json.loads(response.read())
-    except urllib.error.HTTPError as error:
-        # urllib hides the body, which says why: a credit limit, an unsupported tool, a provider fault.
-        message = f"OpenRouter HTTP {error.code}: " + error.read().decode("utf-8", "replace")[:500]
-        raise (KeyRefused if error.code in (401, 402, 403) else RuntimeError)(message) from None
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with open_url(request, timeout=300) as response:
+                return json.loads(response.read())
+        except urllib.error.HTTPError as error:
+            # urllib hides the body, which says why: a credit limit, an unsupported tool, a provider fault.
+            message = f"OpenRouter HTTP {error.code}: " + error.read().decode("utf-8", "replace")[:500]
+            if error.code == 429 or "in_flight_budget_exhausted" in message:
+                # Too many requests at once. This passes: wait for the requests in flight to settle.
+                if wait is not None:
+                    sleep(wait)
+                    continue
+                raise RuntimeError(message) from None
+            raise (KeyRefused if error.code in (401, 402, 403) else RuntimeError)(message) from None
 
 
 def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, log=None, check=None):
