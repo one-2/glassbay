@@ -1,6 +1,6 @@
 """Mass backfill: search, gate and draft catalog entries in one run, with a hard budget for each stage.
 
-  OPENROUTER_API_KEY=... python3 scripts/catalog_mass.py WORK --search-usd 1 --gate-usd 3 --draft-usd 5 [--apply]
+  OPENROUTER_API_KEY=... python3 scripts/catalog_mass.py WORK --search-usd 1.6 --gate-usd 3 --draft-usd 5 [--apply]
 
 Stages run in this order. A stage with 0 USD does not run.
   search  One web-search agent per catalog adds leads to the ledgers.

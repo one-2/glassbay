@@ -49,7 +49,7 @@ Compare drafting models on the same leads with `scripts/draft_benchmark.py`.
 
 `scripts/catalog_mass.py` searches, gates and drafts entries in one run, with a hard budget for each stage. See the file header for flags.
 
-1. **Search.** One agent for each catalogue finds new releases on the open web (OpenRouter web search and the approved-host fetch tool). The script drops any URL that does not exist.
+1. **Search.** One agent for each catalogue finds new releases on the open web (OpenRouter web search and the approved-host fetch tool). The script drops any URL that does not exist. It needs at least USD 0.35 for each catalogue with Kimi, and USD 0.45 with Sonnet 5.5. With less, it stops before it spends.
 2. **Gate.** A cheap judge reads each lead's release page and paper page and rules on scope and reputability. A second judge (Sonnet 5.5) confirms every lead the first one passes. It answers four questions from the point of view of an AI safety researcher who wants something to use: is it usable now, is it useful for the catalogue's purpose, is it the authors' own release, and is it credible. All four must be yes. Each judge must quote the pages exactly, and the script checks the quote. This is an automatic check, not a human review.
 3. **Draft.** One agent for each lead that passed the gate drafts one entry.
 4. **Apply.** With `--apply`, every draft goes into `catalogs/`. There is no critic or evidence check stage.
@@ -57,5 +57,5 @@ Compare drafting models on the same leads with `scripts/draft_benchmark.py`.
 `scripts/gate_tune.py` scores the second judge against the hand labels in `research/gate-labels.json`.
 
 ```sh
-OPENROUTER_API_KEY=... python3 scripts/catalog_mass.py work --search-usd 0.8 --gate-usd 1.5 --draft-usd 2 --apply --save-ledgers
+OPENROUTER_API_KEY=... python3 scripts/catalog_mass.py work --search-usd 1.6 --gate-usd 1.5 --draft-usd 2 --apply --save-ledgers
 ```

@@ -5,8 +5,8 @@ on:
   workflow_dispatch:
     inputs:
       search_usd:
-        description: Search budget in USD
-        default: '0.4'
+        description: Search budget in USD (at least 0.35 for each catalogue with Kimi, 0.45 with Sonnet)
+        default: '1.6'
       gate_usd:
         description: Gate budget in USD
         default: '0.75'

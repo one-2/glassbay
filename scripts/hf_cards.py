@@ -10,9 +10,6 @@ import json
 
 from entries import SPEC
 
-HF_KEYS = {"pretty_name", "license", "license_name", "license_link", "tags", "base_model", "language",
-           "size_categories", "new_version", "glassbay"}
-RESULT_KEYS = ("dataset", "value", "date", "source", "notes")
 NOT_RECORDED = "Not recorded"
 
 

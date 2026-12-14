@@ -15,7 +15,6 @@ from pathlib import Path
 
 import catalog_check
 import catalog_discover
-from common import canonical
 
 
 def run(name, ledgers, out, **options):
