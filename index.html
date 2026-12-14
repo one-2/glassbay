@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Safety Zoo</title>
+  <meta name="description" content="Catalogs of alignment evals, guardrails and classifiers, mechanistic interpretability artifacts, and incident and transcript datasets.">
+  <meta name="theme-color" content="#143326">
+  <link rel="icon" href="assets/moz.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top">
+    <header class="wrap">
+      <a class="brand" href="./">Safety Zoo</a>
+      <nav aria-label="Main">
+        <a href="evals.html">Evals</a>
+        <a href="guardrails.html">Guardrails</a>
+        <a href="interp.html">Interpretability</a>
+        <a href="datasets.html">Datasets</a>
+        <a href="https://github.com/one-2/safetyzoo/blob/main/docs/catalogs.md">Spec</a>
+        <a class="wide" href="https://modelorganismzoo.com/">Model Organism Zoo <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+  </div>
+  <main class="doc wrap">
+    <h1>Safety Zoo</h1>
+    <p>Four catalogs for AI safety research. Each entry links its source and states its evidence and its limits. Entries come from public sources through scheduled scrapers and a drafting model. A person reviews every entry before it is published.</p>
+    <ul class="landing">
+        <li><a href="evals.html"><b>🧪 Alignment evals</b><span>Benchmarks and test suites that measure alignment-relevant behavior.</span></a></li>
+        <li><a href="guardrails.html"><b>🛡️ Guardrails and classifiers</b><span>Models and rule sets that flag unsafe inputs, outputs or agent actions.</span></a></li>
+        <li><a href="interp.html"><b>🔬 Mechanistic interpretability</b><span>Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</span></a></li>
+        <li><a href="datasets.html"><b>🚨 Datasets</b><span>Incident, transcript and audit datasets that involve models or agent swarms.</span></a></li>
+    </ul>
+    <p>Looking for models built to misbehave? See the <a href="https://modelorganismzoo.com/">Model Organism Zoo</a>.</p>
+  </main>
+  <footer class="wrap">
+    <p>Publication goes through pull requests. Automated labels do not imply human verification.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/one-2/safetyzoo/blob/main/docs/catalogs.md">Specification</a>
+      <a href="https://github.com/one-2/safetyzoo/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/one-2/safetyzoo">GitHub</a>
+      <a href="llms.txt">For agents</a>
+      <a href="https://modelorganismzoo.com/">Model Organism Zoo</a>
+    </nav>
+  </footer>
+</body>
+</html>

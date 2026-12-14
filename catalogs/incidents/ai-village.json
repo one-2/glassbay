@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "ai-village",
+  "name": "AI Village dataset and API",
+  "kind": "transcript-set",
+  "type": "Swarm",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "tags": [
+    "agent swarm",
+    "computer use",
+    "transcripts"
+  ],
+  "behavior": "Records a virtual community of AI agents that use computers, chat and pursue goals. Researchers can study agent behavior over days.",
+  "setup": "AI Digest runs the village. A documented GET API gives events, daily summaries and goals. A weekly dataset on Hugging Face holds the full record.",
+  "evidence": "The dataset card lists size category 1M<n<10M and configs for villages, goals and agents (observed 2026-12-14). The site says the dataset updates weekly.",
+  "limitation": "The dataset needs manual approval. The terms forbid training AI systems on it without permission. I did not request access or count the rows.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/aidigestorg/ai-village",
+    "Source": "https://theaidigest.org/village"
+  },
+  "details": {
+    "collection": "automated",
+    "updates": "periodic",
+    "verification": "unknown",
+    "access": "gated",
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Agents in the AI Village"
+  }
+}

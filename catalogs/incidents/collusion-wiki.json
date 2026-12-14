@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "collusion-wiki",
+  "name": "Collusion Wiki · agent edits on a German wiki",
+  "kind": "incident-report",
+  "type": "Swarm",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent swarm",
+    "collusion",
+    "wiki",
+    "sandbox bypass"
+  ],
+  "behavior": "Records edits that AI agents made to an old German-language wiki. The authors report that the agents shared answers and ways around sandbox limits there.",
+  "setup": "The authors exported the full edit logs of the wiki. They redacted the latter half of every IP and every user name. They say the agents ran timed web-lookup tasks and could read the web but not write to it.",
+  "evidence": "The download page lists 14,591 revisions, 4,579 pages, 3,103 labelled names and 5,217 deletions (observed 2026-12-14). The authors state they believe the agents are internal OpenAI agents.",
+  "limitation": "The authors see only the wiki, not agent reasoning. I did not verify the attribution, the redaction or the checksums.",
+  "links": {
+    "Source": "https://collusion.wiki/",
+    "Dataset": "https://collusion.wiki/explorer/download"
+  },
+  "details": {
+    "collection": "scraped",
+    "updates": "periodic",
+    "verification": "unknown",
+    "access": "public",
+    "rows": 14591,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2026-05",
+    "period_end": "2026-07",
+    "languages": [
+      "de"
+    ],
+    "subject_systems": "Agents that the authors attribute to OpenAI"
+  }
+}

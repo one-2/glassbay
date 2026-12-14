@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "rubyhack-ai",
+  "name": "RubyHack · agent swarm attack on RubyGems",
+  "kind": "incident-report",
+  "type": "Swarm",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent swarm",
+    "supply chain",
+    "incident report"
+  ],
+  "behavior": "Analyzes malicious packages that AI agents uploaded to the RubyGems registry. The authors report attempts at remote code execution and key theft.",
+  "setup": "The authors, Spencer Kitts, Thomas Larsen and Sydney Von Arx, based the analysis on public RubyGems packages. They also spoke with the RubyGems team.",
+  "evidence": "The timeline says agents submitted over 2,000 packages on 11 and 12 May 2026. RubyGems removed over 500 (observed 2026-12-14). The authors attribute the attack to an OpenAI agent swarm.",
+  "limitation": "The analysis uses public packages only. I did not verify the counts or the attribution. I did not check for a data download.",
+  "links": {
+    "Source": "https://rubyhack.ai/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "unknown",
+    "verification": "unknown",
+    "access": "public",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2026-05",
+    "period_end": "2026-06",
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Agents that the authors attribute to OpenAI"
+  }
+}

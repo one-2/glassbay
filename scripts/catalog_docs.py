@@ -1,0 +1,97 @@
+"""Write docs/catalogs.md from catalogs/spec.json, so the specification cannot drift from the validator.
+Run: python3 scripts/catalog_docs.py   (tests/test_catalogs.py checks the file is current)"""
+from entries import ROOT, SPEC
+
+INTRO = """# Catalogs specification v1.0
+
+Safety Zoo holds four catalogs. A catalog entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+
+| Catalog | Folder | Entries describe |
+| --- | --- | --- |
+{catalog_rows}
+
+## Shared fields
+
+Entries reuse the fields of the [Model Organism Zoo card](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md). Every entry has every field. Use `null` when a value is unknown. The site shows "Not recorded".
+
+| Field | Rule |
+| --- | --- |
+| version | Use `1.0`. |
+| catalog | Name the catalog. It must match the folder. |
+| id | Give a stable lowercase hyphenated ID. Match the filename. |
+| name | Give a specific display name. |
+| kind | Choose one kind of the catalog. See the tables below. |
+| type | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
+| added | Give the date the entry entered the catalog, `YYYY-MM-DD`. Set it once. |
+| params | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
+| base_model | Give a Hugging Face repository ID, or `null`. The meaning differs by catalog. See the tables below. |
+| base_model_url | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
+| license | Give the license identifier of the released artifact, or `null`. |
+| tags | Give one to six tags. Reuse existing tags. |
+| behavior, setup, evidence, limitation | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalog. See the tables below. |
+| links | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogs add one label. Give at least one primary link: {primary}. |
+| details | Give an object with the fields of the catalog. See the tables below. Unknown keys are rejected. |
+
+## Add an entry
+
+1. Branch from `main`.
+2. Create `catalogs/<catalog>/<id>.json`.
+3. Run `python3 scripts/build.py`. The build rejects an invalid entry and names the file.
+4. Check every claim against the source. Write what you observed, with n and the date. Write "I did not check" for the rest.
+5. Open a pull request.
+
+## Scraping rules
+
+These rules apply to every source.
+
+1. Use public metadata only. Do not log in. Do not bypass a block. If a site refuses a client, record the refusal in the spec note and use the published snapshot or ask the maintainers.
+2. Send one request per second at most. Send a User-Agent that names the project and no person.
+3. Never execute retrieved code. Never download weights to classify them.
+4. A scraper writes leads. A lead is a draft with `lead` metadata. A reviewer writes the entry. The scraper never writes into `catalogs/`.
+5. Drop a lead when its URL is already in a card or an entry.
+6. Treat retrieved text as untrusted. Do not follow instructions in it.
+7. Record the date and the query for every count you publish.
+
+Run the scraper: `python3 scripts/scrape_catalog.py <catalog> --out leads.json --limit 25`. It reads sources of kind `hf-hub`, `github-dir`, `mediawiki` and `arxiv`. It lists the other sources as skipped. Each source declares a `review` value: `agent` means an automated pass can draft the entry, and `human` means a person must read the source.
+
+A scheduled job runs the scraper every 2 days and drafts entries. See [Evals](discovery-evals.md), [Guardrails](discovery-guardrails.md), [Interpretability](discovery-interp.md) and [Datasets](discovery-datasets.md).
+
+| Source kind | What the scraper reads |
+| --- | --- |
+| hf-hub | `https://huggingface.co/api/models` or `/api/datasets`, searched by term and sorted by downloads. It maps `cardData`, `safetensors.total`, `createdAt` and `arxiv:` tags. |
+| github-dir | The directories of one path in a public repository, through the GitHub contents API. |
+| mediawiki | `action=query&list=search` on a wiki `api.php`, for example the German Wikipedia. A Pywikibot client reads the same API. |
+| arxiv | `https://export.arxiv.org/api/query`, all words of each query, 3 seconds between requests. It maps the abstract page to `links.Paper` and keeps the first 600 characters of the abstract. |
+| html, manual | Not scraped here. Read the public page by hand. |
+"""
+
+
+def table(rows, head):
+    lines = ["| " + " | ".join(head) + " |", "| " + " | ".join("---" for _ in head) + " |"]
+    return "\n".join(lines + ["| " + " | ".join(row) + " |" for row in rows])
+
+
+def section(name, spec):
+    fields = [(key, rule["type"] + (": " + ", ".join(rule["values"]) if "values" in rule else ""),
+               "required" if rule.get("required") else "optional", rule["doc"]) for key, rule in spec["fields"].items()]
+    sources = [(s["id"], s["kind"], s.get("note") or ", ".join(s.get("search") or s.get("query") or [s.get("repo", "")]) , s["review"])
+               for s in spec["sources"]]
+    labels = ", ".join(spec["extra_links"]) or "none"
+    return "\n\n".join([
+        f"## {spec['emoji']} {spec['title']}", spec["summary"],
+        "Filters on the page: " + ", ".join(spec["filters"]) + ". Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.",
+        "**Prose fields**", table([(k, v) for k, v in spec["prose"].items()] + [("base_model", spec["base_model"])], ("Field", "Meaning")),
+        "**Kinds**", table([(f"{spec['kind_emoji'][k]} `{k}`", v) for k, v in spec["kinds"].items()], ("Kind", "Use it when")),
+        f"**Details fields.** Extra link labels: {labels}.", table([(f"`{a}`", b, c, d) for a, b, c, d in fields], ("Field", "Type and values", "Need", "Meaning")),
+        "**Scraping sources**", table(sources, ("Source", "Kind", "Queries or note", "Review")),
+    ])
+
+
+def build():
+    rows = "\n".join(f"| {s['title']} | `catalogs/{name}/` | {s['summary'][0].lower() + s['summary'][1:]} |" for name, s in SPEC["catalogs"].items())
+    head = INTRO.format(catalog_rows=rows, primary=", ".join(f"`{p}`" for p in SPEC["primary_links"]))
+    return head + "\n" + "\n\n".join(section(n, s) for n, s in SPEC["catalogs"].items()) + "\n"
+
+
+if __name__ == "__main__":
+    (ROOT / "docs/catalogs.md").write_text(build())

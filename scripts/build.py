@@ -1,0 +1,52 @@
+"""Validate every entry and build the static site into _site/ for GitHub Pages.
+
+The build makes no network calls. It reads catalogs/, catalogs/spec.json and inference.json.
+Usage: python3 scripts/build.py, then python3 -m http.server --directory _site 8000
+"""
+import json
+import re
+import shutil
+
+from entries import ROOT, SPEC, entries
+
+PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "catalogs.js", "params-slider.js",
+         "style.css", "llms.txt")
+HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
+
+
+def providers():
+    """Read inference.json, the snapshot made by scripts/inference.py. Return a function from a repository ID to its providers."""
+    path = ROOT / "inference.json"
+    snapshot = json.loads(path.read_text()) if path.exists() else {"providers": {}}
+    return lambda repo: snapshot["providers"].get(repo) or []
+
+
+def served(item, lookup):
+    """Providers that serve the weights repository of an item, and providers that serve its base model."""
+    match = HF_REPO.match(item["links"].get("Weights", ""))
+    return (lookup(match[1]) if match else []), (lookup(item["base_model"]) if item.get("base_model") else [])
+
+
+def build(out=ROOT / "_site"):
+    groups = entries()
+    lookup = providers()
+    for group in groups.values():
+        for entry in group:
+            entry["inference"], entry["inference_base"] = served(entry, lookup)
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir()
+    for name in PAGES:
+        shutil.copy(ROOT / name, out / name)
+    shutil.copytree(ROOT / "assets", out / "assets")
+    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups},
+                                                  ensure_ascii=False, separators=(",", ":")))
+    shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
+    (out / ".nojekyll").write_text("")
+    (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
+    return groups
+
+
+if __name__ == "__main__":
+    groups = build()
+    print(f"Built {sum(map(len, groups.values()))} entries: " + ", ".join(f"{c} {len(g)}" for c, g in groups.items()))

@@ -1,0 +1,12 @@
+{
+ "checked": "2026-12-14",
+ "providers": {
+  "google/gemma-2-2b": [],
+  "google/gemma-scope-2b-pt-res": [],
+  "ibm-granite/granite-3.0-2b-instruct": [],
+  "ibm-granite/granite-guardian-3.0-2b": [],
+  "jbloom/GPT2-Small-SAEs-Reformatted": [],
+  "openai-community/gpt2": []
+ },
+ "unavailable": []
+}

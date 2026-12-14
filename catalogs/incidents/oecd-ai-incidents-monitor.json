@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "oecd-ai-incidents-monitor",
+  "name": "OECD AI Incidents Monitor",
+  "kind": "incident-database",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "incident database",
+    "ai incidents",
+    "news monitoring"
+  ],
+  "behavior": "Lists AI incidents and hazards with a date, a title and a summary. One record is one incident page.",
+  "setup": "The public site lists incidents. Page paths carry the incident date, for example 2026-09-06.",
+  "evidence": "Two incident pages dated 2026-09-04 and 2026-09-06 concern agents and a German wiki (observed in a search on 2026-12-14). I did not count the records.",
+  "limitation": "I did not check how records are collected, verified or licensed. I did not test for an API.",
+  "links": {
+    "Source": "https://oecd.ai/en/incidents"
+  },
+  "details": {
+    "collection": "mixed",
+    "updates": "continuous",
+    "verification": "unknown",
+    "subject_systems": "All AI systems, including agent systems",
+    "modalities": [
+      "text"
+    ]
+  }
+}

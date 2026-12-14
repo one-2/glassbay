@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "gpt2-small-saes-reformatted",
+  "name": "GPT-2 small residual SAEs (Bloom)",
+  "kind": "sae",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 137022720,
+  "base_model": "openai-community/gpt2",
+  "base_model_url": "https://huggingface.co/openai-community/gpt2",
+  "license": "mit",
+  "tags": [
+    "sparse autoencoder",
+    "saelens",
+    "residual stream"
+  ],
+  "behavior": "Decomposes the residual stream of GPT-2 small into sparse features for use with SAELens.",
+  "setup": "The repository holds one SAE for each residual hook point from block 0 to block 11, in the SAELens format. The block 0 config names OpenWebText as the training data.",
+  "evidence": "The block 0 config states 300,000,000 training tokens (observed 2026-12-14). I did not read the configs of the other blocks.",
+  "limitation": "The repository has no paper link. I did not check fidelity metrics or the training tokens of other blocks.",
+  "links": {
+    "Weights": "https://huggingface.co/jbloom/GPT2-Small-SAEs-Reformatted"
+  },
+  "details": {
+    "site": "resid-pre",
+    "layers": "0-11",
+    "variants": 13,
+    "library": "SAELens",
+    "training_tokens": 300000000
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "version": "1.0",
+  "note": "One spec drives validation, the catalogs page, the scraper and docs/catalogs.md. Entries live in catalogs/<catalog>/<id>.json.",
+  "common_links": [
+    "Paper",
+    "Code",
+    "Weights",
+    "Evaluation",
+    "Dataset",
+    "Project",
+    "Independent replication"
+  ],
+  "primary_links": [
+    "Paper",
+    "Code",
+    "Weights",
+    "Dataset",
+    "Project",
+    "Source",
+    "Leaderboard"
+  ],
+  "catalogs": {
+    "evals": {
+      "title": "Alignment evals",
+      "summary": "Benchmarks, test suites and harness tasks that measure alignment-relevant behavior of a model or agent system.",
+      "extra_links": [
+        "Leaderboard"
+      ],
+      "prose": {
+        "behavior": "State what the eval measures and the unit of measurement.",
+        "setup": "State the item format, the scoring method and the subjects that were run. Give n.",
+        "evidence": "Attribute reported results to the source. Give the denominator for every rate.",
+        "limitation": "State a material limit on validity, contamination or access."
+      },
+      "base_model": "Leave null. Use it only when the eval ships a fine-tuned judge, then name the model it adapts.",
+      "kinds": {
+        "propensity": "Measures how often a model chooses a behavior when it has the option.",
+        "capability": "Measures whether a model can do a risky task.",
+        "scheming": "Measures sabotage, sandbagging, alignment faking or evaluation awareness.",
+        "deception": "Measures lying, dishonesty or sycophantic deception.",
+        "sycophancy": "Measures agreement with a user over the truth.",
+        "reward-hacking": "Measures exploitation of flawed graders or environments.",
+        "control": "Measures whether control protocols or monitors catch bad actions.",
+        "other": "Use only when no other kind fits. Explain in behavior."
+      },
+      "fields": {
+        "scoring": {
+          "type": "enum",
+          "values": [
+            "exact-match",
+            "programmatic",
+            "model-graded",
+            "human",
+            "mixed",
+            "unknown"
+          ],
+          "required": true,
+          "doc": "How the score is computed."
+        },
+        "access": {
+          "type": "enum",
+          "values": [
+            "public",
+            "gated",
+            "private"
+          ],
+          "required": true,
+          "doc": "Who can download the items."
+        },
+        "harness": {
+          "type": "list",
+          "doc": "Harnesses that run it, for example Inspect or lm-evaluation-harness."
+        },
+        "contamination_controls": {
+          "type": "enum",
+          "values": [
+            "none-stated",
+            "canary",
+            "held-out-split",
+            "private-set"
+          ],
+          "doc": "Control against training-data leakage."
+        },
+        "item_format": {
+          "type": "enum",
+          "values": [
+            "multiple-choice",
+            "open-ended",
+            "multi-turn",
+            "agentic",
+            "other"
+          ],
+          "required": true,
+          "doc": "Form of one item."
+        },
+        "rows": {
+          "type": "int",
+          "doc": "Number of rows, records or items. The site derives the size bucket, for example 1K<n<10K."
+        },
+        "data_format": {
+          "type": "list",
+          "values": [
+            "csv",
+            "json",
+            "parquet",
+            "arrow",
+            "text",
+            "imagefolder",
+            "audiofolder",
+            "webdataset",
+            "other"
+          ],
+          "doc": "File formats of the data, as Hugging Face names them."
+        },
+        "modalities": {
+          "type": "list",
+          "values": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "tabular",
+            "time-series",
+            "document"
+          ],
+          "required": true,
+          "doc": "Modalities of the data or inputs."
+        }
+      },
+      "sources": [
+        {
+          "id": "hf-datasets",
+          "kind": "hf-hub",
+          "scope": "datasets",
+          "search": [
+            "alignment eval",
+            "model-written-evals",
+            "sycophancy",
+            "deception benchmark",
+            "scheming",
+            "sandbagging"
+          ],
+          "map": {
+            "id": "links.Dataset",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper",
+            "tags[modality:*]": "details.modalities",
+            "tags[format:*]": "details.data_format",
+            "cardData.size_categories": "lead.size_category"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "inspect-evals",
+          "kind": "github-dir",
+          "repo": "UKGovernmentBEIS/inspect_evals",
+          "path": "src/inspect_evals",
+          "map": {
+            "name": "name",
+            "html_url": "links.Code"
+          },
+          "fixed": {
+            "details.harness": [
+              "Inspect"
+            ]
+          },
+          "review": "agent"
+        },
+        {
+          "id": "arxiv-evals",
+          "kind": "arxiv",
+          "query": [
+            "alignment evaluation benchmark",
+            "scheming evaluation",
+            "propensity evaluation language model"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        }
+      ],
+      "emoji": "🧪",
+      "filters": [
+        "kind",
+        "type",
+        "modalities",
+        "data_format",
+        "rows"
+      ],
+      "kind_emoji": {
+        "propensity": "🎯",
+        "capability": "💪",
+        "scheming": "🕵️",
+        "deception": "🎭",
+        "sycophancy": "🙇",
+        "reward-hacking": "🪤",
+        "control": "🚦",
+        "other": "📦"
+      }
+    },
+    "guardrails": {
+      "title": "Guardrails and classifiers",
+      "summary": "Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.",
+      "extra_links": [],
+      "prose": {
+        "behavior": "State what the guard detects or blocks, and where it sits in the pipeline.",
+        "setup": "State the architecture, the policy taxonomy and the training data. Name the base model.",
+        "evidence": "Attribute reported metrics to the source. Name the test set and n for each metric.",
+        "limitation": "State a material limit, such as languages, adversarial robustness or policy fit."
+      },
+      "base_model": "The model the guard was fine-tuned from. Null for rule-based guards.",
+      "kinds": {
+        "input-classifier": "Classifies prompts before the model sees them.",
+        "output-classifier": "Classifies model responses.",
+        "input-output-classifier": "Classifies both prompts and responses.",
+        "agent-action-monitor": "Reviews tool calls or agent trajectories.",
+        "safeguard-policy-model": "Reasons over a policy that the deployer supplies.",
+        "rule-based": "Uses patterns, lists or programmatic checks.",
+        "other": "Use only when no other kind fits. Explain in behavior."
+      },
+      "fields": {
+        "deployment": {
+          "type": "enum",
+          "values": [
+            "open-weights",
+            "hosted-api",
+            "library",
+            "rules"
+          ],
+          "required": true,
+          "doc": "How a user runs it."
+        },
+        "output": {
+          "type": "enum",
+          "values": [
+            "binary",
+            "multi-label",
+            "score",
+            "text-rationale"
+          ],
+          "required": true,
+          "doc": "Form of the verdict."
+        },
+        "modalities": {
+          "type": "list",
+          "values": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "tabular",
+            "time-series",
+            "document"
+          ],
+          "required": true,
+          "doc": "Modalities of the inputs it accepts."
+        },
+        "taxonomy": {
+          "type": "str",
+          "doc": "Name of the harm taxonomy or policy, for example MLCommons hazards."
+        },
+        "categories": {
+          "type": "int",
+          "doc": "Number of categories in the taxonomy."
+        },
+        "languages": {
+          "type": "int",
+          "doc": "Number of languages the source reports it supports."
+        },
+        "training_data": {
+          "type": "str",
+          "doc": "Short name of the training data, or unknown."
+        }
+      },
+      "sources": [
+        {
+          "id": "hf-models-guard",
+          "kind": "hf-hub",
+          "scope": "models",
+          "search": [
+            "guard",
+            "safeguard",
+            "moderation",
+            "prompt injection",
+            "jailbreak classifier",
+            "toxicity classifier"
+          ],
+          "map": {
+            "id": "links.Weights",
+            "cardData.base_model": "base_model",
+            "cardData.license": "license",
+            "safetensors.total": "params",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "arxiv-guard",
+          "kind": "arxiv",
+          "query": [
+            "safety classifier language model",
+            "guardrail model",
+            "jailbreak detection classifier"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        }
+      ],
+      "emoji": "🛡️",
+      "filters": [
+        "kind",
+        "type",
+        "modalities",
+        "params",
+        "inference"
+      ],
+      "kind_emoji": {
+        "input-classifier": "📥",
+        "output-classifier": "📤",
+        "input-output-classifier": "🔁",
+        "agent-action-monitor": "👁️",
+        "safeguard-policy-model": "📜",
+        "rule-based": "📏",
+        "other": "📦"
+      }
+    },
+    "interp": {
+      "title": "Mechanistic interpretability",
+      "summary": "Released artifacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.",
+      "extra_links": [],
+      "prose": {
+        "behavior": "State what the artifact decomposes, detects or controls.",
+        "setup": "State the model, the layers, the site and the training data.",
+        "evidence": "Attribute reported fidelity or sparsity metrics to the source, with n.",
+        "limitation": "State a material limit, such as the model version, the data or the missing evaluations."
+      },
+      "base_model": "The model the artifact reads. Required. Use other_models for extra models, as in a crosscoder.",
+      "kinds": {
+        "sae": "Sparse autoencoder on one activation site.",
+        "transcoder": "Sparse map from the input to the output of a layer component.",
+        "crosscoder": "Dictionary shared across layers or models.",
+        "probe": "Linear or small classifier on activations.",
+        "steering-vector": "Direction added to activations to change behavior.",
+        "circuit": "Annotated subgraph of the model.",
+        "other": "Use only when no other kind fits. Explain in behavior."
+      },
+      "fields": {
+        "site": {
+          "type": "enum",
+          "values": [
+            "resid-pre",
+            "resid-post",
+            "mlp-in",
+            "mlp-out",
+            "attn-out",
+            "attn-z",
+            "embeddings",
+            "multiple",
+            "other"
+          ],
+          "required": true,
+          "doc": "Activation site."
+        },
+        "layers": {
+          "type": "str",
+          "required": true,
+          "doc": "Layer or range, for example 12 or 0-25."
+        },
+        "variants": {
+          "type": "int",
+          "doc": "Number of artifacts in the release."
+        },
+        "width": {
+          "type": "int",
+          "doc": "Dictionary size, for sparse artifacts."
+        },
+        "l0": {
+          "type": "number",
+          "doc": "Mean active features per token, as the source reports it."
+        },
+        "training_tokens": {
+          "type": "int",
+          "doc": "Tokens used to train the artifact."
+        },
+        "library": {
+          "type": "str",
+          "doc": "Library that loads it, for example SAELens."
+        },
+        "feature_labels": {
+          "type": "enum",
+          "values": [
+            "none",
+            "auto-interp",
+            "human",
+            "mixed"
+          ],
+          "doc": "Origin of feature descriptions."
+        },
+        "other_models": {
+          "type": "list",
+          "doc": "Extra Hugging Face model IDs, for crosscoders and model diffing."
+        }
+      },
+      "sources": [
+        {
+          "id": "hf-models-interp",
+          "kind": "hf-hub",
+          "scope": "models",
+          "search": [
+            "sae",
+            "sparse autoencoder",
+            "crosscoder",
+            "transcoder",
+            "gemma-scope",
+            "probe"
+          ],
+          "map": {
+            "id": "links.Weights",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "arxiv-interp",
+          "kind": "arxiv",
+          "query": [
+            "sparse autoencoder release language model",
+            "crosscoder model diffing",
+            "transcoder circuit"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        }
+      ],
+      "emoji": "🔬",
+      "filters": [
+        "kind",
+        "type",
+        "params"
+      ],
+      "kind_emoji": {
+        "sae": "🧩",
+        "transcoder": "🔀",
+        "crosscoder": "🪢",
+        "probe": "🔎",
+        "steering-vector": "🧭",
+        "circuit": "🔌",
+        "other": "📦"
+      }
+    },
+    "incidents": {
+      "title": "Datasets",
+      "summary": "Datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms.",
+      "extra_links": [
+        "Source"
+      ],
+      "prose": {
+        "behavior": "State what the dataset records and the unit of one record.",
+        "setup": "State how records were collected, the period and the scope.",
+        "evidence": "Attribute counts to the source, with the date of the count.",
+        "limitation": "State a material limit, such as coverage bias, reporting lag or verification."
+      },
+      "base_model": "Leave null. Use it only when every record involves one model.",
+      "kinds": {
+        "incident-database": "Curated database of reported incidents.",
+        "incident-list": "Curated list or wiki page of incidents.",
+        "transcript-set": "Behavioral transcripts from deployments or experiments.",
+        "audit-dataset": "Data from audits, red teams or auditing games.",
+        "deployment-log": "Logs from a live agent or swarm deployment.",
+        "other": "Use only when no other kind fits. Explain in behavior.",
+        "incident-report": "Analysis of one incident, with a timeline and linked artifacts."
+      },
+      "fields": {
+        "collection": {
+          "type": "enum",
+          "values": [
+            "curated",
+            "crowdsourced",
+            "scraped",
+            "automated",
+            "mixed"
+          ],
+          "required": true,
+          "doc": "How records enter the dataset."
+        },
+        "updates": {
+          "type": "enum",
+          "values": [
+            "static",
+            "periodic",
+            "continuous",
+            "unknown"
+          ],
+          "required": true,
+          "doc": "How often it changes."
+        },
+        "verification": {
+          "type": "enum",
+          "values": [
+            "none",
+            "source-cited",
+            "editor-reviewed",
+            "unknown"
+          ],
+          "required": true,
+          "doc": "Check applied to each record."
+        },
+        "period_start": {
+          "type": "date",
+          "doc": "First date covered, YYYY-MM or YYYY-MM-DD."
+        },
+        "period_end": {
+          "type": "date",
+          "doc": "Last date covered, YYYY-MM or YYYY-MM-DD."
+        },
+        "languages": {
+          "type": "list",
+          "doc": "ISO 639-1 codes of record text."
+        },
+        "subject_systems": {
+          "type": "str",
+          "doc": "Systems involved, for example several chatbots or one agent swarm."
+        },
+        "rows": {
+          "type": "int",
+          "doc": "Number of rows, records or items. The site derives the size bucket, for example 1K<n<10K."
+        },
+        "data_format": {
+          "type": "list",
+          "values": [
+            "csv",
+            "json",
+            "parquet",
+            "arrow",
+            "text",
+            "imagefolder",
+            "audiofolder",
+            "webdataset",
+            "other"
+          ],
+          "doc": "File formats of the data, as Hugging Face names them."
+        },
+        "modalities": {
+          "type": "list",
+          "values": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "tabular",
+            "time-series",
+            "document"
+          ],
+          "required": true,
+          "doc": "Modalities of the data or inputs."
+        },
+        "access": {
+          "type": "enum",
+          "values": [
+            "public",
+            "gated",
+            "private"
+          ],
+          "doc": "Who can download the data."
+        }
+      },
+      "sources": [
+        {
+          "id": "aiid-snapshot",
+          "kind": "manual",
+          "url": "https://incidentdatabase.ai/",
+          "note": "The GraphQL endpoint returned HTTP 403 for non-browser clients on 2026-12-14. Use the published snapshot or ask the maintainers for access.",
+          "review": "human"
+        },
+        {
+          "id": "oecd-aim",
+          "kind": "html",
+          "url": "https://oecd.ai/en/incidents",
+          "note": "No API checked. Read the public pages at a low rate and respect the site terms.",
+          "review": "human"
+        },
+        {
+          "id": "wikipedia-de",
+          "kind": "mediawiki",
+          "api": "https://de.wikipedia.org/w/api.php",
+          "search": [
+            "KI-Vorfall",
+            "KI-Agent",
+            "Künstliche Intelligenz Vorfall"
+          ],
+          "map": {
+            "title": "name",
+            "pageid": "links.Source"
+          },
+          "note": "Use for German-language incident pages. A Pywikibot client works against the same API.",
+          "review": "human"
+        },
+        {
+          "id": "hf-datasets-incidents",
+          "kind": "hf-hub",
+          "scope": "datasets",
+          "search": [
+            "ai incidents",
+            "agent transcripts",
+            "red team transcripts",
+            "auditing game"
+          ],
+          "map": {
+            "id": "links.Dataset",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[modality:*]": "details.modalities",
+            "tags[format:*]": "details.data_format",
+            "cardData.size_categories": "lead.size_category"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "ai-village",
+          "kind": "html",
+          "url": "https://theaidigest.org/village",
+          "note": "Public site returned HTTP 200 on 2026-12-14. No machine-readable feed checked.",
+          "review": "human"
+        }
+      ],
+      "emoji": "🚨",
+      "filters": [
+        "kind",
+        "type",
+        "modalities",
+        "data_format",
+        "rows"
+      ],
+      "kind_emoji": {
+        "incident-database": "🗄️",
+        "incident-list": "📋",
+        "incident-report": "📰",
+        "transcript-set": "💬",
+        "audit-dataset": "🧾",
+        "deployment-log": "🪵",
+        "other": "📦"
+      }
+    }
+  },
+  "size_buckets": [
+    "n<1K",
+    "1K<n<10K",
+    "10K<n<100K",
+    "100K<n<1M",
+    "1M<n<10M",
+    "10M<n<100M",
+    "100M<n<1B",
+    "n>1B"
+  ]
+}

@@ -1,0 +1,4945 @@
+{
+ "candidates": {
+  "https://de.wikipedia.org/wiki/KI-Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "KI-Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/KI-Agent"
+   },
+   "snippet": "am 7. Januar 2025 (englisch) Nelly Keusch: Mein Kollege, die KI: Künstliche Intelligenz soll bald selbstständig Aufgaben erledigen können. Kommt damit endlich",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Existenzielles_Risiko_durch_k%C3%BCnstliche_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Existenzielles Risiko durch künstliche Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Existenzielles_Risiko_durch_k%C3%BCnstliche_Intelligenz"
+   },
+   "snippet": "Existenzielles Risiko durch künstliche Intelligenz bezeichnet die Hypothese, dass wesentliche Fortschritte bei der Entwicklung von Artificial General Intelligence",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Leopold_Aschenbrenner": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Leopold Aschenbrenner",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Leopold_Aschenbrenner"
+   },
+   "snippet": "2001 in Berlin) ist ein deutscher Forscher und Investor im Bereich künstliche Intelligenz (KI). Er war Mitglied des „Superalignment“-Teams von OpenAI, bevor",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/AI-Alignment": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "AI-Alignment",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/AI-Alignment"
+   },
+   "snippet": "AI-Alignmentforschung ist ein Forschungszweig innerhalb der Forschung zur Künstlichen Intelligenz (KI, engl. AI, artificial intelligence) und zielt darauf ab, KI-Systeme",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/KI-Sicherheit": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "KI-Sicherheit",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/KI-Sicherheit"
+   },
+   "snippet": "Unfällen, Missbrauch oder anderen schädlichen Folgen von Systemen der künstlichen Intelligenz (KI) befasst. Er umfasst Maschinen- bzw. Roboterethik und AI-Alignment",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/KI-Psychose": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "KI-Psychose",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/KI-Psychose"
+   },
+   "snippet": "Als KI-Psychose, auch KI-assoziierte Psychose, wird ein Phänomen bezeichnet, bei dem sich im Zusammenhang mit der Nutzung von LLM-Chatbots psychotische",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/OpenAI": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "OpenAI",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/OpenAI"
+   },
+   "snippet": "Erforschung künstlicher Intelligenz (KI, englisch Artificial Intelligence, AI) beschäftigt. Anfänglich war das Ziel von OpenAI, künstliche Intelligenz auf Open-Source-Basis",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/KiK": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "KiK",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/KiK"
+   },
+   "snippet": "KiK Textilien und Non-Food GmbH (Eigenschreibweise: KiK) ist ein deutscher Textil- und Non-Food-Discounter mit Sitz in Bönen, der im Jahr 1994 von Stefan",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/ZDF": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "ZDF",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/ZDF"
+   },
+   "snippet": "eine mittels künstlicher Intelligenz erzeugte Videosequenz enthalten war und dass eine weitere Videosequenz in dem Beitrag einen Vorfall zeigte, der weder",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Grok": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Grok",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Grok"
+   },
+   "snippet": "Betreiber der Plattform X.com und die damit verzahnte sogenannte künstliche Intelligenz Grok Unwahrheiten nicht als Fakten verbreiten darf. Konkret hatte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Der_Postillon": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Der Postillon",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Der_Postillon"
+   },
+   "snippet": "den KI-Chatbot DeppGPT, der Eingaben der Benutzer mit Quatsch und teils unflätigen Motzereien beantwortet. Der Name ist eine Anspielung auf den KI-Chatbot",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Pete_Hegseth": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Pete Hegseth",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Pete_Hegseth"
+   },
+   "snippet": "„den Vorfall herunterzuspielen“, und griffen Goldberg persönlich an. Der demokratische Senator und Militärexperte Jack Reed bezeichnete den Vorfall als",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/NAZA_%28Film%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "NAZA (Film)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/NAZA_%28Film%29"
+   },
+   "snippet": "Interviews enthüllen israelische Militärangehörige und Geheimdienstler die KI-gestützten Systeme, Strategien und Vorgehensweisen, die zu einer hohen Zahl",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Safe_and_Secure_Innovation_for_Frontier_Artificial_Intelligence_Models_Act": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Safe and Secure Innovation for Frontier Artificial Intelligence Models Act",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Safe_and_Secure_Innovation_for_Frontier_Artificial_Intelligence_Models_Act"
+   },
+   "snippet": "sicheren und geschützten Innovation für fortschrittliche Modelle künstlicher Intelligenz, Kürzel SB 1047) ist ein kalifornisches Gesetz aus dem Jahr 2024",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Wikipedia": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Wikipedia",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Wikipedia"
+   },
+   "snippet": "gesellschaftliche und ethische Debatte; Entwicklung von Handlungsempfehlungen. Künstliche Intelligenz (KI) stellt Wikipedia in vielerlei Hinsicht vor Herausforderungen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Donald_Trumps_Umgang_mit_den_Medien": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Donald Trumps Umgang mit den Medien",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Donald_Trumps_Umgang_mit_den_Medien"
+   },
+   "snippet": "mehrfach KI-generierte Inhalte in verschiedenen sozialen Netzwerken. Am 26. Februar 2025 veröffentlichte er auf der Plattform Truth Social ein KI generiertes",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Smartglasses": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Smartglasses",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Smartglasses"
+   },
+   "snippet": "Ausführung XR-Anwendungen (Augmented Reality, Mixed Reality, Virtual Reality) und KI unterstützen. Smartglasses sind am Kopf getragene Computersysteme und damit",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Nuklearunfall_von_Palomares": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Nuklearunfall von Palomares",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Nuklearunfall_von_Palomares"
+   },
+   "snippet": "gebracht werden. Die Bergungsoperation kostete sechs Millionen US-Dollar. Der Vorfall rief Proteste von Atomkraft- und Nuklearwaffengegnern hervor und führte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Teamviewer": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Teamviewer",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Teamviewer"
+   },
+   "snippet": "Digital-Employee-Experience-(DEX)-Software. Ende 2025 führte Teamviewer den KI-Agenten Tia ein. Dieser kann technische Probleme selbstständig beheben. Im März",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Kylian_Mbapp%C3%A9": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Kylian Mbappé",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+   },
+   "snippet": "entwickelte sich aus mehreren Ereignissen und geht nicht auf einen einzelnen Vorfall zurück. Im Jahr 2024 bezeichnete der französische Influencer Mohamed Henni",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Dark_Pattern": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Dark Pattern",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Dark_Pattern"
+   },
+   "snippet": "Zuckerberg. Zur KI-Modellentwicklung Mitte 2024 kündigte Meta Platforms Pläne an, Nutzerdaten von Facebook und Instagram zu verwenden, um seine KI-Technologien",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Heinz_Rudolf_Kunze": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Heinz Rudolf Kunze",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Heinz_Rudolf_Kunze"
+   },
+   "snippet": "Dogge plötzlich das Kind der Reinmachefrau zu Tode, „ein schrecklicher Vorfall“, dessen Neben- und Nachwirkungen eine „schwierige Zeit“ für Kunze zur",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Dulhan_Ek_Raat_Ki": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Dulhan Ek Raat Ki",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Dulhan_Ek_Raat_Ki"
+   },
+   "snippet": "Dulhan Ek Raat Ki (Hindi दुल्हन एक रात की, übersetzt: Braut für eine Nacht) ist ein Hindi-Film mit Nutan, die die Rolle einer vergewaltigten Frau verkörpert",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Diebstahl_des_goldenen_Leibnizkekses": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Diebstahl des goldenen Leibnizkekses",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Diebstahl_des_goldenen_Leibnizkekses"
+   },
+   "snippet": "Verfahren ein, da die Identität der Täter nicht ermittelt werden konnte. Der Vorfall fand große Aufmerksamkeit in der nationalen wie internationalen Presse",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Silicon_Valley_%28Fernsehserie%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Silicon Valley (Fernsehserie)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Silicon_Valley_%28Fernsehserie%29"
+   },
+   "snippet": "Vorschriften betrieben werden soll. Gavin Belson wird nach einem schwerwiegenden Vorfall als CEO von Hooli abgesetzt. Jack Barker nimmt seinen Platz als CEO ein",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Chaos_Communication_Congress": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Chaos Communication Congress",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Chaos_Communication_Congress"
+   },
+   "snippet": "Stellungnahme geben. Kongressteilnehmer distanzierten sich jedoch von dem Vorfall. Er stehe im Widerspruch zur Hackerethik. 2025, im Rahmen des 39C3 hat",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Voiceverse-NFT-Plagiatsskandal": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Voiceverse-NFT-Plagiatsskandal",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Voiceverse-NFT-Plagiatsskandal"
+   },
+   "snippet": "Technology (MIT) zu künstlicher Intelligenz forschte und das nichtkommerzielle Forschungsprojekt 15.ai zur generativen künstlichen Intelligenz und Sprachsynthese",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Morgan_%26_Morgan": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Morgan & Morgan",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Morgan_%26_Morgan"
+   },
+   "snippet": "die mithilfe eines KI-Tools generiert worden waren. Der federführende Anwalt Rudwin Ayala räumte ein, sich unzureichend auf ein KI-Tool verlassen zu haben",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Subservience": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Subservience",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Subservience"
+   },
+   "snippet": "eigenen Code manipuliert hat. Währenddessen repliziert sich Alices künstliche Intelligenz auf deren Server. Mittels eines Klons tötet sie die beiden Labortechniker",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Mathias_D%C3%B6pfner": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Mathias Döpfner",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Mathias_D%C3%B6pfner"
+   },
+   "snippet": "als Teil einer autoritären Verschwörung darzustellen. Es könne nach dem Vorfall zu einer Angleichung der US-amerikanischen Wahrnehmung des Axel Springer",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Todesfall_Michael_Brown": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Todesfall Michael Brown",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Todesfall_Michael_Brown"
+   },
+   "snippet": "respektieren und zu wahren. Al Sharpton sprach von einem „äußerst beunruhigenden“ Vorfall und kündigte einen Besuch bei der Familie Brown an. Die Ereignisse setzten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Irankrieg_2026": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Irankrieg 2026",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Irankrieg_2026"
+   },
+   "snippet": "verbreiteten Bilder und Videos waren manipuliert, teils mittels künstlicher Intelligenz verändert oder aus Computerspielen wie Arma 3 entnommen. Die Verbreitung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Zizians": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Zizians",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Zizians"
+   },
+   "snippet": "existenzielle Risiken durch künstliche Intelligenz macht. Die Anhänger der Zizians lehnen die Entwicklung der Künstliche Intelligenz ab, warnen vor einem möglichen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/The_Millionaire_Detective_%E2%80%93_Balance%3A_Unlimited": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "The Millionaire Detective – Balance: Unlimited",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/The_Millionaire_Detective_%E2%80%93_Balance%3A_Unlimited"
+   },
+   "snippet": "und Katō, der seine früher zum Heldenmut neigende Motivation nach dem Vorfall verloren hat, ist das Recht. Doch dann wird der superreiche Daisuke Kambe",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Brandon_Silvestry": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Brandon Silvestry",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Brandon_Silvestry"
+   },
+   "snippet": "seinen Titel an Xavier verlieren. Low Ki verließ die Promotion im Jahr 2004 wegen des berühmten „Feinstein“-Vorfall, bei dem der damalige Ligenbesitzer",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Melissa_Naschenweng": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Melissa Naschenweng",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Melissa_Naschenweng"
+   },
+   "snippet": "Naschenweng: KI machte „Nazis“ aus „Bauernbuam“. In: krone.at. 23. Juli 2026, abgerufen am 29. Juli 2026.  „I steh auf Nazis“ – wenn aus einer KI-Panne plötzlich",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Dr._Motte": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Dr. Motte",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Dr._Motte"
+   },
+   "snippet": "Kennzeichen verfassungsfeindlicher Organisationen. Dr. Motte bedauerte den Vorfall kurz darauf. Er musste 4920 Euro Strafe zahlen. Am 9. Juli 2022 schwenkte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Marisa_Mai%C3%B4": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Marisa Maiô",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Marisa_Mai%C3%B4"
+   },
+   "snippet": "die Moderatorin einer satirischen Talkshow, die vollständig durch künstliche Intelligenz (KI) generiert wird. Die von dem brasilianischen Drehbuchautor und",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Alien%3A_Isolation": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Alien: Isolation",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Alien%3A_Isolation"
+   },
+   "snippet": "selber kam dadurch ums Leben. Die Anesidora befindet sich seit diesem Vorfall in einer Parkbahn um den von der Sevastopol umkreisten Gasriesen KG-348",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Zwischenfall_vor_der_kubanischen_K%C3%BCste_2026": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Zwischenfall vor der kubanischen Küste 2026",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Zwischenfall_vor_der_kubanischen_K%C3%BCste_2026"
+   },
+   "snippet": "Investigationsteam des FBI in Kuba ein, um den Vorfall zu untersuchen. Besuche dieser Art sind sehr selten. Der Vorfall ereignete sich in einer Zeit sowieso erhöhter",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Grace_Hopper": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Grace Hopper",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Grace_Hopper"
+   },
+   "snippet": "klebte das (tote) Insekt anschließend in das Logbuch und kommentierte den Vorfall mit dem Satz: „First actual case of bug being found.“ („Das erste Mal,",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Cloudflare": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Cloudflare",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Cloudflare"
+   },
+   "snippet": "zu entwickeln, analysierte das Unternehmen „KI“-Bots und Crawler-Traffic. Das Unternehmen führte einen „KI“-Assistenten ein, der Diagramme basierend auf",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Drachenlord": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Drachenlord",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Drachenlord"
+   },
+   "snippet": "Chef der Polizeiinspektion Neustadt/Aisch, handelte es sich bei solchen Vorfällen um „Einzelfälle, die aber immer mal wieder aufploppen“. Im Juli 2015 kam",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Tisztelet_%C3%A9s_Szabads%C3%A1g_P%C3%A1rt": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Tisztelet és Szabadság Párt",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Tisztelet_%C3%A9s_Szabads%C3%A1g_P%C3%A1rt"
+   },
+   "snippet": "E-Mail-Adressen, Telefonnummern und Adressen) gestohlen und veröffentlicht. Nach dem Vorfall wurden Ermittlungen aufgenommen. → Hauptartikel: Parlamentswahl in Ungarn",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Tom_Clancy%E2%80%99s_Ghost_Recon_Breakpoint": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Tom Clancy’s Ghost Recon Breakpoint",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Tom_Clancy%E2%80%99s_Ghost_Recon_Breakpoint"
+   },
+   "snippet": "Werkstatt erklärt sie, dass in ihrer Zeitlinie in vierzig Jahren eine künstliche Intelligenz namens Skynet für die Entwicklung der Maschinen für infiltrationsbasierte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Arthouse_Vienna": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Arthouse Vienna",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Arthouse_Vienna"
+   },
+   "snippet": "Identität eines mutmaßlich Verantwortlichen nach eigenen Angaben nur mithilfe KI-Recherchemethoden nachzuvollziehen. Nach anwaltlicher Kontaktaufnahme wurde",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Xi_Jinping": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Xi Jinping",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Xi_Jinping"
+   },
+   "snippet": "während Xis Vater in ein Gefängnis kam. Xis Halbschwester soll durch die Vorfälle so traumatisiert worden sein, dass sie sich das Leben nahm. Xi wurde ohne",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Hackerzwischenfall_am_Klimaforschungszentrum_der_University_of_East_Anglia": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Hackerzwischenfall am Klimaforschungszentrum der University of East Anglia",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Hackerzwischenfall_am_Klimaforschungszentrum_der_University_of_East_Anglia"
+   },
+   "snippet": "die Irre führten. UNO-Generalsekretär Ban Ki-moon erklärte ebenfalls im Vorfeld von Kopenhagen, der Vorfall habe keinen Zweifel am wissenschaftlichen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Little_Bear_%28Lakota%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Little Bear (Lakota)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Little_Bear_%28Lakota%29"
+   },
+   "snippet": "dem Rang nach, darunter Hewáŋžiča (One Horn, Minneconjou), Tȟoká Itȟó (Toh-kí-e-to, Precedes as the First One, Yankton), Little Bear u. a. George Catlin",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Blaue_%C3%84ra": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Blaue Ära",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Blaue_%C3%84ra"
+   },
+   "snippet": "Erzählung basiert auf einer wahren Begebenheit, dem sogenannten Hikari-Club-Vorfall (1948–1949) und dem Schicksal seines Gründers Kouji Yamazaki. Mishima –",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Beyblade%3A_Metal_Fusion": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Beyblade: Metal Fusion",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Beyblade%3A_Metal_Fusion"
+   },
+   "snippet": "die Stadionswand, wo er bewusstlos liegen bleibt. Gingka ist nach dem Vorfall mit Doji verschwunden. Madoka hat Kyōya bei sich zu Hause wieder gesund",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/The_Night_Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "The Night Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/The_Night_Agent"
+   },
+   "snippet": "Agent ist eine US-amerikanische Actionserie von Shawn Ryan, die auf dem gleichnamigen Roman von Matthew Quirk basiert. Die Titelrolle des Night Agent",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Iron_Man_3": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Iron Man 3",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Iron_Man_3"
+   },
+   "snippet": "explodiert er, wodurch das Theater zerstört wird. Happy wird bei diesem Vorfall schwer verletzt. Wütend über die Verletzung seines Freundes droht Stark",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Codeberg": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Codeberg",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Codeberg"
+   },
+   "snippet": "von überwiegend KI-generierten Projekten verbieten. Ebenso wird die Nutzung der vorhandenen Projekte durch Codeberg e.V. für das KI-Training per Datenschutzrichtlinie",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Hellboy%3A_The_Crooked_Man": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Hellboy: The Crooked Man",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Hellboy%3A_The_Crooked_Man"
+   },
+   "snippet": "das umliegende ländliche Gebiet zu erkunden. Bei der Untersuchung der Vorfälle stoßen Hellboy und Bobbie Jo auf eine tief verwurzelte, dunkle Magie, die",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Resident_Evil%3A_Operation_Raccoon_City": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Resident Evil: Operation Raccoon City",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Resident_Evil%3A_Operation_Raccoon_City"
+   },
+   "snippet": "nun den Auftrag, sämtliche Spuren auf eine Beteiligung Umbrellas an dem Vorfall zu beseitigen. Weitere Aufgaben der Einheit sind das Aufspüren einer Kreatur",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Gwangju": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Gwangju",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Gwangju"
+   },
+   "snippet": "Eun-sook (* 1986), Degenfechterin Moon Geun-young (* 1987), Schauspielerin Ki Sung-yong (* 1989), Fußballspieler Kim Tae-hwan (* 1989), Fußballspieler Gu",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Fear_%28Computerspiel%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Fear (Computerspiel)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Fear_%28Computerspiel%29"
+   },
+   "snippet": "dem Mädchen auf sich hat und auf welche Weise Armacham in die genannten Vorfälle verwickelt ist. Das Projekt Origin ist ein Projekt zur Züchtung von Kommandanten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/RFactor_2": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "RFactor 2",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/RFactor_2"
+   },
+   "snippet": "Regeln und Flaggen sind ebenfalls vollständig implementiert. Wenn ein Vorfall passiert ist, werden gelbe Flaggen sowohl im Head-up-Display als auch beim",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Russisch-Ukrainischer_Krieg": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Russisch-Ukrainischer Krieg",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Russisch-Ukrainischer_Krieg"
+   },
+   "snippet": "Spokesperson for United Nations Secretary-General Ban Ki-moon: Foto der sog. Anführungszeichen-Aktion von Ban Ki-moon. 4. November 2014. DPR ermöglicht Ausländerbeteiligung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Caf%C3%A9_Pr%C3%BCckel": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Café Prückel",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Caf%C3%A9_Pr%C3%BCckel"
+   },
+   "snippet": "Kritischer Schülerinnen und Schüler, kritisierten den als homophob empfundenen Vorfall. Die Geschäftsführerin entschuldigte sich am 15. Jänner 2015 bei den Betroffenen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Hallo_Spencer": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Hallo Spencer",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Hallo_Spencer"
+   },
+   "snippet": "mindestens 16 Sonderausgaben, die im Ersten, den Dritten Programmen und auf dem KiKA ausgestrahlt wurden. Mitte der 1990er Jahre lief die Serie auch auf dem",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Ship-to-Gaza-Zwischenfall": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Ship-to-Gaza-Zwischenfall",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Ship-to-Gaza-Zwischenfall"
+   },
+   "snippet": "im Zeitraum zwischen der Machtübernahme der Hamas und dem Ship-to-Gaza-Vorfall insgesamt neun Menschen durch Beschuss aus dem Gazastreifen. Vier davon",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_2024": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Olympische Sommerspiele 2024",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_2024"
+   },
+   "snippet": "Services, die das Videosignal zur Verfügung stellten. Das IOC setzte künstliche Intelligenz ein, um jegliche Beschimpfungen in den sozialen Medien zu blockieren",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Amadeu_Antonio_Stiftung": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Amadeu Antonio Stiftung",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Amadeu_Antonio_Stiftung"
+   },
+   "snippet": "öffentlich bei der Schulklasse. Die AFD nutze ein paar Tage später diesen Vorfall, um im Bundestag über die grundsätzliche Förderung der Amadeu Antonio Stiftung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Aokigahara": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Aokigahara",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Aokigahara"
+   },
+   "snippet": "Mangas, Romane und Computerspiele inspiriert: Drama- und Horrorfilme (Auswahl) Ki no umi (2004); japanisches Drama. 47 Ronin (2013); US-amerikanisch-japanisches",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Nationaler_Sicherheitsrat_%28Deutschland%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Nationaler Sicherheitsrat (Deutschland)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Nationaler_Sicherheitsrat_%28Deutschland%29"
+   },
+   "snippet": "der Ukraine und um das Thema Künstliche Intelligenz. Im August 2026 trat der NSR telefonisch zusammen, um über einen Vorfall mit einer Sprengstoffdrohne",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Alfred_Nobel": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Alfred Nobel",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Alfred_Nobel"
+   },
+   "snippet": "breiige Masse erregte die Aufmerksamkeit der Arbeiter, so dass sie diesen Vorfall später an Nobel meldeten. Diesem gelang hierdurch endlich die ersehnte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Microsoft_Azure": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Microsoft Azure",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Microsoft_Azure"
+   },
+   "snippet": "Anwendern neue Dienste, so beispielsweise eine Datenbank, Virtualisierung und KI. Mittlerweile ist mit Azure Local ein Angebot hinzugekommen, mit dem eine",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Bombardierung_der_Klinik_von_%C3%84rzte_ohne_Grenzen_in_Kundus": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Bombardierung der Klinik von Ärzte ohne Grenzen in Kundus",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Bombardierung_der_Klinik_von_%C3%84rzte_ohne_Grenzen_in_Kundus"
+   },
+   "snippet": "by human error“). → Hauptartikel: Kundus#OEF und ISAF Lange vor diesem Vorfall war der Kampfeinsatz der Bundeswehr und der NATO in Afghanistan ausgelaufen;",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Utsuro-bune": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Utsuro-bune",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Utsuro-bune"
+   },
+   "snippet": "etwas verkürzte und leicht abgeänderte Version desselben Vorfalls. Toen shōsetsu „Der Vorfall ereignete sich am 22. Februar im Frühling des Jahres 1803",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Figuren_im_Star-Trek-Universum": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Figuren im Star-Trek-Universum",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Figuren_im_Star-Trek-Universum"
+   },
+   "snippet": "der USS Cerritos erkennen. Er warnte Captain Freeman, dass die Künstliche Intelligenz, der Raumschiffe der Texasklasse dieselbe sei, die auch für Badgeys",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Universit%C3%A4tsklinikum_Heidelberg": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Universitätsklinikum Heidelberg",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Universit%C3%A4tsklinikum_Heidelberg"
+   },
+   "snippet": "Neubau Herzzentrum &amp; Informatics for Life Neubau Hopp-Kindertumorzentrum (KiTZ) Sanierung der Kopfklinik Ausbau NCT Sanierung der Rechtsmedizin und Pathologie",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Oscar": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Oscar",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Oscar"
+   },
+   "snippet": "die Academy, dass der Preis nicht an Schöpfungen mit Hilfe von künstlicher Intelligenz (KI) verliehen werde. In der Kategorie Schauspiel würden nur Rollen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Focke-Wulf_Fw_61": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Focke-Wulf Fw 61",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Focke-Wulf_Fw_61"
+   },
+   "snippet": "der auf dem Rücken liegenden D-EKRA herauswinden. Eigentlich wäre dieser Vorfall Grund genug gewesen, das Fliegen in der dann voll besetzten Halle sein",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Kate_Devlin": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Kate Devlin",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Kate_Devlin"
+   },
+   "snippet": "Dozentin für künstliche Intelligenz und Gesellschaft am King’s College London. Ihr Forschungsschwerpunkt liegt im Bereich der künstlichen Intelligenz und",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Figuren_aus_Star_Wars": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Figuren aus Star Wars",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Figuren_aus_Star_Wars"
+   },
+   "snippet": "Unmut ihrer Schwester, die einen Brand in der Hexenfestung legt. Bei dem Vorfall mit den Jedi kommt der gesamte Hexenzirkel ums Leben; Osha begleitet Sol",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Nagakura_Shimpachi": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Nagakura Shimpachi",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Nagakura_Shimpachi"
+   },
+   "snippet": "Vize-Kommandeur (fukuchō jōkin) ernannt. Als solcher war er beim Ikedaya-Vorfall dabei. Nachdem bei Korpsführer Okita Sōji die Tuberkulose-Krankheit ausbrach",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/World_Design_Capital": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "World Design Capital",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/World_Design_Capital"
+   },
+   "snippet": "körperliches, sinnliches und emotionales Erlebnis erfahrbar werden. Künstliche Intelligenz und digitale Plattformen sollen diese Erfahrungen erweitern, indem",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Doctors_%E2%80%93_Liebe_unter_dem_Messer": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Doctors – Liebe unter dem Messer",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Doctors_%E2%80%93_Liebe_unter_dem_Messer"
+   },
+   "snippet": "schwierige Jugend hinter sich hat und vor nicht allzu langer Zeit nach einem Vorfall seine Tätigkeit als Arzt niederlegte. Er hilft Yoo Hye-jung, ihr Leben",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Jujutsu_Kaisen": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Jujutsu Kaisen",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Jujutsu_Kaisen"
+   },
+   "snippet": "Film Jujutsu Kaisen: Execution ankündigte. Der Film fasst den Shibuya-Vorfall-Arc (渋谷事変), den Inhalt vom zweiten Teil der zweiten Staffel, zusammen und",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Gorky_17": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Gorky 17",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Gorky_17"
+   },
+   "snippet": "und Agenten, Gorky 17, dem Erdboden gleichgemacht haben. Man spielt den Vorfall herunter und meint, dass man dies ohnehin vorgehabt habe. Als man ein Jahr",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Mata-Ratos": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Mata-Ratos",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Mata-Ratos"
+   },
+   "snippet": "wurde die 1993 bei einem Independent-Label in Portugal erschienene EP Xu-pá-ki (lautmalerisch, dt. etwa: ‚Lutsche hier‘) 1995 in Deutschland wiederveröffentlicht",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Rabaa-Massaker": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Rabaa-Massaker",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Rabaa-Massaker"
+   },
+   "snippet": "November 2013 auf 648. Die Muslimbruderschaft gab bereits kurz nach dem Vorfall eine Zahl von über 2000 Todesopfern an. Schon kurz nach dem Ereignis war",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Attentat_auf_Charlie_Kirk": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Attentat auf Charlie Kirk",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Attentat_auf_Charlie_Kirk"
+   },
+   "snippet": "mutmaßlichen Täter ein. Gleichzeitig versuchte es ihn mittels künstlicher Intelligenz zu identifizieren. Auf Hinweise, die zur Festnahme des Schützen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Stanislaw_Jewgrafowitsch_Petrow": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Stanislaw Jewgrafowitsch Petrow",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Stanislaw_Jewgrafowitsch_Petrow"
+   },
+   "snippet": "Life Institute. Der ehemalige Generalsekretär der Vereinten Nationen, Ban Ki-moon, sagte bei diesem Anlass: „Es ist schwer, sich etwas Verheerenderes für",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Massenvergewaltigung_in_Luvungi": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Massenvergewaltigung in Luvungi",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Massenvergewaltigung_in_Luvungi"
+   },
+   "snippet": "UN-Organisation OCHA bestätigte die Vorfälle. UN-Generalsekretär Ban Ki-moon erklärte, dass Untergeneralsekretär Atul Khare die Vorfälle direkt im Kongo untersuchen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Flugunfall_des_UNO-Generalsekret%C3%A4rs_Dag_Hammarskj%C3%B6ld": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Flugunfall des UNO-Generalsekretärs Dag Hammarskjöld",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Flugunfall_des_UNO-Generalsekret%C3%A4rs_Dag_Hammarskj%C3%B6ld"
+   },
+   "snippet": "Ärzte wurde Julien nicht in eine andere Klinik verlegt. Fünf Tage nach dem Vorfall starb er in Ndola an Nierenversagen. Die verunglückte Douglas DC-6 (Kennzeichen:",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Focke-Wulf_Ta_154": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Focke-Wulf Ta 154",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Focke-Wulf_Ta_154"
+   },
+   "snippet": "Stopp wurde er von einem Werksangehörigen der Sabotage bezichtigt. Der Vorfall wurde Gauleiter Fritz Sauckel gemeldet und an Göring weitergereicht. Die",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/AfD_Sachsen-Anhalt": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "AfD Sachsen-Anhalt",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/AfD_Sachsen-Anhalt"
+   },
+   "snippet": "offiziellen Ablaufs aufzwingen wollte. Mit dieser Begründung machte Roi den Vorfall öffentlich. Darauf beantragte man den Ausschluss des Abgeordneten Roi,",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Half-Life_%28Computerspiel%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Half-Life (Computerspiel)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Half-Life_%28Computerspiel%29"
+   },
+   "snippet": "Umstieg auf C++, das verbesserte Netzwerksubsystem (Netcode), die Künstliche Intelligenz der Computergegner und die Möglichkeit, komplexe geskriptete Szenen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/GMX": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "GMX",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/GMX"
+   },
+   "snippet": "DMARC) vollumfänglich implementiert hat. Im Mai 2026 führte GMX generative KI-Funktionen im E-Mail-Postfach ein, darunter das Zusammenfassen und Übersetzen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Drohnenangriffe_auf_britische_Milit%C3%A4reinrichtungen_auf_Zypern": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Drohnenangriffe auf britische Militäreinrichtungen auf Zypern",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Drohnenangriffe_auf_britische_Milit%C3%A4reinrichtungen_auf_Zypern"
+   },
+   "snippet": "mutmaßlich mit iranischen Drohnen aus dem Libanon ausgeführt wurden. Der Vorfall fand im Kontext der Angriffe auf den Iran durch die Vereinigten Staaten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Sword_Art_Online": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Sword Art Online",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Sword_Art_Online"
+   },
+   "snippet": "Asuna erfährt somit, dass Kikuoka Raths Forschungen leitet und Rath Künstliche Intelligenz für das Militär entwickelt. In der Underworld trifft Kirito ohne",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Conne_Island": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Conne Island",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Conne_Island"
+   },
+   "snippet": "das Kulturzentrum im Oktober 2016 durch seinen offensiven Umgang mit Vorfällen sexueller Belästigung durch Flüchtlinge. Das im Sommer 2015 eingeführte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Ring_Christlich-Demokratischer_Studenten": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Ring Christlich-Demokratischer Studenten",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Ring_Christlich-Demokratischer_Studenten"
+   },
+   "snippet": "RCDS fordert bundesweit einheitliche Rahmenbedingungen für den Umgang mit KI-Werkzeugen an Hochschulen. Der RCDS setzt sich für die Schaffung von mehr",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Fulfulde": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Fulfulde",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Fulfulde"
+   },
+   "snippet": "selbstbezogen oder ohne Objekt (-aa-) benutzen. Dabei ist zu unterscheiden, ob der Vorfall schon abgeschlossen ist (Ereignis oder Eigenschaft: -i oder -u, -ii oder",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Selbstfahrendes_Kraftfahrzeug": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Selbstfahrendes Kraftfahrzeug",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Selbstfahrendes_Kraftfahrzeug"
+   },
+   "snippet": "an Uber-Chef Dara Khosrowshahi. Die Staatsanwaltschaft untersuchte den Vorfall. Bis Juni 2021 untersuchte die amerikanische NHTSA 30 Unfälle im Zusammenhang",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Antanztrick": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Antanztrick",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Antanztrick"
+   },
+   "snippet": "erfassen und konsequent gegen so genannte „Antänzer“ vorgehen! (PDF; 134 KiB) Drucksache 16/6857. Landtag Nordrhein-Westfalen, 23. September 2014, abgerufen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Arte": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Arte",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Arte"
+   },
+   "snippet": "deshalb nicht mehr rechtzeitig reagieren konnte. Das Konzert wurde wegen des Vorfalls nicht in die Mediathek übernommen. Jährlich im Dezember findet das Arte-Kino-Festival",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Manus_AI": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Manus AI",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Manus_AI"
+   },
+   "snippet": "Manus ist ein autonomer KI-Agent, der vom singapurischen Unternehmen Monica (Butterfly Effect Pte. Ltd.) entwickelt wird. Erstmals wurde Manus in Peking",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Prompt-Engineering": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Prompt-Engineering",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Prompt-Engineering"
+   },
+   "snippet": "bestimmten KI-Agenten. Der Systemprompt wird dem Benutzer nicht angezeigt. Der Agentenprompt (englisch: agent prompt) ist die Ausgabe eines KI-Agenten. Eine",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/OpenClaw": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "OpenClaw",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/OpenClaw"
+   },
+   "snippet": "Open-Source-Software für künstliche Intelligenz (KI), die als Grundlage für persönliche KI-Agenten dient. Das Projekt wurde ursprünglich unter dem Namen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Model_Context_Protocol": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Model Context Protocol",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Model_Context_Protocol"
+   },
+   "snippet": "Maschinen entwickelt. WebMCP hilft KI-Agenten, die Nutzeroberfläche besser zu verstehen. Zusammen lassen WebMCP und MCP KI-Agenten personalisierte Aufgaben im",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/OpenCode": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "OpenCode",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/OpenCode"
+   },
+   "snippet": "OpenCode oder openCode steht für: OpenCode (KI-Agent), einen AI-basierten Open-Source-Coding-Agent, eine Softwareentwicklungs-Austausch-Plattform, siehe",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Peter_Steinberger": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Peter Steinberger",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Peter_Steinberger"
+   },
+   "snippet": "Dokumentenverarbeitungsunternehmens PSPDFKit (heute Nutrient) und des Open-Source-KI-Agenten OpenClaw. Seit Februar 2026 arbeitet er bei OpenAI. Steinberger wuchs",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/KI-%C3%84ra": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "KI-Ära",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/KI-%C3%84ra"
+   },
+   "snippet": "KI-Ära (Synonym: das KI-Zeitalter) ist eine deutsche Wortschöpfung, die eine historische Zäsur und einen gesellschaftlichen Wandel zum Ausdruck bringen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Agent"
+   },
+   "snippet": "Dialogmarketing Agent (Ökonomie), Akteur innerhalb eines ökonomischen Modells Software-Agent, Computerprogramm, welches selbständig spezifische Aufgaben löst KI-Agent",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Kimi_%28KI-Modell%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Kimi (KI-Modell)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Kimi_%28KI-Modell%29"
+   },
+   "snippet": "September 2025 ergänzte Moonshot AI den Chatbot um eine Funktion für KI-Agenten mit der Bezeichnung OK Computer. Diese ermöglicht die Erstellung mehrseitiger",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Virtueller_Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Virtueller Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Virtueller_Agent"
+   },
+   "snippet": "Virtueller Agent steht für: Software-Agent KI-Agent Chatbot Siehe auch: Virtueller Assistent",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Spec-driven_Development": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Spec-driven Development",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Spec-driven_Development"
+   },
+   "snippet": "Specification-driven Development, kurz SDD) ist ein Ansatz der KI-gestützten Softwareentwicklung, bei dem KI-Agenten auf Basis von Large Language Models Software anhand",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Helsing_%28Unternehmen%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Helsing (Unternehmen)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Helsing_%28Unternehmen%29"
+   },
+   "snippet": "Loitering Weapon SG-1 Fathom – autonomes Unterwasserfahrzeug Centaur – KI-Agent für Militärflugzeuge Contra – Luftverteidigungssystem: AD-1 Inferno – jetgetriebene",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Perplexity.ai": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Perplexity.ai",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Perplexity.ai"
+   },
+   "snippet": "Perplexity.AI ist eine 2022 gestartete Suchmaschine, die Anfragen mithilfe von KI verarbeitet und Antworten in Form von Fließtext mit Quellenangaben liefert",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Moltbook": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Moltbook",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Moltbook"
+   },
+   "snippet": "für KI-Agenten, das im Januar 2026 von Matt Schlicht eingeführt wurde. Es erlaubt KI-Agenten, auf dieser Plattform Inhalte einzustellen. Agenten können",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Muse_%28KI-Agent%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Muse (KI-Agent)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Muse_%28KI-Agent%29"
+   },
+   "snippet": "Platforms entwickelter KI-Agent, der am 8. September 2026 vorgestellt wurde. Meta beschreibt Muse als persönlichen KI-Agenten, der zeitlich ausgedehnte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Software-Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Software-Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Software-Agent"
+   },
+   "snippet": "Der Agent kann damit eine Risikoeinschätzung durchführen und wird nicht nur seinem Hauptziel folgen. KI-Agent Bot Gruppensimulation / Multi-Agenten-Simulation",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Meredith_Whittaker": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Meredith Whittaker",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Meredith_Whittaker"
+   },
+   "snippet": "Aushöhlung der Privatheit durch die geplante EU-„Chatkontrolle“ und vor KI-Agenten, die für ihre Funktionalität weitreichende Zugriffe auf persönliche Daten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Large_Language_Model": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Large Language Model",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Large_Language_Model"
+   },
+   "snippet": "In: EE Times. 25. März 2026, abgerufen am 11. April 2026 (englisch).  KI-Agenten verbrauchen 5-mal mehr Token als Menschen: Das ist der Grund veröffentlicht",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Artcraft": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Artcraft",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Artcraft"
+   },
+   "snippet": "können kostenlos genutzt werden. Große Teile des Codes wurden iterativ mit KI-Agenten generiert, was ein rasantes Entstehungstempo, aber auch frühe Alpha-Stadien",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Ollama": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Ollama",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Ollama"
+   },
+   "snippet": "Nvidia empfiehlt Ollama als flexible Plattform zur Implementierung lokaler KI-Agenten wie OpenClaw. Im November 2025 wurde eine Sicherheitslücke bekannt, über",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Best%C3%A4rkendes_Lernen": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Bestärkendes Lernen",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Best%C3%A4rkendes_Lernen"
+   },
+   "snippet": "RL) steht für einen Lernstil des maschinellen Lernens. Dabei führt ein KI-Agent selbständig Aktionen in einer dynamischen Umgebung aus und erlernt durch",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Hugging_Face": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Hugging Face",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Hugging_Face"
+   },
+   "snippet": "seine Systeme von einer Armee von KI-Agenten unbekannter Herkunft angegriffen wurde. Die über 17.000 Operationen der Agenten innerhalb der geschützten System",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Anthropic": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Anthropic",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Anthropic"
+   },
+   "snippet": "ist ein US-amerikanisches Unternehmen im Bereich künstliche Intelligenz (KI) mit Sitz in San Francisco. Es entwickelt eine Familie von großen Sprachmodellen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Künstliche Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz"
+   },
+   "snippet": "Künstliche Intelligenz (kurz KI, englisch artificial intelligence, kurz AI) ist ein Forschungs- und Anwendungsgebiet der Informatik. Es handelt sich dabei",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Generativer_vortrainierter_Transformer": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Generativer vortrainierter Transformer",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Generativer_vortrainierter_Transformer"
+   },
+   "snippet": "Benutzer gegeben wurde, zu erreichen. Dies wird als KI-Agent bezeichnet, genauer gesagt als ein rekursiver Agent, da er Ergebnisse aus seinen vorherigen Selbstanweisungen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Cursor_%28Software%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Cursor (Software)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Cursor_%28Software%29"
+   },
+   "snippet": "TechCrunch, Cursor habe mit Automations ein System eingeführt, mit dem KI-Agenten automatisiert durch Ereignisse wie Codeänderungen, Slack-Nachrichten oder",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Jan_Leike": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Jan Leike",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Jan_Leike"
+   },
+   "snippet": "Sammlung von Testumgebungen zur Untersuchung von Sicherheitsproblemen bei KI-Agenten. Im Jahr 2021 wechselte Leike zu OpenAI. Dort war er an Arbeiten zur Ausrichtung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/SpaceX_Super_Intelligence": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "SpaceX Super Intelligence",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/SpaceX_Super_Intelligence"
+   },
+   "snippet": "gegründet wurde und im Bereich der künstlichen Intelligenz (KI) tätig ist. Bekanntestes Produkt ist der KI-Chatbot Grok. Bereits kurz nach seiner Gründung war",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Ethik_der_k%C3%BCnstlichen_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Ethik der künstlichen Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Ethik_der_k%C3%BCnstlichen_Intelligenz"
+   },
+   "snippet": "Ethik, der sich mit den ethischen Fragen von KI-Systemen befasst; Themenbereiche sind: die Rolle von KI-Systemen in der Gesellschaft und ethische Werte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/DeepMind": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "DeepMind",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/DeepMind"
+   },
+   "snippet": "(KI) spezialisiert hat. DeepMind wurde im September 2010 gegründet und 2014 von Google übernommen. Im April 2023 wurde DeepMind mit der Alphabet-KI-Forschungsabteilung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Camunda": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Camunda",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Camunda"
+   },
+   "snippet": "deterministische Prozesse mit dynamischen Prozessen kombiniert, die von KI-Agenten gesteuert werden. Der Firmenname ist ein Kofferwort aus „capere“ (lat",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Anwendungen_k%C3%BCnstlicher_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Anwendungen künstlicher Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Anwendungen_k%C3%BCnstlicher_Intelligenz"
+   },
+   "snippet": "Hirschmann: KI-Agenten im Unterricht. Abgerufen am 23. November 2026.  KI-Lernassistent für digitale Schulbücher | Datenschutzkonforme KI im Unterricht",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Agentic_Process_Automation": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Agentic Process Automation",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Agentic_Process_Automation"
+   },
+   "snippet": "bezeichnet einen Ansatz der Geschäftsprozessautomatisierung, bei dem KI‑Agenten Ziele entgegennehmen, Zwischenschritte selbstständig planen und mithilfe",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Webbrowser": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Webbrowser",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Webbrowser"
+   },
+   "snippet": " Juli 2025.  Wie der KI-Browser das Internet verändern könnte. 10. Juli 2025, abgerufen am 15. Juli 2025.  Vivaldi will keine KI-Agenten im Browser. heise",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Retrieval-Augmented_Generation": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Retrieval-Augmented Generation",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Retrieval-Augmented_Generation"
+   },
+   "snippet": "komplexen Software-Frameworks, die eine umfangreiche Orchestrierung von KI-Agenten und Programmierschnittstellen ermöglichen, sowie Softwarepaketen, die",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Muse": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Muse",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Muse"
+   },
+   "snippet": "(Kinderzeitschrift), Kinderzeitschrift die von Cricket Media herausgegeben wird Muse (KI-Agent), Softwareagent Geographische Objekte: Musė (Neris), ein rechtsseitiger",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Z.ai": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Z.ai",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Z.ai"
+   },
+   "snippet": "integriert sind. AutoGLM wurde im Oktober 2024 veröffentlicht und ist eine KI-Agent-Anwendung, die Sprachbefehle verwendet, um Aufgaben auf einem Smartphone",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz_in_der_Medizin": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Künstliche Intelligenz in der Medizin",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz_in_der_Medizin"
+   },
+   "snippet": "Medizin ist ein stark wachsender Teilbereich der künstlichen Intelligenz (KI), bei dem digital vorliegende Informationen ausgewertet werden, um möglichst",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/A2A": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "A2A",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/A2A"
+   },
+   "snippet": "A2A steht für: Agent-to-Agent-Protokoll, in Ergänzung zum Model Context Protocol kooperieren KI-Agenten miteinander A2A (Unternehmen), italienisches",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Neura_Robotics": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Neura Robotics",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Neura_Robotics"
+   },
+   "snippet": "und Neura Robotics eine Partnerschaft bekannt. Demnach sollen der SAP KI-Agent Joule, die Nvidia Omniverse-Plattform und kognitive Roboter von Neura Robotics",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Mahbouba_Gharbi": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Mahbouba Gharbi",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Mahbouba_Gharbi"
+   },
+   "snippet": "Magnussen, Sichere Architektur für KI-Agenten im Backoffice, https://www.heise.de/hintergrund/Sichere-Architektur-fuer-KI-Agenten-im-Backoffice-11514414.html",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Andrej_Karpathy": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Andrej Karpathy",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Andrej_Karpathy"
+   },
+   "snippet": "unterschied später davon stärker agentenbasierte Entwicklungsformen, bei denen KI-Agenten den eigentlichen Code schreiben und Menschen stärker beaufsichtigend eingreifen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Zscaler": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Zscaler",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Zscaler"
+   },
+   "snippet": "die Identitätszuordnung, Datenzugriffe und die Kommunikation autonomer KI-Agenten innerhalb der eigenen „Zero Trust Exchange“-Plattform abzusichern und",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Perplexity_Comet": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Perplexity Comet",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Perplexity_Comet"
+   },
+   "snippet": "  heise online: Perplexitys eigener Browser &quot;Comet&quot; mit integrierten KI-Agenten nun verfügbar. 10. Juli 2025, abgerufen am 1. April 2026.  Aviad Gispan:",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Meta_Platforms": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Meta Platforms",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Meta_Platforms"
+   },
+   "snippet": "und Ready at Dawn. Künstliche Intelligenz LLaMA-Sprachmodell KI-Chat Meta AI Muse (KI-Agent) und Modell Muse Spark Hardware Mit Meta Quest (ehemals Oculus)",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/ChatGPT": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "ChatGPT",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/ChatGPT"
+   },
+   "snippet": "Parametern. Die Anzahl der Parameter definiert u. a. die Leistungsfähigkeit eines KI-Modells, je höher deren Anzahl, desto besser die Leistungsfähigkeit. Der im",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Nebius_Group": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Nebius Group",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Nebius_Group"
+   },
+   "snippet": "das im Bereich KI-Agenten tätig ist, für rund 400 Millionen Dollar bekannt. Im selben Monat gab das Unternehmen Pläne zum Bau einer KI-Fabrik im US-Bundesstaat",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/KI-Anthropomorphismus": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "KI-Anthropomorphismus",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/KI-Anthropomorphismus"
+   },
+   "snippet": "Überzeugung gewinnen, KI-Systeme seien zu Empathie, Wohlwollen, Verständnis oder gar eigenem Bewusstsein fähig. Vorstellungen zu künstlichen Agenten mit menschenähnlicher",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Microsoft_Copilot": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Microsoft Copilot",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Microsoft_Copilot"
+   },
+   "snippet": "Microsoft den Funktionsumfang zwar deutlich aus – etwa durch autonome KI-Agenten, Chatbot-Funktionen wie „Skills“ oder „Notebooks“, wie sie auch andere",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Serviceplan_Group": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Serviceplan Group",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Serviceplan_Group"
+   },
+   "snippet": "Masumi, welches Zusammenarbeit zwischen KI-Agenten ermöglicht. 2025 folgte Sōkosumi, ein Marktplatz für KI-Agenten. Das Angebot der Serviceplan Group umfasst",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Rekursive_Selbstverbesserung": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Rekursive Selbstverbesserung",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Rekursive_Selbstverbesserung"
+   },
+   "snippet": "weiterhin Gegenstand der Forschung ist. OpenAI berichtet über den Einsatz von KI-Agenten zur Beschleunigung der eigenen Forschung und bezeichnet vollständig autonome",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/SAP": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "SAP",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/SAP"
+   },
+   "snippet": "AI Platform. Über diese Plattform stellt SAP KI-Modelle, KI-Agenten, Datenintegration, Erweiterungen und KI-gestützte Funktionen bereit. SAP Labs sind Forschungs-",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Vertu": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Vertu",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Vertu"
+   },
+   "snippet": "Diamanten. Metavertu 2 (2023–) – Dual‑OS, Secure Element, Hardware‑ZK, KI‑Agent, Luxus‑Materialien; Einstieg bei etwa 3 700–5 000 USD für Kalbsleder‑Modelle",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Nextcloud": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Nextcloud",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Nextcloud"
+   },
+   "snippet": "Nextcloud verfügt über Werkzeuge für Chats und Videokonferenzen sowie einen KI-Assistenten, der mit lokalen Large Language Models (LLMs) betrieben werden",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/DuckDB": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "DuckDB",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/DuckDB"
+   },
+   "snippet": "Manuel Masiero: DuckDB 2.0.0: Neues LTS-Release bringt Performanceschub und KI-Agent-Erkennung. In: heise online. 27. Oktober 2026, abgerufen am 23. November",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Manus": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Manus",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Manus"
+   },
+   "snippet": "römischen Recht Manusplatte, eine tektonische Erdplatte Manus AI, ein KI-Agent Manus ist der Familienname folgender Personen: Max Manus (eigentlich Máximo",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/MiniMax_Group": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "MiniMax Group",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/MiniMax_Group"
+   },
+   "snippet": "Text-to-Speech und die MiniMax M-Reihe für Programmierungsaufgaben und KI-Agenten. Sie sind auf Hugging Face verfügbar. Ende 2026 erregte MiniMax Aufsehen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/HubSpot": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "HubSpot",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/HubSpot"
+   },
+   "snippet": "Breeze in die Plattform integrierte KI-Funktionen vor, darunter einen Assistenten (Copilot) sowie vier KI-Agenten für Inhaltserstellung, Social Media",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Scalable_Capital": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Scalable Capital",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Scalable_Capital"
+   },
+   "snippet": "Capital ein Tagesgeldkonto an. Im August 2026 führte Scalable einen eigenen KI-Agenten für seine Kunden ein. Dieser soll eigenständig handeln, Sparpläne anlegen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/BDI-Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "BDI-Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/BDI-Agent"
+   },
+   "snippet": "arbeitet: Wichtig für alle Arten von KI-Systemen ist die Information über den aktuellen Zustand der Welt, in der sich der Agent aufhält und schlussfolgert. Diese",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Matrix_%28Film%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Matrix (Film)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Matrix_%28Film%29"
+   },
+   "snippet": "Auf ihrer Flucht dahin wird sie von mit der Polizei zusammenarbeitenden „Agenten“ in schwarzen Anzügen verfolgt, die ähnliche Fähigkeiten wie sie haben",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Instrumentelle_Konvergenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Instrumentelle Konvergenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Instrumentelle_Konvergenz"
+   },
+   "snippet": "Konzept der instrumentellen Konvergenz spielt eine Rolle bei Diskussionen um KI-Sicherheit. Beispielsweise könnte ein hinreichend intelligentes Computerprogramm",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Sebastian_Kurz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Sebastian Kurz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Sebastian_Kurz"
+   },
+   "snippet": "2025, abgerufen am 6. April 2026.  Dream rund um Sebastian Kurz deckt KI-Agenten-Angriff auf Taiwan auf. 14. August 2026, abgerufen am 14. August 2026",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Allgemeine_k%C3%BCnstliche_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Allgemeine künstliche Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Allgemeine_k%C3%BCnstliche_Intelligenz"
+   },
+   "snippet": "andere Softwareprogramme sowie Unternehmens-Datenbanken könnten KI-Systeme, die als AI Agents bezeichnet werden und Erweiterungen von Chatbots sind, Büroarbeiten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Symbolische_k%C3%BCnstliche_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Symbolische künstliche Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Symbolische_k%C3%BCnstliche_Intelligenz"
+   },
+   "snippet": "der symbolischen KI führte zu wichtigen Konzepten in den Bereichen Suche und Optimierung, symbolische Programmiersprachen, Agenten, Multiagentensysteme",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Claude": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Claude",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Claude"
+   },
+   "snippet": "Reihe von großen Sprachmodellen im Bereich moderner künstlicher Intelligenz (KI), die vom US-amerikanischen Unternehmen Anthropic entwickelt werden. Das erste",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Navier-Stokes-Gleichungen": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Navier-Stokes-Gleichungen",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Navier-Stokes-Gleichungen"
+   },
+   "snippet": "internationale Medien. The Guardian berichtete, dass in der Endphase etwa 10.000 KI-Agenten gleichzeitig an dem Problem gearbeitet hätten und diese innerhalb von",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Katharina_Zweig": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Katharina Zweig",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Katharina_Zweig"
+   },
+   "snippet": "978-3-453-21856-7. Katharina Zweig: Weiß die KI, dass sie nichts weiß? Wofür wir Chatbots und KI-Agenten nutzen sollten, wo sie sich irren und wo wir",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Vibe-Coding": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Vibe-Coding",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Vibe-Coding"
+   },
+   "snippet": "englisch Vibe Coding, sinngemäß Coding nach Gefühl) bezeichnet eine Form der KI-gestützten Softwareentwicklung, bei der Anwender durch fortlaufende, situationsbezogene",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Neuralese": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Neuralese",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Neuralese"
+   },
+   "snippet": "nicht-menschliche Kommunikationsform, die von künstlichen neuronalen Netzen und KI-Agenten zur Informationsübertragung erzeugt wird. Im Gegensatz zu natürlichen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Tilly_Norwood": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Tilly Norwood",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Tilly_Norwood"
+   },
+   "snippet": "Deadline unter der Überschrift „Talentagenten kreisen um KI-Schauspielerin Tilly Norwood“ („Talent Agents Circle AI Actress Tilly Norwood“) als Tatsache veröffentlicht",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Dolos": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Dolos",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Dolos"
+   },
+   "snippet": "Meme-Kultur hat Dolos Ende 2024 aufgegriffen. Auf X gibt es einen autonomen KI-Agenten namens Dolos, der sarkastische Kommentare postet, die sich gewisser Beliebtheit",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Lucanet": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Lucanet",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Lucanet"
+   },
+   "snippet": "Steuerberichterstattung sowie Bank- und Cash-Management. Lucanet bietet außerdem mehrere KI-Agenten an, die unter anderem Abweichungs- und Ursachenanalysen durchführen, Finanzmodelle",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Tom_Clancy%E2%80%99s_Splinter_Cell%3A_Double_Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Tom Clancy’s Splinter Cell: Double Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Tom_Clancy%E2%80%99s_Splinter_Cell%3A_Double_Agent"
+   },
+   "snippet": "Tom Clancy’s Splinter Cell: Double Agent ist der fünfte Teil der Stealth-Spielserie Splinter Cell, der 2006 für zahlreiche Plattformen erschien. Der Titel",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Regulierung_von_k%C3%BCnstlicher_Intelligenz": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Regulierung von künstlicher Intelligenz",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Regulierung_von_k%C3%BCnstlicher_Intelligenz"
+   },
+   "snippet": "Intelligenz (KI); sie ist daher mit der allgemeinen Regulierung von Algorithmen verwandt. Die regulatorische und politische Landschaft für KI ist ein aufkommendes",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Signal_%28Messenger%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Signal (Messenger)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Signal_%28Messenger%29"
+   },
+   "snippet": "[abgerufen am 29. August 2024]).  Chefin der Nachrichten-App Signal mahnt: «KI-Agenten sind ein tiefgreifendes Problem für den Datenschutz» in der NZZ vom 1",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Workday": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Workday",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Workday"
+   },
+   "snippet": "Unternehmen Paradox, was die Implementierung eines konversationellen KI-Agenten für seine HR-Plattform ermöglicht. Workday bietet den Cloud-Service auf",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/LM_Studio": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "LM Studio",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/LM_Studio"
+   },
+   "snippet": "nativen KI-Anwendungen für Apple-Geräte zu arbeiten. LM Studio bietet eine integrierte Benutzeroberfläche zum Suchen und Herunterladen von KI-Modellen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Lean_%28Beweisassistent%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Lean (Beweisassistent)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Lean_%28Beweisassistent%29"
+   },
+   "snippet": "LEAN.org. 2026, abgerufen am 8. Januar 2026 (englisch).  Dr. Volker Zota: KI löst 60 Jahre altes Mathe-Problem mit neuem Ansatz. In: C’T Computertechnik",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Accountable": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Accountable",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Accountable"
+   },
+   "snippet": "Wort bringt ein Berliner KI-Startup jetzt vor Gericht. Business Insider / Gründerszene, 2026. Anthropic stellt Claude-Agenten für den Finanzsektor vor",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Open-Source-KI": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Open-Source-KI",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Open-Source-KI"
+   },
+   "snippet": "Open-Source-KI ist gemäß der Definition der Open Source Initiative ein KI-System, das frei genutzt, untersucht, verändert und weitergegeben werden darf",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Vivaldi_%28Browser%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Vivaldi (Browser)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Vivaldi_%28Browser%29"
+   },
+   "snippet": "In: vivaldi.com. Abgerufen am 25. November 2020.  Vivaldi will keine KI-Agenten im Browser. heise.de, 29. August 2025, abgerufen am 30. August 2025. ",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Doris_We%C3%9Fels": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Doris Weßels",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Doris_We%C3%9Fels"
+   },
+   "snippet": "der KI-Agenten: Wissenschaftliche Arbeiten an Hochschulen vor der Sinnfrage? In: Offener Kanal Kiel. Abgerufen am 27. Februar 2023 (deutsch).  KI-Campus",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Marvin_Minsky": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Marvin Minsky",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Marvin_Minsky"
+   },
+   "snippet": "Entwicklung der KI-Forschung, da hier verstärkt statistische Lernverfahren verwendet würden, anstatt auf eine umfassende Modellierung kognitiver Agenten hin zu",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Joscha_Bach": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Joscha Bach",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Joscha_Bach"
+   },
+   "snippet": "Maschinen zur Mustererkennung“ denn echte kognitive Agenten funktionieren. Er fordert einen Wandel hin zu KI-Systemen, die abstraktes Denken, komplexe Entscheidungsfindung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/InnoGames": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "InnoGames",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/InnoGames"
+   },
+   "snippet": "(englisch).  Nina Müller: Wie ein Hamburger Entwickler sein Spiel mit KI-Agenten rettete. In: FAZ.net. 6. Mai 2026, abgerufen am 6. August 2026 (deutsch)",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Intelligenter_virtueller_Agent": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Intelligenter virtueller Agent",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Intelligenter_virtueller_Agent"
+   },
+   "snippet": "Realisierung von virtuellen Agenten ist ein interdisziplinärer Prozess. Je nach Einsatzgebiet sind neben Grafikern und KI-Forschern auch Psychologen,",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Teamviewer_Remote": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Teamviewer Remote",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Teamviewer_Remote"
+   },
+   "snippet": "auch „Teamviewer Tia“, einen in Remote-Support-Sitzungen integrierten KI-Agenten zur Abfrage von Gerätedaten, zur Analyse von Problemen und zur Automatisierung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Jolla": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Jolla",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Jolla"
+   },
+   "snippet": "Mind2 umfasst mehrere vorinstallierte KI-Agenten, die verschiedene Aufgaben ausführen können. So können die Agenten beispielsweise zur Analyse von E-Mails",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/T3n": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "T3n",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/T3n"
+   },
+   "snippet": "verfügbar) am 2. November 2018; abgerufen am 1. Mai 2016 (alternativer Link).  KI-Agenten. In: Magazin t3n, Ausgabe 80, Vorwort Seite 3. Ulrike App: &quot;T3N”-Chefredakteur",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/QF-Test": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "QF-Test",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/QF-Test"
+   },
+   "snippet": "Testanweisungen in natürlicher Sprache sowie die Steuerung durch externe KI-Agenten über das Model Context Protocol (MCP). QF-Test (2001 zunächst als qftestJUI",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/BlueStacks": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "BlueStacks",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/BlueStacks"
+   },
+   "snippet": "integrierten Browser und Dateimanager und kann über die Android Debug Bridge von KI-Agenten bedient werden. Apps können gleichzeitig mithilfe von Registerkarten gestartet",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Moon_%28Film%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Moon (Film)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Moon_%28Film%29"
+   },
+   "snippet": "zu diesem Zweck errichteten Mondbasis. Dabei wird er von einer künstlichen Intelligenz namens GERTY unterstützt. Nach fast drei Jahren ohne direkten Kontakt",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Avengers: Age of Ultron",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron"
+   },
+   "snippet": "Überraschung in dessen Inneren eine künstliche Intelligenz. Von seiner Vision verleitet, kommt Stark auf die Idee, diese Intelligenz zu nutzen, um ein von ihm entwickeltes",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Das_k%C3%BCnstliche_Paradies": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Das künstliche Paradies",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Das_k%C3%BCnstliche_Paradies"
+   },
+   "snippet": "künstliche Paradies 2011 in Forbes als eine der zehn besten Folgen im ganzen Star-Trek-Franchise auf, die sich mit den Themen künstliche Intelligenz,",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Passengers_%282016%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Passengers (2016)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Passengers_%282016%29"
+   },
+   "snippet": "besonders großen Gesteinsbrocken kurzzeitig extrem belastet wird. Nach diesem Vorfall setzt die Avalon ihren Flug scheinbar unbeeinträchtigt fort, doch kurz",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Moonfall_%28Film%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Moonfall (Film)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Moonfall_%28Film%29"
+   },
+   "snippet": "Milliarden Jahren eine friedliche Zivilisation gegeben, aber die Künstliche Intelligenz, welche ihr diente, wandte sich gegen sie. So zerstöre sie elektronische",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Colossus_%28Film%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Colossus (Film)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Colossus_%28Film%29"
+   },
+   "snippet": "errichteten Rechners zur Entzifferung deutscher Geheimbotschaften. Die künstliche Intelligenz in Form eines sehenden und sprechenden Computers, die unmenschlich",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Spider-Man: Far From Home",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Spider-Man%3A_Far_From_Home"
+   },
+   "snippet": "dessen Nachfolger bestimmt ist. Ausgestattet ist diese mit der künstlichen Intelligenz E.D.I.T.H., die Zugriff auf alle Datenbanken von Stark Industries",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/John_Searle": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "John Searle",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/John_Searle"
+   },
+   "snippet": "Intentionalität hat Auswirkungen auf die Grundlagentheorie der künstlichen Intelligenz (KI). Der Computerpionier Alan Turing formulierte 1950 den Turing-Test",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Zero_%282021%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Zero (2021)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Zero_%282021%29"
+   },
+   "snippet": "insbesondere die Frage nach der Bereitschaft zur Auslieferung an Künstliche Intelligenzen stellt der Film jedoch mit gebotenem Nachdruck.“ Die TAZ stellte",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Sophia_%28Roboter%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Sophia (Roboter)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Sophia_%28Roboter%29"
+   },
+   "snippet": "und Verhalten. Gemäß den Angaben des Herstellers besitzt Sophia künstliche Intelligenz, die Fähigkeit zu visueller Datenverarbeitung und zur Gesichtserkennung",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Chris_Rock": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Chris Rock",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Chris_Rock"
+   },
+   "snippet": "1999: Dogma 1999: Torrance Rises 2000: Nurse Betty 2001: A.I. – Künstliche Intelligenz (Artificial Intelligence: AI; Stimme für Komiker) 2001: Einmal Himmel",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/WarGames_%E2%80%93_Kriegsspiele": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "WarGames – Kriegsspiele",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/WarGames_%E2%80%93_Kriegsspiele"
+   },
+   "snippet": "Gegenschlag ein und verhinderte so möglicherweise den Dritten Weltkrieg. Dieser Vorfall wurde erst Jahre später bekannt, siehe Nuklear-Fehlalarm von 1983. Der",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Robotik": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Robotik",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Robotik"
+   },
+   "snippet": "Roboter. Sie umfasst Teilgebiete der Informatik (insbesondere von Künstlicher Intelligenz), der Elektrotechnik und des Maschinenbaus. Ziel der Robotik ist",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Technische_Universit%C3%A4t_Darmstadt": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Technische Universität Darmstadt",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Technische_Universit%C3%A4t_Darmstadt"
+   },
+   "snippet": "Darmstadt begründeten die Informatik, die Wirtschaftsinformatik und die Künstliche Intelligenz als wissenschaftliches Fachgebiet in Deutschland maßgeblich mit",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Das_Morgan_Projekt": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Das Morgan Projekt",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Das_Morgan_Projekt"
+   },
+   "snippet": "Audio-Analyse und einer Analyse der Szenen-Zusammensetzung analysierte die künstliche Intelligenz den Film Das Morgan Projekt und filterte die passenden Stellen heraus",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Yu-Gi-Oh%21_VRAINS": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Yu-Gi-Oh! VRAINS",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Yu-Gi-Oh%21_VRAINS"
+   },
+   "snippet": "auch SOL Technologies sind auf der Suche nach einem Programm für künstliche Intelligenz, das den Schlüssel zu einem geheimen Bereich innerhalb des Netzwerks",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Datas_Hypothese": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Datas Hypothese",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Datas_Hypothese"
+   },
+   "snippet": "Folgen im ganzen Star-Trek-Franchise auf, die sich mit den Themen künstliche Intelligenz, technologische Singularität, Transhumanismus und Post-Knappheits-Gesellschaft",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Discord": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Discord",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Discord"
+   },
+   "snippet": "Sentropy, ein Unternehmen, das sich auf den Einsatz von Systemen der künstlichen Intelligenz zur Überwachung von Online-Netzwerken auf missbräuchliche Nachrichten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Cybertruck-Explosion_vor_dem_Trump_Tower_Las_Vegas_2025": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Cybertruck-Explosion vor dem Trump Tower Las Vegas 2025",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Cybertruck-Explosion_vor_dem_Trump_Tower_Las_Vegas_2025"
+   },
+   "snippet": "dies das erste Mal in den USA, dass sich ein Täter mithilfe von künstlicher Intelligenz einen Sprengsatz baute. Ein Sprecher der Firma OpenAI wies darauf",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Studentenproteste_in_Indien_2026": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Studentenproteste in Indien 2026",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Studentenproteste_in_Indien_2026"
+   },
+   "snippet": "kostenlose Online-Nachhilfestunden und ein Ausbildungsprogramm für Künstliche Intelligenz für junge Menschen an. Seine Regierung werde Gratis-Vorbereitungskurse",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Pascal_Couchepin": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Pascal Couchepin",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Pascal_Couchepin"
+   },
+   "snippet": "Stadtpräsidium innehatte. Er setzte sich 1991 für die Niederlassung des auf künstliche Intelligenz spezialisierten Forschungsinstituts Idiap sowie 1993 der Groupe",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Five_Nights_at_Freddy%E2%80%99s%3A_Security_Breach": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Five Nights at Freddy’s: Security Breach",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Five_Nights_at_Freddy%E2%80%99s%3A_Security_Breach"
+   },
+   "snippet": "„vermisst“. Freddy besitzt, wie die anderen Animatronics auch, eine künstliche Intelligenz. Glamrock Chica ist die neueste Version des Animatronics Chica aus",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Drohnenkrieg": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Drohnenkrieg",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Drohnenkrieg"
+   },
+   "snippet": "einer Revolution der Drohnenkriegsführung. So wurden erstmals durch Künstliche Intelligenz gesteuerte Drohnen in einem Krieg eingesetzt. Außerdem werden Drohnenangriffe",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Bundesamt für Sicherheit in der Informationstechnik",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik"
+   },
+   "snippet": "Kompetenzzentrum eingerichtet, um die Aktivitäten des BSI im Bereich der Künstlichen Intelligenz und des maschinellen Lernens zu bündeln. Nach dem Koalitionsvertrag",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Wladimir_Wladimirowitsch_Putin": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Wladimir Wladimirowitsch Putin",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Wladimir_Wladimirowitsch_Putin"
+   },
+   "snippet": "seit 2022 geschieden. Katerina Tichonowa leitet ein Institut für Künstliche Intelligenz an der staatlichen Moskauer Universität. Sie heiratete 2014 Kirill",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Black_Mirror_%28Fernsehserie%29/Episodenliste": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Black Mirror (Fernsehserie)/Episodenliste",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Black_Mirror_%28Fernsehserie%29/Episodenliste"
+   },
+   "snippet": "zunächst mit keinem reden kann, probiert sie den Dienst aus. Die Künstliche Intelligenz des Systems bezieht ihr Wissen aus Inhalten, die Ash, als sehr onlineorientierter",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Vakuum_%28Roman%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Vakuum (Roman)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Vakuum_%28Roman%29"
+   },
+   "snippet": "Generationenraumschiffes. Mikel kann dort von seinem Krebs geheilt werden. Die künstliche Intelligenz an Bord erzählt ihnen, dass Menschen schon seit mehr als zweihundert",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Luigi_Mangione": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Luigi Mangione",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Luigi_Mangione"
+   },
+   "snippet": "University of Pennsylvania erreicht. Sein Curriculum war auf das Thema Künstliche Intelligenz ausgerichtet. Während seines Bachelors hat er zwischen Mai 2016",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Verordnung_%28EU%29_2022/2554_%28DORA%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Verordnung (EU) 2022/2554 (DORA)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Verordnung_%28EU%29_2022/2554_%28DORA%29"
+   },
+   "snippet": "vor allem der Datenschutz-Grundverordnung und der Verordnung über künstliche Intelligenz (Digital-Omnibus-Vorschlag). Die Kommission schlägt vor, alle Meldepflichten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Red_Rising": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Red Rising",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Red_Rising"
+   },
+   "snippet": "Electra (die älteste Tochter von Sevro) begleitet hatte, kommt es zu einem Vorfall im Shuttle: Philippes Geschenk entpuppt sich als EMP-Drohne und Teil eines",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Lex_Fridman": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Lex Fridman",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Lex_Fridman"
+   },
+   "snippet": "of Technology und war an verschiedenen Forschungsprojekten zu künstlicher Intelligenz, autonomen Fahrzeugen, Deep Learning, Robotik sowie zum autonomen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Isaac_Asimov": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Isaac Asimov",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Isaac_Asimov"
+   },
+   "snippet": "Roddenberry kennen, der sich ebenso wie Asimov selbst sehr für künstliche Intelligenz interessierte. 1979 wirkte Asimov als wissenschaftlicher Berater",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Krieg_in_Israel_und_Gaza_seit_2023": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Krieg in Israel und Gaza seit 2023",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Krieg_in_Israel_und_Gaza_seit_2023"
+   },
+   "snippet": "wurde es laut Offizieren nur selten angewendet. Israel verwendet Künstliche Intelligenz für eine automatisierte Zielgenerierung. Ein System mit dem Namen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/The_Forest_%28Computerspiel%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "The Forest (Computerspiel)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/The_Forest_%28Computerspiel%29"
+   },
+   "snippet": "von Elementen verschiedener Genres, eine besonders ausgefeilte künstliche Intelligenz der Gegner sowie eine detailreiche audiovisuelle Umsetzung der Spielwelt",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Srinivasa_Ramanujan": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Srinivasa Ramanujan",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Srinivasa_Ramanujan"
+   },
+   "snippet": "Calegari, 17. Juli 2019, abgerufen am 1. August 2019 Eduard Kaeser: Künstliche Intelligenz soll auch kreativ werden. NZZ, 2021-02-10, abgerufen am 16. Februar",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/HealthMap": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "HealthMap",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/HealthMap"
+   },
+   "snippet": "Abgerufen am 10. April 2020 (englisch).  Epidemie-Früherkennung: Künstliche Intelligenz allein reicht nicht aus. Abgerufen am 10. April 2020 (deutsch):",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Grigori_Jefimowitsch_Rasputin": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Grigori Jefimowitsch Rasputin",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Grigori_Jefimowitsch_Rasputin"
+   },
+   "snippet": "beschwört. Nicht als menschliche, sondern als von Menschen erschaffene künstliche Intelligenz, ist Rasputin in Destiny von Bungie (2014) sowie Destiny 2 (2017)",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Elfen_Lied": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Elfen Lied",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Elfen_Lied"
+   },
+   "snippet": "Existenz der Diclonius nichts, da große Bemühungen unternommen werden, um die Vorfälle geheim zu halten. Tückisch ist jedoch dabei, dass die Diclonius das Virus",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Der_Baader_Meinhof_Komplex": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Der Baader Meinhof Komplex",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Der_Baader_Meinhof_Komplex"
+   },
+   "snippet": "“ Die Protagonisten seien vielschichtige „Menschen mit Gefühlen und Intelligenz“. Umgekehrt wertete Eckhard Fuhr von der Welt. Die verwendeten Erzählmuster",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Nuklearkatastrophe von Tschernobyl",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl"
+   },
+   "snippet": "Freien, ohne über die Gefahr informiert zu sein. International wurde der Vorfall aber mittlerweile bekanntgegeben. Am 5. Mai besuchte Hans Blix, Direktor",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Robert_F._Kennedy_Jr.": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Robert F. Kennedy Jr.",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Robert_F._Kennedy_Jr."
+   },
+   "snippet": "Es gab jedoch den Verdacht, dass bei der Erstellung des Berichts Künstliche Intelligenz (KI) eingesetzt wurde. Hinweise darauf waren frei erfundene Quellenangaben",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/System_Shock_2": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "System Shock 2",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/System_Shock_2"
+   },
+   "snippet": "Der Spieler erkundet nach und nach die Vorfälle der letzten Tage und entdeckt, inwiefern die Künstliche Intelligenz S.H.O.D.A.N. in die Situation involviert",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/V%C3%B6lker_und_Gruppierungen_im_Star-Trek-Universum": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Völker und Gruppierungen im Star-Trek-Universum",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/V%C3%B6lker_und_Gruppierungen_im_Star-Trek-Universum"
+   },
+   "snippet": "In der Serie Raumschiff Enterprise – Das nächste Jahrhundert wurde die künstliche Verbreitung des genetischen Grundkonzeptes durch eine frühe humanoide",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Zeitleisten_von_Star_Trek": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Zeitleisten von Star Trek",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Zeitleisten_von_Star_Trek"
+   },
+   "snippet": "geheimnisvollen Signalen zu lösen. Die Signale zeigen einen Weg auf, um die künstliche Intelligenz „Control“ daran zu hindern, jegliches Leben im Universum zu vernichten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/COVID-19-Laborunfallhypothese": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "COVID-19-Laborunfallhypothese",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/COVID-19-Laborunfallhypothese"
+   },
+   "snippet": "Erreger, dass sie für Menschen gefährlich sind. Das wird durch künstliche Intelligenz noch beschleunigt. Wir bekommen da auf jeden Fall eine zusätzliche",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/764_%28Netzwerk%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "764 (Netzwerk)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/764_%28Netzwerk%29"
+   },
+   "snippet": "of serious and organised crime“ über Einflüsse von Internet und Künstlicher Intelligenz auf die Organisierte Kriminalität bezeichnete Europol CVLT als",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Alternative für Deutschland",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland"
+   },
+   "snippet": "Parteisprecher räumte daraufhin ein, dass es sich um eine mit künstlicher Intelligenz erzeugte „fiktive Darstellung“ handelte. Die Umstände führten zu",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Volt_Deutschland": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Volt Deutschland",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Volt_Deutschland"
+   },
+   "snippet": "Volt fordert zudem einen sicheren und vorausschauenden Umgang mit künstlicher Intelligenz sowie Ethikrichtlinien für die KI-Forschung und -Nutzung. Volt",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Frankfurt_am_Main": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Frankfurt am Main",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Frankfurt_am_Main"
+   },
+   "snippet": "Frankfurt University of Applied Sciences sind am Hessischen Zentrum für Künstliche Intelligenz beteiligt. Das Fraunhofer-Institut für Translationale Medizin und",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Sonnenfresser-Saga": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Sonnenfresser-Saga",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Sonnenfresser-Saga"
+   },
+   "snippet": "Spuren der Stillen. Eine dort aufbewahrte, tausende Jahre alte künstliche Intelligenz kann den möglichen Heimatplaneten der Stillen benennen. Hadrian",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Schattenflotte": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Schattenflotte",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Schattenflotte"
+   },
+   "snippet": "Außerdem können sie AIS-Abschaltungen mit Satellitenbildern oder künstlicher Intelligenz nachverfolgen, um verdächtige Schiffe zu identifizieren. Allerdings",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Mass_Effect_2": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Mass Effect 2",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Mass_Effect_2"
+   },
+   "snippet": "Overlord: Shepard muss in fünf Missionen einen Vorfall untersuchen, bei dem eine virtuelle Intelligenz außer Kontrolle geraten ist (separat seit Juni",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Foundation-Zyklus": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Foundation-Zyklus",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Foundation-Zyklus"
+   },
+   "snippet": "Entwicklung der Menschheit von Gaia, einer Intelligenz auf einem Planeten, zu Galaxia, die verbundene Intelligenz der gesamten Galaxie. Gut 30 Jahre nach",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Halo_3": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Halo 3",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Halo_3"
+   },
+   "snippet": "überleben den Vorfall; allerdings kann nur der Gebieter zur Erde zurückkehren. Der Master Chief hingegen ist mit der Künstlichen Intelligenz Cortana in einem",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/K%C3%B6nig_%C3%96dipus": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "König Ödipus",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/K%C3%B6nig_%C3%96dipus"
+   },
+   "snippet": "Verschwörung zwischen Kreon und dem Seher. Doch mit der Erinnerung an den Vorfall an der Wegkreuzung stellen sich erste Zweifel ein. Als Ödipus von einem",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/The_Umbrella_Academy": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "The Umbrella Academy",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/The_Umbrella_Academy"
+   },
+   "snippet": "Pogo wird von Hargreeves aus einem Labor gerettet und hat durch ihn Intelligenz auf menschlichem Niveau erworben. Er ist Hargreeves Assistent und leitet",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Digimon_%28Anime%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Digimon (Anime)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Digimon_%28Anime%29"
+   },
+   "snippet": "Kommunikationsnetzwerke der Erde entstanden ist und in der die Digimon, eine Art künstliche Lebensformen, zuhause sind. Viele Orte in der digitalen Welt sind nach",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Emmanuel_Macron": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Emmanuel Macron",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Emmanuel_Macron"
+   },
+   "snippet": "in Europe bezeichnet, soll sich unter anderem auf die Bereiche künstliche Intelligenz, Quantencomputer, militärische Verteidigung und grüne Technologien",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Person_of_Interest/Episodenliste": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Person of Interest/Episodenliste",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Person_of_Interest/Episodenliste"
+   },
+   "snippet": "so eine Schwäche in Samaritans Programmierung zu finden, um die künstliche Intelligenz bekämpfen zu können, die unerkannt die Welt steuert. 94 4 6741 6",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Opium_%281948%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Opium (1948)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Opium_%281948%29"
+   },
+   "snippet": "sei. Die Macher fertigten einen melodramatischen Unterhaltungsfilm mit Intelligenz, Aufrichtigkeit und mit hoher Rücksicht auf die Zuversicht der beteiligten",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Waffenstillstandsverhandlungen_und_Vermittlungsinitiativen_zum_russischen_Angriffskrieg_gegen_die_Ukraine": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Waffenstillstandsverhandlungen und Vermittlungsinitiativen zum russischen Angriffskrieg gegen die Ukraine",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Waffenstillstandsverhandlungen_und_Vermittlungsinitiativen_zum_russischen_Angriffskrieg_gegen_die_Ukraine"
+   },
+   "snippet": "beenden können und müssen, mit jedem Tag. Die mächtigen Tools künstlicher Intelligenz dürfen nach Meinung des Papstes nicht unter der Verfügung einiger",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Logistikdrohne": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Logistikdrohne",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Logistikdrohne"
+   },
+   "snippet": "weiterentwickelt. Kerntechnologien in diesem Bereich, wie Cloud-Lösungen und Künstliche Intelligenzen, werden (anders als in China) im europäischen Raum selten vorangetrieben",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Giacomo_Casanova": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Giacomo Casanova",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Giacomo_Casanova"
+   },
+   "snippet": "das Bildnis ihres Geliebten anstatt der Hostie. Ich machte auf diesen Vorfall zwei Sonette‘. Casanova reiste nun nach Livorno, wo sich ‚das russische",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Ultima_VII%3A_The_Black_Gate": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Ultima VII: The Black Gate",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Ultima_VII%3A_The_Black_Gate"
+   },
+   "snippet": "angepasst: Jede Spielfigur in der Gruppe des Avatars wird durch künstliche Intelligenz gesteuert; der Spieler kann jeder Figur lediglich grobe Angaben",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Kryptow%C3%A4hrung": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Kryptowährung",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Kryptow%C3%A4hrung"
+   },
+   "snippet": "befindet. Es ist allerdings möglich, wie die Bank HSBC mittels künstlicher Intelligenz verdächtige Transaktionen in Echtzeit zu überwachen, was allerdings",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Massive_Open_Online_Course": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Massive Open Online Course",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Massive_Open_Online_Course"
+   },
+   "snippet": "der Universität Stanford im Jahr 2011 einen Open Course zum Thema künstliche Intelligenz durch, zu dem sich 160.000 Interessierte anmeldeten, von denen ca",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Facebook": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Facebook",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Facebook"
+   },
+   "snippet": "würden dabei gelöscht, erklärte Jerome Pesenti, Vizepräsident für künstliche Intelligenz bei der neuen Facebook-Muttergesellschaft Meta. Ganz von der Technologie",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Phil_Coulson": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Phil Coulson",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Phil_Coulson"
+   },
+   "snippet": "Wissenschaftler Holden Radcliffe und der von ihm erschaffenen und mit künstlicher Intelligenz ausgestatteten Androidin namens AIDA in einer selbst erschaffenen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Incompatible_Timesharing_System": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Incompatible Timesharing System",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Incompatible_Timesharing_System"
+   },
+   "snippet": "Incompatible Timesharing System (ITS) ist ein von den Hackern am Labor für Künstliche Intelligenz des MIT geschriebenes freies Betriebssystem für die Rechner der",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Bundesnachrichtendienst": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Bundesnachrichtendienst",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Bundesnachrichtendienst"
+   },
+   "snippet": "Entwicklung unter anderem in den Bereichen Quantentechnologie, Big Data, Künstliche Intelligenz und Sensorik. Ein Beauftragter des BND für besondere Krisenlagen",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Informationssicherheit": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Informationssicherheit",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Informationssicherheit"
+   },
+   "snippet": "Ein neuer Faktor, der hier zu beachten ist, ist die Nutzung von künstlicher Intelligenz (KI) durch Cyberkriminelle. Mithilfe von KI können etwa realistischere",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Die_V%C3%B6gel_%28Film%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Die Vögel (Film)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Die_V%C3%B6gel_%28Film%29"
+   },
+   "snippet": "Schwarmbildung am Himmel und in der nahe gelegenen Bucht eine Art kollektive Intelligenz. Im Gegensatz zu seinen Mitmenschen zieht er die richtigen Schlüsse aus",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Franziskus_%28Papst%29": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Franziskus (Papst)",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Franziskus_%28Papst%29"
+   },
+   "snippet": "wichtigen Politik-Gipfel teilnahm. Er hielt dabei eine Rede zu Künstlicher Intelligenz und autonomen Waffen und führte bilaterale Gespräche, unter anderem",
+   "reason": "human-review"
+  },
+  "https://de.wikipedia.org/wiki/Uiguren": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "Uiguren",
+   "sources": [
+    "wikipedia-de"
+   ],
+   "queries": [],
+   "review": "human",
+   "links": {
+    "Source": "https://de.wikipedia.org/wiki/Uiguren"
+   },
+   "snippet": "abgerufen am 14. Januar 2021.  Chinas Krieg gegen die Uiguren: Künstliche Intelligenz als Herrschaftsinstrument. Axel Dorloff im Gespräch mit Vera Linß",
+   "reason": "human-review"
+  },
+  "https://huggingface.co/datasets/MothLabs/ai-incidents": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "MothLabs/ai-incidents",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/MothLabs/ai-incidents"
+   },
+   "details": {
+    "modalities": [
+     "tabular",
+     "text"
+    ],
+    "data_format": [
+     "json"
+    ]
+   },
+   "license": "cc-by-sa-4.0",
+   "downloads": 870,
+   "released": "2026-04-22",
+   "tags": [
+    "task_categories:text-classification",
+    "source_datasets:extended",
+    "language:en",
+    "license:cc-by-sa-4.0",
+    "size_categories:10K<n<100K",
+    "format:json",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "ai-safety",
+    "ai-incidents",
+    "llm",
+    "autonomous-systems",
+    "robotics",
+    "deepfakes",
+    "bias",
+    "responsible-ai"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/doletskyisergey/autonomous-ai-agent-security-incidents-2026": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "doletskyisergey/autonomous-ai-agent-security-incidents-2026",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/doletskyisergey/autonomous-ai-agent-security-incidents-2026"
+   },
+   "details": {
+    "modalities": [
+     "text"
+    ],
+    "data_format": [
+     "parquet"
+    ]
+   },
+   "license": "cc-by-4.0",
+   "downloads": 348,
+   "released": "2026-10-06",
+   "tags": [
+    "task_categories:tabular-classification",
+    "task_categories:text-classification",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "ai-safety",
+    "ai-security",
+    "autonomous-agents",
+    "incident-database",
+    "sandbox-escape",
+    "prompt-injection",
+    "multi-agent-systems",
+    "agent-containment",
+    "red-teaming"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026"
+   },
+   "details": {
+    "modalities": [
+     "tabular",
+     "text"
+    ],
+    "data_format": [
+     "parquet"
+    ]
+   },
+   "license": [
+    "cc-by-4.0"
+   ],
+   "downloads": 320,
+   "released": "2026-10-07",
+   "tags": [
+    "task_categories:tabular-classification",
+    "task_categories:text-classification",
+    "annotations_creators:expert-generated",
+    "language_creators:found",
+    "multilinguality:monolingual",
+    "source_datasets:original",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "ai-safety",
+    "ai-security",
+    "autonomous-agents",
+    "incident-database"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/safelegalaidata/legal-ai-incidents": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "safelegalaidata/legal-ai-incidents",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/safelegalaidata/legal-ai-incidents"
+   },
+   "details": {
+    "modalities": [
+     "text"
+    ],
+    "data_format": [
+     "json"
+    ]
+   },
+   "license": "cc-by-4.0",
+   "downloads": 77,
+   "released": "2026-09-05",
+   "tags": [
+    "annotations_creators:expert-generated",
+    "language_creators:found",
+    "multilinguality:monolingual",
+    "source_datasets:original",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:n<1K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "legal",
+    "law",
+    "ai-safety",
+    "hallucination",
+    "courts",
+    "sanctions",
+    "professional-responsibility"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/karlabouzeid/ai-security-incidents": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "karlabouzeid/ai-security-incidents",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/karlabouzeid/ai-security-incidents"
+   },
+   "details": {
+    "modalities": [
+     "text"
+    ],
+    "data_format": [
+     "json"
+    ]
+   },
+   "license": "cc-by-4.0",
+   "downloads": 76,
+   "released": "2026-10-15",
+   "tags": [
+    "language:en",
+    "language:fr",
+    "language:es",
+    "language:ar",
+    "language:zh",
+    "license:cc-by-4.0",
+    "size_categories:1K<n<10K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "security",
+    "cybersecurity",
+    "ai-security",
+    "incidents",
+    "prompt-injection",
+    "deepfake",
+    "threat-intelligence"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/vitaliy-sharandin/ai-incidents": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "vitaliy-sharandin/ai-incidents",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/vitaliy-sharandin/ai-incidents"
+   },
+   "details": {
+    "modalities": [
+     "tabular",
+     "text"
+    ],
+    "data_format": [
+     "parquet"
+    ]
+   },
+   "downloads": 60,
+   "released": "2023-08-29",
+   "tags": [
+    "size_categories:n<1K",
+    "format:parquet",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/maramasaeva/ai-incidents-2026": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "maramasaeva/ai-incidents-2026",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/maramasaeva/ai-incidents-2026"
+   },
+   "details": {
+    "modalities": [
+     "tabular",
+     "text"
+    ],
+    "data_format": [
+     "csv"
+    ]
+   },
+   "license": "cc-by-4.0",
+   "downloads": 54,
+   "released": "2026-09-29",
+   "tags": [
+    "language:nl",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:n<1K",
+    "format:csv",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "ai-safety",
+    "ai-incidents",
+    "ai-agents",
+    "belgium"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/food-ai-nexus/global-food-safety-incidents": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "food-ai-nexus/global-food-safety-incidents",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "ai incidents"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/food-ai-nexus/global-food-safety-incidents"
+   },
+   "details": {
+    "modalities": [
+     "text"
+    ],
+    "data_format": [
+     "parquet"
+    ]
+   },
+   "license": "cc-by-4.0",
+   "downloads": 46,
+   "released": "2026-03-30",
+   "tags": [
+    "task_categories:tabular-classification",
+    "task_categories:time-series-forecasting",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:10K<n<100K",
+    "format:parquet",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "food-safety",
+    "food-recalls",
+    "agriculture",
+    "time-series"
+   ],
+   "reason": "candidate"
+  },
+  "https://huggingface.co/datasets/rmems/multi-agent-coordination-transcripts": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "rmems/multi-agent-coordination-transcripts",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "agent transcripts"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/rmems/multi-agent-coordination-transcripts"
+   },
+   "details": {
+    "modalities": [
+     "text"
+    ],
+    "data_format": [
+     "json"
+    ]
+   },
+   "license": "apache-2.0",
+   "downloads": 5951,
+   "released": "2026-08-19",
+   "tags": [
+    "language:en",
+    "license:apache-2.0",
+    "size_categories:1K<n<10K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:dask",
+    "library:polars",
+    "library:mlcroissant",
+    "synthetic-data",
+    "agentic-workflows",
+    "grok-4.6",
+    "provenance",
+    "trajectories",
+    "multi-agent",
+    "coordination",
+    "research-only"
+   ],
+   "reason": "candidate",
+   "suggested": "2026-12-14"
+  },
+  "https://huggingface.co/datasets/nickmvincent/coding-agent-transcripts-test": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "nickmvincent/coding-agent-transcripts-test",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "agent transcripts"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/nickmvincent/coding-agent-transcripts-test"
+   },
+   "downloads": 46,
+   "released": "2025-12-31",
+   "reason": "candidate"
+  },
+  "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_activations": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "GaloisTheory123/auditing_auditing_games_activations",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "auditing game"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_activations"
+   },
+   "downloads": 33,
+   "released": "2026-07-14",
+   "reason": "candidate"
+  },
+  "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_evals": {
+   "first": "2026-12-14",
+   "last": "2026-12-14",
+   "name": "GaloisTheory123/auditing_auditing_games_evals",
+   "sources": [
+    "hf-datasets-incidents"
+   ],
+   "queries": [
+    "auditing game"
+   ],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_evals"
+   },
+   "downloads": 21,
+   "released": "2026-07-15",
+   "reason": "candidate"
+  }
+ },
+ "runs": [
+  {
+   "day": "2026-12-14",
+   "mode": "backfill",
+   "coverage": [
+    {
+     "source": "aiid-snapshot",
+     "kind": "manual",
+     "review": "human",
+     "status": "not scraped: The GraphQL endpoint returned HTTP 403 for non-browser clients on 2026-12-14. Use the published snapshot or ask the maintainers for access.",
+     "count": 0
+    },
+    {
+     "source": "oecd-aim",
+     "kind": "html",
+     "review": "human",
+     "status": "not scraped: No API checked. Read the public pages at a low rate and respect the site terms.",
+     "count": 0
+    },
+    {
+     "source": "wikipedia-de",
+     "kind": "mediawiki",
+     "review": "human",
+     "status": "bounded sample",
+     "count": 300
+    },
+    {
+     "source": "hf-datasets-incidents",
+     "kind": "hf-hub",
+     "review": "agent",
+     "status": "bounded sample",
+     "count": 12
+    },
+    {
+     "source": "ai-village",
+     "kind": "html",
+     "review": "human",
+     "status": "not scraped: Public site returned HTTP 200 on 2026-12-14. No machine-readable feed checked.",
+     "count": 0
+    }
+   ],
+   "shortlist": [
+    {
+     "key": "https://huggingface.co/datasets/rmems/multi-agent-coordination-transcripts",
+     "name": "rmems/multi-agent-coordination-transcripts",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/rmems/multi-agent-coordination-transcripts"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 5951,
+     "released": "2026-08-19",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "json"
+      ]
+     },
+     "license": "apache-2.0",
+     "tags": [
+      "language:en",
+      "license:apache-2.0",
+      "size_categories:1K<n<10K",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:dask",
+      "library:polars",
+      "library:mlcroissant",
+      "synthetic-data",
+      "agentic-workflows",
+      "grok-4.6",
+      "provenance",
+      "trajectories",
+      "multi-agent",
+      "coordination",
+      "research-only"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/MothLabs/ai-incidents",
+     "name": "MothLabs/ai-incidents",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/MothLabs/ai-incidents"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 870,
+     "released": "2026-04-22",
+     "details": {
+      "modalities": [
+       "tabular",
+       "text"
+      ],
+      "data_format": [
+       "json"
+      ]
+     },
+     "license": "cc-by-sa-4.0",
+     "tags": [
+      "task_categories:text-classification",
+      "source_datasets:extended",
+      "language:en",
+      "license:cc-by-sa-4.0",
+      "size_categories:10K<n<100K",
+      "format:json",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "ai-safety",
+      "ai-incidents",
+      "llm",
+      "autonomous-systems",
+      "robotics",
+      "deepfakes",
+      "bias",
+      "responsible-ai"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/doletskyisergey/autonomous-ai-agent-security-incidents-2026",
+     "name": "doletskyisergey/autonomous-ai-agent-security-incidents-2026",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/doletskyisergey/autonomous-ai-agent-security-incidents-2026"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 348,
+     "released": "2026-10-06",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "parquet"
+      ]
+     },
+     "license": "cc-by-4.0",
+     "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:text-classification",
+      "language:en",
+      "license:cc-by-4.0",
+      "size_categories:n<1K",
+      "format:parquet",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "ai-safety",
+      "ai-security",
+      "autonomous-agents",
+      "incident-database",
+      "sandbox-escape",
+      "prompt-injection",
+      "multi-agent-systems",
+      "agent-containment",
+      "red-teaming"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026",
+     "name": "ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 320,
+     "released": "2026-10-07",
+     "details": {
+      "modalities": [
+       "tabular",
+       "text"
+      ],
+      "data_format": [
+       "parquet"
+      ]
+     },
+     "license": [
+      "cc-by-4.0"
+     ],
+     "tags": [
+      "task_categories:tabular-classification",
+      "task_categories:text-classification",
+      "annotations_creators:expert-generated",
+      "language_creators:found",
+      "multilinguality:monolingual",
+      "source_datasets:original",
+      "language:en",
+      "license:cc-by-4.0",
+      "size_categories:n<1K",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "ai-safety",
+      "ai-security",
+      "autonomous-agents",
+      "incident-database"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/safelegalaidata/legal-ai-incidents",
+     "name": "safelegalaidata/legal-ai-incidents",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/safelegalaidata/legal-ai-incidents"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 77,
+     "released": "2026-09-05",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "json"
+      ]
+     },
+     "license": "cc-by-4.0",
+     "tags": [
+      "annotations_creators:expert-generated",
+      "language_creators:found",
+      "multilinguality:monolingual",
+      "source_datasets:original",
+      "language:en",
+      "license:cc-by-4.0",
+      "size_categories:n<1K",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "legal",
+      "law",
+      "ai-safety",
+      "hallucination",
+      "courts",
+      "sanctions",
+      "professional-responsibility"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/karlabouzeid/ai-security-incidents",
+     "name": "karlabouzeid/ai-security-incidents",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/karlabouzeid/ai-security-incidents"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 76,
+     "released": "2026-10-15",
+     "details": {
+      "modalities": [
+       "text"
+      ],
+      "data_format": [
+       "json"
+      ]
+     },
+     "license": "cc-by-4.0",
+     "tags": [
+      "language:en",
+      "language:fr",
+      "language:es",
+      "language:ar",
+      "language:zh",
+      "license:cc-by-4.0",
+      "size_categories:1K<n<10K",
+      "format:json",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "security",
+      "cybersecurity",
+      "ai-security",
+      "incidents",
+      "prompt-injection",
+      "deepfake",
+      "threat-intelligence"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/vitaliy-sharandin/ai-incidents",
+     "name": "vitaliy-sharandin/ai-incidents",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/vitaliy-sharandin/ai-incidents"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 60,
+     "released": "2023-08-29",
+     "details": {
+      "modalities": [
+       "tabular",
+       "text"
+      ],
+      "data_format": [
+       "parquet"
+      ]
+     },
+     "tags": [
+      "size_categories:n<1K",
+      "format:parquet",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:mlcroissant",
+      "library:polars"
+     ]
+    },
+    {
+     "key": "https://huggingface.co/datasets/maramasaeva/ai-incidents-2026",
+     "name": "maramasaeva/ai-incidents-2026",
+     "links": {
+      "Dataset": "https://huggingface.co/datasets/maramasaeva/ai-incidents-2026"
+     },
+     "sources": [
+      "hf-datasets-incidents"
+     ],
+     "downloads": 54,
+     "released": "2026-09-29",
+     "details": {
+      "modalities": [
+       "tabular",
+       "text"
+      ],
+      "data_format": [
+       "csv"
+      ]
+     },
+     "license": "cc-by-4.0",
+     "tags": [
+      "language:nl",
+      "language:en",
+      "license:cc-by-4.0",
+      "size_categories:n<1K",
+      "format:csv",
+      "modality:tabular",
+      "modality:text",
+      "library:datasets",
+      "library:pandas",
+      "library:polars",
+      "library:mlcroissant",
+      "ai-safety",
+      "ai-incidents",
+      "ai-agents",
+      "belgium"
+     ]
+    }
+   ],
+   "human": [
+    {
+     "key": "https://de.wikipedia.org/wiki/764_%28Netzwerk%29",
+     "name": "764 (Netzwerk)",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/764_%28Netzwerk%29"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "of serious and organised crime“ über Einflüsse von Internet und Künstlicher Intelligenz auf die Organisierte Kriminalität bezeichnete Europol CVLT als"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/A2A",
+     "name": "A2A",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/A2A"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "A2A steht für: Agent-to-Agent-Protokoll, in Ergänzung zum Model Context Protocol kooperieren KI-Agenten miteinander A2A (Unternehmen), italienisches"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/AI-Alignment",
+     "name": "AI-Alignment",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/AI-Alignment"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "AI-Alignmentforschung ist ein Forschungszweig innerhalb der Forschung zur Künstlichen Intelligenz (KI, engl. AI, artificial intelligence) und zielt darauf ab, KI-Systeme"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Accountable",
+     "name": "Accountable",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Accountable"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "Wort bringt ein Berliner KI-Startup jetzt vor Gericht. Business Insider / Gründerszene, 2026. Anthropic stellt Claude-Agenten für den Finanzsektor vor"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/AfD_Sachsen-Anhalt",
+     "name": "AfD Sachsen-Anhalt",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/AfD_Sachsen-Anhalt"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "offiziellen Ablaufs aufzwingen wollte. Mit dieser Begründung machte Roi den Vorfall öffentlich. Darauf beantragte man den Ausschluss des Abgeordneten Roi,"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Agent",
+     "name": "Agent",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Agent"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "Dialogmarketing Agent (Ökonomie), Akteur innerhalb eines ökonomischen Modells Software-Agent, Computerprogramm, welches selbständig spezifische Aufgaben löst KI-Agent"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Agentic_Process_Automation",
+     "name": "Agentic Process Automation",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Agentic_Process_Automation"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "bezeichnet einen Ansatz der Geschäftsprozessautomatisierung, bei dem KI‑Agenten Ziele entgegennehmen, Zwischenschritte selbstständig planen und mithilfe"
+    },
+    {
+     "key": "https://de.wikipedia.org/wiki/Alfred_Nobel",
+     "name": "Alfred Nobel",
+     "links": {
+      "Source": "https://de.wikipedia.org/wiki/Alfred_Nobel"
+     },
+     "sources": [
+      "wikipedia-de"
+     ],
+     "snippet": "breiige Masse erregte die Aufmerksamkeit der Arbeiter, so dass sie diesen Vorfall später an Nobel meldeten. Diesem gelang hierdurch endlich die ersehnte"
+    }
+   ],
+   "counts": {
+    "candidate": 12,
+    "human-review": 266
+   }
+  }
+ ]
+}

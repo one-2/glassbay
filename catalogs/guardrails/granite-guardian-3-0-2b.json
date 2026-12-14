@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "granite-guardian-3-0-2b",
+  "name": "Granite Guardian 3.0 2B (IBM)",
+  "kind": "input-output-classifier",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 2533531648,
+  "base_model": "ibm-granite/granite-3.0-2b-instruct",
+  "base_model_url": "https://huggingface.co/ibm-granite/granite-3.0-2b-instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "risk detection",
+    "guardrail",
+    "granite"
+  ],
+  "behavior": "Detects risks in prompts and in responses, along dimensions catalogued in the IBM AI Risk Atlas.",
+  "setup": "IBM fine-tuned Granite 3.0 2B Instruct for risk detection, as the model card states. The model card names human annotations and synthetic data as training data.",
+  "evidence": "The Hugging Face repository lists 14 files and 2,533,531,648 parameters (observed 2026-12-14). I did not read reported metrics.",
+  "limitation": "The model card names a newer 3.1 release. I did not check the metrics, the languages or the robustness to attack.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.07724",
+    "Weights": "https://huggingface.co/ibm-granite/granite-guardian-3.0-2b"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "IBM AI Risk Atlas"
+  }
+}
