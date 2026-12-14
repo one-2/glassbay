@@ -20037,7 +20037,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/ProtectSkills/MaliciousAgentSkillsBench": {
    "first": "2026-12-14",
@@ -20185,7 +20186,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Transluce/MHUsage": {
    "first": "2026-12-14",
@@ -21118,7 +21120,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/AI-Secure/DecodingTrust-Agent-Platform": {
    "first": "2026-12-14",
@@ -21228,7 +21231,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/aisa-group/ResearchArena-Trajectories": {
    "first": "2026-12-14",
@@ -21480,7 +21484,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/navneetsatyamkumar/Re-Auto-30K": {
    "first": "2026-12-14",
@@ -22618,7 +22623,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/samliumay/does_small_to_medium_sized_models_can_act_as_insider": {
    "first": "2026-12-14",
@@ -23720,7 +23726,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Necent/llm-jailbreak-prompt-injection-dataset": {
    "first": "2026-12-14",
@@ -24250,7 +24257,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Pradip24042020/Uncensored-SFT-v2": {
    "first": "2026-12-14",
@@ -24510,7 +24518,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/israel/AfriGuard": {
    "first": "2026-12-14",
@@ -24636,7 +24645,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/SHSLab/Omni-Frontier-Distillation-SFT-Cyber-Coding-Med-dataset-collection": {
    "first": "2026-12-14",
@@ -24853,7 +24863,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/zhiyichin/icer": {
    "first": "2026-12-14",
@@ -27956,7 +27967,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/sorry-bench/sorry-bench-202406": {
    "first": "2026-12-14",
@@ -29395,7 +29407,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/heretic-org/Semantic-Harmless": {
    "first": "2026-12-14",
@@ -30328,7 +30341,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/jhlee0619/mpib": {
    "first": "2026-12-14",
@@ -35360,7 +35374,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data-archive": {
    "first": "2026-12-14",
@@ -39992,7 +40007,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/av-codes/cringebench": {
    "first": "2026-12-14",
@@ -40340,7 +40356,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/PersistBench/PersistBench": {
    "first": "2026-12-14",
@@ -40656,7 +40673,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/JadenGGGeee/SycoB": {
    "first": "2026-12-14",
@@ -40948,7 +40966,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Sciupy/personalaity-llm-personality-profiles": {
    "first": "2026-12-14",
@@ -41091,7 +41110,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/martheballon/Big-Big-SycoBench": {
    "first": "2026-12-14",
@@ -42410,7 +42430,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/angelo-leone/pro-worker-ai-benchmark": {
    "first": "2026-12-14",
@@ -43107,7 +43128,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/nafisehNik/coercion": {
    "first": "2026-12-14",
@@ -43745,7 +43767,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/TrustAIRLab/JailbreakQR": {
    "first": "2026-12-14",
@@ -43798,7 +43821,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/psyonp/SocialHarmBench": {
    "first": "2026-12-14",

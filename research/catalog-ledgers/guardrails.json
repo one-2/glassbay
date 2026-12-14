@@ -23098,7 +23098,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/ibm-granite/granite-guardian-3.0-8b": {
    "first": "2026-12-14",
@@ -23368,7 +23369,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.1": {
    "first": "2026-12-14",
@@ -23415,7 +23417,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/FrontiersMind/Nandi-Mini-150M-GuardRails": {
    "first": "2026-12-14",
@@ -23621,7 +23624,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/QuantFactory/Meta-Llama-Guard-2-8B-GGUF": {
    "first": "2026-12-14",
@@ -24356,7 +24360,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/hivetrace/gliner-guard-biencoder": {
    "first": "2026-12-14",
@@ -24641,7 +24646,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/MediaTek-Research/Breeze-Guard-26": {
    "first": "2026-12-14",
@@ -24739,7 +24745,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/guardrail/llama-2-7b-guanaco-8bit-sharded": {
    "first": "2026-12-14",
@@ -24985,7 +24992,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/GeneralAnalysis/GA_Guard_Thinking": {
    "first": "2026-12-14",
@@ -27863,7 +27871,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/OwenElliott/image-safety-classifier-xs": {
    "first": "2026-12-14",
@@ -31800,7 +31809,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/abacusai/Smaug-Toxicity-Perspective": {
    "first": "2026-12-14",
@@ -31859,7 +31869,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/TurkuNLP/bert-large-finnish-cased-toxicity": {
    "first": "2026-12-14",
@@ -31964,7 +31975,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/gokceuludogan/convbert-base-turkish-mc4-toxicity-uncased": {
    "first": "2026-12-14",
@@ -50765,7 +50777,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://arxiv.org/abs/2406.02622": {
    "first": "2026-12-14",

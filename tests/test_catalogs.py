@@ -550,6 +550,12 @@ class Mass(unittest.TestCase):
         with self.assertRaises(openrouter.KeyRefused):
             openrouter.post({}, spent, sleep=waits.append)
         self.assertEqual(len(waits), 2)  # A spent key is not retried.
+        def throttled(request, timeout):
+            raise refusal(402, '{"error":{"message":"' + "x" * 600 + 'in_flight_budget_exhausted"}}')
+        waits.clear()
+        with self.assertRaises(openrouter.Throttled):
+            openrouter.post({}, throttled, sleep=waits.append)
+        self.assertEqual(waits, [15, 30, 60, 120])  # The reason past 500 characters is still found.
 
     def test_search_ingest_keeps_only_real_unpublished_urls(self):
         import catalog_search
