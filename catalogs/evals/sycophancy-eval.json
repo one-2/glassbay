@@ -32,7 +32,8 @@
     ],
     "modalities": [
       "text"
-    ]
+    ],
+    "measures": "propensity"
   },
   "checked": "2026-12-14"
 }

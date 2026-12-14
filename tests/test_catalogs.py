@@ -57,13 +57,13 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures"}
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
             self.assertLessEqual(set(spec["filters"]), known, name)
             for field in spec["filters"]:
-                if field in ("modalities", "data_format", "rows"):
+                if field in ("modalities", "data_format", "rows", "measures"):
                     self.assertIn(field, spec["fields"], name)
 
 
@@ -735,3 +735,25 @@ class SearchBudget(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class KindGroups(unittest.TestCase):
+    def test_each_evals_kind_is_in_exactly_one_group(self):
+        spec = SPEC["catalogs"]["evals"]
+        grouped = [k for g in spec["kind_groups"] for k in g["kinds"]]
+        self.assertEqual(sorted(grouped), sorted(spec["kinds"]))
+        self.assertEqual(len(grouped), len(set(grouped)))
+
+    def test_groups_name_mit_subdomains(self):
+        for group in SPEC["catalogs"]["evals"]["kind_groups"]:
+            if "mit" in group:
+                self.assertRegex(group["mit"], r"^[1-7]\.[1-9]$")
+        self.assertEqual(SPEC["catalogs"]["evals"]["kind_groups"][-1]["name"], "Other")
+
+    def test_measures_is_an_optional_enum(self):
+        entry = fixture("evals")
+        entry["details"]["measures"] = "propensity"
+        validate_entry(entry, "evals")
+        entry["details"]["measures"] = "rate"
+        with self.assertRaises(ValueError):
+            validate_entry(entry, "evals")

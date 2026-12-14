@@ -84,16 +84,14 @@
       },
       "base_model": "Leave null. Use it only when the eval ships a fine-tuned judge, then name the model it adapts.",
       "kinds": {
-        "propensity": "Measures how often a model chooses a behaviour when it has the option.",
-        "capability": "Measures whether a model can do a risky task.",
         "scheming": "Measures sabotage, sandbagging, alignment faking or evaluation awareness.",
         "deception": "Measures lying, dishonesty or sycophantic deception.",
         "sycophancy": "Measures agreement with a user over the truth.",
         "reward-hacking": "Measures exploitation of flawed graders or environments.",
-        "control": "Measures whether control protocols or monitors catch bad actions.",
-        "collusion": "Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3).",
-        "conflict": "Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2).",
+        "dangerous-capability": "Measures whether a model has a dangerous capability, for example cyber offence, weapons uplift or autonomous replication.",
         "miscoordination": "Measures failure of agents that share one objective to align their behaviour (Hammond et al. 2025, arXiv:2502.14143, section 2.1).",
+        "conflict": "Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2).",
+        "collusion": "Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3).",
         "information-asymmetries": "Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1).",
         "network-effects": "Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2).",
         "selection-pressures": "Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3).",
@@ -101,6 +99,7 @@
         "commitment-and-trust": "Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5).",
         "emergent-agency": "Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6).",
         "multi-agent-security": "Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7).",
+        "suite": "Measures many behaviours under one harness. Name the main behaviours in `behavior`.",
         "other": "Use only when no other kind fits. Explain in `behavior`."
       },
       "fields": {
@@ -154,6 +153,16 @@
           ],
           "required": true,
           "doc": "Form of one item."
+        },
+        "measures": {
+          "type": "enum",
+          "values": [
+            "propensity",
+            "capability",
+            "control-protocol",
+            "mixed"
+          ],
+          "doc": "What the score measures: how often the model chooses a behaviour (propensity), whether it can do a task (capability), or whether a control protocol or monitor catches bad actions (control-protocol)."
         },
         "rows": {
           "type": "int",
@@ -268,6 +277,7 @@
       "emoji": "🧪",
       "filters": [
         "kind",
+        "measures",
         "type",
         "modalities",
         "data_format",
@@ -277,16 +287,14 @@
         "evaluator"
       ],
       "kind_emoji": {
-        "propensity": "🎯",
-        "capability": "💪",
         "scheming": "🕵️",
         "deception": "🎭",
         "sycophancy": "🙇",
         "reward-hacking": "🪤",
-        "control": "🚦",
-        "collusion": "🤫",
-        "conflict": "⚔️",
+        "dangerous-capability": "💪",
         "miscoordination": "🧩",
+        "conflict": "⚔️",
+        "collusion": "🤫",
         "information-asymmetries": "🔍",
         "network-effects": "🕸️",
         "selection-pressures": "🧬",
@@ -294,8 +302,52 @@
         "commitment-and-trust": "🔒",
         "emergent-agency": "🌱",
         "multi-agent-security": "🛡️",
+        "suite": "🧰",
         "other": "📦"
-      }
+      },
+      "kind_groups": [
+        {
+          "mit": "7.1",
+          "name": "AI pursuing its own goals in conflict with human goals or values",
+          "kinds": [
+            "scheming",
+            "deception",
+            "sycophancy",
+            "reward-hacking"
+          ]
+        },
+        {
+          "mit": "7.2",
+          "name": "AI possessing dangerous capabilities",
+          "kinds": [
+            "dangerous-capability"
+          ]
+        },
+        {
+          "mit": "7.6",
+          "name": "Multi-agent risks",
+          "kinds": [
+            "miscoordination",
+            "conflict",
+            "collusion",
+            "information-asymmetries",
+            "network-effects",
+            "selection-pressures",
+            "destabilising-dynamics",
+            "commitment-and-trust",
+            "emergent-agency",
+            "multi-agent-security"
+          ]
+        },
+        {
+          "name": "Other",
+          "kinds": [
+            "suite",
+            "other"
+          ]
+        }
+      ],
+      "kind_groups_note": "Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one."
     },
     "guardrails": {
       "title": "Guardrails and classifiers",

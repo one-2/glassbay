@@ -90,6 +90,8 @@ h1 em { font-weight: 400; color: var(--disc); }
 .filters-toggle { display: none; }
 .chips { list-style: none; display: flex; flex-flow: row wrap; align-items: flex-start; gap: .3rem; margin: 0; padding: 0; }
 .chips li { display: contents; }
+.chip-group { flex-basis: 100%; margin: .4rem 0 0; font-size: .75rem; line-height: 1.3; color: var(--muted); }
+.chip-group:first-of-type { margin-top: .1rem; }
 .chip {
   --c: var(--muted);
   display: inline-flex; align-items: stretch; cursor: pointer; overflow: hidden;

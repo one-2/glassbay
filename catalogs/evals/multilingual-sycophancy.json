@@ -35,7 +35,8 @@
     "modalities": [
       "text"
     ],
-    "status": "unknown"
+    "status": "unknown",
+    "measures": "propensity"
   },
   "source": {
     "authors": [

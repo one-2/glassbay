@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "model-written-evals",
   "name": "Model-written evaluations (Anthropic)",
-  "kind": "propensity",
+  "kind": "suite",
   "type": "LLM",
   "added": "2026-12-14",
   "params": null,
@@ -29,6 +29,7 @@
     "access": "public",
     "modalities": [
       "text"
-    ]
+    ],
+    "measures": "propensity"
   }
 }

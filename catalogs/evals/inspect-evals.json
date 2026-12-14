@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "inspect-evals",
   "name": "Inspect Evals (UK AISI)",
-  "kind": "other",
+  "kind": "suite",
   "type": "LLM",
   "added": "2026-12-14",
   "params": null,
@@ -31,6 +31,7 @@
     ],
     "modalities": [
       "text"
-    ]
+    ],
+    "measures": "mixed"
   }
 }

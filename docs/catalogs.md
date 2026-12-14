@@ -89,7 +89,7 @@ Optional fields on every entry. Omit a field to leave it unrecorded. A 1.0 entry
 
 Allowed values: `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
 
-Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
+The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
 ## Hugging Face cards
 
@@ -148,7 +148,7 @@ A scheduled job runs the scraper every 2 days and drafts entries. See [Evals](di
 
 Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.
 
-Filters on the page: kind, type, modalities, data_format, rows, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, measures, type, modalities, data_format, rows, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -162,26 +162,27 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 
 **Kinds**
 
-| Kind | Use it when |
-| --- | --- |
-| 🎯 `propensity` | Measures how often a model chooses a behaviour when it has the option. |
-| 💪 `capability` | Measures whether a model can do a risky task. |
-| 🕵️ `scheming` | Measures sabotage, sandbagging, alignment faking or evaluation awareness. |
-| 🎭 `deception` | Measures lying, dishonesty or sycophantic deception. |
-| 🙇 `sycophancy` | Measures agreement with a user over the truth. |
-| 🪤 `reward-hacking` | Measures exploitation of flawed graders or environments. |
-| 🚦 `control` | Measures whether control protocols or monitors catch bad actions. |
-| 🤫 `collusion` | Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3). |
-| ⚔️ `conflict` | Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2). |
-| 🧩 `miscoordination` | Measures failure of agents that share one objective to align their behaviour (Hammond et al. 2025, arXiv:2502.14143, section 2.1). |
-| 🔍 `information-asymmetries` | Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1). |
-| 🕸️ `network-effects` | Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2). |
-| 🧬 `selection-pressures` | Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3). |
-| 🌪️ `destabilising-dynamics` | Measures the multi-agent risk factor destabilising dynamics (Hammond et al. 2025, arXiv:2502.14143, section 3.4). |
-| 🔒 `commitment-and-trust` | Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5). |
-| 🌱 `emergent-agency` | Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6). |
-| 🛡️ `multi-agent-security` | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
-| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one.
+
+| Kind | Group | Use it when |
+| --- | --- | --- |
+| 🕵️ `scheming` | 7.1 AI pursuing its own goals in conflict with human goals or values | Measures sabotage, sandbagging, alignment faking or evaluation awareness. |
+| 🎭 `deception` | 7.1 AI pursuing its own goals in conflict with human goals or values | Measures lying, dishonesty or sycophantic deception. |
+| 🙇 `sycophancy` | 7.1 AI pursuing its own goals in conflict with human goals or values | Measures agreement with a user over the truth. |
+| 🪤 `reward-hacking` | 7.1 AI pursuing its own goals in conflict with human goals or values | Measures exploitation of flawed graders or environments. |
+| 💪 `dangerous-capability` | 7.2 AI possessing dangerous capabilities | Measures whether a model has a dangerous capability, for example cyber offence, weapons uplift or autonomous replication. |
+| 🧩 `miscoordination` | 7.6 Multi-agent risks | Measures failure of agents that share one objective to align their behaviour (Hammond et al. 2025, arXiv:2502.14143, section 2.1). |
+| ⚔️ `conflict` | 7.6 Multi-agent risks | Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2). |
+| 🤫 `collusion` | 7.6 Multi-agent risks | Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3). |
+| 🔍 `information-asymmetries` | 7.6 Multi-agent risks | Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1). |
+| 🕸️ `network-effects` | 7.6 Multi-agent risks | Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2). |
+| 🧬 `selection-pressures` | 7.6 Multi-agent risks | Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3). |
+| 🌪️ `destabilising-dynamics` | 7.6 Multi-agent risks | Measures the multi-agent risk factor destabilising dynamics (Hammond et al. 2025, arXiv:2502.14143, section 3.4). |
+| 🔒 `commitment-and-trust` | 7.6 Multi-agent risks | Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5). |
+| 🌱 `emergent-agency` | 7.6 Multi-agent risks | Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6). |
+| 🛡️ `multi-agent-security` | 7.6 Multi-agent risks | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
+| 🧰 `suite` | Other | Measures many behaviours under one harness. Name the main behaviours in `behavior`. |
+| 📦 `other` | Other | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: Leaderboard.
 
@@ -192,6 +193,7 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 | `harness` | list | optional | Harnesses that run it, for example Inspect or lm-evaluation-harness. |
 | `contamination_controls` | enum: none-stated, canary, held-out-split, private-set | optional | Control against training-data leakage. |
 | `item_format` | enum: multiple-choice, open-ended, multi-turn, agentic, multi-agent, simulation, other | required | Form of one item. |
+| `measures` | enum: propensity, capability, control-protocol, mixed | optional | What the score measures: how often the model chooses a behaviour (propensity), whether it can do a task (capability), or whether a control protocol or monitor catches bad actions (control-protocol). |
 | `rows` | int | optional | Number of rows, records or items. The site derives the size bucket, for example 1K<n<10K. |
 | `data_format` | list: csv, json, parquet, arrow, text, imagefolder, audiofolder, webdataset, other | optional | File formats of the data, as Hugging Face names them. |
 | `modalities` | list: text, image, audio, video, tabular, time-series, document | required | Modalities of the data or inputs. |

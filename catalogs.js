@@ -12,7 +12,7 @@
   const params = new URLSearchParams(location.search);
   const catalog = document.body.dataset.catalog;
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'modality', 'format', 'size', 'provider', 'subject', 'weights', 'evaluator', 'params'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'size', 'provider', 'subject', 'weights', 'evaluator', 'params'];
   const state = { q: params.get('q') || '' };
   for (const key of KEYS) state[key] = params.get(key) || '';
   const $ = id => document.getElementById(id);
@@ -53,11 +53,21 @@
     return icon;
   };
 
+  // Kind chips, under a heading for each group in spec[catalog].kind_groups that has entries. A heading is an option with value null.
+  function kindOptions() {
+    const used = k => all.some(e => e.kind === k);
+    const chip = k => [k, nice(k), spec[catalog].kind_emoji[k]];
+    const groups = spec[catalog].kind_groups;
+    if (!groups) return [['', 'All', svg('')], ...Object.keys(spec[catalog].kinds).filter(used).map(chip)];
+    return [['', 'All', svg('')], ...groups.filter(g => g.kinds.some(used)).flatMap(g => [[null, (g.mit ? g.mit + ' ' : '') + g.name], ...g.kinds.filter(used).map(chip)])];
+  }
+
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
   const FILTERS = {
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ['LLM', 'Model', svg('LLM')], ['Swarm', 'Swarm', svg('Swarm')]], test: (e, v) => e.type === v },
-    kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: () => [['', 'All', svg('')], ...Object.keys(spec[catalog].kinds).filter(k => all.some(e => e.kind === k)).map(k => [k, nice(k), spec[catalog].kind_emoji[k]])], test: (e, v) => e.kind === v },
+    kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
+    measures: { key: 'measures', title: 'Measures', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.measures ? [e.details.measures] : []).map(v => [v, nice(v)])], test: (e, v) => e.details.measures === v },
     modalities: { key: 'modality', title: 'Modality', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.modalities || []).map(v => [v, nice(v)])], test: (e, v) => (e.details.modalities || []).includes(v) },
     data_format: { key: 'format', title: 'Data format', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => e.details.data_format || []).map(v => [v, nice(v)])], test: (e, v) => (e.details.data_format || []).includes(v) },
     rows: { key: 'size', title: 'Rows', cls: 'c-base', options: () => [['', 'Any', svg('any')], ...BUCKETS.filter(b => all.some(e => bucket(e.details.rows) === b)).map(b => [b, b])], test: (e, v) => bucket(e.details.rows) === v },
@@ -66,7 +76,7 @@
     weights: { key: 'weights', title: 'Weights', cls: 'c-art', options: () => [['', 'Any', svg('any')], ...values(e => subjectsOf(e).map(s => s.weights)).map(v => [v, nice(v)])], test: (e, v) => subjectsOf(e).some(s => s.weights === v) },
     evaluator: { key: 'evaluator', title: 'Evaluator', cls: 'c-tool', options: () => [['', 'Any', svg('any')], ...values(e => e.source && e.source.evaluator ? [e.source.evaluator] : []).map(v => [v, nice(v)])], test: (e, v) => (e.source || {}).evaluator === v }
   };
-  const ORDER = ['type', 'kind', 'modalities', 'data_format', 'rows', 'inference', 'subject', 'weights', 'evaluator'];
+  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'rows', 'inference', 'subject', 'weights', 'evaluator'];
   const shownFilters = ORDER.filter(name => spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params');
 
@@ -148,6 +158,8 @@
       ['Licence', entry.license || ''],
       ['Inference providers', providers]
     ];
+    const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
+    if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
@@ -246,6 +258,7 @@
       const chips = el('div', null, 'chips');
       const pool = all.filter(e => matches(e, filter.key));
       for (const [value, text, icon] of options) {
+        if (value === null) { chips.append(el('p', text, 'chip-group')); continue; }
         const chip = el('label', null, 'chip ' + filter.cls);
         const input = el('input');
         input.type = 'radio';

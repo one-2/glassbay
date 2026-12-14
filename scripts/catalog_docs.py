@@ -46,7 +46,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 
 Allowed values: {enum_rows}.
 
-Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
+The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
 ## Hugging Face cards
 
@@ -99,6 +99,15 @@ def table(rows, head):
     return "\n".join(lines + ["| " + " | ".join(row) + " |" for row in rows])
 
 
+def kinds_section(spec):
+    """The kinds table. With kind_groups, one row for each kind under its group, in group order."""
+    if "kind_groups" not in spec:
+        return ["**Kinds**", table([(f"{spec['kind_emoji'][k]} `{k}`", v) for k, v in spec["kinds"].items()], ("Kind", "Use it when"))]
+    rows = [(f"{spec['kind_emoji'][k]} `{k}`", (f"{g['mit']} " if "mit" in g else "") + g["name"], spec["kinds"][k])
+            for g in spec["kind_groups"] for k in g["kinds"]]
+    return ["**Kinds**", spec["kind_groups_note"], table(rows, ("Kind", "Group", "Use it when"))]
+
+
 def section(name, spec):
     fields = [(key, rule["type"] + (": " + ", ".join(rule["values"]) if "values" in rule else ""),
                "required" if rule.get("required") else "optional", rule["doc"]) for key, rule in spec["fields"].items()]
@@ -109,7 +118,7 @@ def section(name, spec):
         f"## {spec['emoji']} {spec['title']}", spec["summary"],
         "Filters on the page: " + ", ".join(spec["filters"]) + ". Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.",
         "**Prose fields**", table([(f"`{k}`", v) for k, v in spec["prose"].items()] + [("`base_model`", spec["base_model"])], ("Field", "Meaning")),
-        "**Kinds**", table([(f"{spec['kind_emoji'][k]} `{k}`", v) for k, v in spec["kinds"].items()], ("Kind", "Use it when")),
+        *kinds_section(spec),
         f"**Details fields.** Extra link labels: {labels}.", table([(f"`{a}`", b, c, d) for a, b, c, d in fields], ("Field", "Type and values", "Need", "Meaning")),
         "**Scraping sources**", table(sources, ("Source", "Kind", "Queries or note", "Review")),
     ])
