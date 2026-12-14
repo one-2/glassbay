@@ -69,7 +69,7 @@ The ledger stores the URL, source, query, date, rank, decision and rejection rea
 
 A model on OpenRouter drafts at most one entry per catalog. One run makes at most four drafts. All drafts go in one pull request. The agent drafts only from `review: agent` sources. Leads from `review: human` sources go in the pull request body as a list. The agent does not draft them. One entry is one release. A release with many sizes, layers or subsets is one entry. List the variants in `details` and `links`.
 
-The model has two tools. `fetch` reads one page. The script runs it through the same reader as the evidence check, from the approved hosts only, and returns at most 15,000 characters of visible text. `submit_report` returns the report. A run allows 16 fetches, 3 for each turn, and 14 turns.
+The model has three tools. `openrouter:web_search` runs on OpenRouter with the Exa engine. It returns 5 results of at most 2,000 characters each. A run allows 6 searches, 2 for each turn. Search results are leads, not evidence. `fetch` reads one page. The script runs it through the same reader as the evidence check, from the approved hosts only, and returns at most 15,000 characters of visible text. `submit_report` returns the report. A run allows 16 fetches, 3 for each turn, and 14 turns.
 
 The default model is `anthropic/claude-haiku-5.5`. Repository variable `SAFETYZOO_OPENROUTER_MODEL` overrides it. The job needs secret `OPENROUTER_API_KEY`.
 
@@ -88,6 +88,6 @@ The checks cannot verify authors or entailment. A human checks every claim again
 
 ## Spending
 
-Before every model turn the script prices the worst case from OpenRouter's public price list: the whole conversation plus the output cap. It sends a fetch turn only when the money for a final turn after it also remains. It never sends a turn that could pass the run budget of USD 0.25.
+Before every model turn the script prices the worst case from OpenRouter's public price list: the whole conversation plus the output cap. It sends a fetch turn only when the money for a final turn after it also remains. It offers search only when the worst case of the searches (USD 0.007 each, plus one extra model call each) and a final turn that carries their results also fits. It never sends a turn that could pass the run budget of USD 0.25.
 
 Repository variable `SAFETYZOO_30_DAY_USD` sets a 30-day limit. The default is 10. Zero suspends the job. Each workflow attempt since UTC midnight 30 days ago reserves the run budget, including failed runs. Missing run history, truncation or API failure stops the job. Counts overstate spend. Set a credit limit on the OpenRouter key as the account-side ceiling.

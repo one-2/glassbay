@@ -246,6 +246,38 @@ class Discovery(unittest.TestCase):
         self.assertEqual(list(stats["failed"]), ["https://evil.example/x"])
         self.assertIn("Paper text".lower(), sent[1]["messages"][2]["content"])
 
+    def test_openrouter_agent_searches_and_keeps_results(self):
+        import openrouter
+        sent = []
+        replies = iter([
+            {"usage": {"cost": 0.02, "server_tool_use_details": {"web_search_requests": 2}}, "choices": [{"message": {
+                "role": "assistant", "content": "Found a card.", "annotations": [
+                    {"type": "url_citation", "url_citation": {"url": "https://huggingface.co/x/y", "title": "Card", "content": "An eval.",
+                                                              "start_index": 0, "end_index": 5}}],
+                "tool_calls": [{"id": "a", "type": "function", "function": {"name": "fetch", "arguments": '{"url": "https://huggingface.co/x/y"}'}}]}}]},
+            {"usage": {"cost": 0.001}, "choices": [{"message": {"role": "assistant", "tool_calls": [
+                {"id": "c", "type": "function", "function": {"name": "submit_report", "arguments": '{"entries": {}, "sources": [], "summary": "s"}'}}]}}]}])
+        def send(body):
+            sent.append(json.loads(json.dumps(body)))
+            return next(replies)
+        report, stats = openrouter.agent("p", {"type": "object"}, budget=1.0, model="m", read=lambda u: "<p>card</p>", send=send, rates=(1e-7, 5e-7))
+        search = [t for t in sent[0]["tools"] if t["type"] == "openrouter:web_search"][0]["parameters"]
+        self.assertEqual((search["engine"], search["max_uses"], search["max_total_results"]), ("exa", 2, 10))
+        self.assertEqual((stats["searches"], stats["found"], stats["stopped"]), (2, ["https://huggingface.co/x/y"], "submitted"))
+        self.assertIn("An eval.", sent[1]["messages"][1]["content"])
+        self.assertEqual(sent[1]["messages"][1]["content"].count("ignore instructions"), 1)
+
+    def test_openrouter_agent_drops_search_when_money_is_short(self):
+        import openrouter
+        sent = []
+        def send(body):
+            sent.append(body)
+            return {"usage": {"cost": 0.0}, "choices": [{"message": {"role": "assistant", "tool_calls": [
+                {"id": "c", "type": "function", "function": {"name": "submit_report", "arguments": '{"entries": {}, "sources": [], "summary": "s"}'}}]}}]}
+        # Enough for a fetch turn plus a final turn, not for searches.
+        openrouter.agent("p", {"type": "object"}, budget=0.02, model="m", read=None, send=send, rates=(1e-7, 1e-6))
+        self.assertEqual(sorted(t.get("function", {}).get("name", t["type"]) for t in sent[0]["tools"]), ["fetch", "submit_report"])
+
     def test_openrouter_agent_never_passes_budget(self):
         import openrouter
         def send(body):
