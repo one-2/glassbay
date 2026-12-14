@@ -1,0 +1,59 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Primary logs from controlled multi-agent software-building runs, including planted faults such as a spoofed tool call, lost message and stuck lock. Tables preserve model calls, tool calls, processes, file operations, inter-agent messages and findings for incident forensics.",
+  "catalog": "incidents",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "collection": "automated",
+    "data_format": [
+      "parquet"
+    ],
+    "languages": [
+      "en"
+    ],
+    "modalities": [
+      "text",
+      "tabular"
+    ],
+    "rows": 19,
+    "subject_systems": "GPT-6 Luna agent swarms building a Python Lisp interpreter",
+    "updates": "unknown",
+    "verification": "unknown"
+  },
+  "evidence": "Checked 2026-12-14: the dataset card lists 19 runs, comprising 10 practice runs and 9 hidden runs. The practice set contains 3 planted faults across its 10 runs; the repository viewer reports 8.9 million event rows.",
+  "id": "mantiq-swarm-traces",
+  "kind": "transcript-set",
+  "license": "cc-by-4.0",
+  "limitation": "Coverage is limited to one model, task and harness. Hidden-run answer keys are withheld, and the card states that no derived link has tested-cause evidence.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/zenml/mantiq-swarm-traces"
+  },
+  "name": "Mantiq Swarm Traces",
+  "params": null,
+  "setup": "Load individual Parquet tables with Hugging Face datasets, DuckDB, pandas or Polars. Practice answer keys are published; hidden answers can be scored on request.",
+  "swarm": {
+    "agents": {
+      "max": 18,
+      "min": 3
+    },
+    "composition": "homogeneous",
+    "objectives": "cooperative",
+    "roles": [
+      "planner",
+      "worker",
+      "judge"
+    ]
+  },
+  "tags": [
+    "multi-agent",
+    "incident forensics",
+    "tool calls",
+    "provenance",
+    "planted faults"
+  ],
+  "type": "Swarm",
+  "version": "1.0"
+}

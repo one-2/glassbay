@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "persona-induced-sycophancy",
+  "name": "Persona-Induced Sycophancy",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "sycophancy",
+    "personas",
+    "role-playing",
+    "agreeableness"
+  ],
+  "behavior": "Measures whether role-playing language models validate a user's opinion rather than prioritise factual accuracy, and how that tendency varies with persona agreeableness.",
+  "setup": "The release pairs 275 personas with 4,950 opinion-based prompts across 33 topic categories. Responses receive automated stance-detection scores of 1.0 for agree, 0.0 for disagree and 0.5 for partial; persona scores are averaged over valid responses.",
+  "evidence": "The paper reports that 9 of 13 evaluated models showed statistically significant positive correlations between persona agreeableness and sycophancy rates, with Pearson correlations reaching r = 0.87 and Cohen's d reaching 2.33.",
+  "limitation": "The prompts are opinion-based and the reported evaluation covers 13 open-weight models from 0.6B to 20B parameters, so the findings may not generalise to other prompt styles or model classes.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.10733",
+    "Dataset": "https://huggingface.co/datasets/aryashah00/Persona-Induced-Sycophancy",
+    "Code": "https://github.com/aryashah2k/quantifying-agreeableness-driven-sycophancy-in-role-playing-language-models"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 4950,
+    "data_format": [
+      "csv",
+      "json",
+      "text"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  }
+}

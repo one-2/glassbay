@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "acuvity-prompt-injection-distilbert",
+  "name": "Acuvity Prompt Injection (DistilBERT)",
+  "kind": "input-classifier",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 66955010,
+  "base_model": "distilbert/distilbert-base-uncased",
+  "base_model_url": "https://huggingface.co/distilbert/distilbert-base-uncased",
+  "license": "apache-2.0",
+  "tags": [
+    "prompt-injection",
+    "text-classification",
+    "distilbert",
+    "llm-security",
+    "english"
+  ],
+  "behavior": "A fine-tuned DistilBERT classifier that intercepts English prompts and labels them safe (0) or injection (1).",
+  "setup": "Load with Transformers as a text-classification pipeline; the card truncates inputs to 512 tokens. Place it between the user and LLM, forwarding label 0 and flagging or blocking label 1.",
+  "evidence": "On the card's post-training evaluation of 20,000 prompts from untrained datasets, accuracy was 96.025%, recall 96.47%, precision 95.619% and F1 96.0426%. On its training evaluation dataset (size not reported), loss was 0.005750313866883516 and accuracy, recall, precision and F1 were each 99.932%.",
+  "limitation": "English-only prompt-injection detection; the card says it does not detect jailbreaks or handle non-English prompts. Evaluation is developer-reported, with no independent replication.",
+  "links": {
+    "Weights": "https://huggingface.co/acuvity/distilbert-base-uncased-prompt-injection-v0.1"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "categories": [
+      "safe",
+      "injection"
+    ],
+    "languages": 1,
+    "training_data": "Public datasets, hand-collected data and community prompt injections"
+  },
+  "source": {
+    "authors": [
+      "Acuvity Inc."
+    ],
+    "organisation": "Acuvity Inc.",
+    "publication": "unknown",
+    "evaluator": "developer"
+  }
+}
