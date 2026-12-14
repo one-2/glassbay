@@ -323,6 +323,31 @@ class Discovery(unittest.TestCase):
         self.assertEqual([t["function"]["name"] for t in sent[2]["tools"]], ["submit_report"])
         self.assertEqual(report["citations"]["e"]["excerpt"], "accuracy: 96% recall: 95%")
 
+    def test_openrouter_agent_falls_back_to_auto_tool_choice(self):
+        import openrouter
+        sent = []
+        def send(body):
+            sent.append(body["tool_choice"])
+            if body["tool_choice"] != "auto":
+                raise RuntimeError("OpenRouter HTTP 400: Model call failed: invalid request (400)")
+            return {"usage": {"cost": 0}, "choices": [{"message": {"role": "assistant", "tool_calls": [
+                {"id": "s", "type": "function", "function": {"name": "submit_report", "arguments": '{"entries": {}}'}}]}}]}
+        report, stats = openrouter.agent("p", {"type": "object"}, budget=1.0, model="m", read=None, send=send, rates=(1e-7, 5e-7))
+        self.assertEqual((sent[-1], stats["stopped"]), ("auto", "submitted"))
+
+    def test_openrouter_agent_returns_thinking_blocks(self):
+        import openrouter
+        sent = []
+        replies = iter([{"usage": {"cost": 0}, "choices": [{"message": {"role": "assistant", "reasoning_details": [{"type": "reasoning.text", "text": "t", "signature": "sig"}],
+                                                                       "tool_calls": [{"id": "f", "type": "function", "function": {"name": "fetch", "arguments": '{"url": "https://arxiv.org/abs/2501.00001"}'}}]}}]},
+                        {"usage": {"cost": 0}, "choices": [{"message": {"role": "assistant", "tool_calls": [
+                            {"id": "s", "type": "function", "function": {"name": "submit_report", "arguments": '{"entries": {}}'}}]}}]}])
+        def send(body):
+            sent.append(json.loads(json.dumps(body)))
+            return next(replies)
+        openrouter.agent("p", {"type": "object"}, budget=1.0, model="m", read=lambda u: "<p>x</p>", send=send, rates=(1e-7, 5e-7))
+        self.assertEqual(sent[1]["messages"][1]["reasoning_details"][0]["signature"], "sig")
+
     def test_openrouter_agent_never_passes_budget(self):
         import openrouter
         def send(body):

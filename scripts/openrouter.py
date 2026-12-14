@@ -107,7 +107,7 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
                  "Search results are leads, not evidence. Use the fetch tool to read a page before you cite it: "
                  f"at most {MAX_FETCHES} fetches in all. "
                  "Then call submit_report once with the whole report. Do not answer in plain text."}]
-    stats = {"model": model, "cost_usd": 0.0, "turns": 0, "fetches": 0, "searches": 0, "found": [], "repairs": 0, "pages": {}, "failed": {}, "stopped": None}
+    stats = {"model": model, "cost_usd": 0.0, "turns": 0, "fetches": 0, "searches": 0, "found": [], "repairs": 0, "auto_choice": False, "pages": {}, "failed": {}, "stopped": None}
     report = None
     while stats["turns"] < MAX_TURNS:
         final = stats["fetches"] >= MAX_FETCHES or stats["turns"] == MAX_TURNS - 1 or stats["repairs"] > 0
@@ -131,7 +131,14 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
                 "reasoning": {"max_tokens": REASONING_TOKENS},
                 "usage": {"include": True},
                 "tool_choice": {"type": "function", "function": {"name": "submit_report"}} if final else "required"}
-        result = send(body)
+        try:
+            result = send(dict(body, tool_choice="auto") if stats["auto_choice"] else body)
+        except RuntimeError as error:
+            # Sonnet 5.5 rejects any forced tool_choice (probed 2026-12-14). Ask with "auto" from now on. The prompt says to call the tool.
+            if "HTTP 400" not in str(error) or stats["auto_choice"]:
+                raise
+            stats["auto_choice"] = True
+            result = send(dict(body, tool_choice="auto"))
         if log is not None:
             log.append(result)
         stats["turns"] += 1
@@ -140,7 +147,8 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
         stats["searches"] += int((usage.get("server_tool_use_details") or {}).get("web_search_requests") or 0)
         message = result["choices"][0]["message"]
         calls = message.get("tool_calls") or []
-        kept = {k: message[k] for k in ("role", "content", "tool_calls") if message.get(k) is not None}
+        # reasoning_details must go back with the tool results: Anthropic models reject a tool turn that lacks its thinking blocks.
+        kept = {k: message[k] for k in ("role", "content", "tool_calls", "reasoning_details") if message.get(k) is not None}
         results = found(message)
         if results:
             stats["found"] += [line.split(" | ")[0][2:] for line in results]
