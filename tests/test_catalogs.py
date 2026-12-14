@@ -733,10 +733,6 @@ class SearchBudget(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "at least USD"):
             catalog_search.check_budget(prompt, "testdata/model", 0.01, dear)
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class KindGroups(unittest.TestCase):
     def test_each_evals_kind_is_in_exactly_one_group(self):
         spec = SPEC["catalogs"]["evals"]
@@ -757,3 +753,26 @@ class KindGroups(unittest.TestCase):
         entry["details"]["measures"] = "rate"
         with self.assertRaises(ValueError):
             validate_entry(entry, "evals")
+
+
+class HFCollections(unittest.TestCase):
+    def test_item_of_reads_hub_and_arxiv_urls(self):
+        from hf_collections import item_of
+        self.assertEqual(item_of("https://huggingface.co/org/model"), ("model", "org/model"))
+        self.assertEqual(item_of("https://huggingface.co/datasets/org/data"), ("dataset", "org/data"))
+        self.assertEqual(item_of("https://huggingface.co/spaces/org/app"), ("space", "org/app"))
+        self.assertEqual(item_of("https://arxiv.org/abs/2307.04657v2"), ("paper", "2307.04657"))
+        self.assertIsNone(item_of("https://huggingface.co/org/model/tree/main"))
+        self.assertIsNone(item_of("https://github.com/org/repo"))
+
+    def test_each_catalog_has_a_short_title_and_description(self):
+        from hf_collections import meta, wanted
+        for catalog in SPEC["catalogs"]:
+            info = meta(catalog)
+            self.assertLessEqual(len(info["title"]), 60)
+            self.assertLessEqual(len(info["description"]), 150)
+            self.assertTrue(all(len(note) <= 500 for note in wanted(catalog).values()))
+
+
+if __name__ == "__main__":
+    unittest.main()

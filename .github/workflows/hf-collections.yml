@@ -1,0 +1,24 @@
+name: Hugging Face collections
+# Keep one collection for each catalog in the GlassBay organisation on Hugging Face. See scripts/hf_collections.py.
+# Needs the HF_TOKEN secret: a token with write access to the GlassBay organisation.
+on:
+  push:
+    branches: [main]
+    paths: ['catalogs/**', 'scripts/hf_collections.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hf-collections
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Sync the collections
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python3 scripts/hf_collections.py --apply | tee -a "$GITHUB_STEP_SUMMARY"

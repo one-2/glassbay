@@ -45,6 +45,15 @@ Compare drafting models on the same leads with `scripts/draft_benchmark.py`.
 
 **Check and deploy** builds the site and runs the tests on every push and pull request. On `main` it publishes `_site` to GitHub Pages. In the repository settings, set Pages to deploy from GitHub Actions.
 
+## Hugging Face collections
+
+**Hugging Face collections** keeps one public collection for each catalogue in the [GlassBay organisation](https://huggingface.co/GlassBay). It runs on each push to `main` that changes `catalogs/`, and on demand. Each collection holds the Hub models, datasets and spaces and the arXiv papers in the entries' `links`. Base models are not added. Items that no entry links to are removed. The workflow needs the `HF_TOKEN` secret: a token with write access to the organisation.
+
+```sh
+python3 scripts/hf_collections.py                     # print the plan
+HF_TOKEN=... python3 scripts/hf_collections.py --apply
+```
+
 ## Mass backfill
 
 `scripts/catalog_mass.py` searches, gates and drafts entries in one run, with a hard budget for each stage. See the file header for flags.
