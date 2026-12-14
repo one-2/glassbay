@@ -88,7 +88,7 @@ def body(entry, records):
     if source.get("citation"):
         parts += ["## Citation", "**BibTeX:**", "```bibtex\n" + source["citation"] + "\n```"]
     authors = source.get("authors")
-    parts += ["## Model Card Authors", "Glass Bay catalog entry. Source authors: " + (", ".join(authors) if authors else NOT_RECORDED) + "."]
+    parts += ["## Model Card Authors", "GlassBay catalogue entry. Source authors: " + (", ".join(authors) if authors else NOT_RECORDED) + "."]
     return "\n\n".join(parts) + "\n"
 
 

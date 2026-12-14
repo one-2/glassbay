@@ -1,4 +1,4 @@
-name: Discover catalog entries
+name: Discover catalogue entries
 # Evals, Guardrails, Interpretability and Datasets. See docs/discovery-evals.md and its siblings.
 on:
   schedule:

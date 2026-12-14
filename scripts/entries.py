@@ -11,7 +11,45 @@ FIELDS = {"version", "catalog", "id", "name", "kind", "type", "added", "params",
           "license", "tags", "behavior", "setup", "evidence", "limitation", "links", "details"}
 OPTIONAL = set(SPEC["shared"]["fields"])
 ENUMS = SPEC["shared_enums"]
+STYLE = SPEC["style"]
+PROTECTED = re.compile(r"`[^`\n]*`|https?://\S+|<[^>\n]*>|\{[^}\n]*\}|\]\([^)\n]*\)")
+SPELL_WORD = re.compile(r"(?<![\w/.<:_`-])([A-Za-z]+)(?![\w/<>`_-]|\.(?:json|js|md|html|py|txt|yaml)\b)")
 HF_ID = re.compile(r"[\w][\w.-]*/[\w.-]+")
+
+
+def _spelling(word):
+    """Return the Australian spelling of a US word, or None."""
+    low = word.lower()
+    if low not in STYLE["spelling"] or (low in STYLE["lowercase_only"] and word != low):
+        return None
+    new = STYLE["spelling"][low]
+    return new.upper() if word.isupper() else new[0].upper() + new[1:] if word[0].isupper() else new
+
+
+def _outside_code(text, change):
+    """Apply change to each word outside code spans, URLs, tags and link targets."""
+    out, last = [], 0
+    for m in PROTECTED.finditer(text):
+        out.append(SPELL_WORD.sub(change, text[last:m.start()]))
+        out.append(m.group(0))
+        last = m.end()
+    out.append(SPELL_WORD.sub(change, text[last:]))
+    return "".join(out)
+
+
+def us_spellings(text):
+    """List the US spellings in prose. See style in catalogs/spec.json."""
+    found = []
+    _outside_code(text, lambda m: found.append(m.group(1)) or m.group(0) if _spelling(m.group(1)) else m.group(0))
+    return found
+
+
+def australian(text):
+    """Convert the US spellings in prose to Australian English."""
+    return _outside_code(text, lambda m: _spelling(m.group(1)) or m.group(0))
+
+
+PROSE = ("behavior", "setup", "evidence", "limitation")
 
 
 def check_base(card):
@@ -159,6 +197,9 @@ def validate_entry(entry, catalog):
     prose = [entry[k] for k in ("name", "behavior", "setup", "evidence", "limitation")]
     if not all(isinstance(s, str) and s.strip() for s in prose) or sum(len(s.split()) for s in prose) > 200:
         raise ValueError("Entry needs name, behavior, setup, evidence and limitation within 200 words")
+    us = [w for k in PROSE for w in us_spellings(entry[k])]
+    if us:
+        raise ValueError("Write prose in Australian English. US spellings: " + ", ".join(sorted(set(us))))
     tags = entry["tags"]
     if not isinstance(tags, list) or not 1 <= len(tags) <= 6 or not all(isinstance(t, str) and 0 < len(t) <= 50 for t in tags):
         raise ValueError("Expected one to six tags")
@@ -203,7 +244,7 @@ def entries():
 
 
 def check_result(rec):
-    """One per-model result record. It uses the Hugging Face eval-results keys, plus Glass Bay extensions."""
+    """One per-model result record. It uses the Hugging Face eval-results keys, plus GlassBay extensions."""
     keys = {"model", "dataset", "metric", "value", "unit", "higher_is", "n", "n_unit", "spread", "date", "source", "locator", "notes"}
     if not isinstance(rec, dict) or set(rec) - keys:
         raise ValueError(f"A result may only use: {sorted(keys)}")

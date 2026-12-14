@@ -1,6 +1,6 @@
 # Contributing
 
-1. Search the catalogs and the open pull requests. Check that the entry is new.
+1. Search the catalogues and the open pull requests. Check that the entry is new.
 2. Create `catalogs/<catalog>/<id>.json`. Follow the [specification](docs/catalogs.md). The filename must match the ID.
 3. Use `null` for an unknown value. Do not guess.
 4. Run `python3 scripts/build.py` and `python3 -m unittest discover -s tests`. Fix every error.

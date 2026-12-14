@@ -1,6 +1,6 @@
-# Glass Bay
+# GlassBay
 
-> Four catalogs for AI safety research: alignment evals, guardrails and classifiers, mechanistic interpretability artifacts, and incident and transcript datasets. Read-only. No account or key. Built-to-misbehave models are in the separate Model Organism Zoo.
+> Four catalogues for AI safety research: alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, and incident and transcript datasets. Read-only. No account or key. Built-to-misbehave models are in the separate Model Organism Zoo.
 
 Instructions for agents:
 
@@ -12,7 +12,7 @@ Instructions for agents:
 
 ## Data
 
-- [Bulk JSON](https://one-2.github.io/glassbay/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), with the spec of each catalog under `spec`.
+- [Bulk JSON](https://one-2.github.io/glassbay/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), with the spec of each catalogue under `spec`.
 - Per-model results: `results` in the bulk JSON, keyed by eval ID. Each record has `value`, `n` and `spread`. Source files: [catalogs/_results](https://github.com/one-2/glassbay/tree/main/catalogs/_results).
 - Hugging Face cards: `https://one-2.github.io/glassbay/cards/<catalog>/<id>/README.md`. YAML front matter, then Markdown. Fields with no Hugging Face key are under `glassbay`.
 - Hugging Face eval results: `https://one-2.github.io/glassbay/cards/models/<hf_id>/.eval_results/glassbay-<eval-id>.yaml`.

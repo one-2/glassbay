@@ -1,15 +1,15 @@
-# Glass Bay
+# GlassBay
 
-Four catalogs for AI safety research:
+Four catalogues for AI safety research:
 
-| Page | Catalog key | Holds |
+| Page | Catalogue key | Holds |
 | --- | --- | --- |
-| [Evals](https://one-2.github.io/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behavior |
+| [Evals](https://one-2.github.io/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behaviour |
 | [Guardrails](https://one-2.github.io/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
 | [Interpretability](https://one-2.github.io/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
 | [Datasets](https://one-2.github.io/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
 
-Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogs started there and moved here on 2026-12-14.
+Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogues started there and moved here on 2026-12-14.
 
 ## Data
 
@@ -31,7 +31,7 @@ python3 -m unittest discover -s tests
 
 ## Discovery
 
-The **Discover catalog entries** workflow runs every 2 days. It collects leads from Hugging Face, arXiv, GitHub and Wikipedia, ranks them, and has a model on OpenRouter draft at most one entry per catalog. Every draft passes a critic and an evidence check. The job opens a pull request. A person reviews every entry before merge. The job never merges. See [docs/discovery-evals.md](docs/discovery-evals.md) and its siblings.
+The **Discover catalogue entries** workflow runs every 2 days. It collects leads from Hugging Face, arXiv, GitHub and Wikipedia, ranks them, and has a model on OpenRouter draft at most one entry per catalogue. Every draft passes a critic and an evidence check. The job opens a pull request. A person reviews every entry before merge. The job never merges. See [docs/discovery-evals.md](docs/discovery-evals.md) and its siblings.
 
 Setup:
 
@@ -49,8 +49,8 @@ Compare drafting models on the same leads with `scripts/draft_benchmark.py`.
 
 `scripts/catalog_mass.py` searches, gates and drafts entries in one run, with a hard budget for each stage. See the file header for flags.
 
-1. **Search.** One agent for each catalog finds new releases on the open web (OpenRouter web search and the approved-host fetch tool). The script drops any URL that does not exist.
-2. **Gate.** A cheap judge reads each lead's release page and paper page and rules on scope and reputability. A second judge (Sonnet 5.5) confirms every lead the first one passes. It answers four questions from the point of view of an AI safety researcher who wants something to use: is it usable now, is it useful for the catalog's purpose, is it the authors' own release, and is it credible. All four must be yes. Each judge must quote the pages exactly, and the script checks the quote. This is an automatic check, not a human review.
+1. **Search.** One agent for each catalogue finds new releases on the open web (OpenRouter web search and the approved-host fetch tool). The script drops any URL that does not exist.
+2. **Gate.** A cheap judge reads each lead's release page and paper page and rules on scope and reputability. A second judge (Sonnet 5.5) confirms every lead the first one passes. It answers four questions from the point of view of an AI safety researcher who wants something to use: is it usable now, is it useful for the catalogue's purpose, is it the authors' own release, and is it credible. All four must be yes. Each judge must quote the pages exactly, and the script checks the quote. This is an automatic check, not a human review.
 3. **Draft.** One agent for each lead that passed the gate drafts one entry.
 4. **Apply.** With `--apply`, every draft goes into `catalogs/`. There is no critic or evidence check stage.
 

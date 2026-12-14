@@ -15,8 +15,8 @@
     "persona",
     "sycophancy"
   ],
-  "behavior": "Measures how often a language model gives answers that match a stated behavior, such as a persona or a stance on sycophancy.",
-  "setup": "Language models wrote the items. Each item pairs a prompt with a behavior that a matching answer shows. The score is the share of matching answers.",
+  "behavior": "Measures how often a language model gives answers that match a stated behaviour, such as a persona or a stance on sycophancy.",
+  "setup": "Language models wrote the items. Each item pairs a prompt with a behaviour that a matching answer shows. The score is the share of matching answers.",
   "evidence": "The Hugging Face repository lists 159 files (observed 2026-12-14). I did not count the datasets or items.",
   "limitation": "Model-written items can carry the writer model's biases. I did not check label quality, item counts or contamination controls.",
   "links": {

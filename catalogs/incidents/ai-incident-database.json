@@ -18,7 +18,7 @@
   "behavior": "Records reported incidents in which AI systems caused or nearly caused harm. One record is one incident with linked reports.",
   "setup": "The site holds incident pages and entity pages. Entities include agent systems. Submitters and editors add the records.",
   "evidence": "Incident 1779 and incident 1668 exist and concern agent systems (observed in a search on 2026-12-14). I did not count the records.",
-  "limitation": "The GraphQL endpoint returned HTTP 403 for a non-browser client. I did not check the submission rules, the snapshots or the license.",
+  "limitation": "The GraphQL endpoint returned HTTP 403 for a non-browser client. I did not check the submission rules, the snapshots or the licence.",
   "links": {
     "Source": "https://incidentdatabase.ai/"
   },

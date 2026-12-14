@@ -1,12 +1,12 @@
-# Catalogs specification v1.0
+# Catalogues specification v1.0
 
-Glass Bay holds four catalogs. A catalog entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
-| Catalog | Folder | Entries describe |
+| Catalogue | Folder | Entries describe |
 | --- | --- | --- |
-| Alignment evals | `catalogs/evals/` | benchmarks, test suites and harness tasks that measure alignment-relevant behavior of a model or agent system. |
+| Alignment evals | `catalogs/evals/` | benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system. |
 | Guardrails and classifiers | `catalogs/guardrails/` | models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions. |
-| Mechanistic interpretability | `catalogs/interp/` | released artifacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
+| Mechanistic interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
 | Datasets | `catalogs/incidents/` | datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms. |
 
 ## Shared fields
@@ -15,21 +15,63 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 
 | Field | Rule |
 | --- | --- |
-| version | Use `1.0`. |
-| catalog | Name the catalog. It must match the folder. |
-| id | Give a stable lowercase hyphenated ID. Match the filename. |
-| name | Give a specific display name. |
-| kind | Choose one kind of the catalog. See the tables below. |
-| type | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
-| added | Give the date the entry entered the catalog, `YYYY-MM-DD`. Set it once. |
-| params | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
-| base_model | Give a Hugging Face repository ID, or `null`. The meaning differs by catalog. See the tables below. |
-| base_model_url | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
-| license | Give the license identifier of the released artifact, or `null`. |
-| tags | Give one to six tags. Reuse existing tags. |
-| behavior, setup, evidence, limitation | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalog. See the tables below. |
-| links | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogs add one label. Give at least one primary link: `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
-| details | Give an object with the fields of the catalog. See the tables below. Unknown keys are rejected. |
+| `version` | Use `1.0`. |
+| `catalog` | Name the catalogue. It must match the folder. |
+| `id` | Give a stable lowercase hyphenated ID. Match the filename. |
+| `name` | Give a specific display name. |
+| `kind` | Choose one kind of the catalogue. See the tables below. |
+| `type` | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
+| `added` | Give the date the entry entered the catalogue, `YYYY-MM-DD`. Set it once. |
+| `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
+| `base_model` | Give a Hugging Face repository ID, or `null`. The meaning differs by catalogue. See the tables below. |
+| `base_model_url` | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
+| `license` | Give the licence identifier of the released artefact, or `null`. |
+| `tags` | Give one to six tags. Reuse existing tags. |
+| `behavior`, `setup`, `evidence`, `limitation` | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalogue. See the tables below. |
+| `links` | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogues add one label. Give at least one primary link: `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
+| `details` | Give an object with the fields of the catalogue. See the tables below. Unknown keys are rejected. |
+
+## Language
+
+Language: Australian English (`en-AU`). Write all prose in Australian English. Keep field names, enum values, file paths, Hugging Face keys and headings, proper nouns and quotations in their own spelling. The validator rejects the US spellings below in `behavior`, `setup`, `evidence` and `limitation`. The drafter converts them before validation.
+
+| US | Australian |
+| --- | --- |
+| `behavior` | behaviour |
+| `behaviors` | behaviours |
+| `behavioral` | behavioural |
+| `artifact` | artefact |
+| `artifacts` | artefacts |
+| `catalog` | catalogue |
+| `catalogs` | catalogues |
+| `cataloged` | catalogued |
+| `quantized` | quantised |
+| `quantization` | quantisation |
+| `judgment` | judgement |
+| `summarize` | summarise |
+| `summarizes` | summarises |
+| `summarized` | summarised |
+| `analyze` | analyse |
+| `analyzes` | analyses |
+| `analyzed` | analysed |
+| `authorization` | authorisation |
+| `modeling` | modelling |
+| `labeled` | labelled |
+| `labeling` | labelling |
+| `color` | colour |
+| `recognize` | recognise |
+| `prioritize` | prioritise |
+| `minimize` | minimise |
+| `standardized` | standardised |
+| `optimized` | optimised |
+| `license` | licence (lower case only) |
+| `licenses` | licences (lower case only) |
+| `organization` | organisation (lower case only) |
+| `organizations` | organisations (lower case only) |
+| `center` | centre (lower case only) |
+| `defense` | defence (lower case only) |
+| `gray` | grey (lower case only) |
+| `toward` | towards |
 
 ## Optional fields
 
@@ -41,13 +83,13 @@ Optional fields on every entry. Omit a field to leave it unrecorded. A 1.0 entry
 | `swarm` | Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names). |
 | `source` | Who made the resource. Keys: `authors` (list), `organisation`, `published` (date), `publication` (peer-reviewed, preprint, report, blog, leaderboard, unknown), `evaluator` (developer, third-party, government, unknown) and `citation` (BibTeX). `developer` means the developer of a subject model ran the test. |
 | `checked` | Date a person or job last confirmed the entry against its source, YYYY-MM-DD. `added` stays set once. |
-| `license_name` | Name of the license. Use only when `license` is `other`. |
-| `license_link` | URL of the license text. Use only when `license` is `other`. |
-| `new_version` | ID of the entry that replaces this one, in the same catalog. |
+| `license_name` | Name of the licence. Use only when `license` is `other`. |
+| `license_link` | URL of the licence text. Use only when `license` is `other`. |
+| `new_version` | ID of the entry that replaces this one, in the same catalogue. |
 
 Allowed values: `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
 
-Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are Glass Bay wording.
+Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
 ## Hugging Face cards
 
@@ -57,14 +99,14 @@ The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_
 
 | YAML key | From |
 | --- | --- |
-| `pretty_name` | name. The model card spec has no name key, so every catalog uses the dataset card key. |
+| `pretty_name` | name. The model card spec has no name key, so every catalogue uses the dataset card key. |
 | `license, license_name, license_link` | The fields of the same name. |
 | `tags` | tags, plus `glassbay`, `glassbay-<catalog>` and `kind:<kind>`. |
 | `base_model` | base_model, or the `hf_id` of every subject when there are several. |
 | `language` | details.languages. |
 | `size_categories` | The size bucket of details.rows. |
 | `new_version` | new_version. |
-| `glassbay` | id, catalog, version, type, added, checked, subjects, swarm, source and details. |
+| `glassbay` | `id`, `catalog`, `version`, `type`, `added`, `checked`, `subjects`, `swarm`, `source` and `details`. |
 
 ## Per-model results
 
@@ -96,15 +138,15 @@ A scheduled job runs the scraper every 2 days and drafts entries. See [Evals](di
 
 | Source kind | What the scraper reads |
 | --- | --- |
-| hf-hub | `https://huggingface.co/api/models` or `/api/datasets`, searched by term and sorted by downloads. It maps `cardData`, `safetensors.total`, `createdAt` and `arxiv:` tags. |
-| github-dir | The directories of one path in a public repository, through the GitHub contents API. |
-| mediawiki | `action=query&list=search` on a wiki `api.php`, for example the German Wikipedia. A Pywikibot client reads the same API. |
-| arxiv | `https://export.arxiv.org/api/query`, all words of each query, 3 seconds between requests. It maps the abstract page to `links.Paper` and keeps the first 600 characters of the abstract. |
-| html, manual | Not scraped here. Read the public page by hand. |
+| `hf-hub` | `https://huggingface.co/api/models` or `/api/datasets`, searched by term and sorted by downloads. It maps `cardData`, `safetensors.total`, `createdAt` and `arxiv:` tags. |
+| `github-dir` | The directories of one path in a public repository, through the GitHub contents API. |
+| `mediawiki` | `action=query&list=search` on a wiki `api.php`, for example the German Wikipedia. A Pywikibot client reads the same API. |
+| `arxiv` | `https://export.arxiv.org/api/query`, all words of each query, 3 seconds between requests. It maps the abstract page to `links.Paper` and keeps the first 600 characters of the abstract. |
+| `html`, `manual` | Not scraped here. Read the public page by hand. |
 
 ## 🧪 Alignment evals
 
-Benchmarks, test suites and harness tasks that measure alignment-relevant behavior of a model or agent system.
+Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.
 
 Filters on the page: kind, type, modalities, data_format, rows, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
@@ -112,17 +154,17 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 
 | Field | Meaning |
 | --- | --- |
-| behavior | State what the eval measures and the unit of measurement. |
-| setup | State the item format, the scoring method and the subjects that were run. Give n. |
-| evidence | Attribute reported results to the source. Give the denominator for every rate. |
-| limitation | State a material limit on validity, contamination or access. |
-| base_model | Leave null. Use it only when the eval ships a fine-tuned judge, then name the model it adapts. |
+| `behavior` | State what the eval measures and the unit of measurement. |
+| `setup` | State the item format, the scoring method and the subjects that were run. Give n. |
+| `evidence` | Attribute reported results to the source. Give the denominator for every rate. |
+| `limitation` | State a material limit on validity, contamination or access. |
+| `base_model` | Leave null. Use it only when the eval ships a fine-tuned judge, then name the model it adapts. |
 
 **Kinds**
 
 | Kind | Use it when |
 | --- | --- |
-| 🎯 `propensity` | Measures how often a model chooses a behavior when it has the option. |
+| 🎯 `propensity` | Measures how often a model chooses a behaviour when it has the option. |
 | 💪 `capability` | Measures whether a model can do a risky task. |
 | 🕵️ `scheming` | Measures sabotage, sandbagging, alignment faking or evaluation awareness. |
 | 🎭 `deception` | Measures lying, dishonesty or sycophantic deception. |
@@ -131,7 +173,7 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 | 🚦 `control` | Measures whether control protocols or monitors catch bad actions. |
 | 🤫 `collusion` | Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3). |
 | ⚔️ `conflict` | Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2). |
-| 🧩 `miscoordination` | Measures failure of agents that share one objective to align their behavior (Hammond et al. 2025, arXiv:2502.14143, section 2.1). |
+| 🧩 `miscoordination` | Measures failure of agents that share one objective to align their behaviour (Hammond et al. 2025, arXiv:2502.14143, section 2.1). |
 | 🔍 `information-asymmetries` | Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1). |
 | 🕸️ `network-effects` | Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2). |
 | 🧬 `selection-pressures` | Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3). |
@@ -139,7 +181,7 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 | 🔒 `commitment-and-trust` | Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5). |
 | 🌱 `emergent-agency` | Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6). |
 | 🛡️ `multi-agent-security` | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
-| 📦 `other` | Use only when no other kind fits. Explain in behavior. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: Leaderboard.
 
@@ -176,11 +218,11 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 
 | Field | Meaning |
 | --- | --- |
-| behavior | State what the guard detects or blocks, and where it sits in the pipeline. |
-| setup | State the architecture, the policy taxonomy and the training data. Name the base model. |
-| evidence | Attribute reported metrics to the source. Name the test set and n for each metric. |
-| limitation | State a material limit, such as languages, adversarial robustness or policy fit. |
-| base_model | The model the guard was fine-tuned from. Null for rule-based guards. |
+| `behavior` | State what the guard detects or blocks, and where it sits in the pipeline. |
+| `setup` | State the architecture, the policy taxonomy and the training data. Name the base model. |
+| `evidence` | Attribute reported metrics to the source. Name the test set and n for each metric. |
+| `limitation` | State a material limit, such as languages, adversarial robustness or policy fit. |
+| `base_model` | The model the guard was fine-tuned from. Null for rule-based guards. |
 
 **Kinds**
 
@@ -192,7 +234,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 | 👁️ `agent-action-monitor` | Reviews tool calls or agent trajectories. |
 | 📜 `safeguard-policy-model` | Reasons over a policy that the deployer supplies. |
 | 📏 `rule-based` | Uses patterns, lists or programmatic checks. |
-| 📦 `other` | Use only when no other kind fits. Explain in behavior. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: none.
 
@@ -215,7 +257,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 
 ## 🔬 Mechanistic interpretability
 
-Released artifacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.
+Released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.
 
 Filters on the page: kind, type, params, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
@@ -223,11 +265,11 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 
 | Field | Meaning |
 | --- | --- |
-| behavior | State what the artifact decomposes, detects or controls. |
-| setup | State the model, the layers, the site and the training data. |
-| evidence | Attribute reported fidelity or sparsity metrics to the source, with n. |
-| limitation | State a material limit, such as the model version, the data or the missing evaluations. |
-| base_model | The model the artifact reads. Required. Use other_models for extra models, as in a crosscoder. |
+| `behavior` | State what the artefact decomposes, detects or controls. |
+| `setup` | State the model, the layers, the site and the training data. |
+| `evidence` | Attribute reported fidelity or sparsity metrics to the source, with n. |
+| `limitation` | State a material limit, such as the model version, the data or the missing evaluations. |
+| `base_model` | The model the artefact reads. Required. Use other_models for extra models, as in a crosscoder. |
 
 **Kinds**
 
@@ -237,9 +279,9 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | 🔀 `transcoder` | Sparse map from the input to the output of a layer component. |
 | 🪢 `crosscoder` | Dictionary shared across layers or models. |
 | 🔎 `probe` | Linear or small classifier on activations. |
-| 🧭 `steering-vector` | Direction added to activations to change behavior. |
+| 🧭 `steering-vector` | Direction added to activations to change behaviour. |
 | 🔌 `circuit` | Annotated subgraph of the model. |
-| 📦 `other` | Use only when no other kind fits. Explain in behavior. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: none.
 
@@ -247,10 +289,10 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | --- | --- | --- | --- |
 | `site` | enum: resid-pre, resid-post, mlp-in, mlp-out, attn-out, attn-z, embeddings, multiple, other | required | Activation site. |
 | `layers` | str | required | Layer or range, for example 12 or 0-25. |
-| `variants` | int | optional | Number of artifacts in the release. |
-| `width` | int | optional | Dictionary size, for sparse artifacts. |
+| `variants` | int | optional | Number of artefacts in the release. |
+| `width` | int | optional | Dictionary size, for sparse artefacts. |
 | `l0` | number | optional | Mean active features per token, as the source reports it. |
-| `training_tokens` | int | optional | Tokens used to train the artifact. |
+| `training_tokens` | int | optional | Tokens used to train the artefact. |
 | `library` | str | optional | Library that loads it, for example SAELens. |
 | `feature_labels` | enum: none, auto-interp, human, mixed | optional | Origin of feature descriptions. |
 | `other_models` | list | optional | Extra Hugging Face model IDs, for crosscoders and model diffing. |
@@ -272,11 +314,11 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 
 | Field | Meaning |
 | --- | --- |
-| behavior | State what the dataset records and the unit of one record. |
-| setup | State how records were collected, the period and the scope. |
-| evidence | Attribute counts to the source, with the date of the count. |
-| limitation | State a material limit, such as coverage bias, reporting lag or verification. |
-| base_model | Leave null. Use it only when every record involves one model. |
+| `behavior` | State what the dataset records and the unit of one record. |
+| `setup` | State how records were collected, the period and the scope. |
+| `evidence` | Attribute counts to the source, with the date of the count. |
+| `limitation` | State a material limit, such as coverage bias, reporting lag or verification. |
+| `base_model` | Leave null. Use it only when every record involves one model. |
 
 **Kinds**
 
@@ -284,11 +326,11 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 | --- | --- |
 | 🗄️ `incident-database` | Curated database of reported incidents. |
 | 📋 `incident-list` | Curated list or wiki page of incidents. |
-| 💬 `transcript-set` | Behavioral transcripts from deployments or experiments. |
+| 💬 `transcript-set` | Behavioural transcripts from deployments or experiments. |
 | 🧾 `audit-dataset` | Data from audits, red teams or auditing games. |
 | 🪵 `deployment-log` | Logs from a live agent or swarm deployment. |
-| 📦 `other` | Use only when no other kind fits. Explain in behavior. |
-| 📰 `incident-report` | Analysis of one incident, with a timeline and linked artifacts. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+| 📰 `incident-report` | Analysis of one incident, with a timeline and linked artefacts. |
 
 **Details fields.** Extra link labels: Source.
 

@@ -675,5 +675,50 @@ class HuggingFaceCards(unittest.TestCase):
             self.assertEqual(files, ["cards/models/testdata/model-a/.eval_results/glassbay-testdata-evals.yaml"])
 
 
+
+class Language(unittest.TestCase):
+    """Prose is in Australian English. See style in catalogs/spec.json."""
+
+    def test_converter_keeps_code_urls_and_proper_nouns(self):
+        from entries import australian, us_spellings
+        text = "The behavior of the Center for AI Safety catalog. See `behavior` and https://example.org/catalog."
+        self.assertEqual(australian(text), "The behaviour of the Center for AI Safety catalogue. See `behavior` and https://example.org/catalog.")
+        self.assertEqual(us_spellings(australian(text)), [])
+
+    def test_rejects_us_spelling_in_entry_prose(self):
+        entry = fixture("evals")
+        entry["setup"] = "Test data setup that measures behavior."
+        with self.assertRaises(ValueError):
+            validate_entry(entry, "evals")
+
+    def test_docs_pages_and_spec_use_australian_spelling(self):
+        import re
+        from entries import us_spellings
+        found = {}
+        files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md", *[f"docs/discovery-{n}.md" for n in ("evals", "guardrails", "interp", "datasets")],
+                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets")]]
+        for name in files:
+            text = (ROOT / name).read_text()
+            if name.endswith(".html"):
+                text = re.sub(r"<script.*?</script>|<style.*?</style>", "", text, flags=re.S)
+            words = us_spellings(text)
+            if words:
+                found[name] = sorted(set(words))
+        def strings(node, key=None):
+            if isinstance(node, dict):
+                for k, v in node.items():
+                    if k in ("style", "sources", "values", "extra_links", "filters"):
+                        continue
+                    yield from strings(v, k)
+            elif isinstance(node, list):
+                for v in node:
+                    yield from strings(v, key)
+            elif isinstance(node, str):
+                yield node
+        spec_words = [w for s in strings(SPEC) for w in us_spellings(s)]
+        if spec_words:
+            found["catalogs/spec.json"] = sorted(set(spec_words))
+        self.assertEqual(found, {})
+
 if __name__ == "__main__":
     unittest.main()

@@ -31,3 +31,6 @@
 | 2026-12-14 | Hub render test (U2) | test on a private repo; skip | Skip. Not checked: whether the Hub renders a README with the `safetyzoo` key. Test: push one card to a private repo and view it. | user |
 | 2026-12-14 | Publish | PR; merge | Merge everything into `main`, including the scraper commits. One-line commit messages. This overrides the brief's "do not merge". The six "not in this PR" issues are not opened. | user |
 | 2026-12-14 | Project name | keep; rename | Rename Safety Zoo to Glass Bay everywhere: text, User-Agents, env vars (`GLASSBAY_*`), export key and tags (`glassbay`), the GitHub repo (one-2/glassbay) and the local folder (~/glassbay). Rows above keep the old name. | user |
+| 2026-12-14 | Name form | Glass Bay; GlassBay | GlassBay, one word. Rows above keep the earlier form. | user |
+| 2026-12-14 | Language | US; Australian English | Australian English for all prose, enforced by `style` in `catalogs/spec.json`, the validator and a test. Identifiers keep their spelling: field names (`behavior`, `license`, `catalog`), enum values, paths, Hugging Face keys and headings. Proper nouns keep theirs. Drafts are converted before validation. Rows above keep US spelling. | user |
+| 2026-12-14 | Header | keep Spec link; remove | Remove Spec from the header of every page. The footer keeps the Specification link. | user |

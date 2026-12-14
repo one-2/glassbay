@@ -89,7 +89,7 @@ def post(body, open_url=urllib.request.urlopen):
         raise RuntimeError("Set OPENROUTER_API_KEY")
     request = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(), method="POST", headers={
         "Authorization": "Bearer " + key, "Content-Type": "application/json", "User-Agent": "GlassBay-drafter/1",
-        "X-Title": "Glass Bay"})
+        "X-Title": "GlassBay"})
     try:
         with open_url(request, timeout=300) as response:
             return json.loads(response.read())

@@ -84,7 +84,7 @@
     const meta = el('ul', null, 'meta');
     const facts = [];
     if (entry.params) facts.push(formatParams(entry.params) + ' params');
-    if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-US') + ' rows');
+    if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' rows');
     if (entry.added) facts.push('Added ' + formatDate(entry.added));
     for (const fact of facts) meta.append(el('li', fact));
 
@@ -143,15 +143,15 @@
     const rows = [
       ['Type', typeLabel(entry.type)],
       ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]],
-      ['Parameters', entry.params ? entry.params.toLocaleString('en-US') + ' (' + formatParams(entry.params) + ')' : ''],
+      ['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : ''],
       ['Base model', baseLink],
-      ['License', entry.license || ''],
+      ['Licence', entry.license || ''],
       ['Inference providers', providers]
     ];
     for (const key of Object.keys(spec[catalog].fields)) {
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
-        : typeof value === 'number' ? value.toLocaleString('en-US') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
+        : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
         : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
       rows.push([nice(key.replace(/_/g, ' ')), shown]);
     }
@@ -257,7 +257,7 @@
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);
         const txt = el('span', text + ' ', 'txt');
-        txt.append(el('i', pool.filter(e => !value || filter.test(e, value)).length.toLocaleString('en-US'), 'n'));
+        txt.append(el('i', pool.filter(e => !value || filter.test(e, value)).length.toLocaleString('en-AU'), 'n'));
         chip.append(input, ico, txt);
         chips.append(chip);
       }
@@ -274,7 +274,7 @@
     $('q').value = state.q;
     const shown = all.filter(e => matches(e));
     if (controls) renderControls();
-    $('catalog-count').textContent = shown.length.toLocaleString('en-US');
+    $('catalog-count').textContent = shown.length.toLocaleString('en-AU');
     const out = $('catalog-results');
     out.replaceChildren();
     if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. See docs/catalogs.md to add one.', 'behavior'));

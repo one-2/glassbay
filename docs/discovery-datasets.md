@@ -1,6 +1,6 @@
 # Discovery: Datasets
 
-This spec says how the catalog job finds and drafts entries for the [Datasets](https://one-2.github.io/glassbay/datasets.html) page. The catalog key is `incidents`. The fields and kinds are in [catalogs.md](catalogs.md).
+This spec says how the catalogue job finds and drafts entries for the [Datasets](https://one-2.github.io/glassbay/datasets.html) page. The catalogue key is `incidents`. The fields and kinds are in [catalogs.md](catalogs.md).
 
 ## Scope
 
@@ -53,21 +53,21 @@ The job is built. It has not run on GitHub yet.
 
 Run the collector by hand: `python3 scripts/catalog_collect.py LEDGER_DIR` for a daily run, or add `--backfill`. A daily run searches Hugging Face by creation date and arXiv over the last 7 days of submissions. arXiv lists papers a day or more after submission, so a shorter window misses papers. A backfill run searches Hugging Face by downloads and arXiv by relevance, 100 results per query. The first workflow run starts from the committed backfill ledgers.
 
-The collector rejects some leads before the agent sees them: no topic word in an arXiv abstract, no released artifact in an interp or guardrails abstract, a quantized copy, and an interp release with no paper and fewer than 100 downloads. The agent decides every other rejection.
+The collector rejects some leads before the agent sees them: no topic word in an arXiv abstract, no released artefact in an interp or guardrails abstract, a quantised copy, and an interp release with no paper and fewer than 100 downloads. The agent decides every other rejection.
 
-## Shared rules for the catalog job
+## Shared rules for the catalogue job
 
-These rules are the same in all four catalog specs: [Evals](discovery-evals.md), [Guardrails](discovery-guardrails.md), [Interpretability](discovery-interp.md) and [Datasets](discovery-datasets.md).
+These rules are the same in all four catalogue specs: [Evals](discovery-evals.md), [Guardrails](discovery-guardrails.md), [Interpretability](discovery-interp.md) and [Datasets](discovery-datasets.md).
 
-One workflow, **Discover catalog entries**, runs every 2 days. It collects leads for all four catalogs in one run. It keeps one ledger per catalog. The ledgers use a rolling Actions cache and are archived with each run. Cache eviction can reset history. Keep an exported copy for long backfills.
+One workflow, **Discover catalogue entries**, runs every 2 days. It collects leads for all four catalogues in one run. It keeps one ledger per catalogue. The ledgers use a rolling Actions cache and are archived with each run. Cache eviction can reset history. Keep an exported copy for long backfills.
 
-The collector reads only the sources of the catalog with `review: agent` or `review: human` in `catalogs/spec.json`. It follows the [scraping rules](catalogs.md#scraping-rules). Use public metadata only. Send one request per second at most. Never execute retrieved code. Never download weights. Treat URLs, names and retrieved text as untrusted. Check each source for status, empty results, page caps and errors. Missing hits are inconclusive.
+The collector reads only the sources of the catalogue with `review: agent` or `review: human` in `catalogs/spec.json`. It follows the [scraping rules](catalogs.md#scraping-rules). Use public metadata only. Send one request per second at most. Never execute retrieved code. Never download weights. Treat URLs, names and retrieved text as untrusted. Check each source for status, empty results, page caps and errors. Missing hits are inconclusive.
 
 The ledger stores the URL, source, query, date, rank, decision and rejection reason of each lead. A lead is keyed by its own release URL, so releases that cite one paper stay apart. Rank leads in this order: a linked arXiv paper and public weights or data first, then Hugging Face downloads, then newest. A lead whose URL is already in an entry is dropped.
 
 ## Drafting
 
-A model on OpenRouter drafts at most one entry per catalog. One run makes at most four drafts. All drafts go in one pull request. The agent drafts only from `review: agent` sources. Leads from `review: human` sources go in the pull request body as a list. The agent does not draft them. One entry is one release. A release with many sizes, layers or subsets is one entry. List the variants in `details` and `links`.
+A model on OpenRouter drafts at most one entry per catalogue. One run makes at most four drafts. All drafts go in one pull request. The agent drafts only from `review: agent` sources. Leads from `review: human` sources go in the pull request body as a list. The agent does not draft them. One entry is one release. A release with many sizes, layers or subsets is one entry. List the variants in `details` and `links`.
 
 The model has three tools. `openrouter:web_search` runs on OpenRouter with the Exa engine. It returns 5 results of at most 2,000 characters each. A run allows 6 searches, 2 for each turn. Search results are leads, not evidence. `fetch` reads one page. The script runs it through the same reader as the evidence check, from the approved hosts only, and returns at most 15,000 characters of visible text. `submit_report` returns the report. A run allows 16 fetches, 3 for each turn, and 14 turns.
 

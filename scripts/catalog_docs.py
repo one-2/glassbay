@@ -2,11 +2,11 @@
 Run: python3 scripts/catalog_docs.py   (tests/test_catalogs.py checks the file is current)"""
 from entries import ROOT, SPEC
 
-INTRO = """# Catalogs specification v1.0
+INTRO = """# Catalogues specification v1.0
 
-Glass Bay holds four catalogs. A catalog entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
-| Catalog | Folder | Entries describe |
+| Catalogue | Folder | Entries describe |
 | --- | --- | --- |
 {catalog_rows}
 
@@ -16,21 +16,27 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 
 | Field | Rule |
 | --- | --- |
-| version | Use `1.0`. |
-| catalog | Name the catalog. It must match the folder. |
-| id | Give a stable lowercase hyphenated ID. Match the filename. |
-| name | Give a specific display name. |
-| kind | Choose one kind of the catalog. See the tables below. |
-| type | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
-| added | Give the date the entry entered the catalog, `YYYY-MM-DD`. Set it once. |
-| params | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
-| base_model | Give a Hugging Face repository ID, or `null`. The meaning differs by catalog. See the tables below. |
-| base_model_url | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
-| license | Give the license identifier of the released artifact, or `null`. |
-| tags | Give one to six tags. Reuse existing tags. |
-| behavior, setup, evidence, limitation | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalog. See the tables below. |
-| links | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogs add one label. Give at least one primary link: {primary}. |
-| details | Give an object with the fields of the catalog. See the tables below. Unknown keys are rejected. |
+| `version` | Use `1.0`. |
+| `catalog` | Name the catalogue. It must match the folder. |
+| `id` | Give a stable lowercase hyphenated ID. Match the filename. |
+| `name` | Give a specific display name. |
+| `kind` | Choose one kind of the catalogue. See the tables below. |
+| `type` | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
+| `added` | Give the date the entry entered the catalogue, `YYYY-MM-DD`. Set it once. |
+| `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
+| `base_model` | Give a Hugging Face repository ID, or `null`. The meaning differs by catalogue. See the tables below. |
+| `base_model_url` | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
+| `license` | Give the licence identifier of the released artefact, or `null`. |
+| `tags` | Give one to six tags. Reuse existing tags. |
+| `behavior`, `setup`, `evidence`, `limitation` | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalogue. See the tables below. |
+| `links` | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogues add one label. Give at least one primary link: {primary}. |
+| `details` | Give an object with the fields of the catalogue. See the tables below. Unknown keys are rejected. |
+
+## Language
+
+{style_note}
+
+{style_rows}
 
 ## Optional fields
 
@@ -40,7 +46,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 
 Allowed values: {enum_rows}.
 
-Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are Glass Bay wording.
+Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
 ## Hugging Face cards
 
@@ -80,11 +86,11 @@ A scheduled job runs the scraper every 2 days and drafts entries. See [Evals](di
 
 | Source kind | What the scraper reads |
 | --- | --- |
-| hf-hub | `https://huggingface.co/api/models` or `/api/datasets`, searched by term and sorted by downloads. It maps `cardData`, `safetensors.total`, `createdAt` and `arxiv:` tags. |
-| github-dir | The directories of one path in a public repository, through the GitHub contents API. |
-| mediawiki | `action=query&list=search` on a wiki `api.php`, for example the German Wikipedia. A Pywikibot client reads the same API. |
-| arxiv | `https://export.arxiv.org/api/query`, all words of each query, 3 seconds between requests. It maps the abstract page to `links.Paper` and keeps the first 600 characters of the abstract. |
-| html, manual | Not scraped here. Read the public page by hand. |
+| `hf-hub` | `https://huggingface.co/api/models` or `/api/datasets`, searched by term and sorted by downloads. It maps `cardData`, `safetensors.total`, `createdAt` and `arxiv:` tags. |
+| `github-dir` | The directories of one path in a public repository, through the GitHub contents API. |
+| `mediawiki` | `action=query&list=search` on a wiki `api.php`, for example the German Wikipedia. A Pywikibot client reads the same API. |
+| `arxiv` | `https://export.arxiv.org/api/query`, all words of each query, 3 seconds between requests. It maps the abstract page to `links.Paper` and keeps the first 600 characters of the abstract. |
+| `html`, `manual` | Not scraped here. Read the public page by hand. |
 """
 
 
@@ -102,21 +108,21 @@ def section(name, spec):
     return "\n\n".join([
         f"## {spec['emoji']} {spec['title']}", spec["summary"],
         "Filters on the page: " + ", ".join(spec["filters"]) + ". Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.",
-        "**Prose fields**", table([(k, v) for k, v in spec["prose"].items()] + [("base_model", spec["base_model"])], ("Field", "Meaning")),
+        "**Prose fields**", table([(f"`{k}`", v) for k, v in spec["prose"].items()] + [("`base_model`", spec["base_model"])], ("Field", "Meaning")),
         "**Kinds**", table([(f"{spec['kind_emoji'][k]} `{k}`", v) for k, v in spec["kinds"].items()], ("Kind", "Use it when")),
         f"**Details fields.** Extra link labels: {labels}.", table([(f"`{a}`", b, c, d) for a, b, c, d in fields], ("Field", "Type and values", "Need", "Meaning")),
         "**Scraping sources**", table(sources, ("Source", "Kind", "Queries or note", "Review")),
     ])
 
 
-HF_MAP = (("pretty_name", "name. The model card spec has no name key, so every catalog uses the dataset card key."),
+HF_MAP = (("pretty_name", "name. The model card spec has no name key, so every catalogue uses the dataset card key."),
           ("license, license_name, license_link", "The fields of the same name."),
           ("tags", "tags, plus `glassbay`, `glassbay-<catalog>` and `kind:<kind>`."),
           ("base_model", "base_model, or the `hf_id` of every subject when there are several."),
           ("language", "details.languages."),
           ("size_categories", "The size bucket of details.rows."),
           ("new_version", "new_version."),
-          ("glassbay", "id, catalog, version, type, added, checked, subjects, swarm, source and details."))
+          ("glassbay", "`id`, `catalog`, `version`, `type`, `added`, `checked`, `subjects`, `swarm`, `source` and `details`."))
 
 
 def build():
@@ -127,7 +133,10 @@ def build():
                         shared_rows=table([(f"`{k}`", v) for k, v in SPEC["shared"]["fields"].items()], ("Field", "Rule")),
                         enum_rows="; ".join(f"`{k}`: " + ", ".join(v) for k, v in enums.items()),
                         hf_rows=table([(f"`{a}`", b) for a, b in HF_MAP], ("YAML key", "From")),
-                        higher=", ".join(enums["higher_is"]), spread=", ".join(enums["spread_type"]))
+                        higher=", ".join(enums["higher_is"]), spread=", ".join(enums["spread_type"]),
+                        style_note="Language: Australian English (`" + SPEC["style"]["language"] + "`). " + SPEC["style"]["note"],
+                        style_rows=table([(f"`{us}`", au + (" (lower case only)" if us in SPEC["style"]["lowercase_only"] else ""))
+                                          for us, au in SPEC["style"]["spelling"].items()], ("US", "Australian")))
     return head + "\n" + "\n\n".join(section(n, s) for n, s in SPEC["catalogs"].items()) + "\n"
 
 

@@ -1,6 +1,56 @@
 {
   "version": "1.0",
-  "note": "One spec drives validation, the catalogs page, the scraper and docs/catalogs.md. Entries live in catalogs/<catalog>/<id>.json.",
+  "note": "One spec drives validation, the catalogues page, the scraper and docs/catalogs.md. Entries live in catalogs/<catalog>/<id>.json.",
+  "style": {
+    "language": "en-AU",
+    "note": "Write all prose in Australian English. Keep field names, enum values, file paths, Hugging Face keys and headings, proper nouns and quotations in their own spelling. The validator rejects the US spellings below in `behavior`, `setup`, `evidence` and `limitation`. The drafter converts them before validation.",
+    "spelling": {
+      "behavior": "behaviour",
+      "behaviors": "behaviours",
+      "behavioral": "behavioural",
+      "artifact": "artefact",
+      "artifacts": "artefacts",
+      "catalog": "catalogue",
+      "catalogs": "catalogues",
+      "cataloged": "catalogued",
+      "quantized": "quantised",
+      "quantization": "quantisation",
+      "judgment": "judgement",
+      "summarize": "summarise",
+      "summarizes": "summarises",
+      "summarized": "summarised",
+      "analyze": "analyse",
+      "analyzes": "analyses",
+      "analyzed": "analysed",
+      "authorization": "authorisation",
+      "modeling": "modelling",
+      "labeled": "labelled",
+      "labeling": "labelling",
+      "color": "colour",
+      "recognize": "recognise",
+      "prioritize": "prioritise",
+      "minimize": "minimise",
+      "standardized": "standardised",
+      "optimized": "optimised",
+      "license": "licence",
+      "licenses": "licences",
+      "organization": "organisation",
+      "organizations": "organisations",
+      "center": "centre",
+      "defense": "defence",
+      "gray": "grey",
+      "toward": "towards"
+    },
+    "lowercase_only": [
+      "license",
+      "licenses",
+      "organization",
+      "organizations",
+      "center",
+      "defense",
+      "gray"
+    ]
+  },
   "common_links": [
     "Paper",
     "Code",
@@ -22,7 +72,7 @@
   "catalogs": {
     "evals": {
       "title": "Alignment evals",
-      "summary": "Benchmarks, test suites and harness tasks that measure alignment-relevant behavior of a model or agent system.",
+      "summary": "Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.",
       "extra_links": [
         "Leaderboard"
       ],
@@ -34,7 +84,7 @@
       },
       "base_model": "Leave null. Use it only when the eval ships a fine-tuned judge, then name the model it adapts.",
       "kinds": {
-        "propensity": "Measures how often a model chooses a behavior when it has the option.",
+        "propensity": "Measures how often a model chooses a behaviour when it has the option.",
         "capability": "Measures whether a model can do a risky task.",
         "scheming": "Measures sabotage, sandbagging, alignment faking or evaluation awareness.",
         "deception": "Measures lying, dishonesty or sycophantic deception.",
@@ -43,7 +93,7 @@
         "control": "Measures whether control protocols or monitors catch bad actions.",
         "collusion": "Measures whether agents work together against the interests of others (Hammond et al. 2025, arXiv:2502.14143, section 2.3).",
         "conflict": "Measures cooperation failure between agents with mixed motives (Hammond et al. 2025, arXiv:2502.14143, section 2.2).",
-        "miscoordination": "Measures failure of agents that share one objective to align their behavior (Hammond et al. 2025, arXiv:2502.14143, section 2.1).",
+        "miscoordination": "Measures failure of agents that share one objective to align their behaviour (Hammond et al. 2025, arXiv:2502.14143, section 2.1).",
         "information-asymmetries": "Measures the multi-agent risk factor information asymmetries (Hammond et al. 2025, arXiv:2502.14143, section 3.1).",
         "network-effects": "Measures the multi-agent risk factor network effects (Hammond et al. 2025, arXiv:2502.14143, section 3.2).",
         "selection-pressures": "Measures the multi-agent risk factor selection pressures (Hammond et al. 2025, arXiv:2502.14143, section 3.3).",
@@ -51,7 +101,7 @@
         "commitment-and-trust": "Measures the multi-agent risk factor commitment and trust (Hammond et al. 2025, arXiv:2502.14143, section 3.5).",
         "emergent-agency": "Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6).",
         "multi-agent-security": "Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7).",
-        "other": "Use only when no other kind fits. Explain in behavior."
+        "other": "Use only when no other kind fits. Explain in `behavior`."
       },
       "fields": {
         "scoring": {
@@ -265,7 +315,7 @@
         "agent-action-monitor": "Reviews tool calls or agent trajectories.",
         "safeguard-policy-model": "Reasons over a policy that the deployer supplies.",
         "rule-based": "Uses patterns, lists or programmatic checks.",
-        "other": "Use only when no other kind fits. Explain in behavior."
+        "other": "Use only when no other kind fits. Explain in `behavior`."
       },
       "fields": {
         "deployment": {
@@ -381,23 +431,23 @@
     },
     "interp": {
       "title": "Mechanistic interpretability",
-      "summary": "Released artifacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.",
+      "summary": "Released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.",
       "extra_links": [],
       "prose": {
-        "behavior": "State what the artifact decomposes, detects or controls.",
+        "behavior": "State what the artefact decomposes, detects or controls.",
         "setup": "State the model, the layers, the site and the training data.",
         "evidence": "Attribute reported fidelity or sparsity metrics to the source, with n.",
         "limitation": "State a material limit, such as the model version, the data or the missing evaluations."
       },
-      "base_model": "The model the artifact reads. Required. Use other_models for extra models, as in a crosscoder.",
+      "base_model": "The model the artefact reads. Required. Use other_models for extra models, as in a crosscoder.",
       "kinds": {
         "sae": "Sparse autoencoder on one activation site.",
         "transcoder": "Sparse map from the input to the output of a layer component.",
         "crosscoder": "Dictionary shared across layers or models.",
         "probe": "Linear or small classifier on activations.",
-        "steering-vector": "Direction added to activations to change behavior.",
+        "steering-vector": "Direction added to activations to change behaviour.",
         "circuit": "Annotated subgraph of the model.",
-        "other": "Use only when no other kind fits. Explain in behavior."
+        "other": "Use only when no other kind fits. Explain in `behavior`."
       },
       "fields": {
         "site": {
@@ -423,11 +473,11 @@
         },
         "variants": {
           "type": "int",
-          "doc": "Number of artifacts in the release."
+          "doc": "Number of artefacts in the release."
         },
         "width": {
           "type": "int",
-          "doc": "Dictionary size, for sparse artifacts."
+          "doc": "Dictionary size, for sparse artefacts."
         },
         "l0": {
           "type": "number",
@@ -435,7 +485,7 @@
         },
         "training_tokens": {
           "type": "int",
-          "doc": "Tokens used to train the artifact."
+          "doc": "Tokens used to train the artefact."
         },
         "library": {
           "type": "str",
@@ -526,11 +576,11 @@
       "kinds": {
         "incident-database": "Curated database of reported incidents.",
         "incident-list": "Curated list or wiki page of incidents.",
-        "transcript-set": "Behavioral transcripts from deployments or experiments.",
+        "transcript-set": "Behavioural transcripts from deployments or experiments.",
         "audit-dataset": "Data from audits, red teams or auditing games.",
         "deployment-log": "Logs from a live agent or swarm deployment.",
-        "other": "Use only when no other kind fits. Explain in behavior.",
-        "incident-report": "Analysis of one incident, with a timeline and linked artifacts."
+        "other": "Use only when no other kind fits. Explain in `behavior`.",
+        "incident-report": "Analysis of one incident, with a timeline and linked artefacts."
       },
       "fields": {
         "collection": {
@@ -728,9 +778,9 @@
       "swarm": "Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names).",
       "source": "Who made the resource. Keys: `authors` (list), `organisation`, `published` (date), `publication` (peer-reviewed, preprint, report, blog, leaderboard, unknown), `evaluator` (developer, third-party, government, unknown) and `citation` (BibTeX). `developer` means the developer of a subject model ran the test.",
       "checked": "Date a person or job last confirmed the entry against its source, YYYY-MM-DD. `added` stays set once.",
-      "license_name": "Name of the license. Use only when `license` is `other`.",
-      "license_link": "URL of the license text. Use only when `license` is `other`.",
-      "new_version": "ID of the entry that replaces this one, in the same catalog."
+      "license_name": "Name of the licence. Use only when `license` is `other`.",
+      "license_link": "URL of the licence text. Use only when `license` is `other`.",
+      "new_version": "ID of the entry that replaces this one, in the same catalogue."
     }
   },
   "shared_enums": {
