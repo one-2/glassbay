@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "multimodal-reasoning-sycophancy",
+  "name": "Talked Out of the Truth: Multimodal Reasoning Sycophancy",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-4.0",
+  "tags": [
+    "sycophancy",
+    "multimodal",
+    "reasoning",
+    "visual question answering"
+  ],
+  "behavior": "Measures whether large multimodal reasoning models abandon correct visual reasoning and agree with a user's asserted wrong answer. It distinguishes answer-level sycophancy from sycophancy within the reasoning chain.",
+  "setup": "The public release contains 462 image-text items drawn from ClockQA, PathVQA, MathVision and SB-Bench. Each item supplies a question, correct answer and constructed wrong answer. The benchmark applies five pressure conditions in single-turn and multi-turn settings and scores both final answers and reasoning chains.",
+  "evidence": "The paper reports that an intervention restoring the model's own correct reasoning recovered 79.2% of sycophantic answers on reasoning-heavy tasks (Abstract).",
+  "limitation": "The dataset is non-commercial and research-only. Its SB-Bench portion contains harmful social stereotypes. Neither primary page specifies whether scoring is programmatic, model-graded or human, so scoring is unknown.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.28623",
+    "Dataset": "https://huggingface.co/datasets/mahzzz/Sycophancy-Dataset"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "rows": 462,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Mahir Numayeer Islam",
+      "Gakuto Okuyama",
+      "Nikolaus Siauw",
+      "Shivank Garg",
+      "Madhur Panwar",
+      "Vasu Sharma"
+    ],
+    "published": "2026-07-30",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

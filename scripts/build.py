@@ -10,7 +10,7 @@ import shutil
 import hf_cards
 from entries import ROOT, SPEC, entries, results
 
-PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "catalogs.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "entry.html", "catalogs.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -38,8 +38,16 @@ def build(out=ROOT / "_site"):
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
+    header = (ROOT / "header.html").read_text().rstrip("\n").lstrip()
     for name in PAGES:
-        shutil.copy(ROOT / name, out / name)
+        if name.endswith(".html"):
+            # One header for every page. The page's own nav link gets aria-current.
+            current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
+            text = (ROOT / name).read_text()
+            assert "<!--HEADER-->" in text, name + " has no header marker"
+            (out / name).write_text(text.replace("<!--HEADER-->", current))
+        else:
+            shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
     (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": groups,
                                                   "results": scores},

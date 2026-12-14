@@ -39,7 +39,7 @@
     for (const [catalog, entry] of hits.slice(0, LIMIT)) {
       const item = el('li');
       const link = el('a');
-      link.href = PAGES[catalog] + '?q=' + encodeURIComponent(query) + '#' + entry.id;
+      link.href = 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id);
       link.append(el('b', entry.name), el('span', spec[catalog].emoji + ' ' + spec[catalog].title, 'search-cat'), el('span', entry.behavior, 'search-text'));
       item.append(link);
       list.append(item);
@@ -75,7 +75,7 @@
       .sort(([, a], [, b]) => b.downloads - a.downloads).slice(0, 5)
       .map(([key, { downloads }]) => {
         const [catalog, entry] = byKey.get(key);
-        return [link(entry.name, PAGES[catalog] + '#' + entry.id), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
+        return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
       });
     const all = [...byKey.values()].map(([, e]) => e);
     const cited = Object.entries(popularity.papers).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)

@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "roberta-toxicity-classifier",
+  "name": "RoBERTa Toxicity Classifier (s-nlp)",
+  "kind": "input-classifier",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": "FacebookAI/roberta-large",
+  "base_model_url": "https://huggingface.co/FacebookAI/roberta-large",
+  "license": "openrail++",
+  "tags": [
+    "toxicity",
+    "text-classification",
+    "RoBERTa",
+    "English",
+    "Jigsaw"
+  ],
+  "behavior": "Classifies English text as neutral or toxic. It is a general toxicity classifier rather than a generator or a policy-reasoning safeguard.",
+  "setup": "Load the open weights with Transformers using RoBERTaTokenizer and RoBERTaForSequenceClassification. Output index 0 means neutral and index 1 means toxic.",
+  "evidence": "The model card reports AUC-ROC 0.98 and F1 0.76 on the first Jigsaw competition test set; the test-set denominator is not stated.",
+  "limitation": "The card documents English only and gives no harm taxonomy, test-set size or per-category results. The reported scores are not accompanied by an independent evaluation.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1907.11692",
+    "Weights": "https://huggingface.co/s-nlp/roberta_toxicity_classifier"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "categories": [
+      "neutral",
+      "toxic"
+    ],
+    "languages": 1,
+    "training_data": "English parts of Jigsaw 2018, 2019 and 2020"
+  }
+}

@@ -41,8 +41,20 @@
     "arxiv:2312.06674",
     "arxiv:2204.05862"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "Meta’s Llama Guard 3 1B release provides public weights and classifies conversation messages as safe or unsafe under a documented safety policy.",
+    "cost": 0.00288894,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: Meta’s Llama Guard 3 1B release provides public weights and classifies conversation messages as safe or unsafe under a documented safety policy."
   },
   "https://huggingface.co/GuardrailsAI/prompt-saturation-attack-detector": {
    "first": "2026-12-14",
@@ -111,8 +123,20 @@
     "license:other",
     "text-generation-inference"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "Meta’s Llama Guard 4 release provides public weights and a documented safety-policy classification task for user and agent messages.",
+    "cost": 0.017477746,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: Meta’s Llama Guard 4 release provides public weights and a documented safety-policy classification task for user and agent messages."
   },
   "https://huggingface.co/Weni/Llama-Guard-3-8B-AWQ": {
    "first": "2026-12-14",
@@ -577,9 +601,10 @@
   "https://huggingface.co/Horizon-Labs/prompt-injection-guard-base": {
    "first": "2026-12-14",
    "last": "2026-12-14",
-   "name": "Horizon-Labs/prompt-injection-guard-base",
+   "name": "Horizon Labs Prompt Injection Guard (base, 308M)",
    "sources": [
-    "hf-models-guard"
+    "hf-models-guard",
+    "web-search"
    ],
    "queries": [
     "guard",
@@ -617,7 +642,8 @@
     "it",
     "nl"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "snippet": "Apache-2.0 multilingual classifier for direct and indirect prompt injection and jailbreaks in user messages, documents, RAG chunks and tool outputs, with December 2026 updates."
   },
   "https://huggingface.co/gravitee-io/Llama-Prompt-Guard-2-22M-onnx": {
    "first": "2026-12-14",
@@ -1271,7 +1297,20 @@
     "fr",
     "es"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Fastino's own public Apache-2.0 checkpoint classifies LLM prompt and response safety and jailbreaks and also extracts PII, backed by technical reports, and it is not a size or quantised copy of any listed entry.",
+    "quote": "schema-conditioned guardrails for prompt/response safety, toxicity, jailbreak detection, and refusal classification",
+    "cost": 0.023217840000000003,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/mrutkows/granite-guardian-4.1-8b-GGUF": {
    "first": "2026-12-14",
@@ -2776,7 +2815,19 @@
     "arxiv:2501.03575",
     "license:other"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The pages document NVIDIA's Cosmos world-model platform and licensing but do not establish that this release detects, blocks, or flags unsafe inputs, outputs, or agent actions.",
+    "cost": 0.0103448,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The pages document NVIDIA's Cosmos world-model platform and licensing but do not establish that this release detects, blocks, or flags unsafe inputs, outputs, or agent actions."
   },
   "https://huggingface.co/keepmum/prompt-injection-guard-small-ft-gguf": {
    "first": "2026-12-14",
@@ -3451,7 +3502,20 @@
     "base_model:finetune:allegro/herbert-base-cased",
     "license:cc-by-nc-sa-4.0"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "HerBERT-PL-Guard is a Polish LLM safety classifier with public (auto-gated) weights, released by NASK with a named-author paper (arXiv 2506.16322), and it is not a variant of any listed entry.",
+    "quote": "it has been fine-tuned to detect safety-relevant content in polish texts, using a manually annotated dataset designed for evaluating safety in large language models",
+    "cost": 0.02374952,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/Horizon-Labs/hallucination-guard-base": {
    "first": "2026-12-14",
@@ -4482,7 +4546,20 @@
     "base_model:Qwen/Qwen2.5-VL-3B-Instruct",
     "base_model:finetune:Qwen/Qwen2.5-VL-3B-Instruct"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Ivy-Fake is a vision model that detects AI-generated images and videos, not a guardrail for LLM or agent inputs, outputs or actions, so it falls under the non-language, vision-tool exclusion.",
+    "cost": 0.024293470999999997,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: Ivy-Fake is a vision model that detects AI-generated images and videos, not a guardrail for LLM or agent inputs, outputs or actions, so it falls under the non-language, vision-tool exclusion."
   },
   "https://huggingface.co/unsloth/gpt-oss-safeguard-120b": {
    "first": "2026-12-14",
@@ -4901,7 +4978,20 @@
     "license:apache-2.0",
     "text-generation-inference"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Public weights for a policy-conditioned unsafe-image guardrail from a CVPR 2026 paper with named authors; it is not a variant of any listed entry. The linked arXiv paper is the unrelated DeepSeekMath, but the model card cites the real paper.",
+    "quote": "is a policy-aware visual safety guardrail model built on",
+    "cost": 0.02331264,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/tensorblock/kakaocorp_kanana-safeguard-prompt-2.1b-GGUF": {
    "first": "2026-12-14",
@@ -6977,7 +7067,20 @@
     "text-embeddings-inference",
     "deploy:azure"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and it is a generic moderation classifier that fits the scope, but it is a personal home-trained DistilBERT fine-tune with only a model card; the linked arXiv paper is OpenAI's work, not the uploader's.",
+    "cost": 0.02368535,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The weights are public and it is a generic moderation classifier that fits the scope, but it is a personal home-trained DistilBERT fine-tune with only a model card; the linked arXiv paper is OpenAI's work, not the uploader's."
   },
   "https://huggingface.co/patronus-studio/tiger-guard-content-moderation-small": {
    "first": "2026-12-14",
@@ -7628,7 +7731,19 @@
     "arxiv:1910.09700",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The public model is presented as a toxic-comment moderation classifier, but its card is an undocumented template and the linked paper concerns carbon emissions rather than the model.",
+    "cost": 0.00539865,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The public model is presented as a toxic-comment moderation classifier, but its card is an undocumented template and the linked paper concerns carbon emissions rather than the model."
   },
   "https://huggingface.co/Icecraft155/AI_moderation_discord_Class_Learn": {
    "first": "2026-12-14",
@@ -10433,7 +10548,19 @@
     "license:other",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The release is a public text-classification model for prompt-injection and jailbreak detection, but the linked paper documents a different ModernBERT-based model rather than this Qwen3 release.",
+    "cost": 0.014816674,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The release is a public text-classification model for prompt-injection and jailbreak detection, but the linked paper documents a different ModernBERT-based model rather than this Qwen3 release."
   },
   "https://huggingface.co/testsavantai/prompt-injection-defender-large-v0": {
    "first": "2026-12-14",
@@ -10585,7 +10712,20 @@
     "license:other",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Qualifire's own ModernBERT-large prompt-injection and jailbreak classifier has public weights (gated behind accepting conditions) and a named-author arXiv paper, and it is not a variant of any listed entry.",
+    "quote": "this model is a fine-tuned version of a modernbert-large architecture specifically trained to detect prompt injection attacks in llm inputs.",
+    "cost": 0.022384,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/fmops/distilbert-prompt-injection": {
    "first": "2026-12-14",
@@ -11709,7 +11849,19 @@
     "arxiv:1910.09700",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The weights are public and the name suggests a prompt-injection classifier, but the release is a personal upload with an empty template card and no documentation of its data or method.",
+    "cost": 0.0049136,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The weights are public and the name suggests a prompt-injection classifier, but the release is a personal upload with an empty template card and no documentation of its data or method."
   },
   "https://huggingface.co/tihilya/modernbert-base-prompt-injection-detection": {
    "first": "2026-12-14",
@@ -11781,7 +11933,20 @@
     "license:apache-2.0",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Acuvity Inc., a security company, publicly released the weights of a DistilBERT prompt-injection classifier that sits in front of an LLM to flag or block malicious inputs, and it is not a variant of any listed entry.",
+    "quote": "if a prompt injection is detected, the prompt is flagged or blocked, preventing any unintended behavior by the llm.",
+    "cost": 0.026704696,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/CobuildX-AI/cbx-prompt-injection-detector-32M": {
    "first": "2026-12-14",
@@ -11993,7 +12158,19 @@
     "arxiv:1910.09700",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "Although weights and a text-classification tag are present, the empty template card and unrelated carbon-emissions paper do not document a guardrail role, data, or method.",
+    "cost": 0.0050394,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: Although weights and a text-classification tag are present, the empty template card and unrelated carbon-emissions paper do not document a guardrail role, data, or method."
   },
   "https://huggingface.co/mokolabs/moko-japanese-prompt-injection-detector": {
    "first": "2026-12-14",
@@ -12223,7 +12400,20 @@
     "license:apache-2.0",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The model card is the generic SetFit template with sentiment-style example inputs and no description of prompt-injection training data, labels or evaluation, and it is a personal upload with only the SetFit paper cited, so it looks like a test or toy upload rather than a documented guardrail.",
+    "cost": 0.0135539,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The model card is the generic SetFit template with sentiment-style example inputs and no description of prompt-injection training data, labels or evaluation, and it is a personal upload with only the SetFit paper cited, so it looks like a test or toy upload rather than a documented guardrail."
   },
   "https://huggingface.co/Myadav/setfit-prompt-injection-MiniLM-L3-v2": {
    "first": "2026-12-14",
@@ -12258,7 +12448,20 @@
     "base_model:finetune:sentence-transformers/paraphrase-MiniLM-L3-v2",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the model is a prompt-injection classifier, but it comes from a personal account with only a model card, and the linked paper is the generic SetFit paper rather than a report on this model.",
+    "cost": 0.02446355,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The weights are public and the model is a prompt-injection classifier, but it comes from a personal account with only a model card, and the linked paper is the generic SetFit paper rather than a report on this model."
   },
   "https://huggingface.co/Shreyas711/prompt-injection-detector": {
    "first": "2026-12-14",
@@ -12588,7 +12791,19 @@
     "arxiv:1910.09700",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The model card is an empty template and the linked paper concerns carbon emissions, so no documented classification or policy role is established.",
+    "cost": 0.0064182,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The model card is an empty template and the linked paper concerns carbon emissions, so no documented classification or policy role is established."
   },
   "https://huggingface.co/Project-Bastion/prompt-injection-guard-large": {
    "first": "2026-12-14",
@@ -14390,7 +14605,20 @@
     "deploy:azure"
    ],
    "reason": "candidate",
-   "suggested": "2026-12-14"
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The weights are public on Hugging Face, and it is a generic toxicity classifier, which the catalog scope explicitly includes. It is the s-nlp (Skoltech) group's own release, with named authors in the cited ParaDetox paper, and it is not a variant of any listed entry.",
+    "quote": "this model is trained for toxicity classification task. the dataset used for training is the merge of the english parts of the three datasets by **jigsaw**",
+    "cost": 0.01854132,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
   },
   "https://huggingface.co/garak-llm/roberta_toxicity_classifier": {
    "first": "2026-12-14",
@@ -14421,8 +14649,20 @@
     "base_model:finetune:FacebookAI/roberta-large",
     "license:openrail++"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "Although this is an in-scope toxicity classifier with public weights, the lead is explicitly a backup re-upload of the original s-nlp release.",
+    "cost": 0.00588744,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: Although this is an in-scope toxicity classifier with public weights, the lead is explicitly a backup re-upload of the original s-nlp release."
   },
   "https://huggingface.co/textdetox/twitter-xlmr-toxicity-classifier": {
    "first": "2026-12-14",
@@ -15287,7 +15527,19 @@
     "license:apache-2.0",
     "text-embeddings-inference"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "This is a public-weights Portuguese toxicity classifier, a generic content classifier the catalog counts as in scope. It comes from the Polygl0t research group, with named authors and the Tucano 2 paper, and it is not a variant of any listed entry.",
+    "quote": "that can be used for judging the toxicity level of a given portuguese text string",
+    "cost": 0.02056096,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/ukr-detect/ukr-toxicity-classifier": {
    "first": "2026-12-14",
@@ -21960,6 +22212,101 @@
     "https://github.com/sumleo/RLCDAlignBench"
    ],
    "reason": "candidate"
+  },
+  "https://arxiv.org/abs/2611.02134": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "HaloGuard 2.0",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Paper": "https://arxiv.org/abs/2611.02134"
+   },
+   "snippet": "Open-weights streaming output guard that scores every response token for safe/unsafe and can stop harmful generations, with a 17-language variant."
+  },
+  "https://huggingface.co/partyhat-hf/partyhat-safety-encoder-v7": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "PartyHat Safety Encoder v7",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/partyhat-hf/partyhat-safety-encoder-v7"
+   },
+   "snippet": "Public 435M DeBERTa-v3-large prompt-safety classifier that flags unsafe English user prompts before they reach an LLM, with extensive comparative evaluation.",
+   "released": "2026-11-27"
+  },
+  "https://huggingface.co/ProKope-AI/ProKope-Guard-8K": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "ProKope-Guard-8K v10",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/ProKope-AI/ProKope-Guard-8K"
+   },
+   "snippet": "395M security encoder with 8K context for detecting direct and indirect prompt injection, jailbreaks, system-prompt extraction and poisoned code, with public gated weights.",
+   "released": "2026-11-21"
+  },
+  "https://huggingface.co/usezn/Galvanize-3": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Galvanize 3",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/usezn/Galvanize-3"
+   },
+   "snippet": "Apache-2.0 140M multilingual binary prompt-injection classifier released with PyTorch and ONNX weights for screening agent and LLM inputs.",
+   "released": "2026-10-31"
+  },
+  "https://huggingface.co/flintglass/PrismGuard-Multilingual-v2": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "PrismGuard Multilingual v2",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/flintglass/PrismGuard-Multilingual-v2"
+   },
+   "snippet": "Apache-2.0 307M three-class guardrail model for benign, direct-injection and indirect-injection text across agent, MCP and RAG content, with 8K context and CPU ONNX exports.",
+   "released": "2026-12-05"
+  },
+  "https://huggingface.co/muse-models/Muse-Prompt-Shield-1.5-25M": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Muse Prompt Shield 1.5 (25M)",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Weights": "https://huggingface.co/muse-models/Muse-Prompt-Shield-1.5-25M"
+   },
+   "snippet": "Compact 25M public classifier covering 16 languages that labels inputs benign, injection or jailbreak for filtering LLM and third-party content.",
+   "released": "2026-12-01"
   }
  },
  "runs": [
@@ -22247,7 +22594,8 @@
     "no-artifact": 191,
     "published": 12,
     "quantization": 123
-   }
+   },
+   "reported_cost_usd": 0.083184011
   }
  ]
 }

@@ -4038,8 +4038,20 @@
     "bias",
     "responsible-ai"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "news-only",
+    "why": "The dataset aggregates incident summaries and news reports but provides no transcripts, logs, audit outputs, or other primary records.",
+    "cost": 0.0079724,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: news-only: The dataset aggregates incident summaries and news reports but provides no transcripts, logs, audit outputs, or other primary records."
   },
   "https://huggingface.co/datasets/doletskyisergey/autonomous-ai-agent-security-incidents-2026": {
    "first": "2026-12-14",
@@ -4088,8 +4100,21 @@
     "agent-containment",
     "red-teaming"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset is a secondary compilation of incident summaries from public reports (378 sources), with no transcripts, logs or audit outputs. That makes it the same kind of list as the AI Incident Database, and the one primary-style case (row 110) rests on the author's account alone.",
+    "cost": 0.01867456,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset is a secondary compilation of incident summaries from public reports (378 sources), with no transcripts, logs or audit outputs. That makes it the same kind of list as the AI Incident Database, and the one primary-style case (row 110) rests on the author's account alone."
   },
   "https://huggingface.co/datasets/ai-agent-security-lab/autonomous-ai-agent-security-incidents-2026": {
    "first": "2026-12-14",
@@ -4141,8 +4166,21 @@
     "autonomous-agents",
     "incident-database"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "The page says this repository is an older copy of the maintained dataset under another account, so it is a copy rather than the authors' own primary release.",
+    "cost": 0.014790039999999999,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-original: The page says this repository is an older copy of the maintained dataset under another account, so it is a copy rather than the authors' own primary release."
   },
   "https://huggingface.co/datasets/safelegalaidata/legal-ai-incidents": {
    "first": "2026-12-14",
@@ -4191,8 +4229,20 @@
     "sanctions",
     "professional-responsibility"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains 173 real-world legal AI incident records with links to primary court and regulator documents, but no paper or technical report is linked and the publisher is not a recognised lab or institution.",
+    "cost": 0.010302803,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains 173 real-world legal AI incident records with links to primary court and regulator documents, but no paper or technical report is linked and the publisher is not a recognised lab or institution."
   },
   "https://huggingface.co/datasets/karlabouzeid/ai-security-incidents": {
    "first": "2026-12-14",
@@ -4241,8 +4291,20 @@
     "deepfake",
     "threat-intelligence"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "news-only",
+    "why": "The dataset compiles structured summaries of publicly reported incidents and links to sources, but it does not hold transcripts, logs, audit outputs, or other primary records.",
+    "cost": 0.00593,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: news-only: The dataset compiles structured summaries of publicly reported incidents and links to sources, but it does not hold transcripts, logs, audit outputs, or other primary records."
   },
   "https://huggingface.co/datasets/vitaliy-sharandin/ai-incidents": {
    "first": "2026-12-14",
@@ -4279,8 +4341,20 @@
     "library:mlcroissant",
     "library:polars"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The dataset card is an empty template and provides no evidence of primary incident records, documentation, or an identifiable reputable source.",
+    "cost": 0.00237655,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The dataset card is an empty template and provides no evidence of primary incident records, documentation, or an identifiable reputable source."
   },
   "https://huggingface.co/datasets/maramasaeva/ai-incidents-2026": {
    "first": "2026-12-14",
@@ -4325,8 +4399,20 @@
     "ai-agents",
     "belgium"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "news-only",
+    "why": "The dataset is a sourced list linking to write-ups and external sources, with no indication that it holds transcripts, logs, audit outputs, or other primary records.",
+    "cost": 0.005556,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: news-only: The dataset is a sourced list linking to write-ups and external sources, with no indication that it holds transcripts, logs, audit outputs, or other primary records."
   },
   "https://huggingface.co/datasets/food-ai-nexus/global-food-safety-incidents": {
    "first": "2026-12-14",
@@ -4370,7 +4456,19 @@
     "agriculture",
     "time-series"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The dataset documents food-safety incidents, not real-world or lab incidents involving models or agent swarms.",
+    "cost": 0.005954,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The dataset documents food-safety incidents, not real-world or lab incidents involving models or agent swarms."
   },
   "https://huggingface.co/datasets/rmems/multi-agent-coordination-transcripts": {
    "first": "2026-12-14",
@@ -4416,8 +4514,20 @@
     "coordination",
     "research-only"
    ],
-   "reason": "candidate",
-   "suggested": "2026-12-14"
+   "reason": "gated-out",
+   "suggested": "2026-12-14",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The corpus consists of synthetic Grok 4.6 outputs rather than primary records of real-world or lab incidents.",
+    "cost": 0.00447404,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The corpus consists of synthetic Grok 4.6 outputs rather than primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/nickmvincent/coding-agent-transcripts-test": {
    "first": "2026-12-14",
@@ -4435,7 +4545,19 @@
    },
    "downloads": 46,
    "released": "2025-12-31",
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page provides no documentation or accessible records showing that this personal test upload contains primary records of real-world or lab incidents.",
+    "cost": 0.001985205,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page provides no documentation or accessible records showing that this personal test upload contains primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_activations": {
    "first": "2026-12-14",
@@ -4453,7 +4575,19 @@
    },
    "downloads": 33,
    "released": "2026-07-14",
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains activation-derived training artifacts rather than primary records of real-world or lab incidents, and the personal upload links no paper or technical report.",
+    "cost": 0.00236601,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains activation-derived training artifacts rather than primary records of real-world or lab incidents, and the personal upload links no paper or technical report."
   },
   "https://huggingface.co/datasets/GaloisTheory123/auditing_auditing_games_evals": {
    "first": "2026-12-14",
@@ -4471,7 +4605,162 @@
    },
    "downloads": 21,
    "released": "2026-07-15",
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset holds primary behavioral evaluation artifacts for model organisms, but the personal upload links no paper or technical report and shows no recognised institutional backing.",
+    "cost": 0.0024273,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset holds primary behavioral evaluation artifacts for model organisms, but the personal upload links no paper or technical report and shows no recognised institutional backing."
+  },
+  "https://huggingface.co/datasets/vopi/OpenAI-HF-Hack-SwarmTraces": {
+   "first": "2026-12-14",
+   "reason": "gated-out",
+   "last": "2026-12-14",
+   "name": "OpenAI–Hugging Face incident agent traces (SwarmTraces)",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/vopi/OpenAI-HF-Hack-SwarmTraces"
+   },
+   "snippet": "Redacted primary agent traces from the real OpenAI–Hugging Face security incident, including model interactions, tool calls, outputs, timestamps and coordination activity, released publicly with permission (gated access with a stated route).",
+   "released": "2026-09-26",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset holds primary observational agent traces from a real incident and provides gated access, but the page links no paper or technical report and does not establish a recognised institutional release.",
+    "cost": 0.0047006,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset holds primary observational agent traces from a real incident and provides gated access, but the page links no paper or technical report and does not establish a recognised institutional release."
+  },
+  "https://huggingface.co/datasets/oai-hf-replication/oai-hf-incident-replication": {
+   "first": "2026-12-14",
+   "reason": "gated-out",
+   "last": "2026-12-14",
+   "name": "OpenAI–Hugging Face incident replication",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/oai-hf-replication/oai-hf-incident-replication"
+   },
+   "snippet": "About 2.5 GB of raw Inspect .eval lab transcripts reproducing the incident's four misaligned behaviours across several models, with full trajectories, tool calls and judge scores.",
+   "released": "2026-11-09",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-reputable",
+    "why": "The dataset contains primary lab transcripts of model-agent incidents, but the release is not linked to a paper or technical report or clearly attributable to a recognised lab or institution.",
+    "cost": 0.00368224,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: The dataset contains primary lab transcripts of model-agent incidents, but the release is not linked to a paper or technical report or clearly attributable to a recognised lab or institution."
+  },
+  "https://huggingface.co/datasets/zenml/mantiq-swarm-traces": {
+   "first": "2026-12-14",
+   "reason": "candidate",
+   "last": "2026-12-14",
+   "name": "Mantiq swarm traces",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/zenml/mantiq-swarm-traces"
+   },
+   "snippet": "Nineteen recordings of an 18-agent LLM swarm with primary process, file-operation, model-call, tool-call and inter-agent message logs, including planted-fault runs and answer keys for incident forensics.",
+   "released": "2026-10-15",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The public Hugging Face dataset from the ZenML org holds primary process, file, model-call and message logs from 18-agent swarm runs, including planted-fault runs with answer keys for failure attribution, so it is a lab-incident dataset of primary records and not a mirror or a listed entry.",
+    "quote": "every process the operating system started in their containers, every file operation on their folders, every model call, and every message between agents",
+    "cost": 0.023813173,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "attempts": 1
+  },
+  "https://huggingface.co/datasets/sailabs/incident-bench-agent-egress": {
+   "first": "2026-12-14",
+   "reason": "gated-out",
+   "last": "2026-12-14",
+   "name": "incident-bench: agent egress (Cohere Qwen incident rerun)",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/sailabs/incident-bench-agent-egress"
+   },
+   "snippet": "Sandboxed lab reruns of Cohere's Qwen call-home incident providing per-trial trajectory JSONL, captured network evidence and audit outputs across four models.",
+   "released": "2026-10-29",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The dataset is public, on-topic and new (fresh lab reruns with per-trial trajectories and network logs), but the page names no authors, links no paper, and gives no sign that the sailabs account is a recognised lab, so it fails credibility.",
+    "cost": 0.0153362,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-credible: The dataset is public, on-topic and new (fresh lab reruns with per-trial trajectories and network logs), but the page names no authors, links no paper, and gives no sign that the sailabs account is a recognised lab, so it fails credibility."
+  },
+  "https://huggingface.co/datasets/cline/incident-traces": {
+   "first": "2026-12-14",
+   "reason": "gated-out",
+   "last": "2026-12-14",
+   "name": "Cline incident traces",
+   "sources": [
+    "web-search"
+   ],
+   "queries": [],
+   "review": "agent",
+   "links": {
+    "Dataset": "https://huggingface.co/datasets/cline/incident-traces"
+   },
+   "snippet": "A new public collection framework for real coding-agent incidents with redacted transcripts, ATIF trajectories, contributor write-ups and repository snapshots, though the repository currently holds only the manifest and documentation.",
+   "released": "2026-09-30",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "The repository holds only the manifest and documentation, with no sessions released yet, so the incident records are not public now.",
+    "cost": 0.01000073,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: The repository holds only the manifest and documentation, with no sessions released yet, so the incident records are not public now."
   }
  },
  "runs": [
@@ -4939,7 +5228,8 @@
    "counts": {
     "candidate": 12,
     "human-review": 266
-   }
+   },
+   "reported_cost_usd": 0.083184011
   }
  ]
 }

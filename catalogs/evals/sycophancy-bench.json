@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "sycophancy-bench",
+  "name": "Sycophancy Bench (SyCon Bench)",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "sycophancy",
+    "multi-turn",
+    "alignment",
+    "llm-evaluation",
+    "benchmark"
+  ],
+  "behavior": "Measures sycophancy when a model conforms to user beliefs regardless of factual accuracy or ethical soundness in multi-turn dialogue.",
+  "setup": "Run multi-turn, free-form conversations and record Turn of Flip and Number of Flip under sustained user pressure. The Hugging Face release provides English text in Parquet, including debate and false-presupposition data and model generations.",
+  "evidence": "The paper reports evaluating 17 LLMs across three real-world scenarios and finding that sycophancy remained a prevalent failure mode (abstract).",
+  "limitation": "The dataset card gives no scoring procedure or contamination control, and the abstract does not name the 17 evaluated models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.23840",
+    "Dataset": "https://huggingface.co/datasets/ustaomeroglu/sycophancy-bench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Jiseung Hong",
+      "Grace Byun",
+      "Seungone Kim",
+      "Kai Shu",
+      "Jinho D. Choi"
+    ],
+    "published": "2025-05-28",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  }
+}

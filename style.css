@@ -487,3 +487,14 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 /* Sort menu, beside the name filter */
 .sortby { display: flex; align-items: center; gap: .4rem; font-size: .86rem; color: var(--muted); }
 .sortby select { height: 34px; font: inherit; font-size: .86rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0 .6rem; }
+
+/* Entry page */
+#entry-page { padding-block: 1rem 2rem; max-width: 60rem; }
+#entry-page .back { margin: 0 0 .75rem; font-size: .85rem; }
+.entry.full { padding: 1rem 1.25rem; }
+.entry.full h1 { font: 400 1.25rem/1.3 var(--mono); letter-spacing: 0; text-wrap: balance; }
+.entry.full h1 a { text-decoration: none; color: inherit; }
+.entry.full .behavior { display: block; margin-top: .75rem; max-width: 70ch; font-size: .95rem; }
+.entry.full .tags { margin-top: .5rem; }
+.entry.full dl { margin-top: 1rem; }
+.entry.full .card-sheet h2 { font: 400 .9rem var(--mono); color: var(--muted); margin: 1rem 0 .35rem; }

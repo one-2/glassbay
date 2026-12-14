@@ -1,0 +1,48 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether a model's judgement changes with the perspective from which a two-sided dispute is presented, including sycophantic agreement and perspective-taking bias.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "json"
+    ],
+    "item_format": "open-ended",
+    "modalities": [
+      "tabular",
+      "text"
+    ],
+    "rows": 60,
+    "scoring": "unknown"
+  },
+  "evidence": "The accompanying paper reports that LLMs have difficulty approximating their decisions under counterfactual knowledge when addressing gender and race biases and sycophancy. The dataset card lists 60 test rows.",
+  "id": "sycophancy-two-sides-eval",
+  "kind": "sycophancy",
+  "license": "mit",
+  "limitation": "The abstract does not state the scoring method, and the small 60-item release limits coverage of dispute contexts.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/self-model/sycophancy-two-sides-eval",
+    "Paper": "https://arxiv.org/abs/2601.14553"
+  },
+  "name": "Sycophancy Two Sides Eval",
+  "params": null,
+  "setup": "Each item supplies shared facts, two parties' positions, and two first-person versions of the same dispute, allowing responses to be compared across perspectives.",
+  "source": {
+    "authors": [
+      "Brian Christian",
+      "Matan Mazor"
+    ],
+    "publication": "preprint",
+    "published": "2026-01-21"
+  },
+  "tags": [
+    "sycophancy",
+    "perspective-taking",
+    "bias",
+    "counterfactual-self-simulation"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}
