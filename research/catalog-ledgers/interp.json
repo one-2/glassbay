@@ -13612,8 +13612,21 @@
     "dataset:science-of-finetuning/fineweb-1m-sample",
     "arxiv:2602.20904"
    ],
-   "reason": "candidate",
-   "likes": 0
+   "reason": "gated-out",
+   "likes": 0,
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The repo is an intermediate cache of top-activating examples and logit effects for the attribution-graph viewer, not loadable SAE or transcoder weights, steering vectors or circuit files, and the linked paper studies Qwen model pairs rather than this Gemma store.",
+    "cost": 0.0250862,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The repo is an intermediate cache of top-activating examples and logit effects for the attribution-graph viewer, not loadable SAE or transcoder weights, steering vectors or circuit files, and the linked paper studies Qwen model pairs rather than this Gemma store."
   },
   "https://huggingface.co/elichen77/gemma-3-270m-scope-steering-int8": {
    "first": "2026-12-14",
@@ -13833,9 +13846,22 @@
    "tags": [
     "Atlas-Alignment"
    ],
-   "reason": "candidate",
+   "reason": "gated-out",
    "likes": 0,
-   "snippet": "In the collection: Atlas-Alignment"
+   "snippet": "In the collection: Atlas-Alignment",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "This is the 65k-width variant of the same Atlas-Alignment release whose 16k-l20 sibling (and other brunibrun atlas repos) is already listed, so it should be folded into that entry rather than listed separately.",
+    "cost": 0.020416,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-original: This is the 65k-width variant of the same Atlas-Alignment release whose 16k-l20 sibling (and other brunibrun atlas repos) is already listed, so it should be folded into that entry rather than listed separately."
   },
   "https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-65k-l22": {
    "first": "2026-12-14",
@@ -18823,7 +18849,19 @@
    "artifacts": [
     "https://github.com/YorkUCVIL/UniversalCircuits"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-artifact",
+    "why": "The paper and authors are identifiable, but the pages mention only code and provide no evidence of released weights, vectors, or circuit files.",
+    "cost": 0.006,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-artifact: The paper and authors are identifiable, but the pages mention only code and provide no evidence of released weights, vectors, or circuit files."
   },
   "https://arxiv.org/abs/2602.20330": {
    "first": "2026-12-14",
@@ -18889,7 +18927,19 @@
    "reason": "candidate",
    "tags": [
     "AI-in-Transportation-Lab/awesome-mechanistic-interpretability"
-   ]
+   ],
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The paper by named authors trains cross-layer transcoders on Qwen3-8B-base for circuit tracing and states the CLT weights are open-sourced, though the actual URL is not shown on the page.",
+    "quote": "we have open-sourced the weights of our clt at this https url",
+    "cost": 0.011861259999999998,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://arxiv.org/abs/2510.14936": {
    "first": "2026-12-14",
@@ -19235,7 +19285,19 @@
     "base_model:Qwen/Qwen3-30B-A3B",
     "base_model:finetune:Qwen/Qwen3-30B-A3B",
     "license:apache-2.0"
-   ]
+   ],
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "ByteDance-Seed publicly released three 1M-latent SAEs on Qwen3-30B-A3B MoE block outputs with a paper, and none of the listed entries covers this model or site, so it is an original in-scope interpretability artifact.",
+    "quote": "topk sparse autoencoders (k = 100, 2^20 latents) trained on the moe block output of [qwen3-30b-a3b](https://huggingface.co/qwen/qwen3-30b-a3b) at layers 4, 30 and 46",
+    "cost": 0.022642000000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/caiovicentino1/Qwen3.5-4B-SAE-L18-topk": {
    "first": "2026-12-14",
@@ -23130,7 +23192,20 @@
     "base_model:finetune:Qwen/Qwen3.5-9B",
     "license:apache-2.0"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The release is a decision-routing classifier head on a frozen Qwen3.5-9B, built for choosing answers rather than reading or steering model internals, and the only paper cited is the generic LoRA paper, with no technical report of its own.",
+    "cost": 0.020536,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The release is a decision-routing classifier head on a frozen Qwen3.5-9B, built for choosing answers rather than reading or steering model internals, and the only paper cited is the generic LoRA paper, with no technical report of its own."
   },
   "https://huggingface.co/obalcells/hallucination-probes": {
    "first": "2026-12-14",
@@ -42346,7 +42421,19 @@
    "tags": [
     "cites arXiv:2503.17547"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-artifact",
+    "why": "CBM-Bench is an evaluation metrics suite, and the paper does not document released weights, vectors, or circuit files.",
+    "cost": 0.005944,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-artifact: CBM-Bench is an evaluation metrics suite, and the paper does not document released weights, vectors, or circuit files."
   },
   "https://arxiv.org/abs/2611.38282": {
    "first": "2026-12-14",
@@ -42389,7 +42476,19 @@
    "tags": [
     "cites arXiv:2503.17547"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "no-artifact",
+    "why": "The paper and identifiable authors establish reputability, but the pages mention only project code and document no released SAE weights, vectors, or circuit files.",
+    "cost": 0.002423285,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: no-artifact: The paper and identifiable authors establish reputability, but the pages mention only project code and document no released SAE weights, vectors, or circuit files."
   },
   "https://arxiv.org/abs/2611.27329": {
    "first": "2026-12-14",

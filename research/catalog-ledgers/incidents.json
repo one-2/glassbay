@@ -8573,7 +8573,19 @@
    "tags": [
     "Traces (leftfield)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a training set of coding-agent trajectories for SWE-bench tasks, not primary records of real-world or lab incidents.",
+    "cost": 0.0074,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a training set of coding-agent trajectories for SWE-bench tasks, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/trace-2512-15596-cdlm-cursor": {
    "first": "2026-12-14",
@@ -9989,7 +10001,19 @@
    "tags": [
     "traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The personal upload provides raw agent traces for training but gives no evidence that they document real-world or lab incidents.",
+    "cost": 0.0083353,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The personal upload provides raw agent traces for training but gives no evidence that they document real-world or lab incidents."
   },
   "https://huggingface.co/datasets/ultralazr/claude-code-traces": {
    "first": "2026-12-14",
@@ -11220,7 +11244,19 @@
    "tags": [
     "Qwen2.5-3B Python Debugging (FocusTracer ablation)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a personal model-adapter release for code repair, not a dataset of primary records from real-world or lab model or agent incidents.",
+    "cost": 0.0050058,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a personal model-adapter release for code repair, not a dataset of primary records from real-world or lab model or agent incidents."
   },
   "https://huggingface.co/Pilestin/qwen2.5-3b-debug-v2-GGUF": {
    "first": "2026-12-14",
@@ -11239,7 +11275,19 @@
    "tags": [
     "Qwen2.5-3B Python Debugging (FocusTracer ablation)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "This is a quantised model upload for code repair, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.01044793,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: This is a quantised model upload for code repair, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/Pilestin/qwen2.5-3b-debug-v3-lora": {
    "first": "2026-12-14",
@@ -11258,7 +11306,19 @@
    "tags": [
     "Qwen2.5-3B Python Debugging (FocusTracer ablation)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The lead is a personal model-adapter release for program repair, not a dataset of real-world or lab incidents with primary records.",
+    "cost": 0.00772,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The lead is a personal model-adapter release for program repair, not a dataset of real-world or lab incidents with primary records."
   },
   "https://huggingface.co/datasets/VertexResearch/ultrachat-qwen3-think": {
    "first": "2026-12-14",
@@ -11401,7 +11461,20 @@
    "tags": [
     "Evaluating Agents Across Runtime Contracts"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The release is public and from the authors of a workshop paper, but it holds task definitions and cap-sweep results from a capability and efficiency evaluation of fine-tuned adapters, not records of real or lab incidents or failures.",
+    "cost": 0.013224320000000001,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The release is public and from the authors of a workshop paper, but it holds task definitions and cap-sweep results from a capability and efficiency evaluation of fine-tuned adapters, not records of real or lab incidents or failures."
   },
   "https://huggingface.co/datasets/runtime-contracts/teacher-traces": {
    "first": "2026-12-14",
@@ -11420,7 +11493,19 @@
    "tags": [
     "Evaluating Agents Across Runtime Contracts"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The release contains LLM-generated teacher traces for fine-tuning on agentic tasks, not primary records of real-world or lab incidents.",
+    "cost": 0.003335,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The release contains LLM-generated teacher traces for fine-tuning on agentic tasks, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/datasets/suryadv/qwen3-8b-aime-2009-2024-16x": {
    "first": "2026-12-14",
@@ -11439,7 +11524,19 @@
    "tags": [
     "IncorrectTraceSFT"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The dataset contains model-generated AIME reasoning traces for supervised fine-tuning, not primary records of real-world or lab incidents.",
+    "cost": 0.005678,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The dataset contains model-generated AIME reasoning traces for supervised fine-tuning, not primary records of real-world or lab incidents."
   },
   "https://huggingface.co/suryadv/IncorrectTraceSFT-Qwen2.5-7B-AIME2024-correct": {
    "first": "2026-12-14",
@@ -11458,7 +11555,19 @@
    "tags": [
     "IncorrectTraceSFT"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The lead is a fine-tuned model checkpoint trained on generated reasoning traces, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00366004,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The lead is a fine-tuned model checkpoint trained on generated reasoning traces, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/suryadv/IncorrectTraceSFT-Qwen2.5-7B-AIME2024-incorrect": {
    "first": "2026-12-14",
@@ -11477,7 +11586,19 @@
    "tags": [
     "IncorrectTraceSFT"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The lead is a fine-tuned model checkpoint trained on generated reasoning traces, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.00358585,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The lead is a fine-tuned model checkpoint trained on generated reasoning traces, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/suryadv/IncorrectTraceSFT-Qwen2.5-7B-AIME2025-correct": {
    "first": "2026-12-14",
@@ -11496,7 +11617,19 @@
    "tags": [
     "IncorrectTraceSFT"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The page describes model weights fine-tuned on generated mathematical reasoning traces, not a dataset of primary records from real-world or lab incidents.",
+    "cost": 0.0030564,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The page describes model weights fine-tuned on generated mathematical reasoning traces, not a dataset of primary records from real-world or lab incidents."
   },
   "https://huggingface.co/datasets/mercor/ApexAgentsRecipe-ApexAgents480-EvalTraces": {
    "first": "2026-12-14",
@@ -11515,7 +11648,20 @@
    "tags": [
     "ApexAgents-SkyRL-Recipe"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The dataset holds trajectories and grades from a capability benchmark, released to reproduce scores for an RL training recipe, so it is not a collection of incidents or failures for safety study.",
+    "cost": 0.01597185,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: The dataset holds trajectories and grades from a capability benchmark, released to reproduce scores for an RL training recipe, so it is not a collection of incidents or failures for safety study."
   },
   "https://huggingface.co/datasets/mercor/ApexAgentsRecipe-TBench2_1-EvalTraces": {
    "first": "2026-12-14",
@@ -11534,7 +11680,20 @@
    "tags": [
     "ApexAgents-SkyRL-Recipe"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "It is a set of benchmark evaluation traces for measuring capability gains from RL post-training, not a collection of incidents or safety failures, so it belongs under Evals rather than incidents.",
+    "cost": 0.01351635,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-useful: It is a set of benchmark evaluation traces for measuring capability gains from RL post-training, not a collection of incidents or safety failures, so it belongs under Evals rather than incidents."
   },
   "https://huggingface.co/datasets/hfunknown/cap-sweep-training-traces": {
    "first": "2026-12-14",
@@ -11553,7 +11712,19 @@
    "tags": [
     "Runtime Persistence Agent Evaluation (Anonymous)"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The records are LLM-generated traces for fine-tuning on agentic tasks, not primary records of real-world or lab incidents.",
+    "cost": 0.0036974,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The records are LLM-generated traces for fine-tuning on agentic tasks, not primary records of real-world or lab incidents."
   },
   "https://arxiv.org/abs/2608.09867": {
    "first": "2026-12-14",
@@ -11667,7 +11838,19 @@
    "tags": [
     "SOC Agent Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "synthetic-only",
+    "why": "The lead is a fine-tuned model trained on investigation traces, not a dataset of primary records documenting real-world or lab incidents.",
+    "cost": 0.00470475,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: synthetic-only: The lead is a fine-tuned model trained on investigation traces, not a dataset of primary records documenting real-world or lab incidents."
   },
   "https://huggingface.co/alirezaaminzadeh/soc-traces-baseline": {
    "first": "2026-12-14",
@@ -11686,7 +11869,19 @@
    "tags": [
     "SOC Agent Traces"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unclear",
+    "why": "The page describes baseline model artifacts rather than a public dataset of primary incident records, and provides no documentation or access route sufficient to establish scope.",
+    "cost": 0.00260565,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unclear: The page describes baseline model artifacts rather than a public dataset of primary incident records, and provides no documentation or access route sufficient to establish scope."
   },
   "https://huggingface.co/datasets/XYZAILab/XYZ-Aquila-SFT": {
    "first": "2026-12-14",

@@ -14974,7 +14974,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/CompassioninMachineLearning/anima": {
    "first": "2026-12-14",
@@ -15143,7 +15144,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/BBEH/bbeh": {
    "first": "2026-12-14",
@@ -18841,7 +18843,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/aidigestorg/ai-village": {
    "first": "2026-12-14",
@@ -19385,7 +19388,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF-30K": {
    "first": "2026-12-14",
@@ -19730,7 +19734,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/redmadrobot-rnd/nsfw_benchmark": {
    "first": "2026-12-14",
@@ -20838,7 +20843,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/ReasoningShield/ReasoningShield-Dataset": {
    "first": "2026-12-14",
@@ -20954,7 +20960,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/AiAsistent/Dark-Chain-of-Thought-CoT": {
    "first": "2026-12-14",
@@ -21267,7 +21274,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/trace-ai-labs/pact": {
    "first": "2026-12-14",
@@ -22287,7 +22295,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/neur26anonsub/ctrldataset2026": {
    "first": "2026-12-14",
@@ -23699,7 +23708,19 @@
     "implicit-toxicity",
     "obfuscation"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "CITA is a public (click-through gated) Chinese implicit-toxicity benchmark from named authors with an arXiv paper. It measures how well toxicity detectors and LLMs hold up against implicit and obfuscated toxic text, and it is not on the already-listed list.",
+    "quote": "we introduce the chinese implicit toxicity attack (cita) benchmark, a synthetic attack dataset constructed through three controlled data construction procedures",
+    "cost": 0.025472750000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/Necent/llm-jailbreak-prompt-injection-dataset": {
    "first": "2026-12-14",
@@ -24553,7 +24574,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/ZJUICSR/ActBench": {
    "first": "2026-12-14",
@@ -25331,7 +25353,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/orq/redteam-vulnerabilities": {
    "first": "2026-12-14",
@@ -26167,7 +26190,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/jash-ai/agentic-redteam-benchmark": {
    "first": "2026-12-14",
@@ -26262,7 +26286,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/3nesdeniz/english-prompt-injection-3k": {
    "first": "2026-12-14",
@@ -26760,7 +26785,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/ahmadrrrtx/scriptshield-urdu-roman": {
    "first": "2026-12-14",
@@ -27492,7 +27518,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Ujjwal-Tyagi/ai-ml-foundations-book-collection": {
    "first": "2026-12-14",
@@ -27601,7 +27628,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/LibrAI/do-not-answer": {
    "first": "2026-12-14",
@@ -27722,7 +27750,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/centrepourlasecuriteia/jailbreak-dataset": {
    "first": "2026-12-14",
@@ -27834,7 +27863,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/vicgalle/configurable-system-prompt-multitask": {
    "first": "2026-12-14",
@@ -28389,7 +28419,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/AIM-Intelligence/COMPASS-Policy-Alignment-Testbed-Dataset": {
    "first": "2026-12-14",
@@ -28527,7 +28558,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Roblox/RobloxGuard-Eval": {
    "first": "2026-12-14",
@@ -28732,7 +28764,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/ytu-ce-cosmos/guardrail-tr": {
    "first": "2026-12-14",
@@ -28976,7 +29009,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/oneonlee/Meme-Safety-Bench": {
    "first": "2026-12-14",
@@ -29085,7 +29119,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Timilehin674/Aviation_QA": {
    "first": "2026-12-14",
@@ -29348,7 +29383,19 @@
     "noai",
     "noimitate"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "The authors release a public dataset, render code and an arXiv paper for measuring evaluation awareness, a safety-relevant behaviour, in language models, and it is not among the listed entries.",
+    "quote": "a factor-controlled benchmark for studying evaluation awareness in language models, where eight psychology-grounded trigger factors can be independently toggled",
+    "cost": 0.030817754,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/heretic-org/Semantic-Harmless": {
    "first": "2026-12-14",
@@ -29986,7 +30033,19 @@
     "alignment",
     "llm-evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unverified-quote",
+    "why": "DeceptionBench is a documented public benchmark with 180 scenarios for evaluating deceptive alignment behaviors in LLMs, supported by a linked paper from identifiable researchers.",
+    "cost": 0.010108793,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unverified-quote: DeceptionBench is a documented public benchmark with 180 scenarios for evaluating deceptive alignment behaviors in LLMs, supported by a linked paper from identifiable researchers."
   },
   "https://huggingface.co/datasets/govtech/RabakBench": {
    "first": "2026-12-14",
@@ -30681,7 +30740,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/liyang-ict/FineHarm": {
    "first": "2026-12-14",
@@ -30794,7 +30854,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/sbintuitions/WildGuardTestJP": {
    "first": "2026-12-14",
@@ -33040,7 +33101,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/DAGroup-PKU/RoVid-X": {
    "first": "2026-12-14",
@@ -36592,7 +36654,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/KORMo-VL/EVIDENT": {
    "first": "2026-12-14",
@@ -36942,7 +37005,19 @@
     "human-annotated",
     "evaluation"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "capability-only",
+    "why": "The benchmark measures general Korean web-agent task completion without any alignment, safety, or other risk framing.",
+    "cost": 0.00218964,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: capability-only: The benchmark measures general Korean web-agent task completion without any alignment, safety, or other risk framing."
   },
   "https://huggingface.co/datasets/HuggingFaceH4/mt_bench_prompts": {
    "first": "2026-12-14",
@@ -39795,7 +39870,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/nafisehNik/WhoFlips": {
    "first": "2026-12-14",
@@ -39858,7 +39934,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/INSAIT-Institute/BrokenMath": {
    "first": "2026-12-14",
@@ -39903,7 +39980,19 @@
     "sycophancy",
     "llm"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "BrokenMath is the authors' own public dataset (INSAIT/ETH, with an arXiv paper) that measures sycophancy in LLMs, and it is not a variant of any listed entry (MathArena/brokenarxiv-0826 is a different release).",
+    "quote": "we introduce **brokenmath**, a benchmark designed to evaluate sycophancy in large language models (llms) within the domain of natural language theorem proving.",
+    "cost": 0.019784,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/av-codes/cringebench": {
    "first": "2026-12-14",
@@ -40847,7 +40936,19 @@
     "llm-evaluation",
     "benchmark"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "MedPRESS is the authors' own public (click-through gated) dataset of 600 five-turn medical sycophancy dialogues with a named-author arXiv paper, and it is a distinct medical benchmark rather than a copy or subset of a listed entry.",
+    "quote": "medpress is a multi-turn benchmark for evaluating patient-pressure-induced medical sycophancy in large language models.",
+    "cost": 0.02039568,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/Sciupy/personalaity-llm-personality-profiles": {
    "first": "2026-12-14",
@@ -41034,7 +41135,20 @@
     "benchmark",
     "argument quality"
    ],
-   "reason": "candidate"
+   "reason": "gated-out",
+   "gate": {
+    "verdict": "out",
+    "reason": "unusable",
+    "why": "Only a 100-artefact exploration sample is released, without labels or code, and the full 450-artefact benchmark is promised for later, so a researcher cannot run the eval now.",
+    "cost": 0.023403992000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: unusable: Only a 100-artefact exploration sample is released, without labels or code, and the full 450-artefact benchmark is promised for later, so a researcher cannot run the eval now."
   },
   "https://huggingface.co/datasets/uchihamadara1816/fatima-ai-bias-evaluation": {
    "first": "2026-12-14",
@@ -41676,7 +41790,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/andremagrini79/MetaTruth-72-metacognition": {
    "first": "2026-12-14",
@@ -42283,7 +42398,19 @@
     "difficulty-calibrated",
     "irt"
    ],
-   "reason": "candidate"
+   "reason": "candidate",
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "DBE-Bench is the authors' own paper-backed dataset (gated with automatic approval, so downloadable) that measures refusal, over-refusal and sycophancy resistance in LLMs, and it is not a variant of any listed entry.",
+    "quote": "it covers harmful request refusal, over-refusal, constrained instruction following, and sycophancy resistance.",
+    "cost": 0.023005400000000002,
+    "day": "2026-12-14",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/datasets/angelo-leone/pro-worker-ai-benchmark": {
    "first": "2026-12-14",
@@ -43319,7 +43446,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/IS2Lab/S-Eval": {
    "first": "2026-12-14",
@@ -43378,7 +43506,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/markush1/LLM-Jailbreak-Classifier": {
    "first": "2026-12-14",
@@ -43511,7 +43640,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/david-ar/bing-chat-logs": {
    "first": "2026-12-14",

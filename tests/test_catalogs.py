@@ -1,5 +1,6 @@
 import copy
 import json
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -525,6 +526,30 @@ class Mass(unittest.TestCase):
                 catalog_gate.gate_ledger("evals", make(), "2026-12-14", ["a"], 1.0, 6, known=set(), read=lambda u: self.PAGE, send=lambda b: self.reply())
         finally:
             catalog_gate.STOP.clear()
+
+    def test_post_waits_out_an_exhausted_in_flight_budget_but_stops_on_a_spent_key(self):
+        import io, urllib.error, openrouter
+        os.environ["OPENROUTER_API_KEY"] = "test"
+        def refusal(code, text):
+            return urllib.error.HTTPError("u", code, "x", {}, io.BytesIO(text.encode()))
+        class Reply:
+            def __enter__(self): return self
+            def __exit__(self, *a): pass
+            def read(self): return b'{"ok": 1}'
+        answers = [refusal(402, "in_flight_budget_exhausted"), refusal(429, "slow down"), Reply()]
+        waits = []
+        def open_url(request, timeout):
+            answer = answers.pop(0)
+            if isinstance(answer, Exception):
+                raise answer
+            return answer
+        self.assertEqual(openrouter.post({}, open_url, sleep=waits.append), {"ok": 1})
+        self.assertEqual(waits, [15, 30])
+        def spent(request, timeout):
+            raise refusal(403, "Key limit exceeded")
+        with self.assertRaises(openrouter.KeyRefused):
+            openrouter.post({}, spent, sleep=waits.append)
+        self.assertEqual(len(waits), 2)  # A spent key is not retried.
 
     def test_search_ingest_keeps_only_real_unpublished_urls(self):
         import catalog_search
