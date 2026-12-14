@@ -7,6 +7,7 @@ The gate records each verdict on the ledger record, so a lead is judged once. Se
 """
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 import openrouter
 from catalog_collect import known_urls, rank
@@ -198,7 +199,7 @@ def gate_lead(catalog, lead, models, budget_left=None, read=get, send=None, list
     return {"verdict": "out", "reason": final["reason"], "why": final["why"], "judges": judges, "cost": spent}
 
 
-def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=get, send=None):
+def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=get, send=None, workers=1):
     """Judge the best `count` agent leads that no judge has seen. Marks each verdict on its record. Returns (cost, verdicts)."""
     records = ledger["candidates"]
     known = known_urls() if known is None else known
@@ -212,20 +213,34 @@ def gate_ledger(catalog, ledger, day, models, budget, count, known=None, read=ge
     rows.sort(key=rank)
     spent, verdicts = 0.0, []
     passed = [r.get("name", k) for k, r in records.items() if r.get("gate", {}).get("verdict") == "in"]
-    for row in rows[:count]:
+
+    def judge_one(row):
         try:
-            verdict = gate_lead(catalog, row, models, budget - spent, read, send, listed=passed)
+            return row, gate_lead(catalog, row, models, max(budget - spent, 0), read, send, listed=list(passed))
         except OutOfBudget:
+            return row, None
+
+    todo = rows[:count]
+    step = max(workers, 1)
+    for start in range(0, len(todo), step):
+        batch = todo[start:start + step]
+        # A batch is judged at the same time. The records change on this thread only. Spending can pass the budget by at most one batch.
+        with ThreadPoolExecutor(max_workers=step) as pool:
+            results = list(pool.map(judge_one, batch))
+        spent += sum(v["cost"] for _, v in results if v)
+        for row, verdict in results:
+            if verdict is None:
+                continue
+            record = records[row["key"]]
+            record["gate"] = {**{k: v for k, v in verdict.items() if k != "judges"}, "day": day, "judges": [j["model"] for j in verdict["judges"]]}
+            if verdict["verdict"] == "out":
+                # A lead the gate ruled out stays out: choose() lists only "candidate" and "human-review" leads.
+                record["reason"] = "gated-out"
+                record["screened_out"] = day
+                record["agent_reason"] = f"gate: {verdict['reason']}: {verdict['why']}"[:400]
+            else:
+                passed.append(row.get("name", row["key"]))
+            verdicts.append((row["key"], verdict["verdict"], verdict["reason"]))
+        if spent >= budget or any(v is None for _, v in results):
             break
-        spent += verdict["cost"]
-        record = records[row["key"]]
-        record["gate"] = {**{k: v for k, v in verdict.items() if k != "judges"}, "day": day, "judges": [j["model"] for j in verdict["judges"]]}
-        if verdict["verdict"] == "out":
-            # A lead the gate ruled out stays out: choose() lists only "candidate" and "human-review" leads.
-            record["reason"] = "gated-out"
-            record["screened_out"] = day
-            record["agent_reason"] = f"gate: {verdict['reason']}: {verdict['why']}"[:400]
-        else:
-            passed.append(row.get("name", row["key"]))
-        verdicts.append((row["key"], verdict["verdict"], verdict["reason"]))
     return spent, verdicts

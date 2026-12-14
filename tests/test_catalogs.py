@@ -471,6 +471,25 @@ class Mass(unittest.TestCase):
         self.assertIn("gate: capability-only", record["agent_reason"])
         self.assertAlmostEqual(cost, 0.01)
 
+    def test_gate_ledger_in_parallel_matches_one_at_a_time_and_stops_at_the_budget(self):
+        import catalog_gate
+        def make():
+            return {"candidates": {f"https://github.com/example/r{i}": {"review": "agent", "reason": "candidate", "name": f"R{i}", "downloads": 100 - i,
+                                                                     "links": {"Source": f"https://github.com/example/r{i}"}} for i in range(9)}}
+        ledgers = {}
+        for workers in (1, 4):
+            ledger = ledgers[workers] = make()
+            cost, verdicts = catalog_gate.gate_ledger("evals", ledger, "2026-12-14", ["a"], 1.0, 9, known=set(),
+                                                      read=lambda u: self.PAGE, send=lambda b: self.reply(), workers=workers)
+            self.assertEqual(len(verdicts), 9)
+            self.assertAlmostEqual(cost, 0.09)
+        self.assertEqual(ledgers[1], ledgers[4])
+        capped = make()
+        cost, verdicts = catalog_gate.gate_ledger("evals", capped, "2026-12-14", ["a"], 0.08, 9, known=set(),
+                                                  read=lambda u: self.PAGE, send=lambda b: self.reply(), workers=2)
+        self.assertEqual(len(verdicts), 6)  # Stops when the budget left cannot cover one more lead.
+        self.assertEqual(sum("gate" in r for r in capped["candidates"].values()), 6)
+
     def test_search_ingest_keeps_only_real_unpublished_urls(self):
         import catalog_search
         ledger = {"candidates": {}}
