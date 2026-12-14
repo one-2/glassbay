@@ -30,6 +30,8 @@ SIGNAL = {
     "interp": re.compile(r"sparse.?autoencoder|(?<![a-z])saes?(?![a-z])|transcoder|crosscoder|(?<![a-z])prob(es?|ing)(?![a-z])|steering|circuit|dictionary.?learning|saelens|gemma.?scope", re.I),
     "incidents": re.compile(r"incident|transcript|audit|failure|harm", re.I),
 }
+# Sources that list papers. A paper needs a topic word in its title or abstract.
+PAPERS = {"arxiv", "openalex", "neurips", "acl-anthology"}
 RELEASE = re.compile(r"releas|open.source|publicly available|we provide|code (is|and)|github\.com|huggingface\.co", re.I)
 
 
@@ -55,10 +57,10 @@ def screen(catalog, source, lead):
     """Return a rejection reason that needs no judgment, or None. The agent decides the rest."""
     meta = lead.get("lead", {})
     text = lead["name"] + " " + meta.get("snippet", "")
-    if source["kind"] == "arxiv":
+    if source["kind"] in PAPERS:
         if not SIGNAL[catalog].search(text):
             return "no topic signal"
-        if catalog in ("interp", "guardrails") and not (RELEASE.search(text) or meta.get("artifacts")):
+        if source["kind"] in ("arxiv", "openalex") and catalog in ("interp", "guardrails") and not (RELEASE.search(text) or meta.get("artifacts")):
             return "no-artifact"
     if catalog in ("guardrails", "interp") and QUANTIZED.search(lead["name"]):
         return "quantization"
@@ -74,7 +76,7 @@ def rank(row):
     links = row["links"]
     complete = "Paper" in links and bool({"Weights", "Dataset", "Code"} & set(links) or row.get("artifacts"))
     released = int((row.get("released") or "0").replace("-", "") or 0)
-    return (not complete, -(row.get("downloads") or 0), -released, row["key"])
+    return (not complete, -(row.get("downloads") or row.get("stars") or row.get("cited") or 0), -released, row["key"])
 
 
 def merge(record, lead, day, source):
@@ -89,7 +91,7 @@ def merge(record, lead, day, source):
     for name in ("details", "base_model", "base_model_url", "license", "params"):
         if lead.get(name):
             record[name] = lead[name]
-    for name in ("downloads", "released", "snippet", "artifacts", "tags"):
+    for name in ("downloads", "likes", "stars", "cited", "released", "snippet", "artifacts", "tags"):
         if meta.get(name) not in (None, "", []):
             record[name] = meta[name]
 
@@ -122,11 +124,14 @@ def run(catalog, ledger, day, mode, known, fetch=None, limit=None, window=7):
                 record = records.setdefault(key, {})
                 merge(record, lead, day, source)
                 urls = {canonical(u) for u in record["links"].values()}
+                # A lead that the gate ruled out stays out, however often a source lists it again.
                 record["reason"] = ("published" if urls & known else record.get("decision")
+                                    or ("gated-out" if record.get("gate", {}).get("verdict") == "out" else None)
                                     or screen(catalog, source, lead) or ("candidate" if record["review"] == "agent" else "human-review"))
             log["status"] = "bounded sample" if log["count"] else "empty or parser mismatch"
         except (OSError, ValueError, KeyError, TypeError, AttributeError, scrape_catalog.ET.ParseError) as exc:
             log["error"] = str(exc)[:160]
+    drop_shadowed(records)
     shortlist, human = choose(records, day)
     for row in shortlist:
         records[row["key"]]["suggested"] = day
@@ -136,6 +141,22 @@ def run(catalog, ledger, day, mode, known, fetch=None, limit=None, window=7):
     return ledger
 
 
+def drop_shadowed(records):
+    """Drop an unjudged lead when another lead holds all its URLs and more. A richer reader then replaces a poorer one,
+    for example an Inspect lead with only a Code link, once the same eval has its paper and dataset. Judged leads stay."""
+    urls = {key: {canonical(u) for u in record["links"].values()} for key, record in records.items()}
+    owners = {}
+    for key, found in urls.items():
+        for url in found:
+            owners.setdefault(url, []).append(key)
+    for key, record in list(records.items()):
+        if record.get("gate") or record.get("attempts") or record.get("decision") or not urls[key] or record["reason"] == "published":
+            continue
+        others = set.intersection(*(set(owners[u]) for u in urls[key])) - {key}
+        if any(urls[o] > urls[key] for o in others):
+            del records[key]
+
+
 def choose(records, day):
     """Agent leads by rank, least recently suggested first. Leads screened out within the cooldown wait."""
     cutoff = str(dt.date.fromisoformat(day) - dt.timedelta(days=COOLDOWN_DAYS))
@@ -143,7 +164,7 @@ def choose(records, day):
     for key, record in records.items():
         if record["reason"] not in ("candidate", "human-review") or record.get("screened_out", "") > cutoff:
             continue
-        rows.append({"key": key, **{k: record.get(k) for k in ("name", "links", "sources", "downloads", "released", "snippet",
+        rows.append({"key": key, **{k: record.get(k) for k in ("name", "links", "sources", "downloads", "stars", "cited", "released", "snippet",
                                                                   "artifacts", "details", "base_model", "license", "params", "tags")},
                      "suggested": record.get("suggested", ""), "review": record["review"]})
     rows = [{k: v for k, v in row.items() if v not in (None, "", [], {})} | {"suggested": row["suggested"]} for row in rows]
