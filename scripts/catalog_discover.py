@@ -156,6 +156,9 @@ def draft(temp, backend="openrouter", model=None, budget=5.0, catalogs=None, lim
             if catalog not in shortlists:
                 raise ValueError("catalog had no shortlist")
             entry["added"] = today
+            # An empty optional detail means "not recorded": leave it out, as the spec does.
+            if isinstance(entry.get("details"), dict):
+                entry["details"] = {k: v for k, v in entry["details"].items() if v not in (None, "", [])}
             validate_entry(entry, catalog)
             if (ROOT / "catalogs" / catalog / f"{entry['id']}.json").exists():
                 raise ValueError("an entry with this ID exists")
