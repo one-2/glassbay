@@ -18,21 +18,6 @@ import catalog_discover
 from common import canonical
 
 
-def score(folder):
-    """Check every draft on its own, so one bad draft does not hide the others."""
-    rows = catalog_check.proposals(folder / "proposals")
-    citations = json.loads((folder / "citations.json").read_text()) if (folder / "citations.json").exists() else {}
-    consulted = {canonical(u) for u in json.loads((folder / "consulted.txt").read_text())} if (folder / "consulted.txt").exists() else set()
-    known = catalog_check.known_entries([])
-    out = []
-    for catalog, entry in rows:
-        critic = catalog_check.critique([(catalog, entry)], known, consulted)
-        evidence = catalog_check.inspect(entry, citations.get(entry["id"]))
-        out.append({"draft": f"{catalog}/{entry['id']}", "name": entry["name"], "kind": entry["kind"], "links": entry["links"],
-                    "critic": critic, "evidence": evidence, "passes": not critic and not evidence})
-    return out
-
-
 def run(name, ledgers, out, **options):
     folder = out / name.replace("/", "__")
     if folder.exists():
@@ -51,7 +36,7 @@ def run(name, ledgers, out, **options):
         stats["cost_usd"] = json.loads(report.read_text()).get("cost_usd") if report.exists() else None
     stats["seconds"] = round(time.time() - started)
     stats["name"] = name
-    stats["drafts"] = score(folder) if (folder / "proposals").exists() else []
+    stats["drafts"] = catalog_check.score_proposals(folder) if (folder / "proposals").exists() else []
     return stats
 
 

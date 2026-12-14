@@ -40,3 +40,16 @@ Compare drafting models on the same leads with `scripts/draft_benchmark.py`.
 ## Publishing
 
 **Check and deploy** builds the site and runs the tests on every push and pull request. On `main` it publishes `_site` to GitHub Pages. In the repository settings, set Pages to deploy from GitHub Actions.
+
+## Mass backfill
+
+`scripts/catalog_mass.py` searches, gates, drafts and checks entries in one run, with a hard budget for each stage. See the file header for flags.
+
+1. **Search.** One agent for each catalog finds new releases on the open web (OpenRouter web search and the approved-host fetch tool). The script drops any URL that does not exist.
+2. **Gate.** A cheap judge reads each lead's release page and paper page and rules on scope and reputability. A stronger judge confirms every lead the first one passes. Each judge must quote the pages exactly, and the script checks the quote. This is an automatic check, not a human review.
+3. **Draft.** One agent for each lead that passed the gate drafts one entry.
+4. **Check.** The critic and the evidence check score every draft. With `--apply`, the drafts that pass go into `catalogs/`.
+
+```sh
+OPENROUTER_API_KEY=... python3 scripts/catalog_mass.py work --search-usd 0.8 --gate-usd 1.5 --draft-usd 2 --apply --save-ledgers
+```

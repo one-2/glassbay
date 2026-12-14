@@ -29,9 +29,11 @@ SCHEMA = {"type": "object", "properties": {
     "summary": {"type": "string"}}, "required": ["entries"]}
 
 
-def prompt_for(today, days, per_catalog, known):
+def prompt_for(today, days, per_catalog, known, catalogs=None, focus=""):
     scopes = []
     for catalog, page in (("evals", "evals"), ("guardrails", "guardrails"), ("interp", "interp"), ("incidents", "datasets")):
+        if catalogs and catalog not in catalogs:
+            continue
         text = (ROOT / f"docs/discovery-{page}.md").read_text().split("## Sources")[0].strip()
         scopes.append(f"=== Catalog: {catalog} ===\n{text}")
     return f"""You are the research editor of Safety Zoo. Today is {today}. Find NEW public releases for each catalog below from the open web.
@@ -42,7 +44,7 @@ For each catalog return up to {per_catalog} candidates. Each candidate must:
 - be created or first published in the last {days} days (on or after {(dt.date.fromisoformat(today) - dt.timedelta(days=days)).isoformat()}),
 - have one release URL on huggingface.co, github.com or arxiv.org that you have seen in a search result or page,
 - not appear in this list of existing entries: {json.dumps(sorted(known))}.
-Rank by how clearly the release is in scope and how substantial it is. Return fewer than {per_catalog} when you cannot find that many. Do not pad.
+{"Focus this search on: " + focus + chr(10) if focus else ""}Rank by how clearly the release is in scope and how substantial it is. Return fewer than {per_catalog} when you cannot find that many. Do not pad.
 
 Return one JSON object, no markdown fences:
   entries: object from catalog name to an array of {{"name", "url", "released" (YYYY-MM-DD or null), "why" (one sentence on scope)}}

@@ -133,13 +133,14 @@ def citation_problems(report, pages):
     return problems
 
 
-def draft(temp, backend="openrouter", model=None, budget=5.0, catalogs=None, limit=None, today=None):
+def draft(temp, backend="openrouter", model=None, budget=5.0, catalogs=None, limit=None, today=None, shortlists=None):
     """Draft from the ledgers in temp. Writes proposals and logs into temp. Returns a stats dict."""
     today = today or dt.date.today().isoformat()
     ledgers = {c: json.loads((temp / "ledgers" / f"{c}.json").read_text()) for c in SPEC["catalogs"]}
     pending = json.loads((temp / "pending-entries.json").read_text())
     wanted = catalogs or list(SPEC["catalogs"])
-    shortlists = {c: l["runs"][-1]["shortlist"][:limit] for c, l in ledgers.items() if c in wanted and l["runs"][-1]["shortlist"]}
+    # Explicit shortlists let a batch job draft chosen leads. Otherwise use each ledger's latest shortlist.
+    shortlists = shortlists or {c: l["runs"][-1]["shortlist"][:limit] for c, l in ledgers.items() if c in wanted and l["runs"][-1]["shortlist"]}
     (temp / "human-leads.md").write_text(human_leads(ledgers) + "\n")
     out = temp / "proposals"
     out.mkdir(exist_ok=True)
@@ -147,7 +148,7 @@ def draft(temp, backend="openrouter", model=None, budget=5.0, catalogs=None, lim
     if not shortlists:
         stats["summary"] = "No agent leads in any shortlist. No model call."
         return stats
-    existing = [f"{p.parent.name}/{p.stem}: {json.loads(p.read_text())['name']}" for p in sorted(ROOT.glob("catalogs/*/*.json"))]
+    existing = [f"{p.parent.name}/{p.stem}: {json.loads(p.read_text())['name']}" for p in sorted([*ROOT.glob("catalogs/*/*.json"), *(temp / "proposals").glob("*/*.json")])]
     prompt = prompt_for(shortlists, existing, [e["id"] for e in pending], today, tools=True)
     if backend == "openrouter":
         log = []
@@ -180,7 +181,7 @@ def draft(temp, backend="openrouter", model=None, budget=5.0, catalogs=None, lim
             if isinstance(entry.get("details"), dict):
                 entry["details"] = {k: v for k, v in entry["details"].items() if v not in (None, "", [])}
             validate_entry(entry, catalog)
-            if (ROOT / "catalogs" / catalog / f"{entry['id']}.json").exists():
+            if (ROOT / "catalogs" / catalog / f"{entry['id']}.json").exists() or (out / catalog / f"{entry['id']}.json").exists():
                 raise ValueError("an entry with this ID exists")
         except (ValueError, KeyError, TypeError) as error:
             stats["invalid"].append(f"{catalog}/{entry.get('id') if isinstance(entry, dict) else '?'}: {error}")

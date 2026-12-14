@@ -99,6 +99,21 @@ def known_entries(pending):
     return [(c, e) for c, group in entries().items() for e in group] + [(e["catalog"], e) for e in pending]
 
 
+def score_proposals(folder):
+    """Check every draft on its own, so one bad draft does not hide the others."""
+    rows = proposals(folder / "proposals")
+    citations = json.loads((folder / "citations.json").read_text()) if (folder / "citations.json").exists() else {}
+    consulted = {canonical(u) for u in json.loads((folder / "consulted.txt").read_text())} if (folder / "consulted.txt").exists() else set()
+    known = known_entries([])
+    out = []
+    for catalog, entry in rows:
+        critic = critique([(catalog, entry)], known, consulted)
+        evidence = inspect(entry, citations.get(entry["id"]))
+        out.append({"draft": f"{catalog}/{entry['id']}", "name": entry["name"], "kind": entry["kind"], "links": entry["links"],
+                    "critic": critic, "evidence": evidence, "passes": not critic and not evidence})
+    return out
+
+
 if __name__ == "__main__":
     temp = Path(os.environ["RUNNER_TEMP"])
     rows = proposals(temp / "proposals")

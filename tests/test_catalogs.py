@@ -378,5 +378,117 @@ class Discovery(unittest.TestCase):
             reserve(runs, 999, 10, 0.25)
 
 
+class Mass(unittest.TestCase):
+    PAGE = "<p>EMERGE is a benchmark that tracks eight misaligned behaviours across fine-tuned models, from the Example Lab.</p>"
+    QUOTE = "EMERGE is a benchmark that tracks eight misaligned behaviours"
+
+    def reply(self, **answer):
+        base = {"verdict": "in", "reason": "in-scope", "reputable": True, "quote": self.QUOTE, "why": "w"}
+        return {"usage": {"cost": 0.01}, "choices": [{"message": {"role": "assistant", "content": json.dumps({**base, **answer})}}]}
+
+    def lead(self):
+        return {"name": "EMERGE", "links": {"Source": "https://github.com/example/emerge"}, "downloads": 5}
+
+    def test_gate_accepts_a_verified_quote_from_every_judge(self):
+        import catalog_gate
+        sent = []
+        def send(body):
+            sent.append(body["model"])
+            return self.reply()
+        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a", "b"], read=lambda u: self.PAGE, send=send)
+        self.assertEqual((verdict["verdict"], sent), ("in", ["a", "b"]))
+        self.assertAlmostEqual(verdict["cost"], 0.02)
+
+    def test_gate_rejects_a_quote_that_is_not_on_the_page(self):
+        import catalog_gate
+        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a"], read=lambda u: self.PAGE,
+                                         send=lambda b: self.reply(quote="This sentence is not on the page at all, sorry."))
+        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "unverified-quote"))
+
+    def test_gate_rejects_an_unreputable_release(self):
+        import catalog_gate
+        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a"], read=lambda u: self.PAGE, send=lambda b: self.reply(reputable=False))
+        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "not-reputable"))
+
+    def test_gate_stops_at_the_first_judge_that_says_out_and_needs_all_to_agree(self):
+        import catalog_gate
+        sent = []
+        def first_out(body):
+            sent.append(body["model"])
+            return self.reply(verdict="out", reason="capability-only")
+        self.assertEqual(catalog_gate.gate_lead("evals", self.lead(), ["a", "b"], read=lambda u: self.PAGE, send=first_out)["reason"], "capability-only")
+        self.assertEqual(sent, ["a"])
+        answers = iter([self.reply(), self.reply(verdict="out", reason="no-items", why="No item set.")])
+        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a", "b"], read=lambda u: self.PAGE, send=lambda b: next(answers))
+        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "no-items"))
+
+    def test_gate_reports_an_unread_lead_and_a_budget_stop(self):
+        import catalog_gate
+        def fail(url):
+            raise OSError("down")
+        self.assertEqual(catalog_gate.gate_lead("evals", self.lead(), ["a"], read=fail, send=None)["reason"], "unread")
+        with self.assertRaises(catalog_gate.OutOfBudget):
+            catalog_gate.gate_lead("evals", self.lead(), ["a"], budget_left=0.0001, read=lambda u: self.PAGE, send=lambda b: self.reply())
+
+    def test_gate_ledger_judges_each_lead_once_and_keeps_rejects_out(self):
+        import catalog_gate
+        ledger = {"candidates": {
+            "https://github.com/example/emerge": {"review": "agent", "reason": "candidate", "name": "EMERGE", "downloads": 9,
+                                                  "links": {"Source": "https://github.com/example/emerge"}},
+            "https://github.com/example/skip": {"review": "agent", "reason": "candidate", "name": "Skip", "gate": {"verdict": "in"},
+                                                "links": {"Source": "https://github.com/example/skip"}},
+            "https://github.com/example/known": {"review": "agent", "reason": "candidate", "name": "Known",
+                                                 "links": {"Source": "https://github.com/example/known"}},
+            "https://example.org/human": {"review": "human", "reason": "human-review", "name": "H", "links": {"Source": "https://example.org/human"}}}}
+        answers = iter([self.reply(verdict="out", reason="capability-only", why="No risk framing.")])
+        cost, verdicts = catalog_gate.gate_ledger("evals", ledger, "2026-12-14", ["a"], 1.0, 10, known={"https://github.com/example/known"},
+                                                  read=lambda u: self.PAGE, send=lambda b: next(answers))
+        record = ledger["candidates"]["https://github.com/example/emerge"]
+        self.assertEqual(verdicts, [("https://github.com/example/emerge", "out", "capability-only")])
+        self.assertEqual((record["reason"], record["screened_out"], record["gate"]["verdict"]), ("gated-out", "2026-12-14", "out"))
+        self.assertIn("gate: capability-only", record["agent_reason"])
+        self.assertAlmostEqual(cost, 0.01)
+
+    def test_search_ingest_keeps_only_real_unpublished_urls(self):
+        import catalog_search
+        ledger = {"candidates": {}}
+        exists = {"https://huggingface.co/a/b": (True, "2026-11-02", ""), "https://github.com/c/d": (True, "2026-11-03", ""),
+                  "https://huggingface.co/x/fake": (False, None, "HTTP 401"), "https://huggingface.co/datasets/e/f": (True, "2026-11-04", "")}
+        added = catalog_search.ingest(ledger, [
+            {"name": "A", "url": "https://huggingface.co/a/b", "why": "a model"}, {"name": "C", "url": "https://github.com/c/d"},
+            {"name": "Fake", "url": "https://huggingface.co/x/fake"}, {"name": "Known", "url": "https://huggingface.co/datasets/e/f"}, {"name": "No URL"}],
+            "2026-12-14", {"https://huggingface.co/datasets/e/f"}, check_fn=lambda u, c: exists[u])
+        self.assertEqual(added, ["https://huggingface.co/a/b", "https://github.com/c/d"])
+        record = ledger["candidates"]["https://huggingface.co/a/b"]
+        self.assertEqual((record["links"], record["sources"], record["review"], record["reason"], record["released"]),
+                         ({"Weights": "https://huggingface.co/a/b"}, ["web-search"], "agent", "candidate", "2026-11-02"))
+
+    def test_mass_draft_stage_drafts_gated_leads_once_and_respects_the_budget(self):
+        import tempfile
+        import catalog_mass
+        work = Path(tempfile.mkdtemp())
+        (work / "ledgers").mkdir()
+        for catalog in SPEC["catalogs"]:
+            candidates = {}
+            if catalog == "evals":
+                for i, verdict in enumerate(["in", "in", "in", "out"]):
+                    url = f"https://github.com/example/e{i}"
+                    candidates[url] = {"review": "agent", "reason": "candidate", "name": f"E{i}", "links": {"Code": url}, "gate": {"verdict": verdict},
+                                       "downloads": 10 - i}
+            (work / "ledgers" / f"{catalog}.json").write_text(json.dumps({"candidates": candidates, "runs": [{"shortlist": [], "human": []}]}))
+        (work / "citations.json").write_text("{}")
+        (work / "consulted.txt").write_text("[]")
+        calls = []
+        def fake(temp, **options):
+            calls.append(options["shortlists"])
+            return {"cost_usd": 0.1, "drafted": [f"evals/{options['shortlists']['evals'][0]['name'].lower()}"], "invalid": []}
+        cost, drafted, failed = catalog_mass.draft_stage(work, ["evals"], "2026-12-14", 0.25, 0.1, 5, "m", draft=fake)
+        self.assertEqual(([c["evals"][0]["name"] for c in calls], drafted), (["E0", "E1"], ["evals/e0", "evals/e1"]))
+        self.assertAlmostEqual(cost, 0.2)
+        ledger = json.loads((work / "ledgers" / "evals.json").read_text())
+        self.assertEqual([r.get("attempts") for r in ledger["candidates"].values()], [1, 1, None, None])
+        self.assertEqual([r["name"] for r in catalog_mass.pending_leads(work, ["evals"], 5)["evals"]], ["E2"])
+
+
 if __name__ == "__main__":
     unittest.main()
