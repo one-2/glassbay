@@ -91,6 +91,10 @@ class KeyRefused(RuntimeError):
 RETRY_WAITS = (15, 30, 60, 120)  # Seconds to wait after HTTP 429 or an exhausted in-flight budget.
 
 
+class Throttled(KeyRefused):
+    """OpenRouter keeps refusing for now: too many requests, or the in-flight credit reserve is full. A stage stops and keeps its place."""
+
+
 def post(body, open_url=urllib.request.urlopen, sleep=time.sleep):
     key = os.environ.get("OPENROUTER_API_KEY")
     if not key:
@@ -104,13 +108,15 @@ def post(body, open_url=urllib.request.urlopen, sleep=time.sleep):
                 return json.loads(response.read())
         except urllib.error.HTTPError as error:
             # urllib hides the body, which says why: a credit limit, an unsupported tool, a provider fault.
-            message = f"OpenRouter HTTP {error.code}: " + error.read().decode("utf-8", "replace")[:500]
-            if error.code == 429 or "in_flight_budget_exhausted" in message:
+            text = error.read().decode("utf-8", "replace")
+            message = f"OpenRouter HTTP {error.code}: " + text[:500]
+            # The reason can sit past the first 500 characters, so test the whole body.
+            if error.code == 429 or "in_flight_budget_exhausted" in text or "in-flight requests" in text:
                 # Too many requests at once. This passes: wait for the requests in flight to settle.
                 if wait is not None:
                     sleep(wait)
                     continue
-                raise RuntimeError(message) from None
+                raise Throttled(message) from None
             raise (KeyRefused if error.code in (401, 402, 403) else RuntimeError)(message) from None
 
 
