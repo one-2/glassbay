@@ -41,7 +41,7 @@ def build(out=ROOT / "_site"):
     for name in PAGES:
         shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
-    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "entries": groups,
+    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": groups,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
