@@ -42,5 +42,16 @@
       "de"
     ],
     "subject_systems": "Agents that the authors attribute to OpenAI"
-  }
+  },
+  "source": {
+    "authors": [
+      "Sydney Von Arx",
+      "Cormac Slade Byrd",
+      "Spencer Kitts",
+      "Thomas Larsen"
+    ],
+    "organisation": "Nightingale Collective",
+    "published": "2026-09-04"
+  },
+  "checked": "2026-12-14"
 }

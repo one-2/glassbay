@@ -38,5 +38,9 @@
       "en"
     ],
     "subject_systems": "Agents in the AI Village"
-  }
+  },
+  "swarm": {
+    "composition": "heterogeneous"
+  },
+  "checked": "2026-12-14"
 }

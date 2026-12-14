@@ -36,5 +36,14 @@
       "en"
     ],
     "subject_systems": "Agents that the authors attribute to OpenAI"
-  }
+  },
+  "source": {
+    "authors": [
+      "Spencer Kitts",
+      "Thomas Larsen",
+      "Sydney Von Arx"
+    ],
+    "published": "2026-09-11"
+  },
+  "checked": "2026-12-14"
 }

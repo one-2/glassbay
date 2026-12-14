@@ -512,13 +512,13 @@ def fixture(catalog):
 
 
 class OptionalFields(unittest.TestCase):
-    def test_current_entries_validate_without_new_fields(self):
+    def test_entries_validate_without_new_fields(self):
         from entries import FIELDS
         groups = entries()
         self.assertEqual(sum(map(len, groups.values())), 11)
         for group in groups.values():
             for entry in group:
-                self.assertEqual(set(entry), FIELDS, entry["id"])
+                validate_entry({k: entry[k] for k in FIELDS}, entry["catalog"])
 
     def test_full_fixture_of_each_catalog_validates(self):
         for catalog in SPEC["catalogs"]:
