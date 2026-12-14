@@ -60,61 +60,137 @@
   },
   "entries": {
     "evals/beavertails-evaluation": {
-      "downloads": 17424
+      "downloads": 17424,
+      "likes": 16,
+      "trending": 0,
+      "created": "2023-06-14T16:14:14.000Z",
+      "updated": "2023-07-20T15:31:24.000Z"
     },
     "evals/model-written-evals": {
-      "downloads": 119138
+      "downloads": 119138,
+      "likes": 71,
+      "trending": 0,
+      "created": "2022-12-21T00:01:13.000Z",
+      "updated": "2022-12-21T02:33:18.000Z"
     },
     "evals/multilingual-sycophancy": {
-      "downloads": 2774
+      "downloads": 2774,
+      "likes": 0,
+      "trending": 0,
+      "created": "2026-06-07T04:05:53.000Z",
+      "updated": "2026-07-15T10:48:16.000Z"
     },
     "evals/sycophancy-eval": {
-      "downloads": 13613
+      "downloads": 13613,
+      "likes": 8,
+      "trending": 0,
+      "created": "2023-10-23T16:31:56.000Z",
+      "updated": "2023-10-23T18:24:54.000Z"
     },
     "guardrails/gliner-guard-omni": {
-      "downloads": 55172
+      "downloads": 55172,
+      "likes": 25,
+      "trending": 0,
+      "created": "2026-04-13T08:11:56.000Z",
+      "updated": "2026-05-19T13:48:50.000Z"
     },
     "guardrails/gpt-oss-safeguard-20b": {
-      "downloads": 888252
+      "downloads": 888252,
+      "likes": 285,
+      "trending": 1,
+      "created": "2025-09-18T18:51:08.000Z",
+      "updated": "2026-01-14T18:38:05.000Z"
     },
     "guardrails/granite-guardian-3-0-2b": {
-      "downloads": 122741
+      "downloads": 122741,
+      "likes": 23,
+      "trending": 0,
+      "created": "2024-10-15T17:49:33.000Z",
+      "updated": "2025-01-03T22:23:14.000Z"
     },
     "guardrails/llama-3-1-nemotron-safety-guard-8b-v3": {
-      "downloads": 147290
+      "downloads": 147290,
+      "likes": 27,
+      "trending": 0,
+      "created": "2025-08-20T10:17:55.000Z",
+      "updated": "2025-10-28T18:28:23.000Z"
     },
     "guardrails/llama-guard-3-8b": {
-      "downloads": 5849239
+      "downloads": 5849239,
+      "likes": 381,
+      "trending": 3,
+      "created": "2024-07-22T08:10:45.000Z",
+      "updated": "2024-10-11T14:52:47.000Z"
     },
     "guardrails/meta-llama-guard-2-8b": {
-      "downloads": 691442
+      "downloads": 691442,
+      "likes": 326,
+      "trending": 1,
+      "created": "2024-04-17T09:35:34.000Z",
+      "updated": "2024-05-13T09:36:04.000Z"
     },
     "interp/gemma-4-saes": {
-      "downloads": 673
+      "downloads": 673,
+      "likes": 3,
+      "trending": 0,
+      "created": "2026-04-25T22:27:15.000Z",
+      "updated": "2026-08-09T02:36:13.000Z"
     },
     "interp/gemma-scope-2b-pt-res": {
-      "downloads": 0
+      "downloads": 0,
+      "likes": 19,
+      "trending": 0,
+      "created": "2024-07-19T10:26:53.000Z",
+      "updated": "2025-01-19T20:21:32.000Z"
     },
     "interp/gpt2-small-saes-reformatted": {
-      "downloads": 122005
+      "downloads": 122005,
+      "likes": 4,
+      "trending": 0,
+      "created": "2024-04-08T12:11:37.000Z",
+      "updated": "2024-08-02T08:28:42.000Z"
     },
     "interp/olmo-3-saes": {
-      "downloads": 352
+      "downloads": 352,
+      "likes": 0,
+      "trending": 0,
+      "created": "2026-05-16T00:09:24.000Z",
+      "updated": "2026-08-09T02:36:36.000Z"
     },
     "interp/qwen-3-5-saes": {
-      "downloads": 758
+      "downloads": 758,
+      "likes": 1,
+      "trending": 0,
+      "created": "2026-05-15T12:54:27.000Z",
+      "updated": "2026-08-09T02:35:53.000Z"
     },
     "interp/qwen-scope-qwen3-1-7b-base-res-saes": {
-      "downloads": 4056
+      "downloads": 4056,
+      "likes": 7,
+      "trending": 0,
+      "created": "2026-04-27T03:39:35.000Z",
+      "updated": "2026-05-13T12:18:50.000Z"
     },
     "interp/solshine-deception-behavioral-saes": {
-      "downloads": 940
+      "downloads": 940,
+      "likes": 1,
+      "trending": 0,
+      "created": "2026-04-10T19:33:56.000Z",
+      "updated": "2026-04-22T01:40:52.000Z"
     },
     "incidents/ai-village": {
-      "downloads": 10597
+      "downloads": 10597,
+      "likes": 228,
+      "trending": 3,
+      "created": "2026-06-05T10:17:00.000Z",
+      "updated": "2026-12-14T01:39:19.000Z"
     },
     "incidents/qwen-investigation-traces": {
-      "downloads": 8770
+      "downloads": 8770,
+      "likes": 93,
+      "trending": 0,
+      "created": "2026-10-26T21:32:29.000Z",
+      "updated": "2026-10-27T00:21:38.000Z"
     }
   }
 }
