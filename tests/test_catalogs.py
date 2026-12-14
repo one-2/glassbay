@@ -272,6 +272,8 @@ class Discovery(unittest.TestCase):
         self.assertEqual(unwrap({"json": '{"entries": {}, "summary": "s"},"error":null}'}), {"entries": {}, "summary": "s"})
         self.assertEqual(unwrap({"entries": {}}), {"entries": {}})
         self.assertEqual(unwrap({"json": "no report"}), {"json": "no report"})
+        from openrouter import extract_json
+        self.assertEqual(extract_json('{"entries": {"a": 1}, "rejected": []}}, "sources": ["u"]}'), {"entries": {"a": 1}, "rejected": []})
 
     def test_openrouter_agent_drops_search_when_money_is_short(self):
         import openrouter

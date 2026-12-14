@@ -145,7 +145,8 @@ def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, 
             try:
                 args = json.loads(call["function"]["arguments"] or "{}")
             except ValueError:
-                args = {}
+                # Some models close the object early, for example with a stray brace. Keep the first whole object.
+                args = extract_json(call["function"]["arguments"] or "") or {}
             if name == "submit_report":
                 report = unwrap(args)
                 content = "Received."
