@@ -1,6 +1,6 @@
 """Refresh popularity.json from public metrics using the standard library.
 
-Entries that link a Hugging Face model or dataset get its all-time downloads, likes, trending score, creation date
+Entries that link a Hugging Face model or dataset get its all-time downloads, downloads in the last 30 days, likes, trending score, creation date
 and last update from Hugging Face. These are the fields of the Hub sort menu.
 Papers on arXiv get their title and citation count from Semantic Scholar.
 Run this by hand and commit the result. The site build reads the committed snapshot and makes no network requests.
@@ -16,7 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from entries import ROOT, entries
 
 HUB = re.compile(r"https://huggingface\.co/(datasets/)?([^/\s#?]+/[^/\s#?]+)")
-EXPAND = "&".join(f"expand[]={f}" for f in ("downloadsAllTime", "likes", "trendingScore", "createdAt", "lastModified"))
+EXPAND = "&".join(f"expand[]={f}" for f in ("downloadsAllTime", "downloads", "likes", "trendingScore", "createdAt", "lastModified"))
 ARXIV = re.compile(r"https://arxiv\.org/abs/([\d.]+)(?:v\d+)?")
 
 
@@ -59,7 +59,7 @@ def snapshot():
         record = repo and fetch(f"https://huggingface.co/api/{repo[0]}/{repo[1]}?{EXPAND}")
         if not record:
             return f"{catalog}/{entry['id']}", None
-        return f"{catalog}/{entry['id']}", {"downloads": record.get("downloadsAllTime"), "likes": record.get("likes"),
+        return f"{catalog}/{entry['id']}", {"downloads": record.get("downloadsAllTime"), "downloads30": record.get("downloads"), "likes": record.get("likes"),
                                              "trending": record.get("trendingScore"), "created": record.get("createdAt"),
                                              "updated": record.get("lastModified")}
 

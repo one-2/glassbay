@@ -498,3 +498,12 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .entry.full .tags { margin-top: .5rem; }
 .entry.full dl { margin-top: 1rem; }
 .entry.full .card-sheet h2 { font: 400 .9rem var(--mono); color: var(--muted); margin: 1rem 0 .35rem; }
+
+/* Both Most popular lists: five rows of one height. A long title keeps two lines and the metrics keep one. */
+#popular li { height: 4.4rem; box-sizing: border-box; overflow: hidden; }
+#popular li > div { min-width: 0; }
+#popular li a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+#popular .metrics { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.home #popular li { height: 5.6rem; align-items: center; }
+.details-toggle { height: 34px; font: inherit; font-size: .86rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0 .7rem; cursor: pointer; }
+.details-toggle[aria-pressed="true"] { border-color: var(--ink); }

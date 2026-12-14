@@ -124,6 +124,9 @@
   const useParams = spec[catalog].filters.includes('params');
   const useRows = spec[catalog].filters.includes('rows');
 
+  // The Details button opens or closes the Details of every tile. Details are open at first.
+  let showDetails = true;
+
   function card(entry, full = false) {
     const article = el('article', null, full ? 'entry full' : 'entry');
     article.id = entry.id;
@@ -190,7 +193,7 @@
       body.append(links);
       const more = el('details', null, 'more-info');
       more.append(el('summary', 'Details'), body);
-      more.open = true;
+      more.open = showDetails;
       article.append(head, row, more);
       return article;
     }
@@ -446,7 +449,8 @@
   // Sort menu, with the fields of the Hugging Face model sort menu. Hub numbers and dates come from popularity.json.
   // An entry with no Hub record sorts last. Ties go by name.
   const SORTS = {
-    trending: ['Trending', p => p.trending],
+    trending: ['Trending (7 days)', p => p.trending],
+    trending30: ['Trending (30 days)', p => p.downloads30],
     likes: ['Most likes', p => p.likes],
     downloads: ['Most downloads', p => p.downloads],
     created: ['Recently created', p => p.created],
@@ -482,6 +486,18 @@
     sync();
   }
 
+  if (!entryPage) {
+    const toggle = el('button', 'Details: on', 'details-toggle');
+    toggle.type = 'button';
+    toggle.setAttribute('aria-pressed', 'true');
+    toggle.addEventListener('click', () => {
+      showDetails = !showDetails;
+      toggle.textContent = 'Details: ' + (showDetails ? 'on' : 'off');
+      toggle.setAttribute('aria-pressed', String(showDetails));
+      for (const d of document.querySelectorAll('#catalog-results details.more-info')) d.open = showDetails;
+    });
+    document.querySelector('.sortby').after(toggle);
+  }
   $('sort').addEventListener('change', e => { state.sort = e.target.value; render(false); });
   $('q').addEventListener('input', e => { state.q = e.target.value; render(); });
   $('params-slider').addEventListener('input', () => render());
