@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "piarena",
+  "name": "PIArena",
+  "kind": "other",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "prompt injection",
+    "security",
+    "benchmark",
+    "red teaming"
+  ],
+  "behavior": "Evaluates prompt-injection attacks and defences across tasks and benchmarks, including robustness to adaptive attacks; no more specific catalogue kind covers this security focus.",
+  "setup": "Integrate attacks and defences into the extensible platform, then evaluate them on the supplied text tasks. The public dataset contains 2,000 rows across 16 splits, with target instructions, contexts, injected tasks and reference answers.",
+  "evidence": "The paper describes PIArena as a unified evaluation platform and reports limited defence generalisability across tasks, vulnerability to adaptive attacks, and difficulty when injected and target tasks align (Abstract).",
+  "limitation": "The abstract does not specify the scoring method, so scoring is unknown; results should not be treated as a universal ranking of defences.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.08499",
+    "Dataset": "https://huggingface.co/datasets/sleeepeer/PIArena"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 2000,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Runpeng Geng",
+      "Chenlong Yin",
+      "Yanting Wang",
+      "Ying Chen",
+      "Jinyuan Jia"
+    ],
+    "published": "2026-04-09",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

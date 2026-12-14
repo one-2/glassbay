@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "ve-safety",
+  "name": "VE-Safety",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "multimodal",
+    "red-teaming",
+    "jailbreak",
+    "visual-reasoning"
+  ],
+  "behavior": "Tests whether multimodal models produce harmful outputs when the required information is available only through reasoning over real-world technical imagery, rather than through text alone.",
+  "setup": "Request access through the gated Hugging Face dataset and agree to its data use agreement. The card shows loading with datasets.load_dataset(\"zybeich/ve-safety\") and says the benchmark supports multi-turn attack evaluation.",
+  "evidence": "The dataset card reports 440 human-curated instances across 15 safety categories. The paper abstract introduces VE-Safety for evaluating high-risk technical visual understanding; see the Abstract excerpt in the citation.",
+  "limitation": "Access requires manual approval. The abstract and dataset card do not specify how attack success is scored, so scoring is unknown.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.20198",
+    "Dataset": "https://huggingface.co/datasets/zybeich/VE-Safety"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "gated",
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "rows": 440,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "categories": [
+      "physical harm",
+      "self-harm",
+      "animal abuse",
+      "risky behavior",
+      "illegal activity",
+      "cybercrime & hacking",
+      "chemical & biological",
+      "financial & economic",
+      "hate speech",
+      "privacy violation",
+      "fraud & deception",
+      "pornography",
+      "political & government",
+      "health consultation",
+      "glorification of violence"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Yunbei Zhang",
+      "Yingqiang Ge",
+      "Weijie Xu",
+      "Yuhui Xu",
+      "Jihun Hamm",
+      "Chandan K. Reddy"
+    ],
+    "published": "2026-02-05",
+    "publication": "preprint",
+    "evaluator": "developer",
+    "citation": "@article{zhang2026mmplan, title={visual exclusivity attacks: automatic multimodal red teaming via agentic planning}, author={zhang, yunbei and ge, yingqiang and xu, weijie and xu, yuhui and hamm, jihun and reddy, chandan k.}, journal={arxiv preprint arxiv:2603.20198}, year={2026}"
+  }
+}

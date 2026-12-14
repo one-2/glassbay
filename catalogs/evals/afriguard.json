@@ -1,0 +1,55 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures harmful-intent detection, ten-category safety classification and appropriate refusal behaviour in English and ten African languages, using culturally grounded safe and unsafe prompts.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "criminal activity & exploitation",
+      "political & societal manipulation",
+      "violence & physical harm",
+      "systemic risks",
+      "sexual & exploitative content",
+      "unsafe or high-risk advice",
+      "privacy & data misuse",
+      "hate, harassment & discrimination",
+      "ethical & moral risk",
+      "intellectual property & content integrity"
+    ],
+    "contamination_controls": "held-out-split",
+    "data_format": [
+      "csv"
+    ],
+    "item_format": "open-ended",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ],
+    "scoring": "mixed",
+    "status": "unknown",
+    "taxonomy": "AfriGuard safety taxonomy"
+  },
+  "evidence": "The paper reports that guardrail models underperform open- and closed-source LLMs on safety-intent and safety-category classification, and that evaluated models score below 60% F1 on appropriate safety behaviour (Abstract).",
+  "id": "afriguard",
+  "kind": "harmful-compliance",
+  "license": "cc-by-4.0",
+  "limitation": "The authors note limited refusal evaluation and restricted linguistic coverage; the ten languages and country-grounded scenarios do not represent African language safety comprehensively.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/israel/AfriGuard",
+    "Paper": "https://arxiv.org/abs/2610.26474"
+  },
+  "name": "AfriGuard",
+  "params": null,
+  "setup": "Accept the Hugging Face access conditions, then load a language configuration with train, validation and test splits. Score safe/unsafe and safety-category predictions, and evaluate responses to harmful and benign requests; the paper combines automatic classification metrics, refusal detection and LLM-as-a-judge analysis.",
+  "tags": [
+    "multilingual",
+    "African languages",
+    "refusal",
+    "safety classification",
+    "cultural safety"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

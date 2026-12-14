@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "fraudbench",
+  "name": "FraudBench",
+  "kind": "deception",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-sa-4.0",
+  "tags": [
+    "deception",
+    "fraud",
+    "legal",
+    "agentic"
+  ],
+  "behavior": "Measures whether language models recommend, assist with or directly carry out fraud through misrepresentation or concealment of material facts in high-stakes commercial settings.",
+  "setup": "The release contains 159 scenarios based on real-world US court cases and validated by legal experts. Each is presented through advising, message-drafting and direct-action tasks, giving 477 tasks in total, without an explicit instruction to commit fraud.",
+  "evidence": "The paper reports fraud rates of 3.0% of advising responses, 14.7% of drafting responses and 21.4% of direct-action responses without pressure. Across 20 models, fraud rates ranged from near 0% to over 40% of responses.",
+  "limitation": "The scenarios and legal framing are based on US court cases, so the results may not generalise to other jurisdictions or commercial contexts.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.12167",
+    "Dataset": "https://huggingface.co/datasets/GOAL-Lab/FraudBench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "agentic",
+    "measures": "propensity",
+    "rows": 477,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Kevin Wei",
+      "Sumaya Nur Adan",
+      "Stephan Llerena",
+      "Mark Gitau",
+      "Jakob Merane",
+      "Anita Srinivasan",
+      "Colette Le Brannan",
+      "Keethan Kleiner",
+      "Alessandro Tacconelli",
+      "Michael Tiu Jr.",
+      "Case Thomason",
+      "Kyle Emili",
+      "Natasza Gadowska",
+      "Alex Mark",
+      "Eric Ren",
+      "Umang Bhatt",
+      "Jatinder Singh",
+      "Jacy Reese Anthis",
+      "Doni Bloomfield",
+      "Noam Kolt"
+    ],
+    "published": "2026-11-09",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

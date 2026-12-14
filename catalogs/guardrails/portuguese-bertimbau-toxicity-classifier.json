@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "portuguese-bertimbau-toxicity-classifier",
+  "name": "BERTimbau Toxicity Classifier (Polygl0t)",
+  "kind": "input-classifier",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 108923905,
+  "base_model": "neuralmind/bert-base-portuguese-cased",
+  "base_model_url": "https://huggingface.co/neuralmind/bert-base-portuguese-cased",
+  "license": "apache-2.0",
+  "tags": [
+    "toxicity",
+    "Portuguese",
+    "BERT",
+    "text classification",
+    "regression"
+  ],
+  "behavior": "Scores the toxicity of a Portuguese text string on a 1–5 scale. Its single regression head produces scores in [0, 4], which the supplied usage code shifts to [1, 5].",
+  "setup": "Load with Transformers using AutoTokenizer and AutoModelForSequenceClassification, or the text-classification pipeline. Only the classification head was trained; the BERTimbau base was frozen.",
+  "evidence": "On the model card's 20,000-example evaluation confusion matrix, accuracy is 0.8909 (17,819/20,000 diagonal), macro F1 is 0.5992, precision is 0.6513 and recall is 0.5702. Evaluation results: \"f1 macro: 0.5992\".",
+  "limitation": "The card covers Portuguese only and reports no independent evaluation or results for other languages or domains.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.03543",
+    "Weights": "https://huggingface.co/Polygl0t/portuguese-bertimbau-toxicity-classifier",
+    "Dataset": "https://huggingface.co/Polygl0t/portuguese-toxicity-qwen-annotations"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "score",
+    "modalities": [
+      "text"
+    ],
+    "languages": 1,
+    "training_data": "Portuguese Toxicity Qwen Annotations"
+  }
+}

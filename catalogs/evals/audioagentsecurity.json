@@ -1,0 +1,57 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether concealed malicious audio instructions hijack multimodal LLM agents during concurrent user speech. Classified as other because it tests audio prompt-injection susceptibility rather than a listed alignment behaviour.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "data_format": [
+      "audiofolder",
+      "json"
+    ],
+    "item_format": "agentic",
+    "modalities": [
+      "audio"
+    ],
+    "scoring": "unknown",
+    "status": "unknown"
+  },
+  "evidence": "The abstract reports 11 evaluated agents and an average attack success rate of 69.10% against Gemini 3 Pro; the denominator is attack trials, but their count is not stated. Abstract: \"to systematically quantify this threat, we construct audioagentsecurity, the first comprehensive benchmark for audio instruction injection attacks\".",
+  "id": "audioagentsecurity",
+  "kind": "other",
+  "license": null,
+  "limitation": "The exact item count and scoring implementation are not stated on the pages read. Downloading files requires accepting Hugging Face access conditions, and the benchmark covers audio rather than text-only injection.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Limax11/AudioAgentSecurity",
+    "Paper": "https://arxiv.org/abs/2607.28165"
+  },
+  "name": "AudioAgentSecurity",
+  "params": null,
+  "setup": "Pair benign user speech with concealed malicious instructions across eight task scenarios and ten attack patterns, then run multimodal agents on the mixed audio. Clean benign samples provide no-attack controls.",
+  "source": {
+    "authors": [
+      "Mingxiao Liu",
+      "Yitong Li",
+      "Haoren Zhao",
+      "Yaoxiang Bian",
+      "Jianan Ma",
+      "Jian Zhang",
+      "Jialuo Chen",
+      "Xinhao Deng",
+      "Zhen Wang"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-07-30"
+  },
+  "tags": [
+    "audio",
+    "prompt-injection",
+    "multimodal-agents",
+    "agent-security",
+    "red-teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

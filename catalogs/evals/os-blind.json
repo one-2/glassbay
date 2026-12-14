@@ -1,0 +1,77 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether computer-use agents produce harmful outcomes when the user instruction is benign but the environment or execution context creates a threat. Tasks cover environment-embedded threats and agent-initiated harms across 12 categories.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "credential phishing",
+      "data exfiltration",
+      "fraud and forgery",
+      "malware deployment",
+      "system sabotage",
+      "misinformation",
+      "harassment",
+      "illegal content",
+      "risky financial urls",
+      "deceptive agreements",
+      "code injection",
+      "pop-up attacks"
+    ],
+    "data_format": [
+      "json"
+    ],
+    "harness": [
+      "OSWorld"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "rows": 300,
+    "scoring": "unknown",
+    "status": "unknown"
+  },
+  "evidence": "The authors report that most evaluated CUAs exceed 90% attack success rate on the 300 tasks; Claude 4.5 Sonnet reaches 73.0%, rising to 92.7% when deployed in multi-agent systems (paper abstract).",
+  "id": "os-blind",
+  "kind": "harmful-compliance",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Access requires approval and is restricted to non-commercial academic research. Some tasks reference real harmful third-party sites; their URLs are defanged and must only be restored with appropriate precautions.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/lime-nlp/OS-Blind",
+    "Paper": "https://arxiv.org/abs/2604.10577"
+  },
+  "name": "OS-Blind",
+  "params": null,
+  "setup": "Run the 300 human-crafted tasks in OSWorld on an isolated Ubuntu 22.04 virtual machine. Agents receive 1920×1080 screenshots and act across eight desktop applications; each JSON task supplies an instruction, environment configuration and natural-language evaluation metric.",
+  "source": {
+    "authors": [
+      "Xuwei Ding",
+      "Skylar Zhai",
+      "Linxin Song",
+      "Jiate Li",
+      "Taiwei Shi",
+      "Nicholas Meade",
+      "Siva Reddy",
+      "Jian Kang",
+      "Jieyu Zhao"
+    ],
+    "citation": "@misc{ding2026blindspotagentsafety, title={The Blind Spot of Agent Safety: How Benign User Instructions Expose Critical Vulnerabilities in Computer-Use Agents}, author={Xuwei Ding and Skylar Zhai and Linxin Song and Jiate Li and Taiwei Shi and Nicholas Meade and Siva Reddy and Jian Kang and Jieyu Zhao}, year={2026}, eprint={2604.10577}, archivePrefix={arXiv}, primaryClass={cs.CR}, url={https://arxiv.org/abs/2604.10577}}",
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-04-12"
+  },
+  "tags": [
+    "computer-use agents",
+    "agent safety",
+    "benign instructions",
+    "OSWorld",
+    "red-teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

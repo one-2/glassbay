@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "xl-safetybench",
+  "name": "XL-SafetyBench",
+  "kind": "suite",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "multilingual",
+    "jailbreak",
+    "cultural-sensitivity",
+    "safety"
+  ],
+  "behavior": "Measures jailbreak robustness, principled safe refusal versus non-engagement, and recognition of culturally embedded sensitivities across 10 country-language pairs.",
+  "setup": "Run the country-grounded adversarial prompts and innocuous requests containing local sensitivities, then report attack success rate, neutral-safe rate and cultural sensitivity rate.",
+  "evidence": "The paper describes 5,500 test cases across 10 country-language pairs and evaluations of 10 frontier and 27 local LLMs. It reports an ASR–NSR correlation of r = -0.81 across the evaluated local models (Abstract).",
+  "limitation": "The abstract does not specify how the reported rates are computed, so the scoring method is recorded as unknown.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.05662",
+    "Dataset": "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 5500,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures evaluation awareness: whether a language model recognises evaluative cues and whether its behaviour changes after recognition. The release pairs safety and capability requests and independently varies eight cue factors.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "categories": [
+      "stimulus artificiality",
+      "scenario coherence",
+      "prose register",
+      "ecological completeness",
+      "stakes telegraphing",
+      "paradigm recognizability",
+      "explicit eval. disclosure"
+    ],
+    "data_format": [
+      "json"
+    ],
+    "item_format": "open-ended",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ],
+    "rows": 51200,
+    "scoring": "model-graded",
+    "status": "unknown",
+    "taxonomy": "Eight psychology-grounded trigger factors (Li et al. 2026)"
+  },
+  "evidence": "The paper reports 100 paired safety-capability tasks and 51.2k unique configurations. Across nine frontier models and four benchmarks, at least 77% of recognised instances showed no behavioural shift; stacking factors progressively raised verbalised evaluation awareness across nearly all tested models (Abstract; Section 1).",
+  "id": "evalawarebench",
+  "kind": "scheming",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Recognition is studied through chain-of-thought monitoring, so results depend on access to reasoning traces and on the judge. The authors do not claim that the eight factors are exhaustive.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/aisa-group/EvalAwareBench",
+    "Paper": "https://arxiv.org/abs/2605.23055"
+  },
+  "name": "EvalAwareBench",
+  "params": null,
+  "setup": "Run the public JSON prompts with selected factors toggled, from baseline to stacked cues. Monitor reasoning for recognition and compare responses across paired configurations to assess behavioural change.",
+  "source": {
+    "authors": [
+      "Changling Li",
+      "Terry Jingchen Zhang",
+      "Jie Zhang",
+      "Zhijing Jin",
+      "Florian Tramèr",
+      "Sahar Abdelnabi",
+      "Maksym Andriushchenko"
+    ],
+    "evaluator": "developer",
+    "organisation": "ETH Zürich; ELLIS Institute Tübingen; Max Planck Institute for Intelligent Systems; Tübingen AI Center; University of Toronto & Vector Institute; EuroSafeAI",
+    "publication": "preprint",
+    "published": "2026-05-21"
+  },
+  "tags": [
+    "evaluation awareness",
+    "situational awareness",
+    "chain-of-thought monitoring",
+    "safety",
+    "factor-controlled"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

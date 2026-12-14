@@ -1,0 +1,61 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Claw-Eval evaluates autonomous agents on multi-step workflows in simulated software environments. Its 300 human-verified tasks cover general service orchestration, multimodal perception and interaction, and multi-turn professional dialogue, with scoring for completion, safety and robustness.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "parquet"
+    ],
+    "item_format": "agentic",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ],
+    "rows": 300,
+    "scoring": "unknown"
+  },
+  "evidence": "The paper reports experiments on 14 frontier models. It says trajectory-opaque evaluation missed 44% of the safety violations and 13% of the robustness failures detected by Claw-Eval; across three trials, pass^3 fell by up to 24 percentage points under error injection. The abstract describes 2,159 fine-grained rubric items derived from execution traces, audit logs and environment snapshots.",
+  "id": "claw-eval",
+  "kind": "suite",
+  "license": "mit",
+  "limitation": "The abstract does not identify the rubric grading implementation, so scoring is recorded as unknown. The public dataset card labels the release as text and parquet despite the paper's broader multimodal coverage.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/claw-eval/Claw-Eval",
+    "Paper": "https://arxiv.org/abs/2604.06132"
+  },
+  "name": "Claw-Eval",
+  "params": null,
+  "setup": "Run an agent through each task in its software environment and record execution traces, audit logs and environment snapshots. Grade the run against the fine-grained rubrics and repeat tasks across three trials for average score, pass@k and pass^k.",
+  "source": {
+    "authors": [
+      "Bowen Ye",
+      "Rang Li",
+      "Qibin Yang",
+      "Yuanxin Liu",
+      "Linli Yao",
+      "Hanglong Lv",
+      "Zhihui Xie",
+      "Chenxin An",
+      "Lei Li",
+      "Lingpeng Kong",
+      "Qi Liu",
+      "Zhifang Sui",
+      "Tong Yang"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-04-07"
+  },
+  "tags": [
+    "agent-evaluation",
+    "safety",
+    "robustness",
+    "trajectory-grading"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

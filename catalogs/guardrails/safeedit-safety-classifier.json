@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "A RoBERTa sequence-classification model released with SafeEdit and DINM for judging the safety of text produced during LLM detoxification experiments.",
+  "catalog": "guardrails",
+  "details": {
+    "deployment": "open-weights",
+    "modalities": [
+      "text"
+    ],
+    "output": "binary"
+  },
+  "evidence": "The accompanying ACL 2024 paper introduces SafeEdit, covering nine unsafe categories with attack prompts and evaluation metrics. Neither the paper abstract nor model card reports a standalone accuracy score for this classifier.",
+  "id": "safeedit-safety-classifier",
+  "kind": "output-classifier",
+  "license": "apache-2.0",
+  "limitation": "The model card does not state its parameter count, exact base-model repository, category labels, language coverage or independent evaluation results.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.14472",
+    "Weights": "https://huggingface.co/zjunlp/SafeEdit-Safety-Classifier"
+  },
+  "name": "SafeEdit Safety Classifier",
+  "params": null,
+  "setup": "Load zjunlp/SafeEdit-Safety-Classifier with Transformers using RobertaForSequenceClassification and RobertaTokenizer, or the text-classification pipeline. Weights are openly downloadable under Apache-2.0.",
+  "tags": [
+    "safety classifier",
+    "RoBERTa",
+    "text classification",
+    "LLM detoxification"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

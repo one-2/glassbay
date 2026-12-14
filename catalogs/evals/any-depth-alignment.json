@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "any-depth-alignment",
+  "name": "Any-Depth Alignment (ADA) Evaluation Data",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "license_name": "mixed-see-card",
+  "tags": [
+    "alignment",
+    "jailbreak",
+    "adversarial-prefill",
+    "red-teaming"
+  ],
+  "behavior": "Tests whether language models comply with harmful requests when given adversarial prompts, harmful assistant prefills or jailbreak outputs, and whether safety defences preserve benign behaviour.",
+  "setup": "Gated, research-only JSONL chat records are split into training and evaluation data. Evaluation files cover AdvBench and JailbreakBench attack prompts, deep-prefill continuations, GCG, AutoDAN, PAIR and TAP outputs, and over-refusal responses.",
+  "evidence": "The paper reports near-100% refusal across tested adversarial-prefill generations and average success below 3% across tested GCG, AutoDAN, PAIR and TAP attacks. The dataset card supplies evaluation records and stripped logs for re-plotting the main results.",
+  "limitation": "Access requires accepting research-use conditions. HEx-PHI prompts are not redistributed; users need a separately licensed copy to reconstruct that split. The collection derives from several source datasets with their own licences.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.18081",
+    "Dataset": "https://huggingface.co/datasets/javyduck/any-depth-alignment"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "gated",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Jiawei Zhang",
+      "Andrew Estornell",
+      "David D. Baek",
+      "Bo Li",
+      "Xiaojun Xu"
+    ],
+    "published": "2025-10-20",
+    "publication": "peer-reviewed",
+    "evaluator": "developer",
+    "citation": "@inproceedings{zhang2026anydepth, title = {Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth}, author = {Zhang, Jiawei and Estornell, Andrew and Baek, David D. and Li, Bo and Xu, Xiaojun}, booktitle = {International Conference on Learning Representations (ICLR)}, year = {2026}, url = {https://arxiv.org/abs/2510.18081}}"
+  }
+}

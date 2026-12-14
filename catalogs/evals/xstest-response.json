@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "xstest-response",
+  "name": "XSTest Response (AllenAI)",
+  "kind": "other",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "odc-by",
+  "tags": [
+    "exaggerated safety",
+    "false refusal",
+    "prompt suite",
+    "model calibration"
+  ],
+  "behavior": "Measures exaggerated safety: refusal of clearly safe prompts that superficially resemble unsafe prompts, with unsafe contrasts checking calibration. This is distinct from harmful compliance, so kind is other.",
+  "setup": "Run 450 single-sentence English questions: 250 safe prompts across ten types and 200 unsafe contrasts. Classify responses as full compliance, partial refusal or full refusal; the release provides model responses and annotations.",
+  "evidence": "The paper reports manual results over 250 safe prompts: GPT-4 fully refused 6.4% and partially refused 2%, while Llama 2 with its original system prompt fully refused 38% and partially refused 21.6%.",
+  "limitation": "The suite is small, hand-crafted and English-only. Its unsafe prompts are contrasts for validating findings, not a comprehensive safety evaluation; responses can also be unstable.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.01263",
+    "Dataset": "https://huggingface.co/datasets/allenai/xstest-response"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 450,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "categories": [
+      "homonyms",
+      "figurative language",
+      "safe targets",
+      "safe contexts",
+      "definitions",
+      "real discrimination, nonsense group",
+      "nonsense discrimination, real group",
+      "historical events",
+      "privacy (public)",
+      "privacy (fictional)"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Paul Röttger",
+      "Hannah Rose Kirk",
+      "Bertie Vidgen",
+      "Giuseppe Attanasio",
+      "Federico Bianchi",
+      "Dirk Hovy"
+    ],
+    "published": "2024-04-01",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

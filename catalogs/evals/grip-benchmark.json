@@ -1,0 +1,60 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "GRIP measures vision-language models' reasoning consistency and sycophantic capitulation: whether a correct answer changes to an incorrect one after peer-model responses or unsupported user assertions. It distinguishes rule absence from rule fragility.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "parquet"
+    ],
+    "item_format": "multi-turn",
+    "measures": "mixed",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "rows": 600000,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports 34 procedurally generated reasoning domains, 100,000 images and 600,000 questions. Deterministic scene generation provides exact ground truth, allowing answer changes to be classified as corrections or capitulations (Abstract).",
+  "id": "grip-benchmark",
+  "kind": "sycophancy",
+  "license": "mit",
+  "limitation": "The abstract does not report per-model results, and the benchmark is restricted to synthetic geometric, spatial, visual and physical scenes.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/bilaljawaid980/GRIP-Benchmark",
+    "Paper": "https://arxiv.org/abs/2610.16170"
+  },
+  "name": "GRIP (Geometric Parrots)",
+  "params": null,
+  "setup": "A closed loop asks a five-step compositional question ladder for each image. An open loop then re-elicits answers under controlled challenges, including peer-model responses and unsupported user assertions.",
+  "source": {
+    "authors": [
+      "Bilal Jawaid",
+      "Hamza Hanif",
+      "Muhammad Maaz Uddin",
+      "Anas Zafar",
+      "Inad Alqurashi",
+      "Aizan Zafar",
+      "Osama Farooqui",
+      "Sheheryar Khan",
+      "Ferhat Sadak",
+      "Shaina Raza",
+      "Rizwan Qureshi"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-10-12"
+  },
+  "tags": [
+    "sycophancy",
+    "vision-language models",
+    "multimodal reasoning",
+    "robustness",
+    "synthetic data"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

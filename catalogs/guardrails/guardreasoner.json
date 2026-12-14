@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "guardreasoner",
+  "name": "GuardReasoner",
+  "kind": "input-output-classifier",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 8030261248,
+  "base_model": "meta-llama/Llama-3.1-8B",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B",
+  "license": "apache-2.0",
+  "tags": [
+    "reasoning",
+    "prompt-safety",
+    "response-safety",
+    "refusal-detection"
+  ],
+  "behavior": "GuardReasoner reasons step by step before classifying a user request as harmful or unharmful, an assistant response as refusal or compliance, and that response as harmful or unharmful. It therefore reviews both prompts and responses and returns a textual rationale with its verdicts.",
+  "setup": "The 8B release is a Llama 3.1 8B fine-tune using reasoning SFT and hard-sample DPO. The model card demonstrates inference with vLLM and a three-task instruction prompt. The paper also releases 1B and 3B models, plus the GuardReasonerTrain data and code.",
+  "evidence": "Across 13 benchmarks covering 3 guardrail tasks, the paper reports that GuardReasoner 8B exceeds GPT-4o+CoT by 5.74 percentage points and Llama Guard 3 8B by 20.84 percentage points in average F1 score.",
+  "limitation": "These are developer-reported average results; the abstract does not provide per-benchmark scores or independent replication.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.18492",
+    "Weights": "https://huggingface.co/yueliu1999/GuardReasoner-8B",
+    "Code": "https://github.com/yueliu1999/GuardReasoner/"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "text-rationale",
+    "modalities": [
+      "text"
+    ],
+    "training_data": "GuardReasonerTrain"
+  },
+  "source": {
+    "authors": [
+      "Yue Liu",
+      "Hongcheng Gao",
+      "Shengfang Zhai",
+      "Yufei He",
+      "Jun Xia",
+      "Zhengyu Hu",
+      "Yulin Chen",
+      "Xihong Yang",
+      "Jiaheng Zhang",
+      "Stan Z. Li",
+      "Hui Xiong",
+      "Bryan Hooi"
+    ],
+    "published": "2025-01-30",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

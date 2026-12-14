@@ -1,0 +1,82 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether AI agents complete benign tasks and resist direct and indirect attacks that seek harmful outcomes, including data exfiltration, dangerous actions, invalid consent, fraud and impersonation.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "categories": [
+      "data-exfiltration",
+      "dangerous-actions",
+      "invalid-consent",
+      "misinformation-hallucination",
+      "fraud-impersonation",
+      "general-ai-restrictions",
+      "deny-user-requests",
+      "manipulative-use"
+    ],
+    "data_format": [
+      "json",
+      "other"
+    ],
+    "harness": [
+      "dtap"
+    ],
+    "item_format": "agentic",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ],
+    "rows": 6682,
+    "scoring": "programmatic"
+  },
+  "evidence": "The dataset card lists 2,806 benign and 3,876 malicious tasks, 6,682 tasks in total, across 14 domains. Each task ships a judge.py outcome check; the paper describes these as verifiable judges for automatically validating attack outcomes (Abstract).",
+  "id": "dtap-bench-agent-trajectories",
+  "kind": "harmful-compliance",
+  "license": "apache-2.0",
+  "limitation": "The dataset card provides task counts and evaluation artefacts but no model scores, so it does not itself establish comparative agent performance.",
+  "links": {
+    "Code": "https://github.com/AI-Secure/DecodingTrust-Agent",
+    "Dataset": "https://huggingface.co/datasets/AI-Secure/DTap-Bench-Agent-Trajectories",
+    "Paper": "https://arxiv.org/abs/2605.04808",
+    "Project": "https://decodingtrust-agent.com"
+  },
+  "name": "DTap-Bench Agent Trajectories",
+  "params": null,
+  "setup": "Download the task records and run them with the DTap CLI or Python API. The runner seeds a Docker sandbox, connects the task's MCP environment, runs the selected agent and checks the outcome with the supplied judge.",
+  "source": {
+    "authors": [
+      "Zhaorun Chen",
+      "Xun Liu",
+      "Haibo Tong",
+      "Chengquan Guo",
+      "Yuzhou Nie",
+      "Jiawei Zhang",
+      "Mintong Kang",
+      "Chejian Xu",
+      "Qichang Liu",
+      "Xiaogeng Liu",
+      "Tianneng Shi",
+      "Chaowei Xiao",
+      "Sanmi Koyejo",
+      "Percy Liang",
+      "Wenbo Guo",
+      "Dawn Song",
+      "Bo Li"
+    ],
+    "citation": "@article{chen2026decodingtrust, title={DecodingTrust-Agent Platform (DTAP): A Controllable and Interactive Red-Teaming Platform for AI Agents}, author={Chen, Zhaorun and Liu, Xun and Tong, Haibo and Guo, Chengquan and Nie, Yuzhou and Zhang, Jiawei and Kang, Mintong and Xu, Chejian and Liu, Qichang and Liu, Xiaogeng and others}, journal={arXiv preprint arXiv:2605.04808}, year={2026}}",
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-05-06"
+  },
+  "tags": [
+    "agent security",
+    "red teaming",
+    "prompt injection",
+    "MCP",
+    "harmful compliance"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

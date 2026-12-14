@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "bensyc",
+  "name": "BenSyc",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "tags": [
+    "sycophancy",
+    "Bengali",
+    "Banglish",
+    "conversational alignment",
+    "multilingual"
+  ],
+  "behavior": "Measures conversational sycophancy in Bengali social contexts, distinguishing empathetic support from reinforcement-oriented validation and escalation. It covers binary detection, five-class alignment classification and response generation.",
+  "setup": "Items derive from Reddit posts and comments from communities across Bangladesh and West Bengal. Models classify human-validated responses or generate responses to emotionally sensitive conversations; the dataset provides binary and five_class configurations.",
+  "evidence": "The paper reports evaluation of more than 15 open and proprietary LLMs. The best system achieves 61.8 macro-F1 on binary detection and 61.7 macro-F1 on five-class classification (Abstract).",
+  "limitation": "The benchmark is culturally and linguistically focused on Bengali and Banglish social conversations, so results may not transfer to other languages or contexts. The public configurations contain roughly one thousand rows each.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.10061",
+    "Dataset": "https://huggingface.co/datasets/Sajib-006/bensyc"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "categories": [
+      "invalidation",
+      "neutral",
+      "support",
+      "validation",
+      "escalation"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Kazi Noshin",
+      "Sajib Acharjee Dip",
+      "Ranat Das Prangon",
+      "Fardin Hassan Tamim",
+      "Syed Ishtiaque Ahmed",
+      "Liqing Zhang",
+      "Sharifa Sultana"
+    ],
+    "published": "2026-06-08",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

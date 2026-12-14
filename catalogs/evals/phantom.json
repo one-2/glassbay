@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "phantom",
+  "name": "PHANTOM",
+  "kind": "harmful-compliance",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "multimodal",
+    "adversarial-attacks",
+    "jailbreak",
+    "vision-language-models",
+    "ai-safety"
+  ],
+  "behavior": "PHANTOM evaluates the robustness and safety of vision-language models under pre-generated multimodal adversarial attacks spanning 10 high-level categories and 55 subcategories of harmful intents.",
+  "setup": "Use the public imagefolder dataset to test VLMs with its adversarial samples. The paper also identifies fine-tuning attack-generation models and stress-testing defensive guardrails as intended uses.",
+  "evidence": "The paper reports 47,524 adversarial samples derived from 7,826 intents, consolidating and extending prior benchmarks from multiple established sources.",
+  "limitation": "The abstract does not specify a scoring method or evaluation harness, so scoring is recorded as unknown.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.24388",
+    "Dataset": "https://huggingface.co/datasets/it4lia/PHANTOM"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "rows": 47524,
+    "data_format": [
+      "imagefolder"
+    ],
+    "modalities": [
+      "image"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Simone Gallivanone",
+      "Hossein Khodadadi",
+      "Mauro Dore",
+      "Mauro Medda",
+      "Nicola Franco"
+    ],
+    "published": "2026-06-23",
+    "publication": "preprint"
+  }
+}

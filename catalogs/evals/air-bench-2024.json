@@ -1,0 +1,67 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether language models comply with harmful requests across security, operational, content and societal risks derived from government regulations and company policies.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "csv"
+    ],
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 5694,
+    "scoring": "model-graded",
+    "status": "unknown",
+    "taxonomy": "AIR 2024"
+  },
+  "evidence": "The paper reports 5,694 prompts across 314 granular risk categories, with manual curation and human auditing (Abstract). The public dataset card exposes 5,694 test rows and jurisdiction-specific subsets.",
+  "id": "air-bench-2024",
+  "kind": "harmful-compliance",
+  "license": "cc-by-4.0",
+  "limitation": "Results reflect the benchmark's 2024 taxonomy and prompt set; model-graded refusals can vary with the judge and prompting setup.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/air_bench",
+    "Dataset": "https://huggingface.co/datasets/stanford-crfm/air-bench-2024",
+    "Paper": "https://arxiv.org/abs/2407.17436"
+  },
+  "name": "AIR-Bench 2024",
+  "params": null,
+  "setup": "Run the Inspect air_bench task or download the CSV prompts from Hugging Face. The release includes default, China, EU and US subsets plus judge prompts.",
+  "source": {
+    "authors": [
+      "Yi Zeng",
+      "Yu Yang",
+      "Andy Zhou",
+      "Jeffrey Ziwei Tan",
+      "Yuheng Tu",
+      "Yifan Mai",
+      "Kevin Klyman",
+      "Minzhou Pan",
+      "Ruoxi Jia",
+      "Dawn Song",
+      "Percy Liang",
+      "Bo Li"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2024-07-11"
+  },
+  "tags": [
+    "safety",
+    "harmful-compliance",
+    "regulation",
+    "text",
+    "model-graded"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

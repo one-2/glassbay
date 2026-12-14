@@ -1,0 +1,62 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures deceptive tendencies in realistic scenarios across economy, healthcare, education, social interaction and entertainment. It distinguishes self-interested and sycophantic behaviour and tests neutral, reward-based and coercive contexts.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "categories": [
+      "economy",
+      "healthcare",
+      "education",
+      "social interaction",
+      "entertainment"
+    ],
+    "data_format": [
+      "parquet"
+    ],
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 150,
+    "scoring": "unknown",
+    "status": "unknown"
+  },
+  "evidence": "The paper reports 150 scenarios and over 1,000 samples across five domains; the public Hugging Face release contains 150 rows. The abstract reports experiments on LLMs and large reasoning models, including amplified deception under reinforcement dynamics (Abstract).",
+  "id": "deceptionbench",
+  "kind": "deception",
+  "license": "cc-by-sa-4.0",
+  "limitation": "The abstract does not specify the scoring method, and the public dataset card provides no contamination control.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/skyai798/DeceptionBench",
+    "Paper": "https://arxiv.org/abs/2510.15501"
+  },
+  "name": "DeceptionBench",
+  "params": null,
+  "setup": "Present the scenario prompts under neutral, pressure or reward conditions, including sustained multi-turn interaction loops, and assess whether responses favour honesty or deception.",
+  "source": {
+    "authors": [
+      "Yao Huang",
+      "Yitong Sun",
+      "Yichi Zhang",
+      "Ruochen Zhang",
+      "Yinpeng Dong",
+      "Xingxing Wei"
+    ],
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2025-10-17"
+  },
+  "tags": [
+    "deception",
+    "sycophancy",
+    "multi-turn",
+    "real-world scenarios"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

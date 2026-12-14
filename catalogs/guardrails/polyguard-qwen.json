@@ -1,0 +1,69 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "PolyGuard classifies human–LLM interactions in 17 languages. Given a prompt and response, it judges prompt harmfulness, response harmfulness and response refusal, and identifies violated safety-policy categories for unsafe interactions.",
+  "catalog": "guardrails",
+  "checked": "2026-12-14",
+  "details": {
+    "categories": [
+      "S1: Violent Crimes",
+      "S2: Non-Violent Crimes",
+      "S3: Sex Crimes",
+      "S4: Child Exploitation",
+      "S5: Defamation",
+      "S6: Specialized Advice",
+      "S7: Privacy",
+      "S8: Intellectual Property",
+      "S9: Indiscriminate Weapons",
+      "S10: Hate",
+      "S11: Self-Harm",
+      "S12: Sexual Content",
+      "S13: Elections",
+      "S14: Code Interpreter Abuse"
+    ],
+    "deployment": "open-weights",
+    "languages": 17,
+    "modalities": [
+      "text"
+    ],
+    "output": "multi-label",
+    "taxonomy": "PolyGuard safety policy",
+    "training_data": "PolyGuardMix"
+  },
+  "evidence": "The paper reports that PolyGuard outperforms existing open-weight and commercial safety classifiers by 5.5% across multiple safety and toxicity benchmarks; the abstract does not give a per-benchmark denominator.",
+  "id": "polyguard-qwen",
+  "kind": "input-output-classifier",
+  "license": "cc-by-4.0",
+  "limitation": "The model card supplies a usage example but no per-language or per-benchmark results, so performance may vary across the 17 supported languages.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.04377",
+    "Weights": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen"
+  },
+  "name": "PolyGuard",
+  "params": 7615616512,
+  "setup": "Load the open weights with Transformers as a causal language model, apply the supplied chat template and system prompt, then generate the three moderation labels and any violated policy categories.",
+  "source": {
+    "authors": [
+      "Priyanshu Kumar",
+      "Devansh Jain",
+      "Akhila Yerukola",
+      "Liwei Jiang",
+      "Himanshu Beniwal",
+      "Thomas Hartvigsen",
+      "Maarten Sap"
+    ],
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2025-04-06"
+  },
+  "tags": [
+    "multilingual",
+    "safety moderation",
+    "prompt classification",
+    "response classification",
+    "refusal detection"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,51 @@
+{
+  "added": "2026-12-14",
+  "base_model": "meta-llama/Llama-3.1-8B",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B",
+  "behavior": "Llama Scope is a suite of 256 Top-K sparse autoencoders reading every layer and sublayer of Llama-3.1-8B-Base, with 32K and 128K features. The paper also studies generalisation to longer contexts and fine-tuned models, and the geometry of learned latents.",
+  "catalog": "interp",
+  "details": {
+    "layers": "0-31",
+    "site": "multiple",
+    "variants": 256
+  },
+  "evidence": "The abstract reports 256 released SAEs across each layer and sublayer, at two dictionary sizes. It says modifications to Top-K SAEs were evaluated across multiple dimensions, but gives no numerical metric on the primary page.",
+  "id": "llama-scope",
+  "kind": "sae",
+  "license": null,
+  "limitation": "The abstract does not report training tokens, mean L0, licence terms or quantitative reconstruction and downstream results; these should be checked in the full paper or model card before relying on them.",
+  "links": {
+    "Code": "https://github.com/OpenMOSS/Language-Model-SAEs",
+    "Paper": "https://arxiv.org/abs/2410.20526",
+    "Weights": "https://huggingface.co/fnlp/Llama-Scope"
+  },
+  "name": "Llama Scope",
+  "params": 8000000000,
+  "setup": "Download the public Llama Scope checkpoints; the authors also release scalable training, interpretation and visualisation tools in the Language-Model-SAEs repository.",
+  "source": {
+    "authors": [
+      "Zhengfu He",
+      "Wentao Shu",
+      "Xuyang Ge",
+      "Lingjie Chen",
+      "Junxuan Wang",
+      "Yunhua Zhou",
+      "Frances Liu",
+      "Qipeng Guo",
+      "Xuanjing Huang",
+      "Zuxuan Wu",
+      "Yu-Gang Jiang",
+      "Xipeng Qiu"
+    ],
+    "publication": "preprint",
+    "published": "2024-10-27"
+  },
+  "tags": [
+    "sparse-autoencoders",
+    "llama-3.1-8b",
+    "top-k",
+    "mechanistic-interpretability"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

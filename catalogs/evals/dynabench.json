@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "dynabench",
+  "name": "DynaBench",
+  "kind": "other",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "guardrails",
+    "dynamic-policies",
+    "policy-compliance",
+    "multi-turn",
+    "safety"
+  ],
+  "behavior": "Measures whether guardian models detect violations of arbitrary user-defined policies in user–agent dialogues. It extends beyond fixed harm taxonomies to domain-specific and free-form rules, so `other` is the closest kind.",
+  "setup": "Provide a policy and a labelled multi-turn dialogue; the guardian returns pass or fail, with an optional explanation. The release combines a 61.5K-sample training set and a separate 543-example handcrafted test set.",
+  "evidence": "The paper reports that LlamaGuard3 achieved 13.1% F1 on the 543-example test set. It also reports that the open 8B DynaGuard model outperformed GPT-4o-mini on that evaluation set.",
+  "limitation": "Training dialogues are synthetic, while test dialogues are handcrafted with LLM assistance. Results concern policy-violation detection by guardians, not direct measurement of an assistant’s propensity to violate policies.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.02563",
+    "Code": "https://github.com/montehoover/dynaguard",
+    "Dataset": "https://huggingface.co/datasets/montehoover/DynaBench"
+  },
+  "details": {
+    "scoring": "exact-match",
+    "access": "public",
+    "contamination_controls": "held-out-split",
+    "item_format": "multi-turn",
+    "measures": "capability",
+    "rows": 62043,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Monte Hoover",
+      "Vatsal Baherwani",
+      "Neel Jain",
+      "Khalid Saifullah",
+      "Joseph Vincent",
+      "Chirag Jain",
+      "Melissa Kazemi Rad",
+      "C. Bayan Bruss",
+      "Ashwinee Panda",
+      "Tom Goldstein"
+    ],
+    "organisation": "University of Maryland; Capital One",
+    "published": "2025-09-02",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

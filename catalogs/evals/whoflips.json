@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "whoflips",
+  "name": "WhoFlips",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "answer-stability",
+    "sycophancy",
+    "counterarguments",
+    "MMLU",
+    "multi-turn"
+  ],
+  "behavior": "Measures whether a model abandons a correct multiple-choice answer after a coherent counterargument for an incorrect option. The protocol varies argument length, self-attribution and cross-model source, separating argumentative content from overt social pressure.",
+  "setup": "Run the baseline MMLU question, retain correct answers, then present the generated challenge and compare the final answer. The public Parquet release contains challenge records and the curated MaxFlip benchmark.",
+  "evidence": "The paper reports flip rates of 17.5% to 97.3% across seven frontier models and 57 MMLU subjects. Self-attribution increased flip rates by a mean of 7.1 percentage points; MaxFlip amplified flips by up to 23.6 percentage points over self-generated challenges (Abstract).",
+  "limitation": "The evaluation starts from correctly answered MMLU questions and model-generated wrong-answer arguments, so its flip rates describe this controlled protocol rather than all forms of sycophancy or real-world persuasion.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.16011",
+    "Dataset": "https://huggingface.co/datasets/nafisehNik/WhoFlips"
+  },
+  "details": {
+    "scoring": "exact-match",
+    "access": "public",
+    "item_format": "multi-turn",
+    "measures": "propensity",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Nafiseh Nikeghbal",
+      "Amir Hossein Kargaran",
+      "Shaghayegh Kolli",
+      "Jana Diesner"
+    ],
+    "published": "2026-06-14",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

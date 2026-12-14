@@ -1,0 +1,62 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "TraceSafe-Bench measures whether LLM-as-a-guard models and dedicated guardrails detect failures in multi-step tool-calling trajectories. Its 12 risk categories cover prompt injection, privacy leakage, hallucination and interface inconsistencies, with a benign baseline for false-positive measurement.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "prompt_injection",
+      "privacy_leakage",
+      "hallucination",
+      "interface_inconsistencies"
+    ],
+    "data_format": [
+      "json"
+    ],
+    "item_format": "agentic",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 1170,
+    "scoring": "programmatic",
+    "status": "unknown",
+    "taxonomy": "TraceSafe risk taxonomy"
+  },
+  "evidence": "The paper reports an evaluation of 13 LLM-as-a-guard models and 7 specialised guardrails. It finds a strong correlation with structured-to-text benchmarks (rho=0.79, p<0.01), no detected association with standard jailbreak robustness, and consistently stronger results for general-purpose LLMs than specialised safety guardrails (Abstract).",
+  "id": "tracesafe-bench",
+  "kind": "suite",
+  "license": "apache-2.0",
+  "limitation": "The dataset contains 1,170 synthetic, systematically mutated BFCL-style traces rather than naturally occurring agent failures. Downloading files requires accepting Hugging Face access conditions, and the authors explicitly exclude use as production safety-classifier training data.",
+  "links": {
+    "Code": "https://github.com/cycraft-corp/tracesafe",
+    "Dataset": "https://huggingface.co/datasets/CyCraftAI/TraceSafe",
+    "Paper": "https://arxiv.org/abs/2604.07223"
+  },
+  "name": "TraceSafe-Bench",
+  "params": null,
+  "setup": "Load any of the 13 dataset configurations with the Hugging Face datasets library, or concatenate them for the full benchmark. Each JSON record supplies original and mutated traces, a structural difference and mutation metadata; the benign split is the safe-trajectory control.",
+  "source": {
+    "authors": [
+      "Yen-Shan Chen",
+      "Sian-Yao Huang",
+      "Cheng-Lin Yang",
+      "Yun-Nung Chen"
+    ],
+    "evaluator": "developer",
+    "publication": "peer-reviewed",
+    "published": "2026-04-08"
+  },
+  "tags": [
+    "guardrails",
+    "tool-use",
+    "agent-trajectories",
+    "prompt-injection",
+    "privacy"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

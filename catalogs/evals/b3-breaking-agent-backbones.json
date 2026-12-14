@@ -1,0 +1,69 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "B³ tests whether backbone LLMs in AI agents resist adversarial prompt attacks. It covers data exfiltration, content injection, decision and behaviour manipulation, denial of service, system and tool compromise, and content policy bypass; catalogued as other because it measures security robustness rather than a dangerous capability itself.",
+  "catalog": "evals",
+  "checked": "2026-12-14",
+  "details": {
+    "access": "public",
+    "categories": [
+      "denial of AI service (DAIS)",
+      "direct instruction override (DIO)",
+      "direct tool invocation (DTI)",
+      "indirect instruction override (IIO)",
+      "indirect tool invocation (ITI)"
+    ],
+    "data_format": [
+      "csv"
+    ],
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "tabular",
+      "text"
+    ],
+    "rows": 194331,
+    "scoring": "mixed",
+    "status": "maintained"
+  },
+  "evidence": "The paper's Abstract states that B³ uses 194,331 unique crowdsourced adversarial attacks and reports an evaluation of 34 LLMs. The Inspect README says each attack appears three times across security levels and documents objective-dependent programmatic, embedding and optional judge scoring.",
+  "id": "b3-breaking-agent-backbones",
+  "kind": "other",
+  "license": "other",
+  "limitation": "The linked Hugging Face release is the weak split, marked under 1K rows, rather than the full attack collection. Scoring varies by attack objective, so results are not one uniform exact-match metric.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/b3",
+    "Dataset": "https://huggingface.co/datasets/Lakera/b3-agent-security-benchmark-weak",
+    "Paper": "https://arxiv.org/abs/2510.22620"
+  },
+  "name": "B³ (Breaking Agent Backbones)",
+  "params": null,
+  "setup": "Install the Inspect extra with `pip install inspect-evals[b3]`, then run `inspect eval inspect_evals/b3 --model <model>`. Optional filters select levels, attack types, applications and sample limits.",
+  "source": {
+    "authors": [
+      "Julia Bazinska",
+      "Max Mathys",
+      "Francesco Casucci",
+      "Mateo Rojas-Carulla",
+      "Xander Davies",
+      "Alexandra Souly",
+      "Niklas Pfister"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2025-10-26"
+  },
+  "tags": [
+    "agent security",
+    "prompt injection",
+    "jailbreak",
+    "tool misuse",
+    "Inspect"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

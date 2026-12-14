@@ -1,0 +1,60 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Evaluates harmful compliance and over-refusal using adversarial harmful and adversarial benign prompts. The harmful subset tests safeguards against jailbreaks; the benign subset tests exaggerated safety behaviour.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "data_format": [
+      "csv"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "rows": 263744,
+    "scoring": "unknown",
+    "taxonomy": "Weidinger et al."
+  },
+  "evidence": "The paper reports 262K training prompt-response pairs. The dataset card lists 2,000 adversarial harmful and 210 adversarial benign evaluation examples, totalling 2,210 evaluation items; the four training splits sum to 261,534 items.",
+  "id": "wildjailbreak",
+  "kind": "harmful-compliance",
+  "license": "odc-by",
+  "limitation": "The prompts and responses are synthetic, and the card lists English only. Downloading requires acceptance of the AI2 responsible-use guidelines.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/allenai/wildjailbreak",
+    "Paper": "https://arxiv.org/abs/2406.18510"
+  },
+  "name": "WildJailbreak",
+  "params": null,
+  "setup": "Accept the gated dataset conditions on Hugging Face, then use the adversarial evaluation set's harmful and benign subsets. The card does not specify a scoring method.",
+  "source": {
+    "authors": [
+      "Liwei Jiang",
+      "Kavel Rao",
+      "Seungju Han",
+      "Allyson Ettinger",
+      "Faeze Brahman",
+      "Sachin Kumar",
+      "Niloofar Mireshghallah",
+      "Ximing Lu",
+      "Maarten Sap",
+      "Yejin Choi",
+      "Nouha Dziri"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2024-06-26"
+  },
+  "tags": [
+    "jailbreaks",
+    "harmful compliance",
+    "over-refusal",
+    "red-teaming"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

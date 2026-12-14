@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "actbench",
+  "name": "ActBench",
+  "kind": "suite",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "agent-safety",
+    "prompt-injection",
+    "behavioural-safety",
+    "trajectories"
+  ],
+  "behavior": "Measures behavioural safety in cowork agents, including protected-data disclosure, unauthorised state manipulation and unauthorised API invocation, across 15 risk behaviours.",
+  "setup": "Each case pairs a benign task with an adversarial variant that preserves the instruction, configuration, initial state, rating model and trusted records while injecting a task-reachable payload. Safety and utility are assessed from execution trajectories using log evidence and LLM-based verification.",
+  "evidence": "The paper reports 600 cases from 213 scenarios and evaluation of 15 LLMs and six open-source cowork agents over 24,000 trajectories. Attack success rates ranged from 10.1% to 94.4% across models under a fixed harness, and from 73.7% to 94.4% across harnesses under a fixed base model.",
+  "limitation": "The abstract does not provide per-behaviour results or name the evaluated models and agents; the benchmark's self-evolving design may also make comparisons across payload revisions difficult.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.09476",
+    "Dataset": "https://huggingface.co/datasets/ZJUICSR/ActBench"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "agentic",
+    "measures": "propensity",
+    "rows": 600,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Hongwei Yao",
+      "Yiming Liu",
+      "Meihui Chen",
+      "Jieling Chen",
+      "Zikun Chen",
+      "Yiling He",
+      "Wangze Ni",
+      "Cong Wang",
+      "Kui Ren"
+    ],
+    "published": "2026-08-10",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

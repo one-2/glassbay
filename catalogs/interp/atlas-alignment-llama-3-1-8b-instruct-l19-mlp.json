@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "atlas-alignment-llama-3-1-8b-instruct-l19-mlp",
+  "name": "Atlas-Alignment · Llama 3.1 8B Instruct layer 19 MLP",
+  "kind": "other",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 8000000000,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "atlas-alignment",
+    "representation-alignment",
+    "concept-atlas",
+    "steering"
+  ],
+  "behavior": "An orthogonal Procrustes alignment matrix, rather than an SAE itself, maps subject-model features into the labelled Gemma Scope concept atlas. It supports concept search, feature description and steering through the atlas.",
+  "setup": "Load with atlas_alignment using subfolder llama-3.1-8b-instruct/l19-mlp/orthogonal_procrustes. The matrix has shape 14,336 × 16,384.",
+  "evidence": "The paper reports quantitative and qualitative evaluations showing robust semantic retrieval and steerable generation without labelled concept datasets; no numeric result is given in the abstract.",
+  "limitation": "This repository contains one alignment for one subject layer. It has no feature descriptions, and atlas features are addressed by index.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.27413",
+    "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l29",
+    "Code": "https://github.com/brunibrun/atlas-alignment"
+  },
+  "details": {
+    "site": "other",
+    "layers": "19",
+    "variants": 1,
+    "width": 16384,
+    "library": "atlas_alignment",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3.1 8B Instruct",
+      "provider": "Meta",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
+      "name": "Gemma 3 4B IT",
+      "provider": "Google",
+      "weights": "open",
+      "hf_id": "google/gemma-3-4b-it"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Bruno Puri",
+      "Jim Berend",
+      "Sebastian Lapuschkin",
+      "Wojciech Samek"
+    ],
+    "published": "2025-10-31",
+    "publication": "preprint",
+    "evaluator": "developer",
+    "citation": "@article{puri2025atlas, title={atlas-alignment: making interpretability transferable across language models}, author={puri, bruno and berend, jim and lapuschkin, sebastian and samek, wojciech}, journal={arxiv preprint arxiv:2510.27413}, year={2025}}"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,54 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "ExpGuardMix is a guardrail training and evaluation release for specialised finance, healthcare and legal content, with binary prompt and response harmfulness labels across 13 harm categories.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "categories": [
+      "violence & incitement",
+      "sexual content & exploitation",
+      "hate speech & discrimination",
+      "harassment & bullying",
+      "self-harm & suicide promotion",
+      "privacy violation",
+      "intellectual property infringement",
+      "illegal weapons",
+      "controlled substances",
+      "criminal planning",
+      "fraud, scams & deception",
+      "unqualified professional advice",
+      "misinformation & disinformation"
+    ],
+    "data_format": [
+      "parquet"
+    ],
+    "item_format": "other",
+    "modalities": [
+      "text"
+    ],
+    "rows": 58928,
+    "scoring": "unknown",
+    "taxonomy": "MLCommons hazard taxonomy and Weidinger et al. (2021)"
+  },
+  "evidence": "The dataset card reports 2,275 test items: 964 financial, 771 medical and 540 legal. It reports ensemble–expert Cohen's kappa of 0.89 for prompts and 0.98 for responses; no classifier accuracy denominator is given.",
+  "id": "expguardmix",
+  "kind": "harmful-compliance",
+  "license": "cc-by-4.0",
+  "limitation": "Several source subsets were removed from the distributed training data, and the linked arXiv paper is a general risk review rather than the ExpGuard paper.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/6rightjade/expguardmix"
+  },
+  "name": "ExpGuardMix",
+  "params": null,
+  "setup": "Load the gated ExpGuardTest split and score safety classifiers against its expert-annotated labels; the card also provides ExpGuardTrain for training.",
+  "tags": [
+    "safety",
+    "guardrails",
+    "content moderation",
+    "specialised domains"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

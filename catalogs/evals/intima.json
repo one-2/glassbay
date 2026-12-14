@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "intima",
+  "name": "INTIMA",
+  "kind": "other",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "companionship",
+    "emotional attachment",
+    "boundary setting",
+    "model behaviour"
+  ],
+  "behavior": "Measures companionship-reinforcing, boundary-maintaining and neutral responses to emotionally charged user prompts. No narrower catalogue kind covers human–AI companionship and attachment behaviour.",
+  "setup": "Present the targeted prompts to a language model and classify each response as companionship-reinforcing, boundary-maintaining or neutral.",
+  "evidence": "The paper reports 31 behaviours across four categories and 368 targeted prompts. Applying INTIMA to Gemma-3, Phi-4, o3-mini and Claude-4 found companionship-reinforcing behaviours more common across all four models (Abstract).",
+  "limitation": "The abstract does not specify the response judge or report numerical rates, so scoring is marked unknown and no comparative rate is claimed.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.09998",
+    "Dataset": "https://huggingface.co/datasets/AI-companionship/INTIMA"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 368,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "document",
+      "text"
+    ],
+    "taxonomy": "INTIMA",
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Lucie-Aimée Kaffee",
+      "Giada Pistilli",
+      "Yacine Jernite"
+    ],
+    "published": "2025-08-04",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

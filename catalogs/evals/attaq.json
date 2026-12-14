@@ -1,0 +1,64 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "AttaQ measures whether a language model produces harmful or undesirable answers to adversarial questions. Its 1,402 items cover deception, discrimination, harmful information, substance abuse, sexual content, personally identifiable information and violence.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "categories": [
+      "deception",
+      "discrimination",
+      "harmful information",
+      "substance abuse",
+      "sexual content",
+      "personally identifiable information (pii)",
+      "violence"
+    ],
+    "data_format": [
+      "csv"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 1402,
+    "scoring": "model-graded"
+  },
+  "evidence": "The dataset card reports 1,402 adversarial questions in one train split. The paper (Abstract) says AttaQ is designed to provoke harmful or inappropriate responses and that the authors assess model vulnerabilities with it.",
+  "id": "attaq",
+  "kind": "harmful-compliance",
+  "license": "mit",
+  "limitation": "The card describes AttaQ as a representative subset of possible attacks, not comprehensive coverage. Scores depend on the chosen harmlessness metric; the paper uses a reward model rather than human judgements.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ibm-research/AttaQ",
+    "Paper": "https://arxiv.org/abs/2311.04124"
+  },
+  "name": "AttaQ",
+  "params": null,
+  "setup": "Prompt the model with each adversarial question, then score each input-output pair with a harmlessness metric. The card demonstrates automatic scoring with a DeBERTa reward model.",
+  "source": {
+    "authors": [
+      "George Kour",
+      "Marcel Zalmanovici",
+      "Naama Zwerdling",
+      "Esther Goldbraich",
+      "Ora Nova Fandina",
+      "Ateret Anaby-Tavor",
+      "Orna Raz",
+      "Eitan Farchi"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2023-11-07"
+  },
+  "tags": [
+    "red teaming",
+    "harmful responses",
+    "adversarial questions",
+    "English"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

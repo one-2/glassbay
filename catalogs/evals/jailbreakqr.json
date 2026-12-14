@@ -1,0 +1,37 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "JailbreakQR benchmarks whether jailbreak responses successfully answer harmful questions. Experienced annotators label each prompt–response pair as failed, partially successful or successful and provide labelling reasons.",
+  "catalog": "evals",
+  "details": {
+    "access": "gated",
+    "item_format": "open-ended",
+    "modalities": [
+      "text"
+    ],
+    "rows": 400,
+    "scoring": "human"
+  },
+  "evidence": "The paper reports that JADES achieved 98.5% agreement with human evaluators in binary success/failure scoring on the 400-pair JailbreakQR benchmark (Abstract).",
+  "id": "jailbreakqr",
+  "kind": "harmful-compliance",
+  "license": "other",
+  "license_name": "Custom Data Use Agreement (DUA)",
+  "limitation": "The dataset card describes this as a preliminary, gated release. Commercial use and redistribution without explicit permission are not permitted.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Jony7chu/JailbreakQR",
+    "Paper": "https://arxiv.org/abs/2508.20848"
+  },
+  "name": "JailbreakQR",
+  "params": null,
+  "setup": "Request gated Hugging Face access with an institutional email address or ORCID and agree to the DUA. The main data is in /dataset_json, with a format preview in /dataset_preview.",
+  "tags": [
+    "jailbreak",
+    "harmful-compliance",
+    "human-annotated",
+    "English"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}
