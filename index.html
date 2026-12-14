@@ -1,16 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>GlassBay</title>
-  <meta name="description" content="Catalogs of alignment evals, guardrails and classifiers, mechanistic interpretability artifacts, and incident and transcript datasets.">
+  <meta name="description" content="Catalogues of alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, and incident and transcript datasets.">
   <meta name="theme-color" content="#143326">
   <link rel="icon" href="assets/moz.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script defer src="search.js"></script>
 </head>
 <body>
   <div class="top">
@@ -28,6 +29,11 @@
   <main class="doc wrap">
     <h1>GlassBay</h1>
     <p>Four catalogues for AI safety research. Each entry links its source and states its evidence and its limits. Entries come from public sources through scheduled scrapers and a drafting model. A person reviews every entry before it is published.</p>
+    <form class="tabsearch search-all" role="search">
+      <label class="visually-hidden" for="search-all">Search all catalogues</label>
+      <input type="search" id="search-all" name="q" placeholder="Search all catalogues by name, behaviour, ID or tag" autocomplete="off">
+    </form>
+    <div id="search-results" aria-live="polite"></div>
     <ul class="landing">
         <li><a href="evals.html"><b>🧪 Alignment evals</b><span>Benchmarks and test suites that measure alignment-relevant behaviour.</span></a></li>
         <li><a href="guardrails.html"><b>🛡️ Guardrails and classifiers</b><span>Models and rule sets that flag unsafe inputs, outputs or agent actions.</span></a></li>

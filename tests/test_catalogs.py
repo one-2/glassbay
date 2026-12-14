@@ -701,6 +701,7 @@ class Language(unittest.TestCase):
             text = (ROOT / name).read_text()
             if name.endswith(".html"):
                 text = re.sub(r"<script.*?</script>|<style.*?</style>", "", text, flags=re.S)
+                text += " " + " ".join(re.findall(r'(?:content|title|alt|aria-label|placeholder)="([^"]*)"', text))
             words = us_spellings(text)
             if words:
                 found[name] = sorted(set(words))

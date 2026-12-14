@@ -439,3 +439,14 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .landing a:hover { border-color: var(--muted); }
 .landing b { font: 400 1.25rem var(--serif); }
 .landing span { color: var(--muted); font-size: .92rem; }
+
+/* Search all catalogues, landing page only */
+.search-all { margin: 1.5rem 0 .5rem; }
+.search-count { font-size: .82rem; color: var(--muted); margin: .4rem 0; }
+.search-list { list-style: none; padding: 0 !important; margin: 0 0 1.5rem; }
+.search-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.search-list a { display: grid; grid-template-columns: 1fr auto; gap: .1rem .75rem; padding: .55rem .2rem; text-decoration: none; color: var(--ink); }
+.search-list a:hover b { text-decoration: underline; }
+.search-cat { font: 400 .72rem var(--mono); color: var(--muted); white-space: nowrap; }
+.search-text { grid-column: 1 / -1; font-size: .84rem; color: var(--muted); line-height: 1.45; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
