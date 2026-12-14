@@ -490,6 +490,22 @@ class Mass(unittest.TestCase):
         self.assertEqual(len(verdicts), 6)  # Stops when the budget left cannot cover one more lead.
         self.assertEqual(sum("gate" in r for r in capped["candidates"].values()), 6)
 
+    def test_gate_ledger_keeps_its_verdicts_when_the_key_is_refused(self):
+        import catalog_gate, openrouter
+        ledger = {"candidates": {f"https://github.com/example/r{i}": {"review": "agent", "reason": "candidate", "name": f"R{i}", "downloads": 100 - i,
+                                                                   "links": {"Source": f"https://github.com/example/r{i}"}} for i in range(4)}}
+        calls = []
+        def send(body):
+            calls.append(1)
+            if len(calls) == 3:
+                raise openrouter.KeyRefused("OpenRouter HTTP 403: Key limit exceeded")
+            return self.reply()
+        with self.assertRaises(catalog_gate.StageStopped) as caught:
+            catalog_gate.gate_ledger("evals", ledger, "2026-12-14", ["a"], 1.0, 4, known=set(), read=lambda u: self.PAGE, send=send, workers=4)
+        self.assertIn("403", str(caught.exception))
+        self.assertEqual(sum("gate" in r for r in ledger["candidates"].values()), 3)  # The other three verdicts stay.
+        self.assertAlmostEqual(caught.exception.spent, 0.03)
+
     def test_search_ingest_keeps_only_real_unpublished_urls(self):
         import catalog_search
         ledger = {"candidates": {}}

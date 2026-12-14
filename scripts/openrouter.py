@@ -83,6 +83,10 @@ def submit_tool(schema):
                                              "parameters": schema}}
 
 
+class KeyRefused(RuntimeError):
+    """OpenRouter refuses the key (HTTP 401, 402 or 403): the limit is spent or the key is wrong. Retrying cannot help."""
+
+
 def post(body, open_url=urllib.request.urlopen):
     key = os.environ.get("OPENROUTER_API_KEY")
     if not key:
@@ -95,7 +99,8 @@ def post(body, open_url=urllib.request.urlopen):
             return json.loads(response.read())
     except urllib.error.HTTPError as error:
         # urllib hides the body, which says why: a credit limit, an unsupported tool, a provider fault.
-        raise RuntimeError(f"OpenRouter HTTP {error.code}: " + error.read().decode("utf-8", "replace")[:500]) from None
+        message = f"OpenRouter HTTP {error.code}: " + error.read().decode("utf-8", "replace")[:500]
+        raise (KeyRefused if error.code in (401, 402, 403) else RuntimeError)(message) from None
 
 
 def agent(prompt, schema, budget, model=None, read=None, send=None, rates=None, log=None, check=None):
