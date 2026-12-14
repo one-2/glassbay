@@ -4,6 +4,7 @@ One search agent per catalog (OpenRouter web search plus the approved-host fetch
 returns against the Hugging Face, GitHub or arXiv API and drops what does not exist. The scope gate decides scope later.
 """
 import datetime as dt
+import json
 
 from catalog_collect import known_urls
 from common import canonical
@@ -49,11 +50,15 @@ def ingest(ledger, items, day, known, cutoff="0000-00-00", check_fn=check):
     return added
 
 
-def search_catalog(catalog, ledger, day, days, per_catalog, model, budget, focus="", run=run_openrouter, check_fn=check):
-    """One search agent for one catalog. Returns (cost, URLs added)."""
+def search_catalog(catalog, ledger, day, days, per_catalog, model, budget, focus="", run=run_openrouter, check_fn=check, log_path=None):
+    """One search agent for one catalog. Returns (cost, URLs added). With log_path, write the report, the stats and the model log."""
     known = known_urls()
     prompt = prompt_for(day, days, per_catalog, known, catalogs=[catalog], focus=focus)
     report, stats = run(prompt, model, budget)
     cutoff = (dt.date.fromisoformat(day) - dt.timedelta(days=days)).isoformat()
     items = ((report or {}).get("entries") or {}).get(catalog, [])
-    return stats["cost_usd"] or 0.0, ingest(ledger, items, day, known, cutoff, check_fn)
+    added = ingest(ledger, items, day, known, cutoff, check_fn)
+    if log_path:
+        log_path.write_text(json.dumps({"model": model, "report": report, "returned": len(items) if isinstance(items, list) else 0,
+                                        "added": added, "stats": stats}, indent=1, ensure_ascii=False, default=str))
+    return stats["cost_usd"] or 0.0, added

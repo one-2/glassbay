@@ -13,6 +13,9 @@ on:
       draft_usd:
         description: Draft budget in USD
         default: '1'
+      search_model:
+        description: OpenRouter model ID for search. Empty uses the default in scripts/catalog_mass.py.
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -38,8 +41,9 @@ jobs:
           SEARCH: ${{ inputs.search_usd }}
           GATE: ${{ inputs.gate_usd }}
           DRAFT: ${{ inputs.draft_usd }}
+          SEARCH_MODEL: ${{ inputs.search_model }}
         run: |
-          python3 scripts/catalog_mass.py "$RUNNER_TEMP/work" \
+          python3 scripts/catalog_mass.py "$RUNNER_TEMP/work" ${SEARCH_MODEL:+--search-model "$SEARCH_MODEL"} \
             --search-usd "$SEARCH" --gate-usd "$GATE" --draft-usd "$DRAFT" | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()

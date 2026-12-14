@@ -50,7 +50,8 @@ def search_stage(work, catalogs, day, usd, days, count, model, focus):
     try:
         for catalog in catalogs:
             ledger = load(work, catalog)
-            cost, urls = catalog_search.search_catalog(catalog, ledger, day, days, count, model, usd / len(catalogs), focus)
+            cost, urls = catalog_search.search_catalog(catalog, ledger, day, days, count, model, usd / len(catalogs), focus,
+                                                       log_path=work / f"search-{catalog}.json")
             save(work, catalog, ledger)
             spent, added[catalog] = spent + cost, urls
             print(f"search {catalog}: {len(urls)} leads, USD {cost:.3f}", flush=True)
