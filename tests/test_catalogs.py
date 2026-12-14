@@ -515,7 +515,8 @@ class OptionalFields(unittest.TestCase):
     def test_entries_validate_without_new_fields(self):
         from entries import FIELDS
         groups = entries()
-        self.assertEqual(sum(map(len, groups.values())), 11)
+        files = [f for f in (ROOT / "catalogs").glob("*/*.json") if not f.parent.name.startswith("_")]
+        self.assertEqual(sum(map(len, groups.values())), len(files))
         for group in groups.values():
             for entry in group:
                 validate_entry({k: entry[k] for k in FIELDS}, entry["catalog"])

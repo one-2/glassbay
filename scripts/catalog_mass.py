@@ -21,7 +21,7 @@ import catalog_gate
 import catalog_search
 import openrouter
 from catalog_collect import rank
-from entries import ROOT, SPEC
+from entries import PROSE, ROOT, SPEC, australian
 
 SEARCH_MODEL = "moonshotai/kimi-k3.1-pro"
 GATE_MODELS = ["moonshotai/kimi-k3.1-pro", "anthropic/claude-sonnet-5.5"]
@@ -111,12 +111,16 @@ def draft_stage(work, catalogs, day, usd, lead_usd, count, model, draft=catalog_
 
 
 def apply_drafts(work):
-    """Copy every draft in WORK/proposals into catalogs/. Returns the draft IDs."""
+    """Copy every draft in WORK/proposals into catalogs/, with its prose in Australian English. Returns the draft IDs."""
     applied = []
     for path in sorted((work / "proposals").glob("*/*.json")):
         target = ROOT / "catalogs" / path.parent.name / path.name
         target.parent.mkdir(exist_ok=True)
-        shutil.copy(path, target)
+        entry = json.loads(path.read_text())
+        for field in PROSE:
+            if isinstance(entry.get(field), str):
+                entry[field] = australian(entry[field])
+        target.write_text(json.dumps(entry, indent=2, ensure_ascii=False) + "\n")
         applied.append(f"{path.parent.name}/{path.stem}")
     return applied
 

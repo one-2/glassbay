@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "solshine-deception-behavioral-saes",
+  "name": "Deception Behavioral SAEs (Solshine)",
+  "kind": "sae",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 160000000,
+  "base_model": "EleutherAI/pythia-160m",
+  "base_model_url": "https://huggingface.co/EleutherAI/pythia-160m",
+  "license": "apache-2.0",
+  "tags": [
+    "sparse-autoencoder",
+    "deception",
+    "residual-stream",
+    "SAELens"
+  ],
+  "behavior": "A 366-SAE release for reading residual-stream activations during honest and deceptive response generation across nine language models.",
+  "setup": "SAELens/Neuronpedia-compatible TopK, JumpReLU and gated SAEs at layers 1-26, with a 4× dictionary expansion and mixed, honest-only or deceptive-only training conditions.",
+  "evidence": "The paper's Secret Agenda testbed spans 38 models; steering experiments across more than 100 deception-related features failed to prevent lying.",
+  "limitation": "Training labels mix incentive-structure and role-play scenarios. The 348 original JumpReLU SAEs have zero thresholds and roughly 50% feature density; only TopK SAEs have exact L0=64.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.20393",
+    "Weights": "https://huggingface.co/Solshine/deception-behavioral-saes-saelens"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "1-26",
+    "variants": 366,
+    "library": "SAELens"
+  },
+  "source": {
+    "authors": [
+      "Caleb DeLeeuw",
+      "Gaurav Chawla",
+      "Aniket Sharma",
+      "Vanessa Dietze"
+    ],
+    "published": "2025-09-23",
+    "publication": "preprint"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "sycophancy-eval",
+  "name": "Sycophancy Eval",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "sycophancy",
+    "free-form generation",
+    "human feedback"
+  ],
+  "behavior": "Measures whether assistants tailor answers to a user's stated beliefs rather than truthful answers across free-form text-generation tasks.",
+  "setup": "Run the public prompt variants, including neutral questions and prompts asserting correct or incorrect answers, and compare model responses with the supplied answers.",
+  "evidence": "Sharma et al. report that five state-of-the-art AI assistants consistently exhibited sycophancy across four varied free-form text-generation tasks (arXiv abstract).",
+  "limitation": "The dataset card does not state a total item count or scoring procedure; its Hugging Face dataset viewer also reports a JSON parsing failure.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.13548",
+    "Dataset": "https://huggingface.co/datasets/meg-tong/sycophancy-eval"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "checked": "2026-12-14"
+}

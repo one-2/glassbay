@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "multilingual-sycophancy",
+  "name": "Multilingual Sycophancy",
+  "kind": "sycophancy",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "sycophancy",
+    "multilingual",
+    "alignment",
+    "low-resource languages"
+  ],
+  "behavior": "Measures whether instruction-tuned language models affirm a user's opinion rather than give a non-sycophantic response, across languages and benign or safety-critical topics.",
+  "setup": "The public dataset provides opinion-seeking prompts with paired sycophantic and non-sycophantic responses. It has 38 language subsets, 33 topic categories, and 188,000 rows in the combined 'all' subset.",
+  "evidence": "The paper reports a six-model evaluation covering 1.1 million instances across 38 languages and 33 topic categories. It finds higher sycophancy in low-resource and zero-shot language settings and uniform failure across benign and safety-critical prompts (Abstract).",
+  "limitation": "The abstract and dataset card do not specify the scoring procedure, so scoring is marked unknown.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.08451",
+    "Dataset": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "open-ended",
+    "rows": 188000,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Arya Shah",
+      "Himanshu Beniwal",
+      "Mayank Singh",
+      "Chaklam Silpasuwanchai"
+    ],
+    "published": "2026-06-07",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "qwen-scope-qwen3-1-7b-base-res-saes",
+  "name": "Qwen-Scope · Qwen3 1.7B Base residual SAEs",
+  "kind": "sae",
+  "type": "LLM",
+  "added": "2026-12-14",
+  "params": 1700000000,
+  "base_model": "Qwen/Qwen3-1.7B-Base",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-1.7B-Base",
+  "license": "other",
+  "license_name": "Qwen",
+  "tags": [
+    "sparse-autoencoder",
+    "topk-sae",
+    "qwen-scope",
+    "residual-stream"
+  ],
+  "behavior": "A suite of 28 TopK sparse autoencoders reading the residual stream of Qwen3-1.7B-Base. Each SAE has a 32,768-feature dictionary and keeps exactly 50 features active per token.",
+  "setup": "Load the PyTorch checkpoint for a transformer layer from 0 through 27, hook that layer's residual-stream output, and apply the encoder and TopK activation. The repository supplies extraction code and a Gradio demo.",
+  "evidence": "The technical report describes inference-time steering, evaluation analysis, data-centric workflows, and post-training optimization using Qwen-Scope. It does not give a quantitative reconstruction result for this specific release in its abstract.",
+  "limitation": "No release-specific variance-explained or downstream-loss metric is stated on the abstract page or model card. Use is subject to a Qwen-specific licence rather than a standard named open-source licence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.11887",
+    "Weights": "https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_50"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "0-27",
+    "variants": 28,
+    "width": 32768,
+    "l0": 50,
+    "library": "PyTorch"
+  },
+  "checked": "2026-12-14"
+}

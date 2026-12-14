@@ -63,7 +63,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; }
 }
 .brand { font: 500 1.1rem var(--serif); text-decoration: none; letter-spacing: -.01em; }
 .top header nav { display: flex; gap: clamp(.8rem, 2vw, 1.6rem); overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
-.brand { white-space: nowrap; }
+.brand { white-space: nowrap; display: inline-flex; align-items: center; gap: .45rem; }
+.brand-mark { flex: none; }
 .top header nav a { font-size: .9rem; text-decoration: none; color: var(--forest-muted); padding-block: .75rem; }
 .top header nav a:hover, .top header nav [aria-current] { color: var(--forest-ink); }
 body:not(.home) > .top { position: sticky; top: 0; z-index: 20; overflow: visible; }
