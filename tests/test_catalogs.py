@@ -154,17 +154,24 @@ class Results(unittest.TestCase):
         return {"evals": [fixture("evals")]}
 
     def records(self):
-        return json.loads((FIXTURES / "results/testdata-evals.json").read_text())
+        return json.loads((FIXTURES / "results/evals/testdata-evals.json").read_text())
 
     def test_fixture_results_validate(self):
         from entries import results
-        self.assertEqual(len(results(self.groups(), FIXTURES / "results")["testdata-evals"]), 2)
+        self.assertEqual(len(results(self.groups(), FIXTURES / "results")["evals/testdata-evals"]), 3)
 
     def test_rejects_bad_records(self):
         from entries import check_result
         cases = {
-            "no n": lambda r: r.pop("n"),
+            "no role": lambda r: r.pop("role"),
+            "bad role": lambda r: r.update(role="judgement"),
             "n zero": lambda r: r.update(n=0),
+            "n set, no n_unit": lambda r: r.update(n_unit=None),
+            "n text": lambda r: r.update(n="48"),
+            "spread_note too long": lambda r: r.update(spread_note="x" * 201),
+            "setting too long": lambda r: r.update(setting="x" * 301),
+            "judge too long": lambda r: r.update(judge="x" * 201),
+            "judge not text": lambda r: r.update(judge=5),
             "spread reversed": lambda r: r["spread"].update(low=0.9, high=0.1),
             "no locator": lambda r: r.pop("locator"),
             "bad higher_is": lambda r: r.update(higher_is="up"),
@@ -177,13 +184,69 @@ class Results(unittest.TestCase):
             with self.assertRaises(ValueError, msg=label):
                 check_result(rec)
 
-    def test_rejects_results_for_unknown_eval(self):
+    def test_n_may_be_null(self):
+        from entries import check_result
+        for n_unit in (None, "runs"):
+            rec = self.records()[0]
+            rec.update(n=None, n_unit=n_unit)
+            check_result(rec)
+        rec = self.records()[0]
+        rec.pop("n"), rec.pop("n_unit")
+        check_result(rec)
+
+    def test_spread_note_setting_and_judge(self):
+        from entries import check_result
+        rec = self.records()[2]
+        self.assertIsNone(rec["n"])
+        self.assertEqual(rec["spread_note"], "approx. 95% CI [0.4, 0.6]")
+        check_result(rec)
+        rec.update(spread_note="x" * 200, setting="y" * 300, judge="z" * 200)
+        check_result(rec)
+        rec.update(spread_note=None, setting=None, judge=None)
+        check_result(rec)
+
+    def test_every_role_is_accepted(self):
+        from entries import check_result
+        for role in SPEC["shared_enums"]["result_role"]:
+            rec = self.records()[0]
+            rec["role"] = role
+            check_result(rec)
+        self.assertEqual(SPEC["shared_enums"]["result_role"], ["eval", "guardrail", "judge", "attack", "model"])
+
+    def test_rejects_results_for_unknown_entry(self):
         import tempfile
         from entries import results
         with tempfile.TemporaryDirectory() as folder:
-            (Path(folder) / "testdata-no-such-eval.json").write_text(json.dumps(self.records()))
+            (Path(folder) / "evals").mkdir()
+            (Path(folder) / "evals/testdata-no-such-eval.json").write_text(json.dumps(self.records()))
             with self.assertRaises(ValueError):
                 results(self.groups(), Path(folder))
+
+    def test_rejects_results_outside_a_catalogue_folder(self):
+        import tempfile
+        from entries import results
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "testdata-evals.json").write_text(json.dumps(self.records()))
+            with self.assertRaises(ValueError):
+                results(self.groups(), Path(folder))
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "nowhere").mkdir()
+            (Path(folder) / "nowhere/testdata-evals.json").write_text(json.dumps(self.records()))
+            with self.assertRaises(ValueError):
+                results(self.groups(), Path(folder))
+
+    def test_results_live_under_the_catalogue_folder(self):
+        import tempfile
+        from entries import results
+        groups = {"evals": [fixture("evals")], "guardrails": [fixture("guardrails")]}
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / "guardrails").mkdir()
+            rec = self.records()[0]
+            rec["role"] = "guardrail"
+            (Path(folder) / "guardrails/testdata-guardrails.json").write_text(json.dumps([rec]))
+            self.assertEqual(list(results(groups, Path(folder))), ["guardrails/testdata-guardrails"])
+            with self.assertRaises(ValueError):
+                results({"evals": groups["evals"], "guardrails": []}, Path(folder))
 
 
 class HuggingFaceCards(unittest.TestCase):
@@ -213,15 +276,20 @@ class HuggingFaceCards(unittest.TestCase):
 
     def test_readme_shows_results_with_n_and_spread(self):
         from hf_cards import readme
-        text = readme(fixture("evals"), json.loads((FIXTURES / "results/testdata-evals.json").read_text()))
+        text = readme(fixture("evals"), json.loads((FIXTURES / "results/evals/testdata-evals.json").read_text()))
         self.assertIn("48 runs", text)
         self.assertIn("ci95 0.32 to 0.52", text)
+        self.assertIn("approx. 95% CI [0.4, 0.6]", text)
+        self.assertIn("| ? |", text)
 
-    def test_eval_results_need_hf_id_and_benchmark(self):
+    def test_eval_results_need_role_eval_n_hf_id_and_benchmark(self):
         from hf_cards import eval_results
-        records = json.loads((FIXTURES / "results/testdata-evals.json").read_text())
+        records = json.loads((FIXTURES / "results/evals/testdata-evals.json").read_text())
         out = eval_results(fixture("evals"), records)
         self.assertEqual([model for model, _ in out], ["testdata/model-a"])
+        for extra in ({"role": "judge"}, {"n": None, "n_unit": None}):
+            changed = self.records_copy(records, **extra)
+            self.assertEqual(eval_results(fixture("evals"), changed), [])
         for _, rec in out:
             self.assertLessEqual(set(rec), {"dataset", "value", "verifyToken", "date", "source", "notes"})
             self.assertLessEqual(set(rec["dataset"]), {"id", "task_id", "revision"})
@@ -230,6 +298,12 @@ class HuggingFaceCards(unittest.TestCase):
         no_benchmark = fixture("evals")
         no_benchmark["details"].pop("hf_benchmark")
         self.assertEqual(eval_results(no_benchmark, records), [])
+
+    @staticmethod
+    def records_copy(records, **change):
+        """Records whose first item has hf_id set and the change applied. The other items stay as they are."""
+        first = {**json.loads(json.dumps(records[0])), **change}
+        return [first]
 
     def test_huggingface_hub_reads_the_readme(self):
         try:
@@ -257,10 +331,10 @@ class HuggingFaceCards(unittest.TestCase):
     def test_eval_results_files_are_per_model(self):
         import tempfile
         from hf_cards import write
-        records = json.loads((FIXTURES / "results/testdata-evals.json").read_text())
+        records = json.loads((FIXTURES / "results/evals/testdata-evals.json").read_text())
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder)
-            self.assertEqual(write({"evals": [fixture("evals")]}, {"testdata-evals": records}, out), (1, 1))
+            self.assertEqual(write({"evals": [fixture("evals")]}, {"evals/testdata-evals": records}, out), (1, 1))
             files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*.yaml"))
             self.assertEqual(files, ["cards/models/testdata/model-a/.eval_results/glassbay-testdata-evals.yaml"])
 

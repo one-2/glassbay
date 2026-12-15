@@ -245,10 +245,11 @@ def entries():
 
 def check_result(rec):
     """One per-model result record. It uses the Hugging Face eval-results keys, plus GlassBay extensions."""
-    keys = {"model", "dataset", "metric", "value", "unit", "higher_is", "n", "n_unit", "spread", "date", "source", "locator", "notes"}
+    keys = {"model", "dataset", "metric", "value", "unit", "higher_is", "role", "n", "n_unit", "spread", "spread_note", "setting", "judge",
+            "date", "source", "locator", "notes"}
     if not isinstance(rec, dict) or set(rec) - keys:
         raise ValueError(f"A result may only use: {sorted(keys)}")
-    for key in ("model", "dataset", "metric", "value", "n", "n_unit", "source", "locator"):
+    for key in ("model", "dataset", "metric", "value", "role", "source", "locator"):
         if rec.get(key) is None:
             raise ValueError(f"result.{key} is required")
     model, dataset, source = rec["model"], rec["dataset"], rec["source"]
@@ -261,12 +262,23 @@ def check_result(rec):
     if not (isinstance(source, dict) and set(source) <= {"url", "name", "user"} and text(source.get("url"), 500)
             and urlsplit(source["url"]).scheme == "https"):
         raise ValueError("result.source needs an HTTPS url, and may have name and user")
-    if not text(rec["metric"]) or not text(rec["n_unit"], 50) or not text(rec["locator"]):
-        raise ValueError("result.metric, n_unit and locator must be short strings")
+    if not text(rec["metric"]) or not text(rec["locator"]):
+        raise ValueError("result.metric and locator must be short strings")
+    if rec["role"] not in ENUMS["result_role"]:
+        raise ValueError(f"result.role must be one of {ENUMS['result_role']}")
     if type(rec["value"]) not in (int, float):
         raise ValueError("result.value must be a number")
-    if type(rec["n"]) is not int or rec["n"] <= 0:
-        raise ValueError("result.n must be a positive integer")
+    # n is null when the source does not state it. n_unit is then optional too.
+    if rec.get("n") is None:
+        if not maybe(rec.get("n_unit"), lambda v: text(v, 50)):
+            raise ValueError("result.n_unit must be a short string or null")
+    elif type(rec["n"]) is not int or rec["n"] <= 0:
+        raise ValueError("result.n must be a positive integer or null")
+    elif not text(rec.get("n_unit"), 50):
+        raise ValueError("result.n_unit is required when n is set")
+    for key, limit in (("spread_note", 200), ("setting", 300), ("judge", 200)):
+        if not maybe(rec.get(key), lambda v: text(v, limit)):
+            raise ValueError(f"result.{key} must be a string of at most {limit} characters, or null")
     if "higher_is" in rec and rec["higher_is"] not in ENUMS["higher_is"]:
         raise ValueError(f"result.higher_is must be one of {ENUMS['higher_is']}")
     if not maybe(rec.get("date"), is_date):
@@ -281,19 +293,25 @@ def check_result(rec):
 
 
 def results(groups=None, folder=ROOT / "catalogs/_results"):
-    """Return {eval id: [record, ...]} from catalogs/_results/<eval-id>.json after validation."""
-    ids = {e["id"] for e in (groups or entries())["evals"]}
+    """Return {"<catalog>/<id>": [record, ...]} from catalogs/_results/<catalog>/<id>.json after validation."""
+    groups = groups or entries()
     out = {}
-    for path in sorted(folder.glob("*.json")):
+    for path in sorted(folder.glob("*/*.json")) + sorted(folder.glob("*.json")):
+        name = path.relative_to(folder).as_posix()
         try:
-            if path.stem not in ids:
-                raise ValueError("No evals entry has this ID")
+            if path.parent == folder:
+                raise ValueError("Move this file to catalogs/_results/<catalog>/<id>.json")
+            catalog = path.parent.name
+            if catalog not in groups:
+                raise ValueError(f"No catalogue is named {catalog}")
+            if path.stem not in {e["id"] for e in groups[catalog]}:
+                raise ValueError(f"No {catalog} entry has this ID")
             records = json.loads(path.read_text())
             if not isinstance(records, list) or not records:
                 raise ValueError("Expected a non-empty list of records")
             for rec in records:
                 check_result(rec)
         except ValueError as error:
-            raise ValueError(f"{path.name}: {error}") from None
-        out[path.stem] = records
+            raise ValueError(f"{name}: {error}") from None
+        out[f"{catalog}/{path.stem}"] = records
     return out
