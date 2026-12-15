@@ -11,7 +11,7 @@ GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/
 
 ## Shared fields
 
-Entries reuse the fields of the [Model Organism Zoo card](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md). Every entry has every field. Use `null` when a value is unknown. The site shows "Not recorded".
+Entries reuse the fields of the [Model Organism Zoo card](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md). Every entry has every field. Use `null` when a value is unknown. The site shows "Unknown".
 
 | Field | Rule |
 | --- | --- |
@@ -75,7 +75,7 @@ Language: Australian English (`en-AU`). Write all prose in Australian English. K
 
 ## Optional fields
 
-Optional fields on every entry. Omit a field to leave it unrecorded. A 1.0 entry stays valid without them.
+Optional fields on every entry. Omit a field and the site shows "Unknown". A 1.0 entry stays valid without them.
 
 | Field | Rule |
 | --- | --- |

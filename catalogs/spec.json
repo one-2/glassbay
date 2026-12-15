@@ -1183,7 +1183,7 @@
     "n>1B"
   ],
   "shared": {
-    "note": "Optional fields on every entry. Omit a field to leave it unrecorded.",
+    "note": "Optional fields on every entry. Omit a field and the site shows \"Unknown\".",
     "fields": {
       "subjects": "List of the models or systems the entry covers. Each has `name` (required), `provider`, `version`, `release_date` (YYYY-MM or YYYY-MM-DD), `weights` (open, closed, unknown) and `hf_id` (Hugging Face repository ID, null for closed models).",
       "swarm": "Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names).",
