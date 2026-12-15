@@ -14,7 +14,7 @@
   },
   "evidence": "The paper reports quantitative and qualitative evaluations showing robust semantic retrieval and steerable generation without labelled concept datasets. No release-specific numerical metric is reported on the model card.",
   "id": "atlas-alignment-llama-3-1-8b-l19-mlp",
-  "kind": "representation-alignment",
+  "kind": "concept-alignment",
   "license": "apache-2.0",
   "limitation": "The release contains one orthogonal Procrustes alignment for one subject-model layer. It has no feature descriptions; atlas features are addressed by index, and component licences remain separate.",
   "links": {

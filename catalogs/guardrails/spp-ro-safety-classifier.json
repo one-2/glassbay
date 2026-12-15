@@ -3,7 +3,7 @@
   "catalog": "guardrails",
   "id": "spp-ro-safety-classifier",
   "name": "SPP-RO Safety Classifier",
-  "kind": "pretraining-data-filter",
+  "kind": "training-data-filter",
   "type": "Classifier",
   "added": "2026-12-14",
   "params": 124442882,

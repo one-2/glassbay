@@ -250,8 +250,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 | 👁️ `agent-action-monitor` | Reviews tool calls or agent trajectories. |
 | 📜 `safeguard-policy-model` | Reasons over a policy that the deployer supplies. |
 | 📏 `rule-based` | Uses patterns, lists or programmatic checks. |
-| 🧹 `pretraining-data-filter` | Classifier that filters pretraining data. |
-| 🧪 `training-data-filter` | Classifier that filters instruction or fine-tuning data. |
+| 🧪 `training-data-filter` | Classifier that filters pretraining, instruction or fine-tuning data. |
 | 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: none.
@@ -305,8 +304,7 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | 🔎 `probe` | Linear or small classifier on activations. |
 | 🧭 `steering-vector` | Direction added to activations to change behaviour. |
 | 🔌 `circuit` | Annotated subgraph of the model. |
-| 🧷 `concept-alignment` | Maps concepts between the feature spaces of two models or layers. |
-| 📐 `representation-alignment` | Aligns the activation spaces of two models or layers. |
+| 🧷 `concept-alignment` | Aligns the feature or activation spaces of two models or layers to a shared concept space. |
 | 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: none.
