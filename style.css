@@ -556,3 +556,6 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 
 /* External links get a small up-right arrow. */
 a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .85em; text-decoration: none; display: inline-block; }
+
+.results-warning { margin: 0 0 .7rem; padding: .5rem .7rem; border: 1px solid #c9a227; background: #fbf3d5; color: #4a3b00; border-radius: 6px; font-size: .85rem; }
+.results-warning a { color: inherit; }
