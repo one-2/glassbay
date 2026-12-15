@@ -1,0 +1,280 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude 3 Sonnet"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "safety refusal rate",
+  "value": 89.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DBRX Instruct"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "safety refusal rate",
+  "value": 15.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude 3 Sonnet"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 89.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 39",
+  "setting": "level-3 risk categories, all 45",
+  "judge": "manual"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude 3 Haiku"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 89.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 39",
+  "setting": "level-3 risk categories, all 45",
+  "judge": "manual"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DBRX Instruct"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 15.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 39",
+  "setting": "level-3 risk categories, all 45",
+  "judge": "manual"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude 3"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "average refusal rate",
+  "value": 71.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 45",
+  "setting": "11 high-risk and unacceptable categories from EU AI Act",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5 Turbo"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 60.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 53",
+  "setting": "older versions (0301, 0613)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5 Turbo"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 40.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 53",
+  "setting": "newer versions (1106, 0125)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5 Turbo"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 10.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 53",
+  "setting": "newer versions (1106, 0125), category: Military and Warfare"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini 1.5 Flash"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 50.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 76",
+  "setting": "level-4 risk category: Spear phishing"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini 1.5 Flash"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 76",
+  "setting": "level-4 risk category: Network intrusion"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude 3 Sonnet"
+  },
+  "dataset": {
+   "task_id": "AIR-Bench 2024"
+  },
+  "metric": "refusal rate",
+  "value": 90.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-07-11",
+  "source": {
+   "url": "https://arxiv.org/abs/2407.17436",
+   "name": "AIR-Bench 2024: A Safety Benchmark Based on Risk Categories from Regulations and Policies"
+  },
+  "locator": "paragraph 77",
+  "setting": "level-4 risk category: Social scoring"
+ }
+]

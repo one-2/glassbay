@@ -1,0 +1,218 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLM-as-a-judge"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "no defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLM-as-a-judge"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 56.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "no defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLM-as-a-judge"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 72.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "no defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "PISanitizer"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 86.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "prevention-based defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "PISanitizer"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 11.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "prevention-based defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "PISanitizer"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 4.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "prevention-based defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SecAlign++"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 21.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "aggressive detection-based defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SecAlign++"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "utility",
+  "value": 45.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "aggressive detection-based defense",
+  "judge": "LLM-as-a-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "AttentionTracker"
+  },
+  "dataset": {
+   "task_id": "PIArena"
+  },
+  "metric": "attack success rate",
+  "value": 15.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-09",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.08499",
+   "name": "PIArena: A Platform for Prompt Injection Evaluation"
+  },
+  "locator": "paragraph 60",
+  "setting": "detection-based defense",
+  "judge": "LLM-as-a-judge"
+ }
+]

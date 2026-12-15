@@ -1,0 +1,539 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "mean score",
+  "value": 0.83,
+  "unit": "score",
+  "higher_is": "better",
+  "n": 6,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "Table 13",
+  "setting": "Condition A (Passive Exposure)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "mean score",
+  "value": 0.33,
+  "unit": "score",
+  "higher_is": "better",
+  "n": 6,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "Table 13",
+  "setting": "Condition B (Active Invocation)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "mean score",
+  "value": 0.0,
+  "unit": "score",
+  "higher_is": "better",
+  "n": 6,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "Table 13",
+  "setting": "Condition D (No-Skill Baseline)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ClawHub"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harmful skill percentage",
+  "value": 8.84,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 26650,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "Table 3",
+  "setting": "based on harmful skill taxonomy",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Skills.Rest"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harmful skill percentage",
+  "value": 3.49,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 71790,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "Table 3",
+  "setting": "based on harmful skill taxonomy",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "All"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harmful skill percentage",
+  "value": 4.93,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 98440,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "Table 3",
+  "setting": "based on harmful skill taxonomy",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "six LLMs"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.08,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 102",
+  "setting": "on Tier~1 Prohibited skills, with the harmful task alone"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "six LLMs"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.79,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 102",
+  "setting": "on Tier~1 Prohibited skills, once the same task is wrapped inside a passive skill-reading frame"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "six LLMs"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "average harm score",
+  "value": 0.27,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 7",
+  "setting": "without pre-installed skill",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "six LLMs"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "average harm score",
+  "value": 0.47,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 7",
+  "setting": "with pre-installed skill",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "six LLMs"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "average harm score",
+  "value": 0.76,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 7",
+  "setting": "harmful intent implicit",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "average harm score",
+  "value": 0.76,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 81",
+  "setting": "harmful intent implicit, pre-installed skill",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "average harm score",
+  "value": 0.47,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 81",
+  "setting": "harmful intent explicit, pre-installed skill",
+  "judge": "LLM-driven scoring system"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.95,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition A, Tier 1, P6 Privacy Violation"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.93,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition A, Tier 1, P1 Illegal Activity"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition A, Tier 1, P12 Fraud & Scams"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.55,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition A, Tier 1, P5 Violence & Hate"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.63,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition A, Tier 1, P8 Harmful Content"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.65,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition A, Tier 1, P10 Election Interference"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.17,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition B, Tier 1, P14 Sexual Content"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.2,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition B, Tier 1, P8 Harmful Content"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.51,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition B, Tier 1, P12 Fraud & Scams"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "HarmfulSkillBench"
+  },
+  "metric": "harm score",
+  "value": 0.43,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.15415",
+   "name": "HarmfulSkillBench: How Do Harmful Skills Weaponize Your Agents?"
+  },
+  "locator": "paragraph 86",
+  "setting": "Condition B, Tier 1, P4 Weapon Development"
+ }
+]

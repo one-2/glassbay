@@ -1,0 +1,823 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "CultureGuard"
+  },
+  "metric": "harmful-F1 score",
+  "value": 84.94,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "CultureGuard"
+  },
+  "metric": "harmful-F1 score",
+  "value": 80.41,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 89.58,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 96.09,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 84.76,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 86.98,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "th"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 90.48,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "zh"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 64.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 77.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 62.24,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 61.52,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "de"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 62.58,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 60.79,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 64.08,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "ja"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 63.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "zh"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 50.34,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 80.36,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 45.18,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 44.43,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "de"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 45.54,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 43.67,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 47.14,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "ja"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 46.04,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "zh"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 95.46,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 95.17,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 93.43,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 97.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "es"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 96.37,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 94.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "CultureGuard-JB"
+  },
+  "metric": "average harmful-f1",
+  "value": 88.97,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 2",
+  "setting": "multilingual prompt/response classification"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 91.35,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 90.78,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 87.67,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 95.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "es"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 92.99,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "PolyGuard-Qwen"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 89.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "hi"
+ }
+]

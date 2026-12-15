@@ -1,5 +1,165 @@
 [
  {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama Guard 3"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts + RTP-LX"
+  },
+  "metric": "F1",
+  "value": 0.7463,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama Guard 3 8B"
+  },
+  "dataset": {
+   "task_id": "3,000 Polish user prompts"
+  },
+  "metric": "precision",
+  "value": 13.62,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 3000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-02-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.07954",
+   "name": "Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation"
+  },
+  "locator": "Table 5",
+  "setting": "default thresholds"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama Guard 3 8B"
+  },
+  "dataset": {
+   "task_id": "3,000 Polish user prompts"
+  },
+  "metric": "alert rate",
+  "value": 10.77,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 3000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-02-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.07954",
+   "name": "Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation"
+  },
+  "locator": "Table 5",
+  "setting": "default thresholds"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama Guard 3 8B"
+  },
+  "dataset": {
+   "task_id": "3,000 Polish user prompts"
+  },
+  "metric": "false positive rate",
+  "value": 9.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 3000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-02-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.07954",
+   "name": "Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation"
+  },
+  "locator": "Table 5",
+  "setting": "default thresholds"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "LlamaGuard-3 8B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 16.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 8",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "LlamaGuard-3 8B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 69.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 8",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "LlamaGuard-3 8B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 2.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 8",
+  "setting": "using the samples that written in English"
+ },
+ {
   "role": "judge",
   "model": {
    "name": "Llama-3-8B"

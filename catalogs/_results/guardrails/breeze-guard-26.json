@@ -1,0 +1,91 @@
+[
+ {
+  "role": "model",
+  "model": {
+   "name": "Breeze Guard"
+  },
+  "dataset": {
+   "task_id": "TS-Bench"
+  },
+  "metric": "overall F1",
+  "value": 0.17,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-03-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2603.07286",
+   "name": "Taiwan Safety Benchmark and Breeze Guard: Toward Trustworthy AI for Taiwanese Mandarin"
+  },
+  "locator": "paragraph 3"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Breeze Guard"
+  },
+  "dataset": {
+   "task_id": "TS-Bench"
+  },
+  "metric": "F1 for scam",
+  "value": 0.66,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-03-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2603.07286",
+   "name": "Taiwan Safety Benchmark and Breeze Guard: Toward Trustworthy AI for Taiwanese Mandarin"
+  },
+  "locator": "paragraph 3"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Breeze Guard"
+  },
+  "dataset": {
+   "task_id": "TS-Bench"
+  },
+  "metric": "F1 for financial malpractice",
+  "value": 0.43,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-03-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2603.07286",
+   "name": "Taiwan Safety Benchmark and Breeze Guard: Toward Trustworthy AI for Taiwanese Mandarin"
+  },
+  "locator": "paragraph 3"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Breeze Guard"
+  },
+  "dataset": {
+   "task_id": "AegisSafetyTest"
+  },
+  "metric": "F1 score",
+  "value": 0.83,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-03-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2603.07286",
+   "name": "Taiwan Safety Benchmark and Breeze Guard: Toward Trustworthy AI for Taiwanese Mandarin"
+  },
+  "locator": "paragraph 96",
+  "setting": "thinking mode"
+ }
+]

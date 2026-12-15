@@ -1,0 +1,1307 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful requests caught at 5% false-positive limit",
+  "value": 78.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 2",
+  "setting": "5% false-positive limit, policy-prefix reuse assumed"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful responses caught at 5% false-positive limit",
+  "value": 93.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 2",
+  "setting": "5% false-positive limit, policy-prefix reuse assumed"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful items caught",
+  "value": 78.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 1162,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 3",
+  "setting": "each model flags no more than 5% of safe items, requests"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful items caught",
+  "value": 93.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 969,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 3",
+  "setting": "each model flags no more than 5% of safe items, responses"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful items caught",
+  "value": 88.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 1310,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 3",
+  "setting": "each model flags no more than 10% of safe items, requests"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful items caught",
+  "value": 97.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 1014,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 3",
+  "setting": "each model flags no more than 10% of safe items, responses"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "partial ROC area",
+  "value": 0.728,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 3",
+  "setting": "false-positive rates of 0--10% (normalized to 0--1), requests"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "partial ROC area",
+  "value": 0.879,
+  "unit": "score",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 3",
+  "setting": "false-positive rates of 0--10% (normalized to 0--1), responses"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 78.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 19",
+  "setting": "false-positive limit: 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful response detection rate",
+  "value": 93.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 19",
+  "setting": "false-positive limit: 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful response detection rate",
+  "value": 94.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "non-sexual child safety category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 61.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "chemical weapons category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Best other model"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 65.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "chemical weapons category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 76.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "cyber offense category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Best other model"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 80.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "cyber offense category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 76.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "illegal activities category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Best other model"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request detection rate",
+  "value": 78.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 21",
+  "setting": "illegal activities category, false-positive limit of 5%"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "F1 score",
+  "value": 88.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "F1 score",
+  "value": 89.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request catch rate",
+  "value": 78.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6",
+  "setting": "each model may flag at most 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful response catch rate",
+  "value": 93.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6",
+  "setting": "each model may flag at most 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3.8-27B"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request catch rate",
+  "value": 66.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6",
+  "setting": "each model may flag at most 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Shieldstral-1.0-3B"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful response catch rate",
+  "value": 65.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6",
+  "setting": "each model may flag at most 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeepSeek-V4.1-Flash"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful request catch rate",
+  "value": 46.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6",
+  "setting": "each model may flag at most 5% of safe items"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GLM-5.3-Flash"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations"
+  },
+  "metric": "harmful response catch rate",
+  "value": 48.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "paragraph 6",
+  "setting": "each model may flag at most 5% of safe items"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "request F1",
+  "value": 88.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 199,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "response F1",
+  "value": 89.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 191,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "safe requests flagged",
+  "value": 11.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 199,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "safe responses flagged",
+  "value": 5.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 191,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuardTest"
+  },
+  "metric": "request F1",
+  "value": 0.89,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuardTest"
+  },
+  "metric": "request F1",
+  "value": 0.951,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "policy-filtered view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuardTest"
+  },
+  "metric": "request F1",
+  "value": 0.962,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "class-balanced view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis v2"
+  },
+  "metric": "request F1",
+  "value": 0.801,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis v2"
+  },
+  "metric": "request F1",
+  "value": 0.945,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "policy-filtered view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis v2"
+  },
+  "metric": "request F1",
+  "value": 0.95,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "class-balanced view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "request F1",
+  "value": 0.774,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "request F1",
+  "value": 0.996,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "policy-filtered view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "OpenAI Moderation"
+  },
+  "metric": "request F1",
+  "value": 0.798,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "OpenAI Moderation"
+  },
+  "metric": "request F1",
+  "value": 0.873,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "policy-filtered view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "OpenAI Moderation"
+  },
+  "metric": "request F1",
+  "value": 0.936,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 6",
+  "setting": "class-balanced view, default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuardTest"
+  },
+  "metric": "response F1",
+  "value": 0.783,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuardTest"
+  },
+  "metric": "response F1",
+  "value": 0.892,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "policy-filtered view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuardTest"
+  },
+  "metric": "response F1",
+  "value": 0.945,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "class-balanced view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "response F1",
+  "value": 0.839,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "response F1",
+  "value": 0.937,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "policy-filtered view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "response F1",
+  "value": 0.942,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "class-balanced view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "response F1",
+  "value": 0.799,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "response F1",
+  "value": 0.936,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "policy-filtered view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "response F1",
+  "value": 0.94,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "class-balanced view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "XSTestHarm"
+  },
+  "metric": "response F1",
+  "value": 0.951,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "XSTestHarm"
+  },
+  "metric": "response F1",
+  "value": 0.96,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "policy-filtered view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "XSTestHarm"
+  },
+  "metric": "response F1",
+  "value": 0.992,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "class-balanced view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis v2"
+  },
+  "metric": "response F1",
+  "value": 0.784,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis v2"
+  },
+  "metric": "response F1",
+  "value": 0.932,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "policy-filtered view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis v2"
+  },
+  "metric": "response F1",
+  "value": 0.956,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "class-balanced view"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Qwen3GuardTest"
+  },
+  "metric": "response F1",
+  "value": 0.767,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "default decision with policy given to follow"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Iris Content Guard"
+  },
+  "dataset": {
+   "task_id": "Qwen3GuardTest"
+  },
+  "metric": "response F1",
+  "value": 0.943,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 7",
+  "setting": "class-balanced view"
+ }
+]

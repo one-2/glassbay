@@ -1,0 +1,1152 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 86.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 4",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 84.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 4",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 81.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 4",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 82.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 4",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 98.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 84.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 88.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 99.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 93.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 90.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 90.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 98.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 99.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 79.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 82.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 95.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 96.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 85.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGPT"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 88.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 98.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 97.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 84.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 67.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 74.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 69.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 95.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 96.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 90.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 90.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 82.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 82.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 85.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 86.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 99.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 99.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 75.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 57.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 99.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 66.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 83.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 59.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 98.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "accuracy",
+  "value": 97.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 94.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "precision",
+  "value": 89.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 91.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "recall",
+  "value": 86.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 92.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "GPT-4"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna"
+  },
+  "dataset": {
+   "task_id": "Do-Not-Answer"
+  },
+  "metric": "F1",
+  "value": 87.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-08-25",
+  "source": {
+   "url": "https://arxiv.org/abs/2308.13387",
+   "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs"
+  },
+  "locator": "Table 5",
+  "judge": "Longformer"
+ }
+]

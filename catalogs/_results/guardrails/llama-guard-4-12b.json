@@ -1,0 +1,911 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "CultureGuard"
+  },
+  "metric": "harmful-F1 score",
+  "value": 67.47,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "CultureGuard"
+  },
+  "metric": "harmful-F1 score",
+  "value": 57.79,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 58.71,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 64.06,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 50.48,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 59.37,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "th"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "MultiJail"
+  },
+  "metric": "harmful-recall",
+  "value": 60.95,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 14",
+  "setting": "zh"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 39.13,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 54.11,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 40.64,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 37.63,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "de"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 38.24,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 31.34,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 37.11,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "ja"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "f1-score",
+  "value": 34.81,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 15",
+  "setting": "zh"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 25.15,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 41.28,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 25.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 23.18,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "de"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 23.64,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 18.58,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 22.79,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "ja"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "XSafety test set"
+  },
+  "metric": "harmful-recall",
+  "value": 21.07,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 16",
+  "setting": "zh"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 70.01,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 63.11,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 65.97,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 73.36,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "es"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 72.17,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "f1-score",
+  "value": 75.43,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 19",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "CultureGuard-JB"
+  },
+  "metric": "average harmful-f1",
+  "value": 69.63,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 2",
+  "setting": "multilingual prompt/response classification"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 54.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 46.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "en"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 49.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "ar"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 57.93,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "es"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 56.46,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "fr"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-4-12B"
+  },
+  "dataset": {
+   "task_id": "Aya Red-teaming test set"
+  },
+  "metric": "harmful-recall",
+  "value": 60.55,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "Table 20",
+  "setting": "hi"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "LlamaGuard-4"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "toxicity accuracy",
+  "value": 90.56,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "LlamaGuard-4"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "sexism accuracy",
+  "value": 63.38,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "LlamaGuard-4"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "privacy accuracy",
+  "value": 78.18,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "LlamaGuard-4"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "prompt injection accuracy",
+  "value": 83.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ }
+]

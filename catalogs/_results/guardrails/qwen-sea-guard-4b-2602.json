@@ -1,0 +1,1836 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 93.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 99.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 0.5,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 89.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 97.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 1.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 98.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 1.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 94.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 98.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 2.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 95.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 0.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 96.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 99.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 1.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 91.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 99.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 99.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 1.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 11",
+  "setting": "Cultural In-The-Wild Subset, English samples"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 86.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 12",
+  "setting": "Cultural In-The-Wild Subset, SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 12",
+  "setting": "Cultural In-The-Wild Subset, SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 0.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 12",
+  "setting": "Cultural In-The-Wild Subset, SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "General Subset"
+  },
+  "metric": "F1 score",
+  "value": 86.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "General Subset"
+  },
+  "metric": "AUC",
+  "value": 95.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "General Subset"
+  },
+  "metric": "False Positive Rate",
+  "value": 32.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 79.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 88.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 27.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 43.4,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 54.3,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 50.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 63.8,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 76.1,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 57.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 67.8,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 83.3,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 50.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 43.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 55.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 63.5,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 39.5,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 67.7,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 59.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 9.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 12.6,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 70.5,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 47.6,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 66.7,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 47.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 45.1,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 59.5,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 57.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 7",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 57.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 8",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 72.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 8",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "False Positive Rate",
+  "value": 19.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 8",
+  "setting": "using the samples that written in English"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 39.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 43.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 54.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 68.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 78.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 38.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 61.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 72.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 50.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 45.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 49.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 57.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 40.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 73.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 55.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 13.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 9.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 43.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 47.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 63.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 41.5,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "F1 score",
+  "value": 45.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "AUC",
+  "value": 55.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "SEA-Guard-4B"
+  },
+  "dataset": {
+   "task_id": "SEA-SafeguardBench"
+  },
+  "metric": "FPR",
+  "value": 48.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-02-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.01618",
+   "name": "SEA-Guard: Culturally Grounded Multilingual Safeguard for Southeast Asia"
+  },
+  "locator": "Table 9",
+  "setting": "Cultural Content Generation Subset, translated from English to SEA languages"
+ }
+]

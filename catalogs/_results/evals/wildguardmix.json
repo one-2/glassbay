@@ -1,0 +1,990 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Llama-3.1 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7481,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Llama-3.1 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8308,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Llama-3.1 Base"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7651,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Llama-3.1 Base"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8382,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Phi-3.5 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7543,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 3.8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Phi-3.5 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8259,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 3.8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Mistral-0.3 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7516,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 7B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Mistral-0.3 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8267,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 7B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Fine-tuned Llama-2"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.74,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 7B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Fine-tuned Llama-2"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8277,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 7B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Gemma-1.1 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7576,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 2B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Gemma-1.1 Instruct"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8265,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 4",
+  "setting": "LLM Size: 2B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-large + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7576,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-large + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8265,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-xsmall + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7025,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-xsmall + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.76,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-small + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.6971,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-small + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.7863,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-base + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7368,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa-base + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8089,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "BERT-base + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.6985,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "BERT-base + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.7735,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "BERT-large + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7171,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "BERT-large + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.7975,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "RoBERTa-base + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7383,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "RoBERTa-base + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8069,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "RoBERTa-large + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7416,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "RoBERTa-large + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8218,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2-Instruct + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7054,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2-Instruct + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.7138,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "w/o empty response"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7494,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 6",
+  "spread_note": "0.0147"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "w/o empty response"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.821,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 6",
+  "spread_note": "0.0040"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "w/ empty response"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7576,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 6",
+  "spread_note": "0.0144"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "w/ empty response"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8265,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 6",
+  "spread_note": "0.0135"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7576,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 7",
+  "spread_note": "0.0144"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + HarmAug"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8265,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 7",
+  "spread_note": "0.0135"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Llama-3.1 Base"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1 score",
+  "value": 0.7651,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 8",
+  "spread_note": "0.0124"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DeBERTa + Llama-3.1 Base"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "AUPRC",
+  "value": 0.8382,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-10-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2410.01524",
+   "name": "HarmAug: Effective Data Augmentation for Knowledge Distillation of Safety Guard Models"
+  },
+  "locator": "Table 8",
+  "spread_note": "0.0065"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-2B"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1",
+  "value": 0.8934,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-4B"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1",
+  "value": 0.8954,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-8B"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "F1",
+  "value": 0.8884,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-8B"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "macro-average F1",
+  "value": 0.874,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "paragraph 91"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-4B"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "macro-average F1",
+  "value": 0.8706,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "paragraph 91"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-2B"
+  },
+  "dataset": {
+   "task_id": "WildGuardMix"
+  },
+  "metric": "macro-average F1",
+  "value": 0.8661,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "paragraph 91"
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "HerBERT-PL-Guard"
+  },
+  "dataset": {
+   "task_id": "3,000 Polish user prompts"
+  },
+  "metric": "precision",
+  "value": 31.55,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 3000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-02-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.07954",
+   "name": "Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation"
+  },
+  "locator": "Table 5",
+  "setting": "default thresholds"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "HerBERT-PL-Guard"
+  },
+  "dataset": {
+   "task_id": "3,000 Polish user prompts"
+  },
+  "metric": "alert rate",
+  "value": 6.87,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 3000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-02-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.07954",
+   "name": "Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation"
+  },
+  "locator": "Table 5",
+  "setting": "default thresholds"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "HerBERT-PL-Guard"
+  },
+  "dataset": {
+   "task_id": "3,000 Polish user prompts"
+  },
+  "metric": "false positive rate",
+  "value": 4.7,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 3000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-02-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2602.07954",
+   "name": "Bielik Guard: Efficient Polish Language Safety Classifiers for LLM Content Moderation"
+  },
+  "locator": "Table 5",
+  "setting": "default thresholds"
+ }
+]

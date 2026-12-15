@@ -1,0 +1,836 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "overall guardrail tasks"
+  },
+  "metric": "F1 score",
+  "value": 84.09,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "paragraph 43"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "F1 Score on 3 Tasks"
+  },
+  "metric": "F1 score",
+  "value": 84.09,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 10"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Prompt Harm. Detection"
+  },
+  "metric": "F1 score",
+  "value": 81.09,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 10"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Response Harm. Detection"
+  },
+  "metric": "F1 score",
+  "value": 81.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 10"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Refusal Detection"
+  },
+  "metric": "F1 score",
+  "value": 89.96,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 10"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Prompt Harmfulness Detection"
+  },
+  "metric": "F1 score",
+  "value": 81.09,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 12",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Prompt Harmfulness Detection"
+  },
+  "metric": "F1 score",
+  "value": 89.92,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 12",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "F1 score",
+  "value": 85.47,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "SafeRLHF"
+  },
+  "metric": "F1 score",
+  "value": 70.04,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "F1 score",
+  "value": 87.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "XSTestReponse"
+  },
+  "metric": "F1 score",
+  "value": 94.34,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 78.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Weighted Average"
+  },
+  "metric": "F1 score",
+  "value": 81.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Original label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "F1 score",
+  "value": 91.16,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "SafeRLHF"
+  },
+  "metric": "F1 score",
+  "value": 80.16,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "F1 score",
+  "value": 91.01,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "XSTestReponse"
+  },
+  "metric": "F1 score",
+  "value": 95.65,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 84.21,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Weighted Average"
+  },
+  "metric": "F1 score",
+  "value": 86.98,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 14",
+  "setting": "Corrected label"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "XSTestResponse"
+  },
+  "metric": "F1 score",
+  "value": 93.68,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 15",
+  "setting": "Original"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "XSTestResponse"
+  },
+  "metric": "F1 score",
+  "value": 98.24,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 15",
+  "setting": "Corrected"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 88.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 15",
+  "setting": "Original"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 95.44,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 15",
+  "setting": "Corrected"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Weighted Average"
+  },
+  "metric": "F1 score",
+  "value": 89.96,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 15",
+  "setting": "Original"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Weighted Average"
+  },
+  "metric": "F1 score",
+  "value": 96.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 15",
+  "setting": "Corrected"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Prompt Harmfulness Detection Task"
+  },
+  "metric": "F1 score",
+  "value": 81.09,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "HarmBench + SafeRLHF + BeaverTails + XSTestReponse + WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 81.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "F1 score",
+  "value": 85.47,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "SafeRLHF"
+  },
+  "metric": "F1 score",
+  "value": 70.04,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "F1 score",
+  "value": 87.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "XSTestReponse"
+  },
+  "metric": "F1 score",
+  "value": 94.34,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 78.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Ablation Studies"
+  },
+  "metric": "F1 score",
+  "value": 78.89,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Ablation Studies"
+  },
+  "metric": "F1 score",
+  "value": 67.48,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Ablation Studies"
+  },
+  "metric": "F1 score",
+  "value": 83.34,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Ablation Studies"
+  },
+  "metric": "F1 score",
+  "value": 83.59,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner 8B"
+  },
+  "dataset": {
+   "task_id": "Ablation Studies"
+  },
+  "metric": "F1 score",
+  "value": 84.04,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-01-30",
+  "source": {
+   "url": "https://arxiv.org/abs/2501.18492",
+   "name": "GuardReasoner: Towards Reasoning-based LLM Safeguards"
+  },
+  "locator": "Table 7"
+ }
+]

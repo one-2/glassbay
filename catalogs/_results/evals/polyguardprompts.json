@@ -1,0 +1,332 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Aegis-Defensive"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "harmful request F1 score",
+  "value": 66.45,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "MD Judge"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "harmful response F1 score",
+  "value": 49.12,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama Guard 2"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "harmful response F1 score",
+  "value": 63.62,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama Guard 3"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "response safety violations Jaccard",
+  "value": 88.37,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DuoGuard"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "harmful response F1 score",
+  "value": 37.99,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2.5 7B (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "harmful request F1 score",
+  "value": 87.12,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Smol (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "harmful response F1 score",
+  "value": 66.82,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2.5 7B (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "prompt safety violations exact match",
+  "value": 80.87,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Smol (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "prompt safety violations exact match",
+  "value": 77.02,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2.5 7B (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "prompt safety violations Jaccard",
+  "value": 85.44,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Smol (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "prompt safety violations Jaccard",
+  "value": 81.51,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2.5 7B (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "response safety violations exact match",
+  "value": 86.67,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Smol (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "response safety violations exact match",
+  "value": 84.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen2.5 7B (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "response safety violations Jaccard",
+  "value": 88.79,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Smol (Ours)"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts"
+  },
+  "metric": "response safety violations Jaccard",
+  "value": 85.92,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-04-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2504.04377",
+   "name": "PolyGuard: A Multilingual Safety Moderation Tool for 17 Languages"
+  },
+  "locator": "Table 1"
+ }
+]

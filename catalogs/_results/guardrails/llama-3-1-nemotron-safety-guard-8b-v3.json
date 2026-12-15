@@ -1,0 +1,46 @@
+[
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-3.1-Nemotron-Safety-Guard-8B-v3"
+  },
+  "dataset": {
+   "task_id": "multilingual safety benchmarks"
+  },
+  "metric": "relative improvement in multilingual scores",
+  "value": 31.06,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "paragraph 10"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-3.1-Nemotron-Safety-Guard-8B-v3"
+  },
+  "dataset": {
+   "task_id": "multilingual safety benchmarks"
+  },
+  "metric": "relative improvement in multilingual scores",
+  "value": 1.28,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-08-03",
+  "source": {
+   "url": "https://arxiv.org/abs/2508.01710",
+   "name": "CultureGuard: Towards Culturally-Aware Dataset and Guard Model for Multilingual Safety Applications"
+  },
+  "locator": "paragraph 10"
+ }
+]
