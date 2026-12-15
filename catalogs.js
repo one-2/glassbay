@@ -188,6 +188,73 @@
   // The Details button opens or closes the Details of every tile. Details are open at first.
   let showDetails = true;
 
+  // Per-model results. Every value shows its n and spread. An unknown n reads "?".
+  const SPREAD = { ci95: '95% CI', sd: 'SD', se: 'SE', range: 'Range' };
+  const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+  const valueText = r => String(r.value) + (r.unit ? (r.unit === '%' ? '' : ' ') + r.unit : '');
+  const nText = r => r.n == null ? '?' : r.n + (r.n_unit ? ' ' + r.n_unit : '');
+  const spreadText = r => r.spread ? (SPREAD[r.spread.type] || r.spread.type) + ' ' + r.spread.low + ' to ' + r.spread.high : r.spread_note || '';
+  const sourceLink = r => {
+    const link = el('a', r.source.name || 'Source');
+    link.href = r.source.url;
+    const out = el('span', null, 'result-source');
+    out.append(link, ' · ' + r.locator);
+    return out;
+  };
+  // The three best records of a metric. Better or worse decides the order. Without a direction, the most recent dates come first.
+  function bestThree(records) {
+    const directions = new Set(records.map(r => r.higher_is).filter(Boolean));
+    const direction = directions.size === 1 ? [...directions][0] : null;
+    const list = records.slice();
+    if (direction === 'better') list.sort((x, y) => y.value - x.value);
+    else if (direction === 'worse') list.sort((x, y) => x.value - y.value);
+    else list.sort((x, y) => (y.date || '').localeCompare(x.date || ''));
+    return { direction, top: list.slice(0, 3) };
+  }
+
+  function resultsSection(scores) {
+    const section = el('section', null, 'results-section');
+    const papers = new Set(scores.map(r => r.source.url)).size;
+    section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papers, 'paper'), 'results-summary'));
+    const byMetric = new Map();
+    for (const r of scores) byMetric.set(r.metric, [...(byMetric.get(r.metric) || []), r]);
+    const metrics = [...byMetric].sort((x, y) => y[1].length - x[1].length || x[0].localeCompare(y[0])).slice(0, 3);
+    for (const [name, records] of metrics) {
+      const { direction, top } = bestThree(records);
+      const unit = (records.find(r => r.unit) || {}).unit;
+      const note = [unit, direction === 'better' ? 'higher is better' : direction === 'worse' ? 'lower is better' : ''].filter(Boolean).join(' · ');
+      const title = el('p', name, 'metric-title');
+      if (note) title.append(el('span', note, 'metric-note'));
+      const list = el('ol', null, 'top-results');
+      for (const r of top) {
+        const item = el('li');
+        const parts = [valueText(r), 'n = ' + nText(r), spreadText(r), r.role !== 'eval' ? r.role : ''].filter(Boolean);
+        item.append(el('strong', r.model.name), ' ', el('span', parts.join(' · '), 'result-facts'), ' ', sourceLink(r));
+        list.append(item);
+      }
+      section.append(title, list);
+    }
+    const table = el('table', null, 'score-table');
+    const headRow = el('tr');
+    for (const name of ['Model', 'Role', 'Metric', 'Value', 'n', 'Spread', 'Setting', 'Judge', 'Source']) headRow.append(el('th', name));
+    table.append(headRow);
+    for (const r of scores) {
+      const tr = el('tr');
+      const cells = [r.model.name, r.role, r.metric, valueText(r), nText(r), spreadText(r) || 'Not stated', r.setting || '', r.judge || ''];
+      cells.forEach((text, i) => tr.append(el('td', text, i >= 3 && i <= 5 ? 'num' : null)));
+      const td = el('td');
+      td.append(sourceLink(r));
+      tr.append(td);
+      table.append(tr);
+    }
+    const wrap = el('div', null, 'table-wrap');
+    wrap.append(table);
+    const all = el('details', null, 'all-results');
+    all.append(el('summary', 'Show all ' + scores.length + ' results'), wrap);
+    section.append(all);
+    return section;
+  }
+
   function card(entry, full = false) {
     const article = el('article', null, full ? 'entry full' : 'entry');
     article.id = entry.id;
@@ -197,6 +264,13 @@
     permalink.href = entryUrl(catalog, entry.id);
     heading.append(permalink);
     head.append(heading);
+    // Per-model results of this entry, from catalogs/_results/<catalog>/<id>.json.
+    const scores = results[catalog + '/' + entry.id] || [];
+    if (scores.length) {
+      const chip = el('span', scores.length + (scores.length === 1 ? ' result' : ' results'), 'result-chip');
+      chip.title = 'Per-model results from papers. Open the entry to read them.';
+      head.append(chip);
+    }
 
     // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
@@ -313,29 +387,8 @@
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
-    // Per-model results, from catalogs/_results/<id>.json. Every value shows its n and spread.
-    const scores = results[entry.id] || [];
-    if (scores.length) {
-      const table = el('table', null, 'score-table');
-      const headRow = el('tr');
-      for (const name of ['Model', 'Task', 'Metric', 'Value', 'n', 'Spread', 'Source']) headRow.append(el('th', name));
-      table.append(headRow);
-      for (const r of scores) {
-        const tr = el('tr');
-        const spread = r.spread ? r.spread.type + ' ' + r.spread.low + ' to ' + r.spread.high : 'Unknown';
-        const link = el('a', r.source.name || 'Source');
-        link.href = r.source.url;
-        const cells = [r.model.name, r.dataset.task_id, r.metric + (r.higher_is ? ' (' + r.higher_is + ' when higher)' : ''), String(r.value) + (r.unit ? ' ' + r.unit : ''), r.n + ' ' + r.n_unit, spread];
-        cells.forEach((text, i) => tr.append(el('td', text, i >= 3 ? 'num' : null)));
-        const td = el('td');
-        td.append(link, ' · ' + r.locator);
-        tr.append(td);
-        table.append(tr);
-      }
-      const wrap = el('div', null, 'table-wrap');
-      wrap.append(table);
-      sheet.append(el('h2', 'Results'), wrap);
-    }
+    // Per-model results, from catalogs/_results/<catalog>/<id>.json.
+    if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
     return article;
   }

@@ -87,7 +87,7 @@ Optional fields on every entry. Omit a field and the site shows "Unknown". A 1.0
 | `license_link` | URL of the licence text. Use only when `license` is `other`. |
 | `new_version` | ID of the entry that replaces this one, in the same catalogue. |
 
-Allowed values: `type`: Model, Agent, Swarm, Classifier, Guardrail, Benchmark, Dataset, Tool, Unknown; `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
+Allowed values: `type`: Model, Agent, Swarm, Classifier, Guardrail, Benchmark, Dataset, Tool, Unknown; `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range; `result_role`: eval, guardrail, judge, attack, model.
 
 The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
@@ -110,7 +110,29 @@ The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_
 
 ## Per-model results
 
-An evals entry may have a results file at `catalogs/_results/<eval-id>.json`. It holds a list of records. Each record needs `model.name`, `dataset.task_id`, `metric`, `value`, `n`, `n_unit`, `source.url` and `locator`. `higher_is` is one of better, worse, neither. `spread` is null, or has `type` (ci95, sd, se, range), `low` and `high`. The build rejects a record without `n`, and a file for an unknown eval.
+Any entry may have a results file at `catalogs/_results/<catalog>/<id>.json`. The file holds a non-empty list of records. The build rejects a file for an entry that does not exist, and a file outside a catalogue folder.
+
+| Key | Rule |
+| --- | --- |
+| `model` | Required. `name` is required. `provider` and `hf_id` are optional. |
+| `dataset` | Required. `task_id` is required. `id` and `revision` are optional. |
+| `metric` | Required. A short string. |
+| `value` | Required. A number. |
+| `unit` | Optional. |
+| `higher_is` | Optional. One of better, worse, neither. |
+| `role` | Required. What the model did when the source measured it. One of eval, guardrail, judge, attack, model. |
+| `n` | A positive integer, or null when the source does not state it. The card shows "?" for a null n. |
+| `n_unit` | A short string. Required when `n` is set. May be null when `n` is null. |
+| `spread` | Null, or an object with `type` (ci95, sd, se, range), `low` and `high`. |
+| `spread_note` | Optional. At most 200 characters. An uncertainty that the source states but that does not fit `spread`, for example "approx. 95% CI [7.7, 10.1]" or "± 1.2 (std over 3 seeds)". |
+| `setting` | Optional. At most 300 characters. The experimental setting. |
+| `judge` | Optional. At most 200 characters. The judge that scored the output. |
+| `date` | Optional. A date or null. |
+| `source` | Required. `url` is required and uses HTTPS. `name` is the paper title. `user` is optional. |
+| `locator` | Required. Where in the source the value appears, for example "Table 2". |
+| `notes` | Optional. |
+
+The card shows a count on its head and, on the entry page, a summary of the three metrics with the most records. Each metric lists its three best records. The full table sits under "Show all results".
 
 ## Add an entry
 

@@ -63,6 +63,11 @@ def spread_text(spread):
     return f"{spread['type']} {spread['low']} to {spread['high']}" if spread else None
 
 
+def n_text(rec):
+    """The sample size with its unit. "?" when the source does not state n."""
+    return "?" if rec["n"] is None else f"{rec['n']} {rec['n_unit']}"
+
+
 def body(entry, records):
     swarm, source = entry.get("swarm"), entry.get("source") or {}
     parts = [f"# {entry['name']}", entry["behavior"], "## Model Details", "### Model Sources"]
@@ -79,9 +84,10 @@ def body(entry, records):
         parts += ["#### Factors", table(("Factor", "Value"), [(k, swarm.get(k)) for k in ("agents", "composition", "objectives", "roles")])]
     parts += ["### Results", entry["evidence"]]
     if records:
-        parts.append(table(("Model", "Task", "Metric", "Value", "n", "Spread", "Higher is", "Source", "Locator"),
-                           [(r["model"]["name"], r["dataset"]["task_id"], r["metric"], r["value"], f"{r['n']} {r['n_unit']}",
-                             spread_text(r.get("spread")), r.get("higher_is"), r["source"]["url"], r["locator"]) for r in records]))
+        parts.append(table(("Model", "Role", "Task", "Metric", "Value", "n", "Spread", "Higher is", "Source", "Locator"),
+                           [(r["model"]["name"], r["role"], r["dataset"]["task_id"], r["metric"], r["value"], n_text(r),
+                             spread_text(r.get("spread")) or r.get("spread_note"), r.get("higher_is"), r["source"]["url"], r["locator"])
+                            for r in records]))
     if source.get("citation"):
         parts += ["## Citation", "**BibTeX:**", "```bibtex\n" + source["citation"] + "\n```"]
     authors = source.get("authors")
@@ -96,13 +102,13 @@ def readme(entry, records=None):
 
 
 def eval_results(entry, records):
-    """Return Hugging Face eval-results records. Keep only records with model.hf_id, for an eval with hf_benchmark."""
+    """Return Hugging Face eval-results records. Keep only role "eval" records with a known n and a model.hf_id, for an eval with hf_benchmark."""
     benchmark = entry["details"].get("hf_benchmark")
     out = []
     for r in records if benchmark else []:
-        if not r["model"].get("hf_id"):
+        if not r["model"].get("hf_id") or r["role"] != "eval" or r["n"] is None:
             continue
-        note = f"n={r['n']} {r['n_unit']}; " + (f"{spread_text(r['spread'])}; " if r.get("spread") else "") + f"at {r['locator']}"
+        note = f"n={r['n']} {r['n_unit']}; " + (f"{spread_text(r.get('spread')) or r.get('spread_note')}; " if r.get("spread") or r.get("spread_note") else "") + f"at {r['locator']}"
         if r.get("notes"):
             note += f"; {r['notes']}"
         dataset = {"id": benchmark, "task_id": r["dataset"]["task_id"]}
@@ -133,7 +139,7 @@ def write(groups, results, out):
         for entry in group:
             folder = out / "cards" / catalog / entry["id"]
             folder.mkdir(parents=True, exist_ok=True)
-            records = results.get(entry["id"], []) if catalog == "evals" else []
+            records = results.get(f"{catalog}/{entry['id']}", [])
             (folder / "README.md").write_text(readme(entry, records))
             cards += 1
             by_model = {}

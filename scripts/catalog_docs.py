@@ -58,7 +58,29 @@ The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_
 
 ## Per-model results
 
-An evals entry may have a results file at `catalogs/_results/<eval-id>.json`. It holds a list of records. Each record needs `model.name`, `dataset.task_id`, `metric`, `value`, `n`, `n_unit`, `source.url` and `locator`. `higher_is` is one of {higher}. `spread` is null, or has `type` ({spread}), `low` and `high`. The build rejects a record without `n`, and a file for an unknown eval.
+Any entry may have a results file at `catalogs/_results/<catalog>/<id>.json`. The file holds a non-empty list of records. The build rejects a file for an entry that does not exist, and a file outside a catalogue folder.
+
+| Key | Rule |
+| --- | --- |
+| `model` | Required. `name` is required. `provider` and `hf_id` are optional. |
+| `dataset` | Required. `task_id` is required. `id` and `revision` are optional. |
+| `metric` | Required. A short string. |
+| `value` | Required. A number. |
+| `unit` | Optional. |
+| `higher_is` | Optional. One of {higher}. |
+| `role` | Required. What the model did when the source measured it. One of {role}. |
+| `n` | A positive integer, or null when the source does not state it. The card shows "?" for a null n. |
+| `n_unit` | A short string. Required when `n` is set. May be null when `n` is null. |
+| `spread` | Null, or an object with `type` ({spread}), `low` and `high`. |
+| `spread_note` | Optional. At most 200 characters. An uncertainty that the source states but that does not fit `spread`, for example "approx. 95% CI [7.7, 10.1]" or "± 1.2 (std over 3 seeds)". |
+| `setting` | Optional. At most 300 characters. The experimental setting. |
+| `judge` | Optional. At most 200 characters. The judge that scored the output. |
+| `date` | Optional. A date or null. |
+| `source` | Required. `url` is required and uses HTTPS. `name` is the paper title. `user` is optional. |
+| `locator` | Required. Where in the source the value appears, for example "Table 2". |
+| `notes` | Optional. |
+
+The card shows a count on its head and, on the entry page, a summary of the three metrics with the most records. Each metric lists its three best records. The full table sits under "Show all results".
 
 ## Add an entry
 
@@ -140,7 +162,7 @@ def build():
                         shared_rows=table([(f"`{k}`", v) for k, v in SPEC["shared"]["fields"].items()], ("Field", "Rule")),
                         enum_rows="; ".join(f"`{k}`: " + ", ".join(v) for k, v in enums.items()),
                         hf_rows=table([(f"`{a}`", b) for a, b in HF_MAP], ("YAML key", "From")),
-                        higher=", ".join(enums["higher_is"]), spread=", ".join(enums["spread_type"]),
+                        higher=", ".join(enums["higher_is"]), role=", ".join(enums["result_role"]), spread=", ".join(enums["spread_type"]),
                         style_note="Language: Australian English (`" + SPEC["style"]["language"] + "`). " + SPEC["style"]["note"],
                         style_rows=table([(f"`{us}`", au + (" (lower case only)" if us in SPEC["style"]["lowercase_only"] else ""))
                                           for us, au in SPEC["style"]["spelling"].items()], ("US", "Australian")))
