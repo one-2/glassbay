@@ -29,6 +29,8 @@
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
   const $ = id => document.getElementById(id);
+  // What one row is. An eval has prompts. A dataset has rows.
+  const UNIT = { evals: 'prompts', incidents: 'records' }[catalog] || 'rows';
   let slider, rowsSlider;
   if (!entryPage) {
     slider = ParamsSlider.mount($('params-slider'));
@@ -36,7 +38,7 @@
     // Row counts, on the Hugging Face size scale.
     rowsSlider = ParamsSlider.mount($('rows-slider'), {
       stops: [0, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9], names: ['<1K', '1K', '10K', '100K', '1M', '10M', '100M', '>1B'],
-      name: 'r', noun: 'rows', label: 'rows', any: 'number of rows'
+      name: 'r', noun: UNIT, label: UNIT, any: 'number of ' + UNIT
     });
     rowsSlider.set(state.rows);
   }
@@ -141,7 +143,7 @@
     const meta = el('ul', null, 'meta');
     const facts = [typeLabel(entry.type)];
     if (entry.params) facts.push(formatParams(entry.params));
-    if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' rows');
+    if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' ' + UNIT);
     const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
     if (published) facts.push(published);
     for (const fact of facts) meta.append(el('li', fact));
@@ -230,7 +232,7 @@
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
         : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
-      rows.push([nice(key.replace(/_/g, ' ')), shown]);
+      rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown]);
     }
     // Optional fields. A missing value reads "Not recorded".
     const subjects = subjectsOf(entry).map(s => s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')').join('; ');
@@ -438,6 +440,7 @@
     }
     $('catalog-params').hidden = !useParams;
     $('catalog-rows').hidden = !useRows;
+    $('catalog-rows').querySelector('h2').textContent = nice(UNIT);
     if (focused) box.querySelector(`input[name="${focused[0]}"][value="${CSS.escape(focused[1])}"]`)?.focus();
   }
 
