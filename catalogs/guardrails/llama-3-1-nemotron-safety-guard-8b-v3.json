@@ -16,7 +16,8 @@
     "multilingual safety",
     "prompt classification",
     "response classification",
-    "CultureGuard"
+    "CultureGuard",
+    "Hugging Face Transformers"
   ],
   "behavior": "Classifies user prompts and LLM responses as safe or unsafe and, for unsafe content, returns violated safety categories. It supports nine stated languages and can be prompted with a deployer-supplied taxonomy.",
   "setup": "Load the open 8.03B-parameter BF16 weights with Hugging Face Transformers and use the model card's safety-policy prompt template. The card lists an 8K context length and NeMo 24.12 integration.",

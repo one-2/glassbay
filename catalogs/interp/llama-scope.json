@@ -45,7 +45,8 @@
     "sparse-autoencoders",
     "llama-3.1-8b",
     "top-k",
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "Llamascopium"
   ],
   "type": "Tool",
   "version": "1.0",

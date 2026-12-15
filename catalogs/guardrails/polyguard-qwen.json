@@ -63,7 +63,8 @@
     "safety moderation",
     "prompt classification",
     "response classification",
-    "refusal detection"
+    "refusal detection",
+    "Hugging Face Transformers"
   ],
   "type": "Classifier",
   "version": "1.0",

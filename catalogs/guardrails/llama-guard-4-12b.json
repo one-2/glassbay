@@ -42,10 +42,12 @@
   "params": 12001097216,
   "setup": "Load the gated safetensors weights with Transformers or serve them with vLLM or SGLang; apply the supplied chat template to alternating user and agent messages. The release has 12,001,097,216 parameters and accepts text and images.",
   "tags": [
-    "safety",
     "content-moderation",
     "multimodal",
-    "llama-4"
+    "llama-4",
+    "Hugging Face Transformers",
+    "SGLang",
+    "vLLM"
   ],
   "type": "Model",
   "version": "1.0",

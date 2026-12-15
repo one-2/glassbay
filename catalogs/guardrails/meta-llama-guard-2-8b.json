@@ -43,7 +43,8 @@
     "prompt classification",
     "response classification",
     "Llama 3",
-    "English"
+    "English",
+    "Hugging Face Transformers"
   ],
   "type": "Classifier",
   "version": "1.0",

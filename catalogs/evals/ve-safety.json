@@ -14,7 +14,8 @@
     "multimodal",
     "red-teaming",
     "jailbreak",
-    "visual-reasoning"
+    "visual-reasoning",
+    "Hugging Face Datasets"
   ],
   "behavior": "Tests whether multimodal models produce harmful outputs when the required information is available only through reasoning over real-world technical imagery, rather than through text alone.",
   "setup": "Request access through the gated Hugging Face dataset and agree to its data use agreement. The card shows loading with datasets.load_dataset(\"zybeich/ve-safety\") and says the benchmark supports multi-turn attack evaluation.",

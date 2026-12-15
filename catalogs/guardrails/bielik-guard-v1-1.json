@@ -53,7 +53,8 @@
     "content moderation",
     "multi-label",
     "RoBERTa",
-    "LLM safety"
+    "LLM safety",
+    "Hugging Face Transformers"
   ],
   "type": "Classifier",
   "version": "1.0",

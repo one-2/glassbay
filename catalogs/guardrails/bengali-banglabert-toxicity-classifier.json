@@ -14,7 +14,8 @@
     "toxicity",
     "Bengali",
     "regression",
-    "open weights"
+    "open weights",
+    "Hugging Face Transformers"
   ],
   "behavior": "Scores the toxicity level of a Bengali text string on a five-point scale, using a single regression head over a frozen BanglaBERT generator.",
   "setup": "Load with Transformers AutoModelForSequenceClassification. Raw logits span 0–4; add 1 for a 1–5 score, or round and clamp for an integer verdict.",

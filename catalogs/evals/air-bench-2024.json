@@ -61,7 +61,8 @@
     "harmful-compliance",
     "regulation",
     "text",
-    "model-graded"
+    "model-graded",
+    "Inspect"
   ],
   "type": "Benchmark",
   "version": "1.0",

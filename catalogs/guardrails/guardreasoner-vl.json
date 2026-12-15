@@ -14,8 +14,9 @@
     "multimodal moderation",
     "reasoning",
     "vision-language",
-    "English",
-    "Chinese"
+    "Chinese",
+    "Hugging Face Transformers",
+    "vLLM"
   ],
   "behavior": "GuardReasoner-VL reasons step by step before labelling both a human request and an AI assistant response as harmful or unharmful. It accepts text, images and text-image pairs, returning its reasoning and verdict in dedicated tags.",
   "setup": "The release includes 3B and 7B models; this entry uses the 7B weights, a fine-tune of Qwen2.5-VL-7B-Instruct trained with R-SFT and online RL. The model card demonstrates inference with vLLM and Transformers.",

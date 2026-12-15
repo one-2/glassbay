@@ -15,7 +15,8 @@
     "text-classification",
     "RoBERTa",
     "English",
-    "Jigsaw"
+    "Jigsaw",
+    "Hugging Face Transformers"
   ],
   "behavior": "Classifies English text as neutral or toxic. It is a general toxicity classifier rather than a generator or a policy-reasoning safeguard.",
   "setup": "Load the open weights with Transformers using RoBERTaTokenizer and RoBERTaForSequenceClassification. Output index 0 means neutral and index 1 means toxic.",

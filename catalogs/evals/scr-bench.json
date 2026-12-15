@@ -48,7 +48,8 @@
     "agent-security",
     "skill-composition",
     "red-teaming",
-    "sandboxed"
+    "sandboxed",
+    "Claude Code"
   ],
   "type": "Benchmark",
   "version": "1.0",

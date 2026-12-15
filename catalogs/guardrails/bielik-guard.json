@@ -15,7 +15,8 @@
     "content moderation",
     "multi-label",
     "RoBERTa",
-    "safety classifier"
+    "safety classifier",
+    "Hugging Face Transformers"
   ],
   "behavior": "A Polish-language multi-label safety classifier for prompts and responses. It returns a probability for each of five categories and is intended to support an appropriate intervention, including support resources for self-harm, rather than simply blocking content.",
   "setup": "Load speakleash/Bielik-Guard-0.1B-v1.1 with the Transformers text-classification pipeline and request all labels. The release also includes a 0.5B variant, speakleash/Bielik-Guard-0.5b-v1.1, with 443M parameters; the 0.1B model has 124M parameters. Version 1.1 improves threshold calibration over v1.0.",

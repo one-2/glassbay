@@ -15,7 +15,8 @@
     "Portuguese",
     "BERT",
     "text classification",
-    "regression"
+    "regression",
+    "Hugging Face Transformers"
   ],
   "behavior": "Scores the toxicity of a Portuguese text string on a 1–5 scale. Its single regression head produces scores in [0, 4], which the supplied usage code shifts to [1, 5].",
   "setup": "Load with Transformers using AutoTokenizer and AutoModelForSequenceClassification, or the text-classification pipeline. Only the classification head was trained; the BERTimbau base was frozen.",

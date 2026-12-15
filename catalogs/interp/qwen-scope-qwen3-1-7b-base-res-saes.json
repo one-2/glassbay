@@ -15,7 +15,8 @@
     "sparse-autoencoder",
     "topk-sae",
     "qwen-scope",
-    "residual-stream"
+    "residual-stream",
+    "PyTorch"
   ],
   "behavior": "A suite of 28 TopK sparse autoencoders reading the residual stream of Qwen3-1.7B-Base. Each SAE has a 32,768-feature dictionary and keeps exactly 50 features active per token.",
   "setup": "Load the PyTorch checkpoint for a transformer layer from 0 through 27, hook that layer's residual-stream output, and apply the encoder and TopK activation. The repository supplies extraction code and a Gradio demo.",

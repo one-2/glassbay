@@ -56,7 +56,8 @@
     "tool-use",
     "agent-trajectories",
     "prompt-injection",
-    "privacy"
+    "privacy",
+    "Hugging Face Datasets"
   ],
   "type": "Benchmark",
   "version": "1.0"

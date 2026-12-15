@@ -38,7 +38,9 @@
     "prompt-safety",
     "taiwanese-mandarin",
     "traditional-chinese",
-    "content-classification"
+    "content-classification",
+    "Hugging Face Transformers",
+    "PyTorch"
   ],
   "type": "Classifier",
   "version": "1.0",

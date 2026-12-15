@@ -55,7 +55,8 @@
     "sandbagging",
     "auditing games",
     "evaluation transcripts",
-    "red teaming"
+    "red teaming",
+    "Inspect"
   ],
   "type": "Dataset",
   "version": "1.0",

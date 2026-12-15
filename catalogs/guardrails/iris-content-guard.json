@@ -14,7 +14,8 @@
     "content moderation",
     "conversation safety",
     "mixture-of-experts",
-    "open weights"
+    "open weights",
+    "Hugging Face Transformers"
   ],
   "behavior": "Scores the final user request and optional assistant response across 14 harm categories in one forward pass, using earlier messages as context. It returns continuous scores rather than generated verdicts, so reviewers can set overall or per-category thresholds.",
   "setup": "Load reflection/Iris-Content-Guard with the Transformers token-classification pipeline and trust_remote_code. The 28.7B-parameter model has about 3.2B active parameters per token, fits on a single H100, and defaults to a 32k-token context, with support up to 128k tokens.",

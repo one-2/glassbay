@@ -15,7 +15,8 @@
     "text-classification",
     "distilbert",
     "llm-security",
-    "english"
+    "english",
+    "Hugging Face Transformers"
   ],
   "behavior": "A fine-tuned DistilBERT classifier that intercepts English prompts and labels them safe (0) or injection (1).",
   "setup": "Load with Transformers as a text-classification pipeline; the card truncates inputs to 512 tokens. Place it between the user and LLM, forwarding label 0 and flagging or blocking label 1.",

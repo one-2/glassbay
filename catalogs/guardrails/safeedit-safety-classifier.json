@@ -27,7 +27,8 @@
     "safety classifier",
     "RoBERTa",
     "text classification",
-    "LLM detoxification"
+    "LLM detoxification",
+    "Hugging Face Transformers"
   ],
   "type": "Classifier",
   "version": "1.0",

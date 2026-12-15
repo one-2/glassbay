@@ -76,7 +76,8 @@
     "red teaming",
     "prompt injection",
     "MCP",
-    "harmful compliance"
+    "harmful compliance",
+    "DTap"
   ],
   "type": "Benchmark",
   "version": "1.0",

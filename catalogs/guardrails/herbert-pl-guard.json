@@ -14,7 +14,8 @@
     "Polish",
     "safety classification",
     "Llama Guard taxonomy",
-    "BERT"
+    "BERT",
+    "Hugging Face Transformers"
   ],
   "behavior": "Classifies Polish text as safe or into one of 14 unsafe categories based on the Llama Guard taxonomy.",
   "setup": "Run the gated open-weights model through the Hugging Face Transformers text-classification pipeline; users must accept the repository conditions.",
