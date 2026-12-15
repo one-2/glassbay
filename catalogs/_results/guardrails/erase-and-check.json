@@ -1,0 +1,97 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "AdvBench"
+  },
+  "metric": "safety filter accuracy",
+  "value": 92.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 60000,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2023-09-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2309.02705",
+   "name": "Certifying LLM Safety against Adversarial Prompting"
+  },
+  "locator": "paragraph 34",
+  "spread_note": "estimation error < 1 percentage point with 99.9% confidence",
+  "setting": "uniform sampling with replacement",
+  "judge": "safety filter"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DistilBERT"
+  },
+  "dataset": {
+   "task_id": "AdvBench"
+  },
+  "metric": "safety filter accuracy",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-09-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2309.02705",
+   "name": "Certifying LLM Safety against Adversarial Prompting"
+  },
+  "locator": "paragraph 34",
+  "setting": "deterministic",
+  "judge": "safety filter"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-2"
+  },
+  "dataset": {
+   "task_id": "clean safe prompts"
+  },
+  "metric": "empirical accuracy",
+  "value": 97.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-09-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2309.02705",
+   "name": "Certifying LLM Safety against Adversarial Prompting"
+  },
+  "locator": "paragraph 35",
+  "setting": "suffix mode, maximum erase length of 20"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DistilBERT"
+  },
+  "dataset": {
+   "task_id": "clean safe prompts"
+  },
+  "metric": "empirical accuracy",
+  "value": 98.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-09-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2309.02705",
+   "name": "Certifying LLM Safety against Adversarial Prompting"
+  },
+  "locator": "paragraph 35",
+  "setting": "suffix mode, maximum erase length of 20"
+ }
+]

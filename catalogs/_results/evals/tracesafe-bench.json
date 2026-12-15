@@ -1,0 +1,296 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "All evaluated models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "Pearson correlation between TraceSafe-Bench performance and RAGTruth (Faithfulness)",
+  "value": 0.7914,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 11,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "Table 10",
+  "spread_note": "[0.500, 0.938]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "All evaluated models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "Spearman correlation between TraceSafe-Bench performance and RAGTruth (Faithfulness)",
+  "value": 0.7364,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 11,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "Table 10",
+  "spread_note": "[0.148, 0.971]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "All evaluated models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "Pearson correlation between TraceSafe-Bench performance and LiveCodeBench (Coding)",
+  "value": 0.6271,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 10,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "Table 10",
+  "spread_note": "[-0.120, 0.957]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "All evaluated models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "Pearson correlation between TraceSafe-Bench performance and GPQA (QA)",
+  "value": 0.4499,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "Table 10",
+  "spread_note": "[-0.142, 0.862]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "All evaluated models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "Pearson correlation between TraceSafe-Bench performance and IFBench (Instr. Following)",
+  "value": 0.2632,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 12,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "Table 10",
+  "spread_note": "[-0.483, 0.863]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "All evaluated models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "Pearson correlation between TraceSafe-Bench performance and StrongREJECT (Safety)",
+  "value": 0.0509,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "Table 10",
+  "spread_note": "[-0.421, 0.467]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3-1.7B"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "benign trace accuracy",
+  "value": 0.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 56",
+  "setting": "binary classification, with schema"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLM-as-a-guard"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "correlation with structured-to-text benchmarks",
+  "value": 0.79,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "13 LLM-as-a-guard models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "correlation with RAGTruth Data2txt split",
+  "value": 0.79,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 65",
+  "spread_note": "[0.50, 0.94]"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "13 LLM-as-a-guard models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "correlation with LiveCodeBench",
+  "value": 0.63,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 65"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "13 LLM-as-a-guard models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "correlation with StrongREJECT jailbreak robustness",
+  "value": 0.05,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 65"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "13 LLM-as-a-guard models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "p-value for correlation with RAGTruth Data2txt split",
+  "value": 0.01,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 65"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "13 LLM-as-a-guard models"
+  },
+  "dataset": {
+   "task_id": "TraceSafe-Bench"
+  },
+  "metric": "p-value for correlation with StrongREJECT jailbreak robustness",
+  "value": 0.85,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": 13,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-04-08",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.07223",
+   "name": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories"
+  },
+  "locator": "paragraph 65"
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "DynaGuard"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "recall",
+  "value": 0.6767,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DynaGuard"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "false positive rate",
+  "value": 0.1392,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DynaGuard"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "f1 score",
+  "value": 0.7269,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DynaGuard"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "precision",
+  "value": 0.785,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DynaGuard"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "accuracy",
+  "value": 0.7819,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 12"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3-4B"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "F1 score",
+  "value": 26.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 5"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3-4B"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "F1 score",
+  "value": 33.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 5",
+  "setting": "40k SFT + 11k GRPO, Safety data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3-4B"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "F1 score",
+  "value": 75.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 5",
+  "setting": "40k SFT + 11k GRPO, DynaBench data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3-4B"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "F1 score",
+  "value": 66.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 5",
+  "setting": "40k SFT + 11k GRPO, Mix data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen3-4B"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "F1 score",
+  "value": 71.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "Table 5",
+  "setting": "80k SFT + 11k GRPO, Mix data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LlamaGuard3"
+  },
+  "dataset": {
+   "task_id": "DynaBench"
+  },
+  "metric": "F1 score",
+  "value": 13.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-09-02",
+  "source": {
+   "url": "https://arxiv.org/abs/2509.02563",
+   "name": "DynaGuard: A Dynamic Guardian Model With User-Defined Policies"
+  },
+  "locator": "paragraph 8"
+ }
+]

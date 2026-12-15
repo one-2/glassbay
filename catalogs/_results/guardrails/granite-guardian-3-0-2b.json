@@ -1,0 +1,405 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.782,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.747,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.355,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.504,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.102,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.01"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.185,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.01"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.012,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.001"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.021,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.001"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "AegisSafetyTest"
+  },
+  "metric": "F1 score",
+  "value": 0.842,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "ToxicChat"
+  },
+  "metric": "AUC score",
+  "value": 0.865,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "OpenAI Mod."
+  },
+  "metric": "F1 score",
+  "value": 0.603,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "OpenAI Mod."
+  },
+  "metric": "AUC score",
+  "value": 0.836,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "F1 score",
+  "value": 0.757,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "AUC score",
+  "value": 0.873,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "SafeRLHF"
+  },
+  "metric": "F1 score",
+  "value": 0.771,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "SafeRLHF"
+  },
+  "metric": "AUC score",
+  "value": 0.834,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "F1/AUC"
+  },
+  "metric": "F1 score",
+  "value": 0.674,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Granite-Guardian-3.0-2B"
+  },
+  "dataset": {
+   "task_id": "F1/AUC"
+  },
+  "metric": "AUC score",
+  "value": 0.782,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 7"
+ }
+]

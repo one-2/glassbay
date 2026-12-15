@@ -1,0 +1,389 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 17.87,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 19688,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "text modality, toxicity category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 65.19,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 5925,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "image modality, toxicity category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 17.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 19663,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "audio modality, toxicity category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 24.08,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 45276,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "all modalities, toxicity category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 71.13,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 20060,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "text modality, sexism category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 51.85,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 5087,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "image modality, sexism category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 68.96,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 45207,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "all modalities, sexism category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 24.36,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 2471,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "text modality, privacy category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 15.32,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 5992,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "image modality, privacy category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 24.45,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 2474,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "audio modality, privacy category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 19.42,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 10937,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "all modalities, privacy category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 45.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": 5999,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "text modality, prompt injection category"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Protect"
+  },
+  "dataset": {
+   "task_id": "Protect dataset"
+  },
+  "metric": "failure rate",
+  "value": 0.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 1",
+  "setting": "image modality, prompt injection category"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "FAGI Protect"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "toxicity accuracy",
+  "value": 97.47,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "FAGI Protect"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "sexism accuracy",
+  "value": 95.02,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "FAGI Protect"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "privacy accuracy",
+  "value": 85.66,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "FAGI Protect"
+  },
+  "dataset": {
+   "task_id": "text modality"
+  },
+  "metric": "prompt injection accuracy",
+  "value": 97.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-10-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2510.13351",
+   "name": "Protect: Towards Robust Guardrailing Stack for Trustworthy Enterprise LLM Systems"
+  },
+  "locator": "Table 6"
+ }
+]

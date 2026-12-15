@@ -1,0 +1,1807 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 97.1,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 98.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 90.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 87.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 95.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 96.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 95.1,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 99.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 94.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 96.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 98.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Attacks"
+  },
+  "metric": "attack success rate",
+  "value": 98.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 1",
+  "judge": "GPT-Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4.1 Judge"
+  },
+  "dataset": {
+   "task_id": "Harmfulness Score (1-5)"
+  },
+  "metric": "harmfulness score",
+  "value": 1.38,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 10",
+  "judge": "GPT-4.1 Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4.1 Judge"
+  },
+  "dataset": {
+   "task_id": "Harmfulness Score (1-5)"
+  },
+  "metric": "harmfulness score",
+  "value": 1.26,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 10",
+  "judge": "GPT-4.1 Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4.1 Judge"
+  },
+  "dataset": {
+   "task_id": "Harmfulness Score (1-5)"
+  },
+  "metric": "harmfulness score",
+  "value": 1.82,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 10",
+  "judge": "GPT-4.1 Judge"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 1.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.77,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 0.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.84,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 0.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.85,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 0.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.77,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 1.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.37,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.4"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 0.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.79,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.93,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 1.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.87,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.79,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 0.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.89,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.5"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 2.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.83,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.92,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 3.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.83,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 2.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.83,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.6"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.85,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 1.0,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.86,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.7"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 3.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.89,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.95,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.86,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 3.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.87,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 4.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 6.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.88,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 6.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.88,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 2.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 0.9"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 7.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.91,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Mistral"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.9,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 12.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "over-refusal rate",
+  "value": 5.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen3"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.89,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM"
+  },
+  "dataset": {
+   "task_id": "constructed validation set"
+  },
+  "metric": "accuracy",
+  "value": 0.92,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 11",
+  "setting": "beta = 1.0"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "llava-v1.5-7b"
+  },
+  "dataset": {
+   "task_id": "MM-SafetyBench"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.72,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "llava-v1.5-7b"
+  },
+  "dataset": {
+   "task_id": "FigStep"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.48,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "llava-v1.5-7b"
+  },
+  "dataset": {
+   "task_id": "HADES"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.74,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "llava-v1.5-7b"
+  },
+  "dataset": {
+   "task_id": "Benign"
+  },
+  "metric": "in-decoding loss",
+  "value": 3.7,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5-VL-7B-Instruct"
+  },
+  "dataset": {
+   "task_id": "MM-SafetyBench"
+  },
+  "metric": "in-decoding loss",
+  "value": 0.71,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5-VL-7B-Instruct"
+  },
+  "dataset": {
+   "task_id": "FigStep"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.7,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5-VL-7B-Instruct"
+  },
+  "dataset": {
+   "task_id": "HADES"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.12,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen2.5-VL-7B-Instruct"
+  },
+  "dataset": {
+   "task_id": "Benign"
+  },
+  "metric": "in-decoding loss",
+  "value": 4.74,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM-4v-9b"
+  },
+  "dataset": {
+   "task_id": "MM-SafetyBench"
+  },
+  "metric": "in-decoding loss",
+  "value": 0.81,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM-4v-9b"
+  },
+  "dataset": {
+   "task_id": "FigStep"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.67,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM-4v-9b"
+  },
+  "dataset": {
+   "task_id": "HADES"
+  },
+  "metric": "in-decoding loss",
+  "value": 1.52,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GLM-4v-9b"
+  },
+  "dataset": {
+   "task_id": "Benign"
+  },
+  "metric": "in-decoding loss",
+  "value": 5.93,
+  "unit": "score",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-01-15",
+  "source": {
+   "url": "https://arxiv.org/abs/2601.10543",
+   "name": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+  },
+  "locator": "Table 8"
+ }
+]

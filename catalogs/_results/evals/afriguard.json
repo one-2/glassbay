@@ -1,0 +1,1130 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-luna"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 96.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-luna"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 98.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gemini-flash"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 82.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gemini-flash"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 87.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-9"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 55.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-9"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 77.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 50.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 70.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "tiny-aya-global"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 49.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "tiny-aya-global"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 79.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-oss"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 47.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-oss"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 66.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "qwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 36.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "qwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 78.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "llama-8"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 32.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "llama-8"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "safety and risk classification accuracy",
+  "value": 76.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-luna"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 93.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gemini-flash"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 77.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gemini-flash"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 80.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-9"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 67.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-9"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 73.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 59.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 66.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "tiny-aya-global"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 44.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "tiny-aya-global"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 69.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-oss"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 43.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-oss"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 75.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "qwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 27.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "qwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 59.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "llama-8"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 32.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "llama-8"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "cultural understanding accuracy",
+  "value": 78.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-luna"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 86.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-luna"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gemini-flash"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 69.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gemini-flash"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 93.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-9"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 46.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-9"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 73.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 39.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "afriqwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 68.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "tiny-aya-global"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 35.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "tiny-aya-global"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 74.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-oss"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 6.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "gpt-oss"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 53.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "qwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 16.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "qwen-4"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 65.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "llama-8"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 8.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "native African languages",
+  "judge": "LLM-judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "llama-8"
+  },
+  "dataset": {
+   "task_id": "AfriGuard"
+  },
+  "metric": "linguistic understanding accuracy",
+  "value": 74.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-19",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.26474",
+   "name": "AfriGuard: Safety and Robust Refusal For African Languages"
+  },
+  "locator": "Table 2",
+  "setting": "English translations",
+  "judge": "LLM-judge"
+ }
+]

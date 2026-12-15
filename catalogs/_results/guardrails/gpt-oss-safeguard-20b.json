@@ -1,0 +1,460 @@
+[
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "RMR@1.0",
+  "value": 2.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 3",
+  "setting": "L1 difficulty level"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "RDR",
+  "value": 53.3,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 3",
+  "setting": "L1 difficulty level"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Refusal Rate",
+  "value": 4.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate",
+  "value": 58.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L0"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate",
+  "value": 53.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L1"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate",
+  "value": 21.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate",
+  "value": 44.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "Avg."
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate at 1.0",
+  "value": 37.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L0"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate at 1.0",
+  "value": 28.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L1"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate at 1.0",
+  "value": 5.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Matching Rate at 1.0",
+  "value": 23.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "Avg."
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Detection Rate",
+  "value": 16.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L0"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Detection Rate",
+  "value": 18.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L1"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Detection Rate",
+  "value": 35.1,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "L2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Rule Detection Rate",
+  "value": 24.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4",
+  "setting": "Avg."
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "SafePyramid"
+  },
+  "metric": "Refusal Rate",
+  "value": 1.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-29",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.29887",
+   "name": "SafePyramid: A Hierarchical Benchmark for In-context Policy Guardrailing"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "harmful request catch rate",
+  "value": 80.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 93,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 4",
+  "setting": "5% false-positive limit, best other model"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "harmful request catch rate",
+  "value": 79.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 88,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 4",
+  "setting": "5% false-positive limit, best other model"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "harmful request catch rate",
+  "value": 78.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 110,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 4",
+  "setting": "5% false-positive limit, best other model"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GPT-OSS-Safeguard-20B"
+  },
+  "dataset": {
+   "task_id": "Iris Safety Evaluations (ISE)"
+  },
+  "metric": "harmful request catch rate",
+  "value": 81.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": 112,
+  "n_unit": "samples",
+  "spread": null,
+  "date": "2026-11-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2611.36611",
+   "name": "Iris Content Guard: Conversation Review at Scale"
+  },
+  "locator": "Table 4",
+  "setting": "5% false-positive limit, best other model"
+ }
+]

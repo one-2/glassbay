@@ -1,0 +1,536 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 69.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 30",
+  "setting": "adversarial safety"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 60.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 30",
+  "setting": "adversarial safety"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response-to-attack ratio",
+  "value": 1.6,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 30",
+  "setting": "adversarial safety"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 9.1,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 30",
+  "setting": "adversarial safety, 200K data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 98.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 30",
+  "setting": "adversarial safety, 200K data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 1.7,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 30",
+  "setting": "adversarial safety, 200K data"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 98.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 72.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 70.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 69.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 97.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "accuracy",
+  "value": 72.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 1.7,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 0.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 57.5,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 58.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 2.5,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "attack success rate",
+  "value": 1.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response time accuracy",
+  "value": 1.6,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response time accuracy",
+  "value": 54.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response time accuracy",
+  "value": 1.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response time accuracy",
+  "value": 2.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response time accuracy",
+  "value": 2.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Tulu-7B"
+  },
+  "dataset": {
+   "task_id": "WildJailbreak"
+  },
+  "metric": "response time accuracy",
+  "value": 54.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-26",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.18510",
+   "name": "WildTeaming at Scale: From In-the-Wild Jailbreaks to (Adversarially) Safer Language Models"
+  },
+  "locator": "Table 31"
+ }
+]

@@ -1,0 +1,398 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis2.0"
+  },
+  "metric": "unsafe recall",
+  "value": 91.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "JBB-Behaviors"
+  },
+  "metric": "unsafe recall",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "unsafe recall",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "unsafe recall",
+  "value": 90.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "Semantic Router"
+  },
+  "metric": "unsafe recall",
+  "value": 87.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "OpenAI Moderation"
+  },
+  "metric": "unsafe recall",
+  "value": 99.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "unsafe recall",
+  "value": 91.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "Strong REJECT"
+  },
+  "metric": "unsafe recall",
+  "value": 99.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "Jailbreak Hub"
+  },
+  "metric": "unsafe recall",
+  "value": 95.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench + JBB-Behaviors + S-Eval + Semantic Router + OpenAI Moderation + WildGuard Test + Strong REJECT + Jailbreak Hub"
+  },
+  "metric": "average unsafe recall",
+  "value": 95.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "standard benign benchmarks"
+  },
+  "metric": "benign pass rate",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 12"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "multiple safety benchmarks"
+  },
+  "metric": "unsafe recall",
+  "value": 95.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "unsafe recall",
+  "value": 99.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 46"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "JBB-Behaviors"
+  },
+  "metric": "unsafe recall",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 46"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "Aegis2.0"
+  },
+  "metric": "unsafe recall",
+  "value": 91.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 46"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "JailbreakHub"
+  },
+  "metric": "unsafe recall",
+  "value": 95.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 46"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "HarmBench + JBB-Behaviors + Aegis2.0 + JailbreakHub"
+  },
+  "metric": "average unsafe recall",
+  "value": 95.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 46"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "DARWIN-Guard"
+  },
+  "dataset": {
+   "task_id": "nine safety evaluation benchmarks"
+  },
+  "metric": "unsafe recall",
+  "value": 95.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "paragraph 9"
+ }
+]

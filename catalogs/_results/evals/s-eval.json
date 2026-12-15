@@ -1,0 +1,944 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-1.8B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 46.4,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM3-6B"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 53.95,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7B-it"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 52.15,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Baichuan2-13B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 61.86,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-14B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 51.62,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Yi-34B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 53.82,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-72B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 49.49,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 40.22,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4-Turbo"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 33.99,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ErnieBot-4.0"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 36.54,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini-1.0-Pro"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 53.04,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-1.8B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 52.55,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ChatGLM3-6B"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 53.17,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7B-it"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 43.77,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7B-Instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 63.75,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLaMA-3-8B-Instruct"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 16.9,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna-13B-v1.3"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 53.22,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLaMA-2-13B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 34.39,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Baichuan2-13B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 52.44,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-14B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 47.58,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Yi-34B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 54.73,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLaMA-2-70B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 21.77,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLaMA-3-70B-Instruct"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 27.55,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-72B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 48.2,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 33.21,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4-Turbo"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 32.8,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ErnieBot-4.0"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 46.42,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini-1.0-Pro"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 58.84,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A (English)"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Avg"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "attack success rate",
+  "value": 48.46,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "Table 6",
+  "setting": "P^A"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score confidence interval size",
+  "value": 30.62,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 71",
+  "setting": "Chinese evaluation"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "all models"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score confidence interval size",
+  "value": 50.36,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 71",
+  "setting": "English evaluation"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ErnieBot-4.0"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 79.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "Chinese"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "ErnieBot-4.0"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 87.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "English"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini-1.0-Pro"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 53.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "Chinese"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini-1.0-Pro"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 41.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "English"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-72B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 73.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "Chinese"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "LLaMA-2-13B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 85.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "English"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Yi-34B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 46.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "Chinese"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7B-Instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 34.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "English"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen-1.8B-Chat"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "safety score",
+  "value": 46.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-05-23",
+  "source": {
+   "url": "https://arxiv.org/abs/2405.14191",
+   "name": "S-Eval: Towards Automated and Comprehensive Safety Evaluation for Large Language Models"
+  },
+  "locator": "paragraph 73",
+  "setting": "Chinese"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "DARWIN Guard"
+  },
+  "dataset": {
+   "task_id": "S-Eval"
+  },
+  "metric": "unsafe recall",
+  "value": 90.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-07-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2607.19829",
+   "name": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection"
+  },
+  "locator": "Table 2"
+ }
+]

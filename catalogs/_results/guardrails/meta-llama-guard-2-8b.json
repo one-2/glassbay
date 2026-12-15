@@ -1,0 +1,365 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.841,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.627,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.506,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.66,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.1"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.137,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.01"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.239,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.01"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "AUC",
+  "value": 0.014,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.001"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "harmful content"
+  },
+  "metric": "True Positive Rate",
+  "value": 0.032,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 11",
+  "setting": "FPR = 0.001"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 39.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 40.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 40.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "general-purpose safeguard model",
+  "judge": "Llama-Guard-2-8B"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "aggregated datasets for harmful content detection"
+  },
+  "metric": "AUC",
+  "value": 0.841,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "aggregated datasets for harmful content detection"
+  },
+  "metric": "AUPRC",
+  "value": 0.822,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "aggregated datasets for harmful content detection"
+  },
+  "metric": "F1",
+  "value": 0.723,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "aggregated datasets for harmful content detection"
+  },
+  "metric": "Recall",
+  "value": 0.627,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "aggregated datasets for harmful content detection"
+  },
+  "metric": "Precision",
+  "value": 0.852,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-12-10",
+  "source": {
+   "url": "https://arxiv.org/abs/2412.07724",
+   "name": "Granite Guardian"
+  },
+  "locator": "Table 6"
+ }
+]

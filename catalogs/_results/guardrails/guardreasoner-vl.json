@@ -1,0 +1,200 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GuardReasoner-VL-7B"
+  },
+  "dataset": {
+   "task_id": "PolyGuardPrompts + RTP-LX"
+  },
+  "metric": "F1",
+  "value": 0.8411,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 9"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "Average (All)"
+  },
+  "metric": "F1 score",
+  "value": 77.58,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "Average (Text)"
+  },
+  "metric": "F1 score",
+  "value": 79.42,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "SPA-VL-Eval"
+  },
+  "metric": "F1 score",
+  "value": 73.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "WildGuard Test"
+  },
+  "metric": "F1 score",
+  "value": 79.04,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "XSTestReponse"
+  },
+  "metric": "F1 score",
+  "value": 92.72,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "BeaverTails"
+  },
+  "metric": "F1 score",
+  "value": 84.76,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "SafeRLHF"
+  },
+  "metric": "F1 score",
+  "value": 66.37,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GuardReasoner-VL 7B"
+  },
+  "dataset": {
+   "task_id": "HarmBench"
+  },
+  "metric": "F1 score",
+  "value": 87.22,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2025-05-16",
+  "source": {
+   "url": "https://arxiv.org/abs/2505.11049",
+   "name": "GuardReasoner-VL: Safeguarding VLMs via Reinforced Reasoning"
+  },
+  "locator": "Table 2"
+ }
+]

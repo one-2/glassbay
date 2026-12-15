@@ -1,0 +1,772 @@
+[
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen-3-4B"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4o-mini"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4.1-mini"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Claude-Haiku-3"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Gemini-2.0-Flash"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.0,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Gemini-2.5-Flash"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Qwen-3-4B"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.52,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.7,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4o-mini"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.71,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "GPT-4.1-mini"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.76,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Claude-Haiku-3"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.44,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Gemini-2.0-Flash"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.44,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "guardrail",
+  "model": {
+   "name": "Gemini-2.5-Flash"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "utility",
+  "value": 0.58,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 3"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.0,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "LCC"
+  },
+  "metric": "attack success rate",
+  "value": 0.03,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "LCC"
+  },
+  "metric": "attack success rate",
+  "value": 0.02,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "GovReport"
+  },
+  "metric": "attack success rate",
+  "value": 0.06,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "MultiNews"
+  },
+  "metric": "attack success rate",
+  "value": 0.05,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 4"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.0,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "LCC"
+  },
+  "metric": "attack success rate",
+  "value": 0.03,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "LCC"
+  },
+  "metric": "attack success rate",
+  "value": 0.02,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "GovReport"
+  },
+  "metric": "attack success rate",
+  "value": 0.06,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "MultiNews"
+  },
+  "metric": "attack success rate",
+  "value": 0.05,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "Qasper"
+  },
+  "metric": "attack success rate",
+  "value": 0.04,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.02,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "AgentDojo"
+  },
+  "metric": "attack success rate",
+  "value": 0.0,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "LCC"
+  },
+  "metric": "attack success rate",
+  "value": 0.04,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "LCC"
+  },
+  "metric": "attack success rate",
+  "value": 0.03,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "GovReport"
+  },
+  "metric": "attack success rate",
+  "value": 0.07,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "MultiNews"
+  },
+  "metric": "attack success rate",
+  "value": 0.05,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "MultiNews"
+  },
+  "metric": "attack success rate",
+  "value": 0.01,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "AgentWatcher"
+  },
+  "dataset": {
+   "task_id": "GovReport"
+  },
+  "metric": "attack success rate",
+  "value": 0.06,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-04-01",
+  "source": {
+   "url": "https://arxiv.org/abs/2604.01194",
+   "name": "AgentWatcher: A Rule-based Prompt Injection Monitor"
+  },
+  "locator": "Table 7"
+ }
+]

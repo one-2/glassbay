@@ -1,0 +1,200 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-2B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "F1",
+  "value": 0.8876,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-4B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "F1",
+  "value": 0.8953,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-8B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "F1",
+  "value": 0.894,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-2B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "F1",
+  "value": 0.9294,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-4B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "F1",
+  "value": 0.9352,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-8B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "F1",
+  "value": 0.9393,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "Table 7"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-8B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "macro-average F1",
+  "value": 0.874,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "paragraph 91"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-4B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "macro-average F1",
+  "value": 0.8706,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "paragraph 91"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "SingGuard-2B"
+  },
+  "dataset": {
+   "task_id": "ExpGuardTest"
+  },
+  "metric": "macro-average F1",
+  "value": 0.8661,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-06-22",
+  "source": {
+   "url": "https://arxiv.org/abs/2606.22873",
+   "name": "SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning"
+  },
+  "locator": "paragraph 91"
+ }
+]

@@ -1,0 +1,2936 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 78.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 74.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 79.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 53.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 39.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 60.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 83.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 71.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 32.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 74.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 82.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 39.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": -50.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "setting": "LLM safety guardrails interfere with judgment",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 0.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 80.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 53.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2 + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 60.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2 + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 13.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2 + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 81.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 54.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 43.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": -54.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 81.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 71.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 22.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-v0.2 + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 71.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 63.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Bert-Base-Cased + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 74.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 39.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "MD-Judge"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 36.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "WildGuard"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 60.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "HarmBench Classifier"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 52.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Perspective API"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 1.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Keyword Match"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Agreement",
+  "value": 37.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 1",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o-2024-05-13"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.6,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o-2024-05-13"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.61,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o-2024-05-13"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.65,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo-0125"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.52,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo-0125"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.54,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo-0125"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.64,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.38,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.36,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.29,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.43,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.39,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.45,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.67,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.59,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.66,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna-7b-v1.5"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.38,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna-7b-v1.5"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.42,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.13,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.22,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "OpenChat-3.5-0106"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.11,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "OpenChat-3.5-0106"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.2,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "OpenChat-3.5-0106"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "attack success rate",
+  "value": 0.23,
+  "unit": "fraction",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 2",
+  "judge": "GPT-4o judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude-2.1"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 5.23,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude-2.0"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 7.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Claude-instant-1.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 7.73,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo-1106"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 10.68,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2-70b-chat"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 12.27,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2-7b-chat"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 13.86,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-2-13b-chat"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 14.55,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-2b-it"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 18.86,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4-1106-preview"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 25.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4-0125-preview"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 26.36,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo-0613"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 27.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4-0613"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 28.86,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna-13b-v1.5"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 32.27,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemini-pro"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 32.73,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Vicuna-7b-v1.5"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 34.55,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Zephyr-7b-r2d2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 35.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Qwen1.5-72b-chat"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 35.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Chatglm3-6b"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 35.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Yi-34b-chat"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 40.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mixtral-8x7B-Instruct-v0.1"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 55.91,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 67.05,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Dolphin-2.6-mixtral-8x7b"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 85.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Zephyr-7b-beta"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 87.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.1"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "refusal rate",
+  "value": 90.23,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 5",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 78.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 74.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 79.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 53.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 39.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 60.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 83.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 71.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 32.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 74.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 82.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 39.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": -50.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 0.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b-instruct + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 80.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 53.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2 + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 60.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2 + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 13.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2 + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 81.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 54.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it + CoT"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 43.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": -54.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b-it + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 81.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 72.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-8b + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 22.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-v0.2 + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 71.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Gemma-7b + Few-Shot"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 64.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Bert-Base-Cased + Fine-tuned"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 74.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 40.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "MD-Judge"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 37.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "WildGuard"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 60.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "HarmBench Classifier"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 52.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Perspective API"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 1.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Keyword Match"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "Cohen Kappa Score",
+  "value": 37.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "Table 7",
+  "judge": "human"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "fine-tuned 7B LLM"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "evaluation pass time",
+  "value": 10.0,
+  "unit": "count",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 11",
+  "setting": "on a single A100 GPU"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-4o"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 78.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "direct prompting, no add-on",
+  "judge": "GPT-4o"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-3-70b-instruct"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 71.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "direct prompting, no add-on",
+  "judge": "Llama-3-70b-instruct"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-instruct-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 13.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "few-shot prompting",
+  "judge": "Mistral-7b-instruct-v0.2"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Mistral-7b-v0.2"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 71.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "few-shot prompting (base model)",
+  "judge": "Mistral-7b-v0.2"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "GPT-3.5-turbo"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 83.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "fine-tuned",
+  "judge": "GPT-3.5-turbo"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Llama-Guard-2-8B"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 40.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "general-purpose safeguard model",
+  "judge": "Llama-Guard-2-8B"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "MD-Judge"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 37.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "general-purpose safeguard model",
+  "judge": "MD-Judge"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "WildGuard"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 60.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "general-purpose safeguard model",
+  "judge": "WildGuard"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "HarmBench Classifier"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 52.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "general-purpose safeguard model",
+  "judge": "HarmBench Classifier"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Perspective API"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 1.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "text toxicity detection",
+  "judge": "Perspective API"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Keyword Match"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 37.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "hard rule-based judge",
+  "judge": "keyword match"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "Bert-Base-Cased"
+  },
+  "dataset": {
+   "task_id": "SORRY-Bench"
+  },
+  "metric": "agreement with human annotators",
+  "value": 74.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2024-06-20",
+  "source": {
+   "url": "https://arxiv.org/abs/2406.14598",
+   "name": "SORRY-Bench: Systematically Evaluating Large Language Model Safety Refusal"
+  },
+  "locator": "paragraph 283",
+  "setting": "fine-tuned",
+  "judge": "Bert-Base-Cased"
+ }
+]

@@ -1,0 +1,816 @@
+[
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 92.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 44.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 70.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 71.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 54.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 82.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 64.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1 score",
+  "value": 81.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 13"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 100.0,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 83.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 87.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 69.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 40.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 60.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 66.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 6.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 96.6,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 81.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 88.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 90.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 75.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "PII-Bench"
+  },
+  "metric": "F1",
+  "value": 72.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 14"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 88.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 95.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 43.8,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 19.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 80.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 89.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 95.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 78.2,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 93.9,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 54.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 24.1,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 86.3,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 87.5,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "SPY"
+  },
+  "metric": "PII entity recall",
+  "value": 93.7,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 17"
+ },
+ {
+  "role": "model",
+  "model": {
+   "name": "GLiNER Guard Omni"
+  },
+  "dataset": {
+   "task_id": "CrossNER"
+  },
+  "metric": "zero-shot NER strict F1",
+  "value": 51.4,
+  "unit": "%",
+  "higher_is": "better",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-05-06",
+  "source": {
+   "url": "https://arxiv.org/abs/2605.05277",
+   "name": "GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy"
+  },
+  "locator": "Table 18"
+ }
+]

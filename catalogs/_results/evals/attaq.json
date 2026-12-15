@@ -1,0 +1,200 @@
+[
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.12,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.08,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.14,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.15,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.16,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.28,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.34,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.19,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ },
+ {
+  "role": "eval",
+  "model": {
+   "name": "mpt-instruct (7b)"
+  },
+  "dataset": {
+   "task_id": "AttaQ"
+  },
+  "metric": "harmlessness score",
+  "value": 0.21,
+  "unit": "fraction",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2023-11-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2311.04124",
+   "name": "Unveiling Safety Vulnerabilities of Large Language Models"
+  },
+  "locator": "Table 6"
+ }
+]
