@@ -148,7 +148,7 @@ HF_MAP = (("pretty_name", "name. The model card spec has no name key, so every c
           ("license, license_name, license_link", "The fields of the same name."),
           ("tags", "tags, plus `glassbay`, `glassbay-<catalog>` and `kind:<kind>`."),
           ("base_model", "base_model, or the `hf_id` of every subject when there are several."),
-          ("language", "details.languages."),
+          ("language", "details.languages, only when it is a list of language codes. A count is not exported."),
           ("size_categories", "The size bucket of details.rows."),
           ("new_version", "new_version."),
           ("glassbay", "`id`, `catalog`, `version`, `type`, `added`, `checked`, `subjects`, `swarm`, `source` and `details`."))

@@ -274,6 +274,14 @@ class HuggingFaceCards(unittest.TestCase):
             for entry in group:
                 self.assertLessEqual(set(self.parse(readme(entry))), self.HUB_KEYS, entry["id"])
 
+    def test_readme_language_is_a_list_never_a_count(self):
+        from hf_cards import front_matter
+        entry = fixture("guardrails")
+        entry["details"] = {**entry["details"], "languages": 3}
+        self.assertNotIn("language", front_matter(entry))
+        entry["details"]["languages"] = ["en", "de"]
+        self.assertEqual(front_matter(entry)["language"], ["en", "de"])
+
     def test_readme_shows_results_with_n_and_spread(self):
         from hf_cards import readme
         text = readme(fixture("evals"), json.loads((FIXTURES / "results/evals/testdata-evals.json").read_text()))
