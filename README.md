@@ -37,6 +37,15 @@ python3 -m unittest discover -s tests
 
 [glassriver](https://github.com/one-2/glassriver) finds, judges and drafts the entries (folder `leads/`): lead collection from public sources, the two-judge gate, the drafter, the lead ledgers, the gate labels, the discovery guides, the popularity and inference snapshots and the Hugging Face collections sync. Its Discover workflow opens a pull request here with new entries. A person reviews every entry before merge. Nothing in this repository calls a model.
 
+## Local server for agents
+
+`scripts/local_server.py` runs a read-only JSON server on `127.0.0.1`. It uses only the standard library. It loads the published `catalogs.json`, or a local file with `--source`. It serves `/search`, `/entry/<catalog>/<id>`, `/tags` and `POST /validate` (a draft check, in a checkout only). It does not write to the catalogue. Changes go through a pull request.
+
+```bash
+python3 scripts/local_server.py --port 8765
+curl 'http://127.0.0.1:8765/search?q=sparse+autoencoder&limit=5'
+```
+
 ## Publishing
 
 **Check and deploy** builds the site and runs the tests on every push and pull request. On `main` it publishes `_site` to GitHub Pages. In the repository settings, set Pages to deploy from GitHub Actions.
