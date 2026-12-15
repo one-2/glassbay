@@ -11,4 +11,4 @@ Six monochrome marks on a 32-unit grid. The site uses option F, stacked waves (`
 | e-monogram | ![e-monogram](e-monogram.svg) | ![e-monogram with name](e-monogram-lockup.svg) |
 | f-stacked-waves | ![f-stacked-waves](f-stacked-waves.svg) | ![f-stacked-waves with name](f-stacked-waves-lockup.svg) |
 
-Each mark uses `currentColor`, so the colour follows the surrounding text when the SVG is inline. As a file, it is ink green #143326.
+Each mark uses `currentColor`, so the colour follows the surrounding text when the SVG is inline. As a file, it is deep teal #0d3d44.
