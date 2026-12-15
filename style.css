@@ -547,3 +547,9 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .sidebar { overflow-anchor: none; scrollbar-gutter: stable; }
 .dual, .dual input[type=range] { touch-action: none; }
 #params-slider .hint[role=status], #rows-slider .hint[role=status] { min-height: 2.4em; }
+
+/* Dark mode: the selected fill is close to the page colour, so mark selection with a bright border. */
+@media (prefers-color-scheme: dark) {
+  .chip:has(input:checked), .chip[aria-pressed=true], .tags button[aria-pressed=true],
+  .group-toggle[aria-pressed=true], .popular-filter button[aria-pressed=true] { border-color: var(--disc); }
+}

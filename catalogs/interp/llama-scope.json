@@ -21,7 +21,7 @@
   },
   "name": "Llama Scope",
   "params": 8000000000,
-  "setup": "Download the public Llama Scope checkpoints; the authors also release scalable training, interpretation and visualisation tools in the Language-Model-SAEs repository.",
+  "setup": "Download the public Llama Scope checkpoints; the authors also release scalable training, interpretation and visualisation tools in the Llamascopium repository (formerly Language-Model-SAEs).",
   "source": {
     "authors": [
       "Zhengfu He",
