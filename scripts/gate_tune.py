@@ -11,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import catalog_gate
+import openrouter
 from common import get
 from entries import ROOT
 
@@ -33,7 +34,7 @@ def main():
     parser.add_argument("--cache", type=Path, default=Path(".gate-pages"))
     parser.add_argument("--out", type=Path)
     parser.add_argument("--set", default="labels", choices=["labels", "heldout", "all"])
-    parser.add_argument("--workers", type=int, default=8)
+    parser.add_argument("--workers", type=int, default=4)
     args = parser.parse_args()
     data = json.loads((ROOT / "research" / "gate-labels.json").read_text())
     sets = ["labels", "heldout"] if args.set == "all" else [args.set]
@@ -52,7 +53,8 @@ def main():
         catalog, key, label, lead = item
         try:
             answer = catalog_gate.judge(args.model, catalog, lead, catalog_gate.read_pages(lead, read), share)
-        except catalog_gate.OutOfBudget as error:
+        except (catalog_gate.OutOfBudget, openrouter.Throttled) as error:  # Score the rest; name the skip.
+            print(f"skip {key}: {str(error)[:120]}")
             return None
         return {"catalog": catalog, "key": key, "label": label, **answer, "ok": label == "either" or label == answer["verdict"]}
 

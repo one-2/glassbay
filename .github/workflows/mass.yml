@@ -53,6 +53,13 @@ jobs:
           GATE: ${{ inputs.gate_usd }}
           DRAFT: ${{ inputs.draft_usd }}
         run: python3 -c "import os; t = sum(float(os.environ[k]) for k in ('SEARCH', 'GATE', 'DRAFT')); print(f'Total {t:.2f} USD'); assert 0 < t <= 10, 'Total must be above 0 and at most 10 USD'"
+      - name: Show the OpenRouter key limit
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          curl -sf https://openrouter.ai/api/v1/key -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+            | python3 -c "import json, sys; d = json.load(sys.stdin)['data']; print({k: d.get(k) for k in ('limit', 'usage', 'limit_remaining', 'is_free_tier')})" \
+            | tee -a "$GITHUB_STEP_SUMMARY" || echo "Could not read the key limit."
       - name: Search, gate and draft
         shell: bash
         env:
