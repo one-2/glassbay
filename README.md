@@ -21,7 +21,7 @@ The build exports every entry as a Hugging Face style card, at `_site/cards/<cat
 
 ## Popularity
 
-`popularity.json` holds the data for the home page's **Most popular** lists: all-time downloads from Hugging Face for each entry that links a Hub model or dataset, and citation counts from Semantic Scholar for each arXiv paper. The build copies the committed file. It does not refresh it. To refresh, run `python3 leads/popularity.py` in [glassriver](https://github.com/Gigascale-Labs/glassriver) with `GLASSBAY_DIR` set to this checkout, and commit the result here. The script makes public API requests and needs no key.
+`popularity.json` holds the data for the home page's **Most popular** lists: all-time downloads from Hugging Face for each entry that links a Hub model or dataset, and citation counts from Semantic Scholar for each arXiv paper. The build copies the committed file. It does not refresh it. To refresh, run `python3 leads/popularity.py` in [glassriver](https://github.com/one-2/glassriver) with `GLASSBAY_DIR` set to this checkout, and commit the result here. The script makes public API requests and needs no key.
 
 ## Run locally
 
@@ -35,7 +35,7 @@ python3 -m unittest discover -s tests
 
 ## Data collection
 
-[glassriver](https://github.com/Gigascale-Labs/glassriver) finds, judges and drafts the entries (folder `leads/`): lead collection from public sources, the two-judge gate, the drafter, the lead ledgers, the gate labels, the discovery guides, the popularity and inference snapshots and the Hugging Face collections sync. Its Discover workflow opens a pull request here with new entries. A person reviews every entry before merge. Nothing in this repository calls a model.
+[glassriver](https://github.com/one-2/glassriver) finds, judges and drafts the entries (folder `leads/`): lead collection from public sources, the two-judge gate, the drafter, the lead ledgers, the gate labels, the discovery guides, the popularity and inference snapshots and the Hugging Face collections sync. Its Discover workflow opens a pull request here with new entries. A person reviews every entry before merge. Nothing in this repository calls a model.
 
 ## Publishing
 

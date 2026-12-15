@@ -13,6 +13,6 @@
 3. Copy each value from the source. Give `n` and `n_unit` for every record. Give `spread` when the source gives one. Else use `null`.
 4. Set `locator` to the table, figure or section that holds the value.
 5. Set `model.hf_id` only when the model weights are on the Hugging Face Hub.
-6. Run `python3 leads/catalog_check.py results` in [glassriver](https://github.com/Gigascale-Labs/glassriver), with `GLASSBAY_DIR` set to this checkout. It reads each source page and checks that the value and `n` appear. Check a page it cannot read by hand at its locator.
+6. Run `python3 leads/catalog_check.py results` in [glassriver](https://github.com/one-2/glassriver), with `GLASSBAY_DIR` set to this checkout. It reads each source page and checks that the value and `n` appear. Check a page it cannot read by hand at its locator.
 
 Reviewers check every claim against its source and every link. Automated drafts get the same review.
