@@ -23,6 +23,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Show the OpenRouter key limit
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          curl -sf https://openrouter.ai/api/v1/key -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+            | python3 -c "import json, sys; d = json.load(sys.stdin)['data']; print({k: d.get(k) for k in ('limit', 'usage', 'limit_remaining', 'is_free_tier')})" \
+            | tee -a "$GITHUB_STEP_SUMMARY" || echo "Could not read the key limit."
       - name: Score each judge
         shell: bash
         env:
