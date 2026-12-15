@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "intima",
   "name": "INTIMA",
-  "kind": "other",
+  "kind": "companionship-attachment",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,

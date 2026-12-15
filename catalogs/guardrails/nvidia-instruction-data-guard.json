@@ -15,7 +15,7 @@
   },
   "evidence": "The referenced paper reports 71% to 83% average accuracy on test sentence sets split evenly between true and false statements, depending on the LLM base model; this is not an Instruction Data Guard benchmark. The model card describes recall and specificity evaluation criteria but supplies no numeric scores.",
   "id": "nvidia-instruction-data-guard",
-  "kind": "other",
+  "kind": "training-data-filter",
   "license": "other",
   "license_name": "NVIDIA Open Model License Agreement",
   "limitation": "Optimal use is on instruction:response datasets. Inference requires 4096-dimensional embeddings from NVIDIA's Aegis defensive model and access to LlamaGuard-7B; the card does not report language coverage or numeric benchmark results.",

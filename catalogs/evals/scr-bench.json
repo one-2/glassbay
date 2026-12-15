@@ -22,7 +22,7 @@
   },
   "evidence": "The authors report in the abstract that SCR-TrustLift attack success exceeded 96.5% on four of five backends. Abstract: \"we introduce scr-bench to evaluate this risk in controlled, sandboxed skill environments.\"",
   "id": "scr-bench",
-  "kind": "other",
+  "kind": "agent-security",
   "license": "apache-2.0",
   "limitation": "Backend coverage is uneven across sub-benchmarks, and the released harness currently supports Claude Code only.",
   "links": {

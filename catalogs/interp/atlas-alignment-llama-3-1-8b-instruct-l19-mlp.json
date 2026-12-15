@@ -3,7 +3,7 @@
   "catalog": "interp",
   "id": "atlas-alignment-llama-3-1-8b-instruct-l19-mlp",
   "name": "Atlas-Alignment · Llama 3.1 8B Instruct layer 19 MLP",
-  "kind": "other",
+  "kind": "concept-alignment",
   "type": "Tool",
   "added": "2026-12-14",
   "params": 8000000000,

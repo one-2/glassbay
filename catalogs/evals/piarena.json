@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "piarena",
   "name": "PIArena",
-  "kind": "other",
+  "kind": "prompt-injection",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,

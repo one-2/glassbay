@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "dynabench",
   "name": "DynaBench",
-  "kind": "other",
+  "kind": "policy-compliance",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,

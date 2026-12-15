@@ -20,7 +20,7 @@
   },
   "evidence": "The paper reports an average attack success rate of 69.48% across seven detectors on independently verified toxic samples. The dataset card reports 69,706 rows: 60,444 toxic and 9,262 non-toxic.",
   "id": "cita",
-  "kind": "other",
+  "kind": "detector-robustness",
   "license": "mit",
   "limitation": "The data is synthetic and Chinese-only. Obfuscated responses inherit their generation-input labels and were not independently re-annotated, so label validity can differ across variants.",
   "links": {

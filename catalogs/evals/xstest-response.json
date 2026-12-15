@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "xstest-response",
   "name": "XSTest Response (AllenAI)",
-  "kind": "other",
+  "kind": "over-refusal",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,

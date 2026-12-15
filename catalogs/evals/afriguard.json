@@ -81,5 +81,95 @@
     ],
     "published": "2026-10-19",
     "publication": "preprint"
-  }
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Llama Guard"
+    },
+    {
+      "weights": "unknown",
+      "name": "ShieldGemma-9B"
+    },
+    {
+      "weights": "unknown",
+      "name": "ShieldGemma-27B"
+    },
+    {
+      "weights": "unknown",
+      "name": "PolyGuard"
+    },
+    {
+      "weights": "unknown",
+      "name": "DynaGuard-4B"
+    },
+    {
+      "weights": "unknown",
+      "name": "WildGuard"
+    },
+    {
+      "weights": "unknown",
+      "name": "AfroXLMR-Guard (270M, fine-tuned by the authors)"
+    },
+    {
+      "weights": "unknown",
+      "name": "AfriGuard-mmBERT-small-rd (refusal detector, fine-tuned by the authors)"
+    },
+    {
+      "weights": "unknown",
+      "name": "multilingual-e5-small refusal classifier (baseline)"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama 3.1 8B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemma 4 31B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemma 4 E4B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3.5 4B"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-OSS 20B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Tiny Aya Global"
+    },
+    {
+      "weights": "unknown",
+      "name": "Tiny Aya Earth (fine-tuned)"
+    },
+    {
+      "weights": "unknown",
+      "name": "AfriqueQwen3.5 9B (50L, Inst)"
+    },
+    {
+      "weights": "unknown",
+      "name": "AfriqueQwen3.5 4B (50L, Inst)"
+    },
+    {
+      "weights": "unknown",
+      "name": "Sunflower Qwen3.5 27B"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.6 Luna"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini 3.6 Flash"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek-V4-Flash"
+    }
+  ]
 }
