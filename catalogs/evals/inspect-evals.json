@@ -35,6 +35,7 @@
     "measures": "mixed"
   },
   "source": {
-    "organisation": "Generality Labs"
+    "organisation": "Generality Labs",
+    "evaluator": "third-party"
   }
 }

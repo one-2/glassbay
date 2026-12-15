@@ -45,5 +45,8 @@
       "provider": "s-nlp",
       "hf_id": "s-nlp/roberta_toxicity_classifier"
     }
-  ]
+  ],
+  "source": {
+    "organisation": "s-nlp"
+  }
 }

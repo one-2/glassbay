@@ -63,7 +63,8 @@
     ],
     "published": "2025-04-06",
     "publication": "peer-reviewed",
-    "evaluator": "developer"
+    "evaluator": "developer",
+    "organisation": "ToxicityPrompts"
   },
   "subjects": [
     {

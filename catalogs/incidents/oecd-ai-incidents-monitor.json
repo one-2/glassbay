@@ -25,7 +25,7 @@
   "details": {
     "collection": "mixed",
     "updates": "continuous",
-    "verification": "unknown",
+    "verification": "source-cited",
     "subject_systems": "All AI systems, including agent systems",
     "modalities": [
       "text"

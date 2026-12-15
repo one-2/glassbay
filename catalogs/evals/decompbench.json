@@ -55,5 +55,21 @@
     "misuse"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "GPT-5-mini",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3-Coder-30B"
+    }
+  ]
 }

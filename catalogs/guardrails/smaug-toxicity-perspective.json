@@ -54,6 +54,9 @@
   ],
   "source": {
     "evaluator": "developer",
-    "organisation": "Abacus.AI"
+    "organisation": "Abacus.AI",
+    "authors": [
+      "Abacus.AI"
+    ]
   }
 }

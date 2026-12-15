@@ -65,6 +65,7 @@
     ],
     "organisation": "Qwen",
     "published": "2026-05-12",
-    "publication": "preprint"
+    "publication": "preprint",
+    "evaluator": "developer"
   }
 }

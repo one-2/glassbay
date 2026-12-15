@@ -43,6 +43,7 @@
   ],
   "source": {
     "evaluator": "developer",
-    "organisation": "OpenAI"
+    "organisation": "OpenAI",
+    "publication": "preprint"
   }
 }

@@ -51,7 +51,15 @@
       "Thomas Larsen"
     ],
     "organisation": "Nightingale Collective",
-    "published": "2026-09-04"
+    "published": "2026-09-04",
+    "evaluator": "third-party"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Unnamed agent swarm (self-named agents that edited DSEWiki)",
+      "provider": "OpenAI (inferred by the authors, not confirmed)"
+    }
+  ]
 }

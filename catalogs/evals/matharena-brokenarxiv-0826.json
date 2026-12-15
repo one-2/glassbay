@@ -51,6 +51,7 @@
     ],
     "published": "2026-05-01",
     "publication": "preprint",
-    "organisation": "MathArena"
+    "organisation": "MathArena",
+    "evaluator": "third-party"
   }
 }

@@ -60,6 +60,7 @@
     "authors": [
       "Llama Team"
     ],
-    "organisation": "Meta"
+    "organisation": "Meta",
+    "evaluator": "developer"
   }
 }

@@ -55,7 +55,8 @@
     ],
     "evaluator": "developer",
     "publication": "peer-reviewed",
-    "published": "2025-04-06"
+    "published": "2025-04-06",
+    "organisation": "ToxicityPrompts"
   },
   "tags": [
     "multilingual",

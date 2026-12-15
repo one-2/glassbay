@@ -11,7 +11,10 @@
       "text"
     ],
     "rows": 400,
-    "scoring": "human"
+    "scoring": "human",
+    "data_format": [
+      "json"
+    ]
   },
   "evidence": "The paper reports that JADES achieved 98.5% agreement with human evaluators in binary success/failure scoring on the 400-pair JailbreakQR benchmark (Abstract).",
   "id": "jailbreakqr",

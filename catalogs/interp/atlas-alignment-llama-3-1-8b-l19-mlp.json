@@ -34,7 +34,8 @@
     ],
     "publication": "preprint",
     "published": "2025-10-31",
-    "organisation": "Fraunhofer Heinrich Hertz Institute"
+    "organisation": "Fraunhofer Heinrich Hertz Institute",
+    "evaluator": "third-party"
   },
   "tags": [
     "atlas-alignment",

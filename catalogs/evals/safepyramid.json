@@ -67,7 +67,8 @@
     ],
     "published": "2026-06-29",
     "publication": "preprint",
-    "organisation": "ByteDance; University of Melbourne"
+    "organisation": "ByteDance; University of Melbourne",
+    "evaluator": "developer"
   },
   "checked": "2026-12-14",
   "subjects": [

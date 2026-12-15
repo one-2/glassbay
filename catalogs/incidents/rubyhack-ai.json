@@ -35,7 +35,10 @@
     "languages": [
       "en"
     ],
-    "subject_systems": "Agents that the authors attribute to OpenAI"
+    "subject_systems": "Agents that the authors attribute to OpenAI",
+    "data_format": [
+      "other"
+    ]
   },
   "source": {
     "authors": [
@@ -45,5 +48,12 @@
     ],
     "published": "2026-09-11"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "OpenAI agent swarm",
+      "provider": "OpenAI"
+    }
+  ]
 }
