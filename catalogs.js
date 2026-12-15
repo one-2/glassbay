@@ -71,6 +71,65 @@
     any: '<circle cx="8" cy="8" r="5.5" stroke-dasharray="2 2.4"/>'
   };
   const svg = name => '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + SVG[name] + '</svg>';
+
+  // Sidebar glyphs for kinds, modalities and data formats, in the same line style as the chips above.
+  // A value with no glyph keeps its emoji (kinds) or a letter.
+  const eye = '<path d="M1.5 8S4 3.8 8 3.8 14.5 8 14.5 8 12 12.2 8 12.2 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="2"/>';
+  const doc = '<path d="M4 1.8h5.5L13 5.3v8.9H4z"/><path d="M9.5 1.8v3.5H13M6 8.5h5M6 11.3h5"/>';
+  const table = '<rect x="2" y="3" width="12" height="10" rx="1.2"/><path d="M2 6.5h12M2 10h12M6.2 3v10"/>';
+  const picture = '<rect x="2" y="3" width="12" height="10" rx="1.5"/><circle cx="6" cy="6.8" r="1.2"/><path d="M2.5 12l3.5-3.5 3 3 2-2 2.5 2.5"/>';
+  const wave = '<path d="M2.5 6.5v3M5.2 4v8M8 2.5v11M10.8 4.8v6.4M13.5 6.8v2.4"/>';
+  const letterT = '<path d="M3 4h10M8 4v9M5.8 13h4.4"/>';
+  const ICONS = {
+    scheming: eye, deception: '<circle cx="5.8" cy="8" r="3.6"/><circle cx="10.2" cy="8" r="3.6"/>',
+    sycophancy: '<path d="M2.5 7h2.8v6.5H2.5zM5.3 7.3L8 2c1.4 0 2 1 1.6 2.3L9.2 6h3.6c.9 0 1.5.8 1.3 1.6l-1 4.6c-.2.8-.8 1.3-1.6 1.3H5.3"/>',
+    'reward-hacking': '<circle cx="8" cy="8" r="5.5"/><circle cx="8" cy="8" r="2.2"/>',
+    'dangerous-capability': '<path d="M9 1.5L3.5 9H8l-1 5.5L12.5 7H8z"/>',
+    miscoordination: '<rect x="2" y="2" width="6" height="6" rx="1"/><rect x="8" y="8" width="6" height="6" rx="1"/>',
+    conflict: '<path d="M3 3l10 10M13 3L3 13"/>',
+    collusion: '<circle cx="4.5" cy="8" r="2.3"/><circle cx="11.5" cy="8" r="2.3"/><path d="M6.8 8h2.4"/>',
+    'information-asymmetries': '<circle cx="7" cy="7" r="4.2"/><path d="M10.2 10.2L14 14"/>',
+    'network-effects': '<circle cx="8" cy="3.5" r="1.7"/><circle cx="3.5" cy="12" r="1.7"/><circle cx="12.5" cy="12" r="1.7"/><path d="M7 5l-2.5 5.4M9 5l2.5 5.4M5.2 12h5.6"/>',
+    'selection-pressures': '<path d="M2 3h12L9.5 8.6v4.6l-3-1.5V8.6z"/>',
+    'destabilising-dynamics': '<path d="M1.5 8c1.5-4.5 3-4.5 4.5 0s3 4.5 4.5 0c.8-2 1.6-2.8 4-2.2"/>',
+    'commitment-and-trust': '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.6 0v2"/>',
+    'emergent-agency': '<path d="M8 14V7.5M8 8c0-3-2-4.5-5-4.5 0 3 2 4.5 5 4.5zM8 10.5c0-2.5 1.8-4 5-4 0 2.5-1.8 4-5 4z"/>',
+    'multi-agent-security': '<path d="M8 1.8l5 1.8v4.2c0 3-2.2 5.2-5 6.4-2.8-1.2-5-3.4-5-6.4V3.6z"/>',
+    'harmful-compliance': '<path d="M8 2L14.5 13.5h-13zM8 6.5v3.2M8 11.6v.2"/>',
+    suite: '<rect x="2" y="5" width="12" height="8.5" rx="1.2"/><path d="M6 5V3h4v2M2 8.8h12"/>',
+    other: '<circle cx="3.8" cy="8" r=".8"/><circle cx="8" cy="8" r=".8"/><circle cx="12.2" cy="8" r=".8"/>',
+    'input-classifier': '<path d="M1.8 8h7M6 5l3 3-3 3M12 3v10"/>',
+    'output-classifier': '<path d="M7 8h7.2M11 5l3.2 3-3.2 3M4 3v10"/>',
+    'input-output-classifier': '<path d="M3 6h9.5L10.5 4M13 10H3.5L5.5 12"/>',
+    'agent-action-monitor': eye, 'safeguard-policy-model': doc,
+    'rule-based': '<rect x="1.5" y="5.5" width="13" height="5" rx="1"/><path d="M4.5 5.5v2.4M7 5.5v1.8M9.5 5.5v2.4M12 5.5v1.8"/>',
+    sae: '<path d="M3 13V8.5M6.5 13V4M10 13V9.5M13.5 13V6"/>',
+    transcoder: '<path d="M2 8h4.5l3-4H14M6.5 8l3 4H14"/>',
+    crosscoder: '<path d="M2 4c5 0 5 8 12 8M2 12c5 0 5-8 12-8"/>',
+    probe: '<circle cx="11" cy="5" r="2.6"/><path d="M9.1 6.9L3 13"/>',
+    'steering-vector': '<path d="M3 13L13 3M13 3H7.2M13 3v5.8"/>',
+    circuit: '<rect x="5.5" y="5.5" width="5" height="5" rx=".8"/><path d="M2 6.5h3.5M2 9.5h3.5M10.5 6.5H14M10.5 9.5H14M6.5 2v3.5M9.5 2v3.5M6.5 10.5V14M9.5 10.5V14"/>',
+    'incident-database': '<ellipse cx="8" cy="4" rx="5" ry="2"/><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>',
+    'incident-list': '<path d="M5.5 4h8.5M5.5 8h8.5M5.5 12h8.5M2 4h.6M2 8h.6M2 12h.6"/>',
+    'incident-report': doc,
+    'transcript-set': '<path d="M2.5 3h11v7.5H7.6L4.5 13.5v-3h-2z"/>',
+    'audit-dataset': '<path d="M2.2 4.2l1.4 1.4L6 3M2.2 10l1.4 1.4L6 8.8M8.5 4.5H14M8.5 10.2H14"/>',
+    'deployment-log': '<rect x="1.8" y="3" width="12.4" height="10" rx="1.5"/><path d="M4.5 6.6l2 1.6-2 1.6M8 10.4h3.2"/>',
+    propensity: '<path d="M2 13l4-5 3 3 5-7M10 4h4v4"/>',
+    capability: '<path d="M3 11a5.5 5.5 0 1 1 10 0M8 11l3-4"/>',
+    'control-protocol': '<path d="M2 4.5h12M2 11.5h12"/><circle cx="5.5" cy="4.5" r="1.5"/><circle cx="10.5" cy="11.5" r="1.5"/>',
+    mixed: '<circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11"/>',
+    open: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.4-1"/>',
+    closed: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.6 0v2"/>',
+    unknown: '<circle cx="8" cy="8" r="5.5"/><path d="M6.2 6.4a1.9 1.9 0 1 1 2.6 1.8c-.5.3-.8.6-.8 1.2M8 11.6v.2"/>',
+    __none__: '<circle cx="8" cy="8" r="5.5"/><path d="M5.5 8h5"/>',
+    developer: '<path d="M5.5 5L2.5 8l3 3M10.5 5l3 3-3 3"/>',
+    'third-party': '<circle cx="5.5" cy="5.5" r="2"/><circle cx="11" cy="6.5" r="1.6"/><path d="M2 13c0-2.5 1.7-4 3.5-4s3.5 1.5 3.5 4M9.5 10.2c.5-.3 1-.4 1.5-.4 1.5 0 2.5 1.2 2.5 3.2"/>',
+    government: '<path d="M2 6L8 2.5 14 6zM3.5 7.5v5M6.5 7.5v5M9.5 7.5v5M12.5 7.5v5M2 13.5h12"/>',
+    text: letterT, tabular: table, document: doc, image: picture, audio: wave,
+    csv: table, parquet: table, imagefolder: picture, audiofolder: wave,
+    json: '<path d="M6 2.5c-2 0-2 1-2 2.5s0 2.5-1.5 3c1.5.5 1.5 1.5 1.5 3s0 2.5 2 2.5M10 2.5c2 0 2 1 2 2.5s0 2.5 1.5 3c-1.5.5-1.5 1.5-1.5 3s0 2.5-2 2.5"/>'
+  };
   const letter = value => {
     const icon = el('b', value[0].toUpperCase(), 'ico');
     icon.style.setProperty('--c', 'hsl(' + ([...value].reduce((h, ch) => h * 31 + ch.charCodeAt(0), 7) % 360) + ' 55% 48%)');
@@ -377,6 +436,7 @@
         input.value = value;
         input.checked = value === state[filter.key];
         let ico;
+        if (!(icon && icon.startsWith('<svg')) && ICONS[value]) icon = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[value] + '</svg>';
         if (icon && icon.startsWith('<svg')) { ico = el('b', null, 'ico'); ico.innerHTML = icon; }
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);
