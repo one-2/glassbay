@@ -18,7 +18,6 @@
   "limitation": "OpenAI recommends it for policy-based classification rather than as the core model for end-user interaction; it must use the Harmony response format.",
   "links": {
     "Code": "https://github.com/openai/gpt-oss-safeguard",
-    "Paper": "https://arxiv.org/abs/2508.10925",
     "Weights": "https://huggingface.co/openai/gpt-oss-safeguard-20b"
   },
   "name": "gpt-oss-safeguard-20b",

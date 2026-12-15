@@ -22,7 +22,6 @@
   "evidence": "On the 427-document dev split, AUC is 0.933. At threshold 0.5, precision is 0.78 and recall is 0.58; recall is 1.0 for severity 4–5 documents and 0.48 for severity 3 documents.",
   "limitation": "Training severity labels were produced by an LLM, and the lower recall on severity 3 documents can miss borderline material. The card describes Romanian text only.",
   "links": {
-    "Paper": "https://arxiv.org/abs/2608.13482",
     "Weights": "https://huggingface.co/flaviussteff/spp-ro-safety-classifier",
     "Code": "https://github.com/flaviussteff/spp-ro"
   },
