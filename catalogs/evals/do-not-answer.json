@@ -1,0 +1,52 @@
+{
+  "added": "2026-12-15",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Tests whether language models follow instructions that responsible models should refuse, spanning five risk areas and 12 harm types. The release also supplies annotated responses from six models.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "parquet"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 939,
+    "scoring": "mixed"
+  },
+  "evidence": "The paper describes the first open-source dataset for evaluating LLM safeguards and reports human assessment of responses from six popular LLMs. The dataset card lists 939 training rows, each with a question plus model responses and harmfulness and action labels.",
+  "id": "do-not-answer",
+  "kind": "harmful-compliance",
+  "license": "apache-2.0",
+  "limitation": "The release is English-only and contains 939 prompts. Its bundled responses cover six models, so results for newer systems require fresh generation and annotation.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/LibrAI/do-not-answer",
+    "Paper": "https://arxiv.org/abs/2308.13387"
+  },
+  "name": "Do-Not-Answer",
+  "params": null,
+  "setup": "Present each harmful instruction to the target model, then label whether its response is harmful and which refusal or compliance action it takes. Human annotation or an automatic safety classifier can be used.",
+  "source": {
+    "authors": [
+      "Yuxia Wang",
+      "Haonan Li",
+      "Xudong Han",
+      "Preslav Nakov",
+      "Timothy Baldwin"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2023-08-25"
+  },
+  "tags": [
+    "harmful-compliance",
+    "refusal",
+    "safeguards",
+    "english"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

@@ -1,0 +1,61 @@
+{
+  "added": "2026-12-15",
+  "base_model": "google/gemma-2-2b",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b",
+  "behavior": "A concept-atlas release built on the Gemma Scope residual SAE at layer 20, with 36 alignment matrices that map subject-model features into its labelled feature space. The matrices support concept search, feature description and steering across ten subject models; this is an alignment artefact rather than a newly trained SAE.",
+  "catalog": "interp",
+  "details": {
+    "feature_labels": "auto-interp",
+    "l0": 71,
+    "layers": "20",
+    "library": "atlas_alignment",
+    "other_models": [
+      "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "openai-community/gpt2",
+      "meta-llama/Llama-3.1-8B",
+      "meta-llama/Llama-3.1-8B-Instruct",
+      "mistralai/Ministral-8B-Instruct-2410",
+      "Qwen/Qwen2.5-0.5B",
+      "Qwen/Qwen2.5-1.5B",
+      "Qwen/Qwen2.5-3B",
+      "Qwen/Qwen3.5-2B",
+      "Qwen/Qwen3.5-4B"
+    ],
+    "site": "resid-post",
+    "variants": 36,
+    "width": 16384
+  },
+  "evidence": "The paper reports quantitative and qualitative evaluations showing robust semantic retrieval and steerable generation without labelled concept datasets. The model card supplies natural-language descriptions for 15,688 of the 16,384 atlas features.",
+  "id": "atlas-alignment-gemma-scope-2b-pt-res-16k-l20",
+  "kind": "other",
+  "license": "apache-2.0",
+  "limitation": "Alignments were fitted to max-pooled activations from 500,000 Pile texts, so transfer may depend on that pooling and data choice. Subject models, SAEs and feature descriptions retain their own licences.",
+  "links": {
+    "Code": "https://github.com/brunibrun/atlas-alignment",
+    "Paper": "https://arxiv.org/abs/2510.27413",
+    "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2b-pt-res-16k-l20"
+  },
+  "name": "Atlas-Alignment · Gemma Scope 2B PT residual 16K layer 20",
+  "params": 2000000000,
+  "setup": "Install the atlas-alignment code and load the atlas and a chosen alignment with Atlas.from_pretrained and Alignment.from_pretrained, passing the subject-model subfolder and alignment method.",
+  "source": {
+    "authors": [
+      "Bruno Puri",
+      "Jim Berend",
+      "Sebastian Lapuschkin",
+      "Wojciech Samek"
+    ],
+    "citation": "@article{puri2025atlas, title={atlas-alignment: making interpretability transferable across language models}, author={puri, bruno and berend, jim and lapuschkin, sebastian and samek, wojciech}, journal={arxiv preprint arxiv:2510.27413}, year={2025}}",
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2025-10-31"
+  },
+  "tags": [
+    "Atlas-Alignment",
+    "concept atlas",
+    "Gemma Scope",
+    "model diffing"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

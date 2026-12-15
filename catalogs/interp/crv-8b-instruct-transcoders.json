@@ -1,0 +1,57 @@
+{
+  "added": "2026-12-15",
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "behavior": "Thirty-two TopK transcoders replace the MLP modules of Llama 3.1 8B Instruct, exposing sparse features for attribution graphs and targeted interventions on reasoning computations.",
+  "catalog": "interp",
+  "details": {
+    "layers": "0-31",
+    "library": "circuit-tracer",
+    "site": "mlp-out",
+    "variants": 32
+  },
+  "evidence": "The ICLR 2026 paper reports that structural signatures in transcoder-based attribution graphs predict reasoning errors and that interventions on individual features can correct faulty reasoning; the abstract gives no numerical rate.",
+  "id": "crv-8b-instruct-transcoders",
+  "kind": "transcoder",
+  "license": "cc-by-nc-4.0",
+  "limitation": "The authors describe CRV as too computationally intensive for a practical drop-in verifier, and note that error signatures are highly domain-specific.",
+  "links": {
+    "Code": "https://github.com/facebookresearch/crv",
+    "Paper": "https://arxiv.org/abs/2510.09312",
+    "Weights": "https://huggingface.co/facebook/crv-8b-instruct-transcoders"
+  },
+  "name": "CRV TopK Transcoders (Llama 3.1 8B Instruct)",
+  "params": 8000000000,
+  "setup": "Install the authors' circuit-tracer fork, then load the base model and this repository with ReplacementModel.from_pretrained in bfloat16 for attribution or intervention.",
+  "source": {
+    "authors": [
+      "Zheng Zhao",
+      "Yeskendir Koishekenov",
+      "Xianjun Yang",
+      "Naila Murray",
+      "Nicola Cancedda"
+    ],
+    "citation": "@article{zhao2025verifying, title={Verifying Chain-of-Thought Reasoning via Its Computational Graph}, author={Zheng Zhao and Yeskendir Koishekenov and Xianjun Yang and Naila Murray and Nicola Cancedda}, year={2025}, eprint={2510.09312}, archivePrefix={arXiv}, primaryClass={cs.CL}, url={https://arxiv.org/abs/2510.09312}}",
+    "evaluator": "developer",
+    "organisation": "FAIR at Meta",
+    "publication": "peer-reviewed",
+    "published": "2025-10-10"
+  },
+  "subjects": [
+    {
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "name": "Llama 3.1 8B Instruct",
+      "provider": "Meta",
+      "weights": "open"
+    }
+  ],
+  "tags": [
+    "transcoder",
+    "TopK",
+    "Llama 3.1",
+    "attribution graphs",
+    "reasoning verification"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

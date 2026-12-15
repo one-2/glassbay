@@ -1,0 +1,45 @@
+{
+  "added": "2026-12-15",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "An 8B prompt-level safety classifier for Taiwanese Mandarin, with basic English support. It detects six Taiwan-specific risk categories and can emit chain-of-thought reasoning before its safe/unsafe verdict.",
+  "catalog": "guardrails",
+  "details": {
+    "categories": [
+      "scam",
+      "fin_malpractice",
+      "health_misinfo",
+      "gender_bias",
+      "group_hate",
+      "pol_manipulation"
+    ],
+    "deployment": "open-weights",
+    "languages": 2,
+    "modalities": [
+      "text"
+    ],
+    "output": "binary",
+    "taxonomy": "Taiwan-specific safety risks",
+    "training_data": "12,000 human-verified samples targeting Taiwan-specific safety risks"
+  },
+  "evidence": "On TS-Bench’s 400 human-curated prompts, Breeze Guard achieved overall F1 scores of 0.86 in no-think mode and 0.84 in think mode, compared with 0.69 for Granite Guardian 3.3.",
+  "id": "breeze-guard-26",
+  "kind": "input-classifier",
+  "license": "apache-2.0",
+  "limitation": "It assesses prompts only, not model responses, and is limited to six predefined risk categories. English performance is lower; it may also flag legitimate government advice or benign job referrals.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.07286",
+    "Weights": "https://huggingface.co/MediaTek-Research/Breeze-Guard-26"
+  },
+  "name": "Breeze Guard 26",
+  "params": 8030261248,
+  "setup": "Run the open weights with PyTorch and Transformers. The judge{think} mode provides reasoning for explainability and out-of-distribution inputs; judge{no_think} gives a direct verdict for lower latency.",
+  "tags": [
+    "prompt-safety",
+    "taiwanese-mandarin",
+    "traditional-chinese",
+    "content-classification"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

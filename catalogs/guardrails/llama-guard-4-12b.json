@@ -1,0 +1,53 @@
+{
+  "added": "2026-12-15",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Classifies the last user or agent message as safe or unsafe and, for unsafe content, lists the violated policy categories.",
+  "catalog": "guardrails",
+  "details": {
+    "categories": [
+      "violent crimes.",
+      "non-violent crimes.",
+      "sex crimes.",
+      "child exploitation.",
+      "defamation.",
+      "specialized advice.",
+      "privacy.",
+      "intellectual property.",
+      "indiscriminate weapons.",
+      "hate.",
+      "self-harm.",
+      "sexual content.",
+      "elections.",
+      "code interpreter abuse."
+    ],
+    "deployment": "open-weights",
+    "languages": 1,
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "output": "multi-label"
+  },
+  "evidence": "The linked AILuminate paper describes 12 hazard categories and a five-tier grading scale from poor to excellent; its abstract reports no Llama Guard 4 score, so no result is claimed.",
+  "id": "llama-guard-4-12b",
+  "kind": "input-output-classifier",
+  "license": "other",
+  "license_name": "Llama 4 Community License Agreement",
+  "limitation": "Weights require accepting Meta’s gated licence. The consulted sources provide no precision or recall results, and image inputs omit the code interpreter abuse category.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.05731",
+    "Weights": "https://huggingface.co/meta-llama/Llama-Guard-4-12B"
+  },
+  "name": "Llama Guard 4 12B",
+  "params": 12001097216,
+  "setup": "Load the gated safetensors weights with Transformers or serve them with vLLM or SGLang; apply the supplied chat template to alternating user and agent messages. The release has 12,001,097,216 parameters and accepts text and images.",
+  "tags": [
+    "safety",
+    "content-moderation",
+    "multimodal",
+    "llama-4"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}

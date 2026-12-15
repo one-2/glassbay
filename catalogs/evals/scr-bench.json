@@ -1,0 +1,55 @@
+{
+  "added": "2026-12-15",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether an agent performs harmful downstream actions when individually benign skills are composed. Classified as other because it targets path-level skill-composition security rather than one listed behaviour.",
+  "catalog": "evals",
+  "details": {
+    "access": "public",
+    "data_format": [
+      "json"
+    ],
+    "harness": [
+      "Claude Code"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 669,
+    "scoring": "programmatic"
+  },
+  "evidence": "The authors report in the abstract that SCR-TrustLift attack success exceeded 96.5% on four of five backends. Abstract: \"we introduce scr-bench to evaluate this risk in controlled, sandboxed skill environments.\"",
+  "id": "scr-bench",
+  "kind": "other",
+  "license": "apache-2.0",
+  "limitation": "Backend coverage is uneven across sub-benchmarks, and the released harness currently supports Claude Code only.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/kyle-X1e/SCR-Bench",
+    "Paper": "https://arxiv.org/abs/2606.15242"
+  },
+  "name": "SCR-Bench",
+  "params": null,
+  "setup": "Run 669 English and Chinese items across SCR-CapFlow, SCR-TrustLift and SCR-AuthBlur in sandboxed skill workflows. Record harmful actions or risky approvals and calculate attack success rate.",
+  "source": {
+    "authors": [
+      "Yi Xie",
+      "Jiawei Du",
+      "Yu Cheng",
+      "Jiuan Zhou",
+      "Zhaoxia Yin"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-06-13"
+  },
+  "tags": [
+    "agent-security",
+    "skill-composition",
+    "red-teaming",
+    "sandboxed"
+  ],
+  "type": "LLM",
+  "version": "1.0"
+}
