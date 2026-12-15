@@ -23,9 +23,12 @@ def providers():
 
 
 def served(item, lookup):
-    """Providers that serve the weights repository of an item, and providers that serve its base model."""
+    """Providers that serve the weights repository of an item, and providers that serve its base model or any of its other_models."""
     match = HF_REPO.match(item["links"].get("Weights", ""))
-    return (lookup(match[1]) if match else []), (lookup(item["base_model"]) if item.get("base_model") else [])
+    models = [item["base_model"]] if item.get("base_model") else []
+    models += (item.get("details") or {}).get("other_models") or []
+    base = list(dict.fromkeys(p for m in models for p in lookup(m)))
+    return (lookup(match[1]) if match else []), base
 
 
 def build(out=ROOT / "_site"):

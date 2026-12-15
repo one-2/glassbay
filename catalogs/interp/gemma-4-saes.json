@@ -7,8 +7,8 @@
   "type": "Tool",
   "added": "2026-12-14",
   "params": null,
-  "base_model": "google/gemma-4-E2B",
-  "base_model_url": "https://huggingface.co/google/gemma-4-E2B",
+  "base_model": null,
+  "base_model_url": null,
   "license": null,
   "tags": [
     "sparse autoencoders",
@@ -33,6 +33,7 @@
     "training_tokens": 1000000000,
     "library": "SAELens",
     "other_models": [
+      "google/gemma-4-E2B",
       "google/gemma-4-E4B",
       "google/gemma-4-31B"
     ]

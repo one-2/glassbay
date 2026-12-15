@@ -34,7 +34,11 @@ class Entries(unittest.TestCase):
             "label from another catalog": ("evals", lambda e: e["links"].update(Source="https://example.com/x")),
             "http link": ("evals", lambda e: e["links"].update(Paper="http://example.com/x")),
             "base url does not match": ("interp", lambda e: e.update(base_model_url="https://huggingface.co/other/model")),
-            "interp without base model": ("interp", lambda e: e.update(base_model=None, base_model_url=None)),
+            "interp without base model": ("interp", lambda e: (e.update(base_model=None, base_model_url=None), e["details"].pop("other_models", None))),
+            "no base model and one other model": ("interp", lambda e: (e.update(base_model=None, base_model_url=None), e["details"].update(other_models=["a/b"]))),
+            "other model repeats base model": ("interp", lambda e: e["details"].update(other_models=[e["base_model"]])),
+            "duplicate other models": ("interp", lambda e: e["details"].update(other_models=["a/b", "a/b"])),
+            "other model not a repository ID": ("interp", lambda e: e["details"].update(other_models=["not an id"])),
             "unknown modality": ("evals", lambda e: e["details"].update(modalities=["smell"])),
             "unknown data format": ("incidents", lambda e: e["details"].update(data_format=["pdf"])),
             "rows not an integer": ("evals", lambda e: e["details"].update(rows=1.5)),
@@ -45,6 +49,18 @@ class Entries(unittest.TestCase):
         for label, (name, change) in cases.items():
             with self.assertRaises(ValueError, msg=label):
                 validate_entry(self.mutate(name, change), name)
+
+    def test_interp_entry_with_several_equal_models_needs_no_base_model(self):
+        def several(e):
+            e.update(base_model=None, base_model_url=None, params=None)
+            e["details"]["other_models"] = ["a/b", "c/d"]
+        validate_entry(self.mutate("interp", several), "interp")
+
+    def test_interp_entries_with_several_subjects_name_each_model(self):
+        for entry in self.groups["interp"]:
+            hub = {s["hf_id"] for s in entry.get("subjects") or [] if s.get("hf_id")}
+            if len(hub) > 1 and not entry["base_model"]:
+                self.assertEqual(hub, set(entry["details"].get("other_models", [])), entry["id"])
 
     def test_base_url_must_be_null_without_base_model(self):
         entry = self.mutate("evals", lambda e: e.update(base_model=None, base_model_url="https://platform.openai.com/docs/models/gpt-4o"))
@@ -78,6 +94,8 @@ class Build(unittest.TestCase):
         item = {"links": {"Weights": "https://huggingface.co/org/model/tree/main/x"}, "base_model": "meta/base"}
         lookup = {"org/model": ["a"], "meta/base": ["b", "c"]}.get
         self.assertEqual(served(item, lambda r: lookup(r, [])), (["a"], ["b", "c"]))
+        several = {"links": {}, "base_model": None, "details": {"other_models": ["meta/base", "x/y"]}}
+        self.assertEqual(served(several, lambda r: {"meta/base": ["b", "c"], "x/y": ["c", "d"]}.get(r, [])), ([], ["b", "c", "d"]))
         self.assertEqual(served({"links": {"Weights": "https://huggingface.co/collections/x/y"}, "base_model": None}, lambda r: ["z"]), ([], []))
 
     def test_build_writes_the_site(self):
@@ -317,6 +335,15 @@ class HuggingFaceCards(unittest.TestCase):
             self.assertEqual(data.get("license"), entry["license"])
             self.assertIn("glassbay", data["tags"])
             self.assertEqual(data.get("base_model"), entry["base_model"] or None)
+
+    def test_card_base_model_lists_every_model_read(self):
+        from hf_cards import front_matter
+        entry = fixture("interp")
+        entry["details"] = {**entry["details"], "other_models": ["a/b"]}
+        self.assertEqual(front_matter(entry)["base_model"], [entry["base_model"], "a/b"])
+        entry.update(base_model=None, base_model_url=None)
+        entry["details"]["other_models"] = ["a/b", "c/d"]
+        self.assertEqual(front_matter(entry)["base_model"], ["a/b", "c/d"])
 
     def test_build_makes_no_network_calls(self):
         import tempfile

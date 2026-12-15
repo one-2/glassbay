@@ -13,7 +13,7 @@
     return node;
   };
   // The same fields as the filter box on each catalogue page.
-  const haystack = e => [e.name, e.id, e.base_model, e.kind, ...e.tags, e.behavior].join(' ').toLowerCase();
+  const haystack = e => [e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase();
 
   async function load() {
     if (!data) data = await (await fetch('catalogs.json')).json();

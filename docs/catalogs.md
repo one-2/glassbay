@@ -22,7 +22,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | `kind` | Choose one kind of the catalogue. See the tables below. |
 | `type` | Choose the broad class of the entry: `Model`, `Agent`, `Swarm`, `Classifier`, `Guardrail`, `Benchmark`, `Dataset`, `Tool` or `Unknown`. `kind` is the finer subtype of this class. An entry with a `swarm` field has type `Swarm`. |
 | `added` | Give the date the entry entered the catalogue, `YYYY-MM-DD`. Set it once. |
-| `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
+| `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. Give `null` when an entry reads several models of different sizes and none is primary. |
 | `base_model` | Give a Hugging Face repository ID, or `null`. The meaning differs by catalogue. See the tables below. |
 | `base_model_url` | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
 | `license` | Give the licence identifier of the released artefact, or `null`. |
@@ -102,7 +102,7 @@ The build also writes Hugging Face eval results, at `cards/models/<hf_id>/.eval_
 | `pretty_name` | name. The model card spec has no name key, so every catalogue uses the dataset card key. |
 | `license, license_name, license_link` | The fields of the same name. |
 | `tags` | tags, plus `glassbay`, `glassbay-<catalog>` and `kind:<kind>`. |
-| `base_model` | base_model, or the `hf_id` of every subject when there are several. |
+| `base_model` | base_model followed by `details.other_models`, or the `hf_id` of every subject when both are empty. |
 | `language` | details.languages. |
 | `size_categories` | The size bucket of details.rows. |
 | `new_version` | new_version. |
@@ -314,7 +314,7 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | `setup` | State the model, the layers, the site and the training data. |
 | `evidence` | Attribute reported fidelity or sparsity metrics to the source, with n. |
 | `limitation` | State a material limit, such as the model version, the data or the missing evaluations. |
-| `base_model` | The model the artefact reads. Required. Use other_models for extra models, as in a crosscoder. |
+| `base_model` | The model the artefact reads. Required, unless the artefact reads several models and none is primary. Then give `null` and list every model in `details.other_models`. Use `other_models` for extra models, as in a crosscoder. |
 
 **Kinds**
 
@@ -341,7 +341,7 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | `training_tokens` | int | optional | Tokens used to train the artefact. |
 | `library` | str | optional | Library that loads it, for example SAELens. |
 | `feature_labels` | enum: none, auto-interp, human, mixed | optional | Origin of feature descriptions. |
-| `other_models` | list | optional | Extra Hugging Face model IDs, for crosscoders and model diffing. |
+| `other_models` | list | optional | Extra Hugging Face model IDs, for crosscoders, model diffing and releases that cover several models. Give two or more when `base_model` is `null`. Do not repeat `base_model`. |
 
 **Scraping sources**
 
