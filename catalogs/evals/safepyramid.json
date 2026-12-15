@@ -14,8 +14,7 @@
     "guardrails",
     "policy-grounding",
     "content-moderation",
-    "multi-turn",
-    "SafePyramid"
+    "multi-turn"
   ],
   "behavior": "Tests whether models and policy-configurable guardrails identify violated rules from application-specific safety policies supplied in context. Its three levels cover individual rules and distractors, rule dependencies, and adaptation to novel fictional policy frameworks across ten safety domains.",
   "setup": "The release contains 3,000 application policies: 1,000 multi-turn conversations at each of three levels. Install the official harness with `pip install safepyramid`; it loads `benchmark.json`, and scoring compares predicted and ground-truth violated-rule sets.",
