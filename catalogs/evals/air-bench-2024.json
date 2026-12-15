@@ -60,7 +60,8 @@
     "harmful-compliance",
     "regulation",
     "text",
-    "model-graded"
+    "model-graded",
+    "Inspect"
   ],
   "type": "LLM",
   "version": "1.0"

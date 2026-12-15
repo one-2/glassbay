@@ -75,7 +75,8 @@
     "red teaming",
     "prompt injection",
     "MCP",
-    "harmful compliance"
+    "harmful compliance",
+    "DTap"
   ],
   "type": "LLM",
   "version": "1.0"

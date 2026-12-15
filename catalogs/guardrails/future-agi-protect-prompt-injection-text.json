@@ -14,7 +14,8 @@
     "prompt injection",
     "LoRA",
     "text",
-    "explainable"
+    "explainable",
+    "PEFT"
   ],
   "behavior": "A LoRA adapter that classifies text for prompt-injection attempts and returns a passed/failed label with a brief explanation.",
   "setup": "Load the adapter on google/gemma-3n-e4b-it with PEFT; the card recommends merging it for faster inference. It was trained on 4,999 text-only samples.",

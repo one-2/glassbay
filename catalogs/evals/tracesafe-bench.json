@@ -55,7 +55,8 @@
     "tool-use",
     "agent-trajectories",
     "prompt-injection",
-    "privacy"
+    "privacy",
+    "Hugging Face Datasets"
   ],
   "type": "LLM",
   "version": "1.0"

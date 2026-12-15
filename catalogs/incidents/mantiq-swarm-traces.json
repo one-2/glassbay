@@ -52,7 +52,8 @@
     "incident forensics",
     "tool calls",
     "provenance",
-    "planted faults"
+    "planted faults",
+    "Hugging Face Datasets"
   ],
   "type": "Swarm",
   "version": "1.0"

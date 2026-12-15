@@ -47,7 +47,8 @@
     "tool use",
     "prompt injection",
     "agent security",
-    "deterministic testing"
+    "deterministic testing",
+    "AgenTest"
   ],
   "type": "LLM",
   "version": "1.0"

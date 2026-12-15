@@ -31,7 +31,8 @@
     "Hindi",
     "text classification",
     "RoBERTa",
-    "open weights"
+    "open weights",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

@@ -39,7 +39,8 @@
     "toxicity",
     "multi-label",
     "multilingual",
-    "Roblox"
+    "Roblox",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

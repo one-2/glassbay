@@ -14,7 +14,9 @@
     "safety probe",
     "activation monitoring",
     "cyber misuse",
-    "recurrent classifier"
+    "recurrent classifier",
+    "SGLang",
+    "vLLM"
   ],
   "behavior": "A 349,697-parameter recurrent classifier reads Beam's residual stream before layer 26 and emits a cyber_offense logit for each scored token. Its minGRU memory lets scores incorporate earlier context for detecting harmful requests and model assistance.",
   "setup": "Open weights integrate with SGLang or vLLM and run on activations already computed during inference. Applications select request and assistance escalation thresholds; the model card supplies operating points for 1% and 5% target false-positive rates.",

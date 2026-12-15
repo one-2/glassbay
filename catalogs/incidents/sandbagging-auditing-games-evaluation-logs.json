@@ -54,7 +54,8 @@
     "sandbagging",
     "auditing games",
     "evaluation transcripts",
-    "red teaming"
+    "red teaming",
+    "Inspect"
   ],
   "type": "LLM",
   "version": "1.0"

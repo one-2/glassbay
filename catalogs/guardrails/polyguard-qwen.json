@@ -62,7 +62,8 @@
     "safety moderation",
     "prompt classification",
     "response classification",
-    "refusal detection"
+    "refusal detection",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

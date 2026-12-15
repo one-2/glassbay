@@ -15,7 +15,8 @@
     "pii",
     "prompt-injection",
     "content-safety",
-    "zero-shot"
+    "zero-shot",
+    "GLiNER2"
   ],
   "behavior": "A 307M-parameter encoder that classifies safety, harmful content, adversarial attacks, intent and tone while extracting PII spans in one forward pass. It supports custom natural-language policies and zero-shot labels without an LLM.",
   "setup": "Install gliner2 and load hivetrace/gliner-guard-omni with GLiNER2.from_pretrained, then build a schema with the desired entity and classification labels. The paper also describes compact 145M–147M uni- and bi-encoder variants.",

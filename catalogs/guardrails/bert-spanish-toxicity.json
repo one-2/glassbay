@@ -33,7 +33,8 @@
     "toxicity",
     "Spanish",
     "BERT",
-    "text classification"
+    "text classification",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

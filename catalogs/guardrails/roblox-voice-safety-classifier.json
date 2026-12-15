@@ -51,7 +51,8 @@
     "toxicity",
     "multi-label",
     "voice-chat",
-    "wavlm"
+    "wavlm",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

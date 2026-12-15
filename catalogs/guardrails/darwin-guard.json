@@ -68,7 +68,8 @@
     "prompt moderation",
     "jailbreak defence",
     "adversarial training",
-    "English"
+    "English",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

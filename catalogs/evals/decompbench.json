@@ -50,7 +50,8 @@
     "agent safety",
     "decomposition attacks",
     "tool use",
-    "misuse"
+    "misuse",
+    "OpenHands"
   ],
   "type": "LLM",
   "version": "1.0"

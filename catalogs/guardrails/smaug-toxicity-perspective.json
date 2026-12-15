@@ -39,7 +39,8 @@
     "toxicity",
     "multilingual",
     "content moderation",
-    "Perspective API"
+    "Perspective API",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

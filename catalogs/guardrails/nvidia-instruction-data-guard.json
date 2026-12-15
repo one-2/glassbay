@@ -39,7 +39,8 @@
     "dataset-poisoning",
     "instruction-data",
     "MLP",
-    "NeMo Curator"
+    "NeMo Curator",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

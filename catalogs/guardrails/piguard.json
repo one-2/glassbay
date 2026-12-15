@@ -40,7 +40,8 @@
     "prompt-injection",
     "input-classifier",
     "deberta",
-    "over-defense"
+    "over-defense",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

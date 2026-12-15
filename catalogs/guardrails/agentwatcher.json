@@ -39,7 +39,8 @@
     "prompt injection",
     "agent security",
     "rule-based detection",
-    "context attribution"
+    "context attribution",
+    "PEFT"
   ],
   "type": "LLM",
   "version": "1.0"

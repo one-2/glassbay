@@ -44,7 +44,8 @@
     "sparse-autoencoders",
     "llama-3.1-8b",
     "top-k",
-    "mechanistic-interpretability"
+    "mechanistic-interpretability",
+    "Language-Model-SAEs"
   ],
   "type": "LLM",
   "version": "1.0"

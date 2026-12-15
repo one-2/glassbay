@@ -55,7 +55,8 @@
     "jailbreak detection",
     "prompt classification",
     "response classification",
-    "knowledge distillation"
+    "knowledge distillation",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

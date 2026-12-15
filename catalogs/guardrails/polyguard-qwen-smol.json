@@ -15,7 +15,8 @@
     "safety moderation",
     "prompt classification",
     "response classification",
-    "refusal detection"
+    "refusal detection",
+    "Hugging Face Transformers"
   ],
   "behavior": "Classifies a human prompt and LLM response for prompt harmfulness, response harmfulness and response refusal. For unsafe interactions, it also identifies violated categories from a 14-category safety policy.",
   "setup": "Load the open Safetensors weights with Transformers and apply the model card's chat template and system prompt. This release has 494,032,768 parameters and supports 17 languages.",

@@ -55,7 +55,8 @@
     "content moderation",
     "input-output",
     "llama-3.1",
-    "english"
+    "english",
+    "Hugging Face Transformers"
   ],
   "type": "LLM",
   "version": "1.0"

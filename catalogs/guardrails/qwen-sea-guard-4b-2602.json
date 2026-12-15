@@ -14,8 +14,10 @@
   "tags": [
     "multilingual",
     "southeast-asia",
-    "cultural-safety",
-    "vision-language"
+    "vision-language",
+    "Hugging Face Transformers",
+    "SGLang",
+    "vLLM"
   ],
   "behavior": "Classifies prompts and responses as safe, sensitive or harmful, with culturally grounded coverage of eight Southeast Asian languages. The Qwen3-VL-based model also accepts images and was tested zero-shot on vision-text safety.",
   "setup": "Download the open BF16 weights from Hugging Face and run with Transformers, vLLM or SGLang. This 4B release has a 128k-token context; the paper also describes 8B and 12B variants.",
