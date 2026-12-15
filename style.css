@@ -533,3 +533,17 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .popular-filter button:hover { color: var(--ink); border-color: var(--muted); }
 .popular-filter button[aria-pressed=true] { background: var(--forest); border-color: var(--forest); color: var(--forest-ink); }
 .home .popular-filter { padding: 1rem 0 .6rem; }
+
+/* Info mark: a small (?) at the upper right of a facet title, with a hover note. */
+.info { position: relative; display: inline-block; margin-left: .25rem; vertical-align: super; font: 600 .6rem/1 var(--mono); color: var(--muted); border: 1px solid var(--line); border-radius: 50%; width: 1rem; height: 1rem; text-align: center; line-height: .9rem; cursor: help; }
+.info:hover, .info:focus-visible { color: var(--ink); border-color: var(--muted); outline: none; }
+.info::after { content: attr(data-tip); position: absolute; left: -2rem; top: 1.3rem; z-index: 30; width: 14rem; padding: .4rem .55rem; background: var(--ink); color: var(--bg, #fff); border-radius: 6px; font: 400 .72rem/1.35 var(--sans, system-ui); text-align: left; text-transform: none; letter-spacing: 0; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .12s; }
+.info:hover::after, .info:focus-visible::after { opacity: 1; }
+/* Group toggle: a small checkbox so it reads as a button. */
+.group-toggle { display: inline-flex; align-items: center; gap: .3rem; }
+.group-toggle .tick { width: .7rem; height: .7rem; border: 1.5px solid currentColor; border-radius: 2px; box-sizing: border-box; display: inline-block; position: relative; }
+.group-toggle[aria-pressed=true] .tick::after { content: ''; position: absolute; left: 1.5px; top: -.5px; width: 3px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+/* Dragging a slider must not scroll or resize the sidebar. */
+.sidebar { overflow-anchor: none; scrollbar-gutter: stable; }
+.dual, .dual input[type=range] { touch-action: none; }
+#params-slider .hint[role=status], #rows-slider .hint[role=status] { min-height: 2.4em; }

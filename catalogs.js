@@ -68,6 +68,13 @@
     Model: '<path d="M8 1.5l5.5 3v7L8 14.5l-5.5-3v-7z"/><path d="M2.5 4.5L8 7.5l5.5-3M8 7.5v7"/>',
     Swarm: '<circle cx="4" cy="11" r="2"/><circle cx="12" cy="11" r="2"/><circle cx="8" cy="4.5" r="2"/>',
     other: '<rect x="3" y="3" width="10" height="10" rx="2"/>',
+    Agent: '<circle cx="8" cy="5" r="2.6"/><path d="M3 14c0-3 2.2-4.6 5-4.6s5 1.6 5 4.6M8 1.5v.9"/>',
+    Classifier: '<path d="M2 3.5h12L9.2 9v4.5l-2.4-1.3V9z"/>',
+    Guardrail: '<path d="M8 1.8l5 1.8v4.2c0 3-2.2 5.2-5 6.4-2.8-1.2-5-3.4-5-6.4V3.6z"/><path d="M5.6 8l1.7 1.7L10.6 6.3"/>',
+    Benchmark: '<path d="M3 13.5V9M6.5 13.5V5.5M10 13.5V8M13.5 13.5V2.5M2 13.5h12"/>',
+    Dataset: '<ellipse cx="8" cy="4" rx="5" ry="2"/><path d="M3 4v8c0 1.1 2.2 2 5 2s5-.9 5-2V4M3 8c0 1.1 2.2 2 5 2s5-.9 5-2"/>',
+    Tool: '<path d="M10.5 2.2a3.3 3.3 0 0 0-3 4.4L2.4 11.7a1.4 1.4 0 0 0 2 2l5.1-5.1a3.3 3.3 0 0 0 4.4-3l-2 2-1.8-.5-.5-1.8z"/>',
+    Unknown: '<circle cx="8" cy="8" r="5.5"/><path d="M6.2 6.4a1.9 1.9 0 1 1 2.6 1.8c-.5.3-.8.6-.8 1.2M8 11.6v.2"/>',
     any: '<circle cx="8" cy="8" r="5.5" stroke-dasharray="2 2.4"/>'
   };
   const svg = name => '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + SVG[name] + '</svg>';
@@ -492,6 +499,8 @@
   function renderControls() {
     const box = $('dynamic-filters');
     const focused = box.contains(document.activeElement) ? [document.activeElement.name, document.activeElement.value] : null;
+    const side = box.closest('.sidebar') || box;
+    const scrolled = side.scrollTop;
     box.replaceChildren();
     for (const name of shownFilters) {
       const filter = FILTERS[name];
@@ -501,8 +510,11 @@
       const section = el('section', null, 'facet');
       const title = el('h2', filter.title + ' ', 'facet-title');
       if (filter.note) {
-        const note = el('span', filter.note[0], 'inferred');
-        note.title = filter.note[1];
+        const note = el('span', '?', 'info');
+        note.tabIndex = 0;
+        note.setAttribute('role', 'img');
+        note.setAttribute('aria-label', filter.note[0] + '. ' + filter.note[1]);
+        note.dataset.tip = filter.note[0] + '. ' + filter.note[1];
         title.append(note);
       }
       section.append(title);
@@ -527,7 +539,8 @@
       const groups = filter.key === 'kind' ? spec[catalog].kind_groups : null;
       const grouped = groups && state.group === 'mit';
       if (groups) {
-        const toggle = el('button', 'Group by MIT', 'group-toggle');
+        const toggle = el('button', null, 'group-toggle');
+        toggle.append(el('span', null, 'tick'), 'Group by MIT');
         toggle.type = 'button';
         toggle.setAttribute('aria-pressed', String(grouped));
         toggle.title = 'Group the kinds by MIT AI Risk Repository subdomain';
@@ -580,6 +593,7 @@
     $('catalog-params').hidden = !useParams;
     $('catalog-rows').hidden = !useRows;
     $('catalog-rows').querySelector('h2').textContent = nice(UNIT);
+    side.scrollTop = scrolled;
     if (focused) box.querySelector(`input[name="${focused[0]}"][value="${CSS.escape(focused[1])}"]`)?.focus();
   }
 
@@ -637,6 +651,16 @@
   }
   $('sort').addEventListener('change', e => { state.sort = e.target.value; render(false); });
   $('q').addEventListener('input', e => { state.q = e.target.value; render(); });
+  // While a slider is held, keep the filter list at its height so a shorter result list cannot move the sidebar.
+  for (const id of ['params-slider', 'rows-slider']) {
+    $(id).addEventListener('pointerdown', () => {
+      const holder = $('catalog-filters');
+      holder.style.minHeight = holder.offsetHeight + 'px';
+      const release = () => { holder.style.minHeight = ''; removeEventListener('pointerup', release); removeEventListener('pointercancel', release); };
+      addEventListener('pointerup', release);
+      addEventListener('pointercancel', release);
+    });
+  }
   $('params-slider').addEventListener('input', () => render());
   $('rows-slider').addEventListener('input', () => render());
   $('catalog-filters').addEventListener('submit', e => e.preventDefault());
