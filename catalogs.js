@@ -212,12 +212,31 @@
     return { direction, top: list.slice(0, 3) };
   }
 
+  // Roles whose records rank models by the entry's own metric. Other roles (judge, model) show the entry used as a tool, so they are not ranked.
+  const RANKED = ['eval', 'guardrail', 'attack'];
+  const clip = (text, max) => text.length > max ? text.slice(0, max - 1).trimEnd() + '…' : text;
+  // One line: model, value, setting, n, spread, role and source. The full setting is in the title.
+  function resultLine(r) {
+    const item = el('li');
+    item.append(el('strong', r.model.name), ' ', el('span', valueText(r), 'result-facts'));
+    if (r.setting) {
+      const setting = el('span', ' · ' + clip(r.setting, 80), 'result-facts');
+      setting.title = r.setting;
+      item.append(setting);
+    }
+    const rest = ['n = ' + nText(r), spreadText(r), r.role !== 'eval' ? r.role : ''].filter(Boolean);
+    item.append(el('span', ' · ' + rest.join(' · '), 'result-facts'), ' ', sourceLink(r));
+    return item;
+  }
+
   function resultsSection(scores) {
     const section = el('section', null, 'results-section');
-    const papers = new Set(scores.map(r => r.source.url)).size;
-    section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papers, 'paper'), 'results-summary'));
+    const papersOf = list => new Set(list.map(r => r.source.url)).size;
+    section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    const ranked = scores.filter(r => RANKED.includes(r.role));
+    const used = scores.filter(r => !RANKED.includes(r.role));
     const byMetric = new Map();
-    for (const r of scores) byMetric.set(r.metric, [...(byMetric.get(r.metric) || []), r]);
+    for (const r of ranked) byMetric.set(r.metric, [...(byMetric.get(r.metric) || []), r]);
     const metrics = [...byMetric].sort((x, y) => y[1].length - x[1].length || x[0].localeCompare(y[0])).slice(0, 3);
     for (const [name, records] of metrics) {
       const { direction, top } = bestThree(records);
@@ -226,11 +245,17 @@
       const title = el('p', name, 'metric-title');
       if (note) title.append(el('span', note, 'metric-note'));
       const list = el('ol', null, 'top-results');
-      for (const r of top) {
-        const item = el('li');
-        const parts = [valueText(r), 'n = ' + nText(r), spreadText(r), r.role !== 'eval' ? r.role : ''].filter(Boolean);
-        item.append(el('strong', r.model.name), ' ', el('span', parts.join(' · '), 'result-facts'), ' ', sourceLink(r));
-        list.append(item);
+      for (const r of top) list.append(resultLine(r));
+      section.append(title, list);
+    }
+    // The entry is the judge or the tool here. Ranking would compare the wrong things, so show examples only.
+    if (used.length) {
+      const title = el('p', 'Used as judge: ' + plural(used.length, 'result') + ' from ' + plural(papersOf(used), 'paper'), 'metric-title');
+      const list = el('ul', null, 'top-results');
+      for (const r of used.slice(0, 5)) {
+        const line = resultLine(r);
+        line.firstChild.after(' · ' + r.metric);
+        list.append(line);
       }
       section.append(title, list);
     }

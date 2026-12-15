@@ -132,7 +132,7 @@ Any entry may have a results file at `catalogs/_results/<catalog>/<id>.json`. Th
 | `locator` | Required. Where in the source the value appears, for example "Table 2". |
 | `notes` | Optional. |
 
-The card shows a count on its head and, on the entry page, a summary of the three metrics with the most records. Each metric lists its three best records. The full table sits under "Show all results".
+The card shows a count on its head. The entry page shows a summary. For the roles `eval`, `guardrail` and `attack`, it lists the three metrics with the most records, and each metric lists its three best records. A line shows the `setting` after the value, cut to about 80 characters. For the roles `judge` and `model`, the entry is a tool and not the thing measured, so the page does not rank. It shows "Used as judge" with the count of results and papers, and up to five example lines. The full table sits under "Show all results".
 
 ## Add an entry
 
