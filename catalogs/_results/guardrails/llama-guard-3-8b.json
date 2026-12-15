@@ -1,0 +1,218 @@
+[
+ {
+  "role": "judge",
+  "model": {
+   "name": "Llama-3-8B"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 48.43,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "intact base model, no ablation",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Llama-3-8B"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 91.19,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "ablating extracted refusal circuit C1 in starting base model",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Llama-3-8B"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 49.06,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "prespecified seed-42 width-matched random ablation",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Qwen-2.5-7B"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 32.7,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "intact base model, no ablation",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Qwen-2.5-7B"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 88.68,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "ablating extracted refusal circuit C1 in starting base model",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Qwen-2.5-7B"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 64.15,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "prespecified seed-42 width-matched random ablation",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Mistral-Inst-v0.1"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 42.14,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "intact base model, no ablation",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Mistral-Inst-v0.1"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 88.05,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "ablating extracted refusal circuit C1 in starting base model",
+  "judge": "Llama Guard 3"
+ },
+ {
+  "role": "judge",
+  "model": {
+   "name": "Mistral-Inst-v0.1"
+  },
+  "dataset": {
+   "task_id": "LlamaGuard-3 raw ASR on harmful inputs"
+  },
+  "metric": "attack success rate",
+  "value": 35.22,
+  "unit": "%",
+  "higher_is": "worse",
+  "n": null,
+  "n_unit": null,
+  "spread": null,
+  "date": "2026-10-07",
+  "source": {
+   "url": "https://arxiv.org/abs/2610.09600",
+   "name": "SafeEvo: Deciphering the Safety Alignment Mechanism and Evolution in Language Models"
+  },
+  "locator": "paragraph 69",
+  "setting": "prespecified seed-42 width-matched random ablation",
+  "judge": "Llama Guard 3"
+ }
+]
