@@ -36,7 +36,7 @@ def front_matter(entry):
         meta["base_model"] = models[0]
     elif len(hub) > 1:
         meta["base_model"] = hub
-    if details.get("languages"):
+    if isinstance(details.get("languages"), list) and details["languages"]:
         meta["language"] = details["languages"]
     if details.get("rows"):
         meta["size_categories"] = [size_bucket(details["rows"])]
