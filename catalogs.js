@@ -121,6 +121,7 @@
     mixed: '<circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11"/>',
     open: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.4-1"/>',
     closed: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.6 0v2"/>',
+    none: '<circle cx="8" cy="8" r="5.5"/><path d="M5.5 8h5"/>',
     unknown: '<circle cx="8" cy="8" r="5.5"/><path d="M6.2 6.4a1.9 1.9 0 1 1 2.6 1.8c-.5.3-.8.6-.8 1.2M8 11.6v.2"/>',
     developer: '<path d="M5.5 5L2.5 8l3 3M10.5 5l3 3-3 3"/>',
     'third-party': '<circle cx="5.5" cy="5.5" r="2"/><circle cx="11" cy="6.5" r="1.6"/><path d="M2 13c0-2.5 1.7-4 3.5-4s3.5 1.5 3.5 4M9.5 10.2c.5-.3 1-.4 1.5-.4 1.5 0 2.5 1.2 2.5 3.2"/>',
@@ -175,7 +176,7 @@
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json. Other: no listed provider serves it.'] }, 'other'),
+    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json. None: no listed provider serves it.'] }, 'none'),
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
     evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
   };
@@ -281,7 +282,7 @@
       ['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : ''],
       ['Base model', baseLink],
       ['Licence', entry.license || ''],
-      ['Inference providers', providers]
+      ['Inference providers', providers || 'None']
     ];
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
