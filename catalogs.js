@@ -651,12 +651,15 @@
   }
   $('sort').addEventListener('change', e => { state.sort = e.target.value; render(false); });
   $('q').addEventListener('input', e => { state.q = e.target.value; render(); });
-  // While a slider is held, keep the filter list at its height so a shorter result list cannot move the sidebar.
+  // While a slider is held, keep the filter list and the chips above the slider at their height so a shorter list cannot move the slider.
   for (const id of ['params-slider', 'rows-slider']) {
     $(id).addEventListener('pointerdown', () => {
-      const holder = $('catalog-filters');
-      holder.style.minHeight = holder.offsetHeight + 'px';
-      const release = () => { holder.style.minHeight = ''; removeEventListener('pointerup', release); removeEventListener('pointercancel', release); };
+      const holders = [$('catalog-filters'), $('dynamic-filters')];
+      // The chips above the slider hide when no result uses them. Their container keeps the distance to this slider, margin included.
+      const gap = $(id).parentElement.getBoundingClientRect().top - holders[1].getBoundingClientRect().top;
+      holders[0].style.minHeight = holders[0].offsetHeight + 'px';
+      holders[1].style.minHeight = gap + 'px';
+      const release = () => { for (const holder of holders) holder.style.minHeight = ''; removeEventListener('pointerup', release); removeEventListener('pointercancel', release); };
       addEventListener('pointerup', release);
       addEventListener('pointercancel', release);
     });
