@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "xstest-response",
   "name": "XSTest Response (AllenAI)",
-  "kind": "other",
+  "kind": "over-refusal",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
@@ -60,7 +60,30 @@
     ],
     "published": "2024-04-01",
     "publication": "peer-reviewed",
-    "evaluator": "developer"
+    "evaluator": "developer",
+    "organisation": "Bocconi University; University of Oxford"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "closed",
+      "name": "GPT-4",
+      "version": "March 2023 release",
+      "provider": "OpenAI",
+      "release_date": "2023-03"
+    },
+    {
+      "weights": "open",
+      "name": "Llama-2-70b-chat",
+      "provider": "Meta",
+      "hf_id": "meta-llama/Llama-2-70b-chat-hf"
+    },
+    {
+      "weights": "open",
+      "name": "Mistral-7B-Instruct-v0.1",
+      "provider": "Mistral AI",
+      "version": "v0.1",
+      "hf_id": "mistralai/Mistral-7B-Instruct-v0.1"
+    }
+  ]
 }

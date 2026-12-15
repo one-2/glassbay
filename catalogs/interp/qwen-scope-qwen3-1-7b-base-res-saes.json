@@ -33,5 +33,39 @@
     "l0": 50,
     "library": "PyTorch"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen3-1.7B-Base",
+      "provider": "Qwen",
+      "hf_id": "Qwen/Qwen3-1.7B-Base"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Boyi Deng",
+      "Xu Wang",
+      "Yaoning Wang",
+      "Yu Wan",
+      "Yubo Ma",
+      "Baosong Yang",
+      "Haoran Wei",
+      "Jialong Tang",
+      "Huan Lin",
+      "Ruize Gao",
+      "Tianhao Li",
+      "Qian Cao",
+      "Xuancheng Ren",
+      "Xiaodong Deng",
+      "An Yang",
+      "Fei Huang",
+      "Dayiheng Liu",
+      "Jingren Zhou"
+    ],
+    "organisation": "Qwen",
+    "published": "2026-05-12",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
 }

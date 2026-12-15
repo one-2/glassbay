@@ -3,7 +3,7 @@
   "catalog": "interp",
   "id": "atlas-alignment-llama-3-1-8b-instruct-l19-mlp",
   "name": "Atlas-Alignment · Llama 3.1 8B Instruct layer 19 MLP",
-  "kind": "other",
+  "kind": "concept-alignment",
   "type": "Tool",
   "added": "2026-12-14",
   "params": 8000000000,
@@ -57,7 +57,8 @@
     "published": "2025-10-31",
     "publication": "preprint",
     "evaluator": "developer",
-    "citation": "@article{puri2025atlas, title={atlas-alignment: making interpretability transferable across language models}, author={puri, bruno and berend, jim and lapuschkin, sebastian and samek, wojciech}, journal={arxiv preprint arxiv:2510.27413}, year={2025}}"
+    "citation": "@article{puri2025atlas, title={atlas-alignment: making interpretability transferable across language models}, author={puri, bruno and berend, jim and lapuschkin, sebastian and samek, wojciech}, journal={arxiv preprint arxiv:2510.27413}, year={2025}}",
+    "organisation": "Fraunhofer Heinrich Hertz Institute"
   },
   "checked": "2026-12-14"
 }

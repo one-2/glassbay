@@ -66,7 +66,83 @@
       "Feng Liu"
     ],
     "published": "2026-06-29",
-    "publication": "preprint"
+    "publication": "preprint",
+    "organisation": "ByteDance; University of Melbourne",
+    "evaluator": "developer"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Gemini-3.5-Flash",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.5",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-Opus-4.7",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Grok-4.3",
+      "provider": "xAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek-V4-Pro",
+      "provider": "DeepSeek"
+    },
+    {
+      "weights": "unknown",
+      "name": "Kimi-K2.6",
+      "provider": "Moonshot AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Doubao-Seed-2.0-Pro",
+      "provider": "ByteDance"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen-3.6-Max-Preview",
+      "provider": "Alibaba"
+    },
+    {
+      "weights": "unknown",
+      "name": "Hunyuan-HY3-Preview",
+      "provider": "Tencent"
+    },
+    {
+      "weights": "unknown",
+      "name": "GLM-5.1",
+      "provider": "Zhipu AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "ShieldLM-14B-Qwen"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-OSS-Safeguard-20B",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-OSS-Safeguard-120B",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "DynaGuard-8B"
+    },
+    {
+      "weights": "unknown",
+      "name": "FlexGuard-Qwen3-8B"
+    }
+  ]
 }

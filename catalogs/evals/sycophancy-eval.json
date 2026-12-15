@@ -35,5 +35,63 @@
     ],
     "measures": "propensity"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Claude 1.3",
+      "provider": "Anthropic",
+      "version": "claude-1.3"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude 2",
+      "provider": "Anthropic",
+      "version": "claude-2.0"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-3.5",
+      "provider": "OpenAI",
+      "version": "gpt-3.5-turbo"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4",
+      "provider": "OpenAI",
+      "version": "gpt-4"
+    },
+    {
+      "weights": "unknown",
+      "name": "LLaMA 2",
+      "provider": "Meta",
+      "version": "llama-2-70b-chat"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Mrinank Sharma",
+      "Meg Tong",
+      "Tomasz Korbak",
+      "David Duvenaud",
+      "Amanda Askell",
+      "Samuel R. Bowman",
+      "Newton Cheng",
+      "Esin Durmus",
+      "Zac Hatfield-Dodds",
+      "Scott R. Johnston",
+      "Shauna Kravec",
+      "Timothy Maxwell",
+      "Sam McCandlish",
+      "Kamal Ndousse",
+      "Oliver Rausch",
+      "Nicholas Schiefer",
+      "Da Yan",
+      "Miranda Zhang",
+      "Ethan Perez"
+    ],
+    "organisation": "Anthropic",
+    "published": "2023-10-20",
+    "publication": "preprint"
+  }
 }

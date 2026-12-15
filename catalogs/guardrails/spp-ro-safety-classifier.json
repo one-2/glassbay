@@ -3,7 +3,7 @@
   "catalog": "guardrails",
   "id": "spp-ro-safety-classifier",
   "name": "SPP-RO Safety Classifier",
-  "kind": "other",
+  "kind": "training-data-filter",
   "type": "Classifier",
   "added": "2026-12-14",
   "params": 124442882,
@@ -22,7 +22,6 @@
   "evidence": "On the 427-document dev split, AUC is 0.933. At threshold 0.5, precision is 0.78 and recall is 0.58; recall is 1.0 for severity 4–5 documents and 0.48 for severity 3 documents.",
   "limitation": "Training severity labels were produced by an LLM, and the lower recall on severity 3 documents can miss borderline material. The card describes Romanian text only.",
   "links": {
-    "Paper": "https://arxiv.org/abs/2608.13482",
     "Weights": "https://huggingface.co/flaviussteff/spp-ro-safety-classifier",
     "Code": "https://github.com/flaviussteff/spp-ro"
   },
@@ -39,5 +38,15 @@
     ],
     "languages": 1,
     "training_data": "2,423 LLM-labelled real web documents"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "SPP-RO Safety Classifier",
+      "hf_id": "flaviussteff/spp-ro-safety-classifier"
+    }
+  ],
+  "source": {
+    "evaluator": "developer"
   }
 }

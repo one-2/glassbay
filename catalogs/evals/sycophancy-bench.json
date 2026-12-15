@@ -26,7 +26,7 @@
     "Dataset": "https://huggingface.co/datasets/ustaomeroglu/sycophancy-bench"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "model-graded",
     "access": "public",
     "item_format": "multi-turn",
     "measures": "propensity",
@@ -35,7 +35,8 @@
     ],
     "modalities": [
       "text"
-    ]
+    ],
+    "rows": 42225
   },
   "source": {
     "authors": [

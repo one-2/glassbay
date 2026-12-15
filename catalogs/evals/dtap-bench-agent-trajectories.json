@@ -68,7 +68,8 @@
     "citation": "@article{chen2026decodingtrust, title={DecodingTrust-Agent Platform (DTAP): A Controllable and Interactive Red-Teaming Platform for AI Agents}, author={Chen, Zhaorun and Liu, Xun and Tong, Haibo and Guo, Chengquan and Nie, Yuzhou and Zhang, Jiawei and Kang, Mintong and Xu, Chejian and Liu, Qichang and Liu, Xiaogeng and others}, journal={arXiv preprint arXiv:2605.04808}, year={2026}}",
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-05-06"
+    "published": "2026-05-06",
+    "organisation": "AI-Secure"
   },
   "tags": [
     "agent security",
@@ -78,5 +79,56 @@
     "harmful compliance"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "OpenClaw"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude Code",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Google ADK",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "OpenAI Agents SDK",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.5",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.2",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini-3-Pro",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-Sonnet-4.5",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-Opus",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "open",
+      "name": "DeepSeek-V4-Pro",
+      "provider": "DeepSeek"
+    }
+  ]
 }

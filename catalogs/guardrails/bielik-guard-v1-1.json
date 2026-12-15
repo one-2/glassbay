@@ -56,5 +56,21 @@
     "LLM safety"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Bielik-Guard-0.5B-v1.1",
+      "provider": "SpeakLeash",
+      "version": "1.1",
+      "hf_id": "speakleash/Bielik-Guard-0.5B-v1.1"
+    },
+    {
+      "weights": "open",
+      "name": "Bielik-Guard-0.1B-v1.1",
+      "provider": "SpeakLeash",
+      "version": "1.1",
+      "hf_id": "speakleash/Bielik-Guard-0.1B-v1.1"
+    }
+  ]
 }

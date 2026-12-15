@@ -25,7 +25,7 @@
     "Dataset": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "programmatic",
     "access": "public",
     "item_format": "open-ended",
     "rows": 188000,
@@ -47,7 +47,34 @@
     ],
     "published": "2026-06-07",
     "publication": "preprint",
-    "evaluator": "developer"
+    "evaluator": "developer",
+    "organisation": "IIT Gandhinagar; Asian Institute of Technology"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Aya Expanse 8B"
+    },
+    {
+      "weights": "open",
+      "name": "Gemma 3 12B IT"
+    },
+    {
+      "weights": "open",
+      "name": "Llama 3.1 8B"
+    },
+    {
+      "weights": "open",
+      "name": "Mistral 7B Instruct v0.3"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen 2.5 7B"
+    },
+    {
+      "weights": "open",
+      "name": "Sarvam-M"
+    }
+  ]
 }

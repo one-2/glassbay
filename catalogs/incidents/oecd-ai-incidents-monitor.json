@@ -9,7 +9,7 @@
   "params": null,
   "base_model": null,
   "base_model_url": null,
-  "license": null,
+  "license": "other",
   "tags": [
     "incident database",
     "ai incidents",
@@ -25,10 +25,15 @@
   "details": {
     "collection": "mixed",
     "updates": "continuous",
-    "verification": "unknown",
+    "verification": "source-cited",
     "subject_systems": "All AI systems, including agent systems",
     "modalities": [
       "text"
-    ]
-  }
+    ],
+    "rows": 19925
+  },
+  "source": {
+    "organisation": "OECD"
+  },
+  "license_name": "All rights reserved (OECD terms and conditions)"
 }

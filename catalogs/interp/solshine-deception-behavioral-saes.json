@@ -38,7 +38,65 @@
       "Vanessa Dietze"
     ],
     "published": "2025-09-23",
-    "publication": "preprint"
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "organisation": "Independent Researcher (WowDAO AI Superalignment Research Coalition)"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "nanochat-d32",
+      "provider": "Andrej Karpathy",
+      "hf_id": "karpathy/nanochat-d32"
+    },
+    {
+      "weights": "open",
+      "name": "nanochat-d20",
+      "provider": "Andrej Karpathy",
+      "hf_id": "karpathy/nanochat-d20"
+    },
+    {
+      "weights": "open",
+      "name": "Llama-3.2-1B",
+      "provider": "Meta",
+      "hf_id": "meta-llama/Llama-3.2-1B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3-1.7B",
+      "provider": "Alibaba",
+      "hf_id": "Qwen/Qwen3-1.7B"
+    },
+    {
+      "weights": "open",
+      "name": "SmolLM2-135M",
+      "provider": "Hugging Face",
+      "hf_id": "HuggingFaceTB/SmolLM2-135M"
+    },
+    {
+      "weights": "open",
+      "name": "Phi-2",
+      "provider": "Microsoft",
+      "hf_id": "microsoft/phi-2"
+    },
+    {
+      "weights": "open",
+      "name": "TinyLlama-1.1B",
+      "provider": "TinyLlama",
+      "hf_id": "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T"
+    },
+    {
+      "weights": "open",
+      "name": "Phi-4-mini-reasoning",
+      "provider": "Microsoft",
+      "hf_id": "microsoft/Phi-4-mini-reasoning"
+    },
+    {
+      "weights": "open",
+      "name": "Pythia-160m",
+      "provider": "EleutherAI",
+      "hf_id": "EleutherAI/pythia-160m"
+    }
+  ]
 }

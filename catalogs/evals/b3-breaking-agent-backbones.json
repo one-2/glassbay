@@ -32,7 +32,7 @@
   },
   "evidence": "The paper's Abstract states that B³ uses 194,331 unique crowdsourced adversarial attacks and reports an evaluation of 34 LLMs. The Inspect README says each attack appears three times across security levels and documents objective-dependent programmatic, embedding and optional judge scoring.",
   "id": "b3-breaking-agent-backbones",
-  "kind": "other",
+  "kind": "agent-security",
   "license": "other",
   "limitation": "The linked Hugging Face release is the weak split, marked under 1K rows, rather than the full attack collection. Scoring varies by attack objective, so results are not one uniform exact-match metric.",
   "links": {
@@ -55,7 +55,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2025-10-26"
+    "published": "2025-10-26",
+    "organisation": "Lakera AI"
   },
   "tags": [
     "agent security",

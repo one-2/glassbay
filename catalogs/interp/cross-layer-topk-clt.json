@@ -31,5 +31,28 @@
     "ByteDance Seed"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen3-8B-Base",
+      "provider": "Qwen",
+      "version": "Base",
+      "hf_id": "Qwen/Qwen3-8B-Base"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Anyuan Zhuo",
+      "Shaohua Zhang",
+      "Tianle Li",
+      "Yuan Lin",
+      "Diandian Gu",
+      "Jun Wang",
+      "Pinyan Lu"
+    ],
+    "organisation": "ByteDance Seed",
+    "published": "2026-11-06",
+    "publication": "preprint"
+  }
 }

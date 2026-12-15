@@ -51,5 +51,27 @@
     "published": "2026-07-30",
     "publication": "preprint",
     "evaluator": "developer"
-  }
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "GPT-5.4-Mini"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-Sonnet-4.6"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini-3-Flash-Preview"
+    },
+    {
+      "weights": "unknown",
+      "name": "Mistral-Small-4"
+    },
+    {
+      "weights": "unknown",
+      "name": "Grok-4.2-Reasoning"
+    }
+  ]
 }

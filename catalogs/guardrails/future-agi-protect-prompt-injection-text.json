@@ -47,5 +47,13 @@
     "published": "2025-10-15",
     "publication": "preprint",
     "evaluator": "developer"
-  }
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Protect Prompt Injection Text",
+      "provider": "FutureAGI Inc.",
+      "hf_id": "future-agi/protect-prompt-injection-text"
+    }
+  ]
 }

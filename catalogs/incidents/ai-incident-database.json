@@ -9,7 +9,7 @@
   "params": null,
   "base_model": null,
   "base_model_url": null,
-  "license": null,
+  "license": "cc-by-sa-4.0",
   "tags": [
     "incident database",
     "ai incidents",
@@ -30,5 +30,8 @@
     "modalities": [
       "text"
     ]
+  },
+  "source": {
+    "organisation": "Responsible AI Collaborative"
   }
 }

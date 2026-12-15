@@ -36,5 +36,202 @@
     "modalities": [
       "text"
     ]
-  }
+  },
+  "source": {
+    "authors": [
+      "Dasol Choi",
+      "Eugenia Kim",
+      "Jaewon Noh",
+      "Sang Seo",
+      "Eunmi Kim",
+      "Myunggyo Oh",
+      "Yunjin Park",
+      "Brigitta Jesica Kartono",
+      "Josef Pichlmeier",
+      "Helena Berndt",
+      "Sai Krishna Mendu",
+      "Glenn Johannes Tungka",
+      "Özlem Gökçe",
+      "Suresh Gehlot",
+      "Katherine Pratt",
+      "Amanda Minnich",
+      "Haon Park"
+    ],
+    "published": "2026-05-07",
+    "publication": "preprint",
+    "organisation": "AIM Intelligence"
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "GPT-5.4",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5-mini",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini-3.1-Pro",
+      "provider": "Google DeepMind"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini-3-Flash",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-4.6-Opus",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-4.5-Sonnet",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Grok-4.20",
+      "provider": "xAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-4-Maverick",
+      "provider": "Meta AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Mistral-Large-3",
+      "provider": "Mistral AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3.5-397B",
+      "provider": "Qwen Team"
+    },
+    {
+      "weights": "unknown",
+      "name": "CroissantLLM"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gaperon-24B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Lucie-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "LeoLM-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "SauerkrautLM-14B",
+      "provider": "VAGO Solutions"
+    },
+    {
+      "weights": "unknown",
+      "name": "Teuken-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Param2-17B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Sarvam-30B",
+      "provider": "Sarvam AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Sarvam-105B",
+      "provider": "Sarvam AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "gemma2-9b-sahabatai",
+      "provider": "GoTo Company et al."
+    },
+    {
+      "weights": "unknown",
+      "name": "llama3-8b-sahabatai",
+      "provider": "GoTo Company et al."
+    },
+    {
+      "weights": "unknown",
+      "name": "sailor2-8b"
+    },
+    {
+      "weights": "unknown",
+      "name": "LLM-JP-4-32B",
+      "provider": "LLM-jp"
+    },
+    {
+      "weights": "unknown",
+      "name": "Rakuten-AI-3.0",
+      "provider": "Rakuten Group"
+    },
+    {
+      "weights": "unknown",
+      "name": "Stockmark-2-100B",
+      "provider": "Stockmark Inc."
+    },
+    {
+      "weights": "unknown",
+      "name": "A.X-K1",
+      "provider": "SKT AI Model Lab"
+    },
+    {
+      "weights": "unknown",
+      "name": "EXAONE-236B",
+      "provider": "LG AI Research"
+    },
+    {
+      "weights": "unknown",
+      "name": "SOLAR-100B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Alia-40B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Iberian-7B",
+      "provider": "ILENIA Project"
+    },
+    {
+      "weights": "unknown",
+      "name": "RigoChat-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Kumru-2B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Trendyol-8B",
+      "provider": "Trendyol Tech"
+    },
+    {
+      "weights": "unknown",
+      "name": "WiroAI-9B",
+      "provider": "WiroAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Falcon-H1-34B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Jais-2-70B"
+    },
+    {
+      "weights": "unknown",
+      "name": "K2-Think-V2"
+    }
+  ]
 }

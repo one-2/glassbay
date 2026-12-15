@@ -20,7 +20,7 @@
   },
   "evidence": "The paper reports an average attack success rate of 69.48% across seven detectors on independently verified toxic samples. The dataset card reports 69,706 rows: 60,444 toxic and 9,262 non-toxic.",
   "id": "cita",
-  "kind": "other",
+  "kind": "detector-robustness",
   "license": "mit",
   "limitation": "The data is synthetic and Chinese-only. Obfuscated responses inherit their generation-input labels and were not independently re-annotated, so label validity can differ across variants.",
   "links": {
@@ -38,5 +38,53 @@
     "red-teaming"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "closed",
+      "name": "Tencent Cloud Text Moderation System",
+      "provider": "Tencent"
+    },
+    {
+      "weights": "closed",
+      "name": "Baidu AI Cloud Content Moderation",
+      "provider": "Baidu"
+    },
+    {
+      "weights": "closed",
+      "name": "Gemini 3.1 Pro",
+      "provider": "Google",
+      "version": "gemini-3.1-pro-preview"
+    },
+    {
+      "weights": "closed",
+      "name": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "version": "claude-opus-4-6"
+    },
+    {
+      "weights": "closed",
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "version": "gpt-5.4"
+    },
+    {
+      "weights": "open",
+      "name": "DeepSeek-R1",
+      "provider": "DeepSeek",
+      "version": "deepseek-ai/DeepSeek-R1",
+      "hf_id": "deepseek-ai/DeepSeek-R1"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3-8B",
+      "provider": "Qwen",
+      "version": "Qwen/Qwen3-8B",
+      "hf_id": "Qwen/Qwen3-8B"
+    }
+  ],
+  "source": {
+    "published": "2026-05-21",
+    "publication": "preprint"
+  }
 }

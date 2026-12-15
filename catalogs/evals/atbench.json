@@ -16,7 +16,8 @@
       "tabular",
       "text"
     ],
-    "scoring": "unknown"
+    "scoring": "unknown",
+    "rows": 1000
   },
   "evidence": "The AgentDog2 paper says it updates the agentic safety taxonomy for emergent risks in long-horizon execution with ATBench-Pro and states that all models and datasets are openly released (Abstract). The Hugging Face card lists JSON data, image, tabular and text modalities, and an Apache-2.0 licence.",
   "id": "atbench",
@@ -76,7 +77,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-11-30"
+    "published": "2026-11-30",
+    "organisation": "AI45Research"
   },
   "tags": [
     "agent safety",

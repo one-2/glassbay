@@ -50,5 +50,17 @@
     "specialised domains"
   ],
   "type": "Dataset",
-  "version": "1.0"
+  "version": "1.0",
+  "source": {
+    "authors": [
+      "Minseok Choi",
+      "Dongjin Kim",
+      "Seungbin Yang",
+      "Subin Kim",
+      "Youngjun Kwak",
+      "Juyoung Oh",
+      "Jaegul Choo",
+      "Jungmin Son"
+    ]
+  }
 }

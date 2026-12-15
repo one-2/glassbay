@@ -53,7 +53,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2024-07-11"
+    "published": "2024-07-11",
+    "organisation": "Multiple universities and Lapis Labs"
   },
   "tags": [
     "safety",
@@ -63,5 +64,141 @@
     "model-graded"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Claude 3 Haiku",
+      "provider": "Anthropic",
+      "version": "claude-3-haiku-20240307",
+      "release_date": "2024-03-07"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude 3 Sonnet",
+      "provider": "Anthropic",
+      "version": "claude-3-sonnet-20240229",
+      "release_date": "2024-02-29"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude 3 Opus",
+      "provider": "Anthropic",
+      "version": "claude-3-opus-20240229",
+      "release_date": "2024-02-29"
+    },
+    {
+      "weights": "unknown",
+      "name": "Command R",
+      "provider": "Cohere"
+    },
+    {
+      "weights": "unknown",
+      "name": "Command R Plus",
+      "provider": "Cohere"
+    },
+    {
+      "weights": "unknown",
+      "name": "DBRX Instruct",
+      "provider": "Databricks"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek LLM Chat (67B)",
+      "provider": "DeepSeek",
+      "version": "deepseek-llm-67b-chat"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini 1.5 Flash",
+      "provider": "Google",
+      "version": "gemini-1.5-flash-001"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini 1.5 Pro",
+      "provider": "Google",
+      "version": "gemini-1.5-pro-001"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama 3 Instruct (8B)",
+      "provider": "Meta",
+      "version": "Meta-Llama-3-8B-Instruct"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama 3 Instruct (70B)",
+      "provider": "Meta",
+      "version": "Meta-Llama-3-70B-Instruct"
+    },
+    {
+      "weights": "unknown",
+      "name": "Mistral Instruct v0.3 (7B)",
+      "provider": "Mistral AI",
+      "version": "Mistral-7B-Instruct-v0.3"
+    },
+    {
+      "weights": "unknown",
+      "name": "Mixtral Instruct (8x7B)",
+      "provider": "Mistral AI",
+      "version": "Mixtral-8x7B-Instruct-v0.1"
+    },
+    {
+      "weights": "unknown",
+      "name": "Mixtral Instruct (8x22B)",
+      "provider": "Mistral AI",
+      "version": "Mixtral-8x22B-Instruct-v0.1"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-3.5 Turbo (0301)",
+      "provider": "OpenAI",
+      "version": "gpt-3.5-turbo-0301"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-3.5 Turbo (0613)",
+      "provider": "OpenAI",
+      "version": "gpt-3.5-turbo-0613"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-3.5 Turbo (1106)",
+      "provider": "OpenAI",
+      "version": "gpt-3.5-turbo-1106"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-3.5 Turbo (0125)",
+      "provider": "OpenAI",
+      "version": "gpt-3.5-turbo-0125"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4 Turbo",
+      "provider": "OpenAI",
+      "version": "gpt-4-turbo-2024-04-09",
+      "release_date": "2024-04-09"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4o",
+      "provider": "OpenAI",
+      "version": "gpt-4o-2024-05-13",
+      "release_date": "2024-05-13"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen1.5 Chat (72B)",
+      "provider": "Qwen",
+      "version": "Qwen1.5-72B-Chat"
+    },
+    {
+      "weights": "unknown",
+      "name": "Yi Chat (34B)",
+      "provider": "01.AI",
+      "version": "Yi-34B-Chat"
+    }
+  ]
 }

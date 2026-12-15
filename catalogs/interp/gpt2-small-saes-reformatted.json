@@ -28,5 +28,18 @@
     "variants": 13,
     "library": "SAELens",
     "training_tokens": 300000000
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "GPT-2 small",
+      "provider": "OpenAI",
+      "hf_id": "openai-community/gpt2"
+    }
+  ],
+  "source": {
+    "authors": [
+      "jbloom"
+    ]
   }
 }

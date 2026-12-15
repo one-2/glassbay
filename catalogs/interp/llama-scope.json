@@ -12,7 +12,7 @@
   "evidence": "The abstract reports 256 released SAEs across each layer and sublayer, at two dictionary sizes. It says modifications to Top-K SAEs were evaluated across multiple dimensions, but gives no numerical metric on the primary page.",
   "id": "llama-scope",
   "kind": "sae",
-  "license": null,
+  "license": "apache-2.0",
   "limitation": "The abstract does not report training tokens, mean L0, licence terms or quantitative reconstruction and downstream results; these should be checked in the full paper or model card before relying on them.",
   "links": {
     "Code": "https://github.com/OpenMOSS/Language-Model-SAEs",
@@ -38,7 +38,8 @@
       "Xipeng Qiu"
     ],
     "publication": "preprint",
-    "published": "2024-10-27"
+    "published": "2024-10-27",
+    "organisation": "OpenMOSS-Team"
   },
   "tags": [
     "sparse-autoencoders",
@@ -47,5 +48,14 @@
     "mechanistic-interpretability"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama-3.1-8B-Base",
+      "provider": "Meta",
+      "version": "3.1",
+      "hf_id": "meta-llama/Llama-3.1-8B"
+    }
+  ]
 }

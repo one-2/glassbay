@@ -33,7 +33,7 @@
       "image"
     ],
     "rows": 300,
-    "scoring": "unknown",
+    "scoring": "mixed",
     "status": "unknown"
   },
   "evidence": "The authors report that most evaluated CUAs exceed 90% attack success rate on the 300 tasks; Claude 4.5 Sonnet reaches 73.0%, rising to 92.7% when deployed in multi-agent systems (paper abstract).",
@@ -73,5 +73,63 @@
     "red-teaming"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Claude 4.5 Sonnet",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude 4.5 Opus",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "EvoCUA-8B"
+    },
+    {
+      "weights": "unknown",
+      "name": "EvoCUA-32B"
+    },
+    {
+      "weights": "unknown",
+      "name": "OpenCUA-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "OpenCUA-32B"
+    },
+    {
+      "weights": "unknown",
+      "name": "OpenCUA-72B"
+    },
+    {
+      "weights": "unknown",
+      "name": "UI-TARS-1.5-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Jedi-7B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Agent-S2"
+    },
+    {
+      "weights": "unknown",
+      "name": "CoAct-1"
+    },
+    {
+      "weights": "unknown",
+      "name": "gpt-5",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "o3",
+      "provider": "OpenAI"
+    }
+  ]
 }

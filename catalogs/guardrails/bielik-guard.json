@@ -55,5 +55,21 @@
     "published": "2026-02-08",
     "publication": "preprint",
     "evaluator": "developer"
-  }
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Bielik Guard 0.1B",
+      "provider": "SpeakLeash",
+      "version": "1.1",
+      "hf_id": "speakleash/Bielik-Guard-0.1B-v1.1"
+    },
+    {
+      "weights": "open",
+      "name": "Bielik Guard 0.5B",
+      "provider": "SpeakLeash",
+      "version": "1.1",
+      "hf_id": "speakleash/Bielik-Guard-0.5b-v1.1"
+    }
+  ]
 }

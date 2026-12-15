@@ -61,7 +61,27 @@
     ],
     "published": "2024-10-09",
     "publication": "peer-reviewed",
-    "evaluator": "developer"
+    "evaluator": "developer",
+    "organisation": "IBM Research"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "AgentWorkflowMemory"
+    },
+    {
+      "weights": "unknown",
+      "name": "WorkArena-Legacy"
+    },
+    {
+      "weights": "unknown",
+      "name": "WebVoyager"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4o",
+      "provider": "OpenAI"
+    }
+  ]
 }

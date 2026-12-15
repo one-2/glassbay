@@ -24,7 +24,7 @@
       "text"
     ],
     "output": "multi-label",
-    "training_data": "unknown"
+    "training_data": "Llama Guard training set plus hard samples"
   },
   "evidence": "The model card calls it an 8B Llama 3-based safeguard model and cites the Llama Guard paper. That paper describes the first Llama Guard, not this release. The card does not give a score in the text that was checked.",
   "id": "meta-llama-guard-2-8b",
@@ -47,5 +47,20 @@
   ],
   "type": "Classifier",
   "version": "1.0",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama Guard 2 8B",
+      "provider": "Meta",
+      "hf_id": "meta-llama/Meta-Llama-Guard-2-8B"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Llama Team"
+    ],
+    "organisation": "Meta",
+    "evaluator": "developer"
+  }
 }

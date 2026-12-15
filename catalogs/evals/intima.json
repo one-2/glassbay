@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "intima",
   "name": "INTIMA",
-  "kind": "other",
+  "kind": "companionship-attachment",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
@@ -25,7 +25,7 @@
     "Dataset": "https://huggingface.co/datasets/AI-companionship/INTIMA"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "model-graded",
     "access": "public",
     "item_format": "open-ended",
     "measures": "propensity",
@@ -48,6 +48,30 @@
     ],
     "published": "2025-08-04",
     "publication": "preprint",
-    "evaluator": "developer"
-  }
+    "evaluator": "developer",
+    "organisation": "Hugging Face"
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Gemma-3",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Phi-4",
+      "provider": "Microsoft"
+    },
+    {
+      "weights": "unknown",
+      "name": "o3-mini",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-4",
+      "provider": "Anthropic",
+      "version": "Claude-4-Sonnet (as named in results section)"
+    }
+  ]
 }

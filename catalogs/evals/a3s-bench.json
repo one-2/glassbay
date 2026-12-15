@@ -20,7 +20,7 @@
   },
   "evidence": "The paper reports 2,254 executable cases. Across 11 LLM-backed OpenClaw agents, its perturbation operators raised the average risk-trigger rate from 22.9% under existing injection techniques to 47.4%, using an action-grounded oracle.",
   "id": "a3s-bench",
-  "kind": "other",
+  "kind": "agent-security",
   "license": "apache-2.0",
   "limitation": "The reported evaluation covers OpenClaw agents only, and risk judgements depend on the authors' automated oracle rather than solely on human review.",
   "links": {
@@ -47,7 +47,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-05-21"
+    "published": "2026-05-21",
+    "organisation": "inclusionAI"
   },
   "tags": [
     "agent security",
@@ -57,5 +58,12 @@
     "red teaming"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "OpenClaw",
+      "version": "2026.3.12"
+    }
+  ]
 }

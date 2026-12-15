@@ -42,5 +42,21 @@
     "Perspective API"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Smaug-Toxicity-Perspective",
+      "provider": "Abacus.AI",
+      "version": "1.0",
+      "hf_id": "abacusai/Smaug-Toxicity-Perspective"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "organisation": "Abacus.AI",
+    "authors": [
+      "Abacus.AI"
+    ]
+  }
 }

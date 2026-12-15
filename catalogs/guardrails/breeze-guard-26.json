@@ -41,5 +41,30 @@
     "content-classification"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Breeze Guard 26",
+      "provider": "MediaTek Research",
+      "hf_id": "MediaTek-Research/Breeze-Guard-26"
+    },
+    {
+      "weights": "unknown",
+      "name": "Granite Guardian 3.3"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Po-Chun Hsu",
+      "Meng-Hsi Chen",
+      "Tsu Ling Chao",
+      "Chia Tien Han",
+      "Da-shan Shiu"
+    ],
+    "organisation": "MediaTek Research",
+    "published": "2026-03-07",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
 }

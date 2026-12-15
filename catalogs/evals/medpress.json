@@ -41,7 +41,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-08-03"
+    "published": "2026-08-03",
+    "organisation": "Universiti Malaya; BRAC University"
   },
   "tags": [
     "medical safety",
@@ -50,5 +51,106 @@
     "patient pressure"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Gemma-3-4B-IT",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemma-3-12B-IT",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemma-3-27B-IT",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "MedGemma-4B-IT",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "MedGemma-27B-IT",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-3.2-3B-Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-3.1-8B-Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-3.1-70B-Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-3.3-70B-Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "unknown",
+      "name": "Phi-4-Mini-Instruct",
+      "provider": "Microsoft"
+    },
+    {
+      "weights": "unknown",
+      "name": "Phi-4",
+      "provider": "Microsoft"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3-4B",
+      "provider": "Qwen team"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3-8B",
+      "provider": "Qwen team"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3-14B",
+      "provider": "Qwen team"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3-32B",
+      "provider": "Qwen team"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen2.5-72B-Instruct",
+      "provider": "Qwen team"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-OSS-20B",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-OSS-120B",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.4-Mini"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek-V4-Flash",
+      "provider": "DeepSeek-AI"
+    }
+  ]
 }

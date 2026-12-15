@@ -9,7 +9,7 @@
   "params": null,
   "base_model": null,
   "base_model_url": null,
-  "license": null,
+  "license": "mit",
   "tags": [
     "inspect",
     "eval suite",
@@ -33,5 +33,9 @@
       "text"
     ],
     "measures": "mixed"
+  },
+  "source": {
+    "organisation": "Generality Labs",
+    "evaluator": "third-party"
   }
 }

@@ -41,7 +41,17 @@
       "Adam Karvonen",
       "Neel Nanda"
     ],
-    "publication": "preprint"
+    "publication": "preprint",
+    "organisation": "Decode Research",
+    "evaluator": "third-party"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "OLMo 3 7B",
+      "provider": "allenai",
+      "hf_id": "allenai/Olmo-3-1025-7B"
+    }
+  ]
 }

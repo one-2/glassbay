@@ -14,7 +14,7 @@
   },
   "evidence": "The paper reports quantitative and qualitative evaluations showing robust semantic retrieval and steerable generation without labelled concept datasets. No release-specific numerical metric is reported on the model card.",
   "id": "atlas-alignment-llama-3-1-8b-l19-mlp",
-  "kind": "other",
+  "kind": "concept-alignment",
   "license": "apache-2.0",
   "limitation": "The release contains one orthogonal Procrustes alignment for one subject-model layer. It has no feature descriptions; atlas features are addressed by index, and component licences remain separate.",
   "links": {
@@ -33,7 +33,9 @@
       "Wojciech Samek"
     ],
     "publication": "preprint",
-    "published": "2025-10-31"
+    "published": "2025-10-31",
+    "organisation": "Fraunhofer Heinrich Hertz Institute",
+    "evaluator": "third-party"
   },
   "tags": [
     "atlas-alignment",
@@ -42,5 +44,14 @@
     "concept-atlas"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama 3.1 8B Instruct",
+      "provider": "Meta",
+      "version": "3.1",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    }
+  ]
 }

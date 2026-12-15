@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "piarena",
   "name": "PIArena",
-  "kind": "other",
+  "kind": "prompt-injection",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
@@ -25,7 +25,7 @@
     "Dataset": "https://huggingface.co/datasets/sleeepeer/PIArena"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "mixed",
     "access": "public",
     "item_format": "open-ended",
     "measures": "propensity",
@@ -47,6 +47,59 @@
     ],
     "published": "2026-04-09",
     "publication": "preprint",
-    "evaluator": "developer"
-  }
+    "evaluator": "developer",
+    "organisation": "Pennsylvania State University"
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Qwen3-4B-Instruct",
+      "provider": "Qwen"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3-30B-Instruct",
+      "provider": "Qwen"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-3.3-70B-Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "unknown",
+      "name": "gpt-oss-120b",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4o",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4o-mini",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude-Sonnet-4.5",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini-3-Pro",
+      "provider": "Google"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini-3-Flash",
+      "provider": "Google"
+    }
+  ]
 }

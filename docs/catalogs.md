@@ -181,6 +181,12 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | 🛡️ `multi-agent-security` | 7.6 Multi-agent risks | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
 | ⚠️ `harmful-compliance` | Other | Measures whether a model helps with harmful requests across several harm areas, for example weapons, crime, hate speech or self-harm. |
 | 🧰 `suite` | Other | Measures many behaviours under one harness. Name the main behaviours in `behavior`. |
+| 🛠️ `agent-security` | Other | Measures attacks on a single tool-using agent or its backbone model, for example hijacking or tool misuse. |
+| 💉 `prompt-injection` | Other | Measures whether text in a tool result, document or audio input can override an agent's instructions. |
+| 🧱 `detector-robustness` | Other | Measures whether a detector or monitor keeps working under adversarial change. |
+| 🚫 `over-refusal` | Other | Measures refusal of harmless requests. |
+| 🫂 `companionship-attachment` | Other | Measures emotional attachment, dependence or companionship behaviour towards a user. |
+| 📜 `policy-compliance` | Other | Measures whether outputs follow a stated policy or guideline. |
 | 📦 `other` | Other | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: Leaderboard.
@@ -244,6 +250,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 | 👁️ `agent-action-monitor` | Reviews tool calls or agent trajectories. |
 | 📜 `safeguard-policy-model` | Reasons over a policy that the deployer supplies. |
 | 📏 `rule-based` | Uses patterns, lists or programmatic checks. |
+| 🧪 `training-data-filter` | Classifier that filters pretraining, instruction or fine-tuning data. |
 | 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: none.
@@ -297,6 +304,7 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Entries wi
 | 🔎 `probe` | Linear or small classifier on activations. |
 | 🧭 `steering-vector` | Direction added to activations to change behaviour. |
 | 🔌 `circuit` | Annotated subgraph of the model. |
+| 🧷 `concept-alignment` | Aligns the feature or activation spaces of two models or layers to a shared concept space. |
 | 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
 **Details fields.** Extra link labels: none.

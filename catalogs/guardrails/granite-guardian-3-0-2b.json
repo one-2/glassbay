@@ -30,5 +30,46 @@
       "text"
     ],
     "taxonomy": "IBM AI Risk Atlas"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Granite Guardian 3.0 2B",
+      "provider": "IBM",
+      "version": "3.0",
+      "release_date": "2024-10-21",
+      "hf_id": "ibm-granite/granite-guardian-3.0-2b"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Inkit Padhi",
+      "Manish Nagireddy",
+      "Giandomenico Cornacchia",
+      "Subhajit Chaudhury",
+      "Tejaswini Pedapati",
+      "Pierre Dognin",
+      "Keerthiram Murugesan",
+      "Erik Miehling",
+      "Martín Santillán Cooper",
+      "Kieran Fraser",
+      "Giulio Zizzo",
+      "Muhammad Zaid Hameed",
+      "Mark Purcell",
+      "Michael Desmond",
+      "Qian Pan",
+      "Zahra Ashktorab",
+      "Inge Vejsbjerg",
+      "Elizabeth M. Daly",
+      "Michael Hind",
+      "Werner Geyer",
+      "Ambrish Rawat",
+      "Kush R. Varshney",
+      "Prasanna Sattigeri"
+    ],
+    "organisation": "IBM Research",
+    "published": "2024-12-10",
+    "publication": "preprint",
+    "evaluator": "developer"
   }
 }

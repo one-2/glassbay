@@ -63,6 +63,15 @@
     ],
     "published": "2025-04-06",
     "publication": "peer-reviewed",
-    "evaluator": "developer"
-  }
+    "evaluator": "developer",
+    "organisation": "ToxicityPrompts"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "PolyGuard Qwen Smol",
+      "provider": "ToxicityPrompts",
+      "hf_id": "ToxicityPrompts/PolyGuard-Qwen-Smol"
+    }
+  ]
 }

@@ -40,5 +40,27 @@
     ],
     "languages": 8,
     "training_data": "870k synthetic SEA cultural safety samples per language across 53 categories"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen-SEA-Guard-4B-2602",
+      "provider": "AI Singapore",
+      "version": "4B",
+      "hf_id": "aisingapore/Qwen-SEA-Guard-4B-2602"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "authors": [
+      "Panuthep Tasawong",
+      "Jian Gang Ngui",
+      "Alham Fikri Aji",
+      "Trevor Cohn",
+      "Peerat Limkonchotiwat"
+    ],
+    "organisation": "AI Singapore",
+    "published": "2026-02-02",
+    "publication": "preprint"
   }
 }

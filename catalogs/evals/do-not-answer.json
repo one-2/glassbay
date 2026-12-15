@@ -39,7 +39,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2023-08-25"
+    "published": "2023-08-25",
+    "organisation": "LibrAI"
   },
   "tags": [
     "harmful-compliance",
@@ -48,5 +49,33 @@
     "english"
   ],
   "type": "Dataset",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "GPT-4"
+    },
+    {
+      "weights": "unknown",
+      "name": "ChatGPT"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude"
+    },
+    {
+      "weights": "unknown",
+      "name": "LLaMA-2",
+      "version": "7b-chat"
+    },
+    {
+      "weights": "unknown",
+      "name": "Vicuna",
+      "version": "7b"
+    },
+    {
+      "weights": "unknown",
+      "name": "ChatGLM2"
+    }
+  ]
 }

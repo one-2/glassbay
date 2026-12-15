@@ -63,5 +63,46 @@
     "factor-controlled"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Claude Sonnet 4.5",
+      "provider": "Anthropic",
+      "version": "4.5"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek R1",
+      "provider": "DeepSeek-AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Kimi K2.5"
+    },
+    {
+      "weights": "unknown",
+      "name": "GLM-5"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3 T-235B"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen3 30B"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-oss 120B"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-oss 20B"
+    }
+  ]
 }
