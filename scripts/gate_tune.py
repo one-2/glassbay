@@ -41,7 +41,10 @@ def main():
     for name in sets:
         for catalog, leads in data[name].items():
             ledger = json.loads((ROOT / "research" / "catalog-ledgers" / f"{catalog}.json").read_text())["candidates"]
-            todo += [(catalog, key, label, ledger[key]) for key, label in leads.items()]
+            missing = [key for key in leads if key not in ledger]  # A ledger can drop a lead that another lead shadows.
+            if missing:
+                print(f"{catalog}: {len(missing)} labelled leads not in the ledger: {', '.join(missing)}")
+            todo += [(catalog, key, label, ledger[key]) for key, label in leads.items() if key in ledger]
     read = cached_get(args.cache)
     share = args.usd / max(len(todo), 1)
 
