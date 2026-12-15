@@ -71,20 +71,32 @@
     if (!popularity) return;
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
-    const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key))
-      .sort(([, a], [, b]) => b.downloads - a.downloads).slice(0, 5)
-      .map(([key, { downloads }]) => {
-        const [catalog, entry] = byKey.get(key);
-        return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
-      });
-    const all = [...byKey.values()].map(([, e]) => e);
-    const cited = Object.entries(popularity.papers).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)
-      .map(([url, paper]) => {
-        const count = all.filter(e => e.links.Paper === url).length;
-        return [link(paper.title, url), fmt(paper.citations) + ' citations · ' + count + (count === 1 ? ' entry' : ' entries') + ' here'];
-      });
-    document.getElementById('popular-list').replaceChildren(...ranked(downloaded));
-    document.getElementById('papers-list').replaceChildren(...ranked(cited));
+    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Incidents' };
+    const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
+    const draw = which => {
+      const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))
+        .sort(([, a], [, b]) => b.downloads - a.downloads).slice(0, 5)
+        .map(([key, { downloads }]) => {
+          const [catalog, entry] = byKey.get(key);
+          return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
+        });
+      const cited = Object.entries(popularity.papers)
+        .map(([url, paper]) => [url, paper, all.filter(([catalog, e]) => e.links.Paper === url && (!which || catalog === which)).length])
+        .filter(([, , count]) => count > 0).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)
+        .map(([url, paper, count]) => [link(paper.title, url), fmt(paper.citations) + ' citations · ' + count + (count === 1 ? ' entry' : ' entries') + ' here']);
+      document.getElementById('popular-list').replaceChildren(...ranked(downloaded));
+      document.getElementById('papers-list').replaceChildren(...ranked(cited));
+      for (const button of document.querySelectorAll('#popular-filter button')) button.setAttribute('aria-pressed', String(button.dataset.catalog === which));
+    };
+    const filter = document.getElementById('popular-filter');
+    for (const [catalog, name] of [['', 'All'], ...Object.entries(NAMES)]) {
+      const button = el('button', name);
+      button.type = 'button';
+      button.dataset.catalog = catalog;
+      button.onclick = () => draw(catalog);
+      filter.append(button);
+    }
+    draw('');
     document.getElementById('popular-note').textContent = 'Last scrape ' + new Date(popularity.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
     document.getElementById('popular').hidden = false;
   }).catch(() => {});
