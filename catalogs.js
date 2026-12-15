@@ -187,9 +187,6 @@
     const row = el('div', null, 'tile-row');
     row.append(meta, tags);
     if (!full) {
-      const open = el('a', 'Open entry');
-      open.href = permalink.getAttribute('href');
-      links.append(open);
       body.append(links);
       const more = el('details', null, 'more-info');
       more.append(el('summary', 'Details'), body);
