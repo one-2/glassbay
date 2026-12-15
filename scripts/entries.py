@@ -184,8 +184,8 @@ def validate_entry(entry, catalog):
         raise ValueError("Invalid entry id")
     if entry["kind"] not in spec["kinds"]:
         raise ValueError(f"kind must be one of {sorted(spec['kinds'])}")
-    if entry["type"] not in ("LLM", "Swarm"):
-        raise ValueError("type must be LLM or Swarm")
+    if entry["type"] not in ENUMS["type"]:
+        raise ValueError(f"type must be one of {ENUMS['type']}")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry["added"]):
         raise ValueError("added must be YYYY-MM-DD")
     datetime.date.fromisoformat(entry["added"])

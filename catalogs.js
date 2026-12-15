@@ -55,7 +55,6 @@
   }
   const formatDate = iso => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
   const formatParams = n => n >= 1e9 ? (n / 1e9 < 10 ? Number((n / 1e9).toFixed(1)) : Math.round(n / 1e9)) + 'B' : Math.round(n / 1e6) + 'M';
-  const typeLabel = type => type === 'LLM' ? 'Model' : type;
   // Hugging Face size buckets, from the number of rows.
   const bucket = rows => rows ? BUCKETS[[1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9].filter(limit => rows >= limit).length] : '';
   const values = pick => [...new Set(all.flatMap(pick))].sort();
@@ -66,8 +65,9 @@
   // Chip icons, as on the Organisms page.
   const SVG = {
     '': '<rect x="2" y="2" width="4.5" height="4.5" rx="1"/><rect x="9.5" y="2" width="4.5" height="4.5" rx="1"/><rect x="2" y="9.5" width="4.5" height="4.5" rx="1"/><rect x="9.5" y="9.5" width="4.5" height="4.5" rx="1"/>',
-    LLM: '<path d="M8 1.5l5.5 3v7L8 14.5l-5.5-3v-7z"/><path d="M2.5 4.5L8 7.5l5.5-3M8 7.5v7"/>',
+    Model: '<path d="M8 1.5l5.5 3v7L8 14.5l-5.5-3v-7z"/><path d="M2.5 4.5L8 7.5l5.5-3M8 7.5v7"/>',
     Swarm: '<circle cx="4" cy="11" r="2"/><circle cx="12" cy="11" r="2"/><circle cx="8" cy="4.5" r="2"/>',
+    other: '<rect x="3" y="3" width="10" height="10" rx="2"/>',
     any: '<circle cx="8" cy="8" r="5.5" stroke-dasharray="2 2.4"/>'
   };
   const svg = name => '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + SVG[name] + '</svg>';
@@ -171,7 +171,7 @@
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
   const FILTERS = {
-    type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ['LLM', 'Model', svg('LLM')], ['Swarm', 'Swarm', svg('Swarm')]], test: (e, v) => e.type === v },
+    type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
@@ -200,7 +200,7 @@
 
     // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
-    const facts = [typeLabel(entry.type)];
+    const facts = [entry.type];
     if (entry.params) facts.push(formatParams(entry.params));
     if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' ' + UNIT);
     const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
@@ -277,7 +277,7 @@
     }
     const providers = [entry.inference.join(', '), entry.inference_base.length ? entry.inference_base.join(', ') + ' (base model)' : ''].filter(Boolean).join('; ');
     const rows = [
-      ['Type', typeLabel(entry.type)],
+      ['Type', entry.type],
       ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]],
       ['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : ''],
       ['Base model', baseLink],

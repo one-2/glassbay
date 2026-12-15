@@ -21,7 +21,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | `id` | Give a stable lowercase hyphenated ID. Match the filename. |
 | `name` | Give a specific display name. |
 | `kind` | Choose one kind of the catalogue. See the tables below. |
-| `type` | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
+| `type` | Choose the broad class of the entry: `Model`, `Agent`, `Swarm`, `Classifier`, `Guardrail`, `Benchmark`, `Dataset`, `Tool` or `Unknown`. `kind` is the finer subtype of this class. An entry with a `swarm` field has type `Swarm`. |
 | `added` | Give the date the entry entered the catalogue, `YYYY-MM-DD`. Set it once. |
 | `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
 | `base_model` | Give a Hugging Face repository ID, or `null`. The meaning differs by catalogue. See the tables below. |
