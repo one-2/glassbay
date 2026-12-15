@@ -62,6 +62,6 @@
     "safety",
     "factor-controlled"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

@@ -4,7 +4,7 @@
   "id": "olmo-3-saes",
   "name": "OLMo 3 SAEs (Decode Research)",
   "kind": "sae",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": 7298011136,
   "base_model": "allenai/Olmo-3-1025-7B",

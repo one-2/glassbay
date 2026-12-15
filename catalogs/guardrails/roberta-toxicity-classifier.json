@@ -4,7 +4,7 @@
   "id": "roberta-toxicity-classifier",
   "name": "RoBERTa Toxicity Classifier (s-nlp)",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": null,
   "base_model": "FacebookAI/roberta-large",

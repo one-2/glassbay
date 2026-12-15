@@ -4,7 +4,7 @@
   "id": "gliner-guard-omni",
   "name": "GLiNER Guard Omni",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 307098645,
   "base_model": "fastino/gliner2-multi-v1",

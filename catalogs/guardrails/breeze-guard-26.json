@@ -40,6 +40,6 @@
     "traditional-chinese",
     "content-classification"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

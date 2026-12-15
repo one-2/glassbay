@@ -33,6 +33,6 @@
     "harmful-compliance",
     "vision-language"
   ],
-  "type": "LLM",
+  "type": "Dataset",
   "version": "1.0"
 }

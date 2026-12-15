@@ -4,7 +4,7 @@
   "id": "portuguese-bertabaporu-large-toxicity-classifier",
   "name": "BERTabaporu Toxicity Classifier (Polygl0t)",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 369424385,
   "base_model": "pablocosta/bertabaporu-large-uncased",

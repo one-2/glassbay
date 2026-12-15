@@ -46,6 +46,6 @@
     "top-k",
     "mechanistic-interpretability"
   ],
-  "type": "LLM",
+  "type": "Tool",
   "version": "1.0"
 }

@@ -41,6 +41,6 @@
     "rule-based detection",
     "context attribution"
   ],
-  "type": "LLM",
+  "type": "Guardrail",
   "version": "1.0"
 }

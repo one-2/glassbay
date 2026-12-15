@@ -45,7 +45,7 @@
     "Llama 3",
     "English"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0",
   "checked": "2026-12-14"
 }

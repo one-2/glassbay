@@ -4,7 +4,7 @@
   "id": "spp-ro-safety-classifier",
   "name": "SPP-RO Safety Classifier",
   "kind": "other",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 124442882,
   "base_model": "dumitrescustefan/bert-base-romanian-cased-v1",

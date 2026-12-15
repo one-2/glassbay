@@ -77,6 +77,6 @@
     "MCP",
     "harmful compliance"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

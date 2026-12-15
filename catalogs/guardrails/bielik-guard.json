@@ -4,7 +4,7 @@
   "id": "bielik-guard",
   "name": "Bielik Guard (Sójka)",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 124446725,
   "base_model": "sdadas/mmlw-roberta-base",

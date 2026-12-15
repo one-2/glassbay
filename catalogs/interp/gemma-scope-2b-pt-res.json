@@ -4,7 +4,7 @@
   "id": "gemma-scope-2b-pt-res",
   "name": "Gemma Scope · Gemma 2 2B residual SAEs",
   "kind": "sae",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": 2614341888,
   "base_model": "google/gemma-2-2b",

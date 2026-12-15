@@ -4,7 +4,7 @@
   "id": "xstest-response",
   "name": "XSTest Response (AllenAI)",
   "kind": "other",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

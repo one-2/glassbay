@@ -49,6 +49,6 @@
     "multi-turn",
     "patient pressure"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

@@ -50,6 +50,6 @@
     "red-teaming",
     "sandboxed"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

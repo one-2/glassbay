@@ -35,6 +35,6 @@
     "BERT",
     "text classification"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

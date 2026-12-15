@@ -4,7 +4,7 @@
   "id": "bengali-banglabert-toxicity-classifier",
   "name": "BanglaBERT Toxicity Classifier (Polygl0t)",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-15",
   "params": 34712321,
   "base_model": "csebuetnlp/banglabert_generator",

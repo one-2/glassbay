@@ -50,6 +50,6 @@
     "safety classification",
     "cultural safety"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

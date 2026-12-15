@@ -49,6 +49,6 @@
     "agent security",
     "deterministic testing"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

@@ -4,7 +4,7 @@
   "id": "qwen-scope-qwen3-1-7b-base-res-saes",
   "name": "Qwen-Scope · Qwen3 1.7B Base residual SAEs",
   "kind": "sae",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": 1700000000,
   "base_model": "Qwen/Qwen3-1.7B-Base",

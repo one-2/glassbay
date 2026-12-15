@@ -55,6 +55,6 @@
     "RoBERTa",
     "LLM safety"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

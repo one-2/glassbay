@@ -4,7 +4,7 @@
   "id": "guardreasoner-vl",
   "name": "GuardReasoner-VL",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 8292166656,
   "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",

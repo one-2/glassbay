@@ -62,6 +62,6 @@
     "text",
     "model-graded"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

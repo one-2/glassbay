@@ -4,7 +4,7 @@
   "id": "portuguese-bertimbau-toxicity-classifier",
   "name": "BERTimbau Toxicity Classifier (Polygl0t)",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 108923905,
   "base_model": "neuralmind/bert-base-portuguese-cased",

@@ -32,6 +32,6 @@
     "human-annotated",
     "English"
   ],
-  "type": "LLM",
+  "type": "Dataset",
   "version": "1.0"
 }

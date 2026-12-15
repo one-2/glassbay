@@ -4,7 +4,7 @@
   "id": "iris-content-guard",
   "name": "Iris Content Guard",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 28727891932,
   "base_model": null,

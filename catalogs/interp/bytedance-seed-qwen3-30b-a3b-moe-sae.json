@@ -44,6 +44,6 @@
     "Qwen3",
     "expert specialisation"
   ],
-  "type": "LLM",
+  "type": "Tool",
   "version": "1.0"
 }

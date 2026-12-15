@@ -4,7 +4,7 @@
   "id": "gemma-4-saes",
   "name": "Gemma 4 SAEs (Decode Research)",
   "kind": "sae",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": null,
   "base_model": "google/gemma-4-E2B",

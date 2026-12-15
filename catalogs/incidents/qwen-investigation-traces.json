@@ -4,7 +4,7 @@
   "id": "qwen-investigation-traces",
   "name": "Qwen 3.8 Flash Next Investigation Traces",
   "kind": "transcript-set",
-  "type": "LLM",
+  "type": "Dataset",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

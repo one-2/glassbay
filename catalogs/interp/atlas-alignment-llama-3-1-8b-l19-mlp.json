@@ -41,6 +41,6 @@
     "steering",
     "concept-atlas"
   ],
-  "type": "LLM",
+  "type": "Tool",
   "version": "1.0"
 }

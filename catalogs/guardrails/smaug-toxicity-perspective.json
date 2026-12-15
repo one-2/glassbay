@@ -41,6 +41,6 @@
     "content moderation",
     "Perspective API"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

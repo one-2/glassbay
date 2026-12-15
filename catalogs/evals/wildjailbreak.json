@@ -55,6 +55,6 @@
     "over-refusal",
     "red-teaming"
   ],
-  "type": "LLM",
+  "type": "Dataset",
   "version": "1.0"
 }

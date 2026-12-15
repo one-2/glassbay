@@ -47,6 +47,6 @@
     "safeguards",
     "english"
   ],
-  "type": "LLM",
+  "type": "Dataset",
   "version": "1.0"
 }
