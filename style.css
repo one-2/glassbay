@@ -433,6 +433,9 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
 .dual::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 3px; margin-top: -1.5px; background: var(--line); border-radius: 2px; }
+.dual .span { position: absolute; top: 50%; left: calc(7px + var(--a) * (100% - 14px)); right: calc(7px + (1 - var(--b)) * (100% - 14px)); height: 14px; margin-top: -7px; cursor: grab; touch-action: none; }
+.dual .span::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 3px; margin-top: -1.5px; background: var(--accent); }
+.dual .span:active { cursor: grabbing; }
 .dual input[type=range] { position: absolute; inset: 0; width: 100%; margin: 0; background: none; pointer-events: none; appearance: none; -webkit-appearance: none; }
 .dual input[type=range]::-webkit-slider-runnable-track { height: 3px; background: transparent; }
 .dual input[type=range]::-moz-range-track { height: 3px; background: transparent; }

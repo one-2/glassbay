@@ -23,7 +23,10 @@ window.ParamsSlider = (() => {
     const high = make(prefix + 'max', LAST, 'Maximum ' + what);
     const track = document.createElement('div');
     track.className = 'dual';
-    track.append(low, high);
+    const span = document.createElement('div');
+    span.className = 'span';
+    span.hidden = true;
+    track.append(span, low, high);
     const readout = document.createElement('p');
     readout.className = 'hint';
     readout.setAttribute('role', 'status');
@@ -41,9 +44,31 @@ window.ParamsSlider = (() => {
     const refresh = () => {
       const [a, b] = bounds();
       const range = a === 0 ? 'Up to ' + NAMES[b] : b === LAST ? NAMES[a] + ' and up' : NAMES[a] + ' to ' + NAMES[b];
+      span.hidden = !active();
+      span.style.setProperty('--a', a / LAST);
+      span.style.setProperty('--b', b / LAST);
       readout.textContent = active() ? range + ' ' + noun + '. Items without a value are hidden.' : 'Any ' + any;
     };
     for (const input of [low, high]) input.addEventListener('input', refresh);
+    // Drag the selected span by its middle to move both limits. The width in stops stays the same.
+    span.addEventListener('pointerdown', down => {
+      const [a, b] = bounds();
+      const room = track.clientWidth - 14;
+      if (room <= 0 || down.button) return;
+      down.preventDefault();
+      try { span.setPointerCapture(down.pointerId); } catch (e) {}
+      const move = event => {
+        const shift = Math.max(-a, Math.min(LAST - b, Math.round((event.clientX - down.clientX) / room * LAST)));
+        if (+low.value === a + shift && +high.value === b + shift) return;
+        low.value = a + shift;
+        high.value = b + shift;
+        low.dispatchEvent(new Event('input', { bubbles: true }));
+      };
+      const up = () => { span.removeEventListener('pointermove', move); span.removeEventListener('pointerup', up); span.removeEventListener('pointercancel', up); };
+      span.addEventListener('pointermove', move);
+      span.addEventListener('pointerup', up);
+      span.addEventListener('pointercancel', up);
+    });
     refresh();
     return {
       active,

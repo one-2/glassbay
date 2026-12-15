@@ -12,7 +12,7 @@ GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/
 
 ## Shared fields
 
-Entries reuse the fields of the [Model Organism Zoo card](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md). Every entry has every field. Use `null` when a value is unknown. The site shows "Not recorded".
+Entries reuse the fields of the [Model Organism Zoo card](https://github.com/williamcodes/model-organism-zoo/blob/main/docs/card-v1.3.md). Every entry has every field. Use `null` when a value is unknown. The site shows "Unknown".
 
 | Field | Rule |
 | --- | --- |

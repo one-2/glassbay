@@ -121,8 +121,8 @@
     mixed: '<circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11"/>',
     open: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.4-1"/>',
     closed: '<rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.2 7V5a2.8 2.8 0 0 1 5.6 0v2"/>',
+    none: '<circle cx="8" cy="8" r="5.5"/><path d="M5.5 8h5"/>',
     unknown: '<circle cx="8" cy="8" r="5.5"/><path d="M6.2 6.4a1.9 1.9 0 1 1 2.6 1.8c-.5.3-.8.6-.8 1.2M8 11.6v.2"/>',
-    __none__: '<circle cx="8" cy="8" r="5.5"/><path d="M5.5 8h5"/>',
     developer: '<path d="M5.5 5L2.5 8l3 3M10.5 5l3 3-3 3"/>',
     'third-party': '<circle cx="5.5" cy="5.5" r="2"/><circle cx="11" cy="6.5" r="1.6"/><path d="M2 13c0-2.5 1.7-4 3.5-4s3.5 1.5 3.5 4M9.5 10.2c.5-.3 1-.4 1.5-.4 1.5 0 2.5 1.2 2.5 3.2"/>',
     government: '<path d="M2 6L8 2.5 14 6zM3.5 7.5v5M6.5 7.5v5M9.5 7.5v5M12.5 7.5v5M2 13.5h12"/>',
@@ -145,25 +145,25 @@
     return [['', 'All', svg('')], ...groups.filter(g => g.kinds.some(used)).flatMap(g => g.kinds.filter(used).map(chip))];
   }
 
-  // A filter from a getter. get(entry) returns the entry's values, or [] when none is recorded.
-  // "Not recorded" holds every entry with no value, so the labels cover all entries.
+  // A filter from a getter. get(entry) returns the entry's values. An entry with no value gets the fallback label,
+  // so the labels cover all entries.
   // known lists every value the spec allows, so a value with no entry still shows with a count of 0.
-  const NONE = '__none__';
-  const facet = (key, title, cls, get, known = [], extra = {}) => ({
-    key, title, cls,
-    options: () => {
-      const list = [...new Set([...known, ...all.flatMap(get)])];
-      const out = [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
-      if (all.some(e => !get(e).length)) out.push([NONE, 'Not recorded']);
-      return out;
-    },
-    test: (e, v) => v === NONE ? !get(e).length : get(e).includes(v),
-    ...extra
-  });
-  // One weights label for each entry: open, closed, mixed (both) or unknown. No subjects means not recorded.
+  const facet = (key, title, cls, get, known = [], extra = {}, fallback = 'unknown') => {
+    const valuesOf = e => get(e).length ? get(e) : [fallback];
+    return {
+      key, title, cls,
+      options: () => {
+        const list = [...new Set([...known, ...all.flatMap(valuesOf)])];
+        return [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
+      },
+      test: (e, v) => valuesOf(e).includes(v),
+      ...extra
+    };
+  };
+  // One weights label for each entry: open, closed, mixed (both) or unknown. No subjects means unknown.
   const weightsOf = e => {
     const subjects = subjectsOf(e);
-    if (!subjects.length) return [];
+    if (!subjects.length) return ['unknown'];
     const known = [...new Set(subjects.map(s => s.weights).filter(w => w && w !== 'unknown'))];
     return [known.length > 1 ? 'mixed' : known[0] || 'unknown'];
   };
@@ -176,7 +176,7 @@
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json.'] }),
+    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json. None: no listed provider serves it.'] }, 'none'),
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
     evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
   };
@@ -268,7 +268,7 @@
       group.append(el('dt', name), el('dd', entry[field]));
       details.append(group);
     }
-    // Every entry shows the same fields. A missing value reads "Not recorded".
+    // Every entry shows the same fields. A missing value reads "Unknown".
     const fields = el('dl', null, 'facts');
     let baseLink = entry.base_model || '';
     if (entry.base_model_url) {
@@ -282,7 +282,7 @@
       ['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : ''],
       ['Base model', baseLink],
       ['Licence', entry.license || ''],
-      ['Inference providers', providers]
+      ['Inference providers', providers || 'None']
     ];
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
@@ -293,7 +293,7 @@
         : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
       rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown]);
     }
-    // Optional fields. A missing value reads "Not recorded".
+    // Optional fields. A missing value reads "Unknown".
     const subjects = subjectsOf(entry).map(s => s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')').join('; ');
     const swarm = entry.swarm || {};
     const agents = swarm.agents == null ? '' : typeof swarm.agents === 'number' ? swarm.agents + ' agents' : swarm.agents.min + ' to ' + swarm.agents.max + ' agents';
@@ -307,7 +307,7 @@
       const group = el('div', null, name === 'Card ID' ? 'card-id' : '');
       const dd = el('dd', null, value ? '' : 'missing');
       if (value instanceof Node) dd.append(value);
-      else dd.textContent = value || 'Not recorded';
+      else dd.textContent = value || 'Unknown';
       group.append(el('dt', name), dd);
       fields.append(group);
     }
@@ -322,7 +322,7 @@
       table.append(headRow);
       for (const r of scores) {
         const tr = el('tr');
-        const spread = r.spread ? r.spread.type + ' ' + r.spread.low + ' to ' + r.spread.high : 'Not recorded';
+        const spread = r.spread ? r.spread.type + ' ' + r.spread.low + ' to ' + r.spread.high : 'Unknown';
         const link = el('a', r.source.name || 'Source');
         link.href = r.source.url;
         const cells = [r.model.name, r.dataset.task_id, r.metric + (r.higher_is ? ' (' + r.higher_is + ' when higher)' : ''), String(r.value) + (r.unit ? ' ' + r.unit : ''), r.n + ' ' + r.n_unit, spread];

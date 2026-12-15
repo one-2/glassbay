@@ -10,7 +10,7 @@ import json
 
 from entries import SPEC
 
-NOT_RECORDED = "Not recorded"
+NOT_RECORDED = "Unknown"
 
 
 def size_bucket(rows):
