@@ -30,6 +30,6 @@
     "circuit tracing",
     "ByteDance Seed"
   ],
-  "type": "LLM",
+  "type": "Tool",
   "version": "1.0"
 }

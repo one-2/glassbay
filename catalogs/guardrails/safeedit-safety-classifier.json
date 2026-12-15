@@ -29,6 +29,6 @@
     "text classification",
     "LLM detoxification"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

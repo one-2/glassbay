@@ -42,6 +42,6 @@
     "training snapshots",
     "SAEBench"
   ],
-  "type": "LLM",
+  "type": "Tool",
   "version": "1.0"
 }

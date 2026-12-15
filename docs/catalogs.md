@@ -20,7 +20,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | `id` | Give a stable lowercase hyphenated ID. Match the filename. |
 | `name` | Give a specific display name. |
 | `kind` | Choose one kind of the catalogue. See the tables below. |
-| `type` | Choose `LLM` or `Swarm`. It names the subject: the model or the agent swarm that the entry evaluates, guards, reads or records. The site shows "Model". |
+| `type` | Choose the broad class of the entry: `Model`, `Agent`, `Swarm`, `Classifier`, `Guardrail`, `Benchmark`, `Dataset`, `Tool` or `Unknown`. `kind` is the finer subtype of this class. An entry with a `swarm` field has type `Swarm`. |
 | `added` | Give the date the entry entered the catalogue, `YYYY-MM-DD`. Set it once. |
 | `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
 | `base_model` | Give a Hugging Face repository ID, or `null`. The meaning differs by catalogue. See the tables below. |
@@ -87,7 +87,7 @@ Optional fields on every entry. Omit a field and the site shows "Unknown". A 1.0
 | `license_link` | URL of the licence text. Use only when `license` is `other`. |
 | `new_version` | ID of the entry that replaces this one, in the same catalogue. |
 
-Allowed values: `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
+Allowed values: `type`: Model, Agent, Swarm, Classifier, Guardrail, Benchmark, Dataset, Tool, Unknown; `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range.
 
 The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 

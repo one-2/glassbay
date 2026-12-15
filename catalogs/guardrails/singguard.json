@@ -39,6 +39,6 @@
     "dynamic reasoning",
     "content moderation"
   ],
-  "type": "LLM",
+  "type": "Model",
   "version": "1.0"
 }

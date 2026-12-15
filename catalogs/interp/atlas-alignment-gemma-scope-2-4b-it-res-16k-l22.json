@@ -4,7 +4,7 @@
   "id": "atlas-alignment-gemma-scope-2-4b-it-res-16k-l22",
   "name": "Atlas-Alignment · Gemma Scope 2 4B IT residual 16K layer 22",
   "kind": "other",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": 8000000000,
   "base_model": "meta-llama/Llama-3.1-8B-Instruct",

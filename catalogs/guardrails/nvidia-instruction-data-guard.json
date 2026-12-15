@@ -41,6 +41,6 @@
     "MLP",
     "NeMo Curator"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

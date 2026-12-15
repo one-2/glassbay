@@ -4,7 +4,7 @@
   "id": "erase-and-check",
   "name": "Erase-and-Check",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Guardrail",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

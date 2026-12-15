@@ -4,7 +4,7 @@
   "id": "future-agi-protect-prompt-injection-text",
   "name": "Protect Prompt Injection Text (FutureAGI)",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": null,
   "base_model": "google/gemma-3n-e4b-it",

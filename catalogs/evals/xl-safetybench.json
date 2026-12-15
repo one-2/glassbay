@@ -4,7 +4,7 @@
   "id": "xl-safetybench",
   "name": "XL-SafetyBench",
   "kind": "suite",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

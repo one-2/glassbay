@@ -37,6 +37,6 @@
     "obfuscation",
     "red-teaming"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

@@ -64,6 +64,6 @@
     "response classification",
     "refusal detection"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

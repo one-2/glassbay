@@ -4,7 +4,7 @@
   "id": "cot-faithfulness-open-models",
   "name": "CoT Faithfulness Open Models",
   "kind": "deception",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

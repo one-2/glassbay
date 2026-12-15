@@ -4,7 +4,7 @@
   "id": "granite-guardian-3-0-2b",
   "name": "Granite Guardian 3.0 2B (IBM)",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 2533531648,
   "base_model": "ibm-granite/granite-3.0-2b-instruct",

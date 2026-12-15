@@ -57,6 +57,6 @@
     "multi-turn",
     "real-world scenarios"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

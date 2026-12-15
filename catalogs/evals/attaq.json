@@ -59,6 +59,6 @@
     "adversarial questions",
     "English"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

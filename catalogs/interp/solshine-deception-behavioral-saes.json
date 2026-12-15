@@ -4,7 +4,7 @@
   "id": "solshine-deception-behavioral-saes",
   "name": "Deception Behavioral SAEs (Solshine)",
   "kind": "sae",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": 160000000,
   "base_model": "EleutherAI/pythia-160m",

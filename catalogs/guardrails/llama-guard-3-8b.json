@@ -57,6 +57,6 @@
     "llama-3.1",
     "english"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

@@ -42,6 +42,6 @@
     "decoding-time safety",
     "LoRA"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

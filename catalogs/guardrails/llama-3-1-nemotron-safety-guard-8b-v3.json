@@ -4,7 +4,7 @@
   "id": "llama-3-1-nemotron-safety-guard-8b-v3",
   "name": "Llama 3.1 Nemotron Safety Guard 8B v3",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 8030261248,
   "base_model": "meta-llama/Llama-3.1-8B-Instruct",

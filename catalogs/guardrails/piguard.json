@@ -42,6 +42,6 @@
     "deberta",
     "over-defense"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

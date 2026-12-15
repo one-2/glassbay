@@ -49,6 +49,6 @@
     "content moderation",
     "specialised domains"
   ],
-  "type": "LLM",
+  "type": "Dataset",
   "version": "1.0"
 }

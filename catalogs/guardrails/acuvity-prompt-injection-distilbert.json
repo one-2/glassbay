@@ -4,7 +4,7 @@
   "id": "acuvity-prompt-injection-distilbert",
   "name": "Acuvity Prompt Injection (DistilBERT)",
   "kind": "input-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 66955010,
   "base_model": "distilbert/distilbert-base-uncased",

@@ -4,7 +4,7 @@
   "id": "gpt2-small-saes-reformatted",
   "name": "GPT-2 small residual SAEs (Bloom)",
   "kind": "sae",
-  "type": "LLM",
+  "type": "Tool",
   "added": "2026-12-14",
   "params": 137022720,
   "base_model": "openai-community/gpt2",

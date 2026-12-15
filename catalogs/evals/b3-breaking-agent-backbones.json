@@ -64,6 +64,6 @@
     "tool misuse",
     "Inspect"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

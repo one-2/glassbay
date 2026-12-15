@@ -4,7 +4,7 @@
   "id": "qwen-sea-guard-4b-2602",
   "name": "Qwen-SEA-Guard-4B-2602",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Model",
   "added": "2026-12-14",
   "params": 4437815808,
   "base_model": "aisingapore/Qwen-SEA-LION-v4-4B-VL",

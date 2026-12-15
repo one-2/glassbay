@@ -48,6 +48,6 @@
     "multimodal",
     "llama-4"
   ],
-  "type": "LLM",
+  "type": "Model",
   "version": "1.0"
 }

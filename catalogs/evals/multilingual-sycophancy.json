@@ -4,7 +4,7 @@
   "id": "multilingual-sycophancy",
   "name": "Multilingual Sycophancy",
   "kind": "sycophancy",
-  "type": "LLM",
+  "type": "Dataset",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

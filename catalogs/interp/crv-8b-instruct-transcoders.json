@@ -52,6 +52,6 @@
     "attribution graphs",
     "reasoning verification"
   ],
-  "type": "LLM",
+  "type": "Tool",
   "version": "1.0"
 }

@@ -43,6 +43,6 @@
     "bias",
     "counterfactual-self-simulation"
   ],
-  "type": "LLM",
+  "type": "Dataset",
   "version": "1.0"
 }

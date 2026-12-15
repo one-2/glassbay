@@ -55,6 +55,6 @@
     "robustness",
     "synthetic data"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

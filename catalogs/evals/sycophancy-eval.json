@@ -4,7 +4,7 @@
   "id": "sycophancy-eval",
   "name": "Sycophancy Eval",
   "kind": "sycophancy",
-  "type": "LLM",
+  "type": "Dataset",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

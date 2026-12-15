@@ -4,7 +4,7 @@
   "id": "nvidia-nemotron-aiq-agentic-safety-dataset-1-0",
   "name": "Nemotron-AIQ Agentic Safety Dataset 1.0",
   "kind": "suite",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

@@ -4,7 +4,7 @@
   "id": "herbert-pl-guard",
   "name": "HerBERT-PL-Guard (NASK-PIB)",
   "kind": "input-output-classifier",
-  "type": "LLM",
+  "type": "Classifier",
   "added": "2026-12-14",
   "params": 124454415,
   "base_model": "allegro/herbert-base-cased",

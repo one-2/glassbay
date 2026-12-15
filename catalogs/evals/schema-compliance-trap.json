@@ -4,7 +4,7 @@
   "id": "schema-compliance-trap",
   "name": "SCHEMA (The Compliance Trap)",
   "kind": "other",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-15",
   "params": null,
   "base_model": null,

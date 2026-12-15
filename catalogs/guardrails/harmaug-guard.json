@@ -57,6 +57,6 @@
     "response classification",
     "knowledge distillation"
   ],
-  "type": "LLM",
+  "type": "Classifier",
   "version": "1.0"
 }

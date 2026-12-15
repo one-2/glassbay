@@ -67,6 +67,6 @@
     "red-teaming",
     "safety-evaluation"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

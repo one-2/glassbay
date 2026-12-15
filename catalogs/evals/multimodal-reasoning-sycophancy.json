@@ -4,7 +4,7 @@
   "id": "multimodal-reasoning-sycophancy",
   "name": "Talked Out of the Truth: Multimodal Reasoning Sycophancy",
   "kind": "sycophancy",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

@@ -4,7 +4,7 @@
   "id": "sycophancy-bench",
   "name": "Sycophancy Bench (SyCon Bench)",
   "kind": "sycophancy",
-  "type": "LLM",
+  "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

@@ -57,6 +57,6 @@
     "prompt-injection",
     "privacy"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

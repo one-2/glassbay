@@ -4,7 +4,7 @@
   "id": "ai-incident-database",
   "name": "AI Incident Database",
   "kind": "incident-database",
-  "type": "LLM",
+  "type": "Dataset",
   "added": "2026-12-14",
   "params": null,
   "base_model": null,

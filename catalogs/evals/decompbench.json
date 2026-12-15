@@ -52,6 +52,6 @@
     "tool use",
     "misuse"
   ],
-  "type": "LLM",
+  "type": "Benchmark",
   "version": "1.0"
 }

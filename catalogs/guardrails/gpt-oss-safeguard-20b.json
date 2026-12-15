@@ -30,7 +30,7 @@
     "reasoning",
     "open-weights"
   ],
-  "type": "LLM",
+  "type": "Model",
   "version": "1.0",
   "checked": "2026-12-14"
 }
