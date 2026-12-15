@@ -1,4 +1,4 @@
-"""Score the second gate judge (RUBRIC) against hand labels in research/gate-labels.json.
+"""Score one gate judge (RUBRIC) against hand labels in research/gate-labels.json.
 
   OPENROUTER_API_KEY=... python3 scripts/gate_tune.py --usd 0.6 [--model anthropic/claude-sonnet-5.5] [--cache DIR]
 
@@ -7,6 +7,7 @@ Prints each lead's label and verdict, the disagreements, and the cost. Leads lab
 import argparse
 import hashlib
 import json
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import catalog_gate
@@ -31,30 +32,38 @@ def main():
     parser.add_argument("--model", default="anthropic/claude-sonnet-5.5")
     parser.add_argument("--cache", type=Path, default=Path(".gate-pages"))
     parser.add_argument("--out", type=Path)
-    parser.add_argument("--set", default="labels", choices=["labels", "heldout"])
+    parser.add_argument("--set", default="labels", choices=["labels", "heldout", "all"])
+    parser.add_argument("--workers", type=int, default=8)
     args = parser.parse_args()
-    labels = json.loads((ROOT / "research" / "gate-labels.json").read_text())[args.set]
+    data = json.loads((ROOT / "research" / "gate-labels.json").read_text())
+    sets = ["labels", "heldout"] if args.set == "all" else [args.set]
+    todo = []
+    for name in sets:
+        for catalog, leads in data[name].items():
+            ledger = json.loads((ROOT / "research" / "catalog-ledgers" / f"{catalog}.json").read_text())["candidates"]
+            todo += [(catalog, key, label, ledger[key]) for key, label in leads.items()]
     read = cached_get(args.cache)
-    spent, rows = 0.0, []
-    for catalog, leads in labels.items():
-        ledger = json.loads((ROOT / "research" / "catalog-ledgers" / f"{catalog}.json").read_text())["candidates"]
-        for key, label in leads.items():
-            lead = ledger[key]
-            pages = catalog_gate.read_pages(lead, read)
-            try:
-                answer = catalog_gate.judge(args.model, catalog, lead, pages, args.usd - spent, rubric=True)
-            except catalog_gate.OutOfBudget as error:
-                print("stop:", error)
-                break
-            spent += answer["cost"]
-            ok = label == "either" or label == answer["verdict"]
-            rows.append({"catalog": catalog, "key": key, "label": label, **answer, "ok": ok})
-            print(f"{'  ' if ok else 'XX'} {label:6} {answer['verdict']:3} {answer['reason']:14} {key.split('/', 3)[-1][:60]:60} {answer['why'][:140]}", flush=True)
+    share = args.usd / max(len(todo), 1)
+
+    def one(item):
+        catalog, key, label, lead = item
+        try:
+            answer = catalog_gate.judge(args.model, catalog, lead, catalog_gate.read_pages(lead, read), share)
+        except catalog_gate.OutOfBudget as error:
+            return None
+        return {"catalog": catalog, "key": key, "label": label, **answer, "ok": label == "either" or label == answer["verdict"]}
+
+    with ThreadPoolExecutor(args.workers) as pool:
+        rows = [r for r in pool.map(one, todo) if r]
+    for r in rows:
+        print(f"{'  ' if r['ok'] else 'XX'} {r['label']:6} {r['verdict']:3} {r['reason']:14} {r['key'].split('/', 3)[-1][:60]:60} {r['why'][:140]}")
+    spent = sum(r["cost"] for r in rows)
     scored = [r for r in rows if r["label"] != "either"]
     tp = sum(r["label"] == "in" and r["verdict"] == "in" for r in scored)
     fp = sum(r["label"] == "out" and r["verdict"] == "in" for r in scored)
     fn = sum(r["label"] == "in" and r["verdict"] == "out" for r in scored)
-    print(f"scored {len(scored)}: agree {sum(r['ok'] for r in scored)}, true in {tp}, false in {fp}, missed in {fn}. USD {spent:.3f}")
+    print(f"{args.model}: scored {len(scored)} of {len(todo)}: agree {sum(r['ok'] for r in scored)}, true in {tp}, false in {fp}, "
+          f"missed in {fn}. USD {spent:.3f}")
     if args.out:
         args.out.write_text(json.dumps(rows, indent=1, ensure_ascii=False))
 

@@ -410,28 +410,45 @@ class Mass(unittest.TestCase):
         self.assertEqual((verdict["verdict"], sent), ("in", ["a", "b"]))
         self.assertAlmostEqual(verdict["cost"], 0.02)
 
-    def test_second_judge_uses_the_rubric_and_its_answers_override_the_verdict(self):
+    def test_every_judge_uses_the_rubric_and_its_answers_override_the_verdict(self):
         import catalog_gate
         prompts = []
         def send(body):
             prompts.append(body["messages"][0]["content"])
             return self.reply(original=len(prompts) < 2)
         verdict = catalog_gate.gate_lead("evals", self.lead(), ["a", "b"], read=lambda u: self.PAGE, send=send, listed=["Other eval"])
-        self.assertNotIn("AI safety researcher", prompts[0])
+        self.assertIn("AI safety researcher", prompts[0])
         self.assertIn("AI safety researcher", prompts[1])
         self.assertIn("- Other eval", prompts[1])
         self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "not-original"))
 
-    def test_gate_rejects_a_quote_that_is_not_on_the_page(self):
+    def test_gate_ignores_a_quote_that_is_not_on_the_page(self):
         import catalog_gate
         verdict = catalog_gate.gate_lead("evals", self.lead(), ["a"], read=lambda u: self.PAGE,
                                          send=lambda b: self.reply(quote="This sentence is not on the page at all, sorry."))
-        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "unverified-quote"))
+        self.assertEqual((verdict["verdict"], verdict["quote"]), ("in", ""))
 
-    def test_gate_rejects_an_unreputable_release(self):
+    def test_gate_rejects_a_release_that_is_not_credible(self):
         import catalog_gate
-        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a"], read=lambda u: self.PAGE, send=lambda b: self.reply(reputable=False))
-        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "not-reputable"))
+        verdict = catalog_gate.gate_lead("evals", self.lead(), ["a"], read=lambda u: self.PAGE, send=lambda b: self.reply(credible=False))
+        self.assertEqual((verdict["verdict"], verdict["reason"]), ("out", "not-credible"))
+
+    def test_regate_reopens_only_rejected_leads_and_judges_them_again(self):
+        import catalog_gate
+        ledger = {"candidates": {
+            "https://github.com/example/a": {"review": "agent", "reason": "gated-out", "name": "A", "screened_out": "d", "agent_reason": "gate: x",
+                                             "gate": {"verdict": "out"}, "links": {"Source": "https://github.com/example/a"}},
+            "https://github.com/example/b": {"review": "agent", "reason": "candidate", "name": "B", "gate": {"verdict": "in"},
+                                             "links": {"Source": "https://github.com/example/b"}},
+            "https://github.com/example/c": {"review": "agent", "reason": "candidate", "name": "C", "links": {"Source": "https://github.com/example/c"}}}}
+        keys = catalog_gate.reopen_rejected(ledger)
+        self.assertEqual(keys, {"https://github.com/example/a"})
+        cost, verdicts = catalog_gate.gate_ledger("evals", ledger, "2026-12-15", ["a"], 1.0, 5, known=set(), read=lambda u: self.PAGE,
+                                                  send=lambda b: self.reply(), only=keys)
+        self.assertEqual([k for k, _, _ in verdicts], ["https://github.com/example/a"])  # C has no verdict and is not judged.
+        record = ledger["candidates"]["https://github.com/example/a"]
+        self.assertEqual((record["reason"], record["gate"]["verdict"], record["gate_prev"]), ("candidate", "in", {"verdict": "out"}))
+        self.assertNotIn("screened_out", record)
 
     def test_gate_stops_at_the_first_judge_that_says_out_and_needs_all_to_agree(self):
         import catalog_gate

@@ -25,6 +25,9 @@ on:
       draft_workers:
         description: Drafts made at the same time
         default: '8'
+      regate_out:
+        description: Judge again every lead the gate ruled out (true or false). Uses gate_usd.
+        default: 'false'
       catalog:
         description: One catalogue (evals, guardrails, interp or incidents). Empty runs all four.
         default: ''
@@ -63,10 +66,11 @@ jobs:
           DRAFT_COUNT: ${{ inputs.draft_count }}
           GATE_WORKERS: ${{ inputs.gate_workers }}
           DRAFT_WORKERS: ${{ inputs.draft_workers }}
+          REGATE: ${{ inputs.regate_out }}
         run: |
           python3 scripts/catalog_mass.py "$RUNNER_TEMP/work" ${SEARCH_MODEL:+--search-model "$SEARCH_MODEL"} ${CATALOG:+--catalog "$CATALOG"} \
             --search-usd "$SEARCH" --gate-usd "$GATE" --draft-usd "$DRAFT" \
-            --gate-count "$GATE_COUNT" --draft-count "$DRAFT_COUNT" --gate-workers "$GATE_WORKERS" --draft-workers "$DRAFT_WORKERS" | tee -a "$GITHUB_STEP_SUMMARY"
+            --gate-count "$GATE_COUNT" --draft-count "$DRAFT_COUNT" --gate-workers "$GATE_WORKERS" --draft-workers "$DRAFT_WORKERS" $([ "$REGATE" = true ] && echo --regate-out) | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
