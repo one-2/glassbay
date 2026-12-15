@@ -224,7 +224,7 @@
       setting.title = r.setting;
       item.append(setting);
     }
-    const rest = ['n = ' + nText(r), spreadText(r), r.role !== 'eval' ? r.role : ''].filter(Boolean);
+    const rest = ['n = ' + nText(r), spreadText(r), RANKED.includes(r.role) && r.role !== 'eval' ? r.role : ''].filter(Boolean);
     item.append(el('span', ' · ' + rest.join(' · '), 'result-facts'), ' ', sourceLink(r));
     return item;
   }
