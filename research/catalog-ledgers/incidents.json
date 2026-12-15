@@ -5883,7 +5883,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://arxiv.org/abs/2604.06132": {
    "first": "2026-12-14",

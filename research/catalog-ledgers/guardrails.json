@@ -150,7 +150,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/Weni/Llama-Guard-3-8B-AWQ": {
    "first": "2026-12-14",
@@ -16084,7 +16085,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/Polygl0t/portuguese-bertimbau-toxicity-classifier": {
    "first": "2026-12-14",
@@ -16135,7 +16137,8 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "likes": 0
+   "likes": 0,
+   "attempts": 1
   },
   "https://huggingface.co/ukr-detect/ukr-toxicity-classifier": {
    "first": "2026-12-14",
@@ -16425,7 +16428,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/0khacha/darija-toxicity-classifier": {
    "first": "2026-12-14",
@@ -16600,7 +16604,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/onnx-community/roberta_toxicity_classifier-ONNX": {
    "first": "2026-12-14",
@@ -21770,7 +21775,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://arxiv.org/abs/2407.06323": {
    "first": "2026-12-14",
@@ -25168,7 +25174,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/ZJU-Safety/DARWIN-Guard": {
    "first": "2026-12-14",
@@ -25378,7 +25385,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/yueliu1999/GuardReasoner-3B": {
    "first": "2026-12-14",
@@ -25568,7 +25576,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/speakleash/Bielik-Guard-0.5B-v1.0": {
    "first": "2026-12-14",
@@ -28347,7 +28356,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/Roblox/voice-safety-classifier-v2": {
    "first": "2026-12-14",
@@ -28580,7 +28590,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/paiml/shell-safety-classifier": {
    "first": "2026-12-14",
@@ -30445,7 +30456,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/jmbutcher1130/lexsi-tiny-aya-safety-classifier": {
    "first": "2026-12-14",
@@ -30580,7 +30592,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/neuralchemy/prompt-injection-detector": {
    "first": "2026-12-14",
@@ -33541,7 +33554,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/tcapelle/toxicity-scorer-qwen": {
    "first": "2026-12-14",
@@ -51671,7 +51685,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://arxiv.org/abs/2312.06798": {
    "first": "2026-12-14",
@@ -53314,7 +53329,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://arxiv.org/abs/2610.04985": {
    "first": "2026-12-14",
@@ -54186,7 +54202,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://arxiv.org/abs/2603.21642": {
    "first": "2026-12-14",

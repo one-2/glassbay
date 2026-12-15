@@ -1603,7 +1603,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/schis02/sycophancy-false-premises": {
    "first": "2026-12-14",
@@ -2749,7 +2750,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Perfect7613/weightpatch-run-sycophancy-localized": {
    "first": "2026-12-14",
@@ -19134,7 +19136,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/Writer/IntentBench": {
    "first": "2026-12-14",
@@ -19560,7 +19563,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/nvidia/Nemotron-AIQ-Agentic-Safety-Dataset-1.0": {
    "first": "2026-12-14",
@@ -25793,7 +25797,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/rogue-security/coding-agent-security-benchmark": {
    "first": "2026-12-14",
@@ -27968,7 +27973,8 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   }
+   },
+   "attempts": 1
   },
   "https://huggingface.co/datasets/AI45Research/ATBench": {
    "first": "2026-12-14",

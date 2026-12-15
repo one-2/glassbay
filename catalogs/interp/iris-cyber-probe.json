@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "iris-cyber-probe",
+  "name": "Iris Cyber Probe",
+  "kind": "probe",
+  "type": "LLM",
+  "added": "2026-12-15",
+  "params": 501267612352,
+  "base_model": "reflection/beam-1.0-501b-a23b",
+  "base_model_url": "https://huggingface.co/reflection/beam-1.0-501b-a23b",
+  "license": "apache-2.0",
+  "tags": [
+    "safety probe",
+    "activation monitoring",
+    "cyber misuse",
+    "recurrent classifier"
+  ],
+  "behavior": "A 349,697-parameter recurrent classifier reads Beam's residual stream before layer 26 and emits a cyber_offense logit for each scored token. Its minGRU memory lets scores incorporate earlier context for detecting harmful requests and model assistance.",
+  "setup": "Open weights integrate with SGLang or vLLM and run on activations already computed during inference. Applications select request and assistance escalation thresholds; the model card supplies operating points for 1% and 5% target false-positive rates.",
+  "evidence": "At a calibration flagging at most 5% of benign validation traces, ICP detected 93.1% of harmful test chunks versus 72.7% for a Kimi K3 text monitor. With SGLang, 64 concurrent users and one additional GPU, output throughput fell by 0.6%.",
+  "limitation": "False-positive rates can differ on deployment traffic. Sigmoid-transformed scores are rounded and are not calibrated probabilities; the application remains responsible for thresholds and actions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.37857",
+    "Weights": "https://huggingface.co/reflection/Iris-Cyber-Probe"
+  },
+  "details": {
+    "site": "resid-pre",
+    "layers": "26",
+    "variants": 1
+  },
+  "subjects": [
+    {
+      "name": "Beam 1.0 501B A23B",
+      "provider": "Reflection",
+      "version": "1.0",
+      "weights": "open",
+      "hf_id": "reflection/beam-1.0-501b-a23b"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Carlo Alfano",
+      "Adam Stein",
+      "Neil Gollapudi",
+      "David Renardy",
+      "Nick Fram"
+    ],
+    "organisation": "Reflection",
+    "published": "2026-11-27",
+    "publication": "preprint",
+    "evaluator": "developer",
+    "citation": "@misc{alfano2026monitoring, title={Monitoring Activations for Real-Time Detection of Cyber Misuse}, author={Alfano, Carlo and Stein, Adam and Gollapudi, Neil and Renardy, David and Fram, Nick}, year={2026}, eprint={2611.37857}, archivePrefix={arXiv}, primaryClass={cs.CR}, url={https://arxiv.org/abs/2611.37857}}"
+  },
+  "checked": "2026-12-15"
+}
