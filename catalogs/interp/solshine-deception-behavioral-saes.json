@@ -6,9 +6,9 @@
   "kind": "sae",
   "type": "Tool",
   "added": "2026-12-14",
-  "params": 160000000,
-  "base_model": "EleutherAI/pythia-160m",
-  "base_model_url": "https://huggingface.co/EleutherAI/pythia-160m",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
   "license": "apache-2.0",
   "tags": [
     "sparse-autoencoder",
@@ -28,7 +28,18 @@
     "site": "resid-post",
     "layers": "1-26",
     "variants": 366,
-    "library": "SAELens"
+    "library": "SAELens",
+    "other_models": [
+      "karpathy/nanochat-d32",
+      "karpathy/nanochat-d20",
+      "meta-llama/Llama-3.2-1B",
+      "Qwen/Qwen3-1.7B",
+      "HuggingFaceTB/SmolLM2-135M",
+      "microsoft/phi-2",
+      "TinyLlama/TinyLlama-1.1B-intermediate-step-1431k-3T",
+      "microsoft/Phi-4-mini-reasoning",
+      "EleutherAI/pythia-160m"
+    ]
   },
   "source": {
     "authors": [

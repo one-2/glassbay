@@ -382,18 +382,29 @@
       baseLink = el('a', entry.base_model);
       baseLink.href = entry.base_model_url;
     }
+    // Several models: other_models are listed with the base model, each linked to Hugging Face. They are not shown again as a detail row.
+    const others = entry.details.other_models || [];
+    if (others.length) {
+      baseLink = el('span');
+      [entry.base_model, ...others].filter(Boolean).forEach((id, i) => {
+        const link = el('a', id);
+        link.href = 'https://huggingface.co/' + id;
+        baseLink.append(i ? ', ' : '', link);
+      });
+    }
     const providers = [entry.inference.join(', '), entry.inference_base.length ? entry.inference_base.join(', ') + ' (base model)' : ''].filter(Boolean).join('; ');
     const rows = [
       ['Type', entry.type],
       ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]],
       ['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : ''],
-      ['Base model', baseLink],
+      [others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink],
       ['Licence', entry.license || ''],
       ['Inference providers', providers || 'None']
     ];
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
+      if (key === 'other_models') continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -493,7 +504,7 @@
   }) && (!useParams || slider.matches(e.params || 0)) && (!useRows || rowsSlider.matches(e.details.rows || 0)) && matchesText(e);
   const matchesText = e => {
     const needle = state.q.trim().toLowerCase();
-    return !needle || [e.name, e.id, e.base_model, e.kind, ...e.tags, e.behavior].join(' ').toLowerCase().includes(needle);
+    return !needle || [e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase().includes(needle);
   };
 
   function renderControls() {
