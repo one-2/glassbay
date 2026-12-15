@@ -250,7 +250,8 @@
     }
     // The entry is the judge or the tool here. Ranking would compare the wrong things, so show examples only.
     if (used.length) {
-      const title = el('p', 'Used as judge: ' + plural(used.length, 'result') + ' from ' + plural(papersOf(used), 'paper'), 'metric-title');
+      const label = used.every(r => r.role === 'judge') ? 'Used as judge' : used.every(r => r.role === 'model') ? 'Tested as a model' : 'Used as judge or model';
+      const title = el('p', label + ': ' + plural(used.length, 'result') + ' from ' + plural(papersOf(used), 'paper'), 'metric-title');
       const list = el('ul', null, 'top-results');
       for (const r of used.slice(0, 5)) {
         const line = resultLine(r);
