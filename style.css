@@ -553,3 +553,6 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
   .chip:has(input:checked), .chip[aria-pressed=true], .tags button[aria-pressed=true],
   .group-toggle[aria-pressed=true], .popular-filter button[aria-pressed=true] { border-color: var(--disc); }
 }
+
+/* External links get a small up-right arrow. */
+a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .85em; text-decoration: none; display: inline-block; }
