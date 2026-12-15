@@ -21,5 +21,5 @@ Instructions for agents:
 
 ## Optional
 
-- [How entries are found](https://github.com/one-2/glassbay/blob/main/docs/discovery-evals.md): the scheduled scraper and drafter.
+- [How entries are found](https://github.com/Gigascale-Labs/glassriver/blob/main/leads/docs/discovery-evals.md): the scheduled scraper and drafter, in glassriver.
 - [Model Organism Zoo](https://modelorganismzoo.com/llms.txt): models and agent swarms built to study misalignment.
