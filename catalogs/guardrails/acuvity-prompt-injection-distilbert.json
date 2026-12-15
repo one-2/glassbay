@@ -44,5 +44,14 @@
     "organisation": "Acuvity Inc.",
     "publication": "unknown",
     "evaluator": "developer"
-  }
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Acuvity Prompt Injection (DistilBERT)",
+      "provider": "Acuvity Inc.",
+      "version": "v0.1",
+      "hf_id": "acuvity/distilbert-base-uncased-prompt-injection-v0.1"
+    }
+  ]
 }

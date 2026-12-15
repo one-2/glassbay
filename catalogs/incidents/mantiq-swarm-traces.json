@@ -55,5 +55,15 @@
     "planted faults"
   ],
   "type": "Swarm",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "GPT-6 Luna",
+      "provider": "OpenAI"
+    }
+  ],
+  "source": {
+    "organisation": "ZenML"
+  }
 }

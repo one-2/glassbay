@@ -37,5 +37,32 @@
       "google/gemma-4-31B"
     ]
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Gemma 4 E2B",
+      "provider": "Google DeepMind",
+      "hf_id": "google/gemma-4-E2B"
+    },
+    {
+      "weights": "open",
+      "name": "Gemma 4 E4B",
+      "provider": "Google DeepMind",
+      "hf_id": "google/gemma-4-E4B"
+    },
+    {
+      "weights": "open",
+      "name": "Gemma 4 31B",
+      "provider": "Google DeepMind",
+      "hf_id": "google/gemma-4-31B"
+    }
+  ],
+  "source": {
+    "authors": [
+      "David Chanin",
+      "Johnny Lin"
+    ],
+    "organisation": "Decode Research"
+  }
 }

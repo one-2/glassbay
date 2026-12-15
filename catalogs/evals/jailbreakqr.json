@@ -33,5 +33,42 @@
     "English"
   ],
   "type": "Dataset",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Vicuna",
+      "version": "vicuna-13b-v1.5"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama-2",
+      "version": "llama-2-7b-chat-hf"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-3.5-Turbo",
+      "version": "gpt-3.5-turbo-1106"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4",
+      "version": "gpt-4-0125-preview"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Junjie Chu",
+      "Mingjie Li",
+      "Ziqing Yang",
+      "Ye Leng",
+      "Chenhao Lin",
+      "Chao Shen",
+      "Michael Backes",
+      "Yun Shen",
+      "Yang Zhang"
+    ],
+    "published": "2025-08-28",
+    "publication": "preprint"
+  }
 }

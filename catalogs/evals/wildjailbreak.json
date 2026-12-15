@@ -16,7 +16,7 @@
       "text"
     ],
     "rows": 263744,
-    "scoring": "unknown",
+    "scoring": "model-graded",
     "taxonomy": "Weidinger et al."
   },
   "evidence": "The paper reports 262K training prompt-response pairs. The dataset card lists 2,000 adversarial harmful and 210 adversarial benign evaluation examples, totalling 2,210 evaluation items; the four training splits sum to 261,534 items.",
@@ -47,7 +47,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2024-06-26"
+    "published": "2024-06-26",
+    "organisation": "Allen Institute for AI"
   },
   "tags": [
     "jailbreaks",

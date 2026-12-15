@@ -41,7 +41,7 @@
       "tone of voice"
     ],
     "languages": 2,
-    "training_data": "unknown"
+    "training_data": "GLiNER Guard corpus (467,273 samples; public sources plus internal data)"
   },
   "source": {
     "authors": [
@@ -52,7 +52,16 @@
     "published": "2026-05-06",
     "publication": "preprint",
     "evaluator": "developer",
-    "citation": "@misc{minko2026glinerguardunifiedencoder, title={GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy}, author={Bogdan Minko and Sabrina Sadiekh and Evgeniy Kokuykin}, year={2026}, eprint={2605.05277}, archivePrefix={arXiv}, primaryClass={cs.CR}, url={https://arxiv.org/abs/2605.05277}}"
+    "citation": "@misc{minko2026glinerguardunifiedencoder, title={GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy}, author={Bogdan Minko and Sabrina Sadiekh and Evgeniy Kokuykin}, year={2026}, eprint={2605.05277}, archivePrefix={arXiv}, primaryClass={cs.CR}, url={https://arxiv.org/abs/2605.05277}}",
+    "organisation": "HiveTraceLab"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "GLiNER Guard Omni",
+      "provider": "HiveTraceLab",
+      "hf_id": "hivetrace/gliner-guard-omni"
+    }
+  ]
 }

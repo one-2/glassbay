@@ -50,5 +50,34 @@
     "publication": "preprint",
     "evaluator": "developer"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "AegisSafetyExperts",
+      "provider": "NVIDIA"
+    },
+    {
+      "weights": "unknown",
+      "name": "LlamaGuardBase"
+    },
+    {
+      "weights": "unknown",
+      "name": "NeMo43B"
+    },
+    {
+      "weights": "unknown",
+      "name": "OpenAI Mod API",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Perspective API"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT4",
+      "provider": "OpenAI"
+    }
+  ]
 }

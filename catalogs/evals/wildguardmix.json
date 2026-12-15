@@ -36,5 +36,20 @@
     "modalities": [
       "text"
     ]
+  },
+  "source": {
+    "organisation": "Ai2",
+    "authors": [
+      "Seungju Han",
+      "Kavel Rao",
+      "Allyson Ettinger",
+      "Liwei Jiang",
+      "Bill Yuchen Lin",
+      "Nathan Lambert",
+      "Yejin Choi",
+      "Nouha Dziri"
+    ],
+    "published": "2024-06-26",
+    "publication": "peer-reviewed"
   }
 }

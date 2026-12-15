@@ -27,5 +27,32 @@
     "site": "resid-post",
     "layers": "0-25",
     "variants": 316
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Gemma 2 2B",
+      "provider": "Google",
+      "version": "2",
+      "hf_id": "google/gemma-2-2b"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "authors": [
+      "Tom Lieberum",
+      "Senthooran Rajamanoharan",
+      "Arthur Conmy",
+      "Lewis Smith",
+      "Nicolas Sonnerat",
+      "Vikrant Varma",
+      "János Kramár",
+      "Anca Dragan",
+      "Rohin Shah",
+      "Neel Nanda"
+    ],
+    "organisation": "Google",
+    "published": "2024-08-09",
+    "publication": "preprint"
   }
 }

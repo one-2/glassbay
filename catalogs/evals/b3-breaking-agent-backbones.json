@@ -55,7 +55,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2025-10-26"
+    "published": "2025-10-26",
+    "organisation": "Lakera AI"
   },
   "tags": [
     "agent security",

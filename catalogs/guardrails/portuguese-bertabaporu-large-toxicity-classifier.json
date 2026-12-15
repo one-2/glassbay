@@ -46,7 +46,16 @@
     ],
     "published": "2026-03-03",
     "publication": "preprint",
-    "evaluator": "developer"
+    "evaluator": "developer",
+    "organisation": "Polygl0t"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "BERTabaporu Large Toxicity Classifier",
+      "provider": "Polygl0t",
+      "hf_id": "Polygl0t/portuguese-bertabaporu-large-toxicity-classifier"
+    }
+  ]
 }

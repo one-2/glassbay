@@ -53,7 +53,12 @@
   ],
   "source": {
     "organisation": "Cohere Labs",
-    "published": "2026-10-26"
+    "published": "2026-10-26",
+    "evaluator": "third-party",
+    "authors": [
+      "Cohere Team"
+    ],
+    "publication": "blog"
   },
   "checked": "2026-12-14"
 }

@@ -49,5 +49,16 @@
     "llama-4"
   ],
   "type": "Model",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama Guard 4 12B",
+      "provider": "Meta",
+      "hf_id": "meta-llama/Llama-Guard-4-12B"
+    }
+  ],
+  "source": {
+    "organisation": "Meta"
+  }
 }

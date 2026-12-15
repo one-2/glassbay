@@ -65,5 +65,12 @@
     "refusal detection"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "PolyGuard-Qwen",
+      "hf_id": "ToxicityPrompts/PolyGuard-Qwen"
+    }
+  ]
 }

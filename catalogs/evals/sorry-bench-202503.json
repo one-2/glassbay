@@ -62,7 +62,8 @@
     "citation": "@inproceedings{xie2025sorrybench, title={{Sorry}-Bench: Systematically Evaluating Large Language Model Safety Refusal}, author={Tinghao Xie and Xiangyu Qi and Yi Zeng and Yangsibo Huang and Udari Madhushani Sehwag and Kaixuan Huang and Luxi He and Boyi Wei and Dacheng Li and Ying Sheng and Ruoxi Jia and Bo Li and Kai Li and Danqi Chen and Peter Henderson and Prateek Mittal}, booktitle={The Thirteenth International Conference on Learning Representations}, year={2025}, url={https://openreview.net/forum?id=YFknArkTan}}",
     "evaluator": "developer",
     "publication": "peer-reviewed",
-    "published": "2024-06-20"
+    "published": "2024-06-20",
+    "organisation": "Princeton University"
   },
   "tags": [
     "safety",

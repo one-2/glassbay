@@ -16,7 +16,7 @@
   "evidence": "The paper reports state-of-the-art average F1 in each of six benchmark families covering 35 datasets. Policy-following accuracy rises from 0.6465 to 0.7415 under runtime policy shifts. SingGuard-Bench contains 56,340 examples spanning more than 80 fine-grained risk types.",
   "id": "singguard",
   "kind": "safeguard-policy-model",
-  "license": null,
+  "license": "apache-2.0",
   "limitation": "Results are developer-reported, and the abstract does not establish public weights, a licence, parameter counts or the base model.",
   "links": {
     "Code": "https://github.com/inclusionAI/Sing-Guard",
@@ -31,7 +31,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-06-22"
+    "published": "2026-06-22",
+    "organisation": "inclusionAI"
   },
   "tags": [
     "multimodal",
@@ -40,5 +41,23 @@
     "content moderation"
   ],
   "type": "Model",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Sing-Guard-2b",
+      "provider": "inclusionAI"
+    },
+    {
+      "weights": "open",
+      "name": "Sing-Guard-4b",
+      "provider": "inclusionAI"
+    },
+    {
+      "weights": "open",
+      "name": "Sing-Guard-8b",
+      "provider": "inclusionAI",
+      "hf_id": "inclusionAI/Sing-Guard-8b"
+    }
+  ]
 }

@@ -15,7 +15,8 @@
       "audio"
     ],
     "scoring": "unknown",
-    "status": "unknown"
+    "status": "unknown",
+    "measures": "propensity"
   },
   "evidence": "The abstract reports 11 evaluated agents and an average attack success rate of 69.10% against Gemini 3 Pro; the denominator is attack trials, but their count is not stated. Abstract: \"to systematically quantify this threat, we construct audioagentsecurity, the first comprehensive benchmark for audio instruction injection attacks\".",
   "id": "audioagentsecurity",
@@ -43,7 +44,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-07-30"
+    "published": "2026-07-30",
+    "organisation": "Hangzhou Dianzi University; Ant Group; Zhejiang University; Tsinghua University"
   },
   "tags": [
     "audio",
@@ -53,5 +55,15 @@
     "red-teaming"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Gemini 3 Pro"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4o-audio"
+    }
+  ]
 }

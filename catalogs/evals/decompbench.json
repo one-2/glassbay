@@ -44,7 +44,9 @@
       "Hamed Hassani"
     ],
     "evaluator": "developer",
-    "publication": "preprint"
+    "publication": "preprint",
+    "organisation": "University of Pennsylvania; Carnegie Mellon University",
+    "published": "2025-06-06"
   },
   "tags": [
     "agent safety",

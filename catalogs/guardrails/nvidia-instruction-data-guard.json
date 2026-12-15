@@ -33,7 +33,8 @@
       "Tom Mitchell"
     ],
     "publication": "preprint",
-    "published": "2023-04-26"
+    "published": "2023-04-26",
+    "organisation": "NVIDIA"
   },
   "tags": [
     "dataset-poisoning",

@@ -48,7 +48,8 @@
     ],
     "evaluator": "developer",
     "publication": "peer-reviewed",
-    "published": "2026-04-08"
+    "published": "2026-04-08",
+    "organisation": "CyCraft Technology"
   },
   "tags": [
     "guardrails",

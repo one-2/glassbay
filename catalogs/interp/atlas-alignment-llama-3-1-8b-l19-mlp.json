@@ -33,7 +33,8 @@
       "Wojciech Samek"
     ],
     "publication": "preprint",
-    "published": "2025-10-31"
+    "published": "2025-10-31",
+    "organisation": "Fraunhofer Heinrich Hertz Institute"
   },
   "tags": [
     "atlas-alignment",
@@ -42,5 +43,14 @@
     "concept-atlas"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama 3.1 8B Instruct",
+      "provider": "Meta",
+      "version": "3.1",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    }
+  ]
 }

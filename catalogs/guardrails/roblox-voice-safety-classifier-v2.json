@@ -42,5 +42,17 @@
     "Roblox"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Roblox Voice Safety Classifier v2",
+      "provider": "Roblox",
+      "hf_id": "Roblox/voice-safety-classifier-v2"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "organisation": "Roblox"
+  }
 }

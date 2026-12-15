@@ -43,5 +43,14 @@
     "LoRA"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen2.5-7B-Instruct",
+      "provider": "Qwen",
+      "version": "2.5",
+      "hf_id": "Qwen/Qwen2.5-7B-Instruct"
+    }
+  ]
 }

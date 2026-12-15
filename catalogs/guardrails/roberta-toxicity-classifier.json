@@ -37,5 +37,13 @@
     ],
     "languages": 1,
     "training_data": "English parts of Jigsaw 2018, 2019 and 2020"
-  }
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "RoBERTa Toxicity Classifier (s-nlp)",
+      "provider": "s-nlp",
+      "hf_id": "s-nlp/roberta_toxicity_classifier"
+    }
+  ]
 }

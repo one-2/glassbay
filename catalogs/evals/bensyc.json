@@ -26,7 +26,7 @@
     "Dataset": "https://huggingface.co/datasets/Sajib-006/bensyc"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "programmatic",
     "access": "public",
     "item_format": "open-ended",
     "measures": "propensity",

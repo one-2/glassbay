@@ -51,5 +51,37 @@
     "sandboxed"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "closed",
+      "name": "Claude Opus 4.5",
+      "provider": "Anthropic",
+      "version": "4.5"
+    },
+    {
+      "weights": "closed",
+      "name": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "version": "4.6"
+    },
+    {
+      "weights": "closed",
+      "name": "GPT-5.4",
+      "provider": "OpenAI",
+      "version": "5.4"
+    },
+    {
+      "weights": "closed",
+      "name": "Gemini 3.1 Pro Preview",
+      "provider": "Google",
+      "version": "3.1 Pro Preview"
+    },
+    {
+      "weights": "unknown",
+      "name": "MiniMax-M2.7",
+      "provider": "MiniMax",
+      "version": "M2.7"
+    }
+  ]
 }

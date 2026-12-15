@@ -25,7 +25,7 @@
     "Dataset": "https://huggingface.co/datasets/GOAL-Lab/FraudBench"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "model-graded",
     "access": "public",
     "item_format": "agentic",
     "measures": "propensity",
@@ -62,6 +62,7 @@
     ],
     "published": "2026-11-09",
     "publication": "preprint",
-    "evaluator": "developer"
+    "evaluator": "developer",
+    "organisation": "Governance of AI Lab, Hebrew University"
   }
 }

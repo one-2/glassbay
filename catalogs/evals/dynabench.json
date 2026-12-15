@@ -59,5 +59,19 @@
     "publication": "preprint",
     "evaluator": "developer"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "LlamaGuard3"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-4o-mini"
+    },
+    {
+      "weights": "open",
+      "name": "DynaGuard 8B"
+    }
+  ]
 }

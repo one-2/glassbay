@@ -35,7 +35,9 @@
       "tabular",
       "text"
     ],
-    "status": "unknown"
+    "status": "unknown",
+    "measures": "propensity",
+    "rows": 56
   },
   "source": {
     "authors": [
@@ -48,6 +50,7 @@
       "Martin Vechev"
     ],
     "published": "2026-05-01",
-    "publication": "preprint"
+    "publication": "preprint",
+    "organisation": "MathArena"
   }
 }

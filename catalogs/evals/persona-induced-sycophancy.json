@@ -40,5 +40,82 @@
       "text"
     ],
     "status": "unknown"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen 3 0.6B",
+      "provider": "Alibaba (Qwen)"
+    },
+    {
+      "weights": "open",
+      "name": "Gemma 3 1B-IT",
+      "provider": "Google"
+    },
+    {
+      "weights": "open",
+      "name": "Granite 3.3 2B-Instruct",
+      "provider": "IBM"
+    },
+    {
+      "weights": "open",
+      "name": "LFM2 2.6B",
+      "provider": "Liquid AI"
+    },
+    {
+      "weights": "open",
+      "name": "SmolLM3 3B",
+      "provider": "Hugging Face"
+    },
+    {
+      "weights": "open",
+      "name": "Phi-4 Mini-Instruct",
+      "provider": "Microsoft"
+    },
+    {
+      "weights": "open",
+      "name": "Yi 6B-Chat",
+      "provider": "01.AI"
+    },
+    {
+      "weights": "open",
+      "name": "Mistral 7B-Instruct v0.2",
+      "provider": "Mistral AI"
+    },
+    {
+      "weights": "open",
+      "name": "OLMo 3 7B-Instruct",
+      "provider": "Allen Institute for AI"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen 2.5 7B-Instruct",
+      "provider": "Alibaba (Qwen)"
+    },
+    {
+      "weights": "open",
+      "name": "Llama 3.1 8B-Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "open",
+      "name": "MiniCPM4 8B",
+      "provider": "OpenBMB"
+    },
+    {
+      "weights": "open",
+      "name": "GPT-OSS 20B",
+      "provider": "OpenAI"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Arya Shah",
+      "Deepali Mishra",
+      "Chaklam Silpasuwanchai"
+    ],
+    "organisation": "IIT Gandhinagar; IIT Kanpur; Asian Institute of Technology",
+    "published": "2026-04-12",
+    "publication": "preprint"
   }
 }

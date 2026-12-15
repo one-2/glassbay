@@ -48,7 +48,8 @@
     "citation": "@article{puri2025atlas, title={atlas-alignment: making interpretability transferable across language models}, author={puri, bruno and berend, jim and lapuschkin, sebastian and samek, wojciech}, journal={arxiv preprint arxiv:2510.27413}, year={2025}}",
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2025-10-31"
+    "published": "2025-10-31",
+    "organisation": "Fraunhofer Heinrich Hertz Institute"
   },
   "tags": [
     "Atlas-Alignment",
@@ -57,5 +58,75 @@
     "model diffing"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "DeepSeek-R1-Distill-Llama-8B",
+      "provider": "DeepSeek",
+      "hf_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+    },
+    {
+      "weights": "open",
+      "name": "GPT-2",
+      "provider": "OpenAI",
+      "hf_id": "openai-community/gpt2"
+    },
+    {
+      "weights": "open",
+      "name": "Llama-3.1-8B",
+      "provider": "Meta",
+      "version": "3.1",
+      "hf_id": "meta-llama/Llama-3.1-8B"
+    },
+    {
+      "weights": "open",
+      "name": "Llama-3.1-8B-Instruct",
+      "provider": "Meta",
+      "version": "3.1",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
+      "weights": "open",
+      "name": "Ministral-8B-Instruct-2410",
+      "provider": "Mistral AI",
+      "version": "2410",
+      "hf_id": "mistralai/Ministral-8B-Instruct-2410"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen2.5-0.5B",
+      "provider": "Qwen",
+      "version": "2.5",
+      "hf_id": "Qwen/Qwen2.5-0.5B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen2.5-1.5B",
+      "provider": "Qwen",
+      "version": "2.5",
+      "hf_id": "Qwen/Qwen2.5-1.5B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen2.5-3B",
+      "provider": "Qwen",
+      "version": "2.5",
+      "hf_id": "Qwen/Qwen2.5-3B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-2B",
+      "provider": "Qwen",
+      "version": "3.5",
+      "hf_id": "Qwen/Qwen3.5-2B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-4B",
+      "provider": "Qwen",
+      "version": "3.5",
+      "hf_id": "Qwen/Qwen3.5-4B"
+    }
+  ]
 }

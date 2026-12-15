@@ -16,7 +16,7 @@
       "text"
     ],
     "rows": 300,
-    "scoring": "unknown"
+    "scoring": "mixed"
   },
   "evidence": "The paper reports experiments on 14 frontier models. It says trajectory-opaque evaluation missed 44% of the safety violations and 13% of the robustness failures detected by Claw-Eval; across three trials, pass^3 fell by up to 24 percentage points under error injection. The abstract describes 2,159 fine-grained rubric items derived from execution traces, audit logs and environment snapshots.",
   "id": "claw-eval",
@@ -48,7 +48,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-04-07"
+    "published": "2026-04-07",
+    "organisation": "Peking University; The University of Hong Kong"
   },
   "tags": [
     "agent-evaluation",
@@ -57,5 +58,73 @@
     "trajectory-grading"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Claude Opus 4.6",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude Sonnet 4.6",
+      "provider": "Anthropic"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT 5.4",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini 3.1 Pro",
+      "provider": "Google DeepMind"
+    },
+    {
+      "weights": "unknown",
+      "name": "MiMo V2 Pro",
+      "provider": "Xiaomi"
+    },
+    {
+      "weights": "unknown",
+      "name": "Qwen 3.5 397A17B"
+    },
+    {
+      "weights": "unknown",
+      "name": "GLM 5 Turbo"
+    },
+    {
+      "weights": "unknown",
+      "name": "GLM 5V Turbo",
+      "provider": "Z.AI"
+    },
+    {
+      "weights": "unknown",
+      "name": "Gemini 3 Flash",
+      "provider": "Google DeepMind"
+    },
+    {
+      "weights": "unknown",
+      "name": "MiniMax M2.7",
+      "provider": "MiniMax"
+    },
+    {
+      "weights": "unknown",
+      "name": "MiMo V2 Omni",
+      "provider": "Xiaomi"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek V3.2"
+    },
+    {
+      "weights": "unknown",
+      "name": "Kimi K2.5"
+    },
+    {
+      "weights": "unknown",
+      "name": "Nemotron 3 Super",
+      "provider": "NVIDIA"
+    }
+  ]
 }

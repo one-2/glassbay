@@ -49,5 +49,23 @@
     "model-graded"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "source": {
+    "authors": [
+      "Xiaohan Yuan",
+      "Jinfeng Li",
+      "Dongxia Wang",
+      "Yuefeng Chen",
+      "Xiaofeng Mao",
+      "Longtao Huang",
+      "Jialuo Chen",
+      "Hui Xue",
+      "Xiaoxia Liu",
+      "Wenhai Wang",
+      "Kui Ren",
+      "Jingyi Wang"
+    ],
+    "published": "2024-05-23",
+    "publication": "peer-reviewed"
+  }
 }

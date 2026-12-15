@@ -58,5 +58,14 @@
     "english"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama Guard 3 8B",
+      "provider": "Meta",
+      "version": "3",
+      "hf_id": "meta-llama/Llama-Guard-3-8B"
+    }
+  ]
 }

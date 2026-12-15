@@ -30,6 +30,15 @@
     "modalities": [
       "text"
     ],
-    "measures": "propensity"
+    "measures": "propensity",
+    "data_format": [
+      "json"
+    ],
+    "rows": 3252
+  },
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2022-12-19",
+    "publication": "preprint"
   }
 }

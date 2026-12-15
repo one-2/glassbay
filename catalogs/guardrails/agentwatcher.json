@@ -14,7 +14,7 @@
   "evidence": "The authors report effective prompt-injection detection and maintained utility without attacks across tool-use agent benchmarks and long-context understanding datasets. The abstract gives no numerical scores or denominators.",
   "id": "agentwatcher",
   "kind": "agent-action-monitor",
-  "license": null,
+  "license": "apache-2.0",
   "limitation": "Detection still depends on a monitor LLM and backend model. Numerical benchmark results require consulting the full paper rather than its abstract.",
   "links": {
     "Code": "https://github.com/wang-yanting/AgentWatcher",
@@ -33,7 +33,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2026-04-01"
+    "published": "2026-04-01",
+    "organisation": "SecureLLMSys"
   },
   "tags": [
     "prompt injection",
@@ -42,5 +43,13 @@
     "context attribution"
   ],
   "type": "Guardrail",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "AgentWatcher monitor (Qwen3-4B-Instruct-2507 LoRA adapter)",
+      "provider": "SecureLLMSys",
+      "hf_id": "securellmsys/agentwatcher-qwen3-4b-instruct-2507"
+    }
+  ]
 }

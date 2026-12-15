@@ -43,5 +43,12 @@
     "over-defense"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "PIGuard",
+      "hf_id": "leolee99/PIGuard"
+    }
+  ]
 }

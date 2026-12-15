@@ -51,5 +51,35 @@
     "cultural safety"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "source": {
+    "organisation": "Multiple institutions",
+    "authors": [
+      "Israel Abebe Azime",
+      "Jesujoba O. Alabi",
+      "Iffat Maab",
+      "Alexander D. Cai",
+      "Tadesse Destaw Belay",
+      "Atnafu Lambebo Tonja",
+      "Jonas Kgomo",
+      "Folasade Alabi",
+      "Salomey Osei",
+      "Saminu Muhammad Aliyu",
+      "Nkechinyere Faith Aguobi",
+      "Bontu Fufa Balcha",
+      "Blessing Sibanda",
+      "Davis David",
+      "Mouhamadane Mboup",
+      "Daud Abolade",
+      "Neo Putini",
+      "Louis Powell",
+      "Kiant'e Brantley",
+      "Samuel T. Segun",
+      "Philipp Slusallek",
+      "Dietrich Klakow",
+      "Julia Kreutzer"
+    ],
+    "published": "2026-10-19",
+    "publication": "preprint"
+  }
 }

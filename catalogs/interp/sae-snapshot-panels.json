@@ -43,5 +43,14 @@
     "SAEBench"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Gemma 2 2B",
+      "provider": "Google",
+      "version": "gemma-2-2b",
+      "hf_id": "google/gemma-2-2b"
+    }
+  ]
 }

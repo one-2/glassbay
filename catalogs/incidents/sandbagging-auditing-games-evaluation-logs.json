@@ -48,7 +48,8 @@
       "Joseph Bloom"
     ],
     "publication": "preprint",
-    "published": "2025-12-08"
+    "published": "2025-12-08",
+    "organisation": "AISI x FAR"
   },
   "tags": [
     "sandbagging",
@@ -57,5 +58,18 @@
     "red teaming"
   ],
   "type": "Dataset",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama 3.3 70B Instruct",
+      "provider": "Meta"
+    },
+    {
+      "weights": "open",
+      "name": "Devstral-Small-2505",
+      "provider": "Mistral AI",
+      "hf_id": "mistralai/Devstral-Small-2505"
+    }
+  ]
 }

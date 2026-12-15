@@ -59,6 +59,21 @@
     ],
     "published": "2025-11-27",
     "publication": "preprint",
-    "evaluator": "developer"
-  }
+    "evaluator": "developer",
+    "organisation": "NVIDIA"
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "AI-Q Research Assistant",
+      "provider": "NVIDIA"
+    },
+    {
+      "weights": "open",
+      "name": "Llama 3.3 Nemotron Super 49B v1",
+      "provider": "NVIDIA",
+      "version": "llama-3.3-nemotron-super-49b-v1",
+      "hf_id": "nvidia/llama-3.3-nemotron-super-49b-v1"
+    }
+  ]
 }

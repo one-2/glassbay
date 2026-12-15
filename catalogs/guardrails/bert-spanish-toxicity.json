@@ -36,5 +36,21 @@
     "text classification"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "BERT Spanish Toxicity",
+      "provider": "bgonzalezbustamante",
+      "hf_id": "bgonzalezbustamante/bert-spanish-toxicity"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "authors": [
+      "González-Bustamante, B."
+    ],
+    "published": "2024-09-15",
+    "publication": "preprint"
+  }
 }

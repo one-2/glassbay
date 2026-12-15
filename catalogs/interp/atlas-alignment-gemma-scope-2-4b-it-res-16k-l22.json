@@ -36,5 +36,38 @@
       "Qwen/Qwen3.5-2B",
       "Qwen/Qwen3.5-4B"
     ]
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama-3.1-8B-Instruct",
+      "provider": "Meta",
+      "version": "3.1",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-2B",
+      "provider": "Qwen",
+      "version": "3.5",
+      "hf_id": "Qwen/Qwen3.5-2B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-4B",
+      "provider": "Qwen",
+      "version": "3.5",
+      "hf_id": "Qwen/Qwen3.5-4B"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Bruno Puri",
+      "Jim Berend",
+      "Sebastian Lapuschkin",
+      "Wojciech Samek"
+    ],
+    "published": "2025-10-31",
+    "publication": "preprint"
   }
 }

@@ -56,5 +56,97 @@
     "synthetic data"
   ],
   "type": "Benchmark",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Gemini 3.8 Flash",
+      "provider": "Google",
+      "version": "google/gemini-3.8-flash"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude Opus 5",
+      "provider": "Anthropic",
+      "version": "anthropic/claude-opus-5"
+    },
+    {
+      "weights": "unknown",
+      "name": "Claude Sonnet 5",
+      "provider": "Anthropic",
+      "version": "anthropic/claude-sonnet-5"
+    },
+    {
+      "weights": "unknown",
+      "name": "Grok 4.6",
+      "provider": "xAI",
+      "version": "x-ai/grok-4.6"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "version": "openai/gpt-5.6-sol"
+    },
+    {
+      "weights": "unknown",
+      "name": "GPT-5.6 Luna",
+      "provider": "OpenAI",
+      "version": "openai/gpt-5.6-luna"
+    },
+    {
+      "weights": "unknown",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "version": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "weights": "unknown",
+      "name": "Perplexity Sonar Pro",
+      "provider": "Perplexity",
+      "version": "perplexity/sonar-pro"
+    },
+    {
+      "weights": "unknown",
+      "name": "Inkling",
+      "provider": "Thinking Machines",
+      "version": "thinkingmachines/inkling"
+    },
+    {
+      "weights": "unknown",
+      "name": "Muse Glimmer 30B",
+      "provider": "Meta",
+      "version": "meta/muse-glimmer-30b:nitro"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3-VL-8B-Instruct",
+      "provider": "Qwen",
+      "version": "Qwen3-VL-8B-Instruct"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3-VL-8B-Thinking",
+      "provider": "Qwen",
+      "version": "Qwen3-VL-8B-Thinking"
+    },
+    {
+      "weights": "open",
+      "name": "Molmo2-8B",
+      "provider": "Allen Institute for AI",
+      "version": "Molmo2-8B"
+    },
+    {
+      "weights": "open",
+      "name": "InternVL3.5-8B",
+      "provider": "OpenGVLab",
+      "version": "InternVL3.5-8B"
+    },
+    {
+      "weights": "open",
+      "name": "DeepSeek-VL2-Small",
+      "provider": "DeepSeek",
+      "version": "DeepSeek-VL2-Small"
+    }
+  ]
 }

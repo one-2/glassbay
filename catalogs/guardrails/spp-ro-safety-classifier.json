@@ -39,5 +39,15 @@
     ],
     "languages": 1,
     "training_data": "2,423 LLM-labelled real web documents"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "SPP-RO Safety Classifier",
+      "hf_id": "flaviussteff/spp-ro-safety-classifier"
+    }
+  ],
+  "source": {
+    "evaluator": "developer"
   }
 }

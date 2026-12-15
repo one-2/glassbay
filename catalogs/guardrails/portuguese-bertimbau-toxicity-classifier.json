@@ -34,5 +34,28 @@
     ],
     "languages": 1,
     "training_data": "Portuguese Toxicity Qwen Annotations"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "BERTimbau Toxicity Classifier (Polygl0t)",
+      "provider": "Polygl0t",
+      "hf_id": "Polygl0t/portuguese-bertimbau-toxicity-classifier"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "authors": [
+      "Nicholas Kluge Corrêa",
+      "Aniket Sen",
+      "Shiza Fatimah",
+      "Sophia Falk",
+      "Lennard Landgraf",
+      "Julia Kastner",
+      "Lucie Flek"
+    ],
+    "organisation": "Polygl0t",
+    "published": "2026-03-03",
+    "publication": "preprint"
   }
 }

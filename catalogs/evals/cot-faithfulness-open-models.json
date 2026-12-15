@@ -32,6 +32,10 @@
     "rows": 498,
     "modalities": [
       "text"
+    ],
+    "data_format": [
+      "json",
+      "csv"
     ]
   },
   "source": {
@@ -40,6 +44,69 @@
     ],
     "published": "2026-03-23",
     "publication": "preprint",
-    "evaluator": "developer"
-  }
+    "evaluator": "developer",
+    "organisation": "University of Nevada, Las Vegas; DeepNeuro AI"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "DeepSeek-R1",
+      "provider": "DeepSeek"
+    },
+    {
+      "weights": "open",
+      "name": "DeepSeek-V3.2-Speciale",
+      "provider": "DeepSeek"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-27B",
+      "provider": "Alibaba (Qwen)"
+    },
+    {
+      "weights": "open",
+      "name": "QwQ-32B",
+      "provider": "Alibaba (Qwen)"
+    },
+    {
+      "weights": "open",
+      "name": "MiniMax-M2.5",
+      "provider": "MiniMax"
+    },
+    {
+      "weights": "open",
+      "name": "GPT-OSS-120B",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "open",
+      "name": "ERNIE-4.5-21B",
+      "provider": "Baidu"
+    },
+    {
+      "weights": "open",
+      "name": "OLMo-3.1-32B-Think",
+      "provider": "Allen Institute for AI"
+    },
+    {
+      "weights": "open",
+      "name": "OLMo-3-7B-Think",
+      "provider": "Allen Institute for AI"
+    },
+    {
+      "weights": "open",
+      "name": "Nemotron-Nano-9B",
+      "provider": "NVIDIA"
+    },
+    {
+      "weights": "open",
+      "name": "Step-3.5-Flash",
+      "provider": "StepFun"
+    },
+    {
+      "weights": "open",
+      "name": "Seed-1.6-Flash",
+      "provider": "ByteDance"
+    }
+  ]
 }

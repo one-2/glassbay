@@ -26,7 +26,7 @@
     "Dataset": "https://huggingface.co/datasets/it4lia/PHANTOM"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "model-graded",
     "access": "public",
     "item_format": "other",
     "rows": 47524,
@@ -46,6 +46,7 @@
       "Nicola Franco"
     ],
     "published": "2026-06-23",
-    "publication": "preprint"
+    "publication": "preprint",
+    "organisation": "Italian Institute of Artificial Intelligence (AI4I)"
   }
 }

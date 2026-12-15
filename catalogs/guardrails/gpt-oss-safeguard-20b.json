@@ -32,5 +32,17 @@
   ],
   "type": "Model",
   "version": "1.0",
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "gpt-oss-safeguard-20b",
+      "provider": "OpenAI",
+      "hf_id": "openai/gpt-oss-safeguard-20b"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "organisation": "OpenAI"
+  }
 }

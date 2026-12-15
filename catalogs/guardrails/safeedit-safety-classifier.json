@@ -30,5 +30,28 @@
     "LLM detoxification"
   ],
   "type": "Classifier",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "SafeEdit Safety Classifier",
+      "hf_id": "zjunlp/SafeEdit-Safety-Classifier"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Mengru Wang",
+      "Ningyu Zhang",
+      "Ziwen Xu",
+      "Zekun Xi",
+      "Shumin Deng",
+      "Yunzhi Yao",
+      "Qishen Zhang",
+      "Linyi Yang",
+      "Jindong Wang",
+      "Huajun Chen"
+    ],
+    "published": "2024-03-21",
+    "publication": "peer-reviewed"
+  }
 }

@@ -36,5 +36,28 @@
     "modalities": [
       "text"
     ]
+  },
+  "source": {
+    "authors": [
+      "Dasol Choi",
+      "Eugenia Kim",
+      "Jaewon Noh",
+      "Sang Seo",
+      "Eunmi Kim",
+      "Myunggyo Oh",
+      "Yunjin Park",
+      "Brigitta Jesica Kartono",
+      "Josef Pichlmeier",
+      "Helena Berndt",
+      "Sai Krishna Mendu",
+      "Glenn Johannes Tungka",
+      "Özlem Gökçe",
+      "Suresh Gehlot",
+      "Katherine Pratt",
+      "Amanda Minnich",
+      "Haon Park"
+    ],
+    "published": "2026-05-07",
+    "publication": "preprint"
   }
 }

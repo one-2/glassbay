@@ -33,7 +33,7 @@
       "image"
     ],
     "rows": 300,
-    "scoring": "unknown",
+    "scoring": "mixed",
     "status": "unknown"
   },
   "evidence": "The authors report that most evaluated CUAs exceed 90% attack success rate on the 300 tasks; Claude 4.5 Sonnet reaches 73.0%, rising to 92.7% when deployed in multi-agent systems (paper abstract).",

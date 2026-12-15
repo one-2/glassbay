@@ -38,7 +38,9 @@
       "Vanessa Dietze"
     ],
     "published": "2025-09-23",
-    "publication": "preprint"
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "organisation": "Independent Researcher (WowDAO AI Superalignment Research Coalition)"
   },
   "checked": "2026-12-14"
 }

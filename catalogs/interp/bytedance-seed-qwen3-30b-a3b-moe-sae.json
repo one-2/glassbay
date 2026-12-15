@@ -45,5 +45,13 @@
     "expert specialisation"
   ],
   "type": "Tool",
-  "version": "1.0"
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen3-30B-A3B",
+      "provider": "Qwen Team",
+      "hf_id": "Qwen/Qwen3-30B-A3B"
+    }
+  ]
 }

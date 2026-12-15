@@ -51,7 +51,8 @@
     ],
     "evaluator": "developer",
     "publication": "preprint",
-    "published": "2023-11-07"
+    "published": "2023-11-07",
+    "organisation": "IBM Research"
   },
   "tags": [
     "red teaming",

@@ -25,7 +25,7 @@
     "Dataset": "https://huggingface.co/datasets/ToxicityPrompts/PolyGuardPrompts"
   },
   "details": {
-    "scoring": "unknown",
+    "scoring": "programmatic",
     "access": "public",
     "item_format": "other",
     "modalities": [
@@ -35,5 +35,41 @@
     "data_format": [
       "parquet"
     ]
+  },
+  "subjects": [
+    {
+      "weights": "unknown",
+      "name": "Aegis 1.0 Defensive"
+    },
+    {
+      "weights": "unknown",
+      "name": "MD Judge"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama Guard 2"
+    },
+    {
+      "weights": "unknown",
+      "name": "Llama Guard 3",
+      "version": "8B"
+    },
+    {
+      "weights": "unknown",
+      "name": "DuoGuard"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Priyanshu Kumar",
+      "Devansh Jain",
+      "Akhila Yerukola",
+      "Liwei Jiang",
+      "Himanshu Beniwal",
+      "Thomas Hartvigsen",
+      "Maarten Sap"
+    ],
+    "published": "2025-04-06",
+    "publication": "preprint"
   }
 }

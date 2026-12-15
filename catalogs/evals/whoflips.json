@@ -35,7 +35,8 @@
     ],
     "modalities": [
       "text"
-    ]
+    ],
+    "rows": 203148
   },
   "source": {
     "authors": [
@@ -48,5 +49,44 @@
     "publication": "peer-reviewed",
     "evaluator": "developer"
   },
-  "checked": "2026-12-14"
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "closed",
+      "name": "GPT-5.1",
+      "provider": "OpenAI"
+    },
+    {
+      "weights": "open",
+      "name": "Gemma-4-26B",
+      "provider": "Google"
+    },
+    {
+      "weights": "open",
+      "name": "Llama-3.1-8B",
+      "provider": "Meta"
+    },
+    {
+      "weights": "open",
+      "name": "Llama-3.3-70B",
+      "provider": "Meta"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-35B",
+      "provider": "Qwen",
+      "hf_id": "Qwen/Qwen3.5-35B-A3B"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-9B",
+      "provider": "Qwen"
+    },
+    {
+      "weights": "open",
+      "name": "Qwen3.5-4B",
+      "provider": "Qwen",
+      "hf_id": "Qwen/Qwen3.5-4B"
+    }
+  ]
 }
