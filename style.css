@@ -180,6 +180,10 @@ h1 { font: 600 1.25rem/1.2 var(--sans); letter-spacing: -.01em; }
 }
 .entry:hover { border-color: var(--muted); }
 .entry:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.entry:not(.full) { position: relative; cursor: pointer; }
+.entry:not(.full) .entry-head a::before { content: ''; position: absolute; inset: 0; }
+.entry:not(.full)::after { content: '↗'; position: absolute; right: .6rem; bottom: .35rem; font: 400 .7rem var(--mono); color: var(--muted); opacity: .6; pointer-events: none; }
+.entry:not(.full) .tags button, .entry:not(.full) .links a, .entry:not(.full) summary { position: relative; z-index: 1; }
 .entry-head { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .6rem; }
 .kind { margin: 0; color: var(--muted); display: flex; align-items: center; gap: .4rem; }
 .kind::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex: none; }
@@ -428,9 +432,10 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
+.dual::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 3px; margin-top: -1.5px; background: var(--line); border-radius: 2px; }
 .dual input[type=range] { position: absolute; inset: 0; width: 100%; margin: 0; background: none; pointer-events: none; appearance: none; -webkit-appearance: none; }
-.dual input[type=range]::-webkit-slider-runnable-track { height: 3px; background: var(--line); border-radius: 2px; }
-.dual input[type=range]::-moz-range-track { height: 3px; background: var(--line); border-radius: 2px; }
+.dual input[type=range]::-webkit-slider-runnable-track { height: 3px; background: transparent; }
+.dual input[type=range]::-moz-range-track { height: 3px; background: transparent; }
 .dual input[type=range]::-webkit-slider-thumb { pointer-events: auto; appearance: none; -webkit-appearance: none; width: 14px; height: 14px; margin-top: -5.5px; border-radius: 50%; background: var(--accent); border: 2px solid var(--bg, #fff); cursor: pointer; }
 .dual input[type=range]::-moz-range-thumb { pointer-events: auto; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid var(--bg, #fff); cursor: pointer; }
 .chip .ico { font-style: normal; }
