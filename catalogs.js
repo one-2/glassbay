@@ -183,7 +183,7 @@
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['from Hugging Face', 'Providers that serve the weights repository or its base model on Hugging Face. From inference.json. None: no listed provider serves it.'] }, 'none'),
+    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
     evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
   };
@@ -513,8 +513,8 @@
         const note = el('span', '?', 'info');
         note.tabIndex = 0;
         note.setAttribute('role', 'img');
-        note.setAttribute('aria-label', filter.note[0] + '. ' + filter.note[1]);
-        note.dataset.tip = filter.note[0] + '. ' + filter.note[1];
+        note.setAttribute('aria-label', 'on Hugging Face');
+        note.dataset.tip = 'on Hugging Face';
         title.append(note);
       }
       section.append(title);
