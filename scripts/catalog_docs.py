@@ -23,7 +23,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | `kind` | Choose one kind of the catalogue. See the tables below. |
 | `type` | Choose the broad class of the entry: `Model`, `Agent`, `Swarm`, `Classifier`, `Guardrail`, `Benchmark`, `Dataset`, `Tool` or `Unknown`. `kind` is the finer subtype of this class. An entry with a `swarm` field has type `Swarm`. |
 | `added` | Give the date the entry entered the catalogue, `YYYY-MM-DD`. Set it once. |
-| `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. |
+| `params` | Give the parameter count of the subject model as a positive integer, or `null`. Prefer the exact count from the weights repository. Give `null` when an entry reads several models of different sizes and none is primary. |
 | `base_model` | Give a Hugging Face repository ID, or `null`. The meaning differs by catalogue. See the tables below. |
 | `base_model_url` | Give `https://huggingface.co/<base_model>` when `base_model` is set. Else give `null`. Provider pages are not allowed. |
 | `license` | Give the licence identifier of the released artefact, or `null`. |
@@ -147,7 +147,7 @@ def section(name, spec):
 HF_MAP = (("pretty_name", "name. The model card spec has no name key, so every catalogue uses the dataset card key."),
           ("license, license_name, license_link", "The fields of the same name."),
           ("tags", "tags, plus `glassbay`, `glassbay-<catalog>` and `kind:<kind>`."),
-          ("base_model", "base_model, or the `hf_id` of every subject when there are several."),
+          ("base_model", "base_model followed by `details.other_models`, or the `hf_id` of every subject when both are empty."),
           ("language", "details.languages."),
           ("size_categories", "The size bucket of details.rows."),
           ("new_version", "new_version."),

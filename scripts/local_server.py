@@ -41,7 +41,7 @@ def score(entry, terms):
     fields = (
         (4, words(entry["name"] + " " + entry["id"])),
         (3, words(" ".join(entry["tags"]))),
-        (1, words(" ".join([entry["behavior"], entry["kind"], entry.get("base_model") or ""]))),
+        (1, words(" ".join([entry["behavior"], entry["kind"], entry.get("base_model") or "", *entry["details"].get("other_models", [])]))),
     )
     total = 0
     for term in terms:

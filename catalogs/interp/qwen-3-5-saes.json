@@ -6,9 +6,9 @@
   "kind": "sae",
   "type": "Tool",
   "added": "2026-12-14",
-  "params": 873438784,
-  "base_model": "Qwen/Qwen3.5-0.8B",
-  "base_model_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
   "license": null,
   "tags": [
     "sae",
@@ -33,6 +33,7 @@
     "l0": 100,
     "library": "SAELens",
     "other_models": [
+      "Qwen/Qwen3.5-0.8B",
       "Qwen/Qwen3.5-0.8B-Base",
       "Qwen/Qwen3.5-4B",
       "Qwen/Qwen3.5-4B-Base"

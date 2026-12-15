@@ -753,7 +753,7 @@
         "evidence": "Attribute reported fidelity or sparsity metrics to the source, with n.",
         "limitation": "State a material limit, such as the model version, the data or the missing evaluations."
       },
-      "base_model": "The model the artefact reads. Required. Use other_models for extra models, as in a crosscoder.",
+      "base_model": "The model the artefact reads. Required, unless the artefact reads several models and none is primary. Then give `null` and list every model in `details.other_models`. Use `other_models` for extra models, as in a crosscoder.",
       "kinds": {
         "sae": "Sparse autoencoder on one activation site.",
         "transcoder": "Sparse map from the input to the output of a layer component.",
@@ -818,7 +818,7 @@
         },
         "other_models": {
           "type": "list",
-          "doc": "Extra Hugging Face model IDs, for crosscoders and model diffing."
+          "doc": "Extra Hugging Face model IDs, for crosscoders, model diffing and releases that cover several models. Give two or more when `base_model` is `null`. Do not repeat `base_model`."
         }
       },
       "sources": [

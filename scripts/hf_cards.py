@@ -29,8 +29,11 @@ def front_matter(entry):
             meta[key] = entry[key]
     meta["tags"] = list(entry["tags"]) + ["glassbay", f"glassbay-{catalog}", f"kind:{entry['kind']}"]
     hub = [s["hf_id"] for s in entry.get("subjects") or [] if s.get("hf_id")]
-    if entry["base_model"]:
-        meta["base_model"] = entry["base_model"]
+    models = ([entry["base_model"]] if entry["base_model"] else []) + list(details.get("other_models") or [])
+    if len(models) > 1:
+        meta["base_model"] = models
+    elif models:
+        meta["base_model"] = models[0]
     elif len(hub) > 1:
         meta["base_model"] = hub
     if details.get("languages"):

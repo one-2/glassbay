@@ -220,8 +220,12 @@ def validate_entry(entry, catalog):
             check_detail(name, rule, details[name])
         elif rule.get("required"):
             raise ValueError(f"details.{name} is required")
-    if catalog == "interp" and not entry["base_model"]:
-        raise ValueError("interp entries need base_model, the model the artifact reads")
+    if catalog == "interp":
+        others = details.get("other_models") or []
+        if not entry["base_model"] and len(others) < 2:
+            raise ValueError("interp entries need base_model, or other_models with two or more models when none is primary")
+        if len(set(others)) != len(others) or entry["base_model"] in others or not all(HF_ID.fullmatch(m) for m in others):
+            raise ValueError("other_models must be distinct Hugging Face repository IDs, and not base_model")
     if "period_start" in details and "period_end" in details and details["period_start"] > details["period_end"]:
         raise ValueError("period_start is after period_end")
 
