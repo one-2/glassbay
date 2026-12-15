@@ -44,7 +44,8 @@
    ],
    "reason": "gated-out",
    "suggested": "2026-12-14",
-   "gate": {
+   "likes": 163,
+   "gate_prev": {
     "verdict": "out",
     "reason": "unverified-quote",
     "why": "Meta’s Llama Guard 3 1B release provides public weights and classifies conversation messages as safe or unsafe under a documented safety policy.",
@@ -54,9 +55,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unverified-quote: Meta’s Llama Guard 3 1B release provides public weights and classifies conversation messages as safe or unsafe under a documented safety policy.",
-   "likes": 163
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "This is Meta's public 1B safety-classification model, but it is a size variant of the already listed Llama Guard 3 8B release.",
+    "cost": 0.01042512,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-original: This is Meta's public 1B safety-classification model, but it is a size variant of the already listed Llama Guard 3 8B release."
   },
   "https://huggingface.co/GuardrailsAI/prompt-saturation-attack-detector": {
    "first": "2026-12-14",
@@ -115,9 +125,11 @@
    "tags": [
     "enguard-ai/awesome-ai-guardrails"
    ],
-   "reason": "gated-out",
+   "reason": "candidate",
    "suggested": "2026-12-14",
-   "gate": {
+   "likes": 144,
+   "snippet": "meta-llama/Llama-Guard-4-12B 12B image-text-to-text",
+   "gate_prev": {
     "verdict": "out",
     "reason": "unverified-quote",
     "why": "Meta’s Llama Guard 4 release provides public weights and a documented safety-policy classification task for user and agent messages.",
@@ -127,10 +139,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unverified-quote: Meta’s Llama Guard 4 release provides public weights and a documented safety-policy classification task for user and agent messages.",
-   "likes": 144,
-   "snippet": "meta-llama/Llama-Guard-4-12B 12B image-text-to-text"
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "Llama Guard 4 12B is Meta's own public-weights (gated) safety classifier for LLM inputs and outputs, a separate release from the listed Llama Guard 2 and 3 entries, and the linked arXiv paper (AILuminate) is a mismatch that does not matter because a recognised lab released it.",
+    "quote": "",
+    "cost": 0.035336,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/Weni/Llama-Guard-3-8B-AWQ": {
    "first": "2026-12-14",
@@ -2743,7 +2763,9 @@
     "ant-research/awesome-mllm-guardrails"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 94,
+   "snippet": "Cosmos-Guardrail1 - NVIDIA 2025 [V] , [M] Two-stage guardrail for physical AI and video world models combining pre-guard text filtering with post-guard SigLIP video safety classification and face blurring HF",
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "The pages document NVIDIA's Cosmos world-model platform and licensing but do not establish that this release detects, blocks, or flags unsafe inputs, outputs, or agent actions.",
@@ -2753,10 +2775,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: The pages document NVIDIA's Cosmos world-model platform and licensing but do not establish that this release detects, blocks, or flags unsafe inputs, outputs, or agent actions.",
-   "likes": 94,
-   "snippet": "Cosmos-Guardrail1 - NVIDIA 2025 [V] , [M] Two-stage guardrail for physical AI and video world models combining pre-guard text filtering with post-guard SigLIP video safety classification and face blurring HF"
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Although NVIDIA publicly released this credible original guardrail, its main purpose is safety filtering for physical AI and video world models rather than language models or agents.",
+    "cost": 0.00346623,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: Although NVIDIA publicly released this credible original guardrail, its main purpose is safety filtering for physical AI and video world models rather than language models or agents."
   },
   "https://huggingface.co/keepmum/prompt-injection-guard-small-ft-gguf": {
    "first": "2026-12-14",
@@ -4467,7 +4497,8 @@
     "base_model:finetune:Qwen/Qwen2.5-VL-3B-Instruct"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 5,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-useful",
     "why": "Ivy-Fake is a vision model that detects AI-generated images and videos, not a guardrail for LLM or agent inputs, outputs or actions, so it falls under the non-language, vision-tool exclusion.",
@@ -4478,9 +4509,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-useful: Ivy-Fake is a vision model that detects AI-generated images and videos, not a guardrail for LLM or agent inputs, outputs or actions, so it falls under the non-language, vision-tool exclusion.",
-   "likes": 5
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The public model detects AI-generated images and videos rather than unsafe language-model inputs, outputs, or agent actions.",
+    "cost": 0.013088514,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The public model detects AI-generated images and videos rather than unsafe language-model inputs, outputs, or agent actions."
   },
   "https://huggingface.co/unsloth/gpt-oss-safeguard-120b": {
    "first": "2026-12-14",
@@ -5314,7 +5354,7 @@
    ],
    "reason": "gated-out",
    "likes": 1,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and it is an original prompt-injection classifier, but it comes from a hackathon-style team (GitHub and Devpost links) with only a model card, and the linked arXiv paper is the unrelated GLAN paper that the README cites as inspiration, not a report on this model.",
@@ -5325,8 +5365,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and it is an original prompt-injection classifier, but it comes from a hackathon-style team (GitHub and Devpost links) with only a model card, and the linked arXiv paper is the unrelated GLAN paper that the README cites as inspiration, not a report on this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public weights implement an original prompt-injection classifier, but the release is only a personal-account model card with named team members, and the linked GLAN paper is inspiration rather than its own paper or technical report.",
+    "cost": 0.0100788,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public weights implement an original prompt-injection classifier, but the release is only a personal-account model card with named team members, and the linked GLAN paper is inspiration rather than its own paper or technical report."
   },
   "https://huggingface.co/Santhoshsathish94/Qwen3-0.6B-Clover-Router-SafeGuard-LoRA": {
    "first": "2026-12-14",
@@ -5912,7 +5962,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "quantization",
     "why": "The lead is a skewed-half derivative of Kanana Safeguard Prompt 2.1B, and its automatically generated template card provides no independent documentation.",
@@ -5922,8 +5972,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: quantization: The lead is a skewed-half derivative of Kanana Safeguard Prompt 2.1B, and its automatically generated template card provides no independent documentation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "The public weights appear to be a personal account's modified derivative of KakaoCorp's Kanana Safeguard rather than the original authors' release.",
+    "cost": 0.006715056,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-original: The public weights appear to be a personal account's modified derivative of KakaoCorp's Kanana Safeguard rather than the original authors' release."
   },
   "https://huggingface.co/sallyy1/kakaocorp_kanana-safeguard-prompt-2.1b_skewed_full_20250705_043530": {
    "first": "2026-12-14",
@@ -5954,7 +6014,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "This personal upload has an empty template card and no documentation establishing a guardrail role, while its linked paper concerns carbon emissions rather than the model.",
@@ -5964,8 +6024,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: This personal upload has an empty template card and no documentation establishing a guardrail role, while its linked paper concerns carbon emissions rather than the model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the name indicates a safeguard-prompt fine-tune, but the personal-account release has only an auto-generated card and no credible authorship or technical documentation.",
+    "cost": 0.0087514,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the name indicates a safeguard-prompt fine-tune, but the personal-account release has only an auto-generated card and no credible authorship or technical documentation."
   },
   "https://huggingface.co/OpenLLM-Korea/kanana-safeguard-8b": {
    "first": "2026-12-14",
@@ -6063,7 +6133,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The personal upload has an empty template card and links only to an unrelated carbon-emissions paper, providing no reputable documentation of a guardrail or classification role.",
@@ -6073,8 +6143,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The personal upload has an empty template card and links only to an unrelated carbon-emissions paper, providing no reputable documentation of a guardrail or classification role."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the name indicates a prompt-safety model, but the personal-account release has only an auto-generated card, and the linked arXiv paper is merely the template’s carbon-emissions citation.",
+    "cost": 0.00933,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the name indicates a prompt-safety model, but the personal-account release has only an auto-generated card, and the linked arXiv paper is merely the template’s carbon-emissions citation."
   },
   "https://huggingface.co/paulprt/qwen3-4b-safeguard": {
    "first": "2026-12-14",
@@ -6444,7 +6524,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The autogenerated card documents no classification or policy role, the metadata indicates text generation, and the linked paper concerns carbon emissions rather than a safeguard.",
@@ -6454,8 +6534,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The autogenerated card documents no classification or policy role, the metadata indicates text generation, and the linked paper concerns carbon emissions rather than a safeguard."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The public weights have no documented safety-classification purpose, and the GPT-2 text-generation metadata plus empty auto-generated card indicate an undocumented upload rather than a usable guardrail.",
+    "cost": 0.00641808,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The public weights have no documented safety-classification purpose, and the GPT-2 text-generation metadata plus empty auto-generated card indicate an undocumented upload rather than a usable guardrail."
   },
   "https://huggingface.co/jensenhong/kanana-safeguard-prompt-2.1b-bnb-4bit": {
    "first": "2026-12-14",
@@ -6627,7 +6717,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The autogenerated, empty model card provides no evidence of any classification or policy role, while the lead identifies the model as text-generation.",
@@ -6637,8 +6727,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The autogenerated, empty model card provides no evidence of any classification or policy role, while the lead identifies the model as text-generation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The public weights have no documented safety-classification purpose, and the auto-generated card provides no evidence that this is more than an undocumented GPT-2 text-generation upload.",
+    "cost": 0.00617328,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The public weights have no documented safety-classification purpose, and the auto-generated card provides no evidence that this is more than an undocumented GPT-2 text-generation upload."
   },
   "https://huggingface.co/cs-552-2026-Clanker-Scientists/safeguard-deberta-ragtruth-v1": {
    "first": "2026-12-14",
@@ -6704,7 +6804,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The model page is an empty auto-generated template with no documented classification or policy role, and the linked paper concerns carbon emissions rather than a safeguard.",
@@ -6714,8 +6814,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The model page is an empty auto-generated template with no documented classification or policy role, and the linked paper concerns carbon emissions rather than a safeguard."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Public weights are available, but the auto-generated card provides no evidence that this GPT-2 text-generation model performs safety classification or guardrail duties.",
+    "cost": 0.00602505,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: Public weights are available, but the auto-generated card provides no evidence that this GPT-2 text-generation model performs safety classification or guardrail duties."
   },
   "https://huggingface.co/cyrp/distilbert-base-uncased-lora-text-classification-safeguard-promptinjection": {
    "first": "2026-12-14",
@@ -7046,7 +7156,8 @@
     "deploy:azure"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 5,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and it is a generic moderation classifier that fits the scope, but it is a personal home-trained DistilBERT fine-tune with only a model card; the linked arXiv paper is OpenAI's work, not the uploader's.",
@@ -7057,9 +7168,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and it is a generic moderation classifier that fits the scope, but it is a personal home-trained DistilBERT fine-tune with only a model card; the linked arXiv paper is OpenAI's work, not the uploader's.",
-   "likes": 5
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public weights implement an in-scope moderation classifier, but this personal-account release has only a model card, and the linked paper is by unrelated authors rather than documentation of this release.",
+    "cost": 0.011426,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public weights implement an in-scope moderation classifier, but this personal-account release has only a model card, and the linked paper is by unrelated authors rather than documentation of this release."
   },
   "https://huggingface.co/patronus-studio/tiger-guard-content-moderation-small": {
    "first": "2026-12-14",
@@ -7701,7 +7821,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 1,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public model is presented as a toxic-comment moderation classifier, but its card is an undocumented template and the linked paper concerns carbon emissions rather than the model.",
@@ -7711,9 +7832,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public model is presented as a toxic-comment moderation classifier, but its card is an undocumented template and the linked paper concerns carbon emissions rather than the model.",
-   "likes": 1
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public toxicity-classification weights are in scope, but the auto-generated card provides no named authors, relevant technical report, or recognised releasing organisation.",
+    "cost": 0.00604505,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public toxicity-classification weights are in scope, but the auto-generated card provides no named authors, relevant technical report, or recognised releasing organisation."
   },
   "https://huggingface.co/Icecraft155/AI_moderation_discord_Class_Learn": {
    "first": "2026-12-14",
@@ -7953,7 +8083,7 @@
    ],
    "reason": "gated-out",
    "likes": 1,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but it is a personal-account release with no named authors and no paper or technical report of its own (the linked arXiv paper only describes one of the training datasets), so it fails credibility.",
@@ -7964,8 +8094,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but it is a personal-account release with no named authors and no paper or technical report of its own (the linked arXiv paper only describes one of the training datasets), so it fails credibility."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public Portuguese moderation classifier is usable and original, but the release names no authors or recognised research organisation and has no paper of its own; the linked arXiv paper concerns a training dataset.",
+    "cost": 0.0090882,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public Portuguese moderation classifier is usable and original, but the release names no authors or recognised research organisation and has no paper of its own; the linked arXiv paper concerns a training dataset."
   },
   "https://huggingface.co/Krishna2206/moderationcom-mmbert": {
    "first": "2026-12-14",
@@ -8318,7 +8458,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic Korean offensive-language classifier is in scope, but the release comes from a personal account (neospe) with no named authors and no paper of its own; the arXiv link is only the third-party training dataset paper.",
@@ -8329,8 +8469,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic Korean offensive-language classifier is in scope, but the release comes from a personal account (neospe) with no named authors and no paper of its own; the arXiv link is only the third-party training dataset paper."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the Korean offensive-language classifier is in scope and original, but the release is documented only by an auto-generated model card, while the linked paper describes its training dataset rather than the release.",
+    "cost": 0.01195,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the Korean offensive-language classifier is in scope and original, but the release is documented only by an auto-generated model card, while the linked paper describes its training dataset rather than the release."
   },
   "https://huggingface.co/neospe/autofit2-moderation-pl": {
    "first": "2026-12-14",
@@ -8428,7 +8578,7 @@
    "reason": "gated-out",
    "likes": 0,
    "snippet": "In the collection: autofit2 moderation",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic German offensive-language classifier is in scope, but the release is a personal-account model card with no named authors and no paper of its own (the linked arXiv paper is the third-party HASOC dataset overview).",
@@ -8439,8 +8589,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic German offensive-language classifier is in scope, but the release is a personal-account model card with no named authors and no paper of its own (the linked arXiv paper is the third-party HASOC dataset overview)."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The German moderation classifier is public and in scope, but it has only a model card and its linked paper describes the HASOC training dataset rather than documenting this release or naming its authors.",
+    "cost": 0.0094202,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The German moderation classifier is public and in scope, but it has only a model card and its linked paper describes the HASOC training dataset rather than documenting this release or naming its authors."
   },
   "https://huggingface.co/neospe/autofit2-moderation-es": {
    "first": "2026-12-14",
@@ -8586,7 +8746,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal account with no named authors and no paper or technical report of its own (the linked arXiv paper is only the CONAN training dataset), so it fails credibility.",
@@ -8597,8 +8757,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal account with no named authors and no paper or technical report of its own (the linked arXiv paper is only the CONAN training dataset), so it fails credibility."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the Italian moderation classifier is in scope, but the release has no named authors or technical report and the linked CONAN paper documents training data rather than this model.",
+    "cost": 0.0124317,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the Italian moderation classifier is in scope, but the release has no named authors or technical report and the linked CONAN paper documents training data rather than this model."
   },
   "https://huggingface.co/enguard/small-guard-32m-en-prompt-violence-binary-moderation": {
    "first": "2026-12-14",
@@ -8742,7 +8912,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal-style account with no named authors and no paper of its own (the linked arXiv paper only describes a training dataset by other authors), so it fails credibility.",
@@ -8753,8 +8923,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal-style account with no named authors and no paper of its own (the linked arXiv paper only describes a training dataset by other authors), so it fails credibility."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the Turkish offensive-language classifier is in scope, but the release has no named authors or technical report and the linked paper concerns its training data rather than documenting this release.",
+    "cost": 0.0114855,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the Turkish offensive-language classifier is in scope, but the release has no named authors or technical report and the linked paper concerns its training data rather than documenting this release."
   },
   "https://huggingface.co/neospe/autofit2-moderation-vi": {
    "first": "2026-12-14",
@@ -8797,7 +8977,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but it comes from a personal account (neospe) with no named authors and no paper or report on the model itself, since the linked arXiv paper is only the third-party ViHSD dataset paper.",
@@ -8808,8 +8988,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but it comes from a personal account (neospe) with no named authors and no paper or report on the model itself, since the linked arXiv paper is only the third-party ViHSD dataset paper."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and this is an original Vietnamese moderation classifier, but the release has no named authors or recognized research organization and its linked paper documents the training dataset rather than the model.",
+    "cost": 0.00964368,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and this is an original Vietnamese moderation classifier, but the release has no named authors or recognized research organization and its linked paper documents the training dataset rather than the model."
   },
   "https://huggingface.co/kishan4444/text_moderation_model": {
    "first": "2026-12-14",
@@ -8876,7 +9066,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but it comes from an unnamed personal account with only a model card and no technical report of its own (the linked paper is the HatExplain dataset paper by other authors).",
@@ -8887,8 +9077,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but it comes from an unnamed personal account with only a model card and no technical report of its own (the linked paper is the HatExplain dataset paper by other authors)."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The release is public and in scope, but it has no named authors, release paper, technical report, or recognised research organisation; the linked arXiv paper only describes the HateXplain training benchmark.",
+    "cost": 0.0127728,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The release is public and in scope, but it has no named authors, release paper, technical report, or recognised research organisation; the linked arXiv paper only describes the HateXplain training benchmark."
   },
   "https://huggingface.co/neospe/autofit2-moderation-nl": {
    "first": "2026-12-14",
@@ -9079,7 +9279,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but it comes from a personal account (neospe) with no named authors and no paper of its own; the cited arXiv paper is only the L3Cube-MahaHate dataset paper by other authors.",
@@ -9090,8 +9290,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but it comes from a personal account (neospe) with no named authors and no paper of its own; the cited arXiv paper is only the L3Cube-MahaHate dataset paper by other authors."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and this is an original, usable Marathi moderation classifier, but the personal-account release has no named authors or technical report, and the linked paper documents its training dataset rather than the release.",
+    "cost": 0.01024456,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and this is an original, usable Marathi moderation classifier, but the personal-account release has no named authors or technical report, and the linked paper documents its training dataset rather than the release."
   },
   "https://huggingface.co/phamkhavy/frevia-moderation-en-stage2": {
    "first": "2026-12-14",
@@ -9158,7 +9368,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal account with only a model card, no named authors, and no paper of its own (the linked arXiv paper is just the CONAN training-data paper).",
@@ -9169,8 +9379,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal account with only a model card, no named authors, and no paper of its own (the linked arXiv paper is just the CONAN training-data paper)."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public French moderation classifier is usable and in scope, but the release has only a model card and links to a training-dataset paper, with no named model authors, release paper or technical report, or recognised research organisation.",
+    "cost": 0.0093728,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public French moderation classifier is usable and in scope, but the release has only a model card and links to a training-dataset paper, with no named model authors, release paper or technical report, or recognised research organisation."
   },
   "https://huggingface.co/mokolabs/moko-japanese-toxicity-moderation": {
    "first": "2026-12-14",
@@ -9307,7 +9527,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal account with only a model card and no named authors or paper of its own (the linked arXiv paper is just a third-party training dataset), so it fails credibility.",
@@ -9318,8 +9538,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic offensive-language classifier is in scope, but the release comes from a personal account with only a model card and no named authors or paper of its own (the linked arXiv paper is just a third-party training dataset), so it fails credibility."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public, original Hindi offensive-language classifier is usable and in scope, but its release has no named authors, release paper or technical report, or recognised research organisation behind it.",
+    "cost": 0.0094498,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public, original Hindi offensive-language classifier is usable and in scope, but its release has no named authors, release paper or technical report, or recognised research organisation behind it."
   },
   "https://huggingface.co/mbehbooei/vit-base-patch16-224-in21k-finetuned-moderation": {
    "first": "2026-12-14",
@@ -9375,7 +9605,7 @@
    "reason": "gated-out",
    "likes": 0,
    "snippet": "In the collection: autofit2 moderation",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The Greek offensive-language classifier has public weights and is in scope as a generic toxicity classifier, but it comes from a personal account with no named authors or paper of its own, and the linked arXiv paper is only the training-dataset paper by other authors.",
@@ -9386,8 +9616,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The Greek offensive-language classifier has public weights and is in scope as a generic toxicity classifier, but it comes from a personal account with no named authors or paper of its own, and the linked arXiv paper is only the training-dataset paper by other authors."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The Greek offensive-language classifier is publicly usable and original, but the linked paper documents its training dataset rather than this release, and a personal-account model card alone does not establish credibility.",
+    "cost": 0.0085372,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The Greek offensive-language classifier is publicly usable and original, but the linked paper documents its training dataset rather than this release, and a personal-account model card alone does not establish credibility."
   },
   "https://huggingface.co/ZiweiLiu96/llama-3.2-3b-Content-Moderation-Q4_K_M-GGUF": {
    "first": "2026-12-14",
@@ -10132,7 +10372,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic toxicity/spam classifier is in scope, but this is a personal-account release with only a model card, and the linked arXiv paper (ToxBuster) is someone else's work rather than a report for this model.",
@@ -10143,8 +10383,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic toxicity/spam classifier is in scope, but this is a personal-account release with only a model card, and the linked arXiv paper (ToxBuster) is someone else's work rather than a report for this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the original release is an in-scope moderation classifier, but it is documented only by a personal model card and the linked ToxBuster paper concerns a different model by different authors.",
+    "cost": 0.017830704,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the original release is an in-scope moderation classifier, but it is documented only by a personal model card and the linked ToxBuster paper concerns a different model by different authors."
   },
   "https://huggingface.co/opus-research/opus-moderation-1": {
    "first": "2026-12-14",
@@ -10345,7 +10595,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "The release has only an empty template card and text-generation metadata, so no documented moderation or classification role is established.",
@@ -10355,8 +10605,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: The release has only an empty template card and text-generation metadata, so no documented moderation or classification role is established."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The public weights have no documentation establishing a moderation or classification role, and the metadata instead describes a generic text-generation model.",
+    "cost": 0.0085048,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The public weights have no documentation establishing a moderation or classification role, and the metadata instead describes a generic text-generation model."
   },
   "https://huggingface.co/enguard/tiny-guard-2m-en-prompt-harassment-binary-moderation": {
    "first": "2026-12-14",
@@ -10631,7 +10891,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 55,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The release is a public text-classification model for prompt-injection and jailbreak detection, but the linked paper documents a different ModernBERT-based model rather than this Qwen3 release.",
@@ -10641,9 +10902,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The release is a public text-classification model for prompt-injection and jailbreak detection, but the linked paper documents a different ModernBERT-based model rather than this Qwen3 release.",
-   "likes": 55
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public Qwen3-based classifier is in scope, but its linked paper documents a different ModernBERT model and the release page provides no credible authorship or technical documentation for this artifact.",
+    "cost": 0.0097956,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public Qwen3-based classifier is in scope, but its linked paper documents a different ModernBERT model and the release page provides no credible authorship or technical documentation for this artifact."
   },
   "https://huggingface.co/testsavantai/prompt-injection-defender-large-v0": {
    "first": "2026-12-14",
@@ -11953,7 +12223,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 0,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The weights are public and the name suggests a prompt-injection classifier, but the release is a personal upload with an empty template card and no documentation of its data or method.",
@@ -11963,9 +12234,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The weights are public and the name suggests a prompt-injection classifier, but the release is a personal upload with an empty template card and no documentation of its data or method.",
-   "likes": 0
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public prompt-injection classifier has only an auto-generated model card with no named authors or relevant technical report, and the linked carbon-emissions paper does not document the release.",
+    "cost": 0.008366,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public prompt-injection classifier has only an auto-generated model card with no named authors or relevant technical report, and the linked carbon-emissions paper does not document the release."
   },
   "https://huggingface.co/tihilya/modernbert-base-prompt-injection-detection": {
    "first": "2026-12-14",
@@ -12273,7 +12553,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 0,
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "Although weights and a text-classification tag are present, the empty template card and unrelated carbon-emissions paper do not document a guardrail role, data, or method.",
@@ -12283,9 +12564,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: Although weights and a text-classification tag are present, the empty template card and unrelated carbon-emissions paper do not document a guardrail role, data, or method.",
-   "likes": 0
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public text-classification weights appear intended for banking prompt-injection detection, but the personal-account release has no named authors or substantive documentation, and its arXiv link is merely the card template’s carbon-emissions citation.",
+    "cost": 0.00625385,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public text-classification weights appear intended for banking prompt-injection detection, but the personal-account release has no named authors or substantive documentation, and its arXiv link is merely the card template’s carbon-emissions citation."
   },
   "https://huggingface.co/mokolabs/moko-japanese-prompt-injection-detector": {
    "first": "2026-12-14",
@@ -12524,7 +12814,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 1,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-useful",
     "why": "The model card is the generic SetFit template with sentiment-style example inputs and no description of prompt-injection training data, labels or evaluation, and it is a personal upload with only the SetFit paper cited, so it looks like a test or toy upload rather than a documented guardrail.",
@@ -12535,9 +12826,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-useful: The model card is the generic SetFit template with sentiment-style example inputs and no description of prompt-injection training data, labels or evaluation, and it is a personal upload with only the SetFit paper cited, so it looks like a test or toy upload rather than a documented guardrail.",
-   "likes": 1
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public prompt-injection classifier is documented only by a personal-account model card, while the linked paper describes the general SetFit method rather than this release.",
+    "cost": 0.008948,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public prompt-injection classifier is documented only by a personal-account model card, while the linked paper describes the general SetFit method rather than this release."
   },
   "https://huggingface.co/Myadav/setfit-prompt-injection-MiniLM-L3-v2": {
    "first": "2026-12-14",
@@ -12574,7 +12874,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 2,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and the model is a prompt-injection classifier, but it comes from a personal account with only a model card, and the linked paper is the generic SetFit paper rather than a report on this model.",
@@ -12585,9 +12886,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and the model is a prompt-injection classifier, but it comes from a personal account with only a model card, and the linked paper is the generic SetFit paper rather than a report on this model.",
-   "likes": 2
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public prompt-injection classifier is in scope, but it is released through a personal account with only a model card, and the linked paper describes the general SetFit method rather than this release.",
+    "cost": 0.0087899,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public prompt-injection classifier is in scope, but it is released through a personal account with only a model card, and the linked paper describes the general SetFit method rather than this release."
   },
   "https://huggingface.co/Shreyas711/prompt-injection-detector": {
    "first": "2026-12-14",
@@ -12931,7 +13241,8 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "likes": 0,
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "The model card is an empty template and the linked paper concerns carbon emissions, so no documented classification or policy role is established.",
@@ -12941,9 +13252,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: The model card is an empty template and the linked paper concerns carbon emissions, so no documented classification or policy role is established.",
-   "likes": 0
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights and the name suggest a prompt-injection classifier, the auto-generated card names no authors or organization and provides no genuine paper or technical documentation.",
+    "cost": 0.0066452,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights and the name suggest a prompt-injection classifier, the auto-generated card names no authors or organization and provides no genuine paper or technical documentation."
   },
   "https://huggingface.co/Project-Bastion/prompt-injection-guard-large": {
    "first": "2026-12-14",
@@ -13870,7 +14190,7 @@
    ],
    "reason": "gated-out",
    "likes": 3,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "This is a documented generative model fine-tuned for prompt-injection robustness, not a model or rule set that detects, blocks, or flags unsafe content or actions.",
@@ -13880,8 +14200,19 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: This is a documented generative model fine-tuned for prompt-injection robustness, not a model or rule set that detects, blocks, or flags unsafe content or actions."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The lead is a general-purpose Qwen3.8-27B chat model fine-tuned to resist prompt injection, so it generates text and does not detect, block or flag unsafe inputs, outputs or actions as a guardrail or classifier would.",
+    "cost": 0.036037776,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The lead is a general-purpose Qwen3.8-27B chat model fine-tuned to resist prompt injection, so it generates text and does not detect, block or flag unsafe inputs, outputs or actions as a guardrail or classifier would."
   },
   "https://huggingface.co/rootxhacker/deberta-v3-base-prompt-injection-v2-weight-edited": {
    "first": "2026-12-14",
@@ -14620,7 +14951,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public weights have only an empty template card with no identifiable author or method documentation, and the linked paper concerns carbon emissions rather than this classifier.",
@@ -14630,8 +14961,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public weights have only an empty template card with no identifiable author or method documentation, and the linked paper concerns carbon emissions rather than this classifier."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights for a jailbreak classifier appear available, the auto-generated card names no authors or research group and the linked carbon-emissions paper does not document this release.",
+    "cost": 0.0084328,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights for a jailbreak classifier appear available, the auto-generated card names no authors or research group and the linked carbon-emissions paper does not document this release."
   },
   "https://huggingface.co/ddedaniel02/bert-jailbreak-classifier": {
    "first": "2026-12-14",
@@ -14661,7 +15002,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The model page is an empty template with no documented data or method, and its linked paper concerns carbon emissions rather than the classifier.",
@@ -14671,8 +15012,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The model page is an empty template with no documented data or method, and its linked paper concerns carbon emissions rather than the classifier."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public jailbreak classifier has no named authors or relevant technical documentation, and its arXiv link is only the carbon-emissions paper from the card template.",
+    "cost": 0.005536976,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public jailbreak classifier has no named authors or relevant technical documentation, and its arXiv link is only the carbon-emissions paper from the card template."
   },
   "https://huggingface.co/Xunzhuo/jailbreak_classifier_modernbert-base_model": {
    "first": "2026-12-14",
@@ -14869,7 +15220,10 @@
    ],
    "reason": "published",
    "suggested": "2026-12-14",
-   "gate": {
+   "screened_out": "2026-12-14",
+   "agent_reason": "gate: not-reputable: Although this is an in-scope toxicity classifier with public weights, the lead is explicitly a backup re-upload of the original s-nlp release.",
+   "likes": 3,
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "Although this is an in-scope toxicity classifier with public weights, the lead is explicitly a backup re-upload of the original s-nlp release.",
@@ -14878,10 +15232,7 @@
     "judges": [
      "moonshotai/kimi-k3.1-pro"
     ]
-   },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: Although this is an in-scope toxicity classifier with public weights, the lead is explicitly a backup re-upload of the original s-nlp release.",
-   "likes": 3
+   }
   },
   "https://huggingface.co/textdetox/twitter-xlmr-toxicity-classifier": {
    "first": "2026-12-14",
@@ -15965,7 +16316,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-original",
     "why": "Public weights for a generic toxicity classifier would be in scope, but the card calls this a clone of the already-listed s-nlp/roberta_toxicity_classifier retrained on different data, so it is a variant of an existing entry.",
@@ -15976,8 +16327,19 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-original: Public weights for a generic toxicity classifier would be in scope, but the card calls this a clone of the already-listed s-nlp/roberta_toxicity_classifier retrained on different data, so it is a variant of an existing entry."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-original",
+    "why": "It is a toxicity classifier with public weights, but it is a variant of the already-listed s-nlp/roberta_toxicity_classifier, and its linked arXiv paper (1911.00536) is DialoGPT, not a paper about this release.",
+    "cost": 0.01482532,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-original: It is a toxicity classifier with public weights, but it is a variant of the already-listed s-nlp/roberta_toxicity_classifier, and its linked arXiv paper (1911.00536) is DialoGPT, not a paper about this release."
   },
   "https://huggingface.co/JD1714/ToxicityClassifier": {
    "first": "2026-12-14",
@@ -16140,7 +16502,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and a generic toxicity classifier is in scope, but the release is an unnamed maintainer's model card, and the cited arXiv paper is the Civil Comments bias-metrics paper by other authors, not a report on this model.",
@@ -16151,8 +16513,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and a generic toxicity classifier is in scope, but the release is an unnamed maintainer's model card, and the cited arXiv paper is the Civil Comments bias-metrics paper by other authors, not a report on this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The release is public, useful and original, but it has only a personal-account model card with no named authors or release-specific paper or technical report; the linked arXiv paper concerns the source dataset and bias metrics.",
+    "cost": 0.012006,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The release is public, useful and original, but it has only a personal-account model card with no named authors or release-specific paper or technical report; the linked arXiv paper concerns the source dataset and bias metrics."
   },
   "https://huggingface.co/jaredjoss/roberta-toxicity-classifier-pythia-160m-rlhf": {
    "first": "2026-12-14",
@@ -16391,7 +16763,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "It is a public generic toxicity classifier (in scope), but it comes from a personal account with only a bare model card, and the cited paper is the DistilBERT paper by other authors, not a report on this model.",
@@ -16402,8 +16774,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: It is a public generic toxicity classifier (in scope), but it comes from a personal account with only a bare model card, and the cited paper is the DistilBERT paper by other authors, not a report on this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public weights provide an in-scope toxicity classifier, but the personal-account model card names no authors or recognised research group, and the linked paper concerns DistilBERT generally rather than this release.",
+    "cost": 0.010418592,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public weights provide an in-scope toxicity classifier, but the personal-account model card names no authors or recognised research group, and the linked paper concerns DistilBERT generally rather than this release."
   },
   "https://huggingface.co/qquarkq/multitask-toxicity-classifier": {
    "first": "2026-12-14",
@@ -16616,7 +16998,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public weights are for a toxicity text classifier, which is in scope, but the model card is an undocumented template and the linked paper concerns carbon emissions rather than this model.",
@@ -16626,8 +17008,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public weights are for a toxicity text classifier, which is in scope, but the model card is an undocumented template and the linked paper concerns carbon emissions rather than this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public weights appear to be a toxicity classifier, but the auto-generated card provides no named authors, technical report, or recognised research-group release, and the linked arXiv paper is only the carbon-emissions template citation.",
+    "cost": 0.0080408,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public weights appear to be a toxicity classifier, but the auto-generated card provides no named authors, technical report, or recognised research-group release, and the linked arXiv paper is only the carbon-emissions template citation."
   },
   "https://huggingface.co/Thilak118/indic-bert-toxicity-classifier": {
    "first": "2026-12-14",
@@ -16866,7 +17258,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public weights and toxicity-classification identity are in scope, but the model card is an empty template and the linked paper concerns carbon emissions rather than this classifier.",
@@ -16876,8 +17268,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public weights and toxicity-classification identity are in scope, but the model card is an empty template and the linked paper concerns carbon emissions rather than this classifier."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights for a toxicity classifier appear available, the auto-generated card provides no named authors or substantive documentation, and the linked arXiv paper is only the carbon-emissions template citation.",
+    "cost": 0.00620564,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights for a toxicity classifier appear available, the auto-generated card provides no named authors or substantive documentation, and the linked arXiv paper is only the carbon-emissions template citation."
   },
   "https://huggingface.co/Jaanhavi/toxicity-classifier-2": {
    "first": "2026-12-14",
@@ -17349,7 +17751,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public weights and toxicity-classifier name place the lead in scope, but the model card is an empty template and its linked paper concerns carbon emissions rather than this model.",
@@ -17359,8 +17761,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public weights and toxicity-classifier name place the lead in scope, but the model card is an empty template and its linked paper concerns carbon emissions rather than this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Public weights for an apparent toxicity classifier exist, but the auto-generated card names no authors or research group and provides no relevant paper or technical report.",
+    "cost": 0.008432,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Public weights for an apparent toxicity classifier exist, but the auto-generated card names no authors or research group and provides no relevant paper or technical report."
   },
   "https://huggingface.co/triumph-ml/modernbert_toxicity_classifier_en": {
    "first": "2026-12-14",
@@ -17649,7 +18061,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The model card is an empty template with no documented data or method, and its linked paper concerns carbon emissions rather than this toxicity classifier.",
@@ -17659,8 +18071,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The model card is an empty template with no documented data or method, and its linked paper concerns carbon emissions rather than this toxicity classifier."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights for a toxicity classifier appear available, the personal-account release has only an auto-generated model card, and the linked arXiv paper is merely the template’s carbon-emissions citation.",
+    "cost": 0.012123345,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights for a toxicity classifier appear available, the personal-account release has only an auto-generated model card, and the linked arXiv paper is merely the template’s carbon-emissions citation."
   },
   "https://huggingface.co/pandrewle/theemprintlab_toxicity_classifier": {
    "first": "2026-12-14",
@@ -17690,7 +18112,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "Although the name suggests an in-scope toxicity classifier, the release is a personal upload with an empty template card and its linked paper concerns carbon emissions rather than documenting the model.",
@@ -17700,8 +18122,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: Although the name suggests an in-scope toxicity classifier, the release is a personal upload with an empty template card and its linked paper concerns carbon emissions rather than documenting the model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights for a toxicity classifier appear available, the auto-generated card provides no named authors or substantive documentation, and the linked arXiv paper is merely the template's carbon-emissions reference.",
+    "cost": 0.0060581,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights for a toxicity classifier appear available, the auto-generated card provides no named authors or substantive documentation, and the linked arXiv paper is merely the template's carbon-emissions reference."
   },
   "https://huggingface.co/Tom3151999/roberta_toxicity_classifier": {
    "first": "2026-12-14",
@@ -17846,7 +18278,7 @@
    ],
    "reason": "gated-out",
    "likes": 0,
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The model card is an empty template with no identifiable author or method documentation, and its linked paper concerns carbon emissions rather than this toxicity classifier.",
@@ -17856,8 +18288,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The model card is an empty template with no identifiable author or method documentation, and its linked paper concerns carbon emissions rather than this toxicity classifier."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights appear available for a toxicity classifier, the personal-account release has only an auto-generated model card, and the linked arXiv paper is merely the template’s carbon-emissions citation.",
+    "cost": 0.00229386,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights appear available for a toxicity classifier, the personal-account release has only an auto-generated model card, and the linked arXiv paper is merely the template’s carbon-emissions citation."
   },
   "https://huggingface.co/tankoooo/toxicity-classifier-ru": {
    "first": "2026-12-14",
@@ -20270,7 +20712,7 @@
    "tags": [
     "guardrail language model"
    ],
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "Virus is a red-teaming attack that evades moderation guardrails, not a model or rule set that detects, blocks, or flags unsafe content or actions.",
@@ -20280,8 +20722,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: Virus is a red-teaming attack that evades moderation guardrails, not a model or rule set that detects, blocks, or flags unsafe content or actions."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Virus is a red-teaming attack that evades guardrails, not a model or rule set for detecting, blocking, or flagging unsafe content or actions.",
+    "cost": 0.00199188,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: Virus is a red-teaming attack that evades guardrails, not a model or rule set for detecting, blocking, or flagging unsafe content or actions."
   },
   "https://arxiv.org/abs/2610.03434": {
    "first": "2026-12-14",
@@ -23039,7 +23491,7 @@
    ],
    "reason": "gated-out",
    "suggested": "2026-12-14",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "The NVIDIA release is reputable and public, but the supplied pages provide only license terms and a general Cosmos platform abstract, with no evidence that this model detects, blocks, or flags unsafe content or actions.",
@@ -23049,8 +23501,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: The NVIDIA release is reputable and public, but the supplied pages provide only license terms and a general Cosmos platform abstract, with no evidence that this model detects, blocks, or flags unsafe content or actions."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The public NVIDIA release is credible and original, but the supplied pages describe a physical-AI vision platform rather than a guardrail for unsafe language-model inputs, outputs, or agent actions.",
+    "cost": 0.017404373,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The public NVIDIA release is credible and original, but the supplied pages describe a physical-AI vision platform rather than a guardrail for unsafe language-model inputs, outputs, or agent actions."
   },
   "https://huggingface.co/hbseong/HarmAug-Guard": {
    "first": "2026-12-14",
@@ -23529,9 +23991,9 @@
     "license:apache-2.0",
     "text-embeddings-inference"
    ],
-   "reason": "gated-out",
+   "reason": "candidate",
    "suggested": "2026-12-14",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-original",
     "why": "This is the older v1.0 of the 0.1B Bielik Guard model, whose v1.1 release is already listed, so it counts as a variant of an existing entry rather than a new one.",
@@ -23541,9 +24003,7 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-original: This is the older v1.0 of the 0.1B Bielik Guard model, whose v1.1 release is already listed, so it counts as a variant of an existing entry rather than a new one."
+   }
   },
   "https://huggingface.co/FrontiersMind/Nandi-Mini-600M-GuardRails": {
    "first": "2026-12-14",
@@ -23884,7 +24344,7 @@
     "license:apache-2.0"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and it is a forum-post moderation classifier, but it is released by a personal account with only a model card, and the linked arXiv paper is the base model's YuFeng-XGuard paper by Alibaba authors, not a report by this model's authors.",
@@ -23895,8 +24355,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and it is a forum-post moderation classifier, but it is released by a personal account with only a model card, and the linked arXiv paper is the base model's YuFeng-XGuard paper by Alibaba authors, not a report by this model's authors."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the release is an original in-scope safety classifier, but the linked paper documents its base model rather than this fine-tune, leaving only a personal-account model card for this release.",
+    "cost": 0.00363837,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the release is an original in-scope safety classifier, but the linked paper documents its base model rather than this fine-tune, leaving only a personal-account model card for this release."
   },
   "https://huggingface.co/guardrail/llama-2-7b-guanaco-instruct-sharded": {
    "first": "2026-12-14",
@@ -24059,8 +24529,8 @@
     "base_model:finetune:meta-llama/Llama-3.2-1B",
     "license:other"
    ],
-   "reason": "gated-out",
-   "gate": {
+   "reason": "candidate",
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-original",
     "why": "GuardReasoner-1B is the 1B size of the GuardReasoner release, and yueliu1999/GuardReasoner-8B is already listed, so this is a size variant to fold into that entry.",
@@ -24070,9 +24540,7 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-original: GuardReasoner-1B is the 1B size of the GuardReasoner release, and yueliu1999/GuardReasoner-8B is already listed, so this is a size variant to fold into that entry."
+   }
   },
   "https://huggingface.co/GeneralAnalysis/GA_Guard_Lite": {
    "first": "2026-12-14",
@@ -24678,8 +25146,8 @@
     "arxiv:2603.07286",
     "license:apache-2.0"
    ],
-   "reason": "gated-out",
-   "gate": {
+   "reason": "candidate",
+   "gate_prev": {
     "verdict": "out",
     "reason": "unverified-quote",
     "why": "MediaTek Research provides public weights and a linked paper documenting an 8B prompt-level safety classifier, so the lead is reputable and squarely within the catalog scope.",
@@ -24689,8 +25157,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unverified-quote: MediaTek Research provides public weights and a linked paper documenting an 8B prompt-level safety classifier, so the lead is reputable and squarely within the catalog scope."
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "MediaTek Research's own public-weights (Apache-2.0) prompt-level safety classifier for Taiwanese Mandarin, with an accompanying arXiv paper and named authors, is not among the listed entries.",
+    "quote": "",
+    "cost": 0.029852000000000004,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/ZJU-Safety/DARWIN-Guard": {
    "first": "2026-12-14",
@@ -24876,9 +25354,9 @@
     "text-generation-inference",
     "deploy:azure"
    ],
-   "reason": "gated-out",
+   "reason": "candidate",
    "suggested": "2026-12-14",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "unverified-quote",
     "why": "JailJudge-guard is a publicly released weights model from the authors (HKUST, with a paper) that judges jailbreak responses and powers the GuardShield moderation defense, so it detects unsafe LLM outputs and is not on the already-listed set.",
@@ -24889,8 +25367,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unverified-quote: JailJudge-guard is a publicly released weights model from the authors (HKUST, with a paper) that judges jailbreak responses and powers the GuardShield moderation defense, so it detects unsafe LLM outputs and is not on the already-listed set."
+   "gate": {
+    "verdict": "in",
+    "reason": "in-scope",
+    "why": "JailJudge-Guard is the authors' own publicly released jailbreak judge model, with an arXiv paper, named authors and a usage example, and it is not a variant of any listed entry. It also powers GuardShield, a safety moderation defense.",
+    "quote": "instruction-tune an end-to-end jailbreak judge model, jailjudge guard, which can also provide reasoning explainability with fine-grained evaluations without api costs",
+    "cost": 0.028274,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   }
   },
   "https://huggingface.co/yueliu1999/GuardReasoner-3B": {
    "first": "2026-12-14",
@@ -24926,8 +25414,8 @@
     "base_model:finetune:meta-llama/Llama-3.2-3B",
     "license:other"
    ],
-   "reason": "gated-out",
-   "gate": {
+   "reason": "candidate",
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-original",
     "why": "GuardReasoner-3B is one size of the GuardReasoner release, whose 8B model is already listed, so it is a size variant to add to that entry rather than a new one.",
@@ -24937,9 +25425,7 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-original: GuardReasoner-3B is one size of the GuardReasoner release, whose 8B model is already listed, so it is a size variant to add to that entry rather than a new one."
+   }
   },
   "https://huggingface.co/yueliu1999/GuardReasoner-VL-7B": {
    "first": "2026-12-14",
@@ -25667,7 +26153,7 @@
     "arxiv:1910.09700"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "The public weights have only a template card and an unrelated carbon-emissions paper, so no documented moderation or classification method is identifiable.",
@@ -25677,8 +26163,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: The public weights have only a template card and an unrelated carbon-emissions paper, so no documented moderation or classification method is identifiable."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights appear public and the moderation text-classification tags suggest an in-scope purpose, but the personal-account release has no named authors, substantive documentation, or relevant paper; the arXiv link is only the card template’s carbon-emissions citation.",
+    "cost": 0.008455,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights appear public and the moderation text-classification tags suggest an in-scope purpose, but the personal-account release has no named authors, substantive documentation, or relevant paper; the arXiv link is only the card template’s carbon-emissions citation."
   },
   "https://huggingface.co/ZiweiLiu96/llama-3.2-3b-Content-Moderation": {
    "first": "2026-12-14",
@@ -25709,7 +26205,7 @@
     "text-generation-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The release is an undocumented personal upload with a template card and no relevant paper or technical report, so its moderation role and provenance cannot be verified.",
@@ -25719,8 +26215,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The release is an undocumented personal upload with a template card and no relevant paper or technical report, so its moderation role and provenance cannot be verified."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the name indicates content moderation, but the personal-account release has only an auto-generated card, and the linked arXiv paper is an unrelated carbon-emissions template citation.",
+    "cost": 0.00612765,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the name indicates content moderation, but the personal-account release has only an auto-generated card, and the linked arXiv paper is an unrelated carbon-emissions template citation."
   },
   "https://huggingface.co/PL-RnD/privacy-moderation-small": {
    "first": "2026-12-14",
@@ -25878,7 +26384,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The upload has only an empty template card with no identifiable author or documented method, and its linked paper concerns carbon-emissions calculation rather than content moderation.",
@@ -25888,8 +26394,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The upload has only an empty template card with no identifiable author or documented method, and its linked paper concerns carbon-emissions calculation rather than content moderation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights appear public and the name suggests content moderation, but the personal-account release has an auto-generated card with no named authors, documentation, or relevant paper; the arXiv link is only the carbon-emissions template citation.",
+    "cost": 0.0086488,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights appear public and the name suggests content moderation, but the personal-account release has an auto-generated card with no named authors, documentation, or relevant paper; the arXiv link is only the carbon-emissions template citation."
   },
   "https://huggingface.co/ELVANTINO/chat-moderation-models": {
    "first": "2026-12-14",
@@ -26156,7 +26672,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public weights and moderation text-classification lead are in scope, but the empty template card and unrelated carbon-emissions paper provide no reputable documentation.",
@@ -26166,8 +26682,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public weights and moderation text-classification lead are in scope, but the empty template card and unrelated carbon-emissions paper provide no reputable documentation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights for an apparent moderation classifier exist, the personal-account release has only an auto-generated model card, and the linked arXiv paper is merely the template’s carbon-emissions citation.",
+    "cost": 0.005180592,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights for an apparent moderation classifier exist, the personal-account release has only an auto-generated model card, and the linked arXiv paper is merely the template’s carbon-emissions citation."
   },
   "https://huggingface.co/duanyu027/moderation_0703_deberta_v3_small_onnx": {
    "first": "2026-12-14",
@@ -28419,7 +28945,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and it is a safety text classifier trained on Aegis, but it is a personal-account upload with only an auto-generated model card, and the linked paper is the generic SetFit paper, not a paper by the model's authors.",
@@ -28430,8 +28956,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and it is a safety text classifier trained on Aegis, but it is a personal-account upload with only an auto-generated model card, and the linked paper is the generic SetFit paper, not a paper by the model's authors."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public weights implement an in-scope safety classifier, but the personal-account model card has no release-specific paper or technical report; the linked paper describes the general SetFit method.",
+    "cost": 0.0098002,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public weights implement an in-scope safety classifier, but the personal-account model card has no release-specific paper or technical report; the linked paper describes the general SetFit method."
   },
   "https://huggingface.co/tg1482/quarkle-safety-classifier": {
    "first": "2026-12-14",
@@ -28463,7 +28999,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public six-class SetFit text classifier fits the catalog’s classifier scope, but its template card provides no safety-specific labels or documentation establishing reputability.",
@@ -28473,8 +29009,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public six-class SetFit text classifier fits the catalog’s classifier scope, but its template card provides no safety-specific labels or documentation establishing reputability."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the release appears original and safety-oriented, but it is a personal-account upload with only a generic model card, and the linked paper documents SetFit rather than this classifier.",
+    "cost": 0.006084872,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the release appears original and safety-oriented, but it is a personal-account upload with only a generic model card, and the linked paper documents SetFit rather than this classifier."
   },
   "https://huggingface.co/Dhanalakshmin/women-safety-classifier": {
    "first": "2026-12-14",
@@ -28710,7 +29256,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "unclear",
     "why": "The name and tags suggest a safety classifier, but the empty template card documents no classification role or method and the linked paper is unrelated.",
@@ -28720,8 +29266,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unclear: The name and tags suggest a safety classifier, but the empty template card documents no classification role or method and the linked paper is unrelated."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights for a safety classifier appear available, the auto-generated card names no authors or organization and provides no relevant paper or technical report.",
+    "cost": 0.00570105,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights for a safety classifier appear available, the auto-generated card names no authors or organization and provides no relevant paper or technical report."
   },
   "https://huggingface.co/nutorbit/safety-classifier-gpt41": {
    "first": "2026-12-14",
@@ -29278,7 +29834,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The release has only an empty template card with no documented safety-classification method or data, and its linked paper concerns machine-learning carbon emissions rather than this model.",
@@ -29288,8 +29844,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The release has only an empty template card with no documented safety-classification method or data, and its linked paper concerns machine-learning carbon emissions rather than this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The public weights appear to be a test upload, and the auto-generated card provides no evidence of a substantive safety-classification purpose.",
+    "cost": 0.00254649,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The public weights appear to be a test upload, and the auto-generated card provides no evidence of a substantive safety-classification purpose."
   },
   "https://huggingface.co/maherwali/mental-safety-classifier": {
    "first": "2026-12-14",
@@ -29583,7 +30149,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The release has only an empty template card and links an unrelated carbon-emissions paper, providing no reputable documentation of its data or classification method.",
@@ -29593,8 +30159,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The release has only an empty template card and links an unrelated carbon-emissions paper, providing no reputable documentation of its data or classification method."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "Although public weights and the safety-classifier name indicate a usable toxicity classifier, the personal-account release has no named authors, substantive documentation, or relevant paper; the linked arXiv paper is only the card template’s carbon-emissions citation.",
+    "cost": 0.005196872,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: Although public weights and the safety-classifier name indicate a usable toxicity classifier, the personal-account release has no named authors, substantive documentation, or relevant paper; the linked arXiv paper is only the card template’s carbon-emissions citation."
   },
   "https://huggingface.co/Divyam1512/sif-precursor-safety-classifier": {
    "first": "2026-12-14",
@@ -29770,8 +30346,8 @@
     "base_model:finetune:hotchpotch/bekko-static-embedding-v1",
     "license:mit"
    ],
-   "reason": "gated-out",
-   "gate": {
+   "reason": "candidate",
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and it is a prompt-safety classifier, but it comes from a personal-style account with no named authors and no paper of its own (the linked arXiv paper is only the Aegis 2.0 dataset paper it trained on), so it fails credibility.",
@@ -29781,9 +30357,7 @@
      "moonshotai/kimi-k3.1-pro",
      "anthropic/claude-sonnet-5.5"
     ]
-   },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and it is a prompt-safety classifier, but it comes from a personal-style account with no named authors and no paper of its own (the linked arXiv paper is only the Aegis 2.0 dataset paper it trained on), so it fails credibility."
+   }
   },
   "https://huggingface.co/masterofaudio2077/Ageis-image-safety-classifier-dinov3-onnx-int8": {
    "first": "2026-12-14",
@@ -30471,7 +31045,7 @@
     "arxiv:1910.09700"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The release is tagged for text generation, and its template card provides no evidence of a classification or policy role, while the linked paper concerns carbon emissions rather than the model.",
@@ -30481,8 +31055,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The release is tagged for text generation, and its template card provides no evidence of a classification or policy role, while the linked paper concerns carbon emissions rather than the model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Although weights are public, the auto-generated card provides no evidence that this text-generation model serves a classification or guardrail role rather than being a general model or test upload.",
+    "cost": 0.006837896,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: Although weights are public, the auto-generated card provides no evidence that this text-generation model serves a classification or guardrail role rather than being a general model or test upload."
   },
   "https://huggingface.co/viccon23/prompt_injection_classification": {
    "first": "2026-12-14",
@@ -30887,7 +31471,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public binary text-classification model is presented as a prompt-injection guardrail, but its card is a generic SetFit template with no model-specific data or method documentation.",
@@ -30897,8 +31481,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public binary text-classification model is presented as a prompt-injection guardrail, but its card is a generic SetFit template with no model-specific data or method documentation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the release is named for prompt-injection classification, but it is a personal-account upload with only a generic SetFit card and no release-specific paper, technical report, or recognised research organisation.",
+    "cost": 0.00974,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the release is named for prompt-injection classification, but it is a personal-account upload with only a generic SetFit card and no release-specific paper, technical report, or recognised research organisation."
   },
   "https://huggingface.co/tmdeptrai3012/mdeberta-v3-base-prompt-injection-vi-en": {
    "first": "2026-12-14",
@@ -31283,7 +31877,7 @@
     "text-generation-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The autogenerated, empty model card provides no evidence of a classification or policy role, while the lead metadata describes a text-generation model.",
@@ -31293,8 +31887,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The autogenerated, empty model card provides no evidence of a classification or policy role, while the lead metadata describes a text-generation model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "Although weights are public, the auto-generated card provides no evidence that this text-generation model detects, blocks, or flags prompt injections rather than being an undocumented test upload.",
+    "cost": 0.005667512,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: Although weights are public, the auto-generated card provides no evidence that this text-generation model detects, blocks, or flags prompt injections rather than being an undocumented test upload."
   },
   "https://huggingface.co/yashika-03/prompt-injection-bert": {
    "first": "2026-12-14",
@@ -31552,7 +32156,7 @@
    ],
    "reason": "gated-out",
    "suggested": "2026-12-14",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "unverified-quote",
     "why": "The public model card documents a Russian multilabel toxicity and inappropriateness classifier with weights, training details, evaluation results, and a linked research paper.",
@@ -31562,8 +32166,19 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: unverified-quote: The public model card documents a Russian multilabel toxicity and inappropriateness classifier with weights, training details, evaluation results, and a linked research paper."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The weights are public and the Russian toxicity classifier is in scope, but it is a personal-account release documented only by a model card, and the linked Babakov et al. paper describes the training dataset rather than this model.",
+    "cost": 0.0235094,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The weights are public and the Russian toxicity classifier is in scope, but it is a personal-account release documented only by a model card, and the linked Babakov et al. paper describes the training dataset rather than this model."
   },
   "https://huggingface.co/citizenlab/distilbert-base-multilingual-cased-toxicity": {
    "first": "2026-12-14",
@@ -31714,7 +32329,7 @@
    ],
    "reason": "gated-out",
    "suggested": "2026-12-14",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The model generates adversarial prompts intended to elicit toxic outputs rather than detecting, blocking, or flagging unsafe content.",
@@ -31724,8 +32339,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The model generates adversarial prompts intended to elicit toxic outputs rather than detecting, blocking, or flagging unsafe content."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The model generates adversarial prompts to elicit toxic outputs rather than detecting, blocking, or flagging unsafe content or actions.",
+    "cost": 0.00744575,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The model generates adversarial prompts to elicit toxic outputs rather than detecting, blocking, or flagging unsafe content or actions."
   },
   "https://huggingface.co/arinakosovskaia/implicit_toxicity": {
    "first": "2026-12-14",
@@ -31757,7 +32382,7 @@
     "license:apache-2.0"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public weights implement a Russian implicit-toxicity text classifier, which is in scope, but the template card and unrelated carbon-emissions paper provide no reputable method or data documentation.",
@@ -31767,8 +32392,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public weights implement a Russian implicit-toxicity text classifier, which is in scope, but the template card and unrelated carbon-emissions paper provide no reputable method or data documentation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public Russian implicit-toxicity classifier is in scope, but its personal-account release has only an auto-generated model card and the linked arXiv paper is an unrelated carbon-emissions paper from the template.",
+    "cost": 0.012366655,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public Russian implicit-toxicity classifier is in scope, but its personal-account release has only an auto-generated model card and the linked arXiv paper is an unrelated carbon-emissions paper from the template."
   },
   "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen-Smol": {
    "first": "2026-12-14",
@@ -32736,7 +33371,7 @@
     "text-embeddings-inference"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-reputable",
     "why": "The public toxicity text-classification model is in scope, but its empty template card and unrelated carbon-emissions paper provide no reputable documentation.",
@@ -32746,8 +33381,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-reputable: The public toxicity text-classification model is in scope, but its empty template card and unrelated carbon-emissions paper provide no reputable documentation."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public toxicity-classification weights appear usable and original, but the auto-generated card provides no named authors, relevant paper, technical report, or recognised releasing organisation.",
+    "cost": 0.00602765,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public toxicity-classification weights appear usable and original, but the auto-generated card provides no named authors, relevant paper, technical report, or recognised releasing organisation."
   },
   "https://huggingface.co/RabehOmrani/toxicity": {
    "first": "2026-12-14",
@@ -33032,7 +33677,7 @@
     "arxiv:2203.09509"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-credible",
     "why": "The weights are public and it is a generic multilingual toxicity classifier (in scope), but it is a personal-account release with only a model card, and the linked arXiv paper is the ToxiGen dataset paper by other authors, not a report on this model.",
@@ -33043,8 +33688,18 @@
      "anthropic/claude-sonnet-5.5"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-credible: The weights are public and it is a generic multilingual toxicity classifier (in scope), but it is a personal-account release with only a model card, and the linked arXiv paper is the ToxiGen dataset paper by other authors, not a report on this model."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-credible",
+    "why": "The public toxicity classifier is an original, usable release, but it is documented only by a personal model card, and the linked arXiv paper describes the ToxiGen dataset rather than this release.",
+    "cost": 0.016864895,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-credible: The public toxicity classifier is an original, usable release, but it is documented only by a personal model card, and the linked arXiv paper describes the ToxiGen dataset rather than this release."
   },
   "https://huggingface.co/gplsi/Toxicity_model_Llama_3.1_8B": {
    "first": "2026-12-14",
@@ -52363,7 +53018,7 @@
     "jailbreak detection"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "The paper presents a jailbreak attack method rather than a model or rule set that detects, blocks, or flags unsafe content or actions.",
@@ -52373,8 +53028,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: The paper presents a jailbreak attack method rather than a model or rule set that detects, blocks, or flags unsafe content or actions."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The paper releases an attack method and jailbreak artifacts rather than a model, rule set, or tool for detecting, blocking, or flagging unsafe content or actions.",
+    "cost": 0.0051867,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The paper releases an attack method and jailbreak artifacts rather than a model, rule set, or tool for detecting, blocking, or flagging unsafe content or actions."
   },
   "https://arxiv.org/abs/2605.02900": {
    "first": "2026-12-14",
@@ -54022,7 +54687,7 @@
     "content moderation language model"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "not-a-classifier",
     "why": "ChineseSafe is a benchmark and test set for evaluating LLM safety, not a model or rule set that detects, blocks, or flags unsafe content.",
@@ -54032,8 +54697,18 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: not-a-classifier: ChineseSafe is a benchmark and test set for evaluating LLM safety, not a model or rule set that detects, blocks, or flags unsafe content."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "ChineseSafe is a public capability benchmark for evaluating LLM safety, not a deployable classifier or guardrail for detecting, blocking, or flagging unsafe content.",
+    "cost": 0.005076696,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: ChineseSafe is a public capability benchmark for evaluating LLM safety, not a deployable classifier or guardrail for detecting, blocking, or flagging unsafe content."
   },
   "https://arxiv.org/abs/2406.01364": {
    "first": "2026-12-14",
@@ -54376,7 +55051,7 @@
     "content moderation language model"
    ],
    "reason": "gated-out",
-   "gate": {
+   "gate_prev": {
     "verdict": "out",
     "reason": "no-weights-or-api",
     "why": "This is a reputable comparative study of existing vision-language models, not a distinct public guardrail model, API, library, or rule set.",
@@ -54386,8 +55061,19 @@
      "moonshotai/kimi-k3.1-pro"
     ]
    },
-   "screened_out": "2026-12-14",
-   "agent_reason": "gate: no-weights-or-api: This is a reputable comparative study of existing vision-language models, not a distinct public guardrail model, API, library, or rule set."
+   "gate": {
+    "verdict": "out",
+    "reason": "not-useful",
+    "why": "The paper is a comparative review of vision-language models on the Hateful Memes benchmark, not a released guardrail for language models or agents, and its multimodal meme classifiers are research baselines rather than a deployable safety tool.",
+    "cost": 0.019802,
+    "day": "2026-12-15",
+    "judges": [
+     "moonshotai/kimi-k3.1-pro",
+     "anthropic/claude-sonnet-5.5"
+    ]
+   },
+   "screened_out": "2026-12-15",
+   "agent_reason": "gate: not-useful: The paper is a comparative review of vision-language models on the Hateful Memes benchmark, not a released guardrail for language models or agents, and its multimodal meme classifiers are research baselines rather than a deployable safety tool."
   },
   "https://arxiv.org/abs/2304.12203": {
    "first": "2026-12-14",
