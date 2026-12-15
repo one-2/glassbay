@@ -58,7 +58,7 @@
     document.getElementById('catalogues-note').textContent = total.toLocaleString('en-AU') + ' entries in four catalogues';
   }).catch(() => {});
 
-  // Most popular: downloads and citations from popularity.json (scripts/popularity.py).
+  // Most popular: downloads and citations from popularity.json (leads/popularity.py in glassriver).
   const fmt = n => n.toLocaleString('en-AU');
   const ranked = rows => rows.map(([link, meta], index) => {
     const item = el('li');

@@ -16,7 +16,7 @@ HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/
 
 
 def providers():
-    """Read inference.json, the snapshot made by scripts/inference.py. Return a function from a repository ID to its providers."""
+    """Read inference.json, the snapshot made by leads/inference.py in glassriver. Return a function from a repository ID to its providers."""
     path = ROOT / "inference.json"
     snapshot = json.loads(path.read_text()) if path.exists() else {"providers": {}}
     return lambda repo: snapshot["providers"].get(repo) or []
