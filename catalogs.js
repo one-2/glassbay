@@ -240,6 +240,10 @@
     const section = el('section', null, 'results-section');
     const papersOf = list => new Set(list.map(r => r.source.url)).size;
     section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    const warn = el('p', 'Warning: our system reads these numbers from papers very unreliably at present. Many are likely wrong. We plan to fix this. ', 'results-warning');
+    const warnLink = el('a', 'Read the issue'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
+    warn.append(warnLink, '.');
+    section.append(warn);
     const ranked = scores.filter(r => RANKED.includes(r.role));
     const used = scores.filter(r => !RANKED.includes(r.role));
     const byMetric = new Map();
@@ -301,7 +305,7 @@
     const scores = results[catalog + '/' + entry.id] || [];
     if (scores.length) {
       const chip = el('span', scores.length + (scores.length === 1 ? ' result' : ' results'), 'result-chip');
-      chip.title = 'Per-model results from papers. Open the entry to read them.';
+      chip.title = 'Per-model results from papers. Unreliable at present. Open the entry to read them.';
       head.append(chip);
     }
 
