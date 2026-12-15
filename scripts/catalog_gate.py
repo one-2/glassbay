@@ -139,18 +139,21 @@ def parse(text):
     return None
 
 
-def listed_names(catalog, extra=()):
-    names = [json.loads(p.read_text())["name"] for p in sorted((ROOT / "catalogs" / catalog).glob("*.json"))]
+def listed_names(catalog, extra=(), hide=()):
+    """Names of the listed entries. An entry that links a URL in `hide` is left out (scoring a lead that is now an entry)."""
+    hide = {canonical(u) for u in hide}
+    entries = [json.loads(p.read_text()) for p in sorted((ROOT / "catalogs" / catalog).glob("*.json"))]
+    names = [e["name"] for e in entries if not hide & {canonical(u) for u in e.get("links", {}).values()}]
     return "\n".join(f"- {n}" for n in [*names, *extra]) or "- none"
 
 
-def judge(model, catalog, lead, pages, budget_left=None, send=None, listed=()):
+def judge(model, catalog, lead, pages, budget_left=None, send=None, listed=(), hide_self=False):
     """One judge. Answers the four RUBRIC questions. Returns a dict with verdict, reason, reputable, quote, why, cost.
     `listed` adds names to the already-listed entries. The quote is kept only when it is on a page; it does not change the verdict."""
     meta = {k: lead[k] for k in ("name", "links", "downloads", "released", "snippet", "license", "tags") if lead.get(k) not in (None, "", [])}
     fields = {"catalog": catalog, "scope": scope_text(catalog), "lead": json.dumps(meta, ensure_ascii=False),
               "pages": "\n\n".join(f"--- PAGE {url} ---\n{text}" for url, text in pages.items())}
-    prompt = RUBRIC.format(use=USES[catalog], extra=EXTRA[catalog], listed=listed_names(catalog, listed), **fields)
+    prompt = RUBRIC.format(use=USES[catalog], extra=EXTRA[catalog], listed=listed_names(catalog, listed, lead["links"].values() if hide_self else ()), **fields)
     rate_in, rate_out = rates(model) if send is None else (1e-6, 1e-5)
     worst = len(prompt) / CHARS_PER_TOKEN * rate_in + (ANSWER_TOKENS + REASON_TOKENS) * rate_out
     if budget_left is not None and worst > budget_left:

@@ -7,6 +7,7 @@ Prints each lead's label and verdict, the disagreements, and the cost. Leads lab
 import argparse
 import hashlib
 import json
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -47,15 +48,21 @@ def main():
                 print(f"{catalog}: {len(missing)} labelled leads not in the ledger: {', '.join(missing)}")
             todo += [(catalog, key, label, ledger[key]) for key, label in leads.items() if key in ledger]
     read = cached_get(args.cache)
-    share = args.usd / max(len(todo), 1)
+    spent = [0.0]
+    lock = threading.Lock()
 
     def one(item):
         catalog, key, label, lead = item
+        with lock:
+            left = args.usd - spent[0]
         try:
-            answer = catalog_gate.judge(args.model, catalog, lead, catalog_gate.read_pages(lead, read), share)
+            # A labelled lead can be an entry by now. Hide its own entry, or the judge calls it a duplicate.
+            answer = catalog_gate.judge(args.model, catalog, lead, catalog_gate.read_pages(lead, read), left, hide_self=True)
         except (catalog_gate.OutOfBudget, openrouter.Throttled) as error:  # Score the rest; name the skip.
             print(f"skip {key}: {str(error)[:120]}")
             return None
+        with lock:
+            spent[0] += answer["cost"]
         return {"catalog": catalog, "key": key, "label": label, **answer, "ok": label == "either" or label == answer["verdict"]}
 
     with ThreadPoolExecutor(args.workers) as pool:
