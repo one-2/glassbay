@@ -237,6 +237,20 @@
     return item;
   }
 
+  // The viewer files load on first use. Pages that never open a results table do not fetch them.
+  let viewerLoad;
+  function loadViewer() {
+    const add = (tag, attrs) => new Promise((resolve, reject) => {
+      const node = Object.assign(document.createElement(tag), attrs);
+      node.onload = resolve;
+      node.onerror = () => reject(new Error('Could not load ' + (attrs.src || attrs.href)));
+      document.head.append(node);
+    });
+    viewerLoad = viewerLoad || Promise.all([add('link', { rel: 'stylesheet', href: 'vendor/gridjs/mermaid.min.css' }), add('script', { src: 'vendor/gridjs/gridjs.umd.js' })])
+      .then(() => add('script', { src: 'results-viewer.js' }));
+    return viewerLoad;
+  }
+
   function resultsSection(scores) {
     const section = el('section', null, 'results-section');
     const papersOf = list => new Set(list.map(r => r.source.url)).size;
@@ -272,23 +286,12 @@
       }
       section.append(title, list);
     }
-    const table = el('table', null, 'score-table');
-    const headRow = el('tr');
-    for (const name of ['Model', 'Role', 'Metric', 'Value', 'n', 'Spread', 'Setting', 'Judge', 'Source']) headRow.append(el('th', name));
-    table.append(headRow);
-    for (const r of scores) {
-      const tr = el('tr');
-      const cells = [r.model.name, r.role, r.metric, valueText(r), nText(r), spreadText(r) || 'Not stated', r.setting || '', r.judge || ''];
-      cells.forEach((text, i) => tr.append(el('td', text, i >= 3 && i <= 5 ? 'num' : null)));
-      const td = el('td');
-      td.append(sourceLink(r));
-      tr.append(td);
-      table.append(tr);
-    }
-    const wrap = el('div', null, 'table-wrap');
-    wrap.append(table);
+    // The full table is a Grid.js viewer (results-viewer.js). It draws when the section first opens.
     const all = el('details', null, 'all-results');
-    all.append(el('summary', 'Show all ' + scores.length + ' results'), wrap);
+    all.append(el('summary', 'Show all ' + scores.length + ' results'));
+    all.addEventListener('toggle', () => {
+      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => ResultsViewer.mount(all, scores)); }
+    });
     section.append(all);
     return section;
   }

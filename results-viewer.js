@@ -1,0 +1,126 @@
+// Results table viewer. It wraps the vendored Grid.js (vendor/gridjs/) and adds column filters and a row-detail panel.
+// Used by the entry page (catalogs.js) and the cross-model results page (results.js).
+// ResultsViewer.mount(container, records, { columns, pageSize }) draws the viewer. Each record has the shape in docs/catalogs.md.
+(() => {
+  const SPREAD = { ci95: '95% CI', sd: 'SD', se: 'SE', range: 'Range' };
+  const el = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text != null) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  const valueText = r => String(r.value) + (r.unit ? (r.unit === '%' ? '' : ' ') + r.unit : '');
+  const nText = r => r.n == null ? '?' : r.n + (r.n_unit ? ' ' + r.n_unit : '');
+  const spreadText = r => r.spread ? (SPREAD[r.spread.type] || r.spread.type) + ' ' + r.spread.low + ' to ' + r.spread.high : r.spread_note || '';
+  // Unknown values sort last in ascending order.
+  // Grid.js truncates the result of a compare function to an integer, so this returns -1, 0 or 1.
+  const byNumber = (a, b) => a == null ? (b == null ? 0 : 1) : b == null ? -1 : Math.sign(a - b);
+
+  // A column has: id, name, text(r) for filter and display, sort(r) for a number sort key (optional), num (right-aligned), link(r) (optional URL).
+  const COLUMNS = [
+    { id: 'model', name: 'Model', text: r => r.model.name },
+    { id: 'role', name: 'Role', text: r => r.role },
+    { id: 'metric', name: 'Metric', text: r => r.metric },
+    { id: 'value', name: 'Value', text: valueText, sort: r => r.value, num: true },
+    { id: 'n', name: 'n', text: nText, sort: r => r.n, num: true },
+    { id: 'spread', name: 'Spread', text: r => spreadText(r) || 'Not stated', num: true },
+    { id: 'setting', name: 'Setting', text: r => r.setting || '' },
+    { id: 'judge', name: 'Judge', text: r => r.judge || '' },
+    { id: 'source', name: 'Source', text: r => (r.source.name || 'Source') + ' · ' + r.locator, link: r => r.source.url },
+  ];
+
+  function detailPanel(r, columns) {
+    const dl = el('dl', null, 'result-detail-list');
+    const add = (name, value, url) => {
+      if (value == null || value === '') return;
+      const dd = el('dd');
+      if (url) { const a = el('a', value); a.href = url; dd.append(a); } else dd.textContent = value;
+      dl.append(el('dt', name), dd);
+    };
+    for (const c of columns) add(c.name, c.text(r), c.link && c.link(r));
+    add('Dataset', r.dataset && (r.dataset.task_id + (r.dataset.revision ? ' (' + r.dataset.revision + ')' : '')));
+    add('Provider', r.model.provider);
+    add('Weights on Hugging Face', r.model.hf_id, r.model.hf_id && 'https://huggingface.co/' + r.model.hf_id);
+    add('Higher is', r.higher_is);
+    add('Spread note', r.spread_note);
+    add('Date', r.date);
+    add('Locator', r.locator);
+    add('Notes', r.notes);
+    return dl;
+  }
+
+  function mount(container, records, options = {}) {
+    const columns = options.columns || COLUMNS;
+    const pageSize = options.pageSize || 10;
+    const root = el('div', null, 'results-viewer');
+    const filters = el('div', null, 'rv-filters');
+    const count = el('p', null, 'rv-count');
+    count.setAttribute('aria-live', 'polite');
+    const host = el('div', null, 'rv-grid');
+    const detail = el('section', null, 'rv-detail');
+    detail.hidden = true;
+    root.append(filters, count, host, detail);
+    container.append(root);
+
+    const state = {};
+    const matches = r => columns.every(c => !state[c.id] || c.text(r).toLowerCase().includes(state[c.id]));
+    // A cell holds an object: text to show, key to sort by (a number or null) and url for a link. The last cell holds the record index for the Detail button.
+    const rowsOf = list => list.map(r => [
+      ...columns.map(c => ({ text: c.text(r), key: c.sort ? c.sort(r) : c.text(r), url: c.link ? c.link(r) : null })),
+      records.indexOf(r),
+    ]);
+    const gridColumns = columns.map(c => ({
+      id: c.id,
+      name: c.name,
+      sort: { compare: c.sort ? (a, b) => byNumber(a.key, b.key) : (a, b) => String(a.key).localeCompare(String(b.key)) },
+      attributes: c.num ? { class: 'gridjs-td num' } : undefined,
+      formatter: cell => cell.url ? gridjs.h('a', { href: cell.url }, cell.text) : cell.text,
+    }));
+    gridColumns.push({
+      id: 'detail', name: 'Detail', sort: false,
+      formatter: index => gridjs.h('button', { type: 'button', class: 'rv-open', onClick: () => show(records[index]) }, 'Detail'),
+    });
+
+    const grid = new gridjs.Grid({
+      columns: gridColumns,
+      data: rowsOf(records),
+      sort: true,
+      pagination: { limit: pageSize, summary: true },
+      language: { pagination: { previous: 'Previous', next: 'Next', showing: 'Showing', of: 'of', to: 'to', results: () => 'results' }, noRecordsFound: 'No result matches these filters.' },
+    });
+    grid.render(host);
+
+    function show(r) {
+      detail.replaceChildren();
+      const close = el('button', 'Close', 'rv-close');
+      close.type = 'button';
+      close.onclick = () => { detail.hidden = true; };
+      const head = el('div', null, 'rv-detail-head');
+      head.append(el('h3', r.model.name + ' · ' + r.metric), close);
+      detail.append(head, detailPanel(r, columns));
+      detail.hidden = false;
+    }
+
+    function refresh() {
+      const shown = records.filter(matches);
+      grid.updateConfig({ data: rowsOf(shown) }).forceRender();
+      count.textContent = shown.length === records.length ? records.length + ' results' : shown.length + ' of ' + records.length + ' results';
+    }
+
+    // One filter box for each column. A box keeps rows whose cell text contains the box text, ignoring case.
+    for (const c of columns) {
+      const label = el('label', null, 'rv-filter');
+      const input = el('input');
+      input.type = 'search';
+      input.placeholder = 'Filter';
+      input.setAttribute('aria-label', 'Filter ' + c.name);
+      input.addEventListener('input', () => { state[c.id] = input.value.trim().toLowerCase(); refresh(); });
+      label.append(el('span', c.name), input);
+      filters.append(label);
+    }
+    count.textContent = records.length + ' results';
+    return { grid, refresh, show };
+  }
+
+  window.ResultsViewer = { mount, COLUMNS, valueText, nText, spreadText };
+})();
