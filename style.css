@@ -550,6 +550,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 
 /* Sort menu, beside the name filter */
 .sortby { display: flex; align-items: center; gap: .4rem; font-size: .86rem; color: var(--muted); }
+.sortby[hidden] { display: none; }
 .sortby select { height: 34px; font: inherit; font-size: .86rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0 .6rem; }
 
 /* Entry page */
