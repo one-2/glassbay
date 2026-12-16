@@ -274,7 +274,8 @@ function entryLinks(links) {
     const metrics = [...byMetric].sort((x, y) => y[1].length - x[1].length || x[0].localeCompare(y[0])).slice(0, 3);
     for (const [name, records] of metrics) {
       const { direction, top } = bestThree(records);
-      const unit = (records.find(r => r.unit) || {}).unit;
+      const units = new Set(records.map(r => r.unit || ''));
+      const unit = units.size === 1 ? [...units][0] : ''; // a unit shows only when every record shares it
       const note = [unit, direction === 'better' ? 'higher is better' : direction === 'worse' ? 'lower is better' : ''].filter(Boolean).join(' · ');
       const title = el('p', name, 'metric-title');
       if (note) title.append(el('span', note, 'metric-note'));
