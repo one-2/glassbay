@@ -19,11 +19,11 @@
   "links": {
     "Code": "https://github.com/wang-yanting/AgentWatcher",
     "Paper": "https://arxiv.org/abs/2604.01194",
-    "Weights": "https://huggingface.co/securellmsys/agentwatcher-qwen3-4b-instruct-2507"
+    "Weights": "https://huggingface.co/SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507"
   },
   "name": "AgentWatcher",
   "params": null,
-  "setup": "The public reproduction code requires Python 3.10+ and CUDA GPUs for the backend LLM. Its default trained monitor is the PEFT LoRA adapter securellmsys/agentwatcher-qwen3-4b-instruct-2507; launchers cover long-context tests, AgentDojo/AgentDyn and InjecAgent.",
+  "setup": "The public reproduction code requires Python 3.10+ and CUDA GPUs for the backend LLM. Its default trained monitor is the PEFT LoRA adapter SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507; launchers cover long-context tests, AgentDojo/AgentDyn and InjecAgent.",
   "source": {
     "authors": [
       "Yanting Wang",
@@ -50,7 +50,7 @@
       "weights": "open",
       "name": "AgentWatcher monitor (Qwen3-4B-Instruct-2507 LoRA adapter)",
       "provider": "SecureLLMSys",
-      "hf_id": "securellmsys/agentwatcher-qwen3-4b-instruct-2507"
+      "hf_id": "SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507"
     }
   ]
 }

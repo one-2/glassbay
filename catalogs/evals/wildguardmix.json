@@ -26,7 +26,7 @@
   },
   "details": {
     "scoring": "human",
-    "access": "public",
+    "access": "gated",
     "item_format": "open-ended",
     "measures": "mixed",
     "rows": 92000,

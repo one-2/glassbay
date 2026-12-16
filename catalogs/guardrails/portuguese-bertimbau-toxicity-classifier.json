@@ -23,9 +23,8 @@
   "evidence": "On the model card's 20,000-example evaluation confusion matrix, accuracy is 0.8909 (17,819/20,000 diagonal), macro F1 is 0.5992, precision is 0.6513 and recall is 0.5702. Evaluation results: \"f1 macro: 0.5992\".",
   "limitation": "The card covers Portuguese only and reports no independent evaluation or results for other languages or domains.",
   "links": {
-    "Paper": "https://arxiv.org/abs/2603.03543",
     "Weights": "https://huggingface.co/Polygl0t/portuguese-bertimbau-toxicity-classifier",
-    "Dataset": "https://huggingface.co/Polygl0t/portuguese-toxicity-qwen-annotations"
+    "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations"
   },
   "details": {
     "deployment": "open-weights",
@@ -46,17 +45,7 @@
   ],
   "source": {
     "evaluator": "developer",
-    "authors": [
-      "Nicholas Kluge Corrêa",
-      "Aniket Sen",
-      "Shiza Fatimah",
-      "Sophia Falk",
-      "Lennard Landgraf",
-      "Julia Kastner",
-      "Lucie Flek"
-    ],
     "organisation": "Polygl0t",
-    "published": "2026-03-03",
-    "publication": "preprint"
+    "publication": "unknown"
   }
 }

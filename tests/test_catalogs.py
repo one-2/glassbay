@@ -475,3 +475,21 @@ class Vendor(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArxivCitations(unittest.TestCase):
+    """Issue 51. Each cited arXiv id needs a title in tests/arxiv_titles.json.
+    Add the id with its title after you read the abstract and confirm it describes the entry.
+    The test makes no network call."""
+
+    def test_every_cited_arxiv_id_is_checked(self):
+        import re
+        titles = json.loads((Path(__file__).parent / "arxiv_titles.json").read_text())
+        missing = set()
+        for group in entries().values():
+            for entry in group:
+                for url in (entry.get("links") or {}).values():
+                    m = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", url)
+                    if m and m.group(1) not in titles:
+                        missing.add((entry["id"], m.group(1)))
+        self.assertFalse(missing, "arXiv ids with no checked title: %s" % sorted(missing))
