@@ -71,7 +71,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; }
 .top header nav a { font-size: .9rem; text-decoration: none; color: var(--forest-muted); padding-block: .75rem; }
 .top header nav a:hover, .top header nav [aria-current] { color: var(--forest-ink); }
 body:not(.home) > .top { position: sticky; top: 0; z-index: 20; overflow: visible; }
-body:not(.home) > .top > header { min-height: 68px; }
 .eyebrow { color: var(--disc); margin: 0 0 1.25rem; }
 h1 em { font-weight: 400; color: var(--disc); }
 .button {

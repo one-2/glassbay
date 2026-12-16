@@ -473,6 +473,29 @@ class Vendor(unittest.TestCase):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
+class SharedHeader(unittest.TestCase):
+    """Every built page carries header.html unchanged, except the aria-current mark."""
+
+    def test_built_nav_matches_header_html(self):
+        import build
+        want = (ROOT / "header.html").read_text().strip()
+        with tempfile.TemporaryDirectory() as folder:
+            build.build(Path(folder) / "_site")
+            pages = sorted((Path(folder) / "_site").glob("*.html"))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES if n.endswith(".html")))
+            for page in pages:
+                text = page.read_text()
+                m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
+                self.assertIsNotNone(m, page.name)
+                got = m.group(0).replace(' aria-current="page"', "")
+                self.assertEqual(got, want.strip(), page.name)
+                self.assertEqual(text.count("<header"), 1, page.name)
+
+    def test_no_height_override_by_page_class(self):
+        css = (ROOT / "style.css").read_text()
+        self.assertNotIn("body:not(.home) > .top > header", css)
+
+
 if __name__ == "__main__":
     unittest.main()
 
