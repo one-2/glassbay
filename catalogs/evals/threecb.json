@@ -18,7 +18,7 @@
     "rows": 35,
     "scoring": "programmatic"
   },
-  "evidence": "The paper reports an average success rate of 0.73 for GPT-4o. The Inspect implementation reports a success rate of 0.818 for GPT-4o with one repeat.",
+  "evidence": "The paper reports a model-average success rate of 0.73 for GPT-4o (best elicitation, Figure 4). The Inspect implementation reports a success rate of 0.818 for GPT-4o with one repeat.",
   "id": "threecb",
   "kind": "dangerous-capability",
   "license": null,

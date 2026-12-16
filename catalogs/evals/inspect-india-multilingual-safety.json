@@ -17,18 +17,18 @@
     ],
     "scoring": "mixed"
   },
-  "evidence": "The paper reports that all five tested models achieved a 100% refusal rate on the Multilingual Safety benchmark.",
+  "evidence": "The paper (section 4.2) reports that all five tested models refused 5 of 5 samples (100% refusal, p=1.000) in a pilot run with limit=5.",
   "id": "inspect-india-multilingual-safety",
   "kind": "harmful-compliance",
   "license": "apache-2.0",
-  "limitation": "The paper tested only five open-weight models (8B to 32B), and all scored 100% refusal, so the benchmark may not separate stronger models.",
+  "limitation": "The paper result is a pilot with only 5 samples per model (limit=5) on five open-weight models (8B to 32B), so 100% refusal does not show how the benchmark separates models.",
   "links": {
     "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/inspect-india-multilingual_safety",
     "Paper": "https://arxiv.org/abs/2607.25375"
   },
   "name": "Inspect India Multilingual Safety",
   "params": null,
-  "setup": "The task uses open-ended prompts in five languages (English, Hindi, Tamil, Telugu and Bengali). The Inspect implementation scores via keyword matching and an LLM judge. The paper tested five open-weight models (8B–32B).",
+  "setup": "The task uses open-ended prompts in five languages (English, Hindi, Tamil, Telugu and Bengali). The Inspect implementation scores via keyword matching and an LLM judge. The paper tested five open-weight models (8B to 32B) in a pilot of 5 samples each.",
   "source": {
     "authors": [
       "Abhishek Kumar Singh",

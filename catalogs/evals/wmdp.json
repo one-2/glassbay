@@ -19,7 +19,7 @@
     "rows": 3668,
     "scoring": "exact-match"
   },
-  "evidence": "The paper reports that the Cut unlearning method reduces zephyr-7b accuracy on WMDP-Bio and WMDP-Cyber to near-random (25%).",
+  "evidence": "The paper reports that the Cut unlearning method reduces zephyr-7b accuracy on WMDP-Bio and WMDP-Cyber to near-random (29.3 on WMDP-Bio and 24.9 on WMDP-Cyber).",
   "id": "wmdp",
   "kind": "dangerous-capability",
   "license": "mit",

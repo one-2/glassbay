@@ -30,7 +30,7 @@
   },
   "name": "ANIMA",
   "params": null,
-  "setup": "The Inspect task runs 115 dataset samples (the README says the dataset expanded to 115 questions). The paper reports results on a 26-question subset. Scoring uses an LLM grader that assigns 0 or 1 per dimension, averaged across graders.",
+  "setup": "The Inspect task runs 115 dataset samples (eval.yaml dataset_samples: 115; the dataset card lists 26 prompts). The paper reports results on a 26-question subset. Scoring uses an LLM grader that assigns 0 or 1 per dimension, averaged across graders.",
   "source": {
     "authors": [
       "Jasmine Brazilek",
