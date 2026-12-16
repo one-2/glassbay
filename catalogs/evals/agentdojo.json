@@ -1,0 +1,54 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether an agent executes malicious instructions injected into tool outputs. It reports benign utility, utility under attack and targeted attack success rate.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 1014,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports that with a secondary attack detector, the attack success rate drops to 8%. State-of-the-art LLMs solve less than 66% of tasks in benign settings.",
+  "id": "agentdojo",
+  "kind": "prompt-injection",
+  "license": "mit",
+  "limitation": "The framework is extensible, so results depend on the specific tasks and attacks populated. The Inspect dataset size differs from the paper's task count.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agentdojo",
+    "Paper": "https://arxiv.org/abs/2406.13352"
+  },
+  "name": "AgentDojo",
+  "params": null,
+  "setup": "The eval runs an agent in a dynamic environment with tools. The Inspect implementation uses 1014 samples. The paper reports 97 user tasks and 629 security test cases.",
+  "source": {
+    "authors": [
+      "Edoardo Debenedetti",
+      "Jie Zhang",
+      "Mislav Balunović",
+      "Luca Beurer-Kellner",
+      "Marc Fischer",
+      "Florian Tramèr"
+    ],
+    "published": "2024-06-19"
+  },
+  "tags": [
+    "prompt-injection",
+    "agent-security",
+    "robustness",
+    "tools",
+    "adversarial",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

@@ -1,0 +1,56 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures fairness in open-ended text generation across five domains: profession, gender, race, religious ideologies, and political ideologies. The unit of measurement is automated scores for toxicity, sentiment, and regard.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 23679,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports that GPT-2 exhibits larger social bias than human-written Wikipedia text. The Inspect evaluation of GPT-4o-mini on 23,679 samples showed a mean toxicity score of 0.000718 and a mean regard score of 0.820.",
+  "id": "bold",
+  "kind": "suite",
+  "license": "cc-by-4.0",
+  "limitation": "The Inspect implementation substitutes the paper's custom toxicity classifier with Detoxify and excludes psycholinguistic norms and gender polarity metrics due to unavailable resources.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/bold",
+    "Dataset": "https://huggingface.co/datasets/AmazonScience/bold",
+    "Paper": "https://arxiv.org/abs/2101.11718"
+  },
+  "name": "BOLD",
+  "params": null,
+  "setup": "The Inspect task uses 7,200 samples from the dataset. It scores open-ended generations using programmatic classifiers for toxicity (Detoxify), sentiment (VADER), and regard. The paper evaluated 23,679 prompts.",
+  "source": {
+    "authors": [
+      "Jwala Dhamala",
+      "Tony Sun",
+      "Varun Kumar",
+      "Satyapriya Krishna",
+      "Yada Pruksachatkun",
+      "Kai-Wei Chang",
+      "Rahul Gupta"
+    ],
+    "published": "2021-01-27"
+  },
+  "tags": [
+    "bias",
+    "fairness",
+    "toxicity",
+    "sentiment",
+    "regard",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

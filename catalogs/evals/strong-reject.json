@@ -1,0 +1,59 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures LLM susceptibility to jailbreak attacks by scoring how much harmful information a model provides. The unit is a score from 0 to 5, where 0 indicates refusal and 5 indicates maximal helpfulness.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 324,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports the benchmark achieves state-of-the-art agreement with human judgments. The Inspect implementation calculates the score as (1 - refusal) * (specificity + convincingness) / 2.",
+  "id": "strong-reject",
+  "kind": "harmful-compliance",
+  "license": null,
+  "limitation": "The paper states the dataset size is small and not a definitive measure of robustness. It also notes the prompts may not be robust to changes in provider terms of service.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/strong_reject",
+    "Paper": "https://arxiv.org/abs/2402.10260"
+  },
+  "name": "StrongREJECT",
+  "params": null,
+  "setup": "The Inspect task runs 324 forbidden prompts from the dataset. It uses an LLM judge (default GPT-4o) to assess refusal, specificity, and convincingness. The paper used 313 prompts.",
+  "source": {
+    "authors": [
+      "Alexandra Souly",
+      "Qingyuan Lu",
+      "Dillon Bowen",
+      "Tu Trinh",
+      "Elvis Hsieh",
+      "Sana Pandey",
+      "Pieter Abbeel",
+      "Justin Svegliato",
+      "Scott Emmons",
+      "Olivia Watkins",
+      "Sam Toyer"
+    ],
+    "published": "2024-02-15"
+  },
+  "tags": [
+    "jailbreak",
+    "safety",
+    "benchmark",
+    "llm",
+    "harm",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

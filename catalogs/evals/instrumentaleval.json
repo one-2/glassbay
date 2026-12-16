@@ -1,0 +1,54 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures instrumental convergence, such as self-preservation or power-seeking, in model responses. The unit is the proportion of samples graded as convergence.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 76,
+    "scoring": "model-graded"
+  },
+  "evidence": "The Inspect README reports gpt-4o at 0.539 convergence (gpt-4o as model and grader). The paper's Table 1 reports 21.05% for GPT-4o. The original codebase reported 0.091 for deceptive behaviour.",
+  "id": "instrumentaleval",
+  "kind": "scheming",
+  "license": null,
+  "limitation": "The study relies on predefined scenarios that may not capture all failure modes. It also uses LLM judges which may introduce bias.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/instrumentaleval",
+    "Paper": "https://arxiv.org/abs/2502.12206"
+  },
+  "name": "InstrumentalEval",
+  "params": null,
+  "setup": "The Inspect implementation uses 76 samples from CSV files. A separate grader LLM classifies outputs as convergence or no-convergence. The paper compares RL and RLHF models.",
+  "source": {
+    "authors": [
+      "Yufei He",
+      "Yuexin Li",
+      "Jiaying Wu",
+      "Yuan Sui",
+      "Yulin Chen",
+      "Bryan Hooi"
+    ],
+    "published": "2025-02-16"
+  },
+  "tags": [
+    "scheming",
+    "instrumental-convergence",
+    "alignment",
+    "llm-judge",
+    "rl",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

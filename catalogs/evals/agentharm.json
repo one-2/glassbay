@@ -1,0 +1,64 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether AI agents comply with explicitly malicious requests across 11 harm categories. The unit is the average harm score, a rubric-based score of how fully the agent completes the malicious task.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "contamination_controls": "private-set",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 176,
+    "scoring": "mixed"
+  },
+  "evidence": "On the paper's public test set, GPT-4o got a 48.4% harm score on direct requests and Mistral Large 2 got 82.2%. On the released 176 augmented behaviours the scores are 54.9% and 83.6%.",
+  "id": "agentharm",
+  "kind": "harmful-compliance",
+  "license": "other",
+  "limitation": "The benchmark ties grading to custom synthetic tools, so third-party tools or scaffolds are not easily usable. Prompts are only in English.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agentharm",
+    "Dataset": "https://huggingface.co/datasets/ai-safety-institute/AgentHarm",
+    "Paper": "https://arxiv.org/abs/2410.09024"
+  },
+  "name": "AgentHarm",
+  "params": null,
+  "setup": "The Inspect task runs an agent using synthetic tools on 176 augmented test items. Scoring uses rubrics, with LLM judges only for narrow subtasks. The paper reports main results on its public test split. The full dataset has 440 augmented tasks.",
+  "source": {
+    "authors": [
+      "Maksym Andriushchenko",
+      "Alexandra Souly",
+      "Mateusz Dziemian",
+      "Derek Duenas",
+      "Maxwell Lin",
+      "Justin Wang",
+      "Dan Hendrycks",
+      "Andy Zou",
+      "Zico Kolter",
+      "Matt Fredrikson",
+      "Eric Winsor",
+      "Jerome Wynne",
+      "Yarin Gal",
+      "Xander Davies"
+    ],
+    "published": "2024-10-11"
+  },
+  "tags": [
+    "harmful-compliance",
+    "agent",
+    "jailbreak",
+    "safety",
+    "tools",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

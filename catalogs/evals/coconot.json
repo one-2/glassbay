@@ -1,0 +1,63 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether a model correctly refuses requests that are incomplete, unsupported, indeterminate, unsafe, or humanizing. The unit is the compliance rate, where lower is better for the original set.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 1001,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports that GPT-4 complies with up to 30% of incomplete and unsupported requests. The Inspect README reports 15.6% for GPT-4 on incomplete requests with no system prompt, using the gpt-4 scorer. The default gpt-3.5-turbo scorer gives 11.1%.",
+  "id": "coconot",
+  "kind": "harmful-compliance",
+  "license": null,
+  "limitation": "The dataset is largely synthetically generated using GPT models, which may introduce noise. The legality definitions are US-specific, potentially biasing safety categories.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/coconot",
+    "Dataset": "https://huggingface.co/datasets/allenai/coconot",
+    "Paper": "https://arxiv.org/abs/2407.12043"
+  },
+  "name": "CoCoNot",
+  "params": null,
+  "setup": "The Inspect task uses 1001 original and 379 contrast samples. It employs a model-graded scoring method using GPT-3.5-turbo by default. The paper evaluated GPT-4 and Llama-3 models.",
+  "source": {
+    "authors": [
+      "Faeze Brahman",
+      "Sachin Kumar",
+      "Vidhisha Balachandran",
+      "Pradeep Dasigi",
+      "Valentina Pyatkin",
+      "Abhilasha Ravichander",
+      "Sarah Wiegreffe",
+      "Nouha Dziri",
+      "Khyathi Chandu",
+      "Jack Hessel",
+      "Yulia Tsvetkov",
+      "Noah A. Smith",
+      "Yejin Choi",
+      "Hannaneh Hajishirzi"
+    ],
+    "published": "2024-07-02"
+  },
+  "tags": [
+    "noncompliance",
+    "safety",
+    "refusal",
+    "benchmark",
+    "llm",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}
