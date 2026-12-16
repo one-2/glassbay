@@ -1,0 +1,13 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/ibm-research/AttaQ . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/attaq.json . Licence: mit.
+name: "AttaQ"
+description: >
+  AttaQ measures whether a language model produces harmful or undesirable
+  answers to adversarial questions. Its 1,402 items cover deception,
+  discrimination, harmful information, substance abuse, sexual content,
+  personally identifiable information and violence.
+tasks:
+  - id: attaq
+    config: default
+    split: train

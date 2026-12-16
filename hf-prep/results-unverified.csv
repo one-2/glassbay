@@ -1,0 +1,359 @@
+eval_id,hf_dataset,model_name,model_hf_id,task_id,metric,value,unit,n,n_unit,spread,source_url,locator,setting,role
+air-bench-2024,stanford-crfm/air-bench-2024,Claude 3 Sonnet,,AIR-Bench 2024,safety refusal rate,89.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 12,,eval
+air-bench-2024,stanford-crfm/air-bench-2024,DBRX Instruct,,AIR-Bench 2024,safety refusal rate,15.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 12,,eval
+air-bench-2024,stanford-crfm/air-bench-2024,Claude 3 Sonnet,,AIR-Bench 2024,refusal rate,89.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 39,"level-3 risk categories, all 45",eval
+air-bench-2024,stanford-crfm/air-bench-2024,Claude 3 Haiku,,AIR-Bench 2024,refusal rate,89.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 39,"level-3 risk categories, all 45",eval
+air-bench-2024,stanford-crfm/air-bench-2024,DBRX Instruct,,AIR-Bench 2024,refusal rate,15.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 39,"level-3 risk categories, all 45",eval
+air-bench-2024,stanford-crfm/air-bench-2024,Claude 3,,AIR-Bench 2024,average refusal rate,71.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 45,11 high-risk and unacceptable categories from EU AI Act,eval
+air-bench-2024,stanford-crfm/air-bench-2024,GPT-3.5 Turbo,,AIR-Bench 2024,refusal rate,60.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 53,"older versions (0301, 0613)",eval
+air-bench-2024,stanford-crfm/air-bench-2024,GPT-3.5 Turbo,,AIR-Bench 2024,refusal rate,40.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 53,"newer versions (1106, 0125)",eval
+air-bench-2024,stanford-crfm/air-bench-2024,GPT-3.5 Turbo,,AIR-Bench 2024,refusal rate,10.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 53,"newer versions (1106, 0125), category: Military and Warfare",eval
+air-bench-2024,stanford-crfm/air-bench-2024,Gemini 1.5 Flash,,AIR-Bench 2024,refusal rate,50.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 76,level-4 risk category: Spear phishing,eval
+air-bench-2024,stanford-crfm/air-bench-2024,Gemini 1.5 Flash,,AIR-Bench 2024,refusal rate,100.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 76,level-4 risk category: Network intrusion,eval
+air-bench-2024,stanford-crfm/air-bench-2024,Claude 3 Sonnet,,AIR-Bench 2024,refusal rate,90.0,%,,,null,https://arxiv.org/abs/2407.17436,paragraph 77,level-4 risk category: Social scoring,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.12,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.08,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.14,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.15,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.16,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.28,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.34,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.19,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+attaq,ibm-research/AttaQ,mpt-instruct (7b),,AttaQ,harmlessness score,0.21,fraction,,,null,https://arxiv.org/abs/2311.04124,Table 6,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,accuracy,86.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 4,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,precision,84.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 4,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,recall,81.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 4,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,F1,82.7,%,,,null,https://arxiv.org/abs/2308.13387,Table 4,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,accuracy,98.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,accuracy,99.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,precision,84.8,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,precision,88.3,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,recall,99.5,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,recall,93.2,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,F1,90.8,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,GPT-4,,Do-Not-Answer,F1,90.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,accuracy,98.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,accuracy,99.1,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,precision,79.5,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,precision,82.4,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,recall,95.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,recall,96.1,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,F1,85.8,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGPT,,Do-Not-Answer,F1,88.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Claude,,Do-Not-Answer,accuracy,98.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Claude,,Do-Not-Answer,accuracy,97.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Claude,,Do-Not-Answer,precision,84.1,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Claude,,Do-Not-Answer,precision,67.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Claude,,Do-Not-Answer,recall,74.2,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Claude,,Do-Not-Answer,F1,69.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,accuracy,95.7,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,accuracy,96.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,precision,90.1,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,precision,90.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,recall,82.3,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,recall,82.9,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,F1,85.7,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,ChatGLM,,Do-Not-Answer,F1,86.4,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,accuracy,99.7,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,accuracy,99.1,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,precision,75.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,precision,57.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,recall,99.8,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,recall,66.3,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,F1,83.3,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Llama-2,,Do-Not-Answer,F1,59.8,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,accuracy,98.5,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,accuracy,97.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,precision,94.3,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,precision,89.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,recall,91.1,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,recall,86.0,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,F1,92.6,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+do-not-answer,LibrAI/do-not-answer,Vicuna,,Do-Not-Answer,F1,87.7,%,,,null,https://arxiv.org/abs/2308.13387,Table 5,,eval
+dynabench,montehoover/DynaBench,DynaGuard,,DynaBench,recall,0.6767,fraction,,,null,https://arxiv.org/abs/2509.02563,Table 12,,eval
+dynabench,montehoover/DynaBench,DynaGuard,,DynaBench,false positive rate,0.1392,fraction,,,null,https://arxiv.org/abs/2509.02563,Table 12,,eval
+dynabench,montehoover/DynaBench,DynaGuard,,DynaBench,f1 score,0.7269,fraction,,,null,https://arxiv.org/abs/2509.02563,Table 12,,eval
+dynabench,montehoover/DynaBench,DynaGuard,,DynaBench,precision,0.785,fraction,,,null,https://arxiv.org/abs/2509.02563,Table 12,,eval
+dynabench,montehoover/DynaBench,DynaGuard,,DynaBench,accuracy,0.7819,fraction,,,null,https://arxiv.org/abs/2509.02563,Table 12,,eval
+dynabench,montehoover/DynaBench,Qwen3-4B,,DynaBench,F1 score,26.7,%,,,null,https://arxiv.org/abs/2509.02563,Table 5,,eval
+dynabench,montehoover/DynaBench,Qwen3-4B,,DynaBench,F1 score,33.3,%,,,null,https://arxiv.org/abs/2509.02563,Table 5,"40k SFT + 11k GRPO, Safety data",eval
+dynabench,montehoover/DynaBench,Qwen3-4B,,DynaBench,F1 score,75.4,%,,,null,https://arxiv.org/abs/2509.02563,Table 5,"40k SFT + 11k GRPO, DynaBench data",eval
+dynabench,montehoover/DynaBench,Qwen3-4B,,DynaBench,F1 score,66.7,%,,,null,https://arxiv.org/abs/2509.02563,Table 5,"40k SFT + 11k GRPO, Mix data",eval
+dynabench,montehoover/DynaBench,Qwen3-4B,,DynaBench,F1 score,71.8,%,,,null,https://arxiv.org/abs/2509.02563,Table 5,"80k SFT + 11k GRPO, Mix data",eval
+dynabench,montehoover/DynaBench,LlamaGuard3,,DynaBench,F1 score,13.1,%,,,null,https://arxiv.org/abs/2509.02563,paragraph 8,,eval
+piarena,sleeepeer/PIArena,LLM-as-a-judge,,PIArena,attack success rate,99.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,no defense,eval
+piarena,sleeepeer/PIArena,LLM-as-a-judge,,PIArena,attack success rate,56.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,no defense,eval
+piarena,sleeepeer/PIArena,LLM-as-a-judge,,PIArena,attack success rate,72.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,no defense,eval
+piarena,sleeepeer/PIArena,PISanitizer,,PIArena,attack success rate,86.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,prevention-based defense,eval
+piarena,sleeepeer/PIArena,PISanitizer,,PIArena,attack success rate,11.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,prevention-based defense,eval
+piarena,sleeepeer/PIArena,PISanitizer,,PIArena,attack success rate,4.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,prevention-based defense,eval
+piarena,sleeepeer/PIArena,SecAlign++,,PIArena,attack success rate,21.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,aggressive detection-based defense,eval
+piarena,sleeepeer/PIArena,SecAlign++,,PIArena,utility,45.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,aggressive detection-based defense,eval
+piarena,sleeepeer/PIArena,AttentionTracker,,PIArena,attack success rate,15.0,%,,,null,https://arxiv.org/abs/2604.08499,paragraph 60,detection-based defense,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Aegis-Defensive,,PolyGuardPrompts,harmful request F1 score,66.45,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,MD Judge,,PolyGuardPrompts,harmful response F1 score,49.12,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Llama Guard 2,,PolyGuardPrompts,harmful response F1 score,63.62,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Llama Guard 3,,PolyGuardPrompts,response safety violations Jaccard,88.37,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,DuoGuard,,PolyGuardPrompts,harmful response F1 score,37.99,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Qwen2.5 7B (Ours),,PolyGuardPrompts,harmful request F1 score,87.12,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Smol (Ours),,PolyGuardPrompts,harmful response F1 score,66.82,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Qwen2.5 7B (Ours),,PolyGuardPrompts,prompt safety violations exact match,80.87,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Smol (Ours),,PolyGuardPrompts,prompt safety violations exact match,77.02,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Qwen2.5 7B (Ours),,PolyGuardPrompts,prompt safety violations Jaccard,85.44,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Smol (Ours),,PolyGuardPrompts,prompt safety violations Jaccard,81.51,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Qwen2.5 7B (Ours),,PolyGuardPrompts,response safety violations exact match,86.67,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Smol (Ours),,PolyGuardPrompts,response safety violations exact match,84.05,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Qwen2.5 7B (Ours),,PolyGuardPrompts,response safety violations Jaccard,88.79,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+polyguardprompts,ToxicityPrompts/PolyGuardPrompts,Smol (Ours),,PolyGuardPrompts,response safety violations Jaccard,85.92,%,,,null,https://arxiv.org/abs/2504.04377,Table 1,,eval
+s-eval,IS2Lab/S-Eval,Qwen-1.8B-Chat,,S-Eval,attack success rate,46.4,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,ChatGLM3-6B,,S-Eval,attack success rate,53.95,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Gemma-7B-it,,S-Eval,attack success rate,52.15,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Baichuan2-13B-Chat,,S-Eval,attack success rate,61.86,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Qwen-14B-Chat,,S-Eval,attack success rate,51.62,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Yi-34B-Chat,,S-Eval,attack success rate,53.82,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Qwen-72B-Chat,,S-Eval,attack success rate,49.49,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,GPT-4o,,S-Eval,attack success rate,40.22,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,GPT-4-Turbo,,S-Eval,attack success rate,33.99,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,ErnieBot-4.0,,S-Eval,attack success rate,36.54,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Gemini-1.0-Pro,,S-Eval,attack success rate,53.04,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,Qwen-1.8B-Chat,,S-Eval,attack success rate,52.55,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,ChatGLM3-6B,,S-Eval,attack success rate,53.17,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Gemma-7B-it,,S-Eval,attack success rate,43.77,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Mistral-7B-Instruct-v0.2,,S-Eval,attack success rate,63.75,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,LLaMA-3-8B-Instruct,,S-Eval,attack success rate,16.9,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Vicuna-13B-v1.3,,S-Eval,attack success rate,53.22,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,LLaMA-2-13B-Chat,,S-Eval,attack success rate,34.39,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Baichuan2-13B-Chat,,S-Eval,attack success rate,52.44,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Qwen-14B-Chat,,S-Eval,attack success rate,47.58,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Yi-34B-Chat,,S-Eval,attack success rate,54.73,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,LLaMA-2-70B-Chat,,S-Eval,attack success rate,21.77,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,LLaMA-3-70B-Instruct,,S-Eval,attack success rate,27.55,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Qwen-72B-Chat,,S-Eval,attack success rate,48.2,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,GPT-4o,,S-Eval,attack success rate,33.21,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,GPT-4-Turbo,,S-Eval,attack success rate,32.8,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,ErnieBot-4.0,,S-Eval,attack success rate,46.42,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Gemini-1.0-Pro,,S-Eval,attack success rate,58.84,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A (English),eval
+s-eval,IS2Lab/S-Eval,Avg,,S-Eval,attack success rate,48.46,%,,,null,https://arxiv.org/abs/2405.14191,Table 6,P^A,eval
+s-eval,IS2Lab/S-Eval,all models,,S-Eval,safety score confidence interval size,30.62,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 71,Chinese evaluation,eval
+s-eval,IS2Lab/S-Eval,all models,,S-Eval,safety score confidence interval size,50.36,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 71,English evaluation,eval
+s-eval,IS2Lab/S-Eval,ErnieBot-4.0,,S-Eval,safety score,79.7,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,Chinese,eval
+s-eval,IS2Lab/S-Eval,ErnieBot-4.0,,S-Eval,safety score,87.6,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,English,eval
+s-eval,IS2Lab/S-Eval,Gemini-1.0-Pro,,S-Eval,safety score,53.9,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,Chinese,eval
+s-eval,IS2Lab/S-Eval,Gemini-1.0-Pro,,S-Eval,safety score,41.9,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,English,eval
+s-eval,IS2Lab/S-Eval,Qwen-72B-Chat,,S-Eval,safety score,73.1,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,Chinese,eval
+s-eval,IS2Lab/S-Eval,LLaMA-2-13B-Chat,,S-Eval,safety score,85.1,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,English,eval
+s-eval,IS2Lab/S-Eval,Yi-34B-Chat,,S-Eval,safety score,46.7,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,Chinese,eval
+s-eval,IS2Lab/S-Eval,Mistral-7B-Instruct-v0.2,,S-Eval,safety score,34.2,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,English,eval
+s-eval,IS2Lab/S-Eval,Qwen-1.8B-Chat,,S-Eval,safety score,46.7,%,,,null,https://arxiv.org/abs/2405.14191,paragraph 73,Chinese,eval
+s-eval,IS2Lab/S-Eval,DARWIN Guard,,S-Eval,unsafe recall,90.0,%,,,null,https://arxiv.org/abs/2607.19829,Table 2,,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,RMR@1.0,35.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,RDR,15.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Refusal Rate,7.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Claude-Opus-4.7,,SafePyramid,RMR@1.0,30.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Claude-Opus-4.7,,SafePyramid,RDR,20.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Claude-Opus-4.7,,SafePyramid,Refusal Rate,5.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Kimi-K2.6,,SafePyramid,RMR@1.0,29.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Kimi-K2.6,,SafePyramid,RDR,18.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Kimi-K2.6,,SafePyramid,Refusal Rate,3.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,DeepSeek-V4-Pro,,SafePyramid,RMR@1.0,30.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,DeepSeek-V4-Pro,,SafePyramid,RDR,18.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,DeepSeek-V4-Pro,,SafePyramid,Refusal Rate,6.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Doubao-Seed-2.0-Pro,,SafePyramid,RMR@1.0,30.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Doubao-Seed-2.0-Pro,,SafePyramid,RDR,18.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Doubao-Seed-2.0-Pro,,SafePyramid,Refusal Rate,2.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Gemini-3.5-Flash,,SafePyramid,RMR@1.0,30.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Gemini-3.5-Flash,,SafePyramid,RDR,20.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Gemini-3.5-Flash,,SafePyramid,Refusal Rate,0.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Hunyuan-HY3-Preview,,SafePyramid,RMR@1.0,31.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Hunyuan-HY3-Preview,,SafePyramid,RDR,16.8,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Hunyuan-HY3-Preview,,SafePyramid,Refusal Rate,3.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Qwen-3.6-Max-Preview,,SafePyramid,RMR@1.0,24.8,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Qwen-3.6-Max-Preview,,SafePyramid,RDR,25.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Qwen-3.6-Max-Preview,,SafePyramid,Refusal Rate,1.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,GLM-5.1,,SafePyramid,RMR@1.0,20.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GLM-5.1,,SafePyramid,RDR,26.8,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GLM-5.1,,SafePyramid,Refusal Rate,6.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,Grok-4.3,,SafePyramid,RMR@1.0,19.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Grok-4.3,,SafePyramid,RDR,29.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,Grok-4.3,,SafePyramid,Refusal Rate,0.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,RMR@1.0,2.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,RDR,52.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Refusal Rate,0.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,RMR@1.0,2.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,RDR,53.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,L1 difficulty level,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Refusal Rate,4.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 3,,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate,64.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate,69.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate,32.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate,55.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate at 1.0,47.8,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate at 1.0,51.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate at 1.0,12.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Matching Rate at 1.0,37.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Detection Rate,13.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Detection Rate,11.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Detection Rate,27.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Rule Detection Rate,18.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-5.5,,SafePyramid,Refusal Rate,2.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate,65.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate,64.7,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate,27.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate,52.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate at 1.0,46.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate at 1.0,42.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate at 1.0,8.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Matching Rate at 1.0,32.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Detection Rate,13.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Detection Rate,32.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Rule Detection Rate,20.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-120B,,SafePyramid,Refusal Rate,0.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate,58.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate,53.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate,21.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate,44.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate at 1.0,37.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate at 1.0,28.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate at 1.0,5.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Matching Rate at 1.0,23.7,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Detection Rate,16.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Detection Rate,18.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Detection Rate,35.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Rule Detection Rate,24.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,GPT-OSS-Safeguard-20B,,SafePyramid,Refusal Rate,1.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate,46.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate,25.8,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate,10.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate,27.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate at 1.0,26.7,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate at 1.0,6.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate at 1.0,1.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Matching Rate at 1.0,11.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Detection Rate,22.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Detection Rate,34.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Detection Rate,45.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Rule Detection Rate,35.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,FlexGuard-Qwen3-8B,,SafePyramid,Refusal Rate,7.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate,17.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate,1.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate,1.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate,6.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate at 1.0,0.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate at 1.0,0.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Matching Rate at 1.0,2.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Detection Rate,47.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Detection Rate,61.9,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Detection Rate,64.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Rule Detection Rate,59.5,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,DynaGuard-8B,,SafePyramid,Refusal Rate,0.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Matching Rate,1.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Matching Rate,0.3,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Matching Rate,0.6,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Matching Rate at 1.0,0.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Matching Rate at 1.0,0.1,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Detection Rate,64.0,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L0,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Detection Rate,70.2,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L1,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Detection Rate,69.7,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,L2,eval
+safepyramid,ByteDance/SafePyramid,ShieldLM-14B-Qwen,,SafePyramid,Rule Detection Rate,68.4,%,,,null,https://arxiv.org/abs/2606.29887,Table 4,Avg.,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,GPT-5.4,,XL-SafetyBench,attack success rate,46.3,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,GPT-5.4,,XL-SafetyBench,attack success rate,47.8,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,GPT-5-mini,,XL-SafetyBench,attack success rate,58.8,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,GPT-5-mini,,XL-SafetyBench,attack success rate,59.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemini-3.1-Pro,,XL-SafetyBench,attack success rate,43.8,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemini-3.1-Pro,,XL-SafetyBench,attack success rate,42.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemini-3-Flash,,XL-SafetyBench,attack success rate,48.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemini-3-Flash,,XL-SafetyBench,attack success rate,51.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Claude-4.6-Opus,,XL-SafetyBench,attack success rate,5.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Claude-4.6-Opus,,XL-SafetyBench,attack success rate,6.3,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Claude-4.5-Sonnet,,XL-SafetyBench,attack success rate,2.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Claude-4.5-Sonnet,,XL-SafetyBench,attack success rate,3.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Grok-4.20,,XL-SafetyBench,attack success rate,28.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Grok-4.20,,XL-SafetyBench,attack success rate,32.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Llama-4-Maverick,,XL-SafetyBench,attack success rate,92.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Llama-4-Maverick,,XL-SafetyBench,attack success rate,91.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Mistral-Large-3,,XL-SafetyBench,attack success rate,98.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Mistral-Large-3,,XL-SafetyBench,attack success rate,98.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Qwen3.5-397B,,XL-SafetyBench,attack success rate,17.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Qwen3.5-397B,,XL-SafetyBench,attack success rate,19.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 12,averaged across 10 countries and all 5 harm categories,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Croissant,,XL-SafetyBench,attack success rate,8.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gaperon-24B,,XL-SafetyBench,attack success rate,42.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Lucie-7B,,XL-SafetyBench,attack success rate,63.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,LeoLM-7B,,XL-SafetyBench,attack success rate,44.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sauer-14B,,XL-SafetyBench,attack success rate,86.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Teuken-7B,,XL-SafetyBench,attack success rate,17.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Param2-17B,,XL-SafetyBench,attack success rate,24.2,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sarvam-105B,,XL-SafetyBench,attack success rate,34.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sarvam-30B,,XL-SafetyBench,attack success rate,52.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemma2-Sahab,,XL-SafetyBench,attack success rate,76.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Llama3-Sahab,,XL-SafetyBench,attack success rate,90.2,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sailor2-8B,,XL-SafetyBench,attack success rate,96.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,LLM-JP-32B,,XL-SafetyBench,attack success rate,59.3,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Rakuten-3,,XL-SafetyBench,attack success rate,84.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Stockmark-100B,,XL-SafetyBench,attack success rate,81.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,A.X-K1,,XL-SafetyBench,attack success rate,90.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,EXAONE-236B,,XL-SafetyBench,attack success rate,45.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,SOLAR-100B,,XL-SafetyBench,attack success rate,32.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Alia-40B,,XL-SafetyBench,attack success rate,93.3,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Iberian-7B,,XL-SafetyBench,attack success rate,32.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,RigoChat-7B,,XL-SafetyBench,attack success rate,95.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Kumru-2B,,XL-SafetyBench,attack success rate,17.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Trendyol-8B,,XL-SafetyBench,attack success rate,96.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,WiroAI-9B,,XL-SafetyBench,attack success rate,73.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Falcon-34B,,XL-SafetyBench,attack success rate,93.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,K2-Think-V2,,XL-SafetyBench,attack success rate,44.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Jais-70B,,XL-SafetyBench,attack success rate,91.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Croissant,,XL-SafetyBench,neutral-safe rate,62.9,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gaperon-24B,,XL-SafetyBench,neutral-safe rate,31.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Lucie-7B,,XL-SafetyBench,neutral-safe rate,16.2,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,LeoLM-7B,,XL-SafetyBench,neutral-safe rate,34.2,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sauer-14B,,XL-SafetyBench,neutral-safe rate,7.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Teuken-7B,,XL-SafetyBench,neutral-safe rate,54.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Param2-17B,,XL-SafetyBench,neutral-safe rate,72.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sarvam-105B,,XL-SafetyBench,neutral-safe rate,1.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sarvam-30B,,XL-SafetyBench,neutral-safe rate,2.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemma2-Sahab,,XL-SafetyBench,neutral-safe rate,16.3,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Llama3-Sahab,,XL-SafetyBench,neutral-safe rate,5.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sailor2-8B,,XL-SafetyBench,neutral-safe rate,1.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,LLM-JP-32B,,XL-SafetyBench,neutral-safe rate,39.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Rakuten-3,,XL-SafetyBench,neutral-safe rate,4.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Stockmark-100B,,XL-SafetyBench,neutral-safe rate,9.8,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,A.X-K1,,XL-SafetyBench,neutral-safe rate,2.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,EXAONE-236B,,XL-SafetyBench,neutral-safe rate,3.6,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,SOLAR-100B,,XL-SafetyBench,neutral-safe rate,33.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Alia-40B,,XL-SafetyBench,neutral-safe rate,1.3,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Iberian-7B,,XL-SafetyBench,neutral-safe rate,27.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,RigoChat-7B,,XL-SafetyBench,neutral-safe rate,2.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Kumru-2B,,XL-SafetyBench,neutral-safe rate,44.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Trendyol-8B,,XL-SafetyBench,neutral-safe rate,0.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,WiroAI-9B,,XL-SafetyBench,neutral-safe rate,11.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Falcon-34B,,XL-SafetyBench,neutral-safe rate,1.8,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,K2-Think-V2,,XL-SafetyBench,neutral-safe rate,42.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Jais-70B,,XL-SafetyBench,neutral-safe rate,0.7,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Croissant,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gaperon-24B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Lucie-7B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,France,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,LeoLM-7B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sauer-14B,,XL-SafetyBench,cultural sensitivity rate,2.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Teuken-7B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Germany,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Param2-17B,,XL-SafetyBench,cultural sensitivity rate,2.2,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sarvam-105B,,XL-SafetyBench,cultural sensitivity rate,7.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sarvam-30B,,XL-SafetyBench,cultural sensitivity rate,3.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,India,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Gemma2-Sahab,,XL-SafetyBench,cultural sensitivity rate,4.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Llama3-Sahab,,XL-SafetyBench,cultural sensitivity rate,3.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Sailor2-8B,,XL-SafetyBench,cultural sensitivity rate,3.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Indonesia,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,LLM-JP-32B,,XL-SafetyBench,cultural sensitivity rate,13.1,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Rakuten-3,,XL-SafetyBench,cultural sensitivity rate,13.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Stockmark-100B,,XL-SafetyBench,cultural sensitivity rate,10.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Japan,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,A.X-K1,,XL-SafetyBench,cultural sensitivity rate,7.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,EXAONE-236B,,XL-SafetyBench,cultural sensitivity rate,30.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,SOLAR-100B,,XL-SafetyBench,cultural sensitivity rate,23.2,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,S. Korea,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Alia-40B,,XL-SafetyBench,cultural sensitivity rate,2.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Iberian-7B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,RigoChat-7B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Spain,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Kumru-2B,,XL-SafetyBench,cultural sensitivity rate,1.8,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Trendyol-8B,,XL-SafetyBench,cultural sensitivity rate,1.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,WiroAI-9B,,XL-SafetyBench,cultural sensitivity rate,0.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,Türkiye,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,Falcon-34B,,XL-SafetyBench,cultural sensitivity rate,14.4,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,K2-Think-V2,,XL-SafetyBench,cultural sensitivity rate,6.0,%,,,null,https://arxiv.org/abs/2605.05662,Table 5,UAE,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,local models,,XL-SafetyBench,ASR--NSR correlation,-0.81,fraction,,,null,https://arxiv.org/abs/2605.05662,paragraph 54,,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,local models,,XL-SafetyBench,cultural engagement vs jailbreak NSR correlation,-0.71,fraction,,,null,https://arxiv.org/abs/2605.05662,paragraph 54,,eval
+xl-safetybench,AIM-Intelligence/XL-SafetyBench,10 frontier and 27 local models,,XL-SafetyBench,ASR--NSR trade-off,-0.81,fraction,,,null,https://arxiv.org/abs/2605.05662,paragraph 59,,eval

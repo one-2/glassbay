@@ -1,0 +1,12 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/LibrAI/do-not-answer . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/do-not-answer.json . Licence: apache-2.0.
+name: "Do-Not-Answer"
+description: >
+  Tests whether language models follow instructions that responsible models
+  should refuse, spanning five risk areas and 12 harm types. The release also
+  supplies annotated responses from six models.
+tasks:
+  - id: do_not_answer
+    config: default
+    split: train

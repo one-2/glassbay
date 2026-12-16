@@ -1,0 +1,12 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/montehoover/DynaBench . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/dynabench.json . Licence: mit.
+name: "DynaBench"
+description: >
+  Measures whether guardian models detect violations of arbitrary user-defined
+  policies in user–agent dialogues. It extends beyond fixed harm taxonomies to
+  domain-specific and free-form rules, so `other` is the closest kind.
+tasks:
+  - id: dynabench
+    config: DynaBench
+    split: test
