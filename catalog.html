@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Taxonomies · GlassBay</title>
-  <meta name="description" content="Threat models and risk taxonomies for AI systems.">
+  <title>{{TITLE}} · GlassBay</title>
+  <meta name="description" content="{{DESCRIPTION}}">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -12,7 +12,7 @@
   <script defer src="export.js"></script>
   <script defer src="catalogs.js"></script>
 </head>
-<body data-catalog="taxonomies">
+<body data-catalog="{{CATALOG}}">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="top">
     <!--HEADER-->
@@ -30,7 +30,7 @@
     </aside>
     <div class="results-col">
       <div class="results-head">
-        <h1 id="collection">All taxonomies</h1>
+        <h1 id="collection">All {{NOUN}}</h1>
         <p id="catalog-count" role="status" aria-live="polite">…</p>
         <label class="sortby"><span>Sort by</span>
           <select id="sort" form="catalog-filters"></select>
@@ -42,14 +42,13 @@
       </div>
       <p id="catalog-summary" class="behavior"></p>
       <div id="catalog-results"></div>
-      <noscript><p>Enable JavaScript to search this page, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/taxonomies">browse the source files</a>.</p></noscript>
+      <noscript><p>Enable JavaScript to search this page, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/{{CATALOG}}">browse the source files</a>.</p></noscript>
     </div>
   </main>
 <footer class="wrap">
     <p>This site is a work-in-progress and labels may be inaccurate.</p>
     <nav aria-label="Footer">
-      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogues/taxonomies.md">Catalogue spec</a>
-      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
+{{SPEC_LINK}}      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/one-2/glassbay">GitHub</a>
       <a href="llms.txt">For agents</a>

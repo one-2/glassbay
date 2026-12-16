@@ -12,6 +12,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from entries import ROOT, SPEC, entries, validate_entry
 
 
+def page_source(name):
+    """Source text of a page. A catalogue page is rendered from catalog.html."""
+    import build
+    return build.catalog_page(name) if name in build.CATALOG_PAGES else (ROOT / name).read_text()
+
+
 class Entries(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -435,7 +441,7 @@ class Language(unittest.TestCase):
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
                  *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards")]]
         for name in files:
-            text = (ROOT / name).read_text()
+            text = page_source(name)
             if name.endswith(".html"):
                 text = re.sub(r"<script.*?</script>|<style.*?</style>", "", text, flags=re.S)
                 text += " " + " ".join(re.findall(r'(?:content|title|alt|aria-label|placeholder)="([^"]*)"', text))
@@ -576,7 +582,7 @@ class Export(unittest.TestCase):
 
     def test_pages_load_the_export_script(self):
         for name in ("evals", "guardrails", "interp", "datasets", "environments", "results"):
-            text = (ROOT / f"{name}.html").read_text()
+            text = page_source(f"{name}.html")
             self.assertIn('src="export.js"', text, name)
             self.assertLess(text.index('src="export.js"'), text.index('src="catalogs.js"' if name != "results" else 'src="results.js"'), name)
 
@@ -590,7 +596,7 @@ class SharedHeader(unittest.TestCase):
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
-            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES if n.endswith(".html")))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
                 m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
