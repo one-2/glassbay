@@ -604,7 +604,7 @@ function entryLinks(links) {
         input.value = value;
         input.checked = value === state[filter.key];
         let ico;
-        if (!(icon && TRUSTED_ICONS.has(icon)) && ICONS[value]) icon = wrapIcon(ICONS[value]);
+        if (!(icon && TRUSTED_ICONS.has(icon)) && Object.hasOwn(ICONS, value)) icon = wrapIcon(ICONS[value]);
         if (icon && TRUSTED_ICONS.has(icon)) { ico = el('b', null, 'ico'); ico.innerHTML = icon; }
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);

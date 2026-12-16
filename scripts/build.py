@@ -20,6 +20,7 @@ PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
            "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html"}
+SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
 
@@ -53,6 +54,15 @@ def render_header(groups):
     return text
 
 
+def social_tags(name, text):
+    """Canonical link and Open Graph tags (title, description, type, url) for one page, read from the page's own title and description."""
+    title = re.search(r"<title>(.*?)</title>", text)[1]
+    description = re.search(r'<meta name="description" content="(.*?)">', text)[1]
+    url = SITE if name == "index.html" else SITE + name
+    return (f'  <link rel="canonical" href="{url}">\n  <meta property="og:site_name" content="GlassBay">\n  <meta property="og:type" content="website">\n'
+            f'  <meta property="og:url" content="{url}">\n  <meta property="og:title" content="{title}">\n  <meta property="og:description" content="{description}">\n')
+
+
 def build(out=ROOT / "_site"):
     groups = entries()
     scores = results(groups)
@@ -75,6 +85,7 @@ def build(out=ROOT / "_site"):
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
             assert "<!--HEADER-->" in text, name + " has no header marker"
+            text = re.sub(r'(<meta name="description" [^\n]*\n)', lambda m: m[1] + social_tags(name, text), text, count=1)
             (out / name).write_text(text.replace("<!--HEADER-->", current + NOSCRIPT))
         else:
             shutil.copy(ROOT / name, out / name)
