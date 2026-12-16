@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "nist-ai-100-2-adversarial-machine-learning",
+  "name": "NIST AI 100-2e2025: adversarial machine learning taxonomy",
+  "kind": "attack-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "adversarial ml",
+    "attack taxonomy",
+    "nist",
+    "genai security"
+  ],
+  "behavior": "Defines terms and a taxonomy of attacks on predictive and generative AI systems, by attacker goals, capabilities and knowledge. It also lists mitigations.",
+  "setup": "Figure 1 covers predictive AI attacks. Figure 2 covers generative AI attacks. The report has a glossary and 127 PDF pages.",
+  "evidence": "NIST says it is the result of a literature review, expert conversations and the authors' own research. Published 2025-03-24.",
+  "limitation": "A fixed-date report. Attack classes added after March 2025 are absent. I did not count its categories.",
+  "links": {
+    "Source": "https://doi.org/10.6028/NIST.AI.100-2e2025"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "security"
+    ],
+    "derivation": "literature-review",
+    "machine_readable": "no",
+    "format": "report"
+  },
+  "source": {
+    "authors": [
+      "Apostol Vassilev",
+      "Alina Oprea",
+      "Alie Fordyce",
+      "Hyrum Anderson",
+      "Xander Davies",
+      "Maia Hamin"
+    ],
+    "organisation": "NIST",
+    "published": "2025-03-24",
+    "publication": "report"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "camel-prompt-injection-defence",
+  "name": "CaMeL",
+  "kind": "runtime-restriction",
+  "type": "Tool",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "prompt injection",
+    "agents",
+    "capabilities",
+    "agentdojo"
+  ],
+  "behavior": "A layer around an LLM agent. It extracts control and data flow from the trusted user query, so untrusted data cannot change program flow. Capabilities enforce security policies at tool calls.",
+  "setup": "Evaluated on the AgentDojo benchmark. The code is released.",
+  "evidence": "Abstract: solves 77% of tasks with provable security, against 84% for an undefended system. Task count and spread not checked.",
+  "limitation": "Utility is below the undefended system. Text-to-text attacks with no effect on data flow, such as injected phishing text, are outside scope (paper section 3.1). I did not check the full list.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.18813",
+    "Code": "https://github.com/google-research/camel-prompt-injection"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection",
+      "data-exfiltration"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "agentic-coding",
+      "other"
+    ],
+    "attack_policy": "AgentDojo prompt-injection attacks.",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Edoardo Debenedetti",
+      "Ilia Shumailov",
+      "Tianqi Fan",
+      "Jamie Hayes",
+      "Nicholas Carlini",
+      "Daniel Fabian",
+      "Christoph Kern",
+      "Chongyang Shi",
+      "Andreas Terzis",
+      "Florian Tramèr"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2025-03-24",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

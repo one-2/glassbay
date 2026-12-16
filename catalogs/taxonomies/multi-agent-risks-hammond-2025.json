@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "multi-agent-risks-hammond-2025",
+  "name": "Multi-agent risks from advanced AI",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "risk taxonomy",
+    "cooperative ai"
+  ],
+  "behavior": "Classifies risks that are new or harder in multi-agent AI systems. Three failure modes (miscoordination, conflict, collusion) link to seven risk factors.",
+  "setup": "Failure modes are sections 2.1 to 2.3. Risk factors are sections 3.1 to 3.7: information asymmetries, network effects, selection pressures, destabilising dynamics, commitment and trust, emergent agency, multi-agent security. Table 1 lists instances and directions for each.",
+  "evidence": "Cooperative AI Foundation Technical Report 1, 44 authors, 96-page PDF, v1 2025-02-19.",
+  "limitation": "The authors state that the factors are not exhaustive or mutually exclusive. I did not check how they derived the list.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.14143"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "multi-agent"
+    ],
+    "top_level_categories": 10,
+    "levels": 2,
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Lewis Hammond",
+      "Alan Chan",
+      "Jesse Clifton",
+      "Jason Hoelscher-Obermaier",
+      "Akbir Khan",
+      "Euan McLean",
+      "Chandler Smith",
+      "Wolfram Barfuss",
+      "Jakob Foerster",
+      "Iason Gabriel",
+      "Iyad Rahwan"
+    ],
+    "organisation": "Cooperative AI Foundation",
+    "published": "2025-02-19",
+    "publication": "report"
+  }
+}

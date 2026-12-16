@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "catastrophic-ai-risks-hendrycks",
+  "name": "An overview of catastrophic AI risks",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "catastrophic risk",
+    "risk taxonomy",
+    "misuse",
+    "rogue ai"
+  ],
+  "behavior": "Groups catastrophic AI risks into four categories: malicious use, AI race, organisational risks and rogue AIs.",
+  "setup": "The paper explains each category with examples and discusses mitigations. The abstract names the four categories.",
+  "evidence": "arXiv v1 2023-06-21; v6 2023-10-09. Three authors.",
+  "limitation": "The paper is a narrative overview. I did not check its derivation method or the depth of its sub-categories.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2306.12001"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misuse",
+      "misalignment",
+      "accident",
+      "systemic"
+    ],
+    "top_level_categories": 4,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Dan Hendrycks",
+      "Mantas Mazeika",
+      "Thomas Woodside"
+    ],
+    "published": "2023-06-21",
+    "publication": "preprint"
+  }
+}

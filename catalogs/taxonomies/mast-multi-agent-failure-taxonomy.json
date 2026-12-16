@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "mast-multi-agent-failure-taxonomy",
+  "name": "MAST: multi-agent system failure taxonomy",
+  "kind": "failure-taxonomy",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "failure modes",
+    "llm agents",
+    "traces"
+  ],
+  "behavior": "Classifies why LLM multi-agent systems fail, in 14 failure modes under three categories: system design issues, inter-agent misalignment and task verification.",
+  "setup": "The authors built the taxonomy from 150 annotated traces. MAST-Data has more than 1,600 annotated traces from 7 frameworks. An LLM-as-a-judge annotator is available.",
+  "evidence": "Human inter-annotator agreement kappa = 0.88 (abstract). Taxonomy and data are released on GitHub and Hugging Face.",
+  "limitation": "Traces come from 7 frameworks and a few model families. Failure rates in other systems are unchecked.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.13657",
+    "Code": "https://github.com/multi-agent-systems-failure-taxonomy/MAST",
+    "Hugging Face": "https://huggingface.co/datasets/mcemri/MAST-Data"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "multi-agent",
+      "accident"
+    ],
+    "top_level_categories": 3,
+    "levels": 2,
+    "derivation": "empirical",
+    "machine_readable": "yes",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Mert Cemri",
+      "Melissa Z. Pan",
+      "Shuyi Yang",
+      "Lakshya A. Agrawal",
+      "Bhavya Chopra",
+      "Rishabh Tiwari",
+      "Kurt Keutzer",
+      "Aditya Parameswaran",
+      "Dan Klein",
+      "Kannan Ramchandran",
+      "Matei Zaharia",
+      "Joseph E. Gonzalez",
+      "Ion Stoica"
+    ],
+    "published": "2025-03-17",
+    "publication": "preprint"
+  }
+}

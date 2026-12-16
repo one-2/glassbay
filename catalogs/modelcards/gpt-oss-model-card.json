@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gpt-oss-model-card",
+  "name": "gpt-oss-120b and gpt-oss-20b Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "model card",
+    "openai",
+    "open weights",
+    "gpt-oss"
+  ],
+  "behavior": "Covers two open-weight reasoning models. It reports disallowed content, jailbreak, instruction hierarchy, hallucination and bias evaluations. It also reports adversarial fine-tuning under the Preparedness Framework.",
+  "setup": "OpenAI, 2025-08-05. Section 4: default safety. Section 5: adversarially fine-tuned biology, chemistry, cyber and AI self-improvement evaluations. Section 5.1.1 lists feedback from METR, SecureBio and Daniel Kang.",
+  "evidence": "Section 5.2.1.6: SecureBio assessed gpt-oss-120b for biosecurity. The card reports 22 external recommendations and OpenAI acted on 11.",
+  "limitation": "I did not check each result table.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.10925",
+    "Hugging Face": "https://huggingface.co/openai/gpt-oss-120b"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "jailbreak-robustness",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 35,
+    "card_version": "2025-08-05",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "gpt-oss-120b",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "open",
+      "hf_id": "openai/gpt-oss-120b"
+    },
+    {
+      "name": "gpt-oss-20b",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "open",
+      "hf_id": "openai/gpt-oss-20b"
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2025-08-05",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
