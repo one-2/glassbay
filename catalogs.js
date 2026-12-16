@@ -44,7 +44,7 @@ function entryLinks(links) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'weights', 'evaluator', 'params', 'group', 'sort'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'params', 'group', 'sort'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -206,6 +206,20 @@ function entryLinks(links) {
 
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
+  // Subject filter. A catalogue can list hundreds of subject models, so the chips show the names that at least two entries share,
+  // most common first, at most SUBJECT_CHIPS. Any other subject is found with the search box.
+  const SUBJECT_CHIPS = 20;
+  const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
+  const subjectFilter = {
+    key: 'subject', title: 'Subject', cls: 'c-art',
+    options: () => {
+      const counts = new Map();
+      for (const e of all) for (const n of subjectNames(e)) counts.set(n, (counts.get(n) || 0) + 1);
+      const top = [...counts].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, SUBJECT_CHIPS);
+      return [['', 'Any', svg('any')], ...top.map(([n]) => [n, n])];
+    },
+    test: (e, v) => subjectNames(e).includes(v)
+  };
   const FILTERS = {
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
@@ -213,10 +227,11 @@ function entryLinks(links) {
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    subject: subjectFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
     evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
   };
-  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'weights', 'evaluator'];
+  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator'];
   const shownFilters = ORDER.filter(name => spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params');
   const useRows = spec[catalog].filters.includes('rows');
