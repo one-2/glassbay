@@ -637,9 +637,12 @@ function entryLinks(links) {
     created: ['Recently created', p => p.created],
     updated: ['Recently updated', p => p.updated]
   };
-  const sortKey = () => SORTS[state.sort] ? state.sort : 'trending';
   const hub = e => popularity.entries[catalog + '/' + e.id] || {};
+  // Offer only the sort fields that at least one entry of this catalogue has. With none, hide the menu and keep name order.
+  for (const key of Object.keys(SORTS)) if (!all.some(e => SORTS[key][1](hub(e)) != null)) delete SORTS[key];
+  const sortKey = () => SORTS[state.sort] ? state.sort : Object.keys(SORTS)[0];
   const sorted = list => {
+    if (!Object.keys(SORTS).length) return [...list].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
     const [, field] = SORTS[sortKey()];
     const value = e => { const v = field(hub(e)); return v == null ? null : v; };
     return [...list].sort((a, b) => {
@@ -649,6 +652,7 @@ function entryLinks(links) {
     });
   };
   for (const [key, [label]] of Object.entries(SORTS)) $('sort').append(new Option(label, key));
+  document.querySelector('.sortby').hidden = !Object.keys(SORTS).length;
 
   // Export menu and link to the results table. "All" is every result of every catalogue. "Shown" is the results of the entries on this page after the filters.
   let shownEntries = [];
@@ -666,7 +670,7 @@ function entryLinks(links) {
   }
 
   function render(controls = true) {
-    $('sort').value = sortKey();
+    if (Object.keys(SORTS).length) $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
     const shown = sorted(all.filter(e => matches(e)));
