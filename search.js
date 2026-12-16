@@ -1,5 +1,7 @@
-// Search all catalogues from the landing page. Only index.html loads this file.
-// It reads catalogs.json on the first keystroke. Each result links to its catalogue page, filtered to the query.
+// Landing page script. Only index.html loads this file.
+// It loads catalogs.json when the page opens. The file fills the entry counts and the most-popular lists, and it serves the search box.
+// The search box matches the query against the fields in `haystack`, across all catalogues. Each hit links to entry.html for that entry.
+// The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
   const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
