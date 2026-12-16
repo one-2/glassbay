@@ -11,8 +11,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # The shared contract lives in glassriver. Pull requests check against it. Pushes skip it, so it never blocks a deploy.
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request'
+        with:
+          repository: one-2/glassriver
+          ref: main
+          path: glassriver
+          sparse-checkout: contract
+      - name: Install the schema validator
+        if: github.event_name == 'pull_request'
+        run: |
+          pip install 'jsonschema>=4,<5'
+          [ -f glassriver/contract/glassbay.schema.json ] || echo '::warning::glassriver main has no contract file. The contract check is skipped.'
       - run: python3 scripts/build.py
       - run: python3 -m unittest discover -s tests
+        env:
+          GLASSBAY_CONTRACT: ${{ github.workspace }}/glassriver/contract/glassbay.schema.json
   deploy:
     needs: validate
     if: github.event_name != 'pull_request' && (github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/staging')
