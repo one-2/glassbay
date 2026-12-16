@@ -54,7 +54,8 @@ jobs:
             cp -r stg/_site site/staging
             printf 'User-agent: *\nDisallow: /\n' > site/staging/robots.txt
             find site/staging -name '*.html' -exec sed -i 's|<head>|<head>\n  <meta name="robots" content="noindex, nofollow">|' {} +
-            grep -L 'name="robots"' site/staging/*.html && echo "html without noindex" && exit 1 || true
+            missing=$(grep -L 'name="robots"' site/staging/*.html || true)
+            if [ -n "$missing" ]; then echo "html without noindex: $missing"; exit 1; fi
           else
             echo "staging not built; deploying production only"
           fi
