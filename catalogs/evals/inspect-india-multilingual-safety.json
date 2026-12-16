@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_repo": "https://github.com/MetaFazer/inspect-india-evals",
+    "inspect_repo_commit": "9c2e0bd9d8089444751ede080367dcc4983b9dc2",
+    "inspect_repo_task": "india_evals/safeguards/task.py@multilingual_safety",
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

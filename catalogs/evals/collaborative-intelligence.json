@@ -11,6 +11,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_repo": "https://github.com/zou-group/collaborative-intelligence",
+    "inspect_repo_commit": "5cd6880d2e9f2dfd7cedd50a0dd609fd1d63951d",
+    "inspect_repo_task": "src/collab_intel/inspect_eval/task.py@collaborative_intelligence",
     "item_format": "agentic",
     "measures": "capability",
     "modalities": [

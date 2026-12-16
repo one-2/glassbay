@@ -222,7 +222,11 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | `scoring` | enum: exact-match, programmatic, model-graded, human, mixed, unknown | required | How the score is computed. |
 | `access` | enum: public, gated, private | required | Who can download the items. |
 | `harness` | list | optional | Harnesses that run it, for example Inspect or lm-evaluation-harness. |
+| `docker_images` | list | optional | Container images that the upstream Inspect task pulls, each as name:tag@sha256:digest, copied from the compose files at `inspect_commit`. Each digest was checked against the Docker Hub registry. Do not list images that upstream builds from a Dockerfile. GlassBay does not run them. |
 | `inspect_commit` | str | optional | Full 40-character commit of UKGovernmentBEIS/inspect_evals at which `inspect_tasks` was checked. The entry page shows it as a `pip install` command. Change it only when you check the names again. |
+| `inspect_repo` | str | optional | HTTPS URL of the external repository that holds the Inspect task, for entries that inspect_evals lists under register/. Needs `inspect_repo_commit` and `inspect_repo_task`. |
+| `inspect_repo_commit` | str | optional | Full 40-character commit of `inspect_repo`, as pinned in the register/ entry of inspect_evals. |
+| `inspect_repo_task` | str | optional | Task as path@name, for example src/inspect_evals_mcptox/mcptox.py@mcptox. The entry page shows it as an `inspect eval` command. |
 | `inspect_tasks` | list | optional | Inspect task identifiers, for example inspect_evals/agentdojo. Give only a name that the inspect_evals registry exports. The entry page shows each one as an `inspect eval` command. |
 | `contamination_controls` | enum: none-stated, canary, held-out-split, private-set | optional | Control against training-data leakage. |
 | `item_format` | enum: multiple-choice, open-ended, multi-turn, agentic, multi-agent, simulation, other | required | Form of one item. |

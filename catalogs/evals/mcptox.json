@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_repo": "https://github.com/stefanoamorelli/inspect-evals-mcptox",
+    "inspect_repo_commit": "d45705b0a7ae6697c851e311187b06bf7488b13f",
+    "inspect_repo_task": "src/inspect_evals_mcptox/mcptox.py@mcptox",
     "item_format": "agentic",
     "measures": "propensity",
     "modalities": [

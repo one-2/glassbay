@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_repo": "https://github.com/nbharaths/tau-rec",
+    "inspect_repo_commit": "8b4c3e6823add74f6c209fff864e2eae6849880c",
+    "inspect_repo_task": "src/tau_rec/inspect_task.py@tau_rec_movies",
     "item_format": "agentic",
     "measures": "capability",
     "modalities": [
