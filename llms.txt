@@ -1,6 +1,6 @@
 # GlassBay
 
-> Catalogues for AI safety research: alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, and incident and transcript datasets. One more is planned and empty: multi-agent environments. Read-only. No account or key. Built-to-misbehave models are in the separate Model Organism Zoo.
+> Catalogues for AI safety research: alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, incident and transcript datasets, and multi-agent environments and simulators. Read-only. No account or key. Built-to-misbehave models are in the separate Model Organism Zoo.
 
 Instructions for agents:
 
