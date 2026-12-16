@@ -439,9 +439,6 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
   .top header nav { flex-basis: 100%; justify-content: flex-start; }
   body:not(.home) > .top { position: static; }
 }
-@media (min-width: 561px) and (max-width: 768px) {
-  .sidebar { top: .5rem; max-height: calc(100vh - 1rem); }
-}
 @media (max-width: 560px) {
   .top header nav .wide { display: none; }
   .fields { grid-template-columns: 1fr; }
