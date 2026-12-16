@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="vendor/gridjs/mermaid.min.css">
   <link rel="stylesheet" href="style.css">
   <script defer src="vendor/gridjs/gridjs.umd.js"></script>
+  <script defer src="export.js"></script>
   <script defer src="results-viewer.js"></script>
   <script defer src="results.js"></script>
 </head>
@@ -27,6 +28,7 @@
     <p class="results-warning">Our paper parser is very unreliable. These numbers are probably wrong. <a href="https://github.com/one-2/glassbay/issues/52">We plan to fix this</a></p>
     <p>The table compares values that share one metric and one unit. Pick a metric below. Values from different metrics or units never share a table. Values from different evals or settings can still differ in what they measure, so read the Entry, Setting and n columns before you compare.</p>
     <label class="rv-filter" id="metric-pick" hidden><span>Metric and unit</span><select id="metric" aria-label="Metric and unit"></select></label>
+    <div id="export" class="export-bar"></div>
     <div id="viewer"></div>
     <noscript><p>Enable JavaScript to read the results, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/_results">browse the source files</a>.</p></noscript>
   </main>

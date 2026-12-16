@@ -22,6 +22,9 @@
     ...V.COLUMNS.filter(c => ['model', 'role', 'value', 'n', 'spread', 'setting', 'judge', 'source'].includes(c.id)),
   ];
 
+  // The export menu. "All" is every record of every metric. "Shown" is the rows of the table now, after the column filters.
+  let viewerApi = null;
+  const exporter = Export.mount(document.getElementById('export'), { all: () => records, shown: () => viewerApi ? viewerApi.shown() : [], name: 'glassbay-results' });
   const select = document.getElementById('metric');
   const viewer = document.getElementById('viewer');
   ordered.forEach(([key, list], i) => { const o = document.createElement('option'); o.value = key; o.textContent = label(list); select.append(o); });
@@ -30,7 +33,8 @@
     const list = groups.get(select.value);
     const papers = new Set(list.map(r => r.source.url)).size;
     status.textContent = list.length + (list.length === 1 ? ' result' : ' results') + ' from ' + papers + (papers === 1 ? ' paper' : ' papers') + ' for ' + label(list).split(' · ')[0] + '. ' + groups.size + ' metric and unit pairs in all.';
-    V.mount(viewer, list, { columns });
+    viewerApi = V.mount(viewer, list, { columns, onChange: exporter.update });
+    exporter.update();
   };
   select.addEventListener('change', draw);
   document.getElementById('metric-pick').hidden = false;

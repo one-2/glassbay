@@ -108,9 +108,9 @@ class Build(unittest.TestCase):
             out = Path(folder) / "site"
             groups = build(out)
             data = json.loads((out / "catalogs.json").read_text())
-            self.assertEqual(set(data["entries"]), set(SPEC["catalogs"]))
-            self.assertEqual(sum(map(len, data["entries"].values())), sum(map(len, groups.values())))
-            for name in ("index.html", "evals.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "catalogs.js", "llms.txt", ".nojekyll"):
+            self.assertEqual(set(data["entries"]), {c for c, s in SPEC["catalogs"].items() if s.get("site", True)})
+            self.assertEqual(sum(map(len, data["entries"].values())), sum(len(g) for c, g in groups.items() if c in data["entries"]))
+            for name in ("index.html", "evals.html", "datasets.html", "environments.html", "catalogs.js", "export.js", "llms.txt", ".nojekyll"):
                 self.assertTrue((out / name).exists(), name)
 
 
@@ -398,7 +398,7 @@ class Language(unittest.TestCase):
         from entries import us_spellings
         found = {}
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
-                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards")]]
+                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments")]]
         for name in files:
             text = (ROOT / name).read_text()
             if name.endswith(".html"):
@@ -473,14 +473,77 @@ class Vendor(unittest.TestCase):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
+class BackendCatalogues(unittest.TestCase):
+    """GB 2, 3 and 4: mitigations, taxonomies and modelcards stay in the spec and the repository. The site shows none of them."""
+    HIDDEN = ("mitigations", "taxonomies", "modelcards")
+
+    def test_spec_keeps_them_marked_not_on_the_site(self):
+        for name in self.HIDDEN:
+            self.assertIs(SPEC["catalogs"][name].get("site"), False, name)
+            self.assertTrue((ROOT / "catalogs" / name).is_dir(), name)
+            self.assertTrue((ROOT / "docs" / "catalogues" / f"{name}.md").is_file(), name)
+        for name in ("evals", "guardrails", "interp", "incidents", "environments"):
+            self.assertTrue(SPEC["catalogs"][name].get("site", True), name)
+
+    def test_build_output_has_no_trace_of_them(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            for name in self.HIDDEN:
+                self.assertFalse((out / f"{name}.html").exists(), name)
+                self.assertFalse((out / "cards" / name).exists(), name)
+            data = json.loads((out / "catalogs.json").read_text())
+            for name in self.HIDDEN:
+                self.assertNotIn(name, data["entries"])
+                self.assertNotIn(name, data["spec"])
+            for page in list(out.glob("*.html")) + [out / "llms.txt", out / "search.js", out / "catalogs.js"]:
+                text = page.read_text()
+                for name in self.HIDDEN:
+                    self.assertNotIn(f"{name}.html", text, page.name)
+                    self.assertNotIn(f"entries.{name}", text, page.name)
+            for page in out.glob("*.html"):
+                self.assertNotRegex(page.read_text().split("</header>")[0], r"results\.html", page.name)
+
+    def test_pages_link_to_the_results_table(self):
+        for name in ("index", "entry"):
+            self.assertIn('href="results.html"', (ROOT / f"{name}.html").read_text(), name)
+        self.assertIn("link.href = 'results.html'", (ROOT / "catalogs.js").read_text())
+
+
+class Export(unittest.TestCase):
+    """The export menu writes the rows the table shows. The check runs export.js and results-viewer.js in node, with a fake DOM."""
+
+    def test_export_row_counts_match_the_filtered_view(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        out = subprocess.run([node, str(ROOT / "tests" / "export_check.js")], capture_output=True, text=True, check=True).stdout
+        got = json.loads(out)
+        self.assertEqual(got["total"], 25)
+        self.assertEqual(got["viewShown"], 13)
+        self.assertEqual(got["viewCountText"], "13 of 25 results")
+        for fmt in ("csv", "json"):
+            self.assertEqual(got["shown_" + fmt], got["viewShown"], fmt)
+            self.assertEqual(got["all_" + fmt], got["total"], fmt)
+        self.assertIn("(13)", got["label"])
+
+    def test_pages_load_the_export_script(self):
+        for name in ("evals", "guardrails", "interp", "datasets", "environments", "results"):
+            text = (ROOT / f"{name}.html").read_text()
+            self.assertIn('src="export.js"', text, name)
+            self.assertLess(text.index('src="export.js"'), text.index('src="catalogs.js"' if name != "results" else 'src="results.js"'), name)
+
+
 class SharedHeader(unittest.TestCase):
     """Every built page carries header.html unchanged, except the aria-current mark."""
 
     def test_built_nav_matches_header_html(self):
         import build
-        want = (ROOT / "header.html").read_text().strip()
         with tempfile.TemporaryDirectory() as folder:
-            build.build(Path(folder) / "_site")
+            groups = build.build(Path(folder) / "_site")
+            want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
             self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES if n.endswith(".html")))
             for page in pages:
@@ -490,6 +553,20 @@ class SharedHeader(unittest.TestCase):
                 got = m.group(0).replace(' aria-current="page"', "")
                 self.assertEqual(got, want.strip(), page.name)
                 self.assertEqual(text.count("<header"), 1, page.name)
+
+    def test_nav_hides_backend_catalogues_and_empty_ones(self):
+        import build
+        groups = {c: [{"id": "x"}] for c in build.PAGE_OF}
+        full = build.render_header(groups)
+        for page in build.PAGE_OF.values():
+            self.assertIn(f'href="{page}"', full)
+        for gone in ("mitigations.html", "taxonomies.html", "modelcards.html", "results.html"):
+            self.assertNotIn(gone, full)
+        self.assertNotIn("Results", full)
+        empty = build.render_header({**groups, "environments": []})
+        self.assertNotIn("environments.html", empty)
+        self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
+        self.assertIn("evals.html", empty)
 
     def test_no_height_override_by_page_class(self):
         css = (ROOT / "style.css").read_text()

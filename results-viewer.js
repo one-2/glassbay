@@ -63,6 +63,7 @@
     container.append(root);
 
     const state = {};
+    let current = records;
     const matches = r => columns.every(c => !state[c.id] || c.text(r).toLowerCase().includes(state[c.id]));
     // A cell holds an object: text to show, key to sort by (a number or null) and url for a link. The last cell holds the record index for the Detail button.
     const rowsOf = list => list.map(r => [
@@ -102,9 +103,10 @@
     }
 
     function refresh() {
-      const shown = records.filter(matches);
+      const shown = current = records.filter(matches);
       grid.updateConfig({ data: rowsOf(shown) }).forceRender();
       count.textContent = shown.length === records.length ? records.length + ' results' : shown.length + ' of ' + records.length + ' results';
+      if (options.onChange) options.onChange(shown);
     }
 
     // One filter box for each column. A box keeps rows whose cell text contains the box text, ignoring case.
@@ -119,7 +121,7 @@
       filters.append(label);
     }
     count.textContent = records.length + ' results';
-    return { grid, refresh, show };
+    return { grid, refresh, show, shown: () => current };
   }
 
   window.ResultsViewer = { mount, COLUMNS, valueText, nText, spreadText };

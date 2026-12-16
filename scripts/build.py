@@ -10,8 +10,10 @@ import shutil
 import hf_cards
 from entries import ROOT, SPEC, entries, results
 
-PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "entry.html", "results.html", "catalogs.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "entry.html", "results.html", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
+# Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
+PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html"}
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
 
@@ -31,9 +33,25 @@ def served(item, lookup):
     return (lookup(match[1]) if match else []), base
 
 
+def hidden():
+    """Catalogues the spec marks "site": false. They stay in the repository and the spec. The site shows none of them."""
+    return {c for c, spec in SPEC["catalogs"].items() if spec.get("site", True) is False}
+
+
+def render_header(groups):
+    """header.html without the links to catalogues that have 0 entries. Every page gets the same text."""
+    text = (ROOT / "header.html").read_text().rstrip("\n").lstrip()
+    for catalog, page in PAGE_OF.items():
+        if not groups.get(catalog):
+            text = re.sub(rf'^ *<a href="{page}">[^\n]*\n', "", text, flags=re.M)
+    return text
+
+
 def build(out=ROOT / "_site"):
     groups = entries()
     scores = results(groups)
+    shown = {c: g for c, g in groups.items() if c not in hidden()}
+    scores = {k: v for k, v in scores.items() if k.split("/")[0] in shown}
     lookup = providers()
     for group in groups.values():
         for entry in group:
@@ -41,7 +59,7 @@ def build(out=ROOT / "_site"):
     if out.exists():
         shutil.rmtree(out)
     out.mkdir()
-    header = (ROOT / "header.html").read_text().rstrip("\n").lstrip()
+    header = render_header(groups)
     for name in PAGES:
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
@@ -53,11 +71,11 @@ def build(out=ROOT / "_site"):
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
     shutil.copytree(ROOT / "vendor", out / "vendor")
-    (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": groups,
+    (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
-    hf_cards.write(groups, scores, out)
+    hf_cards.write(shown, scores, out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
     return groups

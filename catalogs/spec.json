@@ -1351,6 +1351,7 @@
     "mitigations": {
       "title": "Mitigations and control protocols",
       "status": "planned",
+      "site": false,
       "summary": "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.",
       "extra_links": [
         "Source"
@@ -1502,6 +1503,7 @@
     "taxonomies": {
       "title": "Threat models and taxonomies",
       "status": "planned",
+      "site": false,
       "summary": "Threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`.",
       "extra_links": [
         "Source"
@@ -1663,6 +1665,7 @@
     "modelcards": {
       "title": "Model and system cards",
       "status": "planned",
+      "site": false,
       "summary": "Model cards and system cards that developers publish, with the safety evaluations that each card reports.",
       "extra_links": [
         "Source"

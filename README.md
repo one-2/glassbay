@@ -9,9 +9,8 @@ Eight catalogues for AI safety research. Four are planned and have no entries ye
 | [Interpretability](https://www.stelliott.online/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
 | [Datasets](https://www.stelliott.online/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
 | [Environments](https://www.stelliott.online/glassbay/environments.html) (planned) | `environments` | Environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-| [Mitigations and control protocols](https://www.stelliott.online/glassbay/mitigations.html) (planned) | `mitigations` | Monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
-| [Threat models and taxonomies](https://www.stelliott.online/glassbay/taxonomies.html) (planned) | `taxonomies` | Threat models and risk taxonomies for AI systems. Evals point to them from details.taxonomy. |
-| [Model and system cards](https://www.stelliott.online/glassbay/modelcards.html) (planned) | `modelcards` | Model cards and system cards that developers publish, with the safety evaluations that each card reports. |
+
+Three more catalogues (`mitigations`, `taxonomies`, `modelcards`) exist in the spec and the repository with `"site": false`. The site shows no page for them. See `docs/catalogues/`.
 
 Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogues started there and moved here on 2026-12-14.
 
