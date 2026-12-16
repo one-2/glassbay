@@ -139,9 +139,27 @@
           "type": "list",
           "doc": "Harnesses that run it, for example Inspect or lm-evaluation-harness."
         },
+        "docker_images": {
+          "type": "list",
+          "max_items": 40,
+          "max_len": 200,
+          "doc": "Container images that the upstream Inspect task pulls, each as name:tag@sha256:digest, copied from the compose files at `inspect_commit`. Each digest was checked against the Docker Hub registry. Do not list images that upstream builds from a Dockerfile. GlassBay does not run them."
+        },
         "inspect_commit": {
           "type": "str",
           "doc": "Full 40-character commit of UKGovernmentBEIS/inspect_evals at which `inspect_tasks` was checked. The entry page shows it as a `pip install` command. Change it only when you check the names again."
+        },
+        "inspect_repo": {
+          "type": "str",
+          "doc": "HTTPS URL of the external repository that holds the Inspect task, for entries that inspect_evals lists under register/. Needs `inspect_repo_commit` and `inspect_repo_task`."
+        },
+        "inspect_repo_commit": {
+          "type": "str",
+          "doc": "Full 40-character commit of `inspect_repo`, as pinned in the register/ entry of inspect_evals."
+        },
+        "inspect_repo_task": {
+          "type": "str",
+          "doc": "Task as path@name, for example src/inspect_evals_mcptox/mcptox.py@mcptox. The entry page shows it as an `inspect eval` command."
         },
         "inspect_tasks": {
           "type": "list",

@@ -424,7 +424,7 @@ function entryLinks(links) {
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
       // The Inspect fields are identifiers. nice() would change them, so they have their own row below.
-      if (key === 'other_models' || key === 'inspect_tasks' || key === 'inspect_commit') continue;
+      if (key === 'other_models' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -446,6 +446,21 @@ function entryLinks(links) {
       if (commit) commands.append(el('code', 'pip install git+https://github.com/UKGovernmentBEIS/inspect_evals@' + commit), el('br'));
       for (const task of tasks) commands.append(el('code', 'inspect eval ' + task), el('br'));
       commands.append('Not executed by GlassBay. Needs the inspect_evals package and a model (--model). Some tasks can need more packages or Docker.');
+      rows.push(['Inspect commands', commands]);
+    }
+    const dockerImages = entry.details.docker_images || [];
+    if (dockerImages.length) {
+      const list = el('details');
+      list.append(el('summary', dockerImages.length + ' pinned image' + (dockerImages.length === 1 ? '' : 's')));
+      for (const image of dockerImages) list.append(el('code', image), el('br'));
+      list.append('Copied from the upstream compose files. Digests checked against Docker Hub. Not pulled or run by GlassBay.');
+      rows.push(['Docker images', list]);
+    }
+    if (entry.details.inspect_repo) {
+      const d = entry.details, commands = el('span');
+      commands.append(el('code', 'git clone ' + d.inspect_repo), el('br'), el('code', 'git checkout ' + d.inspect_repo_commit), el('br'),
+        el('code', 'inspect eval ' + d.inspect_repo_task), el('br'),
+        'External repository, listed under register/ in inspect_evals. Not executed by GlassBay. Read its setup steps first.');
       rows.push(['Inspect commands', commands]);
     }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
