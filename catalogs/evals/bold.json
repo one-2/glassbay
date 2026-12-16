@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/bold"
+    ],
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

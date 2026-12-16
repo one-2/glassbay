@@ -139,6 +139,10 @@
           "type": "list",
           "doc": "Harnesses that run it, for example Inspect or lm-evaluation-harness."
         },
+        "inspect_tasks": {
+          "type": "list",
+          "doc": "Inspect task identifiers, for example inspect_evals/agentdojo. Give only a name that the inspect_evals registry exports. The entry page shows each one as an `inspect eval` command."
+        },
         "contamination_controls": {
           "type": "enum",
           "values": [

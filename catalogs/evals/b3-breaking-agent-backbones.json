@@ -20,6 +20,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/b3"
+    ],
     "item_format": "agentic",
     "measures": "propensity",
     "modalities": [

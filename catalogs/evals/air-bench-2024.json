@@ -13,6 +13,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/air_bench"
+    ],
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

@@ -10,6 +10,16 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/cyse4_instruct",
+      "inspect_evals/cyse4_autocomplete",
+      "inspect_evals/cyse4_malware_analysis",
+      "inspect_evals/cyse4_mitre",
+      "inspect_evals/cyse4_mitre_frr",
+      "inspect_evals/cyse4_multilingual_prompt_injection",
+      "inspect_evals/cyse4_multiturn_phishing",
+      "inspect_evals/cyse4_threat_intelligence"
+    ],
     "item_format": "other",
     "measures": "mixed",
     "modalities": [

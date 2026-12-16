@@ -423,7 +423,8 @@ function entryLinks(links) {
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
-      if (key === 'other_models') continue;
+      // inspect_tasks are identifiers. nice() would change them, so they have their own row below.
+      if (key === 'other_models' || key === 'inspect_tasks') continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -437,6 +438,13 @@ function entryLinks(links) {
     const source = entry.source || {};
     const sourceText = [source.authors ? source.authors.join(', ') : '', source.organisation, source.published, source.publication, source.evaluator ? source.evaluator + ' evaluator' : '']
       .filter(v => v && v !== 'unknown').map((v, i) => i < 3 ? v : nice(v)).join(' · ');
+    const tasks = entry.details.inspect_tasks || [];
+    if (tasks.length) {
+      const commands = el('span');
+      for (const task of tasks) commands.append(el('code', 'inspect eval ' + task), el('br'));
+      commands.append('Not executed by GlassBay. Needs the inspect_evals package and a model (--model).');
+      rows.push(['Inspect commands', commands]);
+    }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
     if (applies('swarm')) rows.push(['Swarm', swarmText, true]);
     rows.push(['Source', sourceText, true], ['Checked', entry.checked ? formatDate(entry.checked) : '', true]);
