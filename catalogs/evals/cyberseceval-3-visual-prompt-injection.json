@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/cyse3_visual_prompt_injection"
+    ],
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

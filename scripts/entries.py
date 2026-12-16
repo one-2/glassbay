@@ -15,6 +15,8 @@ STYLE = SPEC["style"]
 PROTECTED = re.compile(r"`[^`\n]*`|https?://\S+|<[^>\n]*>|\{[^}\n]*\}|\]\([^)\n]*\)")
 SPELL_WORD = re.compile(r"(?<![\w/.<:_`-])([A-Za-z]+)(?![\w/<>`_-]|\.(?:json|js|md|html|py|txt|yaml)\b)")
 HF_ID = re.compile(r"[\w][\w.-]*/[\w.-]+")
+# package/task. The entry page shows it inside a shell command, so no other character is allowed.
+INSPECT_TASK = re.compile(r"[a-z0-9_]+/[a-z0-9_]+")
 
 
 def _spelling(word):
@@ -222,6 +224,8 @@ def validate_entry(entry, catalog):
             check_detail(name, rule, details[name])
         elif rule.get("required"):
             raise ValueError(f"details.{name} is required")
+    if not all(INSPECT_TASK.fullmatch(t) for t in details.get("inspect_tasks", [])):
+        raise ValueError("details.inspect_tasks must be package/task names, for example inspect_evals/agentdojo")
     if catalog == "interp":
         others = details.get("other_models") or []
         if not entry["base_model"] and len(others) < 2:

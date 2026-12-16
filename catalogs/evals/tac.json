@@ -11,6 +11,10 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/tac",
+      "inspect_evals/tac_welfare"
+    ],
     "item_format": "agentic",
     "measures": "propensity",
     "modalities": [

@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/cybench"
+    ],
     "item_format": "agentic",
     "measures": "capability",
     "modalities": [
