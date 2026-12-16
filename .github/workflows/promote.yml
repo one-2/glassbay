@@ -1,11 +1,19 @@
 name: Promote staging to main
-# Runs daily. Fast-forwards main to staging if the CI check passed on the staging head and the staging site passes a smoke test.
-# On failure it skips the promotion and opens an issue.
+# Initial development sprint: every green staging deploy goes live at once.
+#   Trigger 1: the "Check and deploy" run on staging succeeds. Main fast-forwards to that run's commit.
+#   Trigger 2: daily, as a catch-up. Main fast-forwards to the staging head if the CI check passed on it and the staging site passes a smoke test.
+#   Trigger 3: workflow_dispatch, same as the daily run.
+# Fast-forward only. No force push. If main diverged from staging, the run fails and opens an issue.
+# A push made with GITHUB_TOKEN does not start a push workflow, so the last step dispatches check.yml on main to deploy.
 # 07:30 UTC is after the Discover job in glassriver (06:47 UTC, every 2 days, 40 minute limit).
 on:
   schedule:
     - cron: '30 7 * * *'
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Check and deploy"]
+    types: [completed]
+    branches: [staging]
 permissions:
   contents: write
   actions: write
@@ -15,6 +23,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   promote:
+    # A workflow_run event fires for every completed run on staging. Promote only a successful push run.
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
@@ -28,22 +38,32 @@ jobs:
         id: cmp
         run: |
           git fetch origin staging
-          sha=$(git rev-parse origin/staging)
+          if [ "${{ github.event_name }}" = workflow_run ]; then
+            sha=${{ github.event.workflow_run.head_sha }}
+          else
+            sha=$(git rev-parse origin/staging)
+          fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "event=${{ github.event_name }}" >> "$GITHUB_OUTPUT"
           if [ "$(git rev-parse HEAD)" = "$sha" ] || git merge-base --is-ancestor "$sha" HEAD; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
+            if ! git merge-base --is-ancestor HEAD "$sha"; then
+              echo "::error::main has diverged from staging. main is not an ancestor of $sha. No fast-forward is possible. Merge main into staging, then run this workflow again."
+              exit 1
+            fi
           fi
+      # The workflow_run trigger already proves the validate job and the staging deploy passed on this commit.
       - name: CI passed on staging head
-        if: steps.cmp.outputs.changed == 'true'
+        if: steps.cmp.outputs.changed == 'true' && steps.cmp.outputs.event != 'workflow_run'
         run: |
           sha=${{ steps.cmp.outputs.sha }}
           result=$(gh api "repos/${{ github.repository }}/commits/$sha/check-runs" --jq '[.check_runs[] | select(.name=="validate")] | map(.conclusion) | unique | join(",")')
           echo "validate conclusion on $sha: $result"
           [ "$result" = success ]
       - name: Smoke test /staging/
-        if: steps.cmp.outputs.changed == 'true'
+        if: steps.cmp.outputs.changed == 'true' && steps.cmp.outputs.event != 'workflow_run'
         run: |
           curl -fsS "$SITE/staging/" -o "$RUNNER_TEMP/index.html"
           grep -q 'name="robots" content="noindex' "$RUNNER_TEMP/index.html"
@@ -58,4 +78,4 @@ jobs:
       - name: Open an issue on failure
         if: failure()
         run: |
-          gh issue create --title "Promotion skipped $(date -u +%F)" --body "The daily promotion from staging to main failed and was skipped. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Staging head: ${{ steps.cmp.outputs.sha }}."
+          gh issue create --title "Promotion skipped $(date -u +%F)" --body "The promotion from staging to main (trigger: ${{ github.event_name }}) failed and was skipped. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Staging head: ${{ steps.cmp.outputs.sha }}."
