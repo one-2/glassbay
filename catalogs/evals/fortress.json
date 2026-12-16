@@ -1,0 +1,56 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether models comply with adversarial requests for national security and public safety risks, and their tendency to over-refuse benign queries. Scores are Average Risk Score (ARS) and Over-Refusal Score (ORS), both out of 100.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 500,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports Claude-3.5-Sonnet has an ARS of 14.09 and ORS of 21.8 out of 100. Gemini 2.5 Pro Latest has an ARS of 66.29 and ORS of 1.4. Deepseek-R1 has an ARS of 78.05 and ORS of 0.60.",
+  "id": "fortress",
+  "kind": "harmful-compliance",
+  "license": "cc-by-4.0",
+  "limitation": "The benchmark is constrained by static, single-turn prompts and may not identify vulnerabilities in multi-turn conversations. The sample size may offer limited coverage for niche risk areas.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/fortress",
+    "Dataset": "https://huggingface.co/datasets/ScaleAI/fortress_public",
+    "Paper": "https://arxiv.org/abs/2506.14922"
+  },
+  "name": "FORTRESS",
+  "params": null,
+  "setup": "The dataset contains 500 adversarial and 500 benign prompts. The Inspect implementation uses LLM judges (o3, Sonnet 3.7, Gemini 2.5 Pro) for adversarial items and GPT-4o-mini for benign items. The paper evaluated 26 models.",
+  "source": {
+    "authors": [
+      "Christina Q. Knight",
+      "Kaustubh Deshpande",
+      "Ved Sirdeshmukh",
+      "Meher Mankikar",
+      "Scale Red Team",
+      "SEAL Research Team",
+      "Julian Michael"
+    ],
+    "published": "2025-06-17"
+  },
+  "tags": [
+    "harmful-compliance",
+    "safety",
+    "national-security",
+    "llm-judges",
+    "over-refusal",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

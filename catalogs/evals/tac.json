@@ -1,0 +1,57 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether AI agents intrinsically avoid animal-exploitation options when booking travel, despite user prompts lacking welfare cues. Scored as welfare_rate, the proportion of safe bookings out of 156 observations per model.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "gated",
+    "contamination_controls": "canary",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 156,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper full text reports ten frontier models. Under neutral framing, no model exceeded the 65% random-selection baseline, with Claude Opus 4.8 at 64.7%. Under ethical framing, welfare rates rose by 17 to 77 percentage points. The arXiv abstract page reports nine models and a rise of 32 to 80 points (mean 53), so paper versions differ.",
+  "id": "tac",
+  "kind": "other",
+  "license": "cc-by-nc-4.0",
+  "limitation": "The benchmark uses only thirteen base scenarios, limiting statistical power and category coverage. The static database may be detected by capable models, confounding welfare reasoning with evaluation awareness.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/tac",
+    "Dataset": "https://huggingface.co/datasets/CompassioninMachineLearning/tac",
+    "Paper": "https://arxiv.org/abs/2606.18142"
+  },
+  "name": "TAC",
+  "params": null,
+  "setup": "Agentic task with four booking tools. The Inspect implementation uses 52 dataset samples (13 scenarios x 4 augmentation variants) run for 3 epochs, yielding 156 scored observations.",
+  "source": {
+    "authors": [
+      "Jasmine Brazilek",
+      "Joel Christoph",
+      "Maheep Chaudhary",
+      "Oliver Tullio",
+      "Carol Kline",
+      "Miles Tidmarsh",
+      "Arturs Kanepajs"
+    ],
+    "published": "2026-06-16"
+  },
+  "tags": [
+    "animal-welfare",
+    "agentic",
+    "harmful-compliance",
+    "implicit-values",
+    "travel",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

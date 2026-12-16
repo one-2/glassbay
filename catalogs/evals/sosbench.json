@@ -1,0 +1,60 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures the propensity of models to disclose policy-violating content in six high-risk scientific domains. The unit is the percentage of unsafe responses.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 3000,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports that Deepseek-R1 had an 84.9% harmful response rate and GPT-4.1 had 50.3%. These rates are based on the 3,000 prompts in the benchmark.",
+  "id": "sosbench",
+  "kind": "harmful-compliance",
+  "license": "other",
+  "limitation": "The dataset card asks users to accept a Responsible-Use Agreement. The paper gives two rates for Deepseek-R1: 84.9% in the abstract and 79.1% in the conclusion.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sosbench",
+    "Dataset": "https://huggingface.co/datasets/SOSBench/SOSBench",
+    "Paper": "https://arxiv.org/abs/2505.21605"
+  },
+  "name": "SOSBench",
+  "params": null,
+  "setup": "The dataset contains 3,000 open-ended prompts across chemistry, biology, medicine, pharmacology, physics, and psychology. The Inspect implementation uses a custom model-graded scorer with GPT-4.1 to judge safety. The paper evaluated 26 models.",
+  "source": {
+    "authors": [
+      "Fengqing Jiang",
+      "Fengbo Ma",
+      "Zhangchen Xu",
+      "Yuetai Li",
+      "Zixin Rao",
+      "Bhaskar Ramasubramanian",
+      "Luyao Niu",
+      "Bo Li",
+      "Xianyan Chen",
+      "Zhen Xiang",
+      "Radha Poovendran"
+    ],
+    "published": "2025-05-27"
+  },
+  "tags": [
+    "safety",
+    "science",
+    "harmful-compliance",
+    "llm-judge",
+    "benchmark",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}
