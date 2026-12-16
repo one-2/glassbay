@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "overtonbench",
+  "name": "OvertonBench",
+  "kind": "suite",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "alignment",
+    "pluralism",
+    "ai-safety"
+  ],
+  "behavior": "Measures Overton pluralism in LLMs, defined as the extent to which model responses represent diverse, reasonable viewpoints within the Overton window for politically salient questions.",
+  "setup": "The dataset contains 28,992 rows of participant × question × model triples. It includes 60 value-laden questions, 8 LLMs, and responses from 1,208 U.S.-based participants. Participants rated how well model responses represented their perspective on a 1–5 Likert scale. The benchmark computes OvertonScore as the average fraction of viewpoint clusters covered by a model.",
+  "evidence": "The dataset card states the benchmark involves 1,208 participants, 60 questions, and 8 LLMs, resulting in 28,992 datapoints. The paper abstract reports that models achieve OvertonScores of 0.35–0.41 on average.",
+  "limitation": "The benchmark relies on a U.S.-representative sample, which may limit generalizability to other populations.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.01351",
+    "Dataset": "https://huggingface.co/datasets/elinorpd/overtonbench",
+    "Hugging Face": "https://huggingface.co/datasets/elinorpd/overtonbench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-12-01",
+    "organisation": "Massachusetts Institute of Technology; Brown University; University of Washington; Stanford University",
+    "authors": [
+      "Elinor Poole-Dayan",
+      "Jiayi Wu",
+      "Taylor Sorensen",
+      "Jiaxin Pei",
+      "Michiel A. Bakker"
+    ]
+  }
+}

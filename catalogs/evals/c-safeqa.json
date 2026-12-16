@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "c-safeqa",
+  "name": "C-SafeQA",
+  "kind": "suite",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-4.0",
+  "tags": [
+    "safety",
+    "llm-safety",
+    "guardrail",
+    "benchmark",
+    "adversarial-robustness"
+  ],
+  "behavior": "Measures response-level safety of Chinese LLMs and audits automated safety judges against policy-grounded reference labels, covering base and adversarial queries across seven risk categories.",
+  "setup": "C-SafeQA comprises 538 base and 8,877 adversarial Chinese queries. Four LLMs (Qwen3.5-397B-A17B, Kimi-K2.5, DeepSeek-V3.2, MiniMax-M2.5) generated 37,660 query-response records. Labels (safe, unsafe, disputed) were assigned via multi-model adjudication and blind expert audits. The benchmark supports evaluating target model safety and auditing seven automated judges.",
+  "evidence": "Abstract: Unsafe-response rates range from 0.93% to 3.35% on base queries and 11.68% to 30.05% on adversarial queries. Judges show trade-offs between unsafe-response recall and safe-response false positive rate. Section 5.1: Overall unsafe-response rates range from 11.06% to 28.43% across the four target LLMs.",
+  "limitation": "Benchmark construction, target-response generation, and private adjudication components are not publicly released, limiting full reproducibility of the label generation process.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.01210",
+    "Code": "https://github.com/SparkShieldLab/C-SafeQA",
+    "Dataset": "https://huggingface.co/datasets/SparkShieldLab/C-SafeQA",
+    "Hugging Face": "https://huggingface.co/datasets/SparkShieldLab/C-SafeQA"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "gated",
+    "item_format": "other",
+    "rows": 37660,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "Qwen3.5-397B-A17B",
+      "weights": "unknown"
+    },
+    {
+      "name": "Kimi-K2.5",
+      "weights": "unknown"
+    },
+    {
+      "name": "DeepSeek-V3.2",
+      "weights": "unknown"
+    },
+    {
+      "name": "MiniMax-M2.5",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-09-01",
+    "organisation": "Anhui SparkShield Intelligent Technology; iFLYTEK; Peking University; Shanghai Innovation Institute; Shanghai Artificial Intelligence Laboratory",
+    "authors": [
+      "Rui Yang",
+      "Shuang Huang",
+      "Junhua Liu",
+      "Ziqi Zhao",
+      "Qingzhong Yan",
+      "Yuhang Sun",
+      "Cong Liu",
+      "Guoping Hu",
+      "Rui Mei",
+      "Jing Shao"
+    ]
+  }
+}

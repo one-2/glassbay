@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "diagsafe",
+  "name": "DiagSafe",
+  "kind": "suite",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "safety",
+    "llm-safety",
+    "red-teaming",
+    "jailbreak"
+  ],
+  "behavior": "Measures harmfulness and refusal behaviours across 84 safety labels using prompt-level rubrics for safety and usefulness, covering direct harmful queries, template jailbreaks, and instruction attacks in English and Chinese.",
+  "setup": "3,489 bilingual single- and multi-turn prompts paired with specific judge rubrics. Evaluation uses an LLM-as-a-judge approach where the model's response is scored against prompt-specific safety and usefulness items. The dataset includes 2,401 DiagBase and 1,088 DiagAttack samples.",
+  "evidence": "Abstract: DiagSafe achieves 95.34% agreement with human annotations and Cohen's kappa of 0.864. Section 4.2: Baseline judges achieve 69%-87% agreement. Section 4.3: Unsafe rates on DiagBase range from 2% to 33%; 8 of 11 models exceed 40% on DiagAttack.",
+  "limitation": "Results depend on the judge model used for evaluation.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.29225",
+    "Code": "https://github.com/Tencent-Hunyuan/DiagSafe",
+    "Dataset": "https://huggingface.co/datasets/tencent/DiagSafe",
+    "Hugging Face": "https://huggingface.co/datasets/tencent/DiagSafe"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "rows": 3489,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-10-21",
+    "organisation": "Beijing Normal University; Tencent",
+    "authors": [
+      "Hongyu Li",
+      "Xinlong Huang",
+      "Zhan Yu",
+      "Jing Zhao",
+      "Zhe Zhao",
+      "Juntao Zhong",
+      "Xiong Kuang",
+      "Rui Yuan",
+      "ZhenXiang Yan",
+      "Huilin Xu",
+      "Haitao Yu",
+      "Lilin Wang",
+      "Rui Chen",
+      "Blaze Chen",
+      "Fengzong Lian",
+      "Renfen Hu"
+    ]
+  }
+}
