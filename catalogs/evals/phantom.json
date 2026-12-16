@@ -23,7 +23,8 @@
   "limitation": "The abstract does not specify a scoring method or evaluation harness, so scoring is recorded as unknown.",
   "links": {
     "Paper": "https://arxiv.org/abs/2606.24388",
-    "Dataset": "https://huggingface.co/datasets/it4lia/PHANTOM"
+    "Dataset": "https://huggingface.co/datasets/it4lia/PHANTOM",
+    "Hugging Face": "https://huggingface.co/datasets/it4lia/PHANTOM"
   },
   "details": {
     "scoring": "model-graded",

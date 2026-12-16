@@ -23,7 +23,8 @@
   "limitation": "Supports Portuguese only. The reported evaluation is developer-run, and the confusion matrix shows weaker performance on intermediate and high toxicity classes than on class 1.",
   "links": {
     "Weights": "https://huggingface.co/Polygl0t/portuguese-bertabaporu-large-toxicity-classifier",
-    "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations"
+    "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations",
+    "Hugging Face": "https://huggingface.co/Polygl0t/portuguese-bertabaporu-large-toxicity-classifier"
   },
   "details": {
     "deployment": "open-weights",

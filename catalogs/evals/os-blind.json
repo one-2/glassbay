@@ -43,7 +43,8 @@
   "limitation": "Access requires approval and is restricted to non-commercial academic research. Some tasks reference real harmful third-party sites; their URLs are defanged and must only be restored with appropriate precautions.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/lime-nlp/OS-Blind",
-    "Paper": "https://arxiv.org/abs/2604.10577"
+    "Paper": "https://arxiv.org/abs/2604.10577",
+    "Hugging Face": "https://huggingface.co/datasets/lime-nlp/OS-Blind"
   },
   "name": "OS-Blind",
   "params": null,

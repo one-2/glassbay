@@ -22,7 +22,8 @@
   "limitation": "The dataset is English text and uses fictional names, organisations and regulatory frameworks. Its metrics are refusal-aware, excluding refused or parse-failed cases from their denominators.",
   "links": {
     "Paper": "https://arxiv.org/abs/2606.29887",
-    "Dataset": "https://huggingface.co/datasets/ByteDance/SafePyramid"
+    "Dataset": "https://huggingface.co/datasets/ByteDance/SafePyramid",
+    "Hugging Face": "https://huggingface.co/datasets/ByteDance/SafePyramid"
   },
   "details": {
     "scoring": "programmatic",

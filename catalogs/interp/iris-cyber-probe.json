@@ -24,7 +24,8 @@
   "limitation": "False-positive rates can differ on deployment traffic. Sigmoid-transformed scores are rounded and are not calibrated probabilities; the application remains responsible for thresholds and actions.",
   "links": {
     "Paper": "https://arxiv.org/abs/2611.37857",
-    "Weights": "https://huggingface.co/reflection/Iris-Cyber-Probe"
+    "Weights": "https://huggingface.co/reflection/Iris-Cyber-Probe",
+    "Hugging Face": "https://huggingface.co/reflection/Iris-Cyber-Probe"
   },
   "details": {
     "site": "resid-pre",

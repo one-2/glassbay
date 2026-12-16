@@ -21,7 +21,8 @@
   "limitation": "Only three layers of one MoE model are covered. Each SAE is about 17.2 GB and requires roughly 17 GB on top of the base model; dense pre-activations also require chunked encoding for long inputs.",
   "links": {
     "Paper": "https://arxiv.org/abs/2611.08089",
-    "Weights": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
+    "Weights": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE",
+    "Hugging Face": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
   },
   "name": "Qwen3-30B-A3B MoE-output SAEs (ByteDance Seed)",
   "params": 30000000000,

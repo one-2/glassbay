@@ -20,7 +20,8 @@
   "limitation": "Hindi only. The linked arXiv paper describes LilMoo rather than this classifier, so it does not substantiate the classifier's reported results.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/Polygl0t/hindi-toxicity-qwen-annotations",
-    "Weights": "https://huggingface.co/Polygl0t/hindi-roberta-toxicity-classifier"
+    "Weights": "https://huggingface.co/Polygl0t/hindi-roberta-toxicity-classifier",
+    "Hugging Face": "https://huggingface.co/Polygl0t/hindi-roberta-toxicity-classifier"
   },
   "name": "Hindi RoBERTa Toxicity Classifier (Polygl0t)",
   "params": 278044417,

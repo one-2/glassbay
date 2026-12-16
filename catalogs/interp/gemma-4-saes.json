@@ -23,7 +23,8 @@
   "limitation": "Only selected layers are covered, and dictionary width differs between model sizes. The paper's results should not be treated as direct measurements of this release.",
   "links": {
     "Paper": "https://arxiv.org/abs/2503.17547",
-    "Weights": "https://huggingface.co/decoderesearch/gemma-4-saes"
+    "Weights": "https://huggingface.co/decoderesearch/gemma-4-saes",
+    "Hugging Face": "https://huggingface.co/decoderesearch/gemma-4-saes"
   },
   "details": {
     "site": "resid-post",

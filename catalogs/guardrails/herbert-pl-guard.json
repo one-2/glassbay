@@ -24,7 +24,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2506.16322",
     "Weights": "https://huggingface.co/NASK-PIB/HerBERT-PL-Guard",
-    "Dataset": "https://huggingface.co/datasets/NASK-PIB/PL-Guard"
+    "Dataset": "https://huggingface.co/datasets/NASK-PIB/PL-Guard",
+    "Hugging Face": "https://huggingface.co/NASK-PIB/HerBERT-PL-Guard"
   },
   "details": {
     "deployment": "open-weights",

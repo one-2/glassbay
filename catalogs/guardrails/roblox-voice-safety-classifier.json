@@ -27,6 +27,7 @@
   "license": "cc-by-sa-3.0",
   "limitation": "Evaluation covers English voice chat only as described on the card; the other category is absent from the test set, and scores depend on a shared binarisation threshold.",
   "links": {
+    "Hugging Face": "https://huggingface.co/Roblox/voice-safety-classifier",
     "Weights": "https://huggingface.co/Roblox/voice-safety-classifier"
   },
   "name": "Roblox Voice Safety Classifier",

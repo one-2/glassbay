@@ -25,7 +25,8 @@
   "limitation": "The abstract does not identify the rubric grading implementation, so scoring is recorded as unknown. The public dataset card labels the release as text and parquet despite the paper's broader multimodal coverage.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/claw-eval/Claw-Eval",
-    "Paper": "https://arxiv.org/abs/2604.06132"
+    "Paper": "https://arxiv.org/abs/2604.06132",
+    "Hugging Face": "https://huggingface.co/datasets/claw-eval/Claw-Eval"
   },
   "name": "Claw-Eval",
   "params": null,

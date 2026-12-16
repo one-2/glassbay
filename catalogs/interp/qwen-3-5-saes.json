@@ -23,7 +23,8 @@
   "limitation": "No licence is stated on the model card. The card says all SAEs were trained on the Pile Uncopyrighted, but the training configs for the 0.8B and 4B chat SAEs record lmsys/lmsys-chat-1m (1 billion and 0.7 billion tokens). No evaluation of these SAEs is published.",
   "links": {
     "Weights": "https://huggingface.co/decoderesearch/qwen-3.5-saes",
-    "Paper": "https://arxiv.org/abs/2503.17547"
+    "Paper": "https://arxiv.org/abs/2503.17547",
+    "Hugging Face": "https://huggingface.co/decoderesearch/qwen-3.5-saes"
   },
   "details": {
     "site": "resid-post",

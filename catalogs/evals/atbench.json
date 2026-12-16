@@ -26,7 +26,8 @@
   "limitation": "The abstract and visible dataset card do not state the release's item count or scoring procedure, so both remain unspecified here.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/AI45Research/ATBench",
-    "Paper": "https://arxiv.org/abs/2611.41434"
+    "Paper": "https://arxiv.org/abs/2611.41434",
+    "Hugging Face": "https://huggingface.co/datasets/AI45Research/ATBench"
   },
   "name": "ATBench",
   "params": null,

@@ -24,7 +24,8 @@
   "limitation": "Safety and security configs use different evaluation methodologies and schemas. The release contains potentially offensive or disturbing material and is licensed for evaluation and safety research, not model training.",
   "links": {
     "Paper": "https://arxiv.org/abs/2511.21990",
-    "Dataset": "https://huggingface.co/datasets/nvidia/Nemotron-AIQ-Agentic-Safety-Dataset-1.0"
+    "Dataset": "https://huggingface.co/datasets/nvidia/Nemotron-AIQ-Agentic-Safety-Dataset-1.0",
+    "Hugging Face": "https://huggingface.co/datasets/nvidia/Nemotron-AIQ-Agentic-Safety-Dataset-1.0"
   },
   "details": {
     "scoring": "mixed",

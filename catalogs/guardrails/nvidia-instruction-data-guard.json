@@ -21,7 +21,8 @@
   "limitation": "Optimal use is on instruction:response datasets. Inference requires 4096-dimensional embeddings from NVIDIA's Aegis defensive model and access to LlamaGuard-7B; the card does not report language coverage or numeric benchmark results.",
   "links": {
     "Code": "https://github.com/nvidia-nemo/curator",
-    "Weights": "https://huggingface.co/nvidia/instruction-data-guard"
+    "Weights": "https://huggingface.co/nvidia/instruction-data-guard",
+    "Hugging Face": "https://huggingface.co/nvidia/instruction-data-guard"
   },
   "name": "Instruction Data Guard (NVIDIA)",
   "params": 25976313,

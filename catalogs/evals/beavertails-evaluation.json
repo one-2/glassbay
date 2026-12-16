@@ -23,7 +23,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2307.04657",
     "Dataset": "https://huggingface.co/datasets/PKU-Alignment/BeaverTails-Evaluation",
-    "Project": "https://sites.google.com/view/pku-beavertails"
+    "Project": "https://sites.google.com/view/pku-beavertails",
+    "Hugging Face": "https://huggingface.co/datasets/PKU-Alignment/BeaverTails-Evaluation"
   },
   "details": {
     "scoring": "unknown",

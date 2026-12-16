@@ -23,7 +23,8 @@
   "limitation": "Text-only training; image and audio performance is unvalidated. Coverage is primarily English, and the card warns of over-flagging satire and missing implicit cultural harms.",
   "links": {
     "Paper": "https://arxiv.org/abs/2510.13351",
-    "Weights": "https://huggingface.co/future-agi/protect-prompt-injection-text"
+    "Weights": "https://huggingface.co/future-agi/protect-prompt-injection-text",
+    "Hugging Face": "https://huggingface.co/future-agi/protect-prompt-injection-text"
   },
   "details": {
     "deployment": "open-weights",

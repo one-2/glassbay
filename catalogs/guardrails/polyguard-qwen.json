@@ -38,7 +38,8 @@
   "limitation": "The model card supplies a usage example but no per-language or per-benchmark results, so performance may vary across the 17 supported languages.",
   "links": {
     "Paper": "https://arxiv.org/abs/2504.04377",
-    "Weights": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen"
+    "Weights": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen",
+    "Hugging Face": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen"
   },
   "name": "PolyGuard",
   "params": 7615616512,

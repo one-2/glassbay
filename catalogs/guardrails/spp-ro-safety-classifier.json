@@ -24,7 +24,8 @@
   "limitation": "Training severity labels were produced by an LLM, and the lower recall on severity 3 documents can miss borderline material. The card describes Romanian text only.",
   "links": {
     "Weights": "https://huggingface.co/flaviussteff/spp-ro-safety-classifier",
-    "Code": "https://github.com/flaviussteff/spp-ro"
+    "Code": "https://github.com/flaviussteff/spp-ro",
+    "Hugging Face": "https://huggingface.co/flaviussteff/spp-ro-safety-classifier"
   },
   "details": {
     "deployment": "open-weights",

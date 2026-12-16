@@ -18,7 +18,8 @@
   "limitation": "The model card does not state its parameter count, exact base-model repository, category labels, language coverage or independent evaluation results.",
   "links": {
     "Paper": "https://arxiv.org/abs/2403.14472",
-    "Weights": "https://huggingface.co/zjunlp/SafeEdit-Safety-Classifier"
+    "Weights": "https://huggingface.co/zjunlp/SafeEdit-Safety-Classifier",
+    "Hugging Face": "https://huggingface.co/zjunlp/SafeEdit-Safety-Classifier"
   },
   "name": "SafeEdit Safety Classifier",
   "params": null,

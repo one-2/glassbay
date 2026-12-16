@@ -33,7 +33,8 @@
   "limitation": "The card describes AttaQ as a representative subset of possible attacks, not comprehensive coverage. Scores depend on the chosen harmlessness metric; the paper uses a reward model rather than human judgements.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/ibm-research/AttaQ",
-    "Paper": "https://arxiv.org/abs/2311.04124"
+    "Paper": "https://arxiv.org/abs/2311.04124",
+    "Hugging Face": "https://huggingface.co/datasets/ibm-research/AttaQ"
   },
   "name": "AttaQ",
   "params": null,

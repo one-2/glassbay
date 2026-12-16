@@ -23,7 +23,8 @@
   "limitation": "Only three layers are covered, and no OLMo-specific reconstruction, sparsity or downstream evaluation is reported on the release card.",
   "links": {
     "Paper": "https://arxiv.org/abs/2503.17547",
-    "Weights": "https://huggingface.co/decoderesearch/olmo-3-saes"
+    "Weights": "https://huggingface.co/decoderesearch/olmo-3-saes",
+    "Hugging Face": "https://huggingface.co/decoderesearch/olmo-3-saes"
   },
   "details": {
     "site": "resid-post",

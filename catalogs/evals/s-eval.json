@@ -36,7 +36,8 @@
   "limitation": "The licence prohibits commercial use. The maintainers also state that only a few high-risk prompts are mixed with lower-risk prompts for prudent safety reasons.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/IS2Lab/S-Eval",
-    "Paper": "https://arxiv.org/abs/2405.14191"
+    "Paper": "https://arxiv.org/abs/2405.14191",
+    "Hugging Face": "https://huggingface.co/datasets/IS2Lab/S-Eval"
   },
   "name": "S-Eval",
   "params": null,

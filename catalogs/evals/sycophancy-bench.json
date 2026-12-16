@@ -23,7 +23,8 @@
   "limitation": "The dataset card gives no scoring procedure or contamination control, and the abstract does not name the 17 evaluated models.",
   "links": {
     "Paper": "https://arxiv.org/abs/2505.23840",
-    "Dataset": "https://huggingface.co/datasets/ustaomeroglu/sycophancy-bench"
+    "Dataset": "https://huggingface.co/datasets/ustaomeroglu/sycophancy-bench",
+    "Hugging Face": "https://huggingface.co/datasets/ustaomeroglu/sycophancy-bench"
   },
   "details": {
     "scoring": "model-graded",

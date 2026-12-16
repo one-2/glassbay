@@ -20,7 +20,8 @@
   "evidence": "The block 0 config states 300,000,000 training tokens (observed 2026-12-14). I did not read the configs of the other blocks.",
   "limitation": "The repository has no paper link. I did not check fidelity metrics or the training tokens of other blocks.",
   "links": {
-    "Weights": "https://huggingface.co/jbloom/GPT2-Small-SAEs-Reformatted"
+    "Weights": "https://huggingface.co/jbloom/GPT2-Small-SAEs-Reformatted",
+    "Hugging Face": "https://huggingface.co/jbloom/GPT2-Small-SAEs-Reformatted"
   },
   "details": {
     "site": "resid-pre",

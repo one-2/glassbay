@@ -23,7 +23,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2510.27413",
     "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l22",
-    "Code": "https://github.com/brunibrun/atlas-alignment"
+    "Code": "https://github.com/brunibrun/atlas-alignment",
+    "Hugging Face": "https://huggingface.co/brunibrun/atlas-gemma-scope-2-4b-it-res-16k-l22"
   },
   "details": {
     "site": "multiple",
