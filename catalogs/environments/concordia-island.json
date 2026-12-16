@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "concordia-island",
+  "name": "Concordia Island",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "social simulation",
+    "generative agents",
+    "concordia",
+    "sandbox"
+  ],
+  "behavior": "Simulates a town where generative LLM agents live in socioeconomic neighbourhoods, commute to work, converse in shared venues, optionally post on a social network and trade in a nightly marketplace.",
+  "setup": "Runs 4 to 100+ LLM agents over 120-minute ticks (8 ticks per day) with Game Masters filtering observations by location, daily psychometric surveys and shock configs (`job_loss`, `mugging`). Stops at a configured tick limit.",
+  "evidence": "Indexed on LargeAgentSystems.org (2026-12-10). The repository ships 1,000 Brecksville personas and 6 completed paper logs (20 to 100 agents over 80 to 100 ticks; Gemini 2.5 Flash ESA scored 58.9 +/- 4.5, 80% legible).",
+  "limitation": "Only the Brecksville persona set ships; Concordia Island, Kerala and Lagos settings have geometry or presets without bundled populations. Real runs need external LLM APIs.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.16981",
+    "Code": "https://github.com/google-deepmind/concordia/tree/main/examples/concordia_island",
+    "Source": "https://largeagentsystems.org/papers#2026-12-10"
+  },
+  "details": {
+    "interface": [
+      "text",
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "no",
+    "scenarios": 2,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": {
+      "min": 4,
+      "max": 100
+    },
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "resident"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Logan Cross",
+      "Stephanie C. Y. Chan",
+      "Davide Paglieri",
+      "Brian Eoff",
+      "Krishna Somandepalli",
+      "Adam Bales",
+      "Matija Franklin",
+      "William A. Cunningham",
+      "Sasha Vezhnevets",
+      "Joel Z. Leibo"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2026-12-10",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}
