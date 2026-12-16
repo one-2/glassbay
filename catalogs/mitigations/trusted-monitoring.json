@@ -19,7 +19,7 @@
   ],
   "behavior": "GPT-3.5 rates how suspicious each GPT-4 solution looks. The protocol audits the top 2% most suspicious solutions.",
   "setup": "Tests 5,000 APPS interview-level problems. A backdoor is code that passes all tests but has an exploit input that GPT-4 can build. Auditing covers 2% of problems.",
-  "evidence": "Table 2: usefulness 97%, safety 62% against the best red-team policy. Number of simulated runs not checked.",
+  "evidence": "Table 2: usefulness 97% (rescaled: GPT-3.5 = 0%, GPT-4 = 100%), safety 62% against the best red-team policy. Number of simulated runs not checked.",
   "limitation": "One setting (APPS backdoors). Human labour is simulated by GPT-4.",
   "links": {
     "Paper": "https://arxiv.org/abs/2312.06942"

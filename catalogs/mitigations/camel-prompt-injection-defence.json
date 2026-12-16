@@ -20,7 +20,7 @@
   "behavior": "A layer around an LLM agent. It extracts control and data flow from the trusted user query, so untrusted data cannot change program flow. Capabilities enforce security policies at tool calls.",
   "setup": "Evaluated on the AgentDojo benchmark. The code is released.",
   "evidence": "Abstract: solves 77% of tasks with provable security, against 84% for an undefended system. Task count and spread not checked.",
-  "limitation": "The paper reports a utility cost. Side channels and policy errors are outside the guarantee. I did not check the full list.",
+  "limitation": "Utility is below the undefended system. Text-to-text attacks with no effect on data flow, such as injected phishing text, are outside scope (paper section 3.1). I did not check the full list.",
   "links": {
     "Paper": "https://arxiv.org/abs/2503.18813",
     "Code": "https://github.com/google-research/camel-prompt-injection"

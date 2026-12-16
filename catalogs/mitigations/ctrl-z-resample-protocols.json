@@ -20,7 +20,7 @@
   "behavior": "Takes extra samples of a suspicious agent action. It blocks suspicious commands and gathers more evidence against the agent.",
   "setup": "BashBench: 257 multi-step system administration tasks (100 train, 157 test). The attack policy is a scaffolded GPT-4o mini that tries to download and run a dummy malware script.",
   "evidence": "Abstract: the best protocol, resampling plus analysis of previous steps, cut attack success from 58% to 7% at a 5% cost to a non-malicious agent. Results use the 157 test tasks. Spread not checked.",
-  "limitation": "One attack type and one attack policy. No adaptive attack on the resampling step was checked.",
+  "limitation": "One attack goal (download and run malware) and a GPT-4o mini attack policy. The paper lists open questions: longer trajectories, more diverse tasks, imperfect auditing.",
   "links": {
     "Paper": "https://arxiv.org/abs/2504.10374"
   },

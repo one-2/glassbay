@@ -18,7 +18,7 @@
     "preparedness framework"
   ],
   "behavior": "Covers the GPT-4o omni model. It reports external red teaming, safety challenges for speech, Preparedness Framework evaluations and third-party assessments.",
-  "setup": "OpenAI, 2024-08-08. Section 3.4 to 3.8: cybersecurity, biological threats, persuasion, model autonomy. Section 4: METR and Apollo Research assessments.",
+  "setup": "OpenAI, 2024-08-08. Sections 3.5 to 3.8: cybersecurity, biological threats, persuasion, model autonomy. Section 4: METR and Apollo Research assessments.",
   "evidence": "Section 4.2: Apollo Research ran 14 agent and question-answering tasks on self-awareness and theory of mind. It judged catastrophic scheming unlikely.",
   "limitation": "The card concentrates on speech-to-speech. I did not check every table.",
   "links": {
