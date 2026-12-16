@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "owasp-top-10-llm-applications-2025",
+  "name": "OWASP Top 10 for LLM Applications 2025",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-sa-4.0",
+  "tags": [
+    "owasp",
+    "llm security",
+    "prompt injection",
+    "top 10"
+  ],
+  "behavior": "A ranked list of ten security risks for LLM applications, from LLM01 Prompt Injection to LLM10 Unbounded Consumption.",
+  "setup": "Flat list of ten items with the 2025 identifiers. The other items are sensitive information disclosure, supply chain, data and model poisoning, improper output handling, excessive agency, system prompt leakage, vector and embedding weaknesses, and misinformation.",
+  "evidence": "The OWASP GenAI Security Project publishes the list. The site licence is CC BY-SA 4.0.",
+  "limitation": "The page gives no release date or method. I did not read the full list text or its derivation.",
+  "links": {
+    "Source": "https://genai.owasp.org/llm-top-10/"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "security"
+    ],
+    "top_level_categories": 10,
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "web-page"
+  },
+  "source": {
+    "organisation": "OWASP GenAI Security Project",
+    "publication": "report"
+  }
+}

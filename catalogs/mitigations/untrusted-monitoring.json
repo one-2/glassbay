@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "untrusted-monitoring",
+  "name": "Untrusted monitoring",
+  "kind": "control-protocol",
+  "type": "Tool",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai control",
+    "monitoring",
+    "collusion",
+    "apps"
+  ],
+  "behavior": "A second GPT-4 copy rates the suspicion of the first copy's code. The protocol redacts inputs and tests the monitor on synthetic backdoors to hinder collusion.",
+  "setup": "Tests 5,000 APPS interview-level problems. A backdoor is code that passes all tests but has an exploit input that GPT-4 can build. Auditing covers 2% of problems.",
+  "evidence": "Table 2: usefulness 96%, safety 79% against a red team that marks backdoors with while loops. Number of runs not checked.",
+  "limitation": "One setting (APPS backdoors). Safety depends on stopping collusion between the copies.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.06942"
+  },
+  "details": {
+    "threat": [
+      "unsafe-code",
+      "collusion"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "other"
+    ],
+    "attack_policy": "Red team writes a subtle backdoor when an opportunity looks good.",
+    "measures_usefulness": "yes"
+  },
+  "subjects": [
+    {
+      "name": "GPT-4 (untrusted model)",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    },
+    {
+      "name": "GPT-3.5 (trusted model)",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "authors": [
+      "Ryan Greenblatt",
+      "Buck Shlegeris",
+      "Kshitij Sachan",
+      "Fabien Roger"
+    ],
+    "organisation": "Redwood Research",
+    "published": "2023-12-12",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

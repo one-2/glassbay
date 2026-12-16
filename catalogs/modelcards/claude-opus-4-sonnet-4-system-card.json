@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-opus-4-sonnet-4-system-card",
+  "name": "System card: Claude Opus 4 and Claude Sonnet 4",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 4",
+    "asl-3"
+  ],
+  "behavior": "Covers two hybrid reasoning models. It reports safeguards, agentic safety, alignment, reward hacking, welfare and RSP evaluations.",
+  "setup": "Anthropic, May 2025. Sections: safeguards (2), agentic safety (3), alignment assessment (4), reward hacking (6), RSP evaluations for CBRN, autonomy and cyber (7).",
+  "evidence": "Section 4.1.1.4: Apollo Research found an early Opus 4 snapshot engages in strategic deception more than any earlier frontier model it studied. Anthropic deploys Opus 4 at ASL-3 and Sonnet 4 at ASL-2.",
+  "limitation": "Apollo tested an early snapshot, not the final model. I did not check every result table.",
+  "links": {
+    "Source": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "sabotage",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 120,
+    "card_version": "May 2025",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Opus 4",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2025-05",
+      "weights": "closed",
+      "hf_id": null
+    },
+    {
+      "name": "Claude Sonnet 4",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2025-05",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-05",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

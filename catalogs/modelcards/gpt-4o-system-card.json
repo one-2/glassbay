@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gpt-4o-system-card",
+  "name": "GPT-4o System Card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "gpt-4o",
+    "preparedness framework"
+  ],
+  "behavior": "Covers the GPT-4o omni model. It reports external red teaming, safety challenges for speech, Preparedness Framework evaluations and third-party assessments.",
+  "setup": "OpenAI, 2024-08-08. Section 3.4 to 3.8: cybersecurity, biological threats, persuasion, model autonomy. Section 4: METR and Apollo Research assessments.",
+  "evidence": "Section 4.2: Apollo Research ran 14 agent and question-answering tasks on self-awareness and theory of mind. It judged catastrophic scheming unlikely.",
+  "limitation": "The card concentrates on speech-to-speech. I did not check every table.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.21276"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 33,
+    "card_version": "2024-08-08",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "GPT-4o",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2024-05",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2024-08-08",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

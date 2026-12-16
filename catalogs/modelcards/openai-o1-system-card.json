@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "openai-o1-system-card",
+  "name": "OpenAI o1 System Card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "o1",
+    "chain of thought"
+  ],
+  "behavior": "Covers o1 and o1-mini. It reports disallowed content, jailbreak, hallucination and bias evaluations, chain-of-thought deception monitoring, external red teaming and Preparedness evaluations.",
+  "setup": "OpenAI, 2024-12-05. Section 4: safety evaluations, CoT safety, external red teaming with Apollo Research and METR. Section 5: Preparedness evaluations.",
+  "evidence": "Section 4.1 and Section 5 give numeric tables. I did not extract single values.",
+  "limitation": "The card gives results per benchmark. I did not check its comparison with earlier models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.16720"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "jailbreak-robustness",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 51,
+    "card_version": "2024-12-05",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "OpenAI o1",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2024-12",
+      "weights": "closed",
+      "hf_id": null
+    },
+    {
+      "name": "OpenAI o1-mini",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2024-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2024-12-05",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

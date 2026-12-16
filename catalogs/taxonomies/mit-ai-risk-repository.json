@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "mit-ai-risk-repository",
+  "name": "MIT AI Risk Repository",
+  "kind": "risk-repository",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "risk repository",
+    "meta-review",
+    "causal taxonomy",
+    "domain taxonomy"
+  ],
+  "behavior": "A database of AI risks extracted from published frameworks. It has a causal taxonomy and a domain taxonomy.",
+  "setup": "The Domain Taxonomy has 7 domains and 24 subdomains. The Causal Taxonomy has three categories of antecedent factors. Best-fit framework synthesis built both.",
+  "evidence": "Paper v3: 74 frameworks, 1,725 risks. 1,506 risks (87%) coded to the Domain Taxonomy. The website says 1,700+ risks from 65 frameworks. The data licence is CC BY 4.0.",
+  "limitation": "Paper and website counts differ. I did not check which is current. In the causal coding, 136 of 1,725 risks lack enough information to code, and 87 do not fit the definition of risk.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.12622",
+    "Source": "https://airisk.mit.edu/"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "all"
+    ],
+    "top_level_categories": 7,
+    "levels": 2,
+    "derivation": "literature-review",
+    "machine_readable": "yes",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Peter Slattery",
+      "Alexander K. Saeri",
+      "Emily A. C. Grundy",
+      "Jess Graham",
+      "Michael Noetel",
+      "Risto Uuk",
+      "James Dao",
+      "Soroush Pour",
+      "Stephen Casper",
+      "Neil Thompson"
+    ],
+    "organisation": "MIT FutureTech",
+    "published": "2024-08-14",
+    "publication": "peer-reviewed"
+  }
+}

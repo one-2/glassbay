@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "mitre-atlas",
+  "name": "MITRE ATLAS",
+  "kind": "attack-taxonomy",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "mitre atlas",
+    "attack taxonomy",
+    "adversarial ai",
+    "case studies"
+  ],
+  "behavior": "A knowledge base of adversary tactics, techniques and case studies for attacks on AI systems.",
+  "setup": "Release 2026.11 (2026-11-27), counted from the YAML: 16 tactics, 137 techniques, 98 sub-techniques, 44 mitigations, 85 case studies.",
+  "evidence": "The ATLAS YAML in the atlas-data repository is the authoritative source. STIX output is available from the repository tools.",
+  "limitation": "Counts change each release. I did not check how MITRE derives entries. The licence shown is that of the repository code.",
+  "links": {
+    "Source": "https://atlas.mitre.org/",
+    "Code": "https://github.com/mitre-atlas/atlas-data"
+  },
+  "details": {
+    "structure": "matrix",
+    "scope": [
+      "security"
+    ],
+    "top_level_categories": 16,
+    "levels": 3,
+    "derivation": "unknown",
+    "machine_readable": "yes",
+    "format": "json"
+  },
+  "source": {
+    "organisation": "MITRE",
+    "published": "2026-11-27",
+    "publication": "report"
+  }
+}

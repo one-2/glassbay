@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemini-2-5-pro-model-card",
+  "name": "Gemini 2.5 Pro Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "gemini",
+    "frontier safety framework"
+  ],
+  "behavior": "Covers Gemini 2.5 Pro. It reports training-time safety evaluations, assurance evaluations and Frontier Safety Framework results for CBRN, cyber, machine learning R&D and deceptive alignment.",
+  "setup": "Google DeepMind, card updated 2025-06-27. 21-page PDF. The card lists six harmful-content policies including child sexual abuse and exploitation.",
+  "evidence": "Summary table: no Critical Capability Level reached. The card states deceptive alignment evaluations are not yet complete. One cited result: the agent solves 2 of 5 stealth challenges.",
+  "limitation": "The card says third-party testers ran CBRN tests but names none. The card reports internal results only for CBRN.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "child-safety",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 21,
+    "card_version": "2025-06-27",
+    "reports_numbers": "partial"
+  },
+  "subjects": [
+    {
+      "name": "Gemini 2.5 Pro",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-06-27",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
