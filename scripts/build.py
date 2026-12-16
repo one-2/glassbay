@@ -3,9 +3,11 @@
 The build makes no network calls. It reads catalogs/, catalogs/spec.json, inference.json and popularity.json.
 Usage: python3 scripts/build.py, then python3 -m http.server --directory _site 8000
 """
+import hashlib
 import json
 import re
 import shutil
+from xml.sax.saxutils import escape
 
 import hf_cards
 from entries import ROOT, SPEC, entries, results
@@ -71,7 +73,8 @@ def social_tags(name, text):
     description = re.search(r'<meta name="description" content="(.*?)">', text)[1]
     url = SITE if name == "index.html" else SITE + name
     return (f'  <link rel="canonical" href="{url}">\n  <meta property="og:site_name" content="GlassBay">\n  <meta property="og:type" content="website">\n'
-            f'  <meta property="og:url" content="{url}">\n  <meta property="og:title" content="{title}">\n  <meta property="og:description" content="{description}">\n')
+            f'  <meta property="og:url" content="{url}">\n  <meta property="og:title" content="{title}">\n  <meta property="og:description" content="{description}">\n'
+            f'  <meta property="og:image" content="{SITE}assets/og.png">\n  <meta name="twitter:card" content="summary_large_image">\n')
 
 
 def catalog_page(name):
@@ -85,6 +88,46 @@ def catalog_page(name):
         text = text.replace("{{" + key + "}}", value)
     assert "{{" not in text, "unfilled placeholder in " + name
     return text
+
+
+def write_data(out, shown, scores, spec_of):
+    """Split data for the pages, in the shape of catalogs.json. data/<catalogue>.json: one catalogue. data/<catalogue>/<id>.json: one entry.
+    data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names."""
+    dump = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    base = {"size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"]}
+    for catalog, group in shown.items():
+        (out / "data" / catalog).mkdir(parents=True)
+        part = lambda items: {**base, "spec": {catalog: spec_of[catalog]}, "entries": {catalog: items},
+                              "results": {k: scores[k] for k in (f"{catalog}/{e['id']}" for e in items) if k in scores}}
+        dump(out / "data" / f"{catalog}.json", part(group))
+        for entry in group:
+            dump(out / "data" / catalog / f"{entry['id']}.json", part([entry]))
+    slim = lambda e: {"id": e["id"], "name": e["name"], "behavior": e["behavior"], "kind": e["kind"], "tags": e["tags"], "base_model": e.get("base_model"),
+                      "details": {"other_models": (e.get("details") or {}).get("other_models") or []}, "links": {"Paper": e["links"].get("Paper")}}
+    dump(out / "data" / "search.json", {"spec": {c: {"emoji": spec_of[c]["emoji"], "title": spec_of[c]["title"]} for c in shown}, "entries": {c: [slim(e) for e in g] for c, g in shown.items()}})
+    dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() for e in g}, "results": scores})
+
+
+# Local files that pages and scripts load by name. Each reference gets ?v=<build id>.
+VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|catalogs\.json|popularity\.json)(?=["'])""")
+
+
+def build_id(out):
+    """Short hash of every file the pages load. One id for all files, so new HTML never pairs with old JS, CSS or data."""
+    digest = hashlib.sha256()
+    for path in sorted(p for p in out.rglob("*") if p.is_file() and p.suffix in (".js", ".css", ".json")):
+        digest.update(path.relative_to(out).as_posix().encode() + path.read_bytes())
+    return digest.hexdigest()[:10]
+
+
+def add_versions(out):
+    """Append ?v=<build id> to quoted references to local .js, .css and .json files in the built .html and .js files, and set BUILD in the scripts. Return the id."""
+    version = build_id(out)
+    for path in [*out.glob("*.html"), *out.glob("*.js")]:
+        text = path.read_text()
+        # Scripts build the data/ URLs at run time. They read the id from the constant BUILD.
+        path.write_text(VERSIONED.sub(lambda m: f"{m[1]}?v={version}" if (out / m[1]).exists() else m[1], text).replace("'__BUILD__'", f"'{version}'"))
+    return version
 
 
 def build(out=ROOT / "_site"):
@@ -118,10 +161,15 @@ def build(out=ROOT / "_site"):
     (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
+    write_data(out, shown, scores, SPEC["catalogs"])
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     hf_cards.write(shown, scores, out)
+    add_versions(out)
     (out / ".nojekyll").write_text("")
-    (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
+    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "results.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                     + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
 
 

@@ -525,6 +525,38 @@ class Vendor(unittest.TestCase):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
+class AssetVersions(unittest.TestCase):
+    """GB 140: every local .js, .css and .json reference carries ?v=<build id>, so new HTML never loads old files."""
+
+    def test_references_carry_one_build_id_that_follows_the_content(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            ids = set()
+            for page in (*out.glob("*.html"), *out.glob("*.js")):
+                text = page.read_text()
+                ids |= set(re.findall(r"\?v=([0-9a-f]{10})\b", text))
+                for ref in re.findall(r'(?:src|href)="([^"#:]+\.(?:js|css))[^"]*"', text):
+                    self.assertIn("?v=", re.search(r'(?:src|href)="(%s[^"]*)"' % re.escape(ref), text)[1], f"{page.name}: {ref}")
+            self.assertEqual(len(ids), 1, ids)
+            (out / "style.css").write_text("x{}")
+            self.assertNotEqual(build.build_id(out), ids.pop())
+
+    def test_edge_inputs(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            self.assertEqual(len(build.build_id(out)), 10)  # empty folder
+            self.assertEqual(build.add_versions(out), build.build_id(out))  # zero files to rewrite
+            (out / "a.js").write_text("load('a.js'); load('missing.js'); fetch('catalogs.json'")  # unclosed, missing file
+            (out / "p.html").write_text('<script src="a.js"></script> {{ <|im_end|> "a.js')
+            build.add_versions(out)
+            self.assertIn("'a.js?v=", (out / "a.js").read_text())
+            self.assertIn("'missing.js'", (out / "a.js").read_text())
+            self.assertIn("<|im_end|>", (out / "p.html").read_text())
+
+
 class SiteCatalogues(unittest.TestCase):
     """GB 2, 3 and 4: the site shows every catalogue. A catalogue with "site": false stays off the site."""
     ADDED = ("mitigations", "taxonomies", "modelcards")
@@ -560,6 +592,66 @@ class SiteCatalogues(unittest.TestCase):
         for name in ("index", "entry"):
             self.assertIn('href="results.html"', (ROOT / f"{name}.html").read_text(), name)
         self.assertIn("link.href = 'results.html'", (ROOT / "catalogs.js").read_text())
+
+
+class SplitData(unittest.TestCase):
+    """build.write_data splits catalogs.json into per-catalogue, per-entry, search and results files."""
+
+    def split(self, shown, scores, specs):
+        import tempfile
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            (out / "data").mkdir()
+            build.write_data(out, shown, scores, specs)
+            return {str(p.relative_to(out / "data")): json.loads(p.read_text()) for p in (out / "data").rglob("*.json")}
+
+    ENTRY = {"id": "a<b>{{x}}", "name": "A \u2028 \"q\"", "behavior": "b", "kind": "k", "tags": [], "details": None, "links": {}}
+
+    def test_empty_catalogue_and_zero_results(self):
+        spec = {"emoji": "e", "title": "T"}
+        files = self.split({"evals": []}, {}, {"evals": spec})
+        self.assertEqual(set(files), {"evals.json", "search.json", "results.json"})
+        self.assertEqual(files["evals.json"]["entries"], {"evals": []})
+        self.assertEqual(files["evals.json"]["results"], {})
+        self.assertEqual(files["search.json"]["entries"], {"evals": []})
+        self.assertEqual(files["results.json"], {"names": {}, "results": {}})
+
+    def test_entry_file_holds_one_entry_and_its_results_with_special_text(self):
+        spec = {"emoji": "e", "title": "T"}
+        other = dict(self.ENTRY, id="b")
+        scores = {"evals/a<b>{{x}}": [{"metric": "m"}], "evals/b": [{"metric": "n"}]}
+        files = self.split({"evals": [self.ENTRY, other]}, scores, {"evals": spec})
+        one = files["evals/a<b>{{x}}.json"]
+        self.assertEqual(one["entries"], {"evals": [self.ENTRY]})
+        self.assertEqual(one["results"], {"evals/a<b>{{x}}": [{"metric": "m"}]})
+        self.assertEqual(set(files["evals.json"]["results"]), set(scores))
+        self.assertEqual(files["search.json"]["entries"]["evals"][0]["name"], self.ENTRY["name"])
+        self.assertEqual(files["results.json"]["names"]["evals/b"], "A \u2028 \"q\"")
+
+    def test_scripts_get_the_build_id_for_data_urls(self):
+        import tempfile
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            ids = {re.search(r"BUILD = '(\w+)'", (out / n).read_text())[1] for n in ("catalogs.js", "search.js", "results.js")}
+            self.assertEqual(len(ids), 1)
+            self.assertNotIn("__BUILD__", "".join((out / n).read_text() for n in ("catalogs.js", "search.js", "results.js")))
+            self.assertRegex(ids.pop(), r"^[0-9a-f]{10}$")
+
+    def test_build_has_a_file_for_every_entry_and_none_for_a_hidden_catalogue(self):
+        import tempfile
+        import build
+        with mock.patch.dict(SPEC["catalogs"]["modelcards"], {"site": False}), tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            groups = build.build(out)
+            for catalog, group in groups.items():
+                if catalog == "modelcards":
+                    self.assertFalse((out / "data" / "modelcards.json").exists())
+                    continue
+                self.assertEqual(sorted(p.stem for p in (out / "data" / catalog).glob("*.json")), sorted(e["id"] for e in group), catalog)
+            self.assertNotIn("modelcards", json.loads((out / "data" / "search.json").read_text())["entries"])
 
 
 class Export(unittest.TestCase):
