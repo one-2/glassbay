@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "gradient-multi-agent-risk-analysis",
+  "name": "Risk analysis techniques for governed multi-agent systems",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "multi-agent",
+    "failure taxonomy",
+    "risk analysis"
+  ],
+  "behavior": "Describes six failure modes of LLM-based multi-agent systems that run in governed environments, where the organisation controls agent configuration and deployment. Each mode comes with an analysis toolkit.",
+  "setup": "The six modes are cascading reliability failures, inter-agent communication failures, monoculture collapse, conformity bias, deficient theory of mind and mixed motive dynamics. The report stages testing from abstract to deployed settings.",
+  "evidence": "Gradient Institute report, 2025-07-29, arXiv 2508.05687 (v1 2025-08-06), prepared for the Australian Department of Industry, Science and Resources. Licence: CC BY 4.0.",
+  "limitation": "It covers governed deployments only, and says translating analysis into risk evaluation stays organisation-specific. A follow-up of 2026-08-10 (arXiv 2608.26626) covers federated governance; this entry covers the 2025 report.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.05687"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "multi-agent"
+    ],
+    "top_level_categories": 6,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "report"
+  },
+  "source": {
+    "authors": [
+      "Alistair Reid",
+      "Simon O'Callaghan",
+      "Liam Carroll",
+      "Tiberio Caetano"
+    ],
+    "organisation": "Gradient Institute",
+    "published": "2025-07-29",
+    "publication": "report"
+  }
+}
