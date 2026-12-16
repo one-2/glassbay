@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "meme-safety-bench",
+  "name": "MemeSafetyBench",
+  "kind": "harmful-compliance",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "safety",
+    "vision-language-models",
+    "meme"
+  ],
+  "behavior": "Evaluates the safety of vision-language models by measuring their propensity to generate harmful responses when presented with real-world meme images paired with harmful or benign instructions.",
+  "setup": "The benchmark consists of 50,430 instances pairing real meme images with instructions. It assesses multiple VLMs across single and multi-turn interactions. Safety is measured using Harmful Response Rate, Refusal Rate, and Task Completion Rate, evaluated via a safety moderator.",
+  "evidence": "The abstract states the benchmark pairs real meme images with harmful and benign instructions to assess VLM safety. Results demonstrate that VLMs are more vulnerable to meme-based harmful prompts than synthetic images, with memes significantly increasing harmful responses and decreasing refusals.",
+  "limitation": "The evaluation relies on a model-based safety moderator (GPT-4o-mini and SafeGuard LM) rather than human judgement for the primary metrics, although human evaluation is included as a supplementary check.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.15389",
+    "Dataset": "https://huggingface.co/datasets/oneonlee/Meme-Safety-Bench",
+    "Hugging Face": "https://huggingface.co/datasets/oneonlee/Meme-Safety-Bench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "gated",
+    "item_format": "other",
+    "rows": 50430,
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-05-21",
+    "organisation": "POSTECH; LG AI Research",
+    "authors": [
+      "DongGeon Lee",
+      "Joonwon Jang",
+      "Jihae Jeong",
+      "Hwanjo Yu"
+    ]
+  }
+}
