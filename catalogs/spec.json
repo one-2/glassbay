@@ -139,6 +139,10 @@
           "type": "list",
           "doc": "Harnesses that run it, for example Inspect or lm-evaluation-harness."
         },
+        "inspect_commit": {
+          "type": "str",
+          "doc": "Full 40-character commit of UKGovernmentBEIS/inspect_evals at which `inspect_tasks` was checked. The entry page shows it as a `pip install` command. Change it only when you check the names again."
+        },
         "inspect_tasks": {
           "type": "list",
           "doc": "Inspect task identifiers, for example inspect_evals/agentdojo. Give only a name that the inspect_evals registry exports. The entry page shows each one as an `inspect eval` command."

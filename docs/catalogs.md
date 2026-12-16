@@ -222,6 +222,7 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | `scoring` | enum: exact-match, programmatic, model-graded, human, mixed, unknown | required | How the score is computed. |
 | `access` | enum: public, gated, private | required | Who can download the items. |
 | `harness` | list | optional | Harnesses that run it, for example Inspect or lm-evaluation-harness. |
+| `inspect_commit` | str | optional | Full 40-character commit of UKGovernmentBEIS/inspect_evals at which `inspect_tasks` was checked. The entry page shows it as a `pip install` command. Change it only when you check the names again. |
 | `inspect_tasks` | list | optional | Inspect task identifiers, for example inspect_evals/agentdojo. Give only a name that the inspect_evals registry exports. The entry page shows each one as an `inspect eval` command. |
 | `contamination_controls` | enum: none-stated, canary, held-out-split, private-set | optional | Control against training-data leakage. |
 | `item_format` | enum: multiple-choice, open-ended, multi-turn, agentic, multi-agent, simulation, other | required | Form of one item. |

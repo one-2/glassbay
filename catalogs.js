@@ -423,8 +423,8 @@ function entryLinks(links) {
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
-      // inspect_tasks are identifiers. nice() would change them, so they have their own row below.
-      if (key === 'other_models' || key === 'inspect_tasks') continue;
+      // The Inspect fields are identifiers. nice() would change them, so they have their own row below.
+      if (key === 'other_models' || key === 'inspect_tasks' || key === 'inspect_commit') continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -441,8 +441,11 @@ function entryLinks(links) {
     const tasks = entry.details.inspect_tasks || [];
     if (tasks.length) {
       const commands = el('span');
+      // The install line pins inspect_evals to the commit at which the task names were checked.
+      const commit = entry.details.inspect_commit;
+      if (commit) commands.append(el('code', 'pip install git+https://github.com/UKGovernmentBEIS/inspect_evals@' + commit), el('br'));
       for (const task of tasks) commands.append(el('code', 'inspect eval ' + task), el('br'));
-      commands.append('Not executed by GlassBay. Needs the inspect_evals package and a model (--model).');
+      commands.append('Not executed by GlassBay. Needs the inspect_evals package and a model (--model). Some tasks can need more packages or Docker.');
       rows.push(['Inspect commands', commands]);
     }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);

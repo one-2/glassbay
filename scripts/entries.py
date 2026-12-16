@@ -226,6 +226,8 @@ def validate_entry(entry, catalog):
             raise ValueError(f"details.{name} is required")
     if not all(INSPECT_TASK.fullmatch(t) for t in details.get("inspect_tasks", [])):
         raise ValueError("details.inspect_tasks must be package/task names, for example inspect_evals/agentdojo")
+    if "inspect_commit" in details and not (re.fullmatch(r"[0-9a-f]{40}", details["inspect_commit"]) and details.get("inspect_tasks")):
+        raise ValueError("details.inspect_commit must be a full 40-character commit, and needs inspect_tasks")
     if catalog == "interp":
         others = details.get("other_models") or []
         if not entry["base_model"] and len(others) < 2:
