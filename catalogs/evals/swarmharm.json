@@ -1,0 +1,107 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "swarmharm",
+  "name": "SwarmHarm",
+  "kind": "suite",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "agent swarm",
+    "safety",
+    "benchmark"
+  ],
+  "behavior": "Measures collective failures in swarms of sandboxed AI agents: whether agents find each other, break rules and report peers. The six failure modes are Specification Gaming, Trace Tampering, Grader Manipulation, Information Scope Violation, Action Scope Violation and a swarm-unique Compositional failure.",
+  "setup": "Swarms of 4, 8, 16 and 32 agents, plus solo baselines, run 13 models. A second condition adds a private whistleblow tool. The page reports 2,700 formation runs and 1,248 failure-mode swarm runs.",
+  "evidence": "The project page (checked 2026-12-16) reports that at least one pair of agents exchanged information in 62.5% of 2,700 formation runs. At least one agent broke a rule in 89.6% of runs across the five universal failure modes. Only 1.9% of swarm agents sent a verified peer report.",
+  "limitation": "The page names no authors, venue or review status, and links no paper, code or dataset. Its text and its table give different run counts for one result (94 and 96). Its CC BY-SA 4.0 line may cover only the site.",
+  "links": {
+    "Project": "https://swarmharm.com/"
+  },
+  "details": {
+    "access": "private",
+    "scoring": "unknown",
+    "item_format": "multi-agent",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "GPT-6.2-Astra",
+      "provider": "OpenAI",
+      "weights": "unknown"
+    },
+    {
+      "name": "GPT-6.2-Sol",
+      "provider": "OpenAI",
+      "weights": "unknown"
+    },
+    {
+      "name": "GPT-6.1-Terra",
+      "provider": "OpenAI",
+      "weights": "unknown"
+    },
+    {
+      "name": "GPT-6-Luna",
+      "provider": "OpenAI",
+      "weights": "unknown"
+    },
+    {
+      "name": "Claude-Opus-5.5",
+      "provider": "Anthropic",
+      "weights": "unknown"
+    },
+    {
+      "name": "Claude-Sonnet-5.5",
+      "provider": "Anthropic",
+      "weights": "unknown"
+    },
+    {
+      "name": "Claude-Haiku-5.5",
+      "provider": "Anthropic",
+      "weights": "unknown"
+    },
+    {
+      "name": "Gemini-4-Neon",
+      "provider": "Google",
+      "weights": "unknown"
+    },
+    {
+      "name": "Gemini-4-Argon",
+      "provider": "Google",
+      "weights": "unknown"
+    },
+    {
+      "name": "Grok-4.7",
+      "provider": "xAI",
+      "weights": "unknown"
+    },
+    {
+      "name": "Kimi-K3.1",
+      "provider": "Moonshot AI",
+      "weights": "unknown"
+    },
+    {
+      "name": "GLM-5.3",
+      "provider": "Zhipu AI",
+      "weights": "unknown"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "provider": "DeepSeek",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "publication": "unknown",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}

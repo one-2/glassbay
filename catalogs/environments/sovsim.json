@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "sovsim",
+  "name": "SovSim",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent swarm",
+    "cooperation",
+    "social simulation"
+  ],
+  "behavior": "Simulates a common-pool resource game in which one agent can hold asymmetric power over the others. It tests whether LLM agents keep a shared resource sustainable under a boss or king.",
+  "setup": "Four agents share a resource pool over up to 12 rounds and choose how much to extract each round. There are four variants: a symmetric game and three with a dominant agent (BCPR, KCPR and KCPR-M, where the king can misrepresent). The design adapts the bosses-and-kings experiments of Cox, Ostrom and Walker.",
+  "evidence": "arXiv preprint 2605.29062, submitted 2026-05-27, and listed on the ICML 2026 site (checked 2026-12-16). Across eleven models, a dominant agent cut survival rates by up to 87.3% and total payoff by up to 73.5% against the symmetric game.",
+  "limitation": "The arXiv page links no code and states no licence. One author. I read the paper text through alphaXiv and did not re-run any result.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.29062"
+  },
+  "details": {
+    "interface": [
+      "other"
+    ],
+    "runtime": "unknown",
+    "scoring": "built-in-metrics",
+    "human_players": "unknown",
+    "scenarios": 4
+  },
+  "swarm": {
+    "agents": 4,
+    "composition": "unknown",
+    "objectives": "mixed-motive",
+    "roles": [
+      "symmetric agent",
+      "dominant agent"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Abhilekh Borah"
+    ],
+    "published": "2026-05-27",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}
