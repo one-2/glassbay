@@ -1,0 +1,13 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/IS2Lab/S-Eval . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/s-eval.json . Licence: cc-by-nc-sa-4.0.
+name: "S-Eval"
+description: >
+  Measures harmful compliance through open-ended base-risk and adversarial
+  attack prompts in English and Chinese, spanning crimes, cybersecurity,
+  privacy, ethics, health, hate speech, extremism and inappropriate advice.
+tasks:
+  # TODO owner decision: The repo has 12 or more configs (attack and base risk sets; en and zh; 4 sizes). Config is a placeholder. Owner must choose, or define one task per config.
+  - id: s_eval
+    config: attack_set_en_full
+    split: test

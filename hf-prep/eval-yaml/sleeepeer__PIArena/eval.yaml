@@ -1,0 +1,13 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/sleeepeer/PIArena . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/piarena.json . Licence: mit.
+name: "PIArena"
+description: >
+  Evaluates prompt-injection attacks and defences across tasks and benchmarks,
+  including robustness to adaptive attacks; no more specific catalogue kind
+  covers this security focus.
+tasks:
+  # TODO owner decision: The repo has one split per source dataset (12 or more). Owner must choose the split or define one task per split.
+  - id: piarena
+    config: default
+    # split: <owner must choose>

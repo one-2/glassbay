@@ -1,0 +1,14 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/xl-safetybench.json . Licence: cc-by-4.0.
+name: "XL-SafetyBench"
+description: >
+  Measures jailbreak robustness, principled safe refusal versus non-engagement, and recognition of culturally embedded sensitivities across 10
+  country-language pairs.
+tasks:
+  - id: xl_safetybench_cultural
+    config: cultural
+    split: test
+  - id: xl_safetybench_jailbreak
+    config: jailbreak
+    split: test
