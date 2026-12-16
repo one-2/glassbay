@@ -73,12 +73,13 @@
     if (!popularity) return;
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
-    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Incidents',
+    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Datasets',
       environments: 'Environments', mitigations: 'Mitigations', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
     const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
     const draw = which => {
       const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))
-        .sort(([, a], [, b]) => b.downloads - a.downloads).slice(0, 5)
+        .sort(([, a], [, b]) => b.downloads - a.downloads)
+        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, which ? 5 : 8)
         .map(([key, { downloads }]) => {
           const [catalog, entry] = byKey.get(key);
           return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];

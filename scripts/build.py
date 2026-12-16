@@ -66,6 +66,9 @@ def build(out=ROOT / "_site"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
             text = (ROOT / name).read_text()
+            if name == "index.html":
+                # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
+                text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
             assert "<!--HEADER-->" in text, name + " has no header marker"
             (out / name).write_text(text.replace("<!--HEADER-->", current))
         else:
