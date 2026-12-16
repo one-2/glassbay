@@ -1,13 +1,8 @@
 name: Glassriver spec tests
-# A glassbay change to the spec or the entry checker can break glassriver main CI.
-# This job runs glassriver's spec and entry tests against this pull request tree.
+# A glassbay change can break glassriver main CI (spec, entries, catalogs, build, pages, docs).
+# The glassriver tests read many glassbay files, so this job runs on every pull request (about 2 min).
 # one-2/glassriver is public: no secret is needed.
-on:
-  pull_request:
-    paths:
-      - catalogs/spec.json
-      - scripts/entries.py
-      - .github/workflows/glassriver-spec.yml
+on: pull_request
 permissions:
   contents: read
 concurrency:
