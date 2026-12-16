@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 import shutil
+from xml.sax.saxutils import escape
 
 import hf_cards
 from entries import ROOT, SPEC, entries, results
@@ -72,7 +73,8 @@ def social_tags(name, text):
     description = re.search(r'<meta name="description" content="(.*?)">', text)[1]
     url = SITE if name == "index.html" else SITE + name
     return (f'  <link rel="canonical" href="{url}">\n  <meta property="og:site_name" content="GlassBay">\n  <meta property="og:type" content="website">\n'
-            f'  <meta property="og:url" content="{url}">\n  <meta property="og:title" content="{title}">\n  <meta property="og:description" content="{description}">\n')
+            f'  <meta property="og:url" content="{url}">\n  <meta property="og:title" content="{title}">\n  <meta property="og:description" content="{description}">\n'
+            f'  <meta property="og:image" content="{SITE}assets/og.png">\n  <meta name="twitter:card" content="summary_large_image">\n')
 
 
 def catalog_page(name):
@@ -144,7 +146,10 @@ def build(out=ROOT / "_site"):
     hf_cards.write(shown, scores, out)
     add_versions(out)
     (out / ".nojekyll").write_text("")
-    (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
+    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "results.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                     + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
 
 

@@ -562,6 +562,11 @@ function entryLinks(links) {
       return;
     }
     document.title = entry.name + ' · GlassBay';
+    // The page file is shared by every entry, so point the canonical and og tags at this entry.
+    const link = document.querySelector('link[rel=canonical]');
+    link.href = new URL(entryUrl(catalog, entry.id), link.href).href;
+    document.querySelector('meta[property="og:url"]').content = link.href;
+    document.querySelector('meta[property="og:title"]').content = document.title;
     $('status').remove();
     $('back').href = PAGE[catalog];
     $('back').textContent = '← ' + spec[catalog].title;
