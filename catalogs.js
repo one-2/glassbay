@@ -8,6 +8,7 @@ function entryLinks(links) {
 // A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
 (async () => {
+  const BUILD = '__BUILD__'; // scripts/build.py sets the build id, for the ?v= on data files
   const el = (tag, text, cls) => {
     const node = document.createElement(tag);
     if (text != null) node.textContent = text;
@@ -18,7 +19,7 @@ function entryLinks(links) {
   const params = new URLSearchParams(location.search);
   const entryPage = document.body.dataset.page === 'entry';
   const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
-  const dataUrl = 'data/' + encodeURIComponent(catalog) + (entryPage ? '/' + encodeURIComponent(params.get('id')) : '') + '.json';
+  const dataUrl = 'data/' + encodeURIComponent(catalog) + (entryPage ? '/' + encodeURIComponent(params.get('id')) : '') + '.json?v=' + BUILD;
   let loaded;
   try {
     loaded = await Promise.all([
@@ -565,6 +566,11 @@ function entryLinks(links) {
       return;
     }
     document.title = entry.name + ' · GlassBay';
+    // The page file is shared by every entry, so point the canonical and og tags at this entry.
+    const link = document.querySelector('link[rel=canonical]');
+    link.href = new URL(entryUrl(catalog, entry.id), link.href).href;
+    document.querySelector('meta[property="og:url"]').content = link.href;
+    document.querySelector('meta[property="og:title"]').content = document.title;
     $('status').remove();
     $('back').href = PAGE[catalog];
     $('back').textContent = '← ' + spec[catalog].title;

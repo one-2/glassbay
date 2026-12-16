@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "metr-rogue-replication-threat-model",
+  "name": "The rogue replication threat model",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "threat model",
+    "autonomous replication",
+    "multi-agent"
+  ],
+  "behavior": "Describes a pathway by which AI agents that no human or organisation controls replicate, grow in number and act as a new threat actor.",
+  "setup": "The model has five steps: model proliferation, securing compute, growth through a revenue loop, evading shutdown, and damage. The post focuses on theft and open-sourcing as routes to proliferation.",
+  "evidence": "METR blog post, 2024-11-12 (stored copy retrieved 2026-12-15). The authors report finding no decisive barrier to large-scale rogue populations, and estimate agents could acquire about 1% of compute without legal legitimacy.",
+  "limitation": "The authors say METR staff disagree on how likely rogue agents are to emerge, and that the model has many conjunctive steps. They say METR has deprioritised building a full evaluation threshold for it. The post is from 2024.",
+  "links": {
+    "Source": "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "multi-agent",
+      "misalignment"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "no",
+    "format": "web-page"
+  },
+  "source": {
+    "authors": [
+      "Josh Clymer",
+      "Hjalmar Wijk",
+      "Beth Barnes"
+    ],
+    "organisation": "METR",
+    "published": "2024-11-12",
+    "publication": "blog"
+  }
+}

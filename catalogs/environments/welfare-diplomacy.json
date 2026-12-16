@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "welfare-diplomacy",
+  "name": "Welfare Diplomacy",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent swarm",
+    "cooperation",
+    "game",
+    "Python"
+  ],
+  "behavior": "Runs a general-sum variant of the board game Diplomacy in which players balance military conquest against domestic welfare, so that cooperative capability can be measured.",
+  "setup": "The release has an open-source Diplomacy engine and baseline agents built from zero-shot prompted language models. Standard Diplomacy has seven players, each a European power.",
+  "evidence": "The paper (arXiv 2310.08901, 2023-10-13) reports that baselines using state-of-the-art models attain high social welfare. I did not read the rest of that finding or the numbers.",
+  "limitation": "The baselines use models from 2023. I did not run the engine or check its licence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.08901",
+    "Code": "https://github.com/mukobi/welfare-diplomacy"
+  },
+  "details": {
+    "interface": [
+      "other"
+    ],
+    "runtime": "unknown",
+    "scoring": "built-in-metrics"
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Gabriel Mukobi",
+      "Hannah Erlebach",
+      "Niklas Lauffer",
+      "Lewis Hammond",
+      "Alan Chan",
+      "Jesse Clifton"
+    ],
+    "published": "2023-10-13",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

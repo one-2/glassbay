@@ -1,9 +1,10 @@
 // Cross-model results page. It reads data/results.json and shows one metric and unit at a time, in the results viewer (results-viewer.js).
 (async () => {
+  const BUILD = '__BUILD__';
   const status = document.getElementById('status');
   let data;
   try {
-    const r = await fetch('data/results.json');
+    const r = await fetch('data/results.json?v=' + BUILD);
     if (!r.ok) throw new Error('HTTP ' + r.status);
     data = await r.json();
   } catch (err) {

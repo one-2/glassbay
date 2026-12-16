@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "tilli-agent-properties",
+  "name": "Agent properties for safe interactions",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "cooperative ai",
+    "agent properties"
+  ],
+  "behavior": "Lists agent properties, as capabilities or propensities, to study in order to prevent cooperation failures between AI agents. It proposes studying properties instead of simulating whole scenarios.",
+  "setup": "The initial list has 27 properties in 5 clusters: Fundamental Motivational Drivers (5), Modelling Itself and Others (4), Communication and Commitments (6), Normative Intelligence and Behaviour (5), and Strategic Intelligence and Behaviour (7). Each property has a guiding question.",
+  "evidence": "Cooperative AI Foundation post dated 2025-11-26. A related paper, Agent Properties for Multi-Agent Safety, appears in the ICLR 2026 programme. I counted clusters and properties from the post.",
+  "limitation": "The authors state the list is not exhaustive, many properties overlap and definitions need refining. The post gives no downloadable data, and its byline is not explicit: I took Cecilia Tilli from the page.",
+  "links": {
+    "Source": "https://www.cooperativeai.com/post/agent-properties-for-safe-interactions"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "multi-agent"
+    ],
+    "top_level_categories": 5,
+    "levels": 2,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "web-page"
+  },
+  "source": {
+    "authors": [
+      "Cecilia Tilli"
+    ],
+    "organisation": "Cooperative AI Foundation",
+    "published": "2025-11-26",
+    "publication": "blog"
+  }
+}

@@ -3,6 +3,7 @@
 // The search box matches the query against the fields in `haystack`, across all catalogues. Each hit links to entry.html for that entry.
 // The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
+  const BUILD = '__BUILD__';
   const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
     mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
@@ -25,7 +26,7 @@
 
   async function load() {
     if (!data) {
-      const r = await fetch('data/search.json');
+      const r = await fetch('data/search.json?v=' + BUILD);
       if (!r.ok) throw new Error('HTTP ' + r.status);
       data = await r.json();
     }
