@@ -1197,7 +1197,6 @@
     },
     "environments": {
       "title": "Environments",
-      "status": "planned",
       "summary": "Environments and simulators that run several AI agents together, for example games, markets and social simulations.",
       "extra_links": [
         "Source"

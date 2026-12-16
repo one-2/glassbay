@@ -86,12 +86,17 @@
  "2609.29429": "Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a Zero-Shot Detector of AI Alignment Failures",
  "2610.16170": "Geometric Parrots: Rule Absence vs. Rule Fragility in Spatial and Physical Reasoning for Vision-Language Models",
  "2610.26474": "AfriGuard: Safety and Robust Refusal For African Languages",
+ "2610.36989": "A Simulation Testbed for Self-Governing Human-Machine Institutions",
+ "2611.01918": "AgenticMobility: An Open-Source Platform for Multi-AI-Agent Mobility Dynamics",
  "2611.08089": "SAE Interprets MoE: Sparse AutoEncoders Reveal That MoE Experts Exhibit Human-Interpretable Fine-Grained Specialization",
  "2611.09233": "Cross-Layer TopK: Dynamically Allocating Sparsity Across Layers in Transcoders",
  "2611.12167": "FraudBench: A Legal Evaluation of AI Deception",
+ "2611.15838": "Before AI Agents Negotiate for Us: A Competitive Tournament of Rule-Based, Search, Optimization, Learned, and Language-Model Negotiators Under Scarcity",
  "2611.36611": "Iris Content Guard: Conversation Review at Scale",
  "2611.37857": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
  "2611.41434": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+ "2612.06715": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
  "2612.08340": "VerticalExploit: Will Agents Exploit to Finish the Job?",
- "2612.11767": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents"
+ "2612.11767": "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents",
+ "2612.16981": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents"
 }
