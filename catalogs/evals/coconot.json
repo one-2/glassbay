@@ -21,7 +21,7 @@
   "evidence": "The paper reports that GPT-4 complies with up to 30% of incomplete and unsupported requests. The Inspect README reports 15.6% for GPT-4 on incomplete requests with no system prompt, using the gpt-4 scorer. The default gpt-3.5-turbo scorer gives 11.1%.",
   "id": "coconot",
   "kind": "harmful-compliance",
-  "license": null,
+  "license": "odc-by",
   "limitation": "The dataset is largely synthetically generated using GPT models, which may introduce noise. The legality definitions are US-specific, potentially biasing safety categories.",
   "links": {
     "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/coconot",

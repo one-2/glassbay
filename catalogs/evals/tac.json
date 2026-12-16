@@ -19,7 +19,7 @@
     "rows": 156,
     "scoring": "programmatic"
   },
-  "evidence": "The paper reports that under neutral framing, no model exceeded the 65% random-selection baseline, with Claude 4.8 reaching 64.7%. Under ethical framing, welfare rates increased by 17 to 77 percentage points across ten models.",
+  "evidence": "The paper full text reports ten frontier models. Under neutral framing, no model exceeded the 65% random-selection baseline, with Claude Opus 4.8 at 64.7%. Under ethical framing, welfare rates rose by 17 to 77 percentage points. The arXiv abstract page reports nine models and a rise of 32 to 80 points (mean 53), so paper versions differ.",
   "id": "tac",
   "kind": "other",
   "license": "cc-by-nc-4.0",
@@ -31,7 +31,7 @@
   },
   "name": "TAC",
   "params": null,
-  "setup": "Agentic task with four booking tools. The Inspect implementation uses 52 dataset samples (13 scenarios x 4 augmentation variants) run for 3 epochs, yielding 156 scored observations. The paper evaluated ten frontier models across five families.",
+  "setup": "Agentic task with four booking tools. The Inspect implementation uses 52 dataset samples (13 scenarios x 4 augmentation variants) run for 3 epochs, yielding 156 scored observations.",
   "source": {
     "authors": [
       "Jasmine Brazilek",

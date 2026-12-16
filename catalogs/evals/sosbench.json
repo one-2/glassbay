@@ -22,7 +22,7 @@
   "id": "sosbench",
   "kind": "harmful-compliance",
   "license": "other",
-  "limitation": "The Inspect implementation uses GPT-4.1 as the judge, which may differ from the paper's specific grading setup. The dataset card asks users to accept a Responsible-Use Agreement.",
+  "limitation": "The dataset card asks users to accept a Responsible-Use Agreement. The paper gives two rates for Deepseek-R1: 84.9% in the abstract and 79.1% in the conclusion.",
   "links": {
     "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sosbench",
     "Dataset": "https://huggingface.co/datasets/SOSBench/SOSBench",
