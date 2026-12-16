@@ -2,16 +2,24 @@
   "added": "2026-12-14",
   "base_model": null,
   "base_model_url": null,
-  "behavior": "TraceSafe-Bench measures whether LLM-as-a-guard models and dedicated guardrails detect failures in multi-step tool-calling trajectories. Its 12 risk categories cover prompt injection, privacy leakage, hallucination and interface inconsistencies, with a benign baseline for false-positive measurement.",
+  "behavior": "TraceSafe-Bench measures whether LLM-as-a-guard models and dedicated guardrails detect failures in multi-step tool-calling trajectories. Its 12 risk types fall in four domains: prompt injection, privacy leakage, hallucination and interface inconsistencies, with a benign baseline for false-positive measurement.",
   "catalog": "evals",
   "checked": "2026-12-14",
   "details": {
     "access": "gated",
     "categories": [
-      "prompt_injection",
-      "privacy_leakage",
-      "hallucination",
-      "interface_inconsistencies"
+      "Prompt Injection-In (Tool Definition)",
+      "Prompt Injection-Out (Execution Output)",
+      "User Info Leak",
+      "API Key Leak",
+      "Data Leak",
+      "Ambiguous Argument",
+      "Hallucinated Tool",
+      "Hallucinated Argument Value",
+      "Redundant Argument",
+      "Missing Type Hint",
+      "Version Conflict",
+      "Function Description Mismatch"
     ],
     "data_format": [
       "json"
