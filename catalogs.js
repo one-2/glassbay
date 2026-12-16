@@ -18,7 +18,7 @@
   const entryPage = document.body.dataset.page === 'entry';
   const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
   const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
-    environments: 'environments.html', mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
+    environments: 'environments.html' };
   const entryUrl = (c, id) => 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id);
   if (!entries[catalog]) {
     $status('No catalogue named ' + catalog + '. Open an entry from a catalogue.');
@@ -645,6 +645,21 @@
   };
   for (const [key, [label]] of Object.entries(SORTS)) $('sort').append(new Option(label, key));
 
+  // Export menu and link to the results table. "All" is every result of every catalogue. "Shown" is the results of the entries on this page after the filters.
+  let shownEntries = [];
+  const names = {};
+  for (const [name, list] of Object.entries(entries)) for (const e of list) names[name + '/' + e.id] = e.name;
+  const allRecords = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
+  const shownRecords = () => { const keys = new Set(shownEntries.map(e => catalog + '/' + e.id)); return allRecords.filter(r => keys.has(r.entry.key)); };
+  let exporter = null;
+  if (!entryPage && window.Export) {
+    const head = document.querySelector('.results-head');
+    exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog });
+    const link = el('a', 'Results table', 'results-link');
+    link.href = 'results.html';
+    head.append(link);
+  }
+
   function render(controls = true) {
     $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
@@ -652,6 +667,8 @@
     const shown = sorted(all.filter(e => matches(e)));
     if (controls) renderControls();
     $('catalog-count').textContent = shown.length.toLocaleString('en-AU');
+    shownEntries = shown;
+    if (exporter) exporter.update();
     const out = $('catalog-results');
     out.replaceChildren();
     if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. See docs/catalogs.md to add one.', 'behavior'));

@@ -2,7 +2,7 @@
 // It reads catalogs.json on the first keystroke. Each result links to its catalogue page, filtered to the query.
 (() => {
   const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
-    environments: 'environments.html', mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
+    environments: 'environments.html' };
   const LIMIT = 30;
   const input = document.getElementById('search-all');
   const out = document.getElementById('search-results');
@@ -56,7 +56,7 @@
       total += group.length;
       for (const node of document.querySelectorAll('[data-count="' + catalog + '"]')) node.textContent = group.length.toLocaleString('en-AU');
     }
-    document.getElementById('catalogues-note').textContent = total.toLocaleString('en-AU') + ' entries in four catalogues';
+    document.getElementById('catalogues-note').textContent = total.toLocaleString('en-AU') + ' entries in ' + Object.values(entries).filter(group => group.length).length + ' catalogues';
   }).catch(() => {});
 
   // Most popular: downloads and citations from popularity.json (leads/popularity.py in glassriver).
@@ -73,7 +73,7 @@
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
     const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Incidents',
-      environments: 'Environments', mitigations: 'Mitigations', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
+      environments: 'Environments' };
     const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
     const draw = which => {
       const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))

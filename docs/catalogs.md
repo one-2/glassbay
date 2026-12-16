@@ -1,6 +1,6 @@
 # Catalogues specification v1.0
 
-GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. A catalogue with `"site": false` in the spec is kept in the backend only. The build and the MCP server accept its entries, but the site shows no page, link, filter or count for it. A catalogue with 0 entries has no link in the top bar. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
 | Catalogue | Folder | Entries describe |
 | --- | --- | --- |
@@ -9,9 +9,9 @@ GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has
 | Mechanistic interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
 | Datasets | `catalogs/incidents/` | datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms. |
 | Environments | `catalogs/environments/` | environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-| Mitigations and control protocols | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
-| Threat models and taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`. |
-| Model and system cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
+| Mitigations and control protocols | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. (not shown on the site) |
+| Threat models and taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`. (not shown on the site) |
+| Model and system cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. (not shown on the site) |
 
 ## Shared fields
 
