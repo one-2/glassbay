@@ -1,0 +1,35 @@
+name: Glassriver spec tests
+# A glassbay change can break glassriver main CI (spec, entries, catalogs, build, pages, docs).
+# The glassriver tests read many glassbay files, so this job runs on every pull request (about 2 min).
+# one-2/glassriver is public: no secret is needed.
+on: pull_request
+permissions:
+  contents: read
+concurrency:
+  group: glassriver-spec-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  glassriver-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GLASSBAY_DIR: ${{ github.workspace }}/glassbay
+      GLASSBAY_CONTRACT_DIR: ${{ github.workspace }}/glassbay
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: glassbay
+      - uses: actions/checkout@v4
+        with:
+          repository: one-2/glassriver
+          ref: main
+          path: glassriver
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install
+        working-directory: glassriver
+        run: pip install -e . pytest 'jsonschema>=4,<5'
+      - name: Run spec and entry tests
+        working-directory: glassriver
+        run: pytest tests/test_contract.py tests/leads/test_catalogs.py tests/test_gpuq.py -q
