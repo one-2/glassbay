@@ -21,8 +21,9 @@ class Entries(unittest.TestCase):
         return entry
 
     def test_every_catalog_has_a_seed_and_validates(self):
-        for name in SPEC["catalogs"]:
-            self.assertTrue(self.groups[name], name)
+        for name, spec in SPEC["catalogs"].items():
+            if spec.get("status") != "planned":  # a planned catalogue may be empty. Drop `status` with its first entry.
+                self.assertTrue(self.groups[name], name)
 
     def test_rejects_bad_entries(self):
         cases = {
@@ -107,7 +108,7 @@ class Build(unittest.TestCase):
             data = json.loads((out / "catalogs.json").read_text())
             self.assertEqual(set(data["entries"]), set(SPEC["catalogs"]))
             self.assertEqual(sum(map(len, data["entries"].values())), sum(map(len, groups.values())))
-            for name in ("index.html", "evals.html", "datasets.html", "catalogs.js", "llms.txt", ".nojekyll"):
+            for name in ("index.html", "evals.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "catalogs.js", "llms.txt", ".nojekyll"):
                 self.assertTrue((out / name).exists(), name)
 
 
@@ -395,7 +396,7 @@ class Language(unittest.TestCase):
         from entries import us_spellings
         found = {}
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
-                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets")]]
+                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards")]]
         for name in files:
             text = (ROOT / name).read_text()
             if name.endswith(".html"):

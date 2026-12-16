@@ -1,6 +1,6 @@
 # Catalogues specification v1.0
 
-GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
 | Catalogue | Folder | Entries describe |
 | --- | --- | --- |
@@ -8,6 +8,10 @@ GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/
 | Guardrails and classifiers | `catalogs/guardrails/` | models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions. |
 | Mechanistic interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
 | Datasets | `catalogs/incidents/` | datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms. |
+| Environments | `catalogs/environments/` | environments and simulators that run several AI agents together, for example games, markets and social simulations. |
+| Mitigations and control protocols | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
+| Threat models and taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`. |
+| Model and system cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 
 ## Shared fields
 
@@ -412,3 +416,189 @@ Filters on the page: kind, type, modalities, data_format, rows, subject, weights
 | ai-village | html | Public site returned HTTP 200 on 2026-12-14. No machine-readable feed checked. | human |
 | openalex-incidents | openalex | AI incident database, agent transcripts dataset, red teaming transcripts, multi-agent failure traces | agent |
 | hf-collections-incidents | hf-collections | incidents, transcripts, traces, red-teaming | agent |
+
+## 🕹️ Environments
+
+Environments and simulators that run several AI agents together, for example games, markets and social simulations.
+
+Filters on the page: kind, type, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+
+**Prose fields**
+
+| Field | Meaning |
+| --- | --- |
+| `behavior` | State what the environment simulates and what the agents do in it. |
+| `setup` | State the number and kind of agents, the rules, the observations and the stop condition. |
+| `evidence` | Attribute scale, scores or usage claims to the source, with n and the date. |
+| `limitation` | State a material limit, such as the scripted agents, the single scenario or the missing licence. |
+| `base_model` | Leave null. Use it only when the environment ships with one fixed model. |
+
+**Kinds**
+
+| Kind | Use it when |
+| --- | --- |
+| 🌐 `simulator` | Open-ended social, economic or world simulation with agents. |
+| 🎲 `game-environment` | Game with fixed rules and a win condition for several agents. |
+| 🤝 `negotiation-market` | Bargaining, trade or auction setting for several agents. |
+| 📡 `communication-testbed` | Testbed for messages, protocols or tool use between agents. |
+| 🧰 `platform` | Framework to build such environments. Use it only when the release has no built-in scenario. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+
+**Details fields.** Extra link labels: Source.
+
+| Field | Type and values | Need | Meaning |
+| --- | --- | --- | --- |
+| `interface` | list: text, gym-api, http-api, mcp, python-api, other | required | How an agent connects to the environment. |
+| `runtime` | enum: local, hosted, both, unknown | required | Where the environment runs. |
+| `scoring` | enum: none, built-in-metrics, win-loss, human-judged, unknown | optional | How the environment scores agents. |
+| `human_players` | enum: no, optional, required, unknown | optional | Whether a person can take part as an agent. |
+| `scenarios` | int | optional | Number of built-in scenarios, maps or games. |
+| `languages` | list | optional | Programming languages of the environment. |
+
+**Scraping sources**
+
+| Source | Kind | Queries or note | Review |
+| --- | --- | --- | --- |
+| arxiv-environments | arxiv | multi-agent LLM simulation environment, multi-agent language model game environment, LLM agents negotiation environment, agent society simulation language model | agent |
+| openalex-environments | openalex | multi-agent environment language models, LLM agent society simulation, multi-agent cooperation benchmark environment | agent |
+| github-environments | github-search | topic:multi-agent topic:llm, topic:multi-agent-simulation topic:llm-agents, topic:multi-agent-reinforcement-learning topic:language-model | agent |
+| hf-collections-environments | hf-collections | multi-agent, agent simulation, negotiation | agent |
+| ai-village-environments | html | Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written. | human |
+
+## 🚧 Mitigations and control protocols
+
+Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.
+
+Filters on the page: kind, type, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+
+**Prose fields**
+
+| Field | Meaning |
+| --- | --- |
+| `behavior` | State what the mitigation does and which bad action it targets. |
+| `setup` | State the trusted and untrusted models, the monitor input and the response to a flag. |
+| `evidence` | Attribute safety and usefulness numbers to the source, with n and the attack policy. |
+| `limitation` | State a material limit, such as the attack policy tested, the setting or the missing adaptive attack. |
+| `base_model` | Leave null. Use it only when the mitigation is fitted to one model. |
+
+**Kinds**
+
+| Kind | Use it when |
+| --- | --- |
+| 🔐 `control-protocol` | Protocol that combines a monitor, a trusted model or human audit to limit an untrusted model, such as trusted monitoring or defer to trusted. |
+| 👁️ `monitor` | Method or model that reads actions, outputs or reasoning to flag bad behaviour. A released classifier belongs in Guardrails. |
+| 🧱 `runtime-restriction` | Sandbox, permission system or tool limit that bounds what an agent can do. |
+| 🧑‍⚖️ `oversight-process` | Human review or escalation process for agent actions. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+
+**Details fields.** Extra link labels: Source.
+
+| Field | Type and values | Need | Meaning |
+| --- | --- | --- | --- |
+| `threat` | list: sabotage, data-exfiltration, collusion, prompt-injection, reward-hacking, deception, unsafe-code, other | required | Bad action that the mitigation targets. |
+| `stage` | enum: training, pre-deployment, runtime, post-hoc | required | When the mitigation acts. |
+| `oversight` | enum: automated, human, hybrid, unknown | required | Who or what makes the decision. |
+| `setting` | list: agentic-coding, computer-use, chat, multi-agent, other | optional | Deployment setting that the source tests. |
+| `attack_policy` | str | optional | Attack the source tests against, for example a red-team prompt or a fine-tuned model organism. |
+| `measures_usefulness` | enum: yes, no, unknown | optional | Whether the source reports the cost to task performance. |
+
+**Scraping sources**
+
+| Source | Kind | Queries or note | Review |
+| --- | --- | --- | --- |
+| arxiv-mitigations | arxiv | AI control untrusted model monitoring, trusted monitoring defer to trusted, chain-of-thought monitoring misbehavior, monitoring LLM agents sabotage, control protocol red team | agent |
+| openalex-mitigations | openalex | AI control protocol untrusted, monitoring language model agents, agent action monitor sabotage | agent |
+| github-mitigations | github-search | topic:ai-control, topic:agent-monitoring topic:llm, topic:llm-agent-safety | agent |
+| alignment-forum-control | html | Blog posts hold many control results before any paper. Read by hand. Not fetched when this spec was written. | human |
+
+## 🗺️ Threat models and taxonomies
+
+Threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`.
+
+Filters on the page: kind, type, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+
+**Prose fields**
+
+| Field | Meaning |
+| --- | --- |
+| `behavior` | State what the taxonomy or threat model classifies or describes. |
+| `setup` | State the structure, the number of categories and how the authors derived them. |
+| `evidence` | Attribute counts and the derivation method to the source, with the date. |
+| `limitation` | State a material limit, such as the scope, the age or the missing validation. |
+| `base_model` | Leave null. Taxonomies have no base model. |
+
+**Kinds**
+
+| Kind | Use it when |
+| --- | --- |
+| 🗂️ `risk-taxonomy` | Classification of AI risks into categories. |
+| ⚠️ `threat-model` | Account of one pathway by which an AI system causes harm. |
+| 💥 `failure-taxonomy` | Classification of observed failure modes of AI systems or agents. |
+| 🎯 `attack-taxonomy` | Classification of attacks on AI systems, for example a framework of adversary tactics. |
+| 🏛️ `risk-repository` | Curated database of risks with a taxonomy. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+
+**Details fields.** Extra link labels: Source.
+
+| Field | Type and values | Need | Meaning |
+| --- | --- | --- | --- |
+| `structure` | enum: flat-list, hierarchy, matrix, graph, narrative | required | Shape of the taxonomy. |
+| `scope` | list: misuse, misalignment, accident, systemic, multi-agent, security, all | required | Kinds of risk the taxonomy covers. |
+| `top_level_categories` | int | optional | Number of top-level categories. |
+| `levels` | int | optional | Number of levels in the hierarchy. |
+| `derivation` | enum: literature-review, expert-elicitation, empirical, theoretical, unknown | optional | How the authors built it. |
+| `machine_readable` | enum: yes, no, unknown | optional | Whether the authors publish the categories as data. |
+| `format` | enum: paper, web-page, spreadsheet, json, report, other | optional | Form of the main source. |
+
+**Scraping sources**
+
+| Source | Kind | Queries or note | Review |
+| --- | --- | --- | --- |
+| arxiv-taxonomies | arxiv | taxonomy of risks from advanced AI, threat model AI misalignment, taxonomy failure modes LLM agents, multi-agent risks advanced AI, AI risk repository | agent |
+| openalex-taxonomies | openalex | taxonomy of AI risks, threat model advanced AI systems, failure taxonomy agents | agent |
+| hf-datasets-taxonomies | hf-hub | risk taxonomy, ai risk repository, failure taxonomy | agent |
+| evals-taxonomy-field | manual | Read the distinct values of `details.taxonomy` in the Evals entries. Each value without a Taxonomies entry is a lead. | human |
+
+## 📇 Model and system cards
+
+Model cards and system cards that developers publish, with the safety evaluations that each card reports.
+
+Filters on the page: kind, type, subject, weights, evaluator. Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+
+**Prose fields**
+
+| Field | Meaning |
+| --- | --- |
+| `behavior` | State which model or system the card covers and which safety evaluations it reports. |
+| `setup` | State the developer, the release, the evaluators and the card version. |
+| `evidence` | Attribute each reported result to the card, with n and the section. |
+| `limitation` | State a material limit, such as results the card omits, the missing method detail or a later version. |
+| `base_model` | Set it to the Hugging Face ID of the model when the card covers one open-weights model. Else leave null. |
+
+**Kinds**
+
+| Kind | Use it when |
+| --- | --- |
+| 📄 `model-card` | Card for one model release. |
+| 🧩 `system-card` | Card for a deployed system that wraps one or more models, with its safeguards. |
+| ➕ `addendum` | Update or extension to an earlier card. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+
+**Details fields.** Extra link labels: Source.
+
+| Field | Type and values | Need | Meaning |
+| --- | --- | --- | --- |
+| `document_format` | enum: pdf, web-page, hf-readme, other | required | Form of the card. |
+| `safety_areas` | list: cbrn, cyber, autonomy, alignment, deception, sabotage, jailbreak-robustness, bias, child-safety, self-harm, other | required | Safety areas for which the card reports evaluations. |
+| `third_party_testing` | enum: none, named-external, government, unknown | optional | Whether the card reports a test by an outside party. |
+| `pages` | int | optional | Page count, for a PDF. |
+| `card_version` | str | optional | Version or date label that the developer gives the card. |
+| `reports_numbers` | enum: yes, partial, no, unknown | optional | Whether the card gives numeric results for the safety evaluations. |
+
+**Scraping sources**
+
+| Source | Kind | Queries or note | Review |
+| --- | --- | --- | --- |
+| arxiv-modelcards | arxiv | system card safety evaluations, model card frontier language model safety, technical report safety evaluations model release | agent |
+| hf-models-modelcards | hf-hub | system card, safety evaluation model card | human |
+| developer-card-pages | manual | Developers publish cards on their own sites. Read each developer's card index by hand and list new cards as leads. The spec lists no URL because none was checked. | human |

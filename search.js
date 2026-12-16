@@ -1,7 +1,8 @@
 // Search all catalogues from the landing page. Only index.html loads this file.
 // It reads catalogs.json on the first keystroke. Each result links to its catalogue page, filtered to the query.
 (() => {
-  const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html' };
+  const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
+    environments: 'environments.html', mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
   const LIMIT = 30;
   const input = document.getElementById('search-all');
   const out = document.getElementById('search-results');
@@ -71,7 +72,8 @@
     if (!popularity) return;
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
-    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Incidents' };
+    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Incidents',
+      environments: 'Environments', mitigations: 'Mitigations', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
     const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
     const draw = which => {
       const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))

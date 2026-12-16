@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "testdata-mitigations",
+  "name": "Test data mitigations entry",
+  "kind": "control-protocol",
+  "type": "Tool",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "test data",
+    "schema"
+  ],
+  "behavior": "Test data entry for the mitigations catalogue. It checks the schema and has no real source.",
+  "setup": "Test data setup. No real resource exists.",
+  "evidence": "Test data evidence. No count was observed.",
+  "limitation": "Test data. Do not read it as a real entry.",
+  "links": {
+    "Paper": "https://example.com/paper",
+    "Source": "https://example.com/src"
+  },
+  "details": {
+    "threat": [
+      "sabotage",
+      "collusion"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "attack_policy": "Test data red-team prompt",
+    "measures_usefulness": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Test data model A",
+      "provider": "Test data lab",
+      "version": "test-1",
+      "release_date": "2026-01",
+      "weights": "open",
+      "hf_id": "testdata/model-a"
+    },
+    {
+      "name": "Test data model B",
+      "provider": null,
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "authors": [
+      "Test data author"
+    ],
+    "organisation": "Test data org",
+    "published": "2026-02-01",
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "citation": "@misc{testdata, title={Test data}}"
+  },
+  "checked": "2026-12-14",
+  "new_version": null
+}

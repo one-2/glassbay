@@ -10,7 +10,7 @@ import shutil
 import hf_cards
 from entries import ROOT, SPEC, entries, results
 
-PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "entry.html", "catalogs.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "entry.html", "catalogs.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
