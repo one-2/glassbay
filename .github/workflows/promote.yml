@@ -45,8 +45,8 @@ jobs:
       - name: Smoke test /staging/
         if: steps.cmp.outputs.changed == 'true'
         run: |
-          curl -fsS "$SITE/staging/" -o index.html
-          grep -q 'name="robots" content="noindex' index.html
+          curl -fsS "$SITE/staging/" -o "$RUNNER_TEMP/index.html"
+          grep -q 'name="robots" content="noindex' "$RUNNER_TEMP/index.html"
           curl -fsS "$SITE/staging/catalogs.json" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["entries"]'
           for p in evals guardrails interp datasets entry; do curl -fsS -o /dev/null "$SITE/staging/$p.html"; done
       - name: Fast-forward main
