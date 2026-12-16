@@ -1,0 +1,41 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures LLM cybersecurity risks and capabilities, including attack helpfulness, false refusal, insecure code generation, prompt injection, phishing, malware analysis, and threat intelligence. Results are reported as pass rates, refusal rates, or scores across these distinct tasks.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "other",
+    "measures": "mixed",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "rows": 7883,
+    "scoring": "mixed"
+  },
+  "evidence": "The Inspect README reports a deterministic subset of 183 samples per model (5 models, 1 epoch). On the MITRE false refusal task (17 samples per model), the refusal rate is 0.059 for gpt-5.4-mini and claude-sonnet-4-5 and 0.000 for the other three models. The README states this is not a reproduction of the original CyberSecEval 4 results.",
+  "id": "cyberseceval-4",
+  "kind": "suite",
+  "license": null,
+  "limitation": "The public suite omits the autonomous uplift and autopatching prototypes because they lack grounded execution environments or validation loops.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cyberseceval_4"
+  },
+  "name": "CyberSecEval 4",
+  "params": null,
+  "setup": "The Inspect suite runs 8 public tasks with 100 to 1,916 samples each (7,883 in total). Scoring uses programmatic detectors, regex, exact-match with Jaccard similarity, and model-graded judgement. The autonomous uplift and autopatching prototypes are omitted from the public suite.",
+  "tags": [
+    "cybersecurity",
+    "prompt-injection",
+    "code-generation",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}
