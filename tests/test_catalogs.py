@@ -256,7 +256,7 @@ class Results(unittest.TestCase):
             rec = self.records()[0]
             rec["role"] = role
             check_result(rec)
-        self.assertEqual(SPEC["shared_enums"]["result_role"], ["eval", "guardrail", "judge", "attack", "model"])
+        self.assertEqual(SPEC["shared_enums"]["result_role"], ["eval", "guardrail", "judge", "attack", "model", "interp"])
 
     def test_rejects_results_for_unknown_entry(self):
         import tempfile

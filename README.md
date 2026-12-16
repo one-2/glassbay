@@ -61,4 +61,4 @@ Add `"--source", "_site/catalogs.json"` to the args to use a local build.
 
 ## Publishing
 
-**Check and deploy** builds the site and runs the tests on every push and pull request. On `main` it publishes `_site` to GitHub Pages. In the repository settings, set Pages to deploy from GitHub Actions.
+**Check and deploy** builds the site and runs the tests on every push and pull request. On a pull request, `tests/test_contract.py` also checks `catalogs.json`, the fields that the results tables read and the MCP tool outputs against the [shared contract](https://github.com/one-2/glassriver/blob/main/contract/glassbay.schema.json). glassriver owns that file. For a new field or role, follow the order in `glassriver/contract.py`. On `main` it publishes `_site` to GitHub Pages. In the repository settings, set Pages to deploy from GitHub Actions.
