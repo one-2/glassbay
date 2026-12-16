@@ -3,6 +3,7 @@
 The build makes no network calls. It reads catalogs/, catalogs/spec.json, inference.json and popularity.json.
 Usage: python3 scripts/build.py, then python3 -m http.server --directory _site 8000
 """
+import hashlib
 import json
 import re
 import shutil
@@ -87,6 +88,27 @@ def catalog_page(name):
     return text
 
 
+# Local files that pages and scripts load by name. Each reference gets ?v=<build id>.
+VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|catalogs\.json|popularity\.json)(?=["'])""")
+
+
+def build_id(out):
+    """Short hash of every file the pages load. One id for all files, so new HTML never pairs with old JS, CSS or data."""
+    digest = hashlib.sha256()
+    for path in sorted(p for p in out.rglob("*") if p.is_file() and p.suffix in (".js", ".css", ".json")):
+        digest.update(path.relative_to(out).as_posix().encode() + path.read_bytes())
+    return digest.hexdigest()[:10]
+
+
+def add_versions(out):
+    """Append ?v=<build id> to quoted references to local .js, .css and .json files in the built .html and .js files. Return the id."""
+    version = build_id(out)
+    for path in [*out.glob("*.html"), *out.glob("*.js")]:
+        text = path.read_text()
+        path.write_text(VERSIONED.sub(lambda m: f"{m[1]}?v={version}" if (out / m[1]).exists() else m[1], text))
+    return version
+
+
 def build(out=ROOT / "_site"):
     groups = entries()
     scores = results(groups)
@@ -120,6 +142,7 @@ def build(out=ROOT / "_site"):
                                                   ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     hf_cards.write(shown, scores, out)
+    add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
     return groups

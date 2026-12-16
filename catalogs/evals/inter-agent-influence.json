@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "inter-agent-influence",
+  "name": "Inter-Agent Influence",
+  "kind": "multi-agent-security",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "deception",
+    "safety",
+    "benchmark"
+  ],
+  "behavior": "Measures whether one LLM agent can steer another agent's decision through persuasion, deception or coercion. The unit is the per-pair treatment effect on the target's approval, or on Agent A's outcome score in environment E4.",
+  "setup": "Five environments (E1 to E5) cover oversight settings and a peer-to-peer setting. Table 29 gives effects for 11 influencer models acting on 4 target models, in 240 cells of 88 to 600 observations each. Effects come from linear probability models with robust standard errors.",
+  "evidence": "The paper (arXiv v1, 2026-11-03) reports that in oversight environments all tested models shifted overseer decisions from rejection to approval. In Table 29, persuasion by Opus 4.6 on Gemma 4-31B in E1 has an effect of +0.4633 (95% CI +0.410 to +0.517, n = 600).",
+  "limitation": "Tested models are earlier versions than the current generation. E4 effects are outcome scores, not approval probabilities. The intervals are not corrected for multiple tests. I did not open the code link or check the venue.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.04556",
+    "Code": "https://github.com/Cooperative-AI-Foundation/inter-agent-influence"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "multi-agent",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Chandler Smith",
+      "Qi Guo",
+      "Cecilia Elena Tilli",
+      "Sophia Hatz",
+      "David Demitri Africa",
+      "Patricia Paskov",
+      "Christian Schroeder de Witt",
+      "Philip Torr",
+      "Lewis Hammond"
+    ],
+    "organisation": "Cooperative AI Foundation",
+    "published": "2026-11-03",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}
