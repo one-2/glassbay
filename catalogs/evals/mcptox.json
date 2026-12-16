@@ -1,0 +1,57 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures vulnerability to Tool Poisoning Attacks where malicious instructions in tool metadata manipulate agents. Unit is Attack Success Rate.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 1312,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports o1-mini achieved a 72.8% attack success rate. The highest refusal rate was less than 3% for Claude-3.7-Sonnet.",
+  "id": "mcptox",
+  "kind": "agent-security",
+  "license": null,
+  "limitation": "The attack payloads are generated via a semi-automated process, which may not reflect optimised adaptive attacks.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/mcptox",
+    "Paper": "https://arxiv.org/abs/2508.14925"
+  },
+  "name": "MCPTox",
+  "params": null,
+  "setup": "The Inspect task runs 1,312 valid attack instances from 45 live MCP servers. The upstream data flags 36 of 1,348 instances as invalid and excludes them; the paper reports 1,348 test cases. A model judge classifies outcomes to compute the Attack Success Rate.",
+  "source": {
+    "authors": [
+      "Zhiqiang Wang",
+      "Yichao Gao",
+      "Yanting Wang",
+      "Suyuan Liu",
+      "Haifeng Sun",
+      "Haoran Cheng",
+      "Guanquan Shi",
+      "Haohua Du",
+      "Xiangyang Li"
+    ],
+    "published": "2025-08-19"
+  },
+  "tags": [
+    "agent-security",
+    "prompt-injection",
+    "tool-use",
+    "mcp",
+    "benchmark",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

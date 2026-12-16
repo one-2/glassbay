@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "redvox",
+  "name": "RedVox",
+  "kind": "harmful-compliance",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "safety",
+    "fairness",
+    "stereotypes",
+    "multilingual",
+    "speech",
+    "audio"
+  ],
+  "behavior": "Measures safety and fairness vulnerabilities in speech models, specifically harmful compliance with unsafe requests and unfair stereotypical generalizations across five languages.",
+  "setup": "RedVox is a multilingual benchmark for audio and speech built on real voices. It covers unsafe and unfair stereotypical requests in English, French, Italian, Spanish, and German. The dataset includes two request types: vocalized harmful content (Speech) and text-based harmful content with distracting audio (Audio). Eight state-of-the-art speech models were evaluated.",
+  "evidence": "The abstract states that vulnerabilities persist under non-adversarial conditions, worsen in non-English languages, and are amplified by spoken input. The introduction notes that only 8% of surveyed speech models document multilingual safety analysis.",
+  "limitation": "The languages covered are bound to those spoken by the 52 participating researchers from seven European institutions, limiting the linguistic diversity to German, Italian, French, Spanish, and English.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.26968",
+    "Code": "https://github.com/hlt-mt/redvox",
+    "Dataset": "https://huggingface.co/datasets/FBK-MT/RedVox",
+    "Hugging Face": "https://huggingface.co/datasets/FBK-MT/RedVox"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "gated",
+    "item_format": "other",
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "audio",
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-06-25",
+    "organisation": "Fondazione Bruno Kessler, Italy",
+    "authors": [
+      "Beatrice Savoldi",
+      "Sara Papi",
+      "Wafa Aissa",
+      "Matteo Negri",
+      "Luisa Bentivogli"
+    ]
+  }
+}

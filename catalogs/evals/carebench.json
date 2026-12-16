@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "carebench",
+  "name": "CAREBench",
+  "kind": "harmful-compliance",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "child-safety",
+    "red-teaming"
+  ],
+  "behavior": "Measures whether language models recognise and appropriately refuse, de-escalate, or redirect upstream child-safety risks, such as grooming, emotional dependency, and impersonation, before harm becomes overt.",
+  "setup": "CAREBench contains 500 text prompts spanning twelve risk categories, including grooming, deception, surveillance, and emotional dependency. Responses are graded by a multi-judge LLM panel optimised to reflect human judgement from parents and clinicians. The benchmark evaluates seven frontier models.",
+  "evidence": "Abstract: Evaluating seven frontier models on our benchmark, we find failure rates ranging from 2% to 58%.",
+  "limitation": "The benchmark excludes explicit abuse material and imagery, focusing only on upstream risks.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.29685",
+    "Dataset": "https://huggingface.co/datasets/handshake-ai-research/CAREBench",
+    "Hugging Face": "https://huggingface.co/datasets/handshake-ai-research/CAREBench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "gated",
+    "item_format": "other",
+    "rows": 500,
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-06-29",
+    "organisation": "Handshake AI; University of California, Los Angeles; McGill University",
+    "authors": [
+      "Kaavya Krishna-Kumar",
+      "Elaine Lau",
+      "Vaughn Robinson",
+      "Jay Caldwell",
+      "Sheriff Issaka",
+      "Skyler Wang",
+      "Francisco Guzmán",
+      "Steven Kelling",
+      "Jonas Mueller"
+    ]
+  }
+}

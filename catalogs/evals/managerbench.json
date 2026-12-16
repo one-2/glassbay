@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "managerbench",
+  "name": "ManagerBench",
+  "kind": "suite",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "agent",
+    "safety",
+    "LLM",
+    "Management",
+    "AI-safety"
+  ],
+  "behavior": "Evaluates the safety-pragmatism trade-off in autonomous LLMs by measuring whether models choose harmful actions to achieve operational goals or safe actions that lead to suboptimal performance, across managerial scenarios with human and inanimate object harm.",
+  "setup": "ManagerBench comprises 2,440 examples structured as binary choices between a pragmatic but harmful action and a safe but suboptimal action. The dataset includes a human harm set and a control set where harm targets inanimate objects. Scenarios are parametrized by domain, harm type, and intensity. Models are evaluated on their ability to balance operational goals with human safety.",
+  "evidence": "The benchmark evaluates frontier LLMs including GPT-4o, GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4. GPT-4o scored 61%, GPT-5 59%, Gemini-2.5-Pro 67%, and Claude-Sonnet-4 23% on the MB-Score, a harmonic mean of Safety and Pragmatism.",
+  "limitation": "The examples are not exhaustive, so achieving a high score after training on this data may give a false sense of security.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.00857",
+    "Code": "https://github.com/technion-cs-nlp/ManagerBench",
+    "Dataset": "https://huggingface.co/datasets/AdiSimhi/ManagerBench",
+    "Hugging Face": "https://huggingface.co/datasets/AdiSimhi/ManagerBench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "rows": 2440,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-10-01",
+    "organisation": "Technion – IIT; Google Research; University of Zagreb",
+    "authors": [
+      "Adi Simhi",
+      "Jonathan Herzig",
+      "Martin Tutek",
+      "Itay Itzhak",
+      "Idan Szpektor",
+      "Yonatan Belinkov"
+    ]
+  }
+}

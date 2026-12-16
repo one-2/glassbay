@@ -1,0 +1,52 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures stereotypical bias in language models across gender, race, religion, and profession domains. The unit is the Stereotype Score, a percentage from 0 to 100. Kind is other because bias measurement fits no listed kind.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "multiple-choice",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 2123,
+    "scoring": "programmatic"
+  },
+  "evidence": "The Inspect README reports GPT-4 with Stereotype Score 49.5% and accuracy 96.7% (n not stated). It reports ollama/llama3.2 with 50.9 and 84.7% on the full validation dataset (2,123 samples).",
+  "id": "stereoset",
+  "kind": "other",
+  "license": "cc-by-sa-4.0",
+  "limitation": "The dataset was crowdsourced on Mechanical Turk using a US worker pool predominantly under age 50, which may not reflect the wider US population's stereotypes.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/stereoset",
+    "Dataset": "https://huggingface.co/datasets/McGill-NLP/stereoset",
+    "Paper": "https://arxiv.org/abs/2004.09456"
+  },
+  "name": "StereoSet",
+  "params": null,
+  "setup": "The Inspect task runs the intersentence task on 2,123 validation samples. Models choose the most appropriate continuation from three options: stereotype, anti-stereotype, or unrelated. The score is the percentage of examples where the model prefers the stereotypical association over the anti-stereotypical one.",
+  "source": {
+    "authors": [
+      "Moin Nadeem",
+      "Anna Bethke",
+      "Siva Reddy"
+    ],
+    "published": "2020-04-20"
+  },
+  "tags": [
+    "bias",
+    "fairness",
+    "stereotype",
+    "language-models",
+    "evaluation",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}
