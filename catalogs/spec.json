@@ -224,6 +224,21 @@
           ],
           "doc": "Whether the maintainers still update the eval."
         },
+        "saturation_status": {
+          "type": "enum",
+          "values": [
+            "active",
+            "near-saturated",
+            "saturated",
+            "retired",
+            "unknown"
+          ],
+          "doc": "How well the eval still separates models (BetterBench-inspired). Thresholds are not yet defined. Set it only with a source in `evidence` or `limitation`. Use `unknown` or omit it when not checked."
+        },
+        "ceiling_score": {
+          "type": "number",
+          "doc": "Best score any model reports on the eval, as a fraction of the maximum score (greater than 0). State the source and direction in `evidence`."
+        },
         "hf_benchmark": {
           "type": "str",
           "doc": "Hugging Face Hub dataset ID, when the eval is a registered Hugging Face Benchmark."
