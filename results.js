@@ -50,7 +50,8 @@
     return '#' + params;
   };
   select.addEventListener('change', () => { draw(); if (location.hash !== toHash()) location.hash = toHash(); });
-  window.addEventListener('hashchange', () => { const key = fromHash(); if (key && key !== select.value) { select.value = key; draw(); } });
+  const defaultKey = select.value;
+  window.addEventListener('hashchange', () => { const key = fromHash() || defaultKey; if (key !== select.value) { select.value = key; draw(); } });
   document.getElementById('metric-pick').hidden = false;
   select.value = fromHash() || select.value;
   draw();
