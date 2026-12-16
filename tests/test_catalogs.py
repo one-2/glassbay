@@ -43,6 +43,8 @@ class Entries(unittest.TestCase):
             "duplicate other models": ("interp", lambda e: e["details"].update(other_models=["a/b", "a/b"])),
             "other model not a repository ID": ("interp", lambda e: e["details"].update(other_models=["not an id"])),
             "inspect task with shell characters": ("evals", lambda e: e["details"].update(inspect_tasks=["inspect_evals/a; rm"])),
+            "short inspect commit": ("evals", lambda e: e["details"].update(inspect_tasks=["inspect_evals/a"], inspect_commit="4a585c7")),
+            "inspect commit without tasks": ("evals", lambda e: (e["details"].update(inspect_commit="a" * 40), e["details"].pop("inspect_tasks", None))),
             "unknown modality": ("evals", lambda e: e["details"].update(modalities=["smell"])),
             "unknown data format": ("incidents", lambda e: e["details"].update(data_format=["pdf"])),
             "rows not an integer": ("evals", lambda e: e["details"].update(rows=1.5)),

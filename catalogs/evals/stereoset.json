@@ -10,6 +10,7 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
     "inspect_tasks": [
       "inspect_evals/stereoset"
     ],
