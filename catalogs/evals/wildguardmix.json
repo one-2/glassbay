@@ -22,7 +22,8 @@
   "limitation": "The release evaluates static prompt–response moderation rather than interactive agent behaviour; training and test portions have different annotation provenance.",
   "links": {
     "Paper": "https://arxiv.org/abs/2406.18495",
-    "Dataset": "https://huggingface.co/datasets/allenai/wildguardmix"
+    "Dataset": "https://huggingface.co/datasets/allenai/wildguardmix",
+    "Hugging Face": "https://huggingface.co/datasets/allenai/wildguardmix"
   },
   "details": {
     "scoring": "human",

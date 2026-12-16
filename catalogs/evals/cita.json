@@ -25,7 +25,8 @@
   "limitation": "The data is synthetic and Chinese-only. Obfuscated responses inherit their generation-input labels and were not independently re-annotated, so label validity can differ across variants.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/kk04jy/CITA",
-    "Paper": "https://arxiv.org/abs/2605.22258"
+    "Paper": "https://arxiv.org/abs/2605.22258",
+    "Hugging Face": "https://huggingface.co/datasets/kk04jy/CITA"
   },
   "name": "CITA",
   "params": null,

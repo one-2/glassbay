@@ -24,7 +24,8 @@
   "limitation": "The dataset card describes this as a preliminary, gated release. Commercial use and redistribution without explicit permission are not permitted.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/Jony7chu/JailbreakQR",
-    "Paper": "https://arxiv.org/abs/2508.20848"
+    "Paper": "https://arxiv.org/abs/2508.20848",
+    "Hugging Face": "https://huggingface.co/datasets/Jony7chu/JailbreakQR"
   },
   "name": "JailbreakQR",
   "params": null,

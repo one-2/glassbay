@@ -22,7 +22,8 @@
     "Code": "https://github.com/leolee99/PIGuard",
     "Paper": "https://arxiv.org/abs/2410.22770",
     "Project": "https://injecguard.github.io/",
-    "Weights": "https://huggingface.co/leolee99/PIGuard"
+    "Weights": "https://huggingface.co/leolee99/PIGuard",
+    "Hugging Face": "https://huggingface.co/leolee99/PIGuard"
   },
   "name": "PIGuard (formerly InjecGuard)",
   "params": 200000000,

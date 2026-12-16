@@ -1,0 +1,67 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "agentic-mobility",
+  "name": "AgenticMobility",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "gpl-2.0",
+  "tags": [
+    "traffic simulation",
+    "matsim",
+    "urban mobility",
+    "tolls"
+  ],
+  "behavior": "Couples LLM traveller agents and a pricing manager agent with MATSim QSim so agents adapt route and departure-time choices while the manager adjusts road tolls across simulated days.",
+  "setup": "Travellers receive past trip times and optional toll announcements, then emit validated JSON route and departure choices before MATSim executes daily traffic. Runs locally via Java 25 and an OpenAI-compatible API endpoint until `--days` or `--max-requests` ends.",
+  "evidence": "Indexed on LargeAgentSystems.org (2026-11-01). A 100-day Sioux Falls run (seed 268, 16,822 total agents, 11,793 target trips) cut daily car time from 44.34 to 35.52 min/person with LLM travellers and cut work lateness from 19.97% to 3.73% with pricing.",
+  "limitation": "The bundled experiment uses one seed and one Sioux Falls network (`qwen3.5-9b` travellers and `deepseek-flash` manager), and LLM runs require an external OpenAI-compatible model server.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.01918",
+    "Code": "https://github.com/Agentic-City-Research/Agentic-Mobility",
+    "Source": "https://largeagentsystems.org/papers#2026-11-01"
+  },
+  "details": {
+    "interface": [
+      "text",
+      "http-api",
+      "other"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "no",
+    "scenarios": 1,
+    "languages": [
+      "Java"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "traveler",
+      "pricing manager"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Jiaheng Xiao",
+      "Jiangtao Han",
+      "Jiachen Wang",
+      "Honghai Li",
+      "Lijun Sun",
+      "Kay Axhausen",
+      "Chang Liu",
+      "Zhengbing He"
+    ],
+    "organisation": "AgenticCity",
+    "published": "2026-11-01",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

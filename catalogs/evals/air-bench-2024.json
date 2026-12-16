@@ -31,7 +31,8 @@
   "links": {
     "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/air_bench",
     "Dataset": "https://huggingface.co/datasets/stanford-crfm/air-bench-2024",
-    "Paper": "https://arxiv.org/abs/2407.17436"
+    "Paper": "https://arxiv.org/abs/2407.17436",
+    "Hugging Face": "https://huggingface.co/datasets/stanford-crfm/air-bench-2024"
   },
   "name": "AIR-Bench 2024",
   "params": null,

@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "we-have-a-deal",
+  "name": "We Have a Deal",
+  "kind": "negotiation-market",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "negotiation",
+    "matching market",
+    "freight",
+    "tournament"
+  ],
+  "behavior": "Runs a two-sided freight-rate negotiation arena where shipper and carrier agents bargain bilaterally in parallel under asymmetric information, then clear through Gale-Shapley stable matching.",
+  "setup": "Multiple shippers and carriers negotiate all pairwise tables on a global turn clock with enforced price bands and move timeouts (5 s default). Includes 9 reference architectures, a Gymnasium RL wrapper, local server and 3 market regimes.",
+  "evidence": "Indexed on LargeAgentSystems.org (2026-11-11). The paper reports balanced (N=400, 9 vs 9) and scarcity (36 rotations, 7 vs 9) tournaments, plus 40 days per role across 9 LLMs (1B to 72B), where LLMs lost to OPT2/ML2 in 32 of 36 comparisons.",
+  "limitation": "Price negotiation uses structured numerical offers rather than open free-form text, and LLM agents require local Ollama or an external API key.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.15838",
+    "Code": "https://github.com/AILabFr8tech/wehaveadeal",
+    "Source": "https://largeagentsystems.org/papers#2026-11-11"
+  },
+  "details": {
+    "interface": [
+      "gym-api",
+      "python-api",
+      "http-api"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "no",
+    "scenarios": 3,
+    "languages": [
+      "Python",
+      "TypeScript"
+    ]
+  },
+  "swarm": {
+    "agents": {
+      "min": 6,
+      "max": 18
+    },
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "shipper",
+      "carrier"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Eduardo de Avila-Armenta",
+      "Raúl Alejandro Aquino-Ibarra",
+      "Jorge Octavio Nicolás-Díaz",
+      "Umberto Leon-Dominguez"
+    ],
+    "organisation": "AI Lab, Freight Technologies Inc.",
+    "published": "2026-11-11",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

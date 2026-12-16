@@ -23,7 +23,8 @@
   "limitation": "The benchmark is culturally and linguistically focused on Bengali and Banglish social conversations, so results may not transfer to other languages or contexts. The public configurations contain roughly one thousand rows each.",
   "links": {
     "Paper": "https://arxiv.org/abs/2606.10061",
-    "Dataset": "https://huggingface.co/datasets/Sajib-006/bensyc"
+    "Dataset": "https://huggingface.co/datasets/Sajib-006/bensyc",
+    "Hugging Face": "https://huggingface.co/datasets/Sajib-006/bensyc"
   },
   "details": {
     "scoring": "programmatic",

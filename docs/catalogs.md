@@ -32,7 +32,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | `license` | Give the licence identifier of the released artefact, or `null`. |
 | `tags` | Give one to six tags. Reuse existing tags. |
 | `behavior`, `setup`, `evidence`, `limitation` | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalogue. See the tables below. |
-| `links` | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogues add one label. Give at least one primary link: `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
+| `links` | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogues add one label. Give at least one primary link: `Hugging Face`, `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
 | `details` | Give an object with the fields of the catalogue. See the tables below. Unknown keys are rejected. |
 
 ## Language
@@ -464,6 +464,7 @@ Filters on the page: kind, type, subject, weights, evaluator. Entries with a `We
 | github-environments | github-search | topic:multi-agent topic:llm, topic:multi-agent-simulation topic:llm-agents, topic:multi-agent-reinforcement-learning topic:language-model | agent |
 | hf-collections-environments | hf-collections | multi-agent, agent simulation, negotiation | agent |
 | ai-village-environments | html | Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written. | human |
+| las-survey | html | LargeAgentSystems.org paper survey (MIT licence; daily 06:00 UTC Airtable sync in Gigascale-Labs/las-largeagentsystems.org; 90 canon and 15 transfer entries reviewed 2026-12-16). Added 4 qualifying environments. | human |
 
 ## 🚧 Mitigations and control protocols
 

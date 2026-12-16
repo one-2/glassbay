@@ -33,7 +33,8 @@
   "limitation": "The model card identifies English as its language. Weights are publicly listed but access is manually gated, and the abstract supplies no quantitative results for independent comparison.",
   "links": {
     "Paper": "https://arxiv.org/abs/2312.06674",
-    "Weights": "https://huggingface.co/meta-llama/Meta-Llama-Guard-2-8B"
+    "Weights": "https://huggingface.co/meta-llama/Meta-Llama-Guard-2-8B",
+    "Hugging Face": "https://huggingface.co/meta-llama/Meta-Llama-Guard-2-8B"
   },
   "name": "Meta Llama Guard 2 8B",
   "params": 8030261248,

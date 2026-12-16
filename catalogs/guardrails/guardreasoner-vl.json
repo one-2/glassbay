@@ -25,7 +25,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2505.11049",
     "Weights": "https://huggingface.co/yueliu1999/GuardReasoner-VL-7B",
-    "Code": "https://github.com/yueliu1999/GuardReasoner-VL/"
+    "Code": "https://github.com/yueliu1999/GuardReasoner-VL/",
+    "Hugging Face": "https://huggingface.co/yueliu1999/GuardReasoner-VL-7B"
   },
   "details": {
     "deployment": "open-weights",

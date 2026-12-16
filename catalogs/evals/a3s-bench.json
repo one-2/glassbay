@@ -25,7 +25,8 @@
   "limitation": "The reported evaluation covers OpenClaw agents only, and risk judgements depend on the authors' automated oracle rather than solely on human review.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/inclusionAI/A3S-Bench",
-    "Paper": "https://arxiv.org/abs/2605.22321"
+    "Paper": "https://arxiv.org/abs/2605.22321",
+    "Hugging Face": "https://huggingface.co/datasets/inclusionAI/A3S-Bench"
   },
   "name": "A3S-Bench (ASEval)",
   "params": null,

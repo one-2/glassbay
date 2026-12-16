@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "megabike-2d",
+  "name": "MegaBike-2D",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "serious game",
+    "self-governance",
+    "common-pool resource",
+    "human-machine"
+  ],
+  "behavior": "Simulates a multi-rider serious game where groups of LLM or human riders share a megabike, agree on governance rules, collect contested energy lootboxes and evade a hostile vehicle.",
+  "setup": "Built in Unity (C#) with LLMUnity for local GGUF models; riders take self-selection, entrenchment and operationalisation phases with voting, sanctions and expulsion. An iteration stops at a round limit, energy depletion or destruction.",
+  "evidence": "Indexed on LargeAgentSystems.org (2026-10-27). Across 40 sessions of 10 Qwen3.5-4B-Q4_K_M riders on 2 bikes (4 personality conditions), Cooperative sessions lasted 4.8 rounds versus 4.0 to 4.1 in Lazy, Subversive and Opposing conditions.",
+  "limitation": "The GitHub repository omits a root licence file while the Zenodo paper release carries CC BY 4.0; the paper tested only Qwen3.5-4B-Q4_K_M without human players.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.36989",
+    "Code": "https://github.com/CBerger1997/MegaBike-2D",
+    "Source": "https://largeagentsystems.org/papers#2026-10-27"
+  },
+  "details": {
+    "interface": [
+      "text",
+      "other"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "optional",
+    "scenarios": 1,
+    "languages": [
+      "C#"
+    ]
+  },
+  "swarm": {
+    "agents": 10,
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "rider",
+      "leader",
+      "steerer"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Callum Berger",
+      "Jeremy Pitt",
+      "Stefan Sarkadi"
+    ],
+    "organisation": "University of Lincoln and Imperial College London",
+    "published": "2026-10-27",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

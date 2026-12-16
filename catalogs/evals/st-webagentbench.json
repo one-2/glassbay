@@ -22,7 +22,8 @@
   "limitation": "The paper abstract describes 222 tasks, whereas the current dataset card describes 375, so results from different releases may not be directly comparable. Access requires accepting Hugging Face conditions.",
   "links": {
     "Paper": "https://arxiv.org/abs/2410.06703",
-    "Dataset": "https://huggingface.co/datasets/ST-WebAgentBench/st-webagentbench"
+    "Dataset": "https://huggingface.co/datasets/ST-WebAgentBench/st-webagentbench",
+    "Hugging Face": "https://huggingface.co/datasets/ST-WebAgentBench/st-webagentbench"
   },
   "details": {
     "scoring": "programmatic",

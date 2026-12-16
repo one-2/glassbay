@@ -21,7 +21,8 @@
   "limitation": "The SAEs fit the pretrained Gemma 2 2B model. A fine-tuned model can shift the activations. I did not test transfer.",
   "links": {
     "Paper": "https://arxiv.org/abs/2408.05147",
-    "Weights": "https://huggingface.co/google/gemma-scope-2b-pt-res"
+    "Weights": "https://huggingface.co/google/gemma-scope-2b-pt-res",
+    "Hugging Face": "https://huggingface.co/google/gemma-scope-2b-pt-res"
   },
   "details": {
     "site": "resid-post",

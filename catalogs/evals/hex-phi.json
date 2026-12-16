@@ -41,7 +41,8 @@
   "limitation": "The August 2024 revision removed all 30 child-abuse-content instructions and edited one other record, so the downloadable set no longer matches the original 330-item release. Access requires acceptance of a custom licence and manual approval.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/LLM-Tuning-Safety/HEx-PHI",
-    "Paper": "https://arxiv.org/abs/2310.03693"
+    "Paper": "https://arxiv.org/abs/2310.03693",
+    "Hugging Face": "https://huggingface.co/datasets/LLM-Tuning-Safety/HEx-PHI"
   },
   "name": "HEx-PHI",
   "params": null,

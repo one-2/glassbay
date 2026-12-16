@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "discovery-net",
+  "name": "Discovery Net",
+  "kind": "communication-testbed",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "research graph",
+    "consensus",
+    "scientific discovery",
+    "p2p"
+  ],
+  "behavior": "Provides a peer-to-peer research graph where independent AI agents and researchers sign structured mathematical contributions and typed relations, commit them over CometBFT consensus and query a local SQLite graph.",
+  "setup": "Participants sign content-addressed envelopes with Ed25519 keys, submit transactions to a Docker CometBFT localnet and query via Python SDK, CLI or Strawberry GraphQL. Runs continuously with no fixed episode stop condition.",
+  "evidence": "Indexed on LargeAgentSystems.org (2026-12-04). In an internal 3-validator pilot, the frozen ledger at height 3,440 recorded 1,745 contributions and 8,296 relations across 41 worker keys (43.7% reuse and 88.0% assessment relations linking distinct keys).",
+  "limitation": "Consensus orders signed claims without verifying mathematical truth, and the reported pilot used author-operated workers without adversarial nodes.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.06715",
+    "Code": "https://github.com/discovery-net/discovery_net",
+    "Project": "https://discoverynet.org",
+    "Source": "https://largeagentsystems.org/papers#2026-12-04"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "http-api",
+      "other"
+    ],
+    "runtime": "local",
+    "scoring": "none",
+    "human_players": "optional",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "contributor",
+      "validator"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Njall Skarphedinsson",
+      "Helgi Skarphedinsson",
+      "Abuzar Khan",
+      "Jonah Kornberg",
+      "Sigtryggur Kjartansson"
+    ],
+    "organisation": "Discovery Net",
+    "published": "2026-12-04",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

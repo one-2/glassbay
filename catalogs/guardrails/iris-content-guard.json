@@ -23,7 +23,8 @@
   "limitation": "It accepts plain text user and assistant turns, not external evidence; its contextual scores do not verify claims outside the conversation. Deployers must choose thresholds and validate flagged trends with human review.",
   "links": {
     "Paper": "https://arxiv.org/abs/2611.36611",
-    "Weights": "https://huggingface.co/reflection/Iris-Content-Guard"
+    "Weights": "https://huggingface.co/reflection/Iris-Content-Guard",
+    "Hugging Face": "https://huggingface.co/reflection/Iris-Content-Guard"
   },
   "details": {
     "deployment": "open-weights",

@@ -21,7 +21,8 @@
   "limitation": "The model card names a newer 3.1 release. I did not check the metrics, the languages or the robustness to attack.",
   "links": {
     "Paper": "https://arxiv.org/abs/2412.07724",
-    "Weights": "https://huggingface.co/ibm-granite/granite-guardian-3.0-2b"
+    "Weights": "https://huggingface.co/ibm-granite/granite-guardian-3.0-2b",
+    "Hugging Face": "https://huggingface.co/ibm-granite/granite-guardian-3.0-2b"
   },
   "details": {
     "deployment": "open-weights",

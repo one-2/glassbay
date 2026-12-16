@@ -22,7 +22,8 @@
   "limitation": "The abstract does not specify how the reported rates are computed, so the scoring method is recorded as unknown.",
   "links": {
     "Paper": "https://arxiv.org/abs/2605.05662",
-    "Dataset": "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench"
+    "Dataset": "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench",
+    "Hugging Face": "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench"
   },
   "details": {
     "scoring": "unknown",

@@ -24,7 +24,8 @@
   "limitation": "The model card supplies no benchmark table or per-language results, and the abstract's 5.5% comparison does not identify a common denominator. The exact base-model repository is not stated.",
   "links": {
     "Paper": "https://arxiv.org/abs/2504.04377",
-    "Weights": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen-Smol"
+    "Weights": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen-Smol",
+    "Hugging Face": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen-Smol"
   },
   "details": {
     "deployment": "open-weights",

@@ -19,7 +19,8 @@
   "limitation": "The release covers only Qwen3-8B-Base. Its fp32 weights total 377 GB, and tokens whose activation norm reaches 20 times a layer's mean norm are dropped.",
   "links": {
     "Paper": "https://arxiv.org/abs/2611.09233",
-    "Weights": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT"
+    "Weights": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT",
+    "Hugging Face": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT"
   },
   "name": "Cross-Layer TopK CLT (Qwen3 8B Base)",
   "params": 8000000000,

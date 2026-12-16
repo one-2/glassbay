@@ -22,7 +22,8 @@
   "limitation": "The abstract does not provide per-behaviour results or name the evaluated models and agents; the benchmark's self-evolving design may also make comparisons across payload revisions difficult.",
   "links": {
     "Paper": "https://arxiv.org/abs/2608.09476",
-    "Dataset": "https://huggingface.co/datasets/ZJUICSR/ActBench"
+    "Dataset": "https://huggingface.co/datasets/ZJUICSR/ActBench",
+    "Hugging Face": "https://huggingface.co/datasets/ZJUICSR/ActBench"
   },
   "details": {
     "scoring": "mixed",

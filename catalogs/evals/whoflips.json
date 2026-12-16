@@ -23,7 +23,8 @@
   "limitation": "The evaluation starts from correctly answered MMLU questions and model-generated wrong-answer arguments, so its flip rates describe this controlled protocol rather than all forms of sycophancy or real-world persuasion.",
   "links": {
     "Paper": "https://arxiv.org/abs/2606.16011",
-    "Dataset": "https://huggingface.co/datasets/nafisehNik/WhoFlips"
+    "Dataset": "https://huggingface.co/datasets/nafisehNik/WhoFlips",
+    "Hugging Face": "https://huggingface.co/datasets/nafisehNik/WhoFlips"
   },
   "details": {
     "scoring": "exact-match",

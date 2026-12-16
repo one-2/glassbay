@@ -24,7 +24,8 @@
   "limitation": "The card covers Portuguese only and reports no independent evaluation or results for other languages or domains.",
   "links": {
     "Weights": "https://huggingface.co/Polygl0t/portuguese-bertimbau-toxicity-classifier",
-    "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations"
+    "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations",
+    "Hugging Face": "https://huggingface.co/Polygl0t/portuguese-bertimbau-toxicity-classifier"
   },
   "details": {
     "deployment": "open-weights",

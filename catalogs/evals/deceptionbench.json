@@ -33,7 +33,8 @@
   "limitation": "The abstract does not specify the scoring method, and the public dataset card provides no contamination control.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/skyai798/DeceptionBench",
-    "Paper": "https://arxiv.org/abs/2510.15501"
+    "Paper": "https://arxiv.org/abs/2510.15501",
+    "Hugging Face": "https://huggingface.co/datasets/skyai798/DeceptionBench"
   },
   "name": "DeceptionBench",
   "params": null,

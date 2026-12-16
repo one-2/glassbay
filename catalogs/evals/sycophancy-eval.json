@@ -21,7 +21,8 @@
   "limitation": "The dataset card does not state a total item count or scoring procedure; its Hugging Face dataset viewer also reports a JSON parsing failure.",
   "links": {
     "Paper": "https://arxiv.org/abs/2310.13548",
-    "Dataset": "https://huggingface.co/datasets/meg-tong/sycophancy-eval"
+    "Dataset": "https://huggingface.co/datasets/meg-tong/sycophancy-eval",
+    "Hugging Face": "https://huggingface.co/datasets/meg-tong/sycophancy-eval"
   },
   "details": {
     "scoring": "unknown",
