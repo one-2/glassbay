@@ -29,6 +29,9 @@
     { id: 'source', name: 'Source', text: r => (r.source.name || 'Source') + ' · ' + r.locator, link: r => r.source.url },
   ];
 
+  // Links come from data. Only http and https URLs become hrefs.
+  const safeUrl = url => { try { return /^https?:$/.test(new URL(url, location.href).protocol) ? url : null; } catch { return null; } };
+
   const describe = r => (r.entry ? r.entry.name + ', ' : '') + r.model.name + ', ' + r.metric + ' ' + valueText(r);
 
   function detailPanel(r, columns) {
@@ -36,7 +39,7 @@
     const add = (name, value, url) => {
       if (value == null || value === '') return;
       const dd = el('dd');
-      if (url) { const a = el('a', value); a.href = url; dd.append(a); } else dd.textContent = value;
+      if (safeUrl(url)) { const a = el('a', value); a.href = safeUrl(url); dd.append(a); } else dd.textContent = value;
       dl.append(el('dt', name), dd);
     };
     for (const c of columns) add(c.name, c.text(r), c.link && c.link(r));
@@ -80,7 +83,7 @@
       name: c.name,
       sort: { compare: c.sort ? (a, b) => byNumber(a.key, b.key) : (a, b) => String(a.key).localeCompare(String(b.key)) },
       attributes: c.num ? { class: 'gridjs-td num' } : undefined,
-      formatter: cell => cell.url ? gridjs.h('a', { href: cell.url }, cell.text) : cell.text,
+      formatter: cell => safeUrl(cell.url) ? gridjs.h('a', { href: cell.url }, cell.text) : cell.text,
     }));
     gridColumns.push({
       id: 'detail', name: 'Detail', sort: false,

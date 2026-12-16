@@ -1,7 +1,20 @@
 // Cross-model results page. It reads `results` from catalogs.json and shows one metric and unit at a time, in the results viewer (results-viewer.js).
 (async () => {
   const status = document.getElementById('status');
-  const { entries, results = {} } = await fetch('catalogs.json').then(r => r.json());
+  let data;
+  try {
+    const r = await fetch('catalogs.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    data = await r.json();
+  } catch (err) {
+    status.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
+    const link = document.createElement('a');
+    link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs/_results';
+    link.textContent = 'raw data on GitHub';
+    status.append(link, '.');
+    return;
+  }
+  const { entries, results = {} } = data;
   const names = {};
   for (const [catalog, list] of Object.entries(entries)) for (const e of list) names[catalog + '/' + e.id] = e.name;
   // One record for each result, with the entry it belongs to.
