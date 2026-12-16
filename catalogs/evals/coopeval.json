@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "coopeval",
+  "name": "CoopEval",
+  "kind": "conflict",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "benchmark",
+    "safety"
+  ],
+  "behavior": "Measures whether LLM agents cooperate in mixed-motive social dilemmas, and which mechanisms sustain cooperation. The mechanisms are repetition, reputation, mediators and contracts.",
+  "setup": "Four social dilemmas test distinct parts of robust cooperation. Each mechanism family is run with several models as players. The ICML poster summary states over 50,000 interactions among six models.",
+  "evidence": "The paper (arXiv 2604.15267, ICML 2026) reports that recent models, with or without reasoning, consistently defect in single-shot dilemmas. It reports that contracting and mediation work best between capable models, and that cooperation from repetition drops when co-players vary.",
+  "limitation": "I read the abstract, the ICML summary and the contents list, not the results tables, so this entry gives no per-model values. The authors tested a fixed set of models and four dilemmas.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.15267",
+    "Code": "https://github.com/Xiao215/CoopEval"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "simulation",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Emanuel Tewolde",
+      "Xiao Zhang",
+      "David Guzman Piedrahita",
+      "Vincent Conitzer",
+      "Zhijing Jin"
+    ],
+    "organisation": "Carnegie Mellon University",
+    "published": "2026-04-16",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  }
+}
