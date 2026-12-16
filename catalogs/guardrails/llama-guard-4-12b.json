@@ -36,7 +36,7 @@
   "license_name": "Llama 4 Community License Agreement",
   "limitation": "Weights require accepting Meta’s gated licence. The consulted sources provide no precision or recall results, and image inputs omit the code interpreter abuse category.",
   "links": {
-    "Weights": "https://huggingface.co/meta-llama/Llama-Guard-4-12B"
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-Guard-4-12B"
   },
   "name": "Llama Guard 4 12B",
   "params": 12001097216,
