@@ -1,6 +1,6 @@
 # GlassBay
 
-Eight catalogues for AI safety research. Four are planned and have no entries yet (see [docs/catalogues](docs/catalogues/)). The [home page](https://www.stelliott.online/glassbay/) shows entry counts, the most downloaded entries and the most cited sources, and searches all catalogues.
+Eight catalogues for AI safety research. Five have a site page. The [home page](https://www.stelliott.online/glassbay/) shows entry counts, the most downloaded entries and the most cited sources, and searches all catalogues.
 
 | Page | Catalogue key | Holds |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ Eight catalogues for AI safety research. Four are planned and have no entries ye
 | [Guardrails](https://www.stelliott.online/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
 | [Interpretability](https://www.stelliott.online/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
 | [Datasets](https://www.stelliott.online/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
-| [Environments](https://www.stelliott.online/glassbay/environments.html) (planned) | `environments` | Environments and simulators that run several AI agents together, for example games, markets and social simulations. |
+| [Environments](https://www.stelliott.online/glassbay/environments.html) | `environments` | Environments and simulators that run several AI agents together, for example games, markets and social simulations. |
 
 Three more catalogues (`mitigations`, `taxonomies`, `modelcards`) exist in the spec and the repository with `"site": false`. The site shows no page for them. See `docs/catalogues/`.
 

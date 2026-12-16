@@ -1,6 +1,6 @@
-# Planned catalogues
+# Catalogue specs
 
-Four catalogues are defined and empty. The definitions are in `catalogs/spec.json`. Each has a spec page here. A later agent builds the lead pipeline for each one.
+Four catalogues have a spec page here. The definitions are in `catalogs/spec.json`. The `environments` catalogue has 9 entries. The `mitigations`, `taxonomies` and `modelcards` catalogues have 8, 7 and 6 entries. None of the four is empty. The `mitigations`, `taxonomies` and `modelcards` catalogues have `"site": false` in the spec.
 
 | Issue | Catalogue key | Page | Spec page | Folder |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ The spec PR made every edit to a shared file. A pipeline agent does not need to 
 
 | File | Edit |
 | --- | --- |
-| `catalogs/spec.json` | One block for each catalogue: title, summary, prose guidance, kinds, fields, filters, sources, emoji. Each has `"status": "planned"`. |
+| `catalogs/spec.json` | One block for each catalogue: title, summary, prose guidance, kinds, fields, filters, sources, emoji. |
 | `header.html`, `index.html` | Navigation, counts and cards. |
 | `scripts/build.py`, `catalogs.js`, `search.js` | Page lists and name maps. |
 | `<key>.html` | One page for each catalogue, copied from `datasets.html`. |
@@ -26,7 +26,7 @@ The spec PR made every edit to a shared file. A pipeline agent does not need to 
 ## Rules for the four pipeline agents
 
 1. Edit your own files only: `catalogs/<key>/`, `docs/catalogues/<key>.md`, your catalogue block in `catalogs/spec.json` and, in glassriver, `leads/docs/discovery-<key>.md`. Treat the other three blocks in `catalogs/spec.json` as read-only. If you must change a shared file, open a small PR and say so in your PR body.
-2. Remove `"status": "planned"` from your block in the PR that adds your first entry. The seed test then requires entries for the catalogue.
+2. The seed test requires at least one entry for each catalogue in `catalogs/spec.json`.
 3. Run `python3 scripts/catalog_docs.py`, `python3 scripts/build.py` and `python3 -m unittest discover -s tests` before you push. A merge conflict in `docs/catalogs.md` is fixed by running the generator again.
 4. Do not change a field name, a kind or an enum value without a reason. Say in the PR what you changed and why. The spec values are a first proposal. Nobody has tested them on real leads.
 
