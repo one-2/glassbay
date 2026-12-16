@@ -10,6 +10,11 @@ import shutil
 import hf_cards
 from entries import ROOT, SPEC, entries, results
 
+# Shown only when JavaScript is off. Every page loads its data with JavaScript.
+NOSCRIPT = (
+    '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
+    '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
+)
 PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "entry.html", "results.html", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
@@ -70,7 +75,7 @@ def build(out=ROOT / "_site"):
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
             assert "<!--HEADER-->" in text, name + " has no header marker"
-            (out / name).write_text(text.replace("<!--HEADER-->", current))
+            (out / name).write_text(text.replace("<!--HEADER-->", current + NOSCRIPT))
         else:
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")

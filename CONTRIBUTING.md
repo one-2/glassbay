@@ -4,12 +4,12 @@
 2. Create `catalogs/<catalog>/<id>.json`. Follow the [specification](docs/catalogs.md). The filename must match the ID.
 3. Use `null` for an unknown value. Do not guess.
 4. Run `python3 scripts/build.py` and `python3 -m unittest discover -s tests`. Fix every error.
-5. Open a pull request. Name the source section that supports each claim.
+5. Open a pull request against the `staging` branch. Name the source section that supports each claim.
 
 ## Add per-model results
 
 1. Find the evals entry. Its ID is the filename of `catalogs/evals/<id>.json`.
-2. Create `catalogs/_results/<id>.json`. It is a JSON list of records. Follow the [results format](docs/catalogs.md#per-model-results).
+2. Create `catalogs/_results/<catalog>/<id>.json`, where `<catalog>` is the catalogue folder of the entry (for example `evals`). It is a JSON list of records. Follow the [results format](docs/catalogs.md#per-model-results).
 3. Copy each value from the source. Give `n` and `n_unit` for every record. Give `spread` when the source gives one. Else use `null`.
 4. Set `locator` to the table, figure or section that holds the value.
 5. Set `model.hf_id` only when the model weights are on the Hugging Face Hub.

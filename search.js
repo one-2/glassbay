@@ -18,7 +18,11 @@
   const haystack = e => [e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase();
 
   async function load() {
-    if (!data) data = await (await fetch('catalogs.json')).json();
+    if (!data) {
+      const r = await fetch('catalogs.json');
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      data = await r.json();
+    }
     return data;
   }
 
@@ -29,7 +33,16 @@
     history.replaceState(null, '', params.size ? '?' + params : location.pathname);
     out.replaceChildren();
     if (!query) return;
-    const { spec, entries } = await load();
+    let loaded;
+    try { loaded = await load(); } catch (err) {
+      const note = el('p', 'The data did not load (' + err.message + '). Try again, or read the ');
+      const link = el('a', 'raw data on GitHub');
+      link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
+      note.append(link, '.');
+      out.replaceChildren(note);
+      return;
+    }
+    const { spec, entries } = loaded;
     if (query !== input.value.trim()) return;
     const needle = query.toLowerCase();
     const hits = [];
