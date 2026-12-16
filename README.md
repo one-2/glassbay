@@ -37,6 +37,8 @@ python3 -m http.server --directory _site 8000
 python3 -m unittest discover -s tests
 ```
 
+The 8 catalogue pages (`evals.html` and the others) have no source file. `scripts/build.py` renders each one from `catalog.html` and the `CATALOG_PAGES` table. Edit the template for a layout change. The build output lands in `_site/`, so preview from there.
+
 ## Data collection
 
 [glassriver](https://github.com/one-2/glassriver) finds, judges and drafts the entries (folder `leads/`): lead collection from public sources, the two-judge gate, the drafter, the lead ledgers, the gate labels, the discovery guides, the popularity and inference snapshots and the Hugging Face collections sync. Its Discover workflow opens a pull request here with new entries. A person reviews every entry before merge. Nothing in this repository calls a model.
