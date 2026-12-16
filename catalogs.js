@@ -4,7 +4,7 @@ function entryLinks(links) {
   return Object.entries(links).filter(([name, url]) => name === 'Hugging Face' || !hf || url !== hf);
 }
 
-// Evals, Guardrails, Interpretability and Datasets pages. The page names its catalog in body[data-catalog].
+// Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
 // catalogs.json holds the spec and every entry. See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
 (async () => {
@@ -24,7 +24,8 @@ function entryLinks(links) {
   const entryPage = document.body.dataset.page === 'entry';
   const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
   const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
-    environments: 'environments.html' };
+    environments: 'environments.html',
+    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
   const entryUrl = (c, id) => 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id);
   if (!entries[catalog]) {
     $status('No catalogue named ' + catalog + '. Open an entry from a catalogue.');
@@ -51,7 +52,7 @@ function entryLinks(links) {
   }
 
   // Text style, as on the Organisms page: sentence case, known acronyms and names in their usual case.
-  const WORDS = { ai: 'AI', sae: 'SAE', saes: 'SAEs', llm: 'LLM', json: 'JSON', csv: 'CSV', saelens: 'SAELens', gemma: 'Gemma', granite: 'Granite', inspect: 'Inspect', arrow: 'Arrow', parquet: 'Parquet' };
+  const WORDS = { ai: 'AI', sae: 'SAE', saes: 'SAEs', llm: 'LLM', json: 'JSON', csv: 'CSV', saelens: 'SAELens', gemma: 'Gemma', granite: 'Granite', inspect: 'Inspect', arrow: 'Arrow', parquet: 'Parquet', cbrn: 'CBRN', pdf: 'PDF', hf: 'HF' };
   const KEEP_HYPHEN = new Set(['input-output', 'model-graded', 'rule-based', 'held-out', 'multi-turn', 'open-ended', 'time-series', 'model-written']);
   function nice(value) {
     const text = String(value).replace(/[a-z]+(?:-[a-z]+)*/gi, run => run.split('-').reduce((out, word, i, list) => {

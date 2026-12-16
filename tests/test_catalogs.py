@@ -428,7 +428,7 @@ class Language(unittest.TestCase):
         from entries import us_spellings
         found = {}
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
-                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments")]]
+                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards")]]
         for name in files:
             text = (ROOT / name).read_text()
             if name.endswith(".html"):
@@ -514,37 +514,36 @@ class Vendor(unittest.TestCase):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
-class BackendCatalogues(unittest.TestCase):
-    """GB 2, 3 and 4: mitigations, taxonomies and modelcards stay in the spec and the repository. The site shows none of them."""
-    HIDDEN = ("mitigations", "taxonomies", "modelcards")
+class SiteCatalogues(unittest.TestCase):
+    """GB 2, 3 and 4: the site shows every catalogue. A catalogue with "site": false stays off the site."""
+    ADDED = ("mitigations", "taxonomies", "modelcards")
 
-    def test_spec_keeps_them_marked_not_on_the_site(self):
-        for name in self.HIDDEN:
-            self.assertIs(SPEC["catalogs"][name].get("site"), False, name)
-            self.assertTrue((ROOT / "catalogs" / name).is_dir(), name)
-            self.assertTrue((ROOT / "docs" / "catalogues" / f"{name}.md").is_file(), name)
-        for name in ("evals", "guardrails", "interp", "incidents", "environments"):
-            self.assertTrue(SPEC["catalogs"][name].get("site", True), name)
-
-    def test_build_output_has_no_trace_of_them(self):
+    def test_every_catalogue_has_a_page(self):
         import build
+        self.assertEqual(set(build.PAGE_OF), set(SPEC["catalogs"]))
+        self.assertEqual(build.hidden(), set())
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
             build.build(out)
-            for name in self.HIDDEN:
-                self.assertFalse((out / f"{name}.html").exists(), name)
-                self.assertFalse((out / "cards" / name).exists(), name)
             data = json.loads((out / "catalogs.json").read_text())
-            for name in self.HIDDEN:
-                self.assertNotIn(name, data["entries"])
-                self.assertNotIn(name, data["spec"])
-            for page in list(out.glob("*.html")) + [out / "llms.txt", out / "search.js", out / "catalogs.js"]:
-                text = page.read_text()
-                for name in self.HIDDEN:
-                    self.assertNotIn(f"{name}.html", text, page.name)
-                    self.assertNotIn(f"entries.{name}", text, page.name)
-            for page in out.glob("*.html"):
-                self.assertNotRegex(page.read_text().split("</header>")[0], r"results\.html", page.name)
+            for name, page in build.PAGE_OF.items():
+                self.assertIn(f'data-catalog="{name}"', (out / page).read_text(), name)
+                self.assertTrue(data["entries"][name], name)
+                self.assertIn(f"`entries.{name}`", (out / "llms.txt").read_text(), name)
+                for listing in ("catalogs.js", "search.js"):
+                    self.assertIn(f"{name}: '{page}'", (out / listing).read_text(), f"{listing} {name}")
+                index = (out / "index.html").read_text()
+                self.assertIn(f'data-count="{name}"', index, name)
+
+    def test_build_output_has_no_trace_of_a_hidden_catalogue(self):
+        import build
+        with mock.patch.dict(SPEC["catalogs"]["modelcards"], {"site": False}), tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            data = json.loads((out / "catalogs.json").read_text())
+            self.assertNotIn("modelcards", data["entries"])
+            self.assertNotIn("modelcards", data["spec"])
+            self.assertFalse((out / "cards" / "modelcards").exists())
 
     def test_pages_link_to_the_results_table(self):
         for name in ("index", "entry"):
@@ -595,14 +594,13 @@ class SharedHeader(unittest.TestCase):
                 self.assertEqual(got, want.strip(), page.name)
                 self.assertEqual(text.count("<header"), 1, page.name)
 
-    def test_nav_hides_backend_catalogues_and_empty_ones(self):
+    def test_nav_hides_empty_catalogues(self):
         import build
         groups = {c: [{"id": "x"}] for c in build.PAGE_OF}
         full = build.render_header(groups)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        for gone in ("mitigations.html", "taxonomies.html", "modelcards.html", "results.html"):
-            self.assertNotIn(gone, full)
+        self.assertNotIn("results.html", full)
         self.assertNotIn("Results", full)
         empty = build.render_header({**groups, "environments": []})
         self.assertNotIn("environments.html", empty)

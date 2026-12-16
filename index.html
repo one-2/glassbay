@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>GlassBay</title>
-  <meta name="description" content="Catalogues of alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, and incident and transcript datasets.">
+  <meta name="description" content="Catalogues of alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, incident and transcript datasets, multi-agent environments, mitigations, taxonomies and model cards.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
       <div class="hero-text">
         <p class="eyebrow">Catalogues for AI safety research</p>
         <h1>Glass<em>Bay</em></h1>
-        <p class="lede">Alignment evaluations, guardrails and classifiers, interpretability artefacts, and incident and transcript datasets. Each entry gives its source, the evidence, and its limits.</p>
+        <p class="lede">Alignment evaluations, guardrails and classifiers, interpretability artefacts, incident and transcript datasets, multi-agent environments, mitigations, taxonomies and model cards. Each entry gives its source, the evidence, and its limits.</p>
         <p class="actions">
           <a class="button" href="evals.html">Browse the evaluations</a>
           <a class="quiet" href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Add something</a>
@@ -37,6 +37,9 @@
         <div><dt>Interpretability</dt><dd data-count="interp">–</dd></div>
         <div><dt>Datasets</dt><dd data-count="incidents">–</dd></div>
         <div><dt>Environments</dt><dd data-count="environments">–</dd></div>
+        <div><dt>Mitigations</dt><dd data-count="mitigations">–</dd></div>
+        <div><dt>Taxonomies</dt><dd data-count="taxonomies">–</dd></div>
+        <div><dt>Model cards</dt><dd data-count="modelcards">–</dd></div>
       </dl>
     </section>
   </div>
@@ -76,6 +79,7 @@
           <ol>
             <li><div><a href="evals.html">🧪 Alignment evaluations</a><p class="metrics"><span data-count="evals">–</span> entries</p><p class="summary">Benchmarks and test suites that measure alignment-relevant behaviour.</p></div></li>
             <li><div><a href="guardrails.html">🛡️ Guardrails and classifiers</a><p class="metrics"><span data-count="guardrails">–</span> entries</p><p class="summary">Models and rule sets that flag unsafe inputs, outputs or agent actions.</p></div></li>
+            <li><div><a href="mitigations.html">🚧 Mitigations and control protocols</a><p class="metrics"><span data-count="mitigations">–</span> entries</p><p class="summary">Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.</p></div></li>
           </ol>
         </div>
         <div>
@@ -84,6 +88,13 @@
             <li><div><a href="interp.html">🔬 Mechanistic interpretability</a><p class="metrics"><span data-count="interp">–</span> entries</p><p class="summary">Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</p></div></li>
             <li><div><a href="datasets.html">🚨 Datasets</a><p class="metrics"><span data-count="incidents">–</span> entries</p><p class="summary">Incident, transcript and audit datasets that involve models or agent swarms.</p></div></li>
             <li><div><a href="environments.html">🕹️ Environments</a><p class="metrics"><span data-count="environments">–</span> entries</p><p class="summary">Environments and simulators that run several AI agents together, for example games, markets and social simulations.</p></div></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="label">Reference</h3>
+          <ol>
+            <li><div><a href="taxonomies.html">🗺️ Threat models and taxonomies</a><p class="metrics"><span data-count="taxonomies">–</span> entries</p><p class="summary">Threat models and risk taxonomies for AI systems.</p></div></li>
+            <li><div><a href="modelcards.html">📇 Model and system cards</a><p class="metrics"><span data-count="modelcards">–</span> entries</p><p class="summary">Model cards and system cards that developers publish, with the safety evaluations that each card reports.</p></div></li>
           </ol>
         </div>
       </div>
@@ -98,6 +109,9 @@
       <a href="interp.html">Interpretability</a>
       <a href="datasets.html">Datasets</a>
       <a href="environments.html">Environments</a>
+      <a href="mitigations.html">Mitigations</a>
+      <a href="taxonomies.html">Taxonomies</a>
+      <a href="modelcards.html">Model cards</a>
       <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
       <a href="llms.txt">For agents</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>

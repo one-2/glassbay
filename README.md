@@ -1,6 +1,6 @@
 # GlassBay
 
-Eight catalogues for AI safety research. Five have a site page. The [home page](https://www.stelliott.online/glassbay/) shows entry counts, the most downloaded entries and the most cited sources, and searches all catalogues.
+Eight catalogues for AI safety research. Each has a page on the site. The [home page](https://www.stelliott.online/glassbay/) shows entry counts, the most downloaded entries and the most cited sources, and searches all catalogues.
 
 | Page | Catalogue key | Holds |
 | --- | --- | --- |
@@ -9,8 +9,9 @@ Eight catalogues for AI safety research. Five have a site page. The [home page](
 | [Interpretability](https://www.stelliott.online/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
 | [Datasets](https://www.stelliott.online/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
 | [Environments](https://www.stelliott.online/glassbay/environments.html) | `environments` | Environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-
-Three more catalogues (`mitigations`, `taxonomies`, `modelcards`) exist in the spec and the repository with `"site": false`. The site shows no page for them. See `docs/catalogues/`.
+| [Mitigations](https://www.stelliott.online/glassbay/mitigations.html) | `mitigations` | Monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
+| [Taxonomies](https://www.stelliott.online/glassbay/taxonomies.html) | `taxonomies` | Threat models and risk taxonomies for AI systems. |
+| [Model cards](https://www.stelliott.online/glassbay/modelcards.html) | `modelcards` | Model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 
 Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogues started there and moved here on 2026-12-14.
 

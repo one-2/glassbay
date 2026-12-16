@@ -1,6 +1,6 @@
 # Catalogue specs
 
-Four catalogues have a spec page here. The definitions are in `catalogs/spec.json`. The `environments` catalogue has 9 entries. The `mitigations`, `taxonomies` and `modelcards` catalogues have 8, 7 and 6 entries. None of the four is empty. The `mitigations`, `taxonomies` and `modelcards` catalogues have `"site": false` in the spec.
+Four catalogues have a spec page here. The definitions are in `catalogs/spec.json`. The `environments` catalogue has 9 entries. The `mitigations`, `taxonomies` and `modelcards` catalogues have 8, 7 and 6 entries. None of the four is empty. Each of the four has a page on the site.
 
 | Issue | Catalogue key | Page | Spec page | Folder |
 | --- | --- | --- | --- | --- |
