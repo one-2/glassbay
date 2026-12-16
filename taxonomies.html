@@ -19,6 +19,15 @@
   </div>
 
   <main id="main" class="layout catalogs">
+    <aside class="sidebar" aria-label="Filters">
+      <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Filters</button>
+      <form id="catalog-filters" role="search">
+        <div id="dynamic-filters"></div>
+        <section class="facet" id="catalog-params" hidden aria-labelledby="catalog-params-title"><div class="facet-title" id="catalog-params-title">Parameters</div><div id="params-slider"></div></section>
+        <section class="facet" id="catalog-rows" hidden aria-labelledby="catalog-rows-title"><div class="facet-title" id="catalog-rows-title">Rows</div><div id="rows-slider"></div></section>
+        <button type="button" class="linkish" data-reset>Clear all filters</button>
+      </form>
+    </aside>
     <div class="results-col">
       <div class="results-head">
         <h1 id="collection">All taxonomies</h1>
@@ -35,15 +44,6 @@
       <div id="catalog-results"></div>
       <noscript><p>Enable JavaScript to search this page, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/taxonomies">browse the source files</a>.</p></noscript>
     </div>
-    <aside class="sidebar" aria-label="Filters">
-      <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Filters</button>
-      <form id="catalog-filters" role="search">
-        <div id="dynamic-filters"></div>
-        <section class="facet" id="catalog-params" hidden><h2 class="facet-title">Parameters</h2><div id="params-slider"></div></section>
-        <section class="facet" id="catalog-rows" hidden><h2 class="facet-title">Rows</h2><div id="rows-slider"></div></section>
-        <button type="button" class="linkish" data-reset>Clear all filters</button>
-      </form>
-    </aside>
   </main>
 <footer class="wrap">
     <p>This site is a work-in-progress and labels may be inaccurate.</p>
