@@ -67,6 +67,8 @@ function entryLinks(links) {
   const values = pick => [...new Set(all.flatMap(pick))].sort();
   const providersOf = e => [...e.inference, ...e.inference_base];
   const subjectsOf = e => e.subjects || [];
+  // Top-level fields that apply to this catalogue (spec entry_fields). The page shows no other of them.
+  const applies = name => spec[catalog].entry_fields.includes(name);
   const kindText = kind => (spec[catalog].kind_emoji[kind] || '') + ' ' + nice(kind);
 
   // Chip icons, as on the Organisms page.
@@ -322,7 +324,7 @@ function entryLinks(links) {
     // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
     const facts = [entry.type];
-    if (entry.params) facts.push(formatParams(entry.params));
+    if (applies('params') && entry.params) facts.push(formatParams(entry.params));
     if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' ' + UNIT);
     const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
     if (published) facts.push(published);
@@ -347,7 +349,7 @@ function entryLinks(links) {
       item.append(button);
       tags.append(item);
     }
-    for (const name of providersOf(entry)) {
+    for (const name of applies('inference') ? providersOf(entry) : []) {
       const item = el('li');
       const button = el('button', name, 'tool');
       button.type = 'button';
@@ -390,7 +392,7 @@ function entryLinks(links) {
       }
       details.append(group);
     }
-    // Every entry shows the same fields. A missing value reads "Unknown".
+    // Each row is [name, value, optional]. A required field with no value reads "Unknown". An optional row with no value is hidden.
     const fields = el('dl', null, 'facts');
     let baseLink = entry.base_model || '';
     if (entry.base_model_url) {
@@ -410,12 +412,12 @@ function entryLinks(links) {
     const providers = [entry.inference.join(', '), entry.inference_base.length ? entry.inference_base.join(', ') + ' (base model)' : ''].filter(Boolean).join('; ');
     const rows = [
       ['Type', entry.type],
-      ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]],
-      ['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : ''],
-      [others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink],
-      ['Licence', entry.license || ''],
-      ['Inference providers', providers || 'None']
+      ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
     ];
+    if (applies('params')) rows.push(['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : '', true]);
+    if (applies('base_model')) rows.push([others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]);
+    if (applies('license')) rows.push(['Licence', entry.license || '', true]);
+    if (applies('inference')) rows.push(['Inference providers', providers, true]);
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
@@ -424,9 +426,8 @@ function entryLinks(links) {
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
         : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
-      rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown]);
+      rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown, !spec[catalog].fields[key].required]);
     }
-    // Optional fields. A missing value reads "Unknown".
     const subjects = subjectsOf(entry).map(s => s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')').join('; ');
     const swarm = entry.swarm || {};
     const agents = swarm.agents == null ? '' : typeof swarm.agents === 'number' ? swarm.agents + ' agents' : swarm.agents.min + ' to ' + swarm.agents.max + ' agents';
@@ -434,9 +435,12 @@ function entryLinks(links) {
     const source = entry.source || {};
     const sourceText = [source.authors ? source.authors.join(', ') : '', source.organisation, source.published, source.publication, source.evaluator ? source.evaluator + ' evaluator' : '']
       .filter(v => v && v !== 'unknown').map((v, i) => i < 3 ? v : nice(v)).join(' · ');
-    rows.push(['Subjects', subjects], ['Swarm', swarmText], ['Source', sourceText], ['Checked', entry.checked ? formatDate(entry.checked) : '']);
+    if (applies('subjects')) rows.push(['Subjects', subjects, true]);
+    if (applies('swarm')) rows.push(['Swarm', swarmText, true]);
+    rows.push(['Source', sourceText, true], ['Checked', entry.checked ? formatDate(entry.checked) : '', true]);
     rows.push(['Added', entry.added ? formatDate(entry.added) : ''], ['Card ID', entry.id]);
-    for (const [name, value] of rows) {
+    for (const [name, value, optional] of rows) {
+      if (optional && !value) continue;
       const group = el('div', null, name === 'Card ID' ? 'card-id' : '');
       const dd = el('dd', null, value ? '' : 'missing');
       if (value instanceof Node) dd.append(value);
