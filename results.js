@@ -36,7 +36,22 @@
     viewerApi = V.mount(viewer, list, { columns, onChange: exporter.update });
     exporter.update();
   };
-  select.addEventListener('change', draw);
+  // The selected metric lives in the URL hash (#metric=...&unit=...), so a view can be shared and Back works.
+  const keyOf = list => list[0].metric + '\u0000' + (list[0].unit || '');
+  const fromHash = () => {
+    const params = new URLSearchParams(location.hash.slice(1));
+    const key = (params.get('metric') || '') + '\u0000' + (params.get('unit') || '');
+    return groups.has(key) ? key : null;
+  };
+  const toHash = () => {
+    const [metric, unit] = select.value.split('\u0000');
+    const params = new URLSearchParams({ metric });
+    if (unit) params.set('unit', unit);
+    return '#' + params;
+  };
+  select.addEventListener('change', () => { draw(); if (location.hash !== toHash()) location.hash = toHash(); });
+  window.addEventListener('hashchange', () => { const key = fromHash(); if (key && key !== select.value) { select.value = key; draw(); } });
   document.getElementById('metric-pick').hidden = false;
+  select.value = fromHash() || select.value;
   draw();
 })();
