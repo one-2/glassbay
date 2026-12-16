@@ -31,7 +31,10 @@
     "variants": 1,
     "width": 16384,
     "library": "atlas_alignment",
-    "feature_labels": "none"
+    "feature_labels": "none",
+    "other_models": [
+      "google/gemma-3-4b-it"
+    ]
   },
   "subjects": [
     {

@@ -23,7 +23,6 @@
   "evidence": "The model card reports AUC-ROC 0.98 and F1 0.76 on the first Jigsaw competition test set; the test-set denominator is not stated.",
   "limitation": "The card documents English only and gives no harm taxonomy, test-set size or per-category results. The reported scores are not accompanied by an independent evaluation.",
   "links": {
-    "Paper": "https://arxiv.org/abs/1907.11692",
     "Weights": "https://huggingface.co/s-nlp/roberta_toxicity_classifier"
   },
   "details": {

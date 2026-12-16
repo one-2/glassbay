@@ -27,7 +27,7 @@
   },
   "details": {
     "scoring": "model-graded",
-    "access": "public",
+    "access": "gated",
     "item_format": "other",
     "rows": 47524,
     "data_format": [

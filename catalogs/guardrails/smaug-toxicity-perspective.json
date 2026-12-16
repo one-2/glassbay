@@ -29,7 +29,6 @@
   "license": "apache-2.0",
   "limitation": "Training rows are not released. At the 0.5 threshold on all 71,374 TextDetox rows, it flags 58.2% of toxic comments and 7.2% of clean ones; threshold choice materially changes detection and flag volume.",
   "links": {
-    "Paper": "https://arxiv.org/abs/2509.06888",
     "Weights": "https://huggingface.co/abacusai/Smaug-Toxicity-Perspective"
   },
   "name": "Smaug-Toxicity-Perspective",

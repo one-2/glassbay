@@ -381,6 +381,12 @@
     for (const [field, name] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
       const group = el('div', null, field);
       group.append(el('dt', name), el('dd', entry[field]));
+      if (field === 'evidence' && /\d+(\.\d+)?\s?%|\b0\.\d{2,}\b/.test(entry.evidence || '')) {
+        const warn = el('p', 'Numbers in this evidence were read from a paper or model card. They are not checked against the source. ', 'results-warning');
+        const warnLink = el('a', 'Tracked in issue 56'); warnLink.href = 'https://github.com/one-2/glassbay/issues/56';
+        warn.append(warnLink);
+        group.querySelector('dd').append(warn);
+      }
       details.append(group);
     }
     // Every entry shows the same fields. A missing value reads "Unknown".

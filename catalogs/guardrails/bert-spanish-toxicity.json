@@ -23,7 +23,6 @@
   "license": "mit",
   "limitation": "It supports Spanish text only, and its training data comes from protest-related social media, so performance on other domains is not established.",
   "links": {
-    "Paper": "https://arxiv.org/abs/2409.09741",
     "Weights": "https://huggingface.co/bgonzalezbustamante/bert-spanish-toxicity"
   },
   "name": "BERT Spanish Toxicity",
@@ -51,7 +50,6 @@
     "authors": [
       "González-Bustamante, B."
     ],
-    "published": "2024-09-15",
-    "publication": "preprint"
+    "publication": "unknown"
   }
 }

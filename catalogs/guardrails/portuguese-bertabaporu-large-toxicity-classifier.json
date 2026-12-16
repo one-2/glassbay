@@ -22,7 +22,6 @@
   "evidence": "The model card reports accuracy of 0.8939 on its 20,000-example evaluation confusion matrix and macro F1 of 0.6093 across five classes.",
   "limitation": "Supports Portuguese only. The reported evaluation is developer-run, and the confusion matrix shows weaker performance on intermediate and high toxicity classes than on class 1.",
   "links": {
-    "Paper": "https://arxiv.org/abs/2603.03543",
     "Weights": "https://huggingface.co/Polygl0t/portuguese-bertabaporu-large-toxicity-classifier",
     "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations"
   },
@@ -36,17 +35,7 @@
     "training_data": "Portuguese Toxicity Qwen Annotations"
   },
   "source": {
-    "authors": [
-      "Nicholas Kluge Corrêa",
-      "Aniket Sen",
-      "Shiza Fatimah",
-      "Sophia Falk",
-      "Lennard Landgraf",
-      "Julia Kastner",
-      "Lucie Flek"
-    ],
-    "published": "2026-03-03",
-    "publication": "preprint",
+    "publication": "unknown",
     "evaluator": "developer",
     "organisation": "Polygl0t"
   },

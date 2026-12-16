@@ -13,7 +13,7 @@
     "output": "score",
     "training_data": "Instruction:response data and synthetic LLM poisoning attacks"
   },
-  "evidence": "The referenced paper reports 71% to 83% average accuracy on test sentence sets split evenly between true and false statements, depending on the LLM base model; this is not an Instruction Data Guard benchmark. The model card describes recall and specificity evaluation criteria but supplies no numeric scores.",
+  "evidence": "The model card describes recall and specificity evaluation criteria but gives no numeric scores. No paper reports this classifier.",
   "id": "nvidia-instruction-data-guard",
   "kind": "training-data-filter",
   "license": "other",
@@ -21,19 +21,13 @@
   "limitation": "Optimal use is on instruction:response datasets. Inference requires 4096-dimensional embeddings from NVIDIA's Aegis defensive model and access to LlamaGuard-7B; the card does not report language coverage or numeric benchmark results.",
   "links": {
     "Code": "https://github.com/nvidia-nemo/curator",
-    "Paper": "https://arxiv.org/abs/2304.13734",
     "Weights": "https://huggingface.co/nvidia/instruction-data-guard"
   },
   "name": "Instruction Data Guard (NVIDIA)",
   "params": 25976313,
   "setup": "Run the open weights through NeMo Curator or the model card's Transformers example. The classifier consumes 4096-dimensional text embeddings produced by Aegis and returns one confidence score per record.",
   "source": {
-    "authors": [
-      "Amos Azaria",
-      "Tom Mitchell"
-    ],
-    "publication": "preprint",
-    "published": "2023-04-26",
+    "publication": "unknown",
     "organisation": "NVIDIA"
   },
   "tags": [
