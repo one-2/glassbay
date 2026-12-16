@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "govsim",
+  "name": "GovSim",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "agent swarm",
+    "cooperation",
+    "social simulation",
+    "Python"
+  ],
+  "behavior": "Simulates a group of LLM agents managing a shared renewable resource across three commons-governance scenarios: fishery, pasture and pollution.",
+  "setup": "Five agents per scenario observe the shared resource pool and others' prior actions, discuss harvest plans in natural language and choose individual harvest levels each round for up to 12 rounds, stopping early if the resource collapses.",
+  "evidence": "The repository and NeurIPS 2024 paper (2024-04-25, checked 2026-12-16) evaluate 15 LLMs across 3 scenarios (45 baseline runs), reporting collapse in 43 of 45 instances and highest baseline survival rate below 54%. Discovered via the LargeAgentSystems.org survey.",
+  "limitation": "Default configurations cover three stylised 5-agent scenarios over 12 rounds and omit human players.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.16698",
+    "Code": "https://github.com/giorgiopiatti/GovSim",
+    "Source": "https://largeagentsystems.org/survey"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "no",
+    "scenarios": 3,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": 5,
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Giorgio Piatti",
+      "Zhijing Jin",
+      "Max Kleiman-Weiner",
+      "Bernhard Schölkopf",
+      "Mrinmaya Sachan",
+      "Rada Mihalcea"
+    ],
+    "organisation": "ETH Zurich",
+    "published": "2024-04-25",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-16"
+}
