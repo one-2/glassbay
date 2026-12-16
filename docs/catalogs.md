@@ -91,7 +91,7 @@ Optional fields on every entry. Omit a field and the site shows "Unknown". A 1.0
 | `license_link` | URL of the licence text. Use only when `license` is `other`. |
 | `new_version` | ID of the entry that replaces this one, in the same catalogue. |
 
-Allowed values: `type`: Model, Agent, Swarm, Classifier, Guardrail, Benchmark, Dataset, Tool, Unknown; `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range; `result_role`: eval, guardrail, judge, attack, model.
+Allowed values: `type`: Model, Agent, Swarm, Classifier, Guardrail, Benchmark, Dataset, Tool, Unknown; `subject_weights`: open, closed, unknown; `swarm_composition`: heterogeneous, homogeneous, unknown; `swarm_objectives`: competitive, cooperative, mixed-motive, unknown; `publication`: peer-reviewed, preprint, report, blog, leaderboard, unknown; `evaluator`: developer, third-party, government, unknown; `higher_is`: better, worse, neither; `spread_type`: ci95, sd, se, range; `result_role`: eval, guardrail, judge, attack, model, interp.
 
 The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
@@ -124,7 +124,7 @@ Any entry may have a results file at `catalogs/_results/<catalog>/<id>.json`. Th
 | `value` | Required. A number. |
 | `unit` | Optional. |
 | `higher_is` | Optional. One of better, worse, neither. |
-| `role` | Required. What the model did when the source measured it. One of eval, guardrail, judge, attack, model. |
+| `role` | Required. What the model did when the source measured it. One of eval, guardrail, judge, attack, model, interp. |
 | `n` | A positive integer, or null when the source does not state it. The card shows "?" for a null n. |
 | `n_unit` | A short string. Required when `n` is set. May be null when `n` is null. |
 | `spread` | Null, or an object with `type` (ci95, sd, se, range), `low` and `high`. |
@@ -136,7 +136,7 @@ Any entry may have a results file at `catalogs/_results/<catalog>/<id>.json`. Th
 | `locator` | Required. Where in the source the value appears, for example "Table 2". |
 | `notes` | Optional. |
 
-The card shows a count on its head. The entry page shows a summary. For the roles `eval`, `guardrail` and `attack`, it lists the three metrics with the most records, and each metric lists its three best records. A line shows the `setting` after the value, cut to about 80 characters. For the roles `judge` and `model`, the entry is a tool and not the thing measured, so the page does not rank. It shows "Used as judge" with the count of results and papers, and up to five example lines. The full table sits under "Show all results".
+The card shows a count on its head. The entry page shows a summary. For the roles `eval`, `guardrail`, `attack` and `interp`, it lists the three metrics with the most records, and each metric lists its three best records. A line shows the `setting` after the value, cut to about 80 characters. For the roles `judge` and `model`, the entry is a tool and not the thing measured, so the page does not rank. It shows "Used as judge" with the count of results and papers, and up to five example lines. The full table sits under "Show all results".
 
 ## Add an entry
 

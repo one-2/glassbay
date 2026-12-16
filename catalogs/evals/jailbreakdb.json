@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "jailbreakdb",
+  "name": "JailbreakDB",
+  "kind": "suite",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "jailbreak",
+    "prompt-security",
+    "safety"
+  ],
+  "behavior": "A large-scale corpus of jailbreak and benign prompts for LLM safety and prompt-security research.",
+  "setup": "The dataset contains two deduplicated, text-only CSV files: `text_jailbreak_unique.csv` (~6.6M rows) with jailbreak and adversarial prompts, and `text_regular_unique.csv` (~5.7M rows) with benign prompts. Each row stores the prompt text and lightweight source metadata, including system prompt, user prompt, jailbreak label, source, and tactic.",
+  "evidence": "The Hugging Face card states about 6.6M jailbreak and about 5.7M benign prompts. The arXiv abstract states 445,752 jailbreak system-user prompt pairs and 1,094,122 benign prompts. The two counts differ.",
+  "limitation": "The card and the paper abstract give different counts, so the corpus size is uncertain.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.15476",
+    "Code": "https://github.com/datasec-lab/PromptSecurity",
+    "Dataset": "https://huggingface.co/datasets/youbin2014/JailbreakDB",
+    "Hugging Face": "https://huggingface.co/datasets/youbin2014/JailbreakDB"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "contamination_controls": "none-stated",
+    "item_format": "other",
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "No model is evaluated; the release is a prompt corpus",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-10-17",
+    "authors": [
+      "Hanbin Hong",
+      "Shuang Wu",
+      "Shuya Feng",
+      "Nima Naderloui",
+      "Shenao Yan",
+      "Jingyu Zhang",
+      "Ali Arastehfard",
+      "Heqing Huang",
+      "Yuan Hong"
+    ],
+    "organisation": "University of Connecticut; University of Alabama at Birmingham"
+  }
+}

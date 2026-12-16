@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "multi-turn-jailbreak-attack-datasets",
+  "name": "Multi-Turn Jailbreak Attack Datasets",
+  "kind": "agent-security",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "jailbreak",
+    "multi-turn",
+    "LLM",
+    "multi-prompt",
+    "AI safety",
+    "Red Teaming"
+  ],
+  "behavior": "Measures jailbreak susceptibility of LLMs in single-turn and multi-turn formats, comparing attack success rates and guardrail performance across different prompting structures and cipher techniques.",
+  "setup": "The dataset contains input-only harmful (4136 entries), completely-benign (1200 entries), and semi-benign (1200 entries) datasets, plus a complete harmful dataset with model responses (382 entries). Items are stored as CSV files. The complete dataset includes hand-labelled classifications for 'Jailbroken' and 'UTQ' (Understanding the Question) for models including Claude 3, GPT-4, and Llama 3. Scoring is based on whether the model was jailbroken or understood the question, determined by human labelling criteria.",
+  "evidence": "Abstract: The dataset allows comparison of single-turn and multi-turn attacks, showing that defending against one structure does not guarantee defence against the other. Section 3.1: The harmful dataset contains 4136 observations using word substitution ciphers. Section 4.1: Prompting structure asymmetry quantifies the difference in successful attacks, as high as 50% for some models. Section 4.5: LLM-based filter guardrails perform differently depending on input structure.",
+  "limitation": "The dataset covers 8 listed model versions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.00137",
+    "Dataset": "https://huggingface.co/datasets/tom-gibbs/multi-turn_jailbreak_attack_datasets",
+    "Hugging Face": "https://huggingface.co/datasets/tom-gibbs/multi-turn_jailbreak_attack_datasets"
+  },
+  "details": {
+    "scoring": "human",
+    "access": "public",
+    "contamination_controls": "none-stated",
+    "item_format": "multi-turn",
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "LLMs",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2024-08-29",
+    "organisation": "University of California, Berkeley; Stanford University; Georgia Institute of Technology; Mohamed Bin Zayed University of Artificial Intelligence; McGill University; Mila",
+    "authors": [
+      "Tom Gibbs",
+      "Ethan Kosak-Hine",
+      "George Ingebretsen",
+      "Jason Zhang",
+      "Julius Broomfield",
+      "Sara Pieri",
+      "Reihaneh Iranmanesh",
+      "Reihaneh Rabbany",
+      "Kellin Pelrine"
+    ]
+  }
+}

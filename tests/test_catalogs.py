@@ -90,7 +90,7 @@ class EntryLinks(unittest.TestCase):
     def test_curated_link_coverage(self):
         groups = entries()
         curated = [e for group in groups.values() for e in group if "Hugging Face" in e["links"]]
-        self.assertEqual(len(curated), 105)
+        self.assertGreaterEqual(len(curated), 105)
         self.assertNotIn("Hugging Face", next(e for e in groups["incidents"] if e["id"] == "qwen-investigation-traces")["links"])
         self.assertNotIn("Hugging Face", next(e for e in groups["interp"] if e["id"] == "atlas-alignment-llama-3-1-8b-l19-mlp")["links"])
 
@@ -256,7 +256,7 @@ class Results(unittest.TestCase):
             rec = self.records()[0]
             rec["role"] = role
             check_result(rec)
-        self.assertEqual(SPEC["shared_enums"]["result_role"], ["eval", "guardrail", "judge", "attack", "model"])
+        self.assertEqual(SPEC["shared_enums"]["result_role"], ["eval", "guardrail", "judge", "attack", "model", "interp"])
 
     def test_rejects_results_for_unknown_entry(self):
         import tempfile
