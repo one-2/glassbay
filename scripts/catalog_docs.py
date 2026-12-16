@@ -136,7 +136,7 @@ def section(name, spec):
     labels = ", ".join(spec["extra_links"]) or "none"
     return "\n\n".join([
         f"## {spec['emoji']} {spec['title']}", spec["summary"],
-        "Filters on the page: " + ", ".join(spec["filters"]) + ". Entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.",
+        "Filters on the page: " + ", ".join(spec["filters"]) + ". Top-level fields that apply: " + ", ".join(f"`{f}`" for f in spec["entry_fields"]) + ". The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.",
         "**Prose fields**", table([(f"`{k}`", v) for k, v in spec["prose"].items()] + [("`base_model`", spec["base_model"])], ("Field", "Meaning")),
         *kinds_section(spec),
         f"**Details fields.** Extra link labels: {labels}.", table([(f"`{a}`", b, c, d) for a, b, c, d in fields], ("Field", "Type and values", "Need", "Meaning")),

@@ -451,8 +451,13 @@
         "data_format",
         "rows",
         "subject",
-        "weights",
         "evaluator"
+      ],
+      "entry_fields": [
+        "base_model",
+        "license",
+        "subjects",
+        "swarm"
       ],
       "kind_emoji": {
         "scheming": "🕵️",
@@ -749,6 +754,13 @@
         "weights",
         "evaluator"
       ],
+      "entry_fields": [
+        "params",
+        "base_model",
+        "license",
+        "inference",
+        "subjects"
+      ],
       "kind_emoji": {
         "input-classifier": "📥",
         "output-classifier": "📤",
@@ -974,6 +986,13 @@
         "weights",
         "evaluator"
       ],
+      "entry_fields": [
+        "params",
+        "base_model",
+        "license",
+        "inference",
+        "subjects"
+      ],
       "kind_emoji": {
         "sae": "🧩",
         "transcoder": "🔀",
@@ -1196,9 +1215,12 @@
         "modalities",
         "data_format",
         "rows",
-        "subject",
-        "weights",
-        "evaluator"
+        "subject"
+      ],
+      "entry_fields": [
+        "license",
+        "subjects",
+        "swarm"
       ],
       "kind_emoji": {
         "incident-database": "🗄️",
@@ -1290,9 +1312,11 @@
       "filters": [
         "kind",
         "type",
-        "subject",
-        "weights",
-        "evaluator"
+        "subject"
+      ],
+      "entry_fields": [
+        "license",
+        "swarm"
       ],
       "kind_emoji": {
         "simulator": "🌐",
@@ -1460,8 +1484,11 @@
         "kind",
         "type",
         "subject",
-        "weights",
         "evaluator"
+      ],
+      "entry_fields": [
+        "base_model",
+        "subjects"
       ],
       "kind_emoji": {
         "control-protocol": "🔐",
@@ -1615,8 +1642,10 @@
       "emoji": "🗺️",
       "filters": [
         "kind",
-        "type",
-        "evaluator"
+        "type"
+      ],
+      "entry_fields": [
+        "license"
       ],
       "kind_emoji": {
         "risk-taxonomy": "🗂️",
@@ -1767,8 +1796,12 @@
         "kind",
         "type",
         "subject",
-        "weights",
-        "evaluator"
+        "weights"
+      ],
+      "entry_fields": [
+        "base_model",
+        "license",
+        "subjects"
       ],
       "kind_emoji": {
         "model-card": "📄",
@@ -1826,7 +1859,7 @@
     "n>1B"
   ],
   "shared": {
-    "note": "Optional fields on every entry. Omit a field and the site shows \"Unknown\".",
+    "note": "Optional fields on every entry. Omit a field and the site hides it. The `entry_fields` list of each catalogue names the optional top-level fields that apply to it. The site shows no other of them in that catalogue.",
     "fields": {
       "subjects": "List of the models or systems the entry covers. Each has `name` (required), `provider`, `version`, `release_date` (YYYY-MM or YYYY-MM-DD), `weights` (open, closed, unknown) and `hf_id` (Hugging Face repository ID, null for closed models).",
       "swarm": "Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names).",

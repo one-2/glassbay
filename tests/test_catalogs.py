@@ -104,6 +104,11 @@ class Spec(unittest.TestCase):
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
             self.assertLessEqual(set(spec["filters"]), known, name)
+            self.assertLessEqual(set(spec["entry_fields"]), {"params", "base_model", "license", "inference", "subjects", "swarm"}, name)
+            if "inference" in spec["filters"]:
+                self.assertIn("inference", spec["entry_fields"], name)
+            if "params" in spec["filters"]:
+                self.assertIn("params", spec["entry_fields"], name)
             for field in spec["filters"]:
                 if field in ("modalities", "data_format", "rows", "measures"):
                     self.assertIn(field, spec["fields"], name)
@@ -434,7 +439,7 @@ class Language(unittest.TestCase):
         def strings(node, key=None):
             if isinstance(node, dict):
                 for k, v in node.items():
-                    if k in ("style", "sources", "values", "extra_links", "filters"):
+                    if k in ("style", "sources", "values", "extra_links", "filters", "entry_fields"):
                         continue
                     yield from strings(v, k)
             elif isinstance(node, list):
