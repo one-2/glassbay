@@ -1,4 +1,8 @@
 name: Check and deploy
+# Pull requests: build and test only.
+# Push to main or staging: build and test, then deploy one Pages site.
+#   The site root is main (production). The /staging/ path is the staging branch, with noindex.
+# workflow_dispatch from another branch: deploys main at the root and that branch at /staging/.
 on: [pull_request, push, workflow_dispatch]
 permissions:
   contents: read
@@ -9,13 +13,9 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 scripts/build.py
       - run: python3 -m unittest discover -s tests
-      - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        with:
-          path: _site
   deploy:
     needs: validate
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && (github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/staging')
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -27,6 +27,40 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
+    env:
+      STAGING_REF: ${{ github.ref_name == 'main' && 'staging' || github.ref_name }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: prod
+      - name: Build production
+        run: python3 prod/scripts/build.py
+      - uses: actions/checkout@v4
+        id: stg
+        continue-on-error: true
+        with:
+          ref: ${{ env.STAGING_REF }}
+          path: stg
+      - name: Build staging
+        id: stgbuild
+        if: steps.stg.outcome == 'success'
+        continue-on-error: true
+        run: python3 stg/scripts/build.py
+      - name: Assemble site
+        run: |
+          cp -r prod/_site site
+          if [ "${{ steps.stgbuild.outcome }}" = success ]; then
+            cp -r stg/_site site/staging
+            printf 'User-agent: *\nDisallow: /\n' > site/staging/robots.txt
+            find site/staging -name '*.html' -exec sed -i 's|<head>|<head>\n  <meta name="robots" content="noindex, nofollow">|' {} +
+            missing=$(grep -L 'name="robots"' site/staging/*.html || true)
+            if [ -n "$missing" ]; then echo "html without noindex: $missing"; exit 1; fi
+          else
+            echo "staging not built; deploying production only"
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
       - uses: actions/deploy-pages@v4
         id: pages
