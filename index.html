@@ -7,13 +7,11 @@
   <meta name="description" content="Catalogues of alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, incident and transcript datasets, multi-agent environments, mitigations, taxonomies and model cards.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
   <link rel="stylesheet" href="style.css">
   <script defer src="search.js"></script>
 </head>
 <body class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="top">
     <!--HEADER-->
 
@@ -33,7 +31,7 @@
         <svg class="hero-mark" viewBox="0 0 32 32" width="420" height="420" role="img" aria-label="The GlassBay mark: a rounded square with three waves cut out"><mask id="hero-mark"><rect width="32" height="32" fill="#fff"/><g fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round"><path d="M8 12c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/><path d="M8 17c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/><path d="M8 22c2-1.8 4-1.8 6 0s4 1.8 6 0 3-1.4 4-1"/></g></mask><rect x="3" y="3" width="26" height="26" rx="7" fill="currentColor" mask="url(#hero-mark)"/></svg>
       </figure>
       <dl class="stats" aria-label="Catalogue summary">
-        <div><dt>Alignment evaluations</dt><dd data-count="evals">–</dd></div>
+        <div><dt>Evaluations</dt><dd data-count="evals">–</dd></div>
         <div><dt>Guardrails</dt><dd data-count="guardrails">–</dd></div>
         <div><dt>Interpretability</dt><dd data-count="interp">–</dd></div>
         <div><dt>Datasets</dt><dd data-count="incidents">–</dd></div>
@@ -45,7 +43,7 @@
     </section>
   </div>
 
-  <main>
+  <main id="main">
     <section id="popular" class="wrap" hidden>
       <div class="section-head">
         <h2>Most popular</h2>
@@ -70,32 +68,32 @@
         <p class="note" id="catalogues-note"></p>
       </div>
       <form class="tabsearch search-all" role="search">
-        <label class="visually-hidden" for="search-all">Search all catalogues</label>
+        <label class="visually-hidden" for="search-all">Search all catalogues by name, tag or description</label>
         <input type="search" id="search-all" name="q" placeholder="Search all catalogues by name, tag or description" autocomplete="off">
       </form>
-      <div id="search-results" aria-live="polite"></div>
+      <div id="search-results"></div>
       <div class="popular-grid">
         <div>
           <h3 class="label">Measure and protect</h3>
           <ol>
-            <li><div><a href="evals.html">🧪 Alignment evaluations</a><p class="metrics"><span data-count="evals">–</span> entries</p><p class="summary">Benchmarks and test suites that measure alignment-relevant behaviour.</p></div></li>
-            <li><div><a href="guardrails.html">🛡️ Guardrails and classifiers</a><p class="metrics"><span data-count="guardrails">–</span> entries</p><p class="summary">Models and rule sets that flag unsafe inputs, outputs or agent actions.</p></div></li>
-            <li><div><a href="mitigations.html">🚧 Mitigations and control protocols</a><p class="metrics"><span data-count="mitigations">–</span> entries</p><p class="summary">Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.</p></div></li>
+            <li><div><a href="evals.html"><span aria-hidden="true">🧪</span> Evaluations</a><p class="metrics"><span data-count="evals">–</span> entries</p><p class="summary">Benchmarks and test suites that measure alignment-relevant behaviour.</p></div></li>
+            <li><div><a href="guardrails.html"><span aria-hidden="true">🛡️</span> Guardrails</a><p class="metrics"><span data-count="guardrails">–</span> entries</p><p class="summary">Models and rule sets that flag unsafe inputs, outputs or agent actions.</p></div></li>
+            <li><div><a href="mitigations.html"><span aria-hidden="true">🚧</span> Mitigations</a><p class="metrics"><span data-count="mitigations">–</span> entries</p><p class="summary">Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.</p></div></li>
           </ol>
         </div>
         <div>
           <h3 class="label">Inspect and audit</h3>
           <ol>
-            <li><div><a href="interp.html">🔬 Mechanistic interpretability</a><p class="metrics"><span data-count="interp">–</span> entries</p><p class="summary">Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</p></div></li>
-            <li><div><a href="datasets.html">🚨 Datasets</a><p class="metrics"><span data-count="incidents">–</span> entries</p><p class="summary">Incident, transcript and audit datasets that involve models or agent swarms.</p></div></li>
-            <li><div><a href="environments.html">🕹️ Environments</a><p class="metrics"><span data-count="environments">–</span> entries</p><p class="summary">Environments and simulators that run several AI agents together, for example games, markets and social simulations.</p></div></li>
+            <li><div><a href="interp.html"><span aria-hidden="true">🔬</span> Interpretability</a><p class="metrics"><span data-count="interp">–</span> entries</p><p class="summary">Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</p></div></li>
+            <li><div><a href="datasets.html"><span aria-hidden="true">🚨</span> Datasets</a><p class="metrics"><span data-count="incidents">–</span> entries</p><p class="summary">Incident, transcript and audit datasets that involve models or agent swarms.</p></div></li>
+            <li><div><a href="environments.html"><span aria-hidden="true">🕹️</span> Environments</a><p class="metrics"><span data-count="environments">–</span> entries</p><p class="summary">Environments and simulators that run several AI agents together, for example games, markets and social simulations.</p></div></li>
           </ol>
         </div>
         <div>
           <h3 class="label">Reference</h3>
           <ol>
-            <li><div><a href="taxonomies.html">🗺️ Threat models and taxonomies</a><p class="metrics"><span data-count="taxonomies">–</span> entries</p><p class="summary">Threat models and risk taxonomies for AI systems.</p></div></li>
-            <li><div><a href="modelcards.html">📇 Model and system cards</a><p class="metrics"><span data-count="modelcards">–</span> entries</p><p class="summary">Model cards and system cards that developers publish, with the safety evaluations that each card reports.</p></div></li>
+            <li><div><a href="taxonomies.html"><span aria-hidden="true">🗺️</span> Taxonomies</a><p class="metrics"><span data-count="taxonomies">–</span> entries</p><p class="summary">Threat models and risk taxonomies for AI systems.</p></div></li>
+            <li><div><a href="modelcards.html"><span aria-hidden="true">📇</span> Model cards</a><p class="metrics"><span data-count="modelcards">–</span> entries</p><p class="summary">Model cards and system cards that developers publish, with the safety evaluations that each card reports.</p></div></li>
           </ol>
         </div>
       </div>
@@ -113,6 +111,7 @@
       <a href="mitigations.html">Mitigations</a>
       <a href="taxonomies.html">Taxonomies</a>
       <a href="modelcards.html">Model cards</a>
+      <a href="results.html">Results</a>
       <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
       <a href="llms.txt">For agents</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>

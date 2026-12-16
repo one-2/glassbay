@@ -10,11 +10,28 @@ import shutil
 import hf_cards
 from entries import ROOT, SPEC, entries, results
 
-PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "entry.html", "results.html", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
+# Shown only when JavaScript is off. Every page loads its data with JavaScript.
+NOSCRIPT = (
+    '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
+    '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
+)
+PAGES = ("index.html", "entry.html", "results.html", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
            "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html"}
+# The 8 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
+CATALOG_PAGES = {
+    "evals.html": ("evals", "Evaluations", "Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.", "evaluations"),
+    "guardrails.html": ("guardrails", "Guardrails", "Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.", "guardrails"),
+    "interp.html": ("interp", "Interpretability", "Released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.", "interpretability"),
+    "datasets.html": ("incidents", "Datasets", "Datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms.", "datasets"),
+    "environments.html": ("environments", "Environments", "Environments and simulators that run several AI agents together, for example games, markets and social simulations.", "environments"),
+    "mitigations.html": ("mitigations", "Mitigations", "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.", "mitigations"),
+    "taxonomies.html": ("taxonomies", "Taxonomies", "Threat models and risk taxonomies for AI systems.", "taxonomies"),
+    "modelcards.html": ("modelcards", "Model cards", "Model cards and system cards that developers publish, with the safety evaluations that each card reports.", "model cards"),
+}
+SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
 
@@ -48,6 +65,28 @@ def render_header(groups):
     return text
 
 
+def social_tags(name, text):
+    """Canonical link and Open Graph tags (title, description, type, url) for one page, read from the page's own title and description."""
+    title = re.search(r"<title>(.*?)</title>", text)[1]
+    description = re.search(r'<meta name="description" content="(.*?)">', text)[1]
+    url = SITE if name == "index.html" else SITE + name
+    return (f'  <link rel="canonical" href="{url}">\n  <meta property="og:site_name" content="GlassBay">\n  <meta property="og:type" content="website">\n'
+            f'  <meta property="og:url" content="{url}">\n  <meta property="og:title" content="{title}">\n  <meta property="og:description" content="{description}">\n')
+
+
+def catalog_page(name):
+    """One catalogue page from catalog.html. The footer links the catalogue spec when docs/catalogues/<catalogue>.md exists."""
+    catalog, title, description, noun = CATALOG_PAGES[name]
+    link = ""
+    if (ROOT / "docs/catalogues" / f"{catalog}.md").exists():
+        link = f'      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogues/{catalog}.md">Catalogue spec</a>\n'
+    text = (ROOT / "catalog.html").read_text()
+    for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun), ("SPEC_LINK", link)):
+        text = text.replace("{{" + key + "}}", value)
+    assert "{{" not in text, "unfilled placeholder in " + name
+    return text
+
+
 def build(out=ROOT / "_site"):
     groups = entries()
     scores = results(groups)
@@ -61,16 +100,17 @@ def build(out=ROOT / "_site"):
         shutil.rmtree(out)
     out.mkdir()
     header = render_header(groups)
-    for name in PAGES:
+    for name in PAGES + tuple(CATALOG_PAGES):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
-            text = (ROOT / name).read_text()
+            text = catalog_page(name) if name in CATALOG_PAGES else (ROOT / name).read_text()
             if name == "index.html":
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
             assert "<!--HEADER-->" in text, name + " has no header marker"
-            (out / name).write_text(text.replace("<!--HEADER-->", current))
+            text = re.sub(r'(<meta name="description" [^\n]*\n)', lambda m: m[1] + social_tags(name, text), text, count=1)
+            (out / name).write_text(text.replace("<!--HEADER-->", current + NOSCRIPT))
         else:
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")

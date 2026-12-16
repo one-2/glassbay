@@ -14,10 +14,22 @@ function entryLinks(links) {
     if (cls) node.className = cls;
     return node;
   };
-  const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = await Promise.all([
-    fetch('catalogs.json').then(r => r.json()),
-    fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
-  ]);
+  let loaded;
+  try {
+    loaded = await Promise.all([
+      fetch('catalogs.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+      fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
+    ]);
+  } catch (err) {
+    const node = document.getElementById('status') || document.getElementById('catalog-results') || document.querySelector('main');
+    node.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
+    const link = document.createElement('a');
+    link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
+    link.textContent = 'raw data on GitHub';
+    node.append(link, '.');
+    return;
+  }
+  const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = loaded;
   const params = new URLSearchParams(location.search);
   const $status = text => { const node = document.getElementById('status') || document.getElementById('catalog-results'); node.textContent = text; };
   // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
@@ -32,7 +44,7 @@ function entryLinks(links) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'weights', 'evaluator', 'params', 'group', 'sort'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -87,7 +99,14 @@ function entryLinks(links) {
     Unknown: '<circle cx="8" cy="8" r="5.5"/><path d="M6.2 6.4a1.9 1.9 0 1 1 2.6 1.8c-.5.3-.8.6-.8 1.2M8 11.6v.2"/>',
     any: '<circle cx="8" cy="8" r="5.5" stroke-dasharray="2 2.4"/>'
   };
-  const svg = name => '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + SVG[name] + '</svg>';
+  // Only icon markup that this file builds from its own fixed glyphs goes into innerHTML. Data never does.
+  const TRUSTED_ICONS = new Set();
+  const wrapIcon = inner => {
+    const markup = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+    TRUSTED_ICONS.add(markup);
+    return markup;
+  };
+  const svg = name => wrapIcon(SVG[name]);
 
   // Sidebar glyphs for kinds, modalities and data formats, in the same line style as the chips above.
   // A value with no glyph keeps its emoji (kinds) or a letter.
@@ -187,6 +206,20 @@ function entryLinks(links) {
 
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
+  // Subject filter. A catalogue can list hundreds of subject models, so the chips show the names that at least two entries share,
+  // most common first, at most SUBJECT_CHIPS. Any other subject is found with the search box.
+  const SUBJECT_CHIPS = 20;
+  const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
+  const subjectFilter = {
+    key: 'subject', title: 'Subject', cls: 'c-art',
+    options: () => {
+      const counts = new Map();
+      for (const e of all) for (const n of subjectNames(e)) counts.set(n, (counts.get(n) || 0) + 1);
+      const top = [...counts].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, SUBJECT_CHIPS);
+      return [['', 'Any', svg('any')], ...top.map(([n]) => [n, n])];
+    },
+    test: (e, v) => subjectNames(e).includes(v)
+  };
   const FILTERS = {
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
@@ -194,10 +227,15 @@ function entryLinks(links) {
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    subject: subjectFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
-    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator)
+    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator),
+    // Mitigation fields. Values come from the spec. threat is a list, stage and oversight are single values.
+    threat: facet('threat', 'Threat', 'c-topic', e => e.details.threat || [], ((spec[catalog].fields || {}).threat || {}).values),
+    stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
+    oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values)
   };
-  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'weights', 'evaluator'];
+  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
   const shownFilters = ORDER.filter(name => spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params');
   const useRows = spec[catalog].filters.includes('rows');
@@ -566,7 +604,10 @@ function entryLinks(links) {
       if (options.length < 2) continue;
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
       const section = el('section', null, 'facet');
-      const title = el('h2', filter.title + ' ', 'facet-title');
+      // Not a heading: a heading before the page h1 breaks the heading order.
+      const title = el('div', filter.title + ' ', 'facet-title');
+      title.id = 'facet-' + filter.key;
+      section.setAttribute('aria-labelledby', title.id);
       if (filter.note) {
         const note = el('span', '?', 'info');
         note.tabIndex = 0;
@@ -585,8 +626,8 @@ function entryLinks(links) {
         input.value = value;
         input.checked = value === state[filter.key];
         let ico;
-        if (!(icon && icon.startsWith('<svg')) && ICONS[value]) icon = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[value] + '</svg>';
-        if (icon && icon.startsWith('<svg')) { ico = el('b', null, 'ico'); ico.innerHTML = icon; }
+        if (!(icon && TRUSTED_ICONS.has(icon)) && Object.hasOwn(ICONS, value)) icon = wrapIcon(ICONS[value]);
+        if (icon && TRUSTED_ICONS.has(icon)) { ico = el('b', null, 'ico'); ico.innerHTML = icon; }
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);
         const txt = el('span', text + ' ', 'txt');
@@ -650,7 +691,7 @@ function entryLinks(links) {
     }
     $('catalog-params').hidden = !useParams;
     $('catalog-rows').hidden = !useRows;
-    $('catalog-rows').querySelector('h2').textContent = nice(UNIT);
+    $('catalog-rows').querySelector('.facet-title').textContent = nice(UNIT);
     side.scrollTop = scrolled;
     if (focused) box.querySelector(`input[name="${focused[0]}"][value="${CSS.escape(focused[1])}"]`)?.focus();
   }

@@ -4,14 +4,14 @@ GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has
 
 | Catalogue | Folder | Entries describe |
 | --- | --- | --- |
-| Alignment evals | `catalogs/evals/` | benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system. |
-| Guardrails and classifiers | `catalogs/guardrails/` | models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions. |
-| Mechanistic interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
+| Evaluations | `catalogs/evals/` | benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system. |
+| Guardrails | `catalogs/guardrails/` | models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions. |
+| Interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
 | Datasets | `catalogs/incidents/` | datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms. |
 | Environments | `catalogs/environments/` | environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-| Mitigations and control protocols | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
-| Threat models and taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field. |
-| Model and system cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
+| Mitigations | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
+| Taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field. |
+| Model cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 
 ## Shared fields
 
@@ -168,7 +168,7 @@ These rules apply to every source.
 | `arxiv` | `https://export.arxiv.org/api/query`, all words of each query, 3 seconds between requests. It maps the abstract page to `links.Paper` and keeps the first 600 characters of the abstract. |
 | `html`, `manual` | Not scraped here. Read the public page by hand. |
 
-## 🧪 Alignment evals
+## 🧪 Evaluations
 
 Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.
 
@@ -258,7 +258,7 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | big-bench | github-dir | google/BIG-bench | agent |
 | helm-scenarios | github-dir | stanford-crfm/helm | agent |
 
-## 🛡️ Guardrails and classifiers
+## 🛡️ Guardrails
 
 Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.
 
@@ -312,7 +312,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 | openalex-guard | openalex | guardrail language model, safety classifier, jailbreak detection, prompt injection detection, content moderation language model | agent |
 | acl-guard | acl-anthology |  | agent |
 
-## 🔬 Mechanistic interpretability
+## 🔬 Interpretability
 
 Released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.
 
@@ -474,11 +474,11 @@ Filters on the page: kind, type, subject. Top-level fields that apply: `license`
 | ai-village-environments | html | Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written. | human |
 | las-survey | html | LargeAgentSystems.org paper survey (MIT licence; daily 06:00 UTC Airtable sync in Gigascale-Labs/las-largeagentsystems.org; 90 canon and 15 transfer entries reviewed 2026-12-16). Added 4 qualifying environments. | human |
 
-## 🚧 Mitigations and control protocols
+## 🚧 Mitigations
 
 Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.
 
-Filters on the page: kind, type, subject, evaluator. Top-level fields that apply: `base_model`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, subject, evaluator, threat, stage, oversight. Top-level fields that apply: `base_model`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -520,7 +520,7 @@ Filters on the page: kind, type, subject, evaluator. Top-level fields that apply
 | github-mitigations | github-search | topic:ai-control, topic:agent-monitoring topic:llm, topic:llm-agent-safety | agent |
 | alignment-forum-control | html | Blog posts hold many control results before any paper. Read by hand. Not fetched when this spec was written. | human |
 
-## 🗺️ Threat models and taxonomies
+## 🗺️ Taxonomies
 
 Threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field.
 
@@ -568,7 +568,7 @@ Filters on the page: kind, type. Top-level fields that apply: `license`. The pag
 | hf-datasets-taxonomies | hf-hub | risk taxonomy, ai risk repository, failure taxonomy | agent |
 | evals-taxonomy-field | manual | Read the distinct values of `details.taxonomy` in the Evals entries. Each value without a Taxonomies entry is a lead. | human |
 
-## 📇 Model and system cards
+## 📇 Model cards
 
 Model cards and system cards that developers publish, with the safety evaluations that each card reports.
 

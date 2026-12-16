@@ -12,6 +12,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from entries import ROOT, SPEC, entries, validate_entry
 
 
+def page_source(name):
+    """Source text of a page. A catalogue page is rendered from catalog.html."""
+    import build
+    return build.catalog_page(name) if name in build.CATALOG_PAGES else (ROOT / name).read_text()
+
+
 class Entries(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -105,7 +111,7 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight"}
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -116,7 +122,7 @@ class Spec(unittest.TestCase):
             if "params" in spec["filters"]:
                 self.assertIn("params", spec["entry_fields"], name)
             for field in spec["filters"]:
-                if field in ("modalities", "data_format", "rows", "measures"):
+                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight"):
                     self.assertIn(field, spec["fields"], name)
 
 
@@ -435,7 +441,7 @@ class Language(unittest.TestCase):
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
                  *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards")]]
         for name in files:
-            text = (ROOT / name).read_text()
+            text = page_source(name)
             if name.endswith(".html"):
                 text = re.sub(r"<script.*?</script>|<style.*?</style>", "", text, flags=re.S)
                 text += " " + " ".join(re.findall(r'(?:content|title|alt|aria-label|placeholder)="([^"]*)"', text))
@@ -576,7 +582,7 @@ class Export(unittest.TestCase):
 
     def test_pages_load_the_export_script(self):
         for name in ("evals", "guardrails", "interp", "datasets", "environments", "results"):
-            text = (ROOT / f"{name}.html").read_text()
+            text = page_source(f"{name}.html")
             self.assertIn('src="export.js"', text, name)
             self.assertLess(text.index('src="export.js"'), text.index('src="catalogs.js"' if name != "results" else 'src="results.js"'), name)
 
@@ -590,7 +596,7 @@ class SharedHeader(unittest.TestCase):
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
-            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES if n.endswith(".html")))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
                 m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
@@ -605,12 +611,28 @@ class SharedHeader(unittest.TestCase):
         full = build.render_header(groups)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        self.assertNotIn("results.html", full)
-        self.assertNotIn("Results", full)
+        self.assertIn('href="results.html"', full)  # Results is not a catalogue, so it stays when a catalogue is empty
         empty = build.render_header({**groups, "environments": []})
         self.assertNotIn("environments.html", empty)
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
         self.assertIn("evals.html", empty)
+        self.assertIn("results.html", empty)
+
+    def test_pages_have_skip_link_canonical_and_og(self):
+        import build
+        site = ROOT / "_site"
+        for name in build.PAGES:
+            if not name.endswith(".html"):
+                continue
+            text = (site / name).read_text()
+            self.assertEqual(text.count('class="skip-link" href="#main"'), 1, name)
+            self.assertEqual(text.count('id="main"'), 1, name)
+            self.assertLess(text.index("skip-link"), text.index("<header"), name)
+            url = build.SITE if name == "index.html" else build.SITE + name
+            self.assertIn(f'<link rel="canonical" href="{url}">', text, name)
+            for prop in ("og:title", "og:description", "og:url"):
+                self.assertIn(f'property="{prop}"', text, name)
+        self.assertNotIn("one-2.github.io", (ROOT / "llms.txt").read_text())
 
     def test_no_height_override_by_page_class(self):
         css = (ROOT / "style.css").read_text()
