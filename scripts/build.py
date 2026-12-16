@@ -90,6 +90,24 @@ def catalog_page(name):
     return text
 
 
+def write_data(out, shown, scores, spec_of):
+    """Split data for the pages, in the shape of catalogs.json. data/<catalogue>.json: one catalogue. data/<catalogue>/<id>.json: one entry.
+    data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names."""
+    dump = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
+    base = {"size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"]}
+    for catalog, group in shown.items():
+        (out / "data" / catalog).mkdir(parents=True)
+        part = lambda items: {**base, "spec": {catalog: spec_of[catalog]}, "entries": {catalog: items},
+                              "results": {k: scores[k] for k in (f"{catalog}/{e['id']}" for e in items) if k in scores}}
+        dump(out / "data" / f"{catalog}.json", part(group))
+        for entry in group:
+            dump(out / "data" / catalog / f"{entry['id']}.json", part([entry]))
+    slim = lambda e: {"id": e["id"], "name": e["name"], "behavior": e["behavior"], "kind": e["kind"], "tags": e["tags"], "base_model": e.get("base_model"),
+                      "details": {"other_models": (e.get("details") or {}).get("other_models") or []}, "links": {"Paper": e["links"].get("Paper")}}
+    dump(out / "data" / "search.json", {"spec": {c: {"emoji": spec_of[c]["emoji"], "title": spec_of[c]["title"]} for c in shown}, "entries": {c: [slim(e) for e in g] for c, g in shown.items()}})
+    dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() for e in g}, "results": scores})
+
+
 # Local files that pages and scripts load by name. Each reference gets ?v=<build id>.
 VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|catalogs\.json|popularity\.json)(?=["'])""")
 
@@ -103,11 +121,12 @@ def build_id(out):
 
 
 def add_versions(out):
-    """Append ?v=<build id> to quoted references to local .js, .css and .json files in the built .html and .js files. Return the id."""
+    """Append ?v=<build id> to quoted references to local .js, .css and .json files in the built .html and .js files, and set BUILD in the scripts. Return the id."""
     version = build_id(out)
     for path in [*out.glob("*.html"), *out.glob("*.js")]:
         text = path.read_text()
-        path.write_text(VERSIONED.sub(lambda m: f"{m[1]}?v={version}" if (out / m[1]).exists() else m[1], text))
+        # Scripts build the data/ URLs at run time. They read the id from the constant BUILD.
+        path.write_text(VERSIONED.sub(lambda m: f"{m[1]}?v={version}" if (out / m[1]).exists() else m[1], text).replace("'__BUILD__'", f"'{version}'"))
     return version
 
 
@@ -142,6 +161,7 @@ def build(out=ROOT / "_site"):
     (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
+    write_data(out, shown, scores, SPEC["catalogs"])
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     hf_cards.write(shown, scores, out)
     add_versions(out)
