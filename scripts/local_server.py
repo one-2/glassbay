@@ -19,8 +19,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-PUBLISHED = "https://one-2.github.io/glassbay/catalogs.json"
-SITE = "https://one-2.github.io/glassbay/"
+PUBLISHED = "https://www.stelliott.online/glassbay/catalogs.json"
+SITE = "https://www.stelliott.online/glassbay/"
 MAX_BODY = 100_000
 
 
