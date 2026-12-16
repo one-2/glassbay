@@ -26,7 +26,7 @@
     "Paper": "https://arxiv.org/abs/2609.29429",
     "Dataset": "https://huggingface.co/datasets/sumleo/RLCDAlignBench",
     "Code": "https://github.com/sumleo/RLCDAlignBench",
-    "Project": "https://sumleo.github.io/rlcdalignbench",
+    "Project": "https://sumleo.github.io/RLCDAlignBench/",
     "Hugging Face": "https://huggingface.co/datasets/sumleo/RLCDAlignBench"
   },
   "details": {
