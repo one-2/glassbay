@@ -231,6 +231,8 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | `taxonomy` | str | optional | Name of the risk taxonomy that the eval follows, for example Hammond et al. 2025. |
 | `categories` | list | optional | Category names from that taxonomy, as the taxonomy writes them. |
 | `status` | enum: maintained, static, abandoned, unknown | optional | Whether the maintainers still update the eval. |
+| `saturation_status` | enum: active, near-saturated, saturated, retired, unknown | optional | How well the eval still separates models (BetterBench-inspired). Thresholds are not yet defined. Set it only with a source in `evidence` or `limitation`. Use `unknown` or omit it when not checked. |
+| `ceiling_score` | number | optional | Best score any model reports on the eval, as a fraction of the maximum score (greater than 0). State the source and direction in `evidence`. |
 | `hf_benchmark` | str | optional | Hugging Face Hub dataset ID, when the eval is a registered Hugging Face Benchmark. |
 
 **Scraping sources**
