@@ -464,6 +464,7 @@ Filters on the page: kind, type, subject, weights, evaluator. Entries with a `We
 | github-environments | github-search | topic:multi-agent topic:llm, topic:multi-agent-simulation topic:llm-agents, topic:multi-agent-reinforcement-learning topic:language-model | agent |
 | hf-collections-environments | hf-collections | multi-agent, agent simulation, negotiation | agent |
 | ai-village-environments | html | Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written. | human |
+| las-survey | html | LargeAgentSystems.org paper survey (MIT licence; daily 06:00 UTC Airtable sync in Gigascale-Labs/las-largeagentsystems.org; 90 canon and 15 transfer entries reviewed 2026-12-16). Added 4 qualifying environments. | human |
 
 ## 🚧 Mitigations and control protocols
 

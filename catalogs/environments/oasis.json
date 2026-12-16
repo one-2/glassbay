@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "oasis",
+  "name": "OASIS",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "agent swarm",
+    "social simulation",
+    "multi-agent",
+    "Python"
+  ],
+  "behavior": "Simulates large-scale social media networks where LLM agents post, comment, repost, follow, mute and browse feeds across Twitter-like and Reddit-like environments.",
+  "setup": "Agents act in discrete time steps over a shared SQLite database using 23 platform actions and interest-based or hot-score recommendation feeds. Up to one million agents run concurrently; callers set the step limit and can mix manual actions with LLM actions.",
+  "evidence": "The paper and repository (2024-11-18, checked 2026-12-16) report simulations scaling up to 1,000,000 agents replicating information spread, group polarisation and herd behaviour across X and Reddit models. Discovered via the LargeAgentSystems.org survey.",
+  "limitation": "Simulates text-based social feeds rather than live web platforms, and large agent counts incur substantial model inference cost.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.11581",
+    "Code": "https://github.com/camel-ai/oasis",
+    "Project": "https://docs.oasis.camel-ai.org/",
+    "Dataset": "https://huggingface.co/datasets/echo-yiyiyi/oasis-dataset",
+    "Source": "https://largeagentsystems.org/survey"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "none",
+    "human_players": "optional",
+    "scenarios": 2,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": {
+      "min": 2,
+      "max": 1000000
+    },
+    "composition": "heterogeneous",
+    "objectives": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Ziyi Yang",
+      "Zaibin Zhang",
+      "Zirui Zheng",
+      "Yuxian Jiang",
+      "Ziyue Gan",
+      "Zhiyu Wang",
+      "Zijian Ling",
+      "Jinsong Chen",
+      "Martz Ma",
+      "Bowen Dong",
+      "Prateek Gupta",
+      "Shuyue Hu",
+      "Zhenfei Yin",
+      "Guohao Li",
+      "Xu Jia",
+      "Lijun Wang",
+      "Bernard Ghanem",
+      "Huchuan Lu",
+      "Chaochao Lu",
+      "Wanli Ouyang",
+      "Yu Qiao",
+      "Philip Torr",
+      "Jing Shao"
+    ],
+    "organisation": "CAMEL-AI",
+    "published": "2024-11-18",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-16"
+}
