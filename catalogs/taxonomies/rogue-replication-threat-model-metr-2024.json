@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "rogue-replication-threat-model-metr-2024",
+  "name": "The rogue replication threat model",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "threat model",
+    "autonomous replication"
+  ],
+  "behavior": "Describes how AI agents that no human controls could acquire compute, copy themselves, grow into large populations and evade shutdown.",
+  "setup": "Five steps: An AI model is proliferated; AI agents secure compute resources; Populations of rogue agents grow; Rogue agents evade shutdown; Damage is done. A proposed evaluation threshold has three task families: maintain infrastructure, acquire resources and evade shutdown.",
+  "evidence": "METR blog post of 2024-11-12 by Josh Clymer, Hjalmar Wijk and Beth Barnes. The authors report no decisive barrier to rogue agents scaling to thousands or millions of human-equivalents. METR researchers disagree on whether rogue agents would reach more than 10,000 H100-equivalents.",
+  "limitation": "A blog post, not peer-reviewed. METR has deprioritised building a full evaluation threshold and studies related capabilities under general autonomy. I read a summary of the post, not the full text.",
+  "links": {
+    "Source": "https://metr.org/blog/2024-11-12-rogue-replication-threat-model/"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misalignment"
+    ],
+    "top_level_categories": 5,
+    "levels": 1,
+    "derivation": "theoretical",
+    "machine_readable": "no",
+    "format": "web-page"
+  },
+  "source": {
+    "authors": [
+      "Josh Clymer",
+      "Hjalmar Wijk",
+      "Beth Barnes"
+    ],
+    "organisation": "METR",
+    "published": "2024-11-12",
+    "publication": "blog"
+  }
+}

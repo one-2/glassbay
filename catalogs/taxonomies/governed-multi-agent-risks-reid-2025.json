@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "governed-multi-agent-risks-reid-2025",
+  "name": "Risk analysis techniques for governed LLM-based multi-agent systems",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "risk taxonomy",
+    "failure modes"
+  ],
+  "behavior": "Lists six failure modes of LLM-based multi-agent systems and proposes a staged testing approach for organisations that control their own agent setups.",
+  "setup": "The failure modes are cascading reliability failures, inter-agent communication failures, monoculture collapse, conformity bias, deficient theory of mind and mixed motive dynamics. The testing stages are simulation, observation, benchmarking and red teaming.",
+  "evidence": "arXiv preprint 2508.05687v1, submitted 2025-08-06, four authors. The arXiv page lists no venue.",
+  "limitation": "I read the arXiv abstract page only, not the full text. The definition of each failure mode is unchecked. The page links no code or data.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.05687"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "multi-agent"
+    ],
+    "top_level_categories": 6,
+    "levels": 1,
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Alistair Reid",
+      "Simon O'Callaghan",
+      "Liam Carroll",
+      "Tiberio Caetano"
+    ],
+    "published": "2025-08-06",
+    "publication": "preprint"
+  }
+}
