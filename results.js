@@ -1,9 +1,9 @@
-// Cross-model results page. It reads `results` from catalogs.json and shows one metric and unit at a time, in the results viewer (results-viewer.js).
+// Cross-model results page. It reads data/results.json and shows one metric and unit at a time, in the results viewer (results-viewer.js).
 (async () => {
   const status = document.getElementById('status');
   let data;
   try {
-    const r = await fetch('catalogs.json');
+    const r = await fetch('data/results.json');
     if (!r.ok) throw new Error('HTTP ' + r.status);
     data = await r.json();
   } catch (err) {
@@ -14,9 +14,7 @@
     status.append(link, '.');
     return;
   }
-  const { entries, results = {} } = data;
-  const names = {};
-  for (const [catalog, list] of Object.entries(entries)) for (const e of list) names[catalog + '/' + e.id] = e.name;
+  const { names, results = {} } = data;
   // One record for each result, with the entry it belongs to.
   const records = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
   if (!records.length) { status.textContent = 'No results yet.'; return; }

@@ -562,6 +562,55 @@ class SiteCatalogues(unittest.TestCase):
         self.assertIn("link.href = 'results.html'", (ROOT / "catalogs.js").read_text())
 
 
+class SplitData(unittest.TestCase):
+    """build.write_data splits catalogs.json into per-catalogue, per-entry, search and results files."""
+
+    def split(self, shown, scores, specs):
+        import tempfile
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            (out / "data").mkdir()
+            build.write_data(out, shown, scores, specs)
+            return {str(p.relative_to(out / "data")): json.loads(p.read_text()) for p in (out / "data").rglob("*.json")}
+
+    ENTRY = {"id": "a<b>{{x}}", "name": "A \u2028 \"q\"", "behavior": "b", "kind": "k", "tags": [], "details": None, "links": {}}
+
+    def test_empty_catalogue_and_zero_results(self):
+        spec = {"emoji": "e", "title": "T"}
+        files = self.split({"evals": []}, {}, {"evals": spec})
+        self.assertEqual(set(files), {"evals.json", "search.json", "results.json"})
+        self.assertEqual(files["evals.json"]["entries"], {"evals": []})
+        self.assertEqual(files["evals.json"]["results"], {})
+        self.assertEqual(files["search.json"]["entries"], {"evals": []})
+        self.assertEqual(files["results.json"], {"names": {}, "results": {}})
+
+    def test_entry_file_holds_one_entry_and_its_results_with_special_text(self):
+        spec = {"emoji": "e", "title": "T"}
+        other = dict(self.ENTRY, id="b")
+        scores = {"evals/a<b>{{x}}": [{"metric": "m"}], "evals/b": [{"metric": "n"}]}
+        files = self.split({"evals": [self.ENTRY, other]}, scores, {"evals": spec})
+        one = files["evals/a<b>{{x}}.json"]
+        self.assertEqual(one["entries"], {"evals": [self.ENTRY]})
+        self.assertEqual(one["results"], {"evals/a<b>{{x}}": [{"metric": "m"}]})
+        self.assertEqual(set(files["evals.json"]["results"]), set(scores))
+        self.assertEqual(files["search.json"]["entries"]["evals"][0]["name"], self.ENTRY["name"])
+        self.assertEqual(files["results.json"]["names"]["evals/b"], "A \u2028 \"q\"")
+
+    def test_build_has_a_file_for_every_entry_and_none_for_a_hidden_catalogue(self):
+        import tempfile
+        import build
+        with mock.patch.dict(SPEC["catalogs"]["modelcards"], {"site": False}), tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            groups = build.build(out)
+            for catalog, group in groups.items():
+                if catalog == "modelcards":
+                    self.assertFalse((out / "data" / "modelcards.json").exists())
+                    continue
+                self.assertEqual(sorted(p.stem for p in (out / "data" / catalog).glob("*.json")), sorted(e["id"] for e in group), catalog)
+            self.assertNotIn("modelcards", json.loads((out / "data" / "search.json").read_text())["entries"])
+
+
 class Export(unittest.TestCase):
     """The export menu writes the rows the table shows. The check runs export.js and results-viewer.js in node, with a fake DOM."""
 

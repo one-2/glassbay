@@ -1,5 +1,5 @@
 // Landing page script. Only index.html loads this file.
-// It loads catalogs.json when the page opens. The file fills the entry counts and the most-popular lists, and it serves the search box.
+// It loads data/search.json when the page opens. The file fills the entry counts and the most-popular lists, and it serves the search box.
 // The search box matches the query against the fields in `haystack`, across all catalogues. Each hit links to entry.html for that entry.
 // The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
@@ -25,7 +25,7 @@
 
   async function load() {
     if (!data) {
-      const r = await fetch('catalogs.json');
+      const r = await fetch('data/search.json');
       if (!r.ok) throw new Error('HTTP ' + r.status);
       data = await r.json();
     }
