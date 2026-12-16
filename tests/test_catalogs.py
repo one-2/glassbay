@@ -1,6 +1,7 @@
 import copy
 import json
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -458,11 +459,17 @@ class Vendor(unittest.TestCase):
         for name in ("results-viewer.js", "catalogs.js"):
             self.assertNotRegex((ROOT / name).read_text(), r"https?://(cdn|unpkg|cdnjs)", name)
 
+    def test_results_page_loads_only_vendored_scripts(self):
+        text = (ROOT / "results.html").read_text()
+        self.assertIn("<!--HEADER-->", text)
+        for src in re.findall(r'<script[^>]*src="([^"]+)"', text):
+            self.assertFalse(src.startswith(("http:", "https:", "//")), src)
+
     def test_build_copies_vendor_and_viewer(self):
         import build
         with tempfile.TemporaryDirectory() as folder:
             build.build(Path(folder) / "_site")
-            for name in ("vendor/gridjs/gridjs.umd.js", "vendor/gridjs/mermaid.min.css", "results-viewer.js"):
+            for name in ("vendor/gridjs/gridjs.umd.js", "vendor/gridjs/mermaid.min.css", "results-viewer.js", "results.html", "results.js"):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 

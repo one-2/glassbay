@@ -1,0 +1,38 @@
+// Cross-model results page. It reads `results` from catalogs.json and shows one metric and unit at a time, in the results viewer (results-viewer.js).
+(async () => {
+  const status = document.getElementById('status');
+  const { entries, results = {} } = await fetch('catalogs.json').then(r => r.json());
+  const names = {};
+  for (const [catalog, list] of Object.entries(entries)) for (const e of list) names[catalog + '/' + e.id] = e.name;
+  // One record for each result, with the entry it belongs to.
+  const records = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
+  if (!records.length) { status.textContent = 'No results yet.'; return; }
+
+  // Only records with the same metric and unit share a table.
+  const groupKey = r => r.metric + '\u0000' + (r.unit || '');
+  const groups = new Map();
+  for (const r of records) groups.set(groupKey(r), [...(groups.get(groupKey(r)) || []), r]);
+  const label = list => list[0].metric + (list[0].unit ? ' (' + list[0].unit + ')' : '') + ' · ' + list.length;
+  const ordered = [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+
+  const entryUrl = key => { const [c, id] = key.split('/'); return 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id); };
+  const V = ResultsViewer;
+  const columns = [
+    { id: 'entry', name: 'Entry', text: r => r.entry.name, link: r => entryUrl(r.entry.key) },
+    ...V.COLUMNS.filter(c => ['model', 'role', 'value', 'n', 'spread', 'setting', 'judge', 'source'].includes(c.id)),
+  ];
+
+  const select = document.getElementById('metric');
+  const viewer = document.getElementById('viewer');
+  ordered.forEach(([key, list], i) => { const o = document.createElement('option'); o.value = key; o.textContent = label(list); select.append(o); });
+  const draw = () => {
+    viewer.replaceChildren();
+    const list = groups.get(select.value);
+    const papers = new Set(list.map(r => r.source.url)).size;
+    status.textContent = list.length + (list.length === 1 ? ' result' : ' results') + ' from ' + papers + (papers === 1 ? ' paper' : ' papers') + ' for ' + label(list).split(' · ')[0] + '. ' + groups.size + ' metric and unit pairs in all.';
+    V.mount(viewer, list, { columns });
+  };
+  select.addEventListener('change', draw);
+  document.getElementById('metric-pick').hidden = false;
+  draw();
+})();
