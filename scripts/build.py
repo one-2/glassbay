@@ -10,7 +10,7 @@ import shutil
 import hf_cards
 from entries import ROOT, SPEC, entries, results
 
-PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "entry.html", "catalogs.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "evals.html", "guardrails.html", "interp.html", "datasets.html", "environments.html", "mitigations.html", "taxonomies.html", "modelcards.html", "entry.html", "catalogs.js", "results-viewer.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -52,6 +52,7 @@ def build(out=ROOT / "_site"):
         else:
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
+    shutil.copytree(ROOT / "vendor", out / "vendor")
     (out / "catalogs.json").write_text(json.dumps({"spec": SPEC["catalogs"], "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": groups,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))

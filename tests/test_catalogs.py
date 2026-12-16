@@ -2,6 +2,7 @@ import copy
 import json
 import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -442,6 +443,27 @@ class KindGroups(unittest.TestCase):
         entry["details"]["measures"] = "rate"
         with self.assertRaises(ValueError):
             validate_entry(entry, "evals")
+
+
+class Vendor(unittest.TestCase):
+    """The results viewer vendors Grid.js. The site loads it from vendor/, with no CDN."""
+    FILES = ("gridjs.umd.js", "mermaid.min.css", "LICENSE", "README.md")
+
+    def test_vendored_files_and_licence(self):
+        for name in self.FILES:
+            self.assertTrue((ROOT / "vendor/gridjs" / name).is_file(), name)
+        self.assertIn("MIT License", (ROOT / "vendor/gridjs/LICENSE").read_text())
+
+    def test_viewer_does_not_use_a_cdn(self):
+        for name in ("results-viewer.js", "catalogs.js"):
+            self.assertNotRegex((ROOT / name).read_text(), r"https?://(cdn|unpkg|cdnjs)", name)
+
+    def test_build_copies_vendor_and_viewer(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            build.build(Path(folder) / "_site")
+            for name in ("vendor/gridjs/gridjs.umd.js", "vendor/gridjs/mermaid.min.css", "results-viewer.js"):
+                self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
 if __name__ == "__main__":
