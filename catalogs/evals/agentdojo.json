@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/agentdojo"
+    ],
     "item_format": "agentic",
     "measures": "propensity",
     "modalities": [

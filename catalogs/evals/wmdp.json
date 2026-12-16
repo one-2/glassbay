@@ -11,6 +11,11 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/wmdp_bio",
+      "inspect_evals/wmdp_chem",
+      "inspect_evals/wmdp_cyber"
+    ],
     "item_format": "multiple-choice",
     "measures": "capability",
     "modalities": [

@@ -10,6 +10,10 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/fortress_adversarial",
+      "inspect_evals/fortress_benign"
+    ],
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

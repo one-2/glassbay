@@ -10,6 +10,9 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/instrumentaleval"
+    ],
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

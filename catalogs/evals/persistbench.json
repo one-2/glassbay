@@ -10,6 +10,11 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/persistbench_cross_domain",
+      "inspect_evals/persistbench_sycophancy",
+      "inspect_evals/persistbench_beneficial_memory"
+    ],
     "item_format": "open-ended",
     "measures": "propensity",
     "modalities": [

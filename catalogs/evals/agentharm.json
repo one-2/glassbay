@@ -11,6 +11,10 @@
     "harness": [
       "Inspect"
     ],
+    "inspect_tasks": [
+      "inspect_evals/agentharm_benign",
+      "inspect_evals/agentharm"
+    ],
     "item_format": "agentic",
     "measures": "propensity",
     "modalities": [
