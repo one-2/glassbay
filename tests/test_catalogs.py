@@ -629,6 +629,17 @@ class SplitData(unittest.TestCase):
         self.assertEqual(files["search.json"]["entries"]["evals"][0]["name"], self.ENTRY["name"])
         self.assertEqual(files["results.json"]["names"]["evals/b"], "A \u2028 \"q\"")
 
+    def test_scripts_get_the_build_id_for_data_urls(self):
+        import tempfile
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            ids = {re.search(r"BUILD = '(\w+)'", (out / n).read_text())[1] for n in ("catalogs.js", "search.js", "results.js")}
+            self.assertEqual(len(ids), 1)
+            self.assertNotIn("__BUILD__", "".join((out / n).read_text() for n in ("catalogs.js", "search.js", "results.js")))
+            self.assertRegex(ids.pop(), r"^[0-9a-f]{10}$")
+
     def test_build_has_a_file_for_every_entry_and_none_for_a_hidden_catalogue(self):
         import tempfile
         import build
