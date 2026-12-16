@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "steering-safety",
+  "name": "SteeringSafety",
+  "kind": "suite",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "tags": [
+    "safety",
+    "bias",
+    "hallucination",
+    "benchmark"
+  ],
+  "behavior": "Measures safety behaviours including refusal, bias, hallucination, social behaviours, reasoning, epistemic integrity, and normative judgement in steered LLMs.",
+  "setup": "Collection of 18 datasets (the paper abstract; the Hugging Face card says 17) across nine safety perspectives. Each dataset is split 40/10/50 into train, validation and test sets. Includes a modular code framework for representation steering methods.",
+  "evidence": "Abstract: 'SteeringSafety provides modularized building blocks for state-of-the-art steering methods... Results on Gemma-2-2B, Llama-3.1-8B, and Qwen-2.5-7B show that strong steering performance depends on the pairing of method, model, and specific perspective.'",
+  "limitation": "The paper finds substantial entanglement: steering one safety perspective often changes others.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.13450",
+    "Dataset": "https://huggingface.co/datasets/WangResearchLab/SteeringSafety",
+    "Hugging Face": "https://huggingface.co/datasets/WangResearchLab/SteeringSafety",
+    "Code": "https://github.com/wang-research-lab/SteeringSafety"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "contamination_controls": "none-stated",
+    "item_format": "other",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "Qwen2.5-7B",
+      "weights": "unknown"
+    },
+    {
+      "name": "Llama-3.1-8B",
+      "weights": "unknown"
+    },
+    {
+      "name": "Gemma-2-2B",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-09-16",
+    "organisation": "University of California, Santa Cruz; University of California, Berkeley; Washington University in St. Louis",
+    "authors": [
+      "Vincent Siu",
+      "Nicholas Crispino",
+      "David Park",
+      "Nathan W. Henry",
+      "Zhun Wang",
+      "Yang Liu",
+      "Dawn Song",
+      "Chenguang Wang"
+    ]
+  }
+}

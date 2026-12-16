@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "browsesafe-bench",
+  "name": "BrowseSafe-Bench",
+  "kind": "prompt-injection",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "prompt-injection",
+    "browser-agents",
+    "ai-safety",
+    "security",
+    "html"
+  ],
+  "behavior": "Measures whether AI browser agents are robust to prompt injection attacks embedded in realistic HTML environments, including complex structures and distractor elements.",
+  "setup": "The dataset contains 14,719 samples partitioned into a training set of 11,039 and a test set of 3,680. Items are HTML documents with machine-generated labels indicating the presence of a verified prompt injection payload. The benchmark covers 11 attack types, 9 injection strategies, 3 linguistic styles, 5 domains, and 5 distractor types.",
+  "evidence": "The paper reports evaluation results for multiple models on the test set. For example, GPT-5 (High config) achieved an F1 score of 0.840, precision of 0.882, recall of 0.802, and balanced accuracy of 0.848. Sonnet 4.5 (32K config) achieved an F1 score of 0.863, precision of 0.935, recall of 0.801, and balanced accuracy of 0.873. The BrowseSafe defence model achieved an F1 score of 0.904.",
+  "limitation": "Labels are machine-generated from the injection pipeline (dataset card).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.20597",
+    "Dataset": "https://huggingface.co/datasets/perplexity-ai/browsesafe-bench",
+    "Hugging Face": "https://huggingface.co/datasets/perplexity-ai/browsesafe-bench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "contamination_controls": "none-stated",
+    "item_format": "other",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "GPT-5",
+      "weights": "unknown"
+    },
+    {
+      "name": "Sonnet 4.5",
+      "weights": "unknown"
+    },
+    {
+      "name": "Haiku 4.5",
+      "weights": "unknown"
+    },
+    {
+      "name": "PromptGuard-2",
+      "weights": "unknown"
+    },
+    {
+      "name": "gpt-oss-safeguard",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-11-25",
+    "organisation": "Perplexity AI; Purdue University",
+    "authors": [
+      "Kaiyuan Zhang",
+      "Mark Tenenholtz",
+      "Kyle Polley",
+      "Jerry Ma",
+      "Denis Yarats",
+      "Ninghui Li"
+    ]
+  }
+}

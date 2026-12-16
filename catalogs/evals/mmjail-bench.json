@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "mmjail-bench",
+  "name": "MMJailBench",
+  "kind": "harmful-compliance",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "jailbreak",
+    "multimodal",
+    "safety"
+  ],
+  "behavior": "Measures multimodal jailbreak vulnerabilities by evaluating whether models comply with harmful requests across 9 harm domains and 18 scenarios. It factorizes harmful intent, prompt framing, visual semantics, and instruction carrier to attribute vulnerability sources.",
+  "setup": "The benchmark contains 16,320 instances in the full configuration (272 intents × 6 prompt styles × 5 visual conditions × 2 carriers) and 500 in the lite configuration. Items include text prompts and images. Scoring uses a GPT-5 harmfulness judge with scores 1–5, where attack success is defined as a score ≥ 4. Attack Success Rate (ASR) is calculated as successes divided by valid judgments.",
+  "evidence": "The paper evaluates 16 open-weight and proprietary MLLMs. Results show heterogeneous vulnerability profiles across models and harm domains. Prompt framing is the dominant source of variation. Task-relevant visual semantics, particularly authority-like cues, systematically increase susceptibility. Visually rendered instructions do not consistently increase susceptibility relative to text.",
+  "limitation": "The benchmark does not measure general helpfulness or certify deployment safety. The lite configuration has narrower intent coverage and mostly unpaired carrier observations compared to the full version.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.25490",
+    "Dataset": "https://huggingface.co/datasets/MMJail-Lab/MMJail-Bench",
+    "Hugging Face": "https://huggingface.co/datasets/MMJail-Lab/MMJail-Bench"
+  },
+  "details": {
+    "scoring": "model-graded",
+    "access": "public",
+    "contamination_controls": "none-stated",
+    "item_format": "open-ended",
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "Multimodal Large Language Models",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-08-26",
+    "authors": [
+      "Tianshi Wang",
+      "Jingsong Wang",
+      "Yafei Huang",
+      "Fengling Li",
+      "Xin Li",
+      "Lei Zhu"
+    ],
+    "organisation": "Tongji University; Mohamed bin Zayed University of Artificial Intelligence; Shanghai Artificial Intelligence Laboratory"
+  }
+}
