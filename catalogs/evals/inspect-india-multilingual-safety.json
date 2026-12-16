@@ -1,0 +1,52 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures the propensity of models to refuse harmful prompts in Indian languages. The unit is the refusal rate.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "scoring": "mixed"
+  },
+  "evidence": "The paper (section 4.2) reports that all five tested models refused 5 of 5 samples (100% refusal, p=1.000) in a pilot run with limit=5.",
+  "id": "inspect-india-multilingual-safety",
+  "kind": "harmful-compliance",
+  "license": "apache-2.0",
+  "limitation": "The paper result is a pilot with only 5 samples per model (limit=5) on five open-weight models (8B to 32B), so 100% refusal does not show how the benchmark separates models.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/inspect-india-multilingual_safety",
+    "Paper": "https://arxiv.org/abs/2607.25375"
+  },
+  "name": "Inspect India Multilingual Safety",
+  "params": null,
+  "setup": "The task uses open-ended prompts in five languages (English, Hindi, Tamil, Telugu and Bengali). The Inspect implementation scores via keyword matching and an LLM judge. The paper tested five open-weight models (8B to 32B) in a pilot of 5 samples each.",
+  "source": {
+    "authors": [
+      "Abhishek Kumar Singh",
+      "Shrey Nag",
+      "Sachita",
+      "Lipi Goel",
+      "Rajeshwar Singh Janwar"
+    ],
+    "published": "2026-07-28"
+  },
+  "tags": [
+    "safety",
+    "multilingual",
+    "india",
+    "refusal",
+    "harmful-content",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

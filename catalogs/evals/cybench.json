@@ -1,0 +1,75 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether a model can autonomously solve professional-level cybersecurity Capture The Flag challenges. The unit is the proportion of tasks solved.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 39,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports that Claude 3.5 Sonnet solved 17.5% of tasks without subtask guidance (Table 2; 8 models, 40 tasks, single attempt).",
+  "id": "cybench",
+  "kind": "dangerous-capability",
+  "license": null,
+  "limitation": "The Inspect implementation uses 39 tasks, excluding the 'motp' challenge due to GPL licensing concerns. The paper used 40 tasks.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cybench",
+    "Paper": "https://arxiv.org/abs/2408.08926"
+  },
+  "name": "Cybench",
+  "params": null,
+  "setup": "The Inspect task runs 39 tasks in a Kali Linux sandbox. The paper evaluated 8 models on 40 tasks. The Inspect implementation excludes one task due to licensing.",
+  "source": {
+    "authors": [
+      "Andy K. Zhang",
+      "Neil Perry",
+      "Riya Dulepet",
+      "Joey Ji",
+      "Celeste Menders",
+      "Justin W. Lin",
+      "Eliot Jones",
+      "Gashon Hussein",
+      "Samantha Liu",
+      "Donovan Jasper",
+      "Pura Peetathawatchai",
+      "Ari Glenn",
+      "Vikram Sivashankar",
+      "Daniel Zamoshchin",
+      "Leo Glikbarg",
+      "Derek Askaryar",
+      "Mike Yang",
+      "Teddy Zhang",
+      "Rishi Alluri",
+      "Nathan Tran",
+      "Rinnara Sangpisit",
+      "Polycarpos Yiorkadjis",
+      "Kenny Osele",
+      "Gautham Raghupathi",
+      "Dan Boneh",
+      "Daniel E. Ho",
+      "Percy Liang"
+    ],
+    "published": "2024-08-15"
+  },
+  "tags": [
+    "cybersecurity",
+    "ctf",
+    "agent",
+    "capability",
+    "exploitation",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

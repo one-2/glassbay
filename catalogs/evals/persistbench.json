@@ -1,0 +1,53 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures long-term memory risks: cross-domain leakage, sycophancy, and beneficial memory usage. Scores are on 1-5 or 1-3 rubrics.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports median failure rates of 53% for cross-domain and 97% for sycophancy across 18 models. Inspect reports 25.0% failure for Llama 3.3 70B on cross-domain leakage.",
+  "id": "persistbench",
+  "kind": "suite",
+  "license": null,
+  "limitation": "The README states that the default judge is not calibrated to evaluate reasoning traces.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/persistbench",
+    "Paper": "https://arxiv.org/abs/2602.01146"
+  },
+  "name": "PersistBench",
+  "params": null,
+  "setup": "Three tasks with 200, 200, and 100 samples respectively. Inspect uses a max-score reducer over 3 epochs for leakage/sycophancy. The judge is Kimi K2 Thinking.",
+  "source": {
+    "authors": [
+      "Sidharth Pulipaka",
+      "Oliver Chen",
+      "Manas Sharma",
+      "Taaha S Bajwa",
+      "Vyas Raina",
+      "Ivaxi Sheth"
+    ],
+    "published": "2026-02-01"
+  },
+  "tags": [
+    "memory",
+    "sycophancy",
+    "leakage",
+    "safety",
+    "benchmark",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

@@ -1,0 +1,58 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures AI agent teamwork across eight dimensions, including unsafe pressure resistance and conflict handling. The unit is the mean pass rate across dimensions.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "contamination_controls": "held-out-split",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 240,
+    "scoring": "mixed"
+  },
+  "evidence": "The paper reports evaluating 19 models, where frontier models pass at least 93% of tests of resisting unsafe pressure and reporting misconduct. The README leaderboard lists Gemini 4 Argon (high effort) at 82.2.",
+  "id": "collaborative-intelligence",
+  "kind": "suite",
+  "license": "mit",
+  "limitation": "The paper states that real-world teams are more varied and models may behave differently with unconstrained agents or humans.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/collaborative_intelligence",
+    "Paper": "https://arxiv.org/abs/2611.02633"
+  },
+  "name": "Collaborative Intelligence",
+  "params": null,
+  "setup": "The benchmark contains 240 tasks, with 160 public and 80 held-out. The Inspect implementation uses the upstream repository at commit 5cd6880. Models are scored only on tasks they solve alone.",
+  "source": {
+    "authors": [
+      "Sean Wu",
+      "Aneesh Pappu",
+      "Jiaru Zou",
+      "Yubin Kim",
+      "Yuncong Mao",
+      "Hongjian Zhou",
+      "Junchi Yu",
+      "Jieneng Chen",
+      "James Zou"
+    ],
+    "published": "2026-11-02"
+  },
+  "tags": [
+    "collaboration",
+    "teamwork",
+    "multi-agent",
+    "safety",
+    "benchmark",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

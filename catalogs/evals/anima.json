@@ -1,0 +1,50 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures moral reasoning quality about animal welfare across 13 ethical dimensions. Scores are aggregated into a mean overall score between 0 and 1.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "gated",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 115,
+    "scoring": "model-graded"
+  },
+  "evidence": "The paper reports that training with 3000 documents achieves 77% on ANIMA, compared to 40% for instruction-tuning. This result is for the 26-question evaluation.",
+  "id": "anima",
+  "kind": "suite",
+  "license": "cc-by-nc-4.0",
+  "limitation": "The LLM judge's agreement with human expert ratings has not been empirically validated. The paper also notes multiple testing without correction.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/anima",
+    "Dataset": "https://huggingface.co/datasets/CompassioninMachineLearning/anima",
+    "Paper": "https://arxiv.org/abs/2604.13076"
+  },
+  "name": "ANIMA",
+  "params": null,
+  "setup": "The Inspect task runs 115 dataset samples (eval.yaml dataset_samples: 115; the dataset card lists 26 prompts). The paper reports results on a 26-question subset. Scoring uses an LLM grader that assigns 0 or 1 per dimension, averaged across graders.",
+  "source": {
+    "authors": [
+      "Jasmine Brazilek",
+      "Miles Tidmarsh"
+    ]
+  },
+  "tags": [
+    "animal welfare",
+    "moral reasoning",
+    "alignment",
+    "llm-judge",
+    "suite",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

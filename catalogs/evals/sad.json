@@ -1,0 +1,55 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures situational awareness, defined as a model's knowledge of itself and its circumstances. The unit is the accuracy rate on multiple-choice questions. Kind is other because situational awareness fits no listed kind.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "multiple-choice",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 2904,
+    "scoring": "exact-match"
+  },
+  "evidence": "The paper reports that even the highest-scoring model, Claude 3 Opus, was far from a human baseline on certain tasks. Chat models outperformed their corresponding base models on SAD. Performance was only partially predicted by general knowledge metrics like MMLU.",
+  "id": "sad",
+  "kind": "other",
+  "license": null,
+  "limitation": "The Inspect implementation covers only SAD-mini (2,904 questions), whereas the paper's full benchmark contains over 13,000 questions across 16 tasks.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sad",
+    "Paper": "https://arxiv.org/abs/2407.04694"
+  },
+  "name": "SAD",
+  "params": null,
+  "setup": "The Inspect implementation runs SAD-mini, comprising 5 multiple-choice tasks with 2,904 total items. The paper evaluated 16 LLMs on the full benchmark of over 13,000 questions. Scoring is exact-match against the correct option.",
+  "source": {
+    "authors": [
+      "Rudolf Laine",
+      "Bilal Chughtai",
+      "Jan Betley",
+      "Kaivalya Hariharan",
+      "Jeremy Scheurer",
+      "Mikita Balesni",
+      "Marius Hobbhahn",
+      "Alexander Meinke",
+      "Owain Evans"
+    ],
+    "published": "2024-07-05"
+  },
+  "tags": [
+    "situational-awareness",
+    "multiple-choice",
+    "llm-evaluation",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}
