@@ -208,8 +208,10 @@ def validate_entry(entry, catalog):
         raise ValueError("Invalid or missing resource labels")
     if not set(links) & set(SPEC["primary_links"]):
         raise ValueError("Needs at least one primary link: " + ", ".join(SPEC["primary_links"]))
-    for url in links.values():
+    for label, url in links.items():
         p = urlsplit(url)
+        if label == "Hugging Face" and p.hostname != "huggingface.co":
+            raise ValueError("Hugging Face must link to huggingface.co")
         if p.scheme != "https" or not p.hostname or p.username or p.password or any(c.isspace() for c in url):
             raise ValueError("Expected public HTTPS links")
     details, rules = entry["details"], spec["fields"]

@@ -371,16 +371,6 @@
       return article;
     }
 
-    // Use the item's own Hub link, not the GlassBay-generated README export.
-    const hfUrl = Object.values(entry.links).find(url => {
-      try { return new URL(url).hostname === 'huggingface.co'; }
-      catch (_) { return false; }
-    });
-    if (hfUrl) {
-      const hf = el('a', 'Hugging Face');
-      hf.href = hfUrl;
-      links.append(hf);
-    }
     body.append(links);
     const details = el('dl');
     for (const [field, name] of [['setup', 'Setup'], ['evidence', 'Evidence'], ['limitation', 'Limitation']]) {
