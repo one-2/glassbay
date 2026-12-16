@@ -1,6 +1,6 @@
-# Planned catalogues
+# Catalogue specs
 
-Four catalogues are defined and empty. The definitions are in `catalogs/spec.json`. Each has a spec page here. A later agent builds the lead pipeline for each one.
+Four catalogues have a spec page here. The definitions are in `catalogs/spec.json`. The `environments` catalogue has 9 entries. The `mitigations`, `taxonomies` and `modelcards` catalogues have 8, 7 and 6 entries. None of the four is empty. Their `site` flag is set in the spec.
 
 | Issue | Catalogue key | Page | Spec page | Folder |
 | --- | --- | --- | --- | --- |
