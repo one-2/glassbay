@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Model and system cards · GlassBay</title>
+  <title>Model cards · GlassBay</title>
   <meta name="description" content="Model cards and system cards that developers publish, with the safety evaluations that each card reports.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
@@ -13,11 +13,12 @@
   <script defer src="catalogs.js"></script>
 </head>
 <body data-catalog="modelcards">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="top">
     <!--HEADER-->
   </div>
 
-  <main id="catalog" class="layout catalogs">
+  <main id="main" class="layout catalogs">
     <aside class="sidebar" aria-label="Filters">
       <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Filters</button>
       <form id="catalog-filters" role="search">
@@ -29,7 +30,7 @@
     </aside>
     <div class="results-col">
       <div class="results-head">
-        <h1 id="collection">All model and system cards</h1>
+        <h1 id="collection">All model cards</h1>
         <p id="catalog-count" role="status" aria-live="polite">…</p>
         <label class="sortby"><span>Sort:</span>
           <select id="sort" form="catalog-filters" aria-label="Sort by"></select>

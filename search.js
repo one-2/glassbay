@@ -73,7 +73,7 @@
     if (!popularity) return;
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
-    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Datasets',
+    const NAMES = { evals: 'Evaluations', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Datasets',
       environments: 'Environments', mitigations: 'Mitigations', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
     const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
     const draw = which => {

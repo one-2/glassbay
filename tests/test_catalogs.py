@@ -605,12 +605,28 @@ class SharedHeader(unittest.TestCase):
         full = build.render_header(groups)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        self.assertNotIn("results.html", full)
-        self.assertNotIn("Results", full)
+        self.assertIn('href="results.html"', full)  # Results is not a catalogue, so it stays when a catalogue is empty
         empty = build.render_header({**groups, "environments": []})
         self.assertNotIn("environments.html", empty)
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
         self.assertIn("evals.html", empty)
+        self.assertIn("results.html", empty)
+
+    def test_pages_have_skip_link_canonical_and_og(self):
+        import build
+        site = ROOT / "_site"
+        for name in build.PAGES:
+            if not name.endswith(".html"):
+                continue
+            text = (site / name).read_text()
+            self.assertEqual(text.count('class="skip-link" href="#main"'), 1, name)
+            self.assertEqual(text.count('id="main"'), 1, name)
+            self.assertLess(text.index("skip-link"), text.index("<header"), name)
+            url = build.SITE if name == "index.html" else build.SITE + name
+            self.assertIn(f'<link rel="canonical" href="{url}">', text, name)
+            for prop in ("og:title", "og:description", "og:url"):
+                self.assertIn(f'property="{prop}"', text, name)
+        self.assertNotIn("one-2.github.io", (ROOT / "llms.txt").read_text())
 
     def test_no_height_override_by_page_class(self):
         css = (ROOT / "style.css").read_text()
