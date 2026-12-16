@@ -713,6 +713,8 @@ class SharedHeader(unittest.TestCase):
     def test_pages_have_skip_link_canonical_and_og(self):
         import build
         site = ROOT / "_site"
+        if not (site / "index.html").exists():
+            build.build(site)
         for name in build.PAGES:
             if not name.endswith(".html"):
                 continue
