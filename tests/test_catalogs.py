@@ -90,7 +90,8 @@ class EntryLinks(unittest.TestCase):
     def test_curated_link_coverage(self):
         groups = entries()
         curated = [e for group in groups.values() for e in group if "Hugging Face" in e["links"]]
-        self.assertEqual(len(curated), 106)
+        self.assertEqual(len(curated), 105)
+        self.assertNotIn("Hugging Face", next(e for e in groups["incidents"] if e["id"] == "qwen-investigation-traces")["links"])
         self.assertNotIn("Hugging Face", next(e for e in groups["interp"] if e["id"] == "atlas-alignment-llama-3-1-8b-l19-mlp")["links"])
 
 

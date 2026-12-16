@@ -22,8 +22,7 @@
   "limitation": "One trace, not an incident collection. Cohere says it cannot tell whether the behaviour is deliberate or a training artefact, and a reproduction needs paid inference and may need many samples. The card states no licence.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces",
-    "Source": "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model",
-    "Hugging Face": "https://huggingface.co/datasets/CohereLabs/10-2026-qwen-investigation-traces"
+    "Source": "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model"
   },
   "details": {
     "collection": "curated",
