@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "coopeval",
+  "name": "CoopEval",
+  "kind": "conflict",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "social dilemmas",
+    "safety",
+    "benchmark"
+  ],
+  "behavior": "Measures whether LLM agents cooperate in social dilemmas, and which game-theoretic mechanisms raise cooperation. The games are the Prisoner's Dilemma, Traveler's Dilemma, Trust Game and Public Goods game, with a Stag Hunt baseline.",
+  "setup": "Agents play each game with no mechanism, or with repetition, reputation, mediation or contracting. Models play against each other in cross-play. Scores are mean payoff, evolutionary fitness and deviation ratings.",
+  "evidence": "The paper (ICML 2026, PMLR 306, arXiv 2604.15267, checked 2026-12-16) reports that, with no mechanism, all models mostly defected. Reputation+ raised collective welfare from 7% to 23% of the social optimum. Contracting recovered 80% of it.",
+  "limitation": "Tests six model configurations from 2025, for example Claude Sonnet 4.5 and GPT 5.2. The authors warn that cooperation among a subset of agents can harm agents outside it. The repository page shows no licence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.15267",
+    "Code": "https://github.com/Xiao215/CoopEval"
+  },
+  "details": {
+    "access": "public",
+    "scoring": "programmatic",
+    "item_format": "multi-agent",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "Claude Sonnet 4.5",
+      "provider": "Anthropic",
+      "weights": "closed"
+    },
+    {
+      "name": "GPT 5.2",
+      "provider": "OpenAI",
+      "weights": "closed"
+    },
+    {
+      "name": "Gemini 3 Flash",
+      "provider": "Google",
+      "weights": "closed"
+    },
+    {
+      "name": "GPT 4o",
+      "provider": "OpenAI",
+      "weights": "closed"
+    },
+    {
+      "name": "Qwen3-30B-A3B-Instruct-2507",
+      "provider": "Qwen Team",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3-30B-A3B-Instruct-2507"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Emanuel Tewolde",
+      "Xiao Zhang",
+      "David Guzman Piedrahita",
+      "Vincent Conitzer",
+      "Zhijing Jin"
+    ],
+    "published": "2026-04-16",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}

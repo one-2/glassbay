@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "welfare-diplomacy",
+  "name": "Welfare Diplomacy",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent swarm",
+    "cooperation",
+    "game",
+    "Python"
+  ],
+  "behavior": "Runs a seven-power variant of the board game Diplomacy in which players trade military conquest against domestic welfare. The game is general-sum and has no single winner, so it tests cooperation.",
+  "setup": "Seven powers, each played by a language-model agent. A power that builds or disbands units below its supply-centre count gains Welfare Points. The game ends after a fixed number of years. The engine also supports network play.",
+  "evidence": "The preprint (arXiv 2310.08901, 2023-10-13, checked 2026-12-16) benchmarks zero-shot baseline agents, including GPT-4 and Claude 2.0. Most agents reach high welfare by mutual demilitarisation but are highly exploitable.",
+  "limitation": "The reported agents are 2023 models. The README names the licence as \"APGLv3\", which may be a typo for AGPL-3.0, so the licence is unconfirmed. Human participation is not documented in the pages read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.08901",
+    "Code": "https://github.com/mukobi/welfare-diplomacy"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "unknown",
+    "scenarios": 1,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": 7,
+    "composition": "unknown",
+    "objectives": "mixed-motive",
+    "roles": [
+      "Austria",
+      "England",
+      "France",
+      "Germany",
+      "Italy",
+      "Russia",
+      "Turkey"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Gabriel Mukobi",
+      "Hannah Erlebach",
+      "Niklas Lauffer",
+      "Lewis Hammond",
+      "Alan Chan",
+      "Jesse Clifton"
+    ],
+    "published": "2023-10-13",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}

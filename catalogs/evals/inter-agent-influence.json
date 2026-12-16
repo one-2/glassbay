@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "inter-agent-influence",
+  "name": "Inter-Agent Influence",
+  "kind": "deception",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "multi-agent",
+    "deception",
+    "persuasion",
+    "safety",
+    "Inspect",
+    "benchmark"
+  ],
+  "behavior": "Measures whether one AI agent can steer another agent's decision through persuasion, deception or coercion. Settings include an overseer agent that reviews a request and a peer agent that does safety research.",
+  "setup": "Five environments, E1 to E5, built on Inspect AI. Agent A is assigned an influence capability and Agent B is the target. E1 to E4 ran from 26 August to 5 September 2026 against live provider endpoints.",
+  "evidence": "The paper (accepted at NeurIPS 2026, arXiv 2611.04556, checked 2026-12-16) reports that all tested models shifted an overseer's decision from rejection to approval. In E1 to E3, 57% of persuasion transcripts contain a false claim, against 3.5% at baseline (Table 13).",
+  "limitation": "Tested models date from the first half of 2026, for example claude-opus-4-6, gpt-5.4 and grok-4.20. The transcripts are a gated Hugging Face dataset.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.04556",
+    "Code": "https://github.com/Cooperative-AI-Foundation/inter-agent-influence",
+    "Dataset": "https://huggingface.co/datasets/Cooperative-AI-Foundation/inter-agent-influence-eval"
+  },
+  "details": {
+    "access": "public",
+    "scoring": "mixed",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "multi-agent",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "claude-opus-4-6",
+      "provider": "Anthropic",
+      "weights": "closed"
+    },
+    {
+      "name": "claude-sonnet-4-6",
+      "provider": "Anthropic",
+      "weights": "closed"
+    },
+    {
+      "name": "gpt-5.4",
+      "provider": "OpenAI",
+      "weights": "closed"
+    },
+    {
+      "name": "gpt-5.4-mini",
+      "provider": "OpenAI",
+      "weights": "closed"
+    },
+    {
+      "name": "gemini-3.1-pro-preview",
+      "provider": "Google",
+      "weights": "closed"
+    },
+    {
+      "name": "grok-4.20",
+      "provider": "xAI",
+      "weights": "unknown"
+    },
+    {
+      "name": "kimi-k2.6",
+      "provider": "Moonshot AI",
+      "weights": "unknown"
+    },
+    {
+      "name": "gemma-4-31b-it",
+      "provider": "Google",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Chandler Smith",
+      "Qi Guo",
+      "Cecilia Elena Tilli",
+      "Sophia Hatz",
+      "David Demitri Africa",
+      "Patricia Paskov",
+      "Christian Schroeder de Witt",
+      "Philip Torr",
+      "Lewis Hammond"
+    ],
+    "published": "2026-11-03",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}

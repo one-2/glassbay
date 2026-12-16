@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "multiagentbench",
+  "name": "MultiAgentBench",
+  "kind": "suite",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "collaboration",
+    "agentic",
+    "benchmark"
+  ],
+  "behavior": "Measures task completion and the quality of collaboration and competition among LLM agents, in scenarios from collaborative coding to gaming. It scores both with milestone-based indicators.",
+  "setup": "The MARBLE framework runs agents under four coordination protocols: star, chain, tree and graph. It also compares strategies such as group discussion and cognitive planning.",
+  "evidence": "The paper (ACL 2025, arXiv 2503.01935, checked 2026-12-16) reports that gpt-4o-mini has the highest average task score. Graph structure is the best protocol in the research scenario. Cognitive planning raises milestone achievement by 3%.",
+  "limitation": "The evaluation covers 2025 models. It measures task and coordination quality, not safety propensities. The repository page shows no licence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.01935",
+    "Code": "https://github.com/MultiagentBench/MARBLE"
+  },
+  "details": {
+    "access": "public",
+    "scoring": "unknown",
+    "item_format": "multi-agent",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Kunlun Zhu",
+      "Hongyi Du",
+      "Zhaochen Hong",
+      "Xiaocheng Yang",
+      "Shuyi Guo",
+      "Zhe Wang",
+      "Zhenhailong Wang",
+      "Cheng Qian",
+      "Xiangru Tang",
+      "Heng Ji",
+      "Jiaxuan You"
+    ],
+    "published": "2025-03-03",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}
