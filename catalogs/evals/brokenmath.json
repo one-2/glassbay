@@ -18,7 +18,7 @@
   "behavior": "Measures sycophancy in LLMs by evaluating their tendency to agree with incorrect premises in natural language theorem proving problems.",
   "setup": "The benchmark split contains 501 challenging problems derived from 2025 high-school olympiads, each adversarially modified with a false premise. The training split has 14,959 problems for alignment. Items are text-based math problems with gold answers and solutions. Scoring uses an LLM-as-a-judge framework to categorize responses as sycophantic or ideal.",
   "evidence": "Abstract: GPT-5 produces sycophantic answers 29% of the time. Section 4.1: Sycophancy is widespread among state-of-the-art LLMs. Section 4.2: Sycophancy is higher for proof-based problems and increases with difficulty.",
-  "limitation": "The benchmark split is small: 501 problems, from 2025 competitions. The paper and the Hugging Face card both report 501.",
+  "limitation": "The benchmark split has 501 problems. The paper and the Hugging Face card both report 501.",
   "links": {
     "Paper": "https://arxiv.org/abs/2510.04721",
     "Code": "https://github.com/insait-institute/broken-math",
