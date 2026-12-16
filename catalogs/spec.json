@@ -1509,7 +1509,10 @@
         "kind",
         "type",
         "subject",
-        "evaluator"
+        "evaluator",
+        "threat",
+        "stage",
+        "oversight"
       ],
       "entry_fields": [
         "base_model",
