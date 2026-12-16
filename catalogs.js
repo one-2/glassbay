@@ -1,3 +1,9 @@
+// Prefer the explicitly curated item page over duplicate resource links.
+function entryLinks(links) {
+  const hf = links['Hugging Face'];
+  return Object.entries(links).filter(([name, url]) => name === 'Hugging Face' || !hf || url !== hf);
+}
+
 // Evals, Guardrails, Interpretability and Datasets pages. The page names its catalog in body[data-catalog].
 // catalogs.json holds the spec and every entry. See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
@@ -355,7 +361,7 @@
     const body = el('div', null, 'entry-body');
     body.append(el('p', entry.behavior, 'behavior'));
     const links = el('p', null, 'links');
-    for (const [name, url] of Object.entries(entry.links)) {
+    for (const [name, url] of entryLinks(entry.links)) {
       const a = el('a', name);
       a.href = url;
       links.append(a);

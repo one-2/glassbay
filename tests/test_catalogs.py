@@ -78,6 +78,15 @@ class Entries(unittest.TestCase):
             validate_entry(entry, "evals")
 
 
+class EntryLinks(unittest.TestCase):
+    def test_explicit_item_and_supporting_links(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
+
+
 class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
