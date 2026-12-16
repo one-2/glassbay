@@ -1,0 +1,13 @@
+# DRAFT. Not published. Not allow-listed. Metadata unverified (GB issue 52).
+# Target: eval.yaml at the root of https://huggingface.co/datasets/ByteDance/SafePyramid . Only the dataset owner can add it.
+# Catalogue entry: catalogs/evals/safepyramid.json . Licence: cc-by-4.0.
+name: "SafePyramid"
+description: >
+  Tests whether models and policy-configurable guardrails identify violated
+  rules from application-specific safety policies supplied in context. Its
+  three levels cover individual rules and distractors, rule dependencies, and
+  adaptation to novel fictional policy frameworks across ten safety domains.
+tasks:
+  - id: safepyramid
+    config: default
+    split: test
