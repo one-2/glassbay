@@ -50,6 +50,16 @@ python3 scripts/local_server.py --port 8765
 curl 'http://127.0.0.1:8765/search?q=sparse+autoencoder&limit=5'
 ```
 
+## MCP server for agents
+
+`scripts/mcp_server.py` is an MCP server over stdio. It uses only the standard library, so it has no dependency. It runs on the agent's computer and costs nothing to run. It exposes `search`, `get_entry`, `list_tags`, `validate_entry` and `propose_entry`. The first three read the catalogue. `validate_entry` and `propose_entry` need a checkout. `propose_entry` pushes a branch and opens a pull request to `staging` with `git` and `gh`, using your own credentials. A person reviews every entry. `propose_entry` with `dry_run` only validates.
+
+```json
+{"mcpServers": {"glassbay": {"command": "python3", "args": ["/path/to/glassbay/scripts/mcp_server.py"]}}}
+```
+
+Add `"--source", "_site/catalogs.json"` to the args to use a local build.
+
 ## Publishing
 
 **Check and deploy** builds the site and runs the tests on every push and pull request. On `main` it publishes `_site` to GitHub Pages. In the repository settings, set Pages to deploy from GitHub Actions.

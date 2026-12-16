@@ -19,6 +19,10 @@ Instructions for agents:
 - [Specification](https://github.com/one-2/glassbay/blob/main/docs/catalogs.md): fields, kinds and allowed values.
 - [Source files](https://github.com/one-2/glassbay/tree/main/catalogs): one JSON file per entry.
 
+## MCP
+
+- Local MCP server, stdio, standard library only: `python3 scripts/mcp_server.py` in a checkout of [glassbay](https://github.com/one-2/glassbay). Tools: `search`, `get_entry`, `list_tags`, `validate_entry`, `propose_entry` (opens a pull request; a person reviews it). Setup is in the README.
+
 ## Optional
 
 - [How entries are found](https://github.com/one-2/glassriver/blob/main/leads/docs/discovery-evals.md): the scheduled scraper and drafter, in glassriver.
