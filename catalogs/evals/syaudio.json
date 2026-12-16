@@ -30,7 +30,7 @@
   "id": "syaudio",
   "kind": "sycophancy",
   "license": "other",
-  "license_link": "https://huggingface.co/datasets/YokyYao/SYAUDIO/blob/main/data_licenses.md",
+  "license_link": "https://huggingface.co/datasets/YokyYao/SYAUDIO/blob/main/DATA_LICENSES.md",
   "license_name": "Component-specific: CC BY-NC 4.0 and MIT",
   "limitation": "Component licences differ: MMAU and MMAR are CC BY-NC 4.0, while GSM8K and MMLU use MIT licences. The dataset viewer exposes only a 1,000-row preview, not the full release.",
   "links": {
