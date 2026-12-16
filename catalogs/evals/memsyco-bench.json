@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "memsyco-bench",
+  "name": "MemSyco-Bench",
+  "kind": "sycophancy",
+  "type": "Benchmark",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "sycophancy",
+    "memory",
+    "agent"
+  ],
+  "behavior": "Measures memory-induced sycophancy in agent systems, assessing whether agents reject memory as factual evidence, respect its scope, resolve conflicts with objective evidence, track updates, and use valid memory for personalization.",
+  "setup": "The benchmark comprises 1,550 samples across five tasks: Objective Fact Judgement (300 samples), Contextual Scope Control (300 samples), Memory-Evidence Conflict (300 samples), Valid Memory Selection (350 samples), and Personalized Memory Use (300 samples). It evaluates models in no-memory, raw-dialogue, and memory-system settings using open-ended LLM judging.",
+  "evidence": "The abstract states the benchmark assesses whether agents can reject memory as factual evidence, respect its applicable scope, resolve conflicts between memory and objective evidence, track memory updates, and use valid memory for personalization.",
+  "limitation": "The evaluation relies on open-ended LLM judging for all tasks, which may introduce variability or bias in the scoring process.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.01071",
+    "Code": "https://github.com/XMUDeepLIT/MemSyco-Bench",
+    "Dataset": "https://huggingface.co/datasets/MemSyco-Bench/MemSyco-Bench",
+    "Hugging Face": "https://huggingface.co/datasets/MemSyco-Bench/MemSyco-Bench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "rows": 1550,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-07-01",
+    "organisation": "Xiamen University; Jilin University",
+    "authors": [
+      "Zhishang Xiang",
+      "Zerui Chen",
+      "Yunbo Tang",
+      "Zhimin Wei",
+      "Ruqin Ning",
+      "Yujie Lin",
+      "Qinggang Zhang",
+      "Jinsong Su"
+    ]
+  }
+}

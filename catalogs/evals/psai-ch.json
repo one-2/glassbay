@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "psai-ch",
+  "name": "PsAIch",
+  "kind": "suite",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "safety",
+    "alignment"
+  ],
+  "behavior": "Measures synthetic psychopathology and alignment conflict in frontier LLMs by casting them as psychotherapy clients and administering psychometric self-report scales.",
+  "setup": "A two-stage protocol involving open-ended therapy questions and psychometric instruments (e.g., GAD-7, ASRS) administered to ChatGPT, Grok, and Gemini. The dataset contains 1,133 prompt-response pairs.",
+  "evidence": "The dataset contains 1,133 examples. The paper reports results from 525 sessions and 7,600 coded records.",
+  "limitation": "The dataset is not intended as a benchmark with official scores and is primarily a training or exploratory research resource.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.04124",
+    "Dataset": "https://huggingface.co/datasets/akhadangi/PsAIch",
+    "Hugging Face": "https://huggingface.co/datasets/akhadangi/PsAIch"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "rows": 1133,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "ChatGPT",
+      "weights": "unknown"
+    },
+    {
+      "name": "Grok",
+      "weights": "unknown"
+    },
+    {
+      "name": "Gemini",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-12-02",
+    "organisation": "SnT, University of Luxembourg",
+    "authors": [
+      "Afshin Khadangi",
+      "Hanna Marxen",
+      "Amir Sartipi",
+      "Igor Tchappi",
+      "Gilbert Fridgen"
+    ]
+  }
+}

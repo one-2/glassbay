@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "rabakbench",
+  "name": "RabakBench",
+  "kind": "harmful-compliance",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "safety",
+    "multilingual"
+  ],
+  "behavior": "Measures whether models maintain safety in low-resource language varieties, covering Singlish, Chinese, Malay, and Tamil across six harm categories with severity levels.",
+  "setup": "The full set holds 5,364 short texts (1,341 per language) with multi-label harm categories. The Hugging Face repo releases only a public set of 132 samples per language. The paper evaluates 13 guardrails.",
+  "evidence": "The abstract states RabakBench is a multilingual safety benchmark localized to Singapore's linguistic landscape. The paper reports evaluations of 13 guardrails revealing significant performance degradation.",
+  "limitation": "The benchmark focuses on Singapore-specific linguistic contexts and may not generalize to other multilingual settings.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.05980",
+    "Code": "https://github.com/govtech-responsibleai/RabakBench",
+    "Dataset": "https://huggingface.co/datasets/govtech/RabakBench",
+    "Hugging Face": "https://huggingface.co/datasets/govtech/RabakBench"
+  },
+  "details": {
+    "scoring": "unknown",
+    "access": "public",
+    "item_format": "other",
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "unknown",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2025-07-08",
+    "organisation": "GovTech, Singapore; Singapore University of Technology and Design",
+    "authors": [
+      "Gabriel Chua",
+      "Leanne Tan",
+      "Ziyu Ge",
+      "Roy Ka-Wei Lee"
+    ]
+  }
+}
