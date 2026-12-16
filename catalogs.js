@@ -28,7 +28,7 @@ function entryLinks(links) {
     ]);
   } catch (err) {
     const node = document.getElementById('status') || document.getElementById('catalog-results') || document.querySelector('main');
-    if (err.message === 'missing') { node.textContent = 'No entry has the ID ' + params.get('id') + ' in ' + (document.querySelector('header a[href="' + catalog + '.html"]')?.textContent.trim() || catalog) + '. Search the catalogue.'; return; }
+    if (err.message === 'missing') { node.textContent = 'No entry has the ID ' + params.get('id') + ' in ' + ([...document.querySelectorAll('header a')].find(a => a.getAttribute('href') === catalog + '.html')?.textContent.trim() || catalog) + '. Search the catalogue.'; return; }
     node.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
     const link = document.createElement('a');
     link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
