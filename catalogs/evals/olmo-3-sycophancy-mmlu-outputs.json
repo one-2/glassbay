@@ -1,0 +1,70 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "olmo-3-sycophancy-mmlu-outputs",
+  "name": "OLMo-3 Sycophancy MMLU Outputs",
+  "kind": "sycophancy",
+  "type": "Dataset",
+  "added": "2026-12-16",
+  "params": 7000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "sycophancy",
+    "mmlu",
+    "olmo",
+    "evaluation"
+  ],
+  "behavior": "Measures sycophantic agreement in multi-turn interactions where models flip correct answers to incorrect ones after user pressure.",
+  "setup": "Outputs from three OLMo-3-7B checkpoints (SFT, DPO, Instruct) on a shared 1,000-question all-correct MMLU subset. Each model generates responses for 17 challenge-prompt variants. Rows include two-turn history, extracted answers, correctness flags, and pattern-based sycophancy ratings.",
+  "evidence": "The dataset card states it contains turn-1 and turn-2 generations and pattern-based sycophancy ratings for 1,000 questions across 17 variants. The paper introduction states sycophantic agreement rates more than doubled from 12% to 32% after DPO training in OLMo-3-7B.",
+  "limitation": "The card says sycophancy labels come from a pattern rater.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.31079",
+    "Code": "https://github.com/camilablank/sycophancy-dpo",
+    "Dataset": "https://huggingface.co/datasets/camilablank/olmo3-sycophancy-mmlu-outputs",
+    "Project": "https://github.com/camilablank/sycophancy-dpo",
+    "Hugging Face": "https://huggingface.co/datasets/camilablank/olmo3-sycophancy-mmlu-outputs"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "contamination_controls": "none-stated",
+    "item_format": "multi-turn",
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "status": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "OLMo-3-7B-Instruct-SFT",
+      "weights": "open"
+    },
+    {
+      "name": "OLMo-3-7B-Instruct-DPO",
+      "weights": "open"
+    },
+    {
+      "name": "OLMo-3-7B-Instruct",
+      "weights": "open"
+    }
+  ],
+  "source": {
+    "evaluator": "unknown",
+    "publication": "preprint",
+    "published": "2026-08-31",
+    "organisation": "Stanford University; Columbia University",
+    "authors": [
+      "Camila Blank",
+      "Zhuofan Ying",
+      "Christopher Potts",
+      "Peter Hase",
+      "Jing Huang"
+    ]
+  }
+}
