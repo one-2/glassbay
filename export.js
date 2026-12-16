@@ -28,7 +28,7 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  function mount(container, { all, shown, name = 'glassbay-results' }) {
+  function mount(container, { all, shown, name = 'glassbay-results', allText = 'All results' }) {
     const box = document.createElement('details');
     box.className = 'export';
     const summary = document.createElement('summary');
@@ -37,7 +37,7 @@
     menu.className = 'export-menu';
     box.append(summary, menu);
     const buttons = [];
-    for (const [scope, get, text] of [['all', all, 'All results'], ['shown', shown, 'Shown now']]) {
+    for (const [scope, get, text] of [['all', all, allText], ['shown', shown, 'Shown now']]) {
       for (const format of ['csv', 'json']) {
         const b = document.createElement('button');
         b.type = 'button';
