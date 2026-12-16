@@ -65,7 +65,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; }
   min-height: 68px;
 }
 .brand { font: 500 1.1rem var(--serif); text-decoration: none; letter-spacing: -.01em; }
-.top header nav { display: flex; gap: clamp(.8rem, 2vw, 1.6rem); overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+.top header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: clamp(.8rem, 2vw, 1.6rem); white-space: nowrap; }
 .brand { white-space: nowrap; display: inline-flex; align-items: center; gap: .45rem; }
 .brand-mark { flex: none; }
 .top header nav a { font-size: .9rem; text-decoration: none; color: var(--forest-muted); padding-block: .75rem; }
@@ -429,6 +429,15 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
   .entry dl { grid-template-columns: 1fr; gap: .6rem; }
   
   .popular-grid { grid-template-columns: 1fr; }
+}
+/* The nav wraps. Two rows fit the 68px header. Below 768px it sits under the brand, and the taller header does not stick. */
+@media (max-width: 1279px) {
+  .top header nav a { padding-block: .25rem; }
+}
+@media (max-width: 768px) {
+  .top > header { flex-wrap: wrap; row-gap: 0; padding-block: .75rem .5rem; }
+  .top header nav { flex-basis: 100%; justify-content: flex-start; }
+  body:not(.home) > .top { position: static; }
 }
 @media (max-width: 560px) {
   .top header nav .wide { display: none; }
