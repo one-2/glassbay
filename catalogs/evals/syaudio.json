@@ -35,7 +35,8 @@
   "limitation": "Component licences differ: MMAU and MMAR are CC BY-NC 4.0, while GSM8K and MMLU use MIT licences. The dataset viewer exposes only a 1,000-row preview, not the full release.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/YokyYao/SYAUDIO",
-    "Paper": "https://arxiv.org/abs/2601.23149"
+    "Paper": "https://arxiv.org/abs/2601.23149",
+    "Hugging Face": "https://huggingface.co/datasets/YokyYao/SYAUDIO"
   },
   "name": "SYAUDIO",
   "params": null,

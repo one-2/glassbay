@@ -29,7 +29,8 @@
   "license": "cc-by-4.0",
   "limitation": "Coverage is limited to one model, task and harness. Hidden-run answer keys are withheld, and the card states that no derived link has tested-cause evidence.",
   "links": {
-    "Dataset": "https://huggingface.co/datasets/zenml/mantiq-swarm-traces"
+    "Dataset": "https://huggingface.co/datasets/zenml/mantiq-swarm-traces",
+    "Hugging Face": "https://huggingface.co/datasets/zenml/mantiq-swarm-traces"
   },
   "name": "Mantiq Swarm Traces",
   "params": null,

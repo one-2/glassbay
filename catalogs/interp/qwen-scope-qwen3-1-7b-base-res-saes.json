@@ -24,7 +24,8 @@
   "limitation": "No release-specific variance-explained or downstream-loss metric is stated on the abstract page or model card. Use is subject to a Qwen-specific licence rather than a standard named open-source licence.",
   "links": {
     "Paper": "https://arxiv.org/abs/2605.11887",
-    "Weights": "https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_50"
+    "Weights": "https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_50",
+    "Hugging Face": "https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_50"
   },
   "details": {
     "site": "resid-post",

@@ -34,7 +34,8 @@
   "limitation": "Images were collected by the research team in six Californian regions, so the benchmark does not represent privacy risks worldwide. Access requires acceptance of a research-use licence and sharing Hugging Face account information.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/MomoUchi/DoxBench",
-    "Paper": "https://arxiv.org/abs/2504.19373"
+    "Paper": "https://arxiv.org/abs/2504.19373",
+    "Hugging Face": "https://huggingface.co/datasets/MomoUchi/DoxBench"
   },
   "name": "DoxBench",
   "params": null,

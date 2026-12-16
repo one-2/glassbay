@@ -22,7 +22,8 @@
   "limitation": "Training labels mix incentive-structure and role-play scenarios. The 348 original JumpReLU SAEs have zero thresholds and roughly 50% feature density; only TopK SAEs have exact L0=64.",
   "links": {
     "Paper": "https://arxiv.org/abs/2509.20393",
-    "Weights": "https://huggingface.co/Solshine/deception-behavioral-saes-saelens"
+    "Weights": "https://huggingface.co/Solshine/deception-behavioral-saes-saelens",
+    "Hugging Face": "https://huggingface.co/Solshine/deception-behavioral-saes-saelens"
   },
   "details": {
     "site": "resid-post",

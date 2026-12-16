@@ -36,7 +36,8 @@
   "limitation": "The model card tags the release as English, so performance in other languages is not established here. The abstract provides no classification benchmark scores, and the repository is gated by Meta's licence process.",
   "links": {
     "Paper": "https://arxiv.org/abs/2407.21783",
-    "Weights": "https://huggingface.co/meta-llama/Llama-Guard-3-8B"
+    "Weights": "https://huggingface.co/meta-llama/Llama-Guard-3-8B",
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-Guard-3-8B"
   },
   "name": "Llama Guard 3 8B",
   "params": 8030261248,

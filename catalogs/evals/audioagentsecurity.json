@@ -25,7 +25,8 @@
   "limitation": "The exact item count and scoring implementation are not stated on the pages read. Downloading files requires accepting Hugging Face access conditions, and the benchmark covers audio rather than text-only injection.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/Limax11/AudioAgentSecurity",
-    "Paper": "https://arxiv.org/abs/2607.28165"
+    "Paper": "https://arxiv.org/abs/2607.28165",
+    "Hugging Face": "https://huggingface.co/datasets/Limax11/AudioAgentSecurity"
   },
   "name": "AudioAgentSecurity",
   "params": null,

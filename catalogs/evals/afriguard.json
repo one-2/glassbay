@@ -38,7 +38,8 @@
   "limitation": "The authors note limited refusal evaluation and restricted linguistic coverage; the ten languages and country-grounded scenarios do not represent African language safety comprehensively.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/israel/AfriGuard",
-    "Paper": "https://arxiv.org/abs/2610.26474"
+    "Paper": "https://arxiv.org/abs/2610.26474",
+    "Hugging Face": "https://huggingface.co/datasets/israel/AfriGuard"
   },
   "name": "AfriGuard",
   "params": null,

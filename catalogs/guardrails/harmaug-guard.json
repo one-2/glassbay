@@ -20,7 +20,8 @@
   "limitation": "The model card supplies usage and a qualitative performance summary but no taxonomy, language count or detailed benchmark table; scores should therefore be checked against the full paper before deployment comparisons.",
   "links": {
     "Paper": "https://arxiv.org/abs/2410.01524",
-    "Weights": "https://huggingface.co/hbseong/HarmAug-Guard"
+    "Weights": "https://huggingface.co/hbseong/HarmAug-Guard",
+    "Hugging Face": "https://huggingface.co/hbseong/HarmAug-Guard"
   },
   "name": "HarmAug Guard",
   "params": 435063810,

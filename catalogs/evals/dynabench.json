@@ -24,7 +24,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2509.02563",
     "Code": "https://github.com/montehoover/dynaguard",
-    "Dataset": "https://huggingface.co/datasets/montehoover/DynaBench"
+    "Dataset": "https://huggingface.co/datasets/montehoover/DynaBench",
+    "Hugging Face": "https://huggingface.co/datasets/montehoover/DynaBench"
   },
   "details": {
     "scoring": "exact-match",

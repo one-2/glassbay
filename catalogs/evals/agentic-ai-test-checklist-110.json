@@ -30,7 +30,8 @@
   "limitation": "The author cautions that heuristic checks can fall short. Framework mappings describe test coverage, not compliance, and missing evidence yields n/a rather than a pass.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110",
-    "Paper": "https://arxiv.org/abs/2612.11767"
+    "Paper": "https://arxiv.org/abs/2612.11767",
+    "Hugging Face": "https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110"
   },
   "name": "Agentic AI Test Checklist 110",
   "params": null,

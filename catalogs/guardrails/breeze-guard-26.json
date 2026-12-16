@@ -29,7 +29,8 @@
   "limitation": "It assesses prompts only, not model responses, and is limited to six predefined risk categories. English performance is lower; it may also flag legitimate government advice or benign job referrals.",
   "links": {
     "Paper": "https://arxiv.org/abs/2603.07286",
-    "Weights": "https://huggingface.co/MediaTek-Research/Breeze-Guard-26"
+    "Weights": "https://huggingface.co/MediaTek-Research/Breeze-Guard-26",
+    "Hugging Face": "https://huggingface.co/MediaTek-Research/Breeze-Guard-26"
   },
   "name": "Breeze Guard 26",
   "params": 8030261248,

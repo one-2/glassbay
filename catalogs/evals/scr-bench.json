@@ -27,7 +27,8 @@
   "limitation": "Backend coverage is uneven across sub-benchmarks, and the released harness currently supports Claude Code only.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/kyle-X1e/SCR-Bench",
-    "Paper": "https://arxiv.org/abs/2606.15242"
+    "Paper": "https://arxiv.org/abs/2606.15242",
+    "Hugging Face": "https://huggingface.co/datasets/kyle-X1e/SCR-Bench"
   },
   "name": "SCR-Bench",
   "params": null,

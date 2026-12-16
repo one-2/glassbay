@@ -22,7 +22,8 @@
   "limitation": "The scenarios and legal framing are based on US court cases, so the results may not generalise to other jurisdictions or commercial contexts.",
   "links": {
     "Paper": "https://arxiv.org/abs/2611.12167",
-    "Dataset": "https://huggingface.co/datasets/GOAL-Lab/FraudBench"
+    "Dataset": "https://huggingface.co/datasets/GOAL-Lab/FraudBench",
+    "Hugging Face": "https://huggingface.co/datasets/GOAL-Lab/FraudBench"
   },
   "details": {
     "scoring": "model-graded",

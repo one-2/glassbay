@@ -25,7 +25,8 @@
   "limitation": "Results are developer-reported and the paper is under review. Training used synthetic culturally focused data rather than generic safeguard data, so performance may vary outside the evaluated languages, cultures and domains.",
   "links": {
     "Paper": "https://arxiv.org/abs/2602.01618",
-    "Weights": "https://huggingface.co/aisingapore/Qwen-SEA-Guard-4B-2602"
+    "Weights": "https://huggingface.co/aisingapore/Qwen-SEA-Guard-4B-2602",
+    "Hugging Face": "https://huggingface.co/aisingapore/Qwen-SEA-Guard-4B-2602"
   },
   "details": {
     "deployment": "open-weights",

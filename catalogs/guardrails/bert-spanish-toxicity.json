@@ -23,7 +23,8 @@
   "license": "mit",
   "limitation": "It supports Spanish text only, and its training data comes from protest-related social media, so performance on other domains is not established.",
   "links": {
-    "Weights": "https://huggingface.co/bgonzalezbustamante/bert-spanish-toxicity"
+    "Weights": "https://huggingface.co/bgonzalezbustamante/bert-spanish-toxicity",
+    "Hugging Face": "https://huggingface.co/bgonzalezbustamante/bert-spanish-toxicity"
   },
   "name": "BERT Spanish Toxicity",
   "params": 109852418,

@@ -87,6 +87,13 @@ class EntryLinks(unittest.TestCase):
         subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
 
 
+    def test_curated_link_coverage(self):
+        groups = entries()
+        curated = [e for group in groups.values() for e in group if "Hugging Face" in e["links"]]
+        self.assertEqual(len(curated), 106)
+        self.assertNotIn("Hugging Face", next(e for e in groups["interp"] if e["id"] == "atlas-alignment-llama-3-1-8b-l19-mlp")["links"])
+
+
 class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]

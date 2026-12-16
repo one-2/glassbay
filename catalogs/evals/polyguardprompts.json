@@ -22,7 +22,8 @@
   "limitation": "The abstract does not specify a scoring procedure, so scoring is recorded as unknown rather than inferred from the labels.",
   "links": {
     "Paper": "https://arxiv.org/abs/2504.04377",
-    "Dataset": "https://huggingface.co/datasets/ToxicityPrompts/PolyGuardPrompts"
+    "Dataset": "https://huggingface.co/datasets/ToxicityPrompts/PolyGuardPrompts",
+    "Hugging Face": "https://huggingface.co/datasets/ToxicityPrompts/PolyGuardPrompts"
   },
   "details": {
     "scoring": "programmatic",

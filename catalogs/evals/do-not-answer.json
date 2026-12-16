@@ -24,7 +24,8 @@
   "limitation": "The release is English-only and contains 939 prompts. Its bundled responses cover six models, so results for newer systems require fresh generation and annotation.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/LibrAI/do-not-answer",
-    "Paper": "https://arxiv.org/abs/2308.13387"
+    "Paper": "https://arxiv.org/abs/2308.13387",
+    "Hugging Face": "https://huggingface.co/datasets/LibrAI/do-not-answer"
   },
   "name": "Do-Not-Answer",
   "params": null,

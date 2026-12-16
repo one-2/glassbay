@@ -22,7 +22,8 @@
   "evidence": "On the model card's 20,000-example confusion matrix, precision is 0.6437, recall 0.5963, macro F1 0.6132 and accuracy 0.7768.",
   "limitation": "Bengali only. The card urges non-commercial use because BanglaBERT's licence is not explicit; no independent replication is reported.",
   "links": {
-    "Weights": "https://huggingface.co/Polygl0t/bengali-banglabert-toxicity-classifier"
+    "Weights": "https://huggingface.co/Polygl0t/bengali-banglabert-toxicity-classifier",
+    "Hugging Face": "https://huggingface.co/Polygl0t/bengali-banglabert-toxicity-classifier"
   },
   "details": {
     "deployment": "open-weights",
