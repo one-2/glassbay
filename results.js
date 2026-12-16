@@ -1,7 +1,20 @@
 // Cross-model results page. It reads `results` from catalogs.json and shows one metric and unit at a time, in the results viewer (results-viewer.js).
 (async () => {
   const status = document.getElementById('status');
-  const { entries, results = {} } = await fetch('catalogs.json').then(r => r.json());
+  let data;
+  try {
+    const r = await fetch('catalogs.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    data = await r.json();
+  } catch (err) {
+    status.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
+    const link = document.createElement('a');
+    link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs/_results';
+    link.textContent = 'raw data on GitHub';
+    status.append(link, '.');
+    return;
+  }
+  const { entries, results = {} } = data;
   const names = {};
   for (const [catalog, list] of Object.entries(entries)) for (const e of list) names[catalog + '/' + e.id] = e.name;
   // One record for each result, with the entry it belongs to.
@@ -36,7 +49,23 @@
     viewerApi = V.mount(viewer, list, { columns, onChange: exporter.update });
     exporter.update();
   };
-  select.addEventListener('change', draw);
+  // The selected metric lives in the URL hash (#metric=...&unit=...), so a view can be shared and Back works.
+  const keyOf = list => list[0].metric + '\u0000' + (list[0].unit || '');
+  const fromHash = () => {
+    const params = new URLSearchParams(location.hash.slice(1));
+    const key = (params.get('metric') || '') + '\u0000' + (params.get('unit') || '');
+    return groups.has(key) ? key : null;
+  };
+  const toHash = () => {
+    const [metric, unit] = select.value.split('\u0000');
+    const params = new URLSearchParams({ metric });
+    if (unit) params.set('unit', unit);
+    return '#' + params;
+  };
+  select.addEventListener('change', () => { draw(); if (location.hash !== toHash()) location.hash = toHash(); });
+  const defaultKey = select.value;
+  window.addEventListener('hashchange', () => { const key = fromHash() || defaultKey; if (key !== select.value) { select.value = key; draw(); } });
   document.getElementById('metric-pick').hidden = false;
+  select.value = fromHash() || select.value;
   draw();
 })();

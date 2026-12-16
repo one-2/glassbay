@@ -5,8 +5,6 @@
     environments: 'environments.html',
     mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
   const LIMIT = 30;
-  const input = document.getElementById('search-all');
-  const out = document.getElementById('search-results');
   let data = null;
   const el = (tag, text, cls) => {
     const node = document.createElement(tag);
@@ -14,11 +12,21 @@
     if (cls) node.className = cls;
     return node;
   };
+  const input = document.getElementById('search-all');
+  const out = document.getElementById('search-results');
+  // One hidden live region announces the count. The result list itself is not live.
+  const status = el('p', null, 'visually-hidden');
+  status.setAttribute('aria-live', 'polite');
+  out.before(status);
   // The same fields as the filter box on each catalogue page.
   const haystack = e => [e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase();
 
   async function load() {
-    if (!data) data = await (await fetch('catalogs.json')).json();
+    if (!data) {
+      const r = await fetch('catalogs.json');
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      data = await r.json();
+    }
     return data;
   }
 
@@ -28,15 +36,28 @@
     if (query) params.set('q', query); else params.delete('q');
     history.replaceState(null, '', params.size ? '?' + params : location.pathname);
     out.replaceChildren();
+    status.textContent = '';
     if (!query) return;
-    const { spec, entries } = await load();
+    let loaded;
+    try { loaded = await load(); } catch (err) {
+      const note = el('p', 'The data did not load (' + err.message + '). Try again, or read the ');
+      const link = el('a', 'raw data on GitHub');
+      link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
+      note.append(link, '.');
+      out.replaceChildren(note);
+      return;
+    }
+    const { spec, entries } = loaded;
     if (query !== input.value.trim()) return;
     const needle = query.toLowerCase();
     const hits = [];
     for (const [catalog, group] of Object.entries(entries)) {
       for (const entry of group) if (haystack(entry).includes(needle)) hits.push([catalog, entry]);
     }
-    out.append(el('p', hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries', 'search-count'));
+    const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
+    status.textContent = hits.length ? countText : 'No matches';
+    if (!hits.length) { out.append(el('p', 'No matches for "' + query + '". Try fewer or different words.', 'search-count')); return; }
+    out.append(el('p', countText, 'search-count'));
     const list = el('ul', null, 'search-list');
     for (const [catalog, entry] of hits.slice(0, LIMIT)) {
       const item = el('li');
@@ -73,7 +94,7 @@
     if (!popularity) return;
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
-    const NAMES = { evals: 'Evals', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Datasets',
+    const NAMES = { evals: 'Evaluations', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Datasets',
       environments: 'Environments', mitigations: 'Mitigations', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
     const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
     const draw = which => {
@@ -105,7 +126,21 @@
     document.getElementById('popular').hidden = false;
   }).catch(() => {});
 
-  input.addEventListener('input', render);
+  // Debounce typing. Arrow keys move between the search box and the result links.
+  let timer = null;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(render, 150); });
+  const links = () => [...out.querySelectorAll('.search-list a')];
+  input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown' && links().length) { e.preventDefault(); links()[0].focus(); }
+  });
+  out.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    const all = links(), i = all.indexOf(document.activeElement);
+    if (i < 0) return;
+    e.preventDefault();
+    if (e.key === 'ArrowDown') all[Math.min(i + 1, all.length - 1)].focus();
+    else if (i === 0) input.focus(); else all[i - 1].focus();
+  });
   input.form.addEventListener('submit', e => e.preventDefault());
   input.value = new URLSearchParams(location.search).get('q') || '';
   if (input.value) render();

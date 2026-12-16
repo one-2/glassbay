@@ -14,10 +14,22 @@ function entryLinks(links) {
     if (cls) node.className = cls;
     return node;
   };
-  const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = await Promise.all([
-    fetch('catalogs.json').then(r => r.json()),
-    fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
-  ]);
+  let loaded;
+  try {
+    loaded = await Promise.all([
+      fetch('catalogs.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+      fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
+    ]);
+  } catch (err) {
+    const node = document.getElementById('status') || document.getElementById('catalog-results') || document.querySelector('main');
+    node.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
+    const link = document.createElement('a');
+    link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
+    link.textContent = 'raw data on GitHub';
+    node.append(link, '.');
+    return;
+  }
+  const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = loaded;
   const params = new URLSearchParams(location.search);
   const $status = text => { const node = document.getElementById('status') || document.getElementById('catalog-results'); node.textContent = text; };
   // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
@@ -87,7 +99,14 @@ function entryLinks(links) {
     Unknown: '<circle cx="8" cy="8" r="5.5"/><path d="M6.2 6.4a1.9 1.9 0 1 1 2.6 1.8c-.5.3-.8.6-.8 1.2M8 11.6v.2"/>',
     any: '<circle cx="8" cy="8" r="5.5" stroke-dasharray="2 2.4"/>'
   };
-  const svg = name => '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + SVG[name] + '</svg>';
+  // Only icon markup that this file builds from its own fixed glyphs goes into innerHTML. Data never does.
+  const TRUSTED_ICONS = new Set();
+  const wrapIcon = inner => {
+    const markup = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + '</svg>';
+    TRUSTED_ICONS.add(markup);
+    return markup;
+  };
+  const svg = name => wrapIcon(SVG[name]);
 
   // Sidebar glyphs for kinds, modalities and data formats, in the same line style as the chips above.
   // A value with no glyph keeps its emoji (kinds) or a letter.
@@ -600,8 +619,8 @@ function entryLinks(links) {
         input.value = value;
         input.checked = value === state[filter.key];
         let ico;
-        if (!(icon && icon.startsWith('<svg')) && ICONS[value]) icon = '<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[value] + '</svg>';
-        if (icon && icon.startsWith('<svg')) { ico = el('b', null, 'ico'); ico.innerHTML = icon; }
+        if (!(icon && TRUSTED_ICONS.has(icon)) && Object.hasOwn(ICONS, value)) icon = wrapIcon(ICONS[value]);
+        if (icon && TRUSTED_ICONS.has(icon)) { ico = el('b', null, 'ico'); ico.innerHTML = icon; }
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);
         const txt = el('span', text + ' ', 'txt');

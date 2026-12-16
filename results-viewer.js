@@ -29,12 +29,17 @@
     { id: 'source', name: 'Source', text: r => (r.source.name || 'Source') + ' · ' + r.locator, link: r => r.source.url },
   ];
 
+  // Links come from data. Only http and https URLs become hrefs.
+  const safeUrl = url => { try { return /^https?:$/.test(new URL(url, location.href).protocol) ? url : null; } catch { return null; } };
+
+  const describe = r => (r.entry ? r.entry.name + ', ' : '') + r.model.name + ', ' + r.metric + ' ' + valueText(r);
+
   function detailPanel(r, columns) {
     const dl = el('dl', null, 'result-detail-list');
     const add = (name, value, url) => {
       if (value == null || value === '') return;
       const dd = el('dd');
-      if (url) { const a = el('a', value); a.href = url; dd.append(a); } else dd.textContent = value;
+      if (safeUrl(url)) { const a = el('a', value); a.href = safeUrl(url); dd.append(a); } else dd.textContent = value;
       dl.append(el('dt', name), dd);
     };
     for (const c of columns) add(c.name, c.text(r), c.link && c.link(r));
@@ -59,6 +64,9 @@
     const host = el('div', null, 'rv-grid');
     const detail = el('section', null, 'rv-detail');
     detail.hidden = true;
+    detail.tabIndex = -1;
+    detail.setAttribute('aria-label', 'Result detail');
+    let opener = null;
     root.append(filters, count, host, detail);
     container.append(root);
 
@@ -75,11 +83,11 @@
       name: c.name,
       sort: { compare: c.sort ? (a, b) => byNumber(a.key, b.key) : (a, b) => String(a.key).localeCompare(String(b.key)) },
       attributes: c.num ? { class: 'gridjs-td num' } : undefined,
-      formatter: cell => cell.url ? gridjs.h('a', { href: cell.url }, cell.text) : cell.text,
+      formatter: cell => safeUrl(cell.url) ? gridjs.h('a', { href: cell.url }, cell.text) : cell.text,
     }));
     gridColumns.push({
       id: 'detail', name: 'Detail', sort: false,
-      formatter: index => gridjs.h('button', { type: 'button', class: 'rv-open', onClick: () => show(records[index]) }, 'Detail'),
+      formatter: index => gridjs.h('button', { type: 'button', class: 'rv-open', 'aria-label': 'Detail: ' + describe(records[index]), 'data-record': index, onClick: () => show(records[index]) }, 'Detail'),
     });
 
     const grid = new gridjs.Grid({
@@ -92,14 +100,21 @@
     grid.render(host);
 
     function show(r) {
+      opener = document.activeElement && document.activeElement.classList.contains('rv-open') ? document.activeElement : null;
       detail.replaceChildren();
       const close = el('button', 'Close', 'rv-close');
       close.type = 'button';
-      close.onclick = () => { detail.hidden = true; };
+      close.onclick = () => {
+        detail.hidden = true;
+        // Return focus to the row's Detail button. If the grid redrew the row, fall back to the table.
+        const back = opener && opener.isConnected ? opener : host.querySelector('[data-record="' + records.indexOf(r) + '"]') || host.querySelector('button, a');
+        if (back) back.focus();
+      };
       const head = el('div', null, 'rv-detail-head');
       head.append(el('h3', r.model.name + ' · ' + r.metric), close);
       detail.append(head, detailPanel(r, columns));
       detail.hidden = false;
+      detail.focus();
     }
 
     function refresh() {

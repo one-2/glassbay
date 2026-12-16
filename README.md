@@ -4,7 +4,7 @@ Eight catalogues for AI safety research. Each has a page on the site. The [home 
 
 | Page | Catalogue key | Holds |
 | --- | --- | --- |
-| [Evals](https://www.stelliott.online/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behaviour |
+| [Evaluations](https://www.stelliott.online/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behaviour |
 | [Guardrails](https://www.stelliott.online/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
 | [Interpretability](https://www.stelliott.online/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
 | [Datasets](https://www.stelliott.online/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
