@@ -604,7 +604,10 @@ function entryLinks(links) {
       if (options.length < 2) continue;
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
       const section = el('section', null, 'facet');
-      const title = el('h2', filter.title + ' ', 'facet-title');
+      // Not a heading: a heading before the page h1 breaks the heading order.
+      const title = el('div', filter.title + ' ', 'facet-title');
+      title.id = 'facet-' + filter.key;
+      section.setAttribute('aria-labelledby', title.id);
       if (filter.note) {
         const note = el('span', '?', 'info');
         note.tabIndex = 0;
@@ -688,7 +691,7 @@ function entryLinks(links) {
     }
     $('catalog-params').hidden = !useParams;
     $('catalog-rows').hidden = !useRows;
-    $('catalog-rows').querySelector('h2').textContent = nice(UNIT);
+    $('catalog-rows').querySelector('.facet-title').textContent = nice(UNIT);
     side.scrollTop = scrolled;
     if (focused) box.querySelector(`input[name="${focused[0]}"][value="${CSS.escape(focused[1])}"]`)?.focus();
   }

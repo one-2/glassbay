@@ -26,6 +26,11 @@
   const groups = new Map();
   for (const r of records) groups.set(groupKey(r), [...(groups.get(groupKey(r)) || []), r]);
   const label = list => list[0].metric + (list[0].unit ? ' (' + list[0].unit + ')' : '') + ' · ' + list.length;
+  // "higher is better" or "lower is better" when every record of the group says the same. Else empty.
+  const directionOf = list => {
+    const set = new Set(list.map(r => r.higher_is).filter(Boolean));
+    return set.size === 1 && list.every(r => r.higher_is) ? ({ better: 'higher is better', worse: 'lower is better' })[[...set][0]] || '' : '';
+  };
   const ordered = [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
 
   const entryUrl = key => { const [c, id] = key.split('/'); return 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id); };
@@ -40,12 +45,12 @@
   const exporter = Export.mount(document.getElementById('export'), { all: () => records, shown: () => viewerApi ? viewerApi.shown() : [], name: 'glassbay-results' });
   const select = document.getElementById('metric');
   const viewer = document.getElementById('viewer');
-  ordered.forEach(([key, list], i) => { const o = document.createElement('option'); o.value = key; o.textContent = label(list); select.append(o); });
+  ordered.forEach(([key, list], i) => { const o = document.createElement('option'); o.value = key; o.textContent = label(list) + (directionOf(list) ? ' · ' + directionOf(list) : ''); select.append(o); });
   const draw = () => {
     viewer.replaceChildren();
     const list = groups.get(select.value);
     const papers = new Set(list.map(r => r.source.url)).size;
-    status.textContent = list.length + (list.length === 1 ? ' result' : ' results') + ' from ' + papers + (papers === 1 ? ' paper' : ' papers') + ' for ' + label(list).split(' · ')[0] + '. ' + groups.size + ' metric and unit pairs in all.';
+    status.textContent = list.length + (list.length === 1 ? ' result' : ' results') + ' from ' + papers + (papers === 1 ? ' paper' : ' papers') + ' for ' + label(list).split(' · ')[0] + (directionOf(list) ? ' (' + directionOf(list) + ')' : '') + '. ' + groups.size + ' metric and unit pairs in all.';
     viewerApi = V.mount(viewer, list, { columns, onChange: exporter.update });
     exporter.update();
   };

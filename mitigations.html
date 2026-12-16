@@ -23,8 +23,8 @@
       <button type="button" id="filters-toggle" class="filters-toggle" aria-expanded="false" aria-controls="catalog-filters">Filters</button>
       <form id="catalog-filters" role="search">
         <div id="dynamic-filters"></div>
-        <section class="facet" id="catalog-params" hidden><h2 class="facet-title">Parameters</h2><div id="params-slider"></div></section>
-        <section class="facet" id="catalog-rows" hidden><h2 class="facet-title">Rows</h2><div id="rows-slider"></div></section>
+        <section class="facet" id="catalog-params" hidden aria-labelledby="catalog-params-title"><div class="facet-title" id="catalog-params-title">Parameters</div><div id="params-slider"></div></section>
+        <section class="facet" id="catalog-rows" hidden aria-labelledby="catalog-rows-title"><div class="facet-title" id="catalog-rows-title">Rows</div><div id="rows-slider"></div></section>
         <button type="button" class="linkish" data-reset>Clear all filters</button>
       </form>
     </aside>
@@ -32,11 +32,11 @@
       <div class="results-head">
         <h1 id="collection">All mitigations</h1>
         <p id="catalog-count" role="status" aria-live="polite">…</p>
-        <label class="sortby"><span>Sort:</span>
-          <select id="sort" form="catalog-filters" aria-label="Sort by"></select>
+        <label class="sortby"><span>Sort by</span>
+          <select id="sort" form="catalog-filters"></select>
         </label>
         <label class="namefilter">
-          <span class="sr">Filter by name</span>
+          <span class="sr">Search by name, tag or description</span>
           <input type="search" id="q" form="catalog-filters" placeholder="Search by name, tag or description">
         </label>
       </div>
@@ -48,6 +48,7 @@
 <footer class="wrap">
     <p>This site is a work-in-progress and labels may be inaccurate.</p>
     <nav aria-label="Footer">
+      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogues/mitigations.md">Catalogue spec</a>
       <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/one-2/glassbay">GitHub</a>
