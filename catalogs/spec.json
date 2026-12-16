@@ -1346,6 +1346,13 @@
           "url": "https://theaidigest.org/village",
           "note": "Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written.",
           "review": "human"
+        },
+        {
+          "id": "las-survey",
+          "kind": "html",
+          "url": "https://largeagentsystems.org/survey",
+          "note": "LargeAgentSystems.org paper survey (MIT licence; daily 06:00 UTC Airtable sync in Gigascale-Labs/las-largeagentsystems.org; 90 canon and 15 transfer entries reviewed 2026-12-16). Added 4 qualifying environments.",
+          "review": "human"
         }
       ]
     },

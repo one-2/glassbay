@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "agentscope",
+  "name": "AgentScope",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "multi-agent",
+    "social simulation",
+    "MCP",
+    "Python"
+  ],
+  "behavior": "Multi-agent platform providing actor-based distributed execution, message passing, tool sandboxes and web monitoring for building and running large-scale agent simulations and applications.",
+  "setup": "Developers compose ReAct, team-delegation or simulation agents in Python with configurable models, memory, MCP tools and optional human interaction until a user-defined workflow or step limit finishes.",
+  "evidence": "The large-scale simulation paper (2024-07-25, checked 2026-12-16) reports distributed actor simulations up to 10,000 agents, and the AgentScope 1.0 repository (updated 2026-12-16) adds FastAPI serving and sandbox execution. Discovered via the LargeAgentSystems.org survey.",
+  "limitation": "It is a general platform rather than a single fixed simulation scenario; users define their own environment rules and stop conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.17789",
+    "Code": "https://github.com/agentscope-ai/agentscope",
+    "Project": "https://docs.agentscope.io/",
+    "Source": "https://largeagentsystems.org/survey"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "http-api",
+      "mcp",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "none",
+    "human_players": "optional",
+    "languages": [
+      "Python"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Xuchen Pan",
+      "Dawei Gao",
+      "Yuexiang Xie",
+      "Yushuo Chen",
+      "Zhewei Wei",
+      "Yaliang Li",
+      "Bolin Ding",
+      "Ji-Rong Wen",
+      "Jingren Zhou"
+    ],
+    "organisation": "Alibaba Group",
+    "published": "2024-07-25",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-16"
+}
