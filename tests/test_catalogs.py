@@ -525,6 +525,38 @@ class Vendor(unittest.TestCase):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
+class AssetVersions(unittest.TestCase):
+    """GB 140: every local .js, .css and .json reference carries ?v=<build id>, so new HTML never loads old files."""
+
+    def test_references_carry_one_build_id_that_follows_the_content(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            ids = set()
+            for page in (*out.glob("*.html"), *out.glob("*.js")):
+                text = page.read_text()
+                ids |= set(re.findall(r"\?v=([0-9a-f]{10})\b", text))
+                for ref in re.findall(r'(?:src|href)="([^"#:]+\.(?:js|css))[^"]*"', text):
+                    self.assertIn("?v=", re.search(r'(?:src|href)="(%s[^"]*)"' % re.escape(ref), text)[1], f"{page.name}: {ref}")
+            self.assertEqual(len(ids), 1, ids)
+            (out / "style.css").write_text("x{}")
+            self.assertNotEqual(build.build_id(out), ids.pop())
+
+    def test_edge_inputs(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            self.assertEqual(len(build.build_id(out)), 10)  # empty folder
+            self.assertEqual(build.add_versions(out), build.build_id(out))  # zero files to rewrite
+            (out / "a.js").write_text("load('a.js'); load('missing.js'); fetch('catalogs.json'")  # unclosed, missing file
+            (out / "p.html").write_text('<script src="a.js"></script> {{ <|im_end|> "a.js')
+            build.add_versions(out)
+            self.assertIn("'a.js?v=", (out / "a.js").read_text())
+            self.assertIn("'missing.js'", (out / "a.js").read_text())
+            self.assertIn("<|im_end|>", (out / "p.html").read_text())
+
+
 class SiteCatalogues(unittest.TestCase):
     """GB 2, 3 and 4: the site shows every catalogue. A catalogue with "site": false stays off the site."""
     ADDED = ("mitigations", "taxonomies", "modelcards")

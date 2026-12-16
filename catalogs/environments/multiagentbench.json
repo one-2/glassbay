@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "multiagentbench",
+  "name": "MultiAgentBench",
+  "kind": "communication-testbed",
+  "type": "Swarm",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent swarm",
+    "multi-agent",
+    "benchmark",
+    "Python"
+  ],
+  "behavior": "Evaluates LLM-based multi-agent systems in task-solving and simulation scenarios. It scores task completion and the quality of collaboration and competition with milestone-based indicators.",
+  "setup": "The MARBLE framework supports star, chain, tree and graph coordination protocols, group discussion and cognitive planning. Scenarios range from collaborative coding to gaming.",
+  "evidence": "The paper (arXiv 2503.01935, ACL 2025) reports that gpt-4o-mini reaches the highest average task score, graph structure performs best among protocols in the research scenario, and cognitive planning raises milestone achievement by 3%.",
+  "limitation": "I read the abstract and search excerpts, not the tables, so I give no n or spread. The tested models are from 2024 and early 2025. I did not check the licence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.01935",
+    "Code": "https://github.com/MultiagentBench/MARBLE"
+  },
+  "details": {
+    "interface": [
+      "other"
+    ],
+    "runtime": "unknown",
+    "scoring": "built-in-metrics"
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Kunlun Zhu",
+      "Hongyi Du",
+      "Zhaochen Hong",
+      "Xiaocheng Yang",
+      "Shuyi Guo",
+      "Zhe Wang",
+      "Zhenhailong Wang",
+      "Cheng Qian",
+      "Xiangru Tang",
+      "Heng Ji",
+      "Jiaxuan You"
+    ],
+    "published": "2025-03-03",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  }
+}
