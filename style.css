@@ -1,35 +1,50 @@
 :root {
   color-scheme: light dark;
-  --paper: #f4f8f7;
+  /* Primer-style neutral theme (GA 41). Tokens follow GitHub Primer (MIT): canvas, subtle, border, fg, muted, accent. */
+  --paper: #ffffff;
   --surface: #ffffff;
-  --ink: #0f2a2e;
-  --muted: #4b6669;
-  --line: #d3e2e0;
-  --accent: #c4402a;
-  --mark: #fbe3d6;
-  --forest: #0d3d44;
-  --forest-ink: #eef7f5;
-  --forest-muted: #9cc3c0;
-  --forest-line: #23595f;
-  --disc: #7fd1c3;
-  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --sans: "Instrument Sans", system-ui, sans-serif;
-  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --subtle: #f6f8fa;
+  --ink: #1f2328;
+  --muted: #59636e;
+  --line: #d1d9e0;
+  --accent: #0969da;
+  --mark: #ddf4ff;
+  --sel: #0969da;
+  --sel-ink: #ffffff;
+  --go: #1a7f37;
+  --warn-bg: #fbf3d5;
+  --warn-line: #c9a227;
+  --warn-ink: #4a3b00;
+  --forest: #1f2328;
+  --forest-ink: #ffffff;
+  --forest-muted: #d1d9e0;
+  --forest-line: #3d444d;
+  --disc: #4493f8;
+  --serif: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #08191c;
-    --surface: #0f2428;
-    --ink: #e3efed;
-    --muted: #93aeab;
-    --line: #1f3a3e;
-    --accent: #ff8a70;
-    --mark: #3a2a22;
-    --forest: #0c3238;
-    --forest-line: #22545a;
-    --forest-ink: #eef7f5;
-    --forest-muted: #9cc3c0;
-    --disc: #7fd1c3;
+    --paper: #0d1117;
+    --surface: #0d1117;
+    --subtle: #151b23;
+    --ink: #e6edf3;
+    --muted: #9198a1;
+    --line: #3d444d;
+    --accent: #4493f8;
+    --mark: #14233b;
+    --sel: #1f6feb;
+    --sel-ink: #ffffff;
+    --go: #238636;
+    --warn-bg: #2d2400;
+    --warn-line: #9e6a03;
+    --warn-ink: #f2e6b0;
+    --forest: #010409;
+    --forest-line: #3d444d;
+    --forest-ink: #f0f6fc;
+    --forest-muted: #9198a1;
+    --disc: #4493f8;
   }
 }
 
@@ -621,7 +636,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 /* External links get a small up-right arrow. */
 a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .85em; text-decoration: none; display: inline-block; }
 
-.results-warning { margin: 0 0 .7rem; padding: .5rem .7rem; border: 1px solid #c9a227; background: #fbf3d5; color: #4a3b00; border-radius: 6px; font-size: .85rem; }
+.results-warning { margin: 0 0 .7rem; padding: .5rem .7rem; border: 1px solid var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); border-radius: 6px; font-size: .85rem; }
 .results-warning a { color: inherit; }
 
 /* Results viewer: vendored Grid.js (vendor/gridjs) with the site colours. */
@@ -685,3 +700,29 @@ a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .8
 .export-menu button { font: inherit; text-align: left; color: var(--ink); background: none; border: 0; border-radius: 6px; padding: .3rem .5rem; cursor: pointer; }
 .export-menu button:hover { background: var(--line); }
 .export-bar { margin: .5rem 0; }
+
+/* Primer-style component details (GA 41). Layout and markup are unchanged. */
+.brand { font-weight: 600; letter-spacing: 0; }
+.top header nav a { font-weight: 600; font-size: .85rem; }
+.chip, .entry, .tags button, .links a, .result-chip, input, select, .namefilter input, .button, button { border-radius: 6px; }
+.entry { box-shadow: none; padding: 0; background: var(--surface); }
+.entry > * { margin-inline: .9rem; }
+.entry > .entry-head { margin: 0; padding: .55rem .9rem; background: var(--subtle); border-bottom: 1px solid var(--line); border-radius: 6px 6px 0 0; }
+.entry > :last-child { margin-bottom: .8rem; }
+.entry:hover { border-color: var(--muted); }
+h1 { font: 600 1.25rem/1.2 var(--sans); }
+h3 { font: 600 .95rem/1.3 var(--sans); }
+h3 a { color: var(--accent); }
+.facet-title { font-weight: 600; color: var(--ink); }
+.result-chip, .chip .n { border-radius: 2em; }
+.chip:has(input:checked), .chip[aria-pressed=true], .tags button[aria-pressed=true], .group-toggle[aria-pressed=true], .popular-filter button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
+.chip:has(input:checked) .n, .chip[aria-pressed=true] .n { color: var(--sel-ink); }
+.chip:has(input:checked) .ico, .chip[aria-pressed=true] .ico { color: var(--sel-ink); }
+.links a:first-child, .grid td.links a:first-child { background: var(--go); border-color: var(--go); color: #ffffff; }
+.links a { font-family: var(--sans); text-transform: none; letter-spacing: 0; font-weight: 600; font-size: .78rem; }
+.check input { accent-color: var(--sel); }
+.sidebar { scrollbar-color: var(--muted) var(--paper); }
+.top .results-link, .hero .results-link { color: var(--forest-muted); border-color: var(--forest-line); }
+.top .results-link:hover, .hero .results-link:hover { color: var(--forest-ink); border-color: var(--forest-ink); }
+select { background: var(--surface); color: var(--ink); }
+.export-menu button:hover { color: var(--ink); }
