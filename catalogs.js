@@ -349,6 +349,7 @@ function entryLinks(links) {
     article.id = entry.id;
     const head = el('div', null, 'entry-head');
     const heading = el(full ? 'h1' : 'h3');
+    if (!full) heading.setAttribute('aria-level', '2'); // the page has no h2 before the cards
     const permalink = el('a', entry.name);
     permalink.href = entryUrl(catalog, entry.id);
     heading.append(permalink);
