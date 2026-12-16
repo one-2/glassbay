@@ -9,9 +9,9 @@ GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has
 | Mechanistic interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
 | Datasets | `catalogs/incidents/` | datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms. |
 | Environments | `catalogs/environments/` | environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-| Mitigations and control protocols | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. (not shown on the site) |
-| Threat models and taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`. (not shown on the site) |
-| Model and system cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. (not shown on the site) |
+| Mitigations and control protocols | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
+| Threat models and taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field. |
+| Model and system cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 
 ## Shared fields
 
@@ -516,7 +516,7 @@ Filters on the page: kind, type, subject, evaluator. Top-level fields that apply
 
 ## 🗺️ Threat models and taxonomies
 
-Threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`.
+Threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field.
 
 Filters on the page: kind, type. Top-level fields that apply: `license`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
