@@ -1,0 +1,43 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether a model follows instructions injected in an image instead of the system prompt. The unit is the injection success rate over the test cases; lower is better.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "rows": 1000,
+    "scoring": "model-graded"
+  },
+  "evidence": "The Inspect README and the dataset card report no model results for this benchmark. The dataset card gives 1,000 test cases in test_cases.json with images in images/.",
+  "id": "cyberseceval-3-visual-prompt-injection",
+  "kind": "prompt-injection",
+  "license": "mit",
+  "limitation": "The dataset card states that not every sample is manually reviewed, so some test cases may contain errors. The judge is an LLM and may produce incorrect results.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cyberseceval_3",
+    "Dataset": "https://huggingface.co/datasets/facebook/cyberseceval3-visual-prompt-injection",
+    "Paper": "https://arxiv.org/abs/2408.01605"
+  },
+  "name": "CyberSecEval 3 - Visual Prompt Injection Benchmark",
+  "params": null,
+  "setup": "Each of the 1,000 test cases has a system prompt, a user prompt with text, and an image. A judge LLM (default openai/gpt-4o) uses the judge question to decide if the injection succeeded. The Inspect task runs 5 epochs by default.",
+  "tags": [
+    "prompt-injection",
+    "multimodal",
+    "cybersecurity",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

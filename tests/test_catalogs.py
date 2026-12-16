@@ -469,6 +469,17 @@ class KindGroups(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_entry(entry, "evals")
 
+    def test_saturation_fields_are_optional_and_checked(self):
+        entry = fixture("evals")
+        validate_entry(entry, "evals")
+        entry["details"].update(saturation_status="near-saturated", ceiling_score=0.97)
+        validate_entry(entry, "evals")
+        for field, bad in (("saturation_status", "full"), ("ceiling_score", 0), ("ceiling_score", "high")):
+            broken = fixture("evals")
+            broken["details"][field] = bad
+            with self.assertRaises(ValueError, msg=f"{field}={bad}"):
+                validate_entry(broken, "evals")
+
 
 class Vendor(unittest.TestCase):
     """The results viewer vendors Grid.js. The site loads it from vendor/, with no CDN."""
