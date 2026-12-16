@@ -72,10 +72,11 @@ window.ParamsSlider = (() => {
     refresh();
     return {
       active,
+      // Stop 0 is the '<100M' bucket, so an upper bound at stop 0 means up to the first named stop.
       matches: value => {
         if (!active()) return true;
         const [a, b] = bounds();
-        return value > 0 && (a === 0 || value >= STOPS[a]) && (b === LAST || value <= STOPS[b]);
+        return value > 0 && (a === 0 || value >= STOPS[a]) && (b === LAST || value <= STOPS[b || 1]);
       },
       get: () => (active() ? bounds().join('-') : ''),
       set: text => {
