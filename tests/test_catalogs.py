@@ -65,10 +65,34 @@ class Entries(unittest.TestCase):
             if len(hub) > 1 and not entry["base_model"]:
                 self.assertEqual(hub, set(entry["details"].get("other_models", [])), entry["id"])
 
+    def test_explicit_hugging_face_item_link(self):
+        entry = self.mutate("evals", lambda e: e["links"].update({"Hugging Face": "https://huggingface.co/datasets/org/item"}))
+        validate_entry(entry, "evals")
+        entry["links"]["Hugging Face"] = "https://example.org/item"
+        with self.assertRaises(ValueError):
+            validate_entry(entry, "evals")
+
     def test_base_url_must_be_null_without_base_model(self):
         entry = self.mutate("evals", lambda e: e.update(base_model=None, base_model_url="https://platform.openai.com/docs/models/gpt-4o"))
         with self.assertRaises(ValueError):
             validate_entry(entry, "evals")
+
+
+class EntryLinks(unittest.TestCase):
+    def test_explicit_item_and_supporting_links(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
+
+
+    def test_curated_link_coverage(self):
+        groups = entries()
+        curated = [e for group in groups.values() for e in group if "Hugging Face" in e["links"]]
+        self.assertEqual(len(curated), 105)
+        self.assertNotIn("Hugging Face", next(e for e in groups["incidents"] if e["id"] == "qwen-investigation-traces")["links"])
+        self.assertNotIn("Hugging Face", next(e for e in groups["interp"] if e["id"] == "atlas-alignment-llama-3-1-8b-l19-mlp")["links"])
 
 
 class Spec(unittest.TestCase):

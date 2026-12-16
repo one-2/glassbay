@@ -23,7 +23,8 @@
   "evidence": "The model card reports cross-policy generalisation and retained VQA capability, but gives no benchmark scores or denominators.",
   "limitation": "Judgements are policy-dependent; the card warns against using the model as the sole production safety arbiter without human oversight.",
   "links": {
-    "Weights": "https://huggingface.co/tyodd/SafeGuard-VL-RL"
+    "Weights": "https://huggingface.co/tyodd/SafeGuard-VL-RL",
+    "Hugging Face": "https://huggingface.co/tyodd/SafeGuard-VL-RL"
   },
   "details": {
     "deployment": "open-weights",

@@ -25,7 +25,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2602.07954",
     "Weights": "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.1",
-    "Project": "https://guard.bielik.ai"
+    "Project": "https://guard.bielik.ai",
+    "Hugging Face": "https://huggingface.co/speakleash/Bielik-Guard-0.1B-v1.1"
   },
   "details": {
     "deployment": "open-weights",

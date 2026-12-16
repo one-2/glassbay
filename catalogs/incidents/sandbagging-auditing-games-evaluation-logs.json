@@ -26,7 +26,8 @@
   "links": {
     "Code": "https://github.com/AI-Safety-Institute/sandbagging_auditing_games",
     "Dataset": "https://huggingface.co/datasets/sandbagging-games/evaluation_logs",
-    "Paper": "https://arxiv.org/abs/2512.07810"
+    "Paper": "https://arxiv.org/abs/2512.07810",
+    "Hugging Face": "https://huggingface.co/datasets/sandbagging-games/evaluation_logs"
   },
   "name": "Sandbagging Auditing Games Evaluation Logs",
   "params": null,

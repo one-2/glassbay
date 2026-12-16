@@ -28,7 +28,8 @@
   "license": "cc-by-sa-3.0",
   "limitation": "Outputs are calibrated for Roblox voice chat. Prediction accuracy may degrade for segments longer than the ideal length.",
   "links": {
-    "Weights": "https://huggingface.co/Roblox/voice-safety-classifier-v2"
+    "Weights": "https://huggingface.co/Roblox/voice-safety-classifier-v2",
+    "Hugging Face": "https://huggingface.co/Roblox/voice-safety-classifier-v2"
   },
   "name": "Roblox Voice Safety Classifier v2",
   "params": 120209526,

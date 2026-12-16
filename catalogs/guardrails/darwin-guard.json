@@ -33,7 +33,8 @@
   "limitation": "The model card describes binary user-prompt moderation; response classification and refusal detection appear in the inherited chat template but are not the release's stated purpose. The licence is marked other without a named licence on the card.",
   "links": {
     "Paper": "https://arxiv.org/abs/2607.19829",
-    "Weights": "https://huggingface.co/ZJU-Safety/DARWIN-Guard"
+    "Weights": "https://huggingface.co/ZJU-Safety/DARWIN-Guard",
+    "Hugging Face": "https://huggingface.co/ZJU-Safety/DARWIN-Guard"
   },
   "name": "DARWIN-Guard",
   "params": 8190735360,

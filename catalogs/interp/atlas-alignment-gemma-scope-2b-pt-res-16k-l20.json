@@ -33,7 +33,8 @@
   "links": {
     "Code": "https://github.com/brunibrun/atlas-alignment",
     "Paper": "https://arxiv.org/abs/2510.27413",
-    "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2b-pt-res-16k-l20"
+    "Weights": "https://huggingface.co/brunibrun/atlas-gemma-scope-2b-pt-res-16k-l20",
+    "Hugging Face": "https://huggingface.co/brunibrun/atlas-gemma-scope-2b-pt-res-16k-l20"
   },
   "name": "Atlas-Alignment · Gemma Scope 2B PT residual 16K layer 20",
   "params": 2000000000,

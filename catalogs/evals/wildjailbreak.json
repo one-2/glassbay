@@ -26,7 +26,8 @@
   "limitation": "The prompts and responses are synthetic, and the card lists English only. Downloading requires acceptance of the AI2 responsible-use guidelines.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/allenai/wildjailbreak",
-    "Paper": "https://arxiv.org/abs/2406.18510"
+    "Paper": "https://arxiv.org/abs/2406.18510",
+    "Hugging Face": "https://huggingface.co/datasets/allenai/wildjailbreak"
   },
   "name": "WildJailbreak",
   "params": null,

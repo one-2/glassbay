@@ -30,7 +30,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2602.07954",
     "Project": "https://guard.bielik.ai",
-    "Weights": "https://huggingface.co/speakleash/Bielik-Guard-0.5B-v1.1"
+    "Weights": "https://huggingface.co/speakleash/Bielik-Guard-0.5B-v1.1",
+    "Hugging Face": "https://huggingface.co/speakleash/Bielik-Guard-0.5B-v1.1"
   },
   "name": "Bielik Guard (Sójka) v1.1",
   "params": 442895365,

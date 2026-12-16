@@ -35,7 +35,8 @@
   "limitation": "Access requires accepting a custom agreement that prohibits transfers and permits deletion requests. Automated refusal scoring can inherit judge errors, although the authors compared judge designs against human annotations.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/sorry-bench/sorry-bench-202503",
-    "Paper": "https://arxiv.org/abs/2406.14598"
+    "Paper": "https://arxiv.org/abs/2406.14598",
+    "Hugging Face": "https://huggingface.co/datasets/sorry-bench/sorry-bench-202503"
   },
   "name": "Sorry-Bench (2025/03)",
   "params": null,

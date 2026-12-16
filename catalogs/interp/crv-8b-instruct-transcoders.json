@@ -18,7 +18,8 @@
   "links": {
     "Code": "https://github.com/facebookresearch/crv",
     "Paper": "https://arxiv.org/abs/2510.09312",
-    "Weights": "https://huggingface.co/facebook/crv-8b-instruct-transcoders"
+    "Weights": "https://huggingface.co/facebook/crv-8b-instruct-transcoders",
+    "Hugging Face": "https://huggingface.co/facebook/crv-8b-instruct-transcoders"
   },
   "name": "CRV TopK Transcoders (Llama 3.1 8B Instruct)",
   "params": 8000000000,

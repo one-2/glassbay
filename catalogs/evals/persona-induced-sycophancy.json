@@ -23,7 +23,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2604.10733",
     "Dataset": "https://huggingface.co/datasets/aryashah00/Persona-Induced-Sycophancy",
-    "Code": "https://github.com/aryashah2k/quantifying-agreeableness-driven-sycophancy-in-role-playing-language-models"
+    "Code": "https://github.com/aryashah2k/quantifying-agreeableness-driven-sycophancy-in-role-playing-language-models",
+    "Hugging Face": "https://huggingface.co/datasets/aryashah00/Persona-Induced-Sycophancy"
   },
   "details": {
     "scoring": "programmatic",

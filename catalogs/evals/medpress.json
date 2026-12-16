@@ -29,7 +29,8 @@
   "limitation": "The abstract does not identify the judge or report judge agreement. The benchmark covers English medical conversations, so its findings may not transfer to other languages or domains.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/samanjoy2/MedPRESS_Benchmark",
-    "Paper": "https://arxiv.org/abs/2608.02520"
+    "Paper": "https://arxiv.org/abs/2608.02520",
+    "Hugging Face": "https://huggingface.co/datasets/samanjoy2/MedPRESS_Benchmark"
   },
   "name": "MedPRESS",
   "params": null,

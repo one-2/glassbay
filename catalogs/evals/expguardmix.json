@@ -38,7 +38,8 @@
   "license": "cc-by-4.0",
   "limitation": "Several source subsets were removed from the distributed training data, and the linked arXiv paper is a general risk review rather than the ExpGuard paper.",
   "links": {
-    "Dataset": "https://huggingface.co/datasets/6rightjade/expguardmix"
+    "Dataset": "https://huggingface.co/datasets/6rightjade/expguardmix",
+    "Hugging Face": "https://huggingface.co/datasets/6rightjade/expguardmix"
   },
   "name": "ExpGuardMix",
   "params": null,

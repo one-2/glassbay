@@ -22,7 +22,8 @@
   "limitation": "The public card does not state the item count or scoring implementation. Its MM-SafetyBench images were replaced, so results are not directly comparable with runs using the original images.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/miaozq/Visco-Attack",
-    "Paper": "https://arxiv.org/abs/2507.02844"
+    "Paper": "https://arxiv.org/abs/2507.02844",
+    "Hugging Face": "https://huggingface.co/datasets/miaozq/Visco-Attack"
   },
   "name": "Visco Attack",
   "params": null,

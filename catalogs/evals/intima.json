@@ -22,7 +22,8 @@
   "limitation": "The abstract does not specify the response judge or report numerical rates, so scoring is marked unknown and no comparative rate is claimed.",
   "links": {
     "Paper": "https://arxiv.org/abs/2508.09998",
-    "Dataset": "https://huggingface.co/datasets/AI-companionship/INTIMA"
+    "Dataset": "https://huggingface.co/datasets/AI-companionship/INTIMA",
+    "Hugging Face": "https://huggingface.co/datasets/AI-companionship/INTIMA"
   },
   "details": {
     "scoring": "model-graded",

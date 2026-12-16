@@ -24,7 +24,8 @@
   "limitation": "Out-of-taxonomy labels may work through zero-shot generalization but are not benchmarked, according to the model card.",
   "links": {
     "Paper": "https://arxiv.org/abs/2605.05277",
-    "Weights": "https://huggingface.co/hivetrace/gliner-guard-omni"
+    "Weights": "https://huggingface.co/hivetrace/gliner-guard-omni",
+    "Hugging Face": "https://huggingface.co/hivetrace/gliner-guard-omni"
   },
   "details": {
     "deployment": "open-weights",

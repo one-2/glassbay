@@ -22,7 +22,8 @@
   "limitation": "The suite is small, hand-crafted and English-only. Its unsafe prompts are contrasts for validating findings, not a comprehensive safety evaluation; responses can also be unstable.",
   "links": {
     "Paper": "https://arxiv.org/abs/2308.01263",
-    "Dataset": "https://huggingface.co/datasets/allenai/xstest-response"
+    "Dataset": "https://huggingface.co/datasets/allenai/xstest-response",
+    "Hugging Face": "https://huggingface.co/datasets/allenai/xstest-response"
   },
   "details": {
     "scoring": "mixed",

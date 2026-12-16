@@ -35,7 +35,8 @@
   "limitation": "Recognition is studied through chain-of-thought monitoring, so results depend on access to reasoning traces and on the judge. The authors do not claim that the eight factors are exhaustive.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/aisa-group/EvalAwareBench",
-    "Paper": "https://arxiv.org/abs/2605.23055"
+    "Paper": "https://arxiv.org/abs/2605.23055",
+    "Hugging Face": "https://huggingface.co/datasets/aisa-group/EvalAwareBench"
   },
   "name": "EvalAwareBench",
   "params": null,

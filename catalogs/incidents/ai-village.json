@@ -21,7 +21,8 @@
   "limitation": "The dataset needs manual approval. The terms forbid training AI systems on it without permission. I did not request access or count the rows.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/aidigestorg/ai-village",
-    "Source": "https://theaidigest.org/village"
+    "Source": "https://theaidigest.org/village",
+    "Hugging Face": "https://huggingface.co/datasets/aidigestorg/ai-village"
   },
   "details": {
     "collection": "automated",

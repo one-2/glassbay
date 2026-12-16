@@ -22,7 +22,8 @@
   "limitation": "The abstract does not specify the scoring method, so scoring is unknown; results should not be treated as a universal ranking of defences.",
   "links": {
     "Paper": "https://arxiv.org/abs/2604.08499",
-    "Dataset": "https://huggingface.co/datasets/sleeepeer/PIArena"
+    "Dataset": "https://huggingface.co/datasets/sleeepeer/PIArena",
+    "Hugging Face": "https://huggingface.co/datasets/sleeepeer/PIArena"
   },
   "details": {
     "scoring": "mixed",

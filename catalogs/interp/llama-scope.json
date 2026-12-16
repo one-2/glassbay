@@ -17,7 +17,8 @@
   "links": {
     "Code": "https://github.com/OpenMOSS/Language-Model-SAEs",
     "Paper": "https://arxiv.org/abs/2410.20526",
-    "Weights": "https://huggingface.co/OpenMOSS-Team/Llama-Scope"
+    "Weights": "https://huggingface.co/OpenMOSS-Team/Llama-Scope",
+    "Hugging Face": "https://huggingface.co/OpenMOSS-Team/Llama-Scope"
   },
   "name": "Llama Scope",
   "params": 8000000000,

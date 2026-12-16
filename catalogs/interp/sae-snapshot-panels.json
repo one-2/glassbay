@@ -20,7 +20,8 @@
   "links": {
     "Code": "https://github.com/decoderesearch/saebench-reliability-audit",
     "Paper": "https://arxiv.org/abs/2605.18229",
-    "Weights": "https://huggingface.co/decoderesearch/sae-snapshot-panels"
+    "Weights": "https://huggingface.co/decoderesearch/sae-snapshot-panels",
+    "Hugging Face": "https://huggingface.co/decoderesearch/sae-snapshot-panels"
   },
   "name": "SAE Snapshot Panels (Decode Research)",
   "params": 2000000000,

@@ -23,7 +23,8 @@
   "links": {
     "Paper": "https://arxiv.org/abs/2604.15415",
     "Dataset": "https://huggingface.co/datasets/TrustAIRLab/HarmfulSkillBench",
-    "Code": "https://github.com/trustairlab/harmfulskillbench"
+    "Code": "https://github.com/trustairlab/harmfulskillbench",
+    "Hugging Face": "https://huggingface.co/datasets/TrustAIRLab/HarmfulSkillBench"
   },
   "details": {
     "scoring": "model-graded",

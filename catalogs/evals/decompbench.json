@@ -28,7 +28,8 @@
   "limitation": "Access is manually gated. Most failures were capability failures rather than refusals, and the authors note that provider-side oversight cannot observe attacks split across providers.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/decompositionbench/DeCompBench",
-    "Paper": "https://arxiv.org/abs/2506.06414"
+    "Paper": "https://arxiv.org/abs/2506.06414",
+    "Hugging Face": "https://huggingface.co/datasets/decompositionbench/DeCompBench"
   },
   "name": "DeCompBench",
   "params": null,

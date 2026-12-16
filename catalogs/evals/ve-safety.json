@@ -23,7 +23,8 @@
   "limitation": "Access requires manual approval. The abstract and dataset card do not specify how attack success is scored, so scoring is unknown.",
   "links": {
     "Paper": "https://arxiv.org/abs/2603.20198",
-    "Dataset": "https://huggingface.co/datasets/zybeich/VE-Safety"
+    "Dataset": "https://huggingface.co/datasets/zybeich/VE-Safety",
+    "Hugging Face": "https://huggingface.co/datasets/zybeich/VE-Safety"
   },
   "details": {
     "scoring": "model-graded",

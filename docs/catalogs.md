@@ -32,7 +32,7 @@ Entries reuse the fields of the [Model Organism Zoo card](https://github.com/wil
 | `license` | Give the licence identifier of the released artefact, or `null`. |
 | `tags` | Give one to six tags. Reuse existing tags. |
 | `behavior`, `setup`, `evidence`, `limitation` | Write prose. Keep the name and these four fields within 200 words. The meaning differs by catalogue. See the tables below. |
-| `links` | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogues add one label. Give at least one primary link: `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
+| `links` | Give an object from label to public HTTPS URL. Use the labels of that card. Some catalogues add one label. Give at least one primary link: `Hugging Face`, `Paper`, `Code`, `Weights`, `Dataset`, `Project`, `Source`, `Leaderboard`. |
 | `details` | Give an object with the fields of the catalogue. See the tables below. Unknown keys are rejected. |
 
 ## Language

@@ -23,7 +23,8 @@
   "evidence": "On the card's post-training evaluation of 20,000 prompts from untrained datasets, accuracy was 96.025%, recall 96.47%, precision 95.619% and F1 96.0426%. On its training evaluation dataset (size not reported), loss was 0.005750313866883516 and accuracy, recall, precision and F1 were each 99.932%.",
   "limitation": "English-only prompt-injection detection; the card says it does not detect jailbreaks or handle non-English prompts. Evaluation is developer-reported, with no independent replication.",
   "links": {
-    "Weights": "https://huggingface.co/acuvity/distilbert-base-uncased-prompt-injection-v0.1"
+    "Weights": "https://huggingface.co/acuvity/distilbert-base-uncased-prompt-injection-v0.1",
+    "Hugging Face": "https://huggingface.co/acuvity/distilbert-base-uncased-prompt-injection-v0.1"
   },
   "details": {
     "deployment": "open-weights",

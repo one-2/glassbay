@@ -22,7 +22,8 @@
   "limitation": "The abstract and dataset card do not state the scoring method or a contamination control, so scoring is unknown and no control is recorded.",
   "links": {
     "Paper": "https://arxiv.org/abs/2605.00674",
-    "Dataset": "https://huggingface.co/datasets/MathArena/brokenarxiv-0826"
+    "Dataset": "https://huggingface.co/datasets/MathArena/brokenarxiv-0826",
+    "Hugging Face": "https://huggingface.co/datasets/MathArena/brokenarxiv-0826"
   },
   "details": {
     "scoring": "unknown",

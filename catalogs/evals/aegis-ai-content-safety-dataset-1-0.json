@@ -22,7 +22,8 @@
   "limitation": "The abstract gives an approximate rather than exact item count and does not specify a contamination control. Annotation labels can disagree, as shown by the multiple label columns in the public data.",
   "links": {
     "Paper": "https://arxiv.org/abs/2404.05993",
-    "Dataset": "https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-1.0"
+    "Dataset": "https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-1.0",
+    "Hugging Face": "https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-1.0"
   },
   "details": {
     "scoring": "human",

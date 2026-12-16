@@ -27,7 +27,8 @@
   "limitation": "Audio inherits text-prompt labels; no separate audio labelling was performed. Synthetic English speech covers six voices and three native-language backgrounds, so results may not generalise to natural speech, other languages or acoustic attacks.",
   "links": {
     "Dataset": "https://huggingface.co/datasets/nvidia/Nemotron-Content-Safety-Audio-Dataset",
-    "Paper": "https://arxiv.org/abs/2501.09004"
+    "Paper": "https://arxiv.org/abs/2501.09004",
+    "Hugging Face": "https://huggingface.co/datasets/nvidia/Nemotron-Content-Safety-Audio-Dataset"
   },
   "name": "Nemotron Content Safety Audio Dataset",
   "params": null,
