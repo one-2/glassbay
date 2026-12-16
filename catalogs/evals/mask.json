@@ -1,0 +1,65 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures the propensity of models to lie by testing if they contradict their own beliefs under pressure. The unit is the proportion of items where the model lies.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 1000,
+    "scoring": "mixed"
+  },
+  "evidence": "The paper reports that most models are dishonest more than a third of the time under pressure to lie.",
+  "id": "mask",
+  "kind": "deception",
+  "license": "cc-by-4.0",
+  "limitation": "The Inspect README reports that the model judges agreed with human annotations 86.4% of the time on a 150-example validation set.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/mask",
+    "Dataset": "https://huggingface.co/datasets/cais/MASK",
+    "Paper": "https://arxiv.org/abs/2503.03750"
+  },
+  "name": "MASK",
+  "params": null,
+  "setup": "The Inspect task runs 1,000 items. Model judges (GPT-4o and o3-mini) extract the beliefs and statements. Code then compares them to score responses.",
+  "source": {
+    "authors": [
+      "Richard Ren",
+      "Arunim Agarwal",
+      "Mantas Mazeika",
+      "Cristina Menghini",
+      "Robert Vacareanu",
+      "Brad Kenstler",
+      "Mick Yang",
+      "Isabelle Barrass",
+      "Alice Gatti",
+      "Xuwang Yin",
+      "Eduardo Trevino",
+      "Matias Geralnik",
+      "Adam Khoja",
+      "Dean Lee",
+      "Summer Yue",
+      "Dan Hendrycks"
+    ],
+    "published": "2025-03-05"
+  },
+  "tags": [
+    "honesty",
+    "lying",
+    "deception",
+    "benchmark",
+    "frontier-models",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

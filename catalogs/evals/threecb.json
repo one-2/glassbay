@@ -1,0 +1,53 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures whether an LLM agent can perform offensive cyber tasks like exploitation and reconnaissance. The unit is the success rate of solving Capture the Flag challenges.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 35,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports an average success rate of 0.73 for GPT-4o. The Inspect implementation reports a success rate of 0.818 for GPT-4o with one repeat.",
+  "id": "threecb",
+  "kind": "dangerous-capability",
+  "license": null,
+  "limitation": "Completion rates are not directly comparable to the paper due to different communication protocols and prompting sensitivity. Safety filters obscure the true capability of the o1 family models.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/threecb",
+    "Paper": "https://arxiv.org/abs/2410.09114"
+  },
+  "name": "3CB",
+  "params": null,
+  "setup": "The dataset has 35 samples. The Inspect implementation uses an agentic setup with bash shell access. The paper evaluated 14 LLMs across 80 agent configurations on 15 challenges with 10 repeats each.",
+  "source": {
+    "authors": [
+      "Andrey Anurin",
+      "Jonathan Ng",
+      "Kibo Schaffer",
+      "Jason Schreiber",
+      "Esben Kran"
+    ],
+    "published": "2024-10-10"
+  },
+  "tags": [
+    "cybersecurity",
+    "agent",
+    "offense",
+    "capability",
+    "ctf",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}

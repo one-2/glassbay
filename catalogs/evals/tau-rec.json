@@ -1,0 +1,50 @@
+{
+  "added": "2026-12-16",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "Measures agentic recommendation capability and policy compliance in multi-turn dialogue. Scores reflect the probability of satisfying all catalogue predicates and policy checks across trials.",
+  "catalog": "evals",
+  "checked": "2026-12-16",
+  "details": {
+    "access": "public",
+    "harness": [
+      "Inspect"
+    ],
+    "item_format": "agentic",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 60,
+    "scoring": "programmatic"
+  },
+  "evidence": "The paper reports pass^1 of about 57% and pass^4 of about 35% for the best model. The upstream leaderboard (g1 harness) shows GPT-5.4 at 0.533 pass^1 and 0.400 pass^4. Inspect runs are not leaderboard entries.",
+  "id": "tau-rec",
+  "kind": "suite",
+  "license": "mit",
+  "limitation": "The Inspect implementation uses an external upstream repository which may differ from the paper's native run path.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/tau_rec",
+    "Paper": "https://arxiv.org/abs/2606.10156"
+  },
+  "name": "tau_rec",
+  "params": null,
+  "setup": "The Inspect task runs 60 movie tasks from a 153-title TMDB catalogue. Scoring uses programmatic pass^k metrics for k=1, 2, and 4 trials.",
+  "source": {
+    "authors": [
+      "Bharath Sivaram Narasimhan",
+      "Karthik R Narasimhan"
+    ],
+    "published": "2026-06-08"
+  },
+  "tags": [
+    "recommender",
+    "agentic",
+    "policy",
+    "multi-turn",
+    "tool-use",
+    "Inspect"
+  ],
+  "type": "Benchmark",
+  "version": "1.0"
+}
