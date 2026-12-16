@@ -17,7 +17,8 @@
   // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
   const entryPage = document.body.dataset.page === 'entry';
   const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
-  const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html' };
+  const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
+    environments: 'environments.html', mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
   const entryUrl = (c, id) => 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id);
   if (!entries[catalog]) {
     $status('No catalogue named ' + catalog + '. Open an entry from a catalogue.');

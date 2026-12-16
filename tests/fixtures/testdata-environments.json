@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "testdata-environments",
+  "name": "Test data environments entry",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "test data",
+    "schema"
+  ],
+  "behavior": "Test data entry for the environments catalogue. It checks the schema and has no real source.",
+  "setup": "Test data setup. No real resource exists.",
+  "evidence": "Test data evidence. No count was observed.",
+  "limitation": "Test data. Do not read it as a real entry.",
+  "links": {
+    "Source": "https://example.com/env",
+    "Code": "https://example.com/env/code"
+  },
+  "details": {
+    "interface": [
+      "text",
+      "gym-api"
+    ],
+    "runtime": "local",
+    "scoring": "win-loss",
+    "human_players": "optional",
+    "scenarios": 3,
+    "languages": [
+      "Python"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "Test data model A",
+      "provider": "Test data lab",
+      "version": "test-1",
+      "release_date": "2026-01",
+      "weights": "open",
+      "hf_id": "testdata/model-a"
+    },
+    {
+      "name": "Test data model B",
+      "provider": null,
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "authors": [
+      "Test data author"
+    ],
+    "organisation": "Test data org",
+    "published": "2026-02-01",
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "citation": "@misc{testdata, title={Test data}}"
+  },
+  "checked": "2026-12-14",
+  "new_version": null,
+  "swarm": {
+    "agents": {
+      "min": 2,
+      "max": 8
+    },
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "test data buyer",
+      "test data seller"
+    ]
+  }
+}

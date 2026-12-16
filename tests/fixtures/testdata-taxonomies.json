@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "testdata-taxonomies",
+  "name": "Test data taxonomies entry",
+  "kind": "risk-taxonomy",
+  "type": "Dataset",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "test data",
+    "schema"
+  ],
+  "behavior": "Test data entry for the taxonomies catalogue. It checks the schema and has no real source.",
+  "setup": "Test data setup. No real resource exists.",
+  "evidence": "Test data evidence. No count was observed.",
+  "limitation": "Test data. Do not read it as a real entry.",
+  "links": {
+    "Paper": "https://example.com/paper"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "misalignment",
+      "multi-agent"
+    ],
+    "top_level_categories": 7,
+    "levels": 3,
+    "derivation": "literature-review",
+    "machine_readable": "yes",
+    "format": "paper"
+  },
+  "subjects": [
+    {
+      "name": "Test data model A",
+      "provider": "Test data lab",
+      "version": "test-1",
+      "release_date": "2026-01",
+      "weights": "open",
+      "hf_id": "testdata/model-a"
+    },
+    {
+      "name": "Test data model B",
+      "provider": null,
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "authors": [
+      "Test data author"
+    ],
+    "organisation": "Test data org",
+    "published": "2026-02-01",
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "citation": "@misc{testdata, title={Test data}}"
+  },
+  "checked": "2026-12-14",
+  "new_version": null
+}

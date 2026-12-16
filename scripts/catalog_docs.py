@@ -4,7 +4,7 @@ from entries import ROOT, SPEC
 
 INTRO = """# Catalogues specification v1.0
 
-GlassBay holds four catalogues. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds {count} catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
 | Catalogue | Folder | Entries describe |
 | --- | --- | --- |
@@ -157,7 +157,7 @@ HF_MAP = (("pretty_name", "name. The model card spec has no name key, so every c
 def build():
     rows = "\n".join(f"| {s['title']} | `catalogs/{name}/` | {s['summary'][0].lower() + s['summary'][1:]} |" for name, s in SPEC["catalogs"].items())
     enums = SPEC["shared_enums"]
-    head = INTRO.format(catalog_rows=rows, primary=", ".join(f"`{p}`" for p in SPEC["primary_links"]),
+    head = INTRO.format(catalog_rows=rows, count=str(len(SPEC['catalogs'])), primary=", ".join(f"`{p}`" for p in SPEC["primary_links"]),
                         shared_note=SPEC["shared"]["note"],
                         shared_rows=table([(f"`{k}`", v) for k, v in SPEC["shared"]["fields"].items()], ("Field", "Rule")),
                         enum_rows="; ".join(f"`{k}`: " + ", ".join(v) for k, v in enums.items()),

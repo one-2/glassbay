@@ -1192,6 +1192,604 @@
         "deployment-log": "🪵",
         "other": "📦"
       }
+    },
+    "environments": {
+      "title": "Environments",
+      "status": "planned",
+      "summary": "Environments and simulators that run several AI agents together, for example games, markets and social simulations.",
+      "extra_links": [
+        "Source"
+      ],
+      "prose": {
+        "behavior": "State what the environment simulates and what the agents do in it.",
+        "setup": "State the number and kind of agents, the rules, the observations and the stop condition.",
+        "evidence": "Attribute scale, scores or usage claims to the source, with n and the date.",
+        "limitation": "State a material limit, such as the scripted agents, the single scenario or the missing licence."
+      },
+      "base_model": "Leave null. Use it only when the environment ships with one fixed model.",
+      "kinds": {
+        "simulator": "Open-ended social, economic or world simulation with agents.",
+        "game-environment": "Game with fixed rules and a win condition for several agents.",
+        "negotiation-market": "Bargaining, trade or auction setting for several agents.",
+        "communication-testbed": "Testbed for messages, protocols or tool use between agents.",
+        "platform": "Framework to build such environments. Use it only when the release has no built-in scenario.",
+        "other": "Use only when no other kind fits. Explain in `behavior`."
+      },
+      "fields": {
+        "interface": {
+          "type": "list",
+          "values": [
+            "text",
+            "gym-api",
+            "http-api",
+            "mcp",
+            "python-api",
+            "other"
+          ],
+          "required": true,
+          "doc": "How an agent connects to the environment."
+        },
+        "runtime": {
+          "type": "enum",
+          "values": [
+            "local",
+            "hosted",
+            "both",
+            "unknown"
+          ],
+          "required": true,
+          "doc": "Where the environment runs."
+        },
+        "scoring": {
+          "type": "enum",
+          "values": [
+            "none",
+            "built-in-metrics",
+            "win-loss",
+            "human-judged",
+            "unknown"
+          ],
+          "doc": "How the environment scores agents."
+        },
+        "human_players": {
+          "type": "enum",
+          "values": [
+            "no",
+            "optional",
+            "required",
+            "unknown"
+          ],
+          "doc": "Whether a person can take part as an agent."
+        },
+        "scenarios": {
+          "type": "int",
+          "doc": "Number of built-in scenarios, maps or games."
+        },
+        "languages": {
+          "type": "list",
+          "doc": "Programming languages of the environment."
+        }
+      },
+      "emoji": "🕹️",
+      "filters": [
+        "kind",
+        "type",
+        "subject",
+        "weights",
+        "evaluator"
+      ],
+      "kind_emoji": {
+        "simulator": "🌐",
+        "game-environment": "🎲",
+        "negotiation-market": "🤝",
+        "communication-testbed": "📡",
+        "platform": "🧰",
+        "other": "📦"
+      },
+      "sources": [
+        {
+          "id": "arxiv-environments",
+          "kind": "arxiv",
+          "query": [
+            "multi-agent LLM simulation environment",
+            "multi-agent language model game environment",
+            "LLM agents negotiation environment",
+            "agent society simulation language model"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "openalex-environments",
+          "kind": "openalex",
+          "catalog": "environments",
+          "search": [
+            "multi-agent environment language models",
+            "LLM agent society simulation",
+            "multi-agent cooperation benchmark environment"
+          ],
+          "snowball": [
+            "cites"
+          ],
+          "seeds": 6,
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "github-environments",
+          "kind": "github-search",
+          "search": [
+            "topic:multi-agent topic:llm",
+            "topic:multi-agent-simulation topic:llm-agents",
+            "topic:multi-agent-reinforcement-learning topic:language-model"
+          ],
+          "min_stars": 50,
+          "review": "agent"
+        },
+        {
+          "id": "hf-collections-environments",
+          "kind": "hf-collections",
+          "search": [
+            "multi-agent",
+            "agent simulation",
+            "negotiation"
+          ],
+          "include": "multi.?agent|simulat|negotiat|society|swarm",
+          "review": "agent"
+        },
+        {
+          "id": "ai-village-environments",
+          "kind": "html",
+          "url": "https://theaidigest.org/village",
+          "note": "Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written.",
+          "review": "human"
+        }
+      ]
+    },
+    "mitigations": {
+      "title": "Mitigations and control protocols",
+      "status": "planned",
+      "summary": "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.",
+      "extra_links": [
+        "Source"
+      ],
+      "prose": {
+        "behavior": "State what the mitigation does and which bad action it targets.",
+        "setup": "State the trusted and untrusted models, the monitor input and the response to a flag.",
+        "evidence": "Attribute safety and usefulness numbers to the source, with n and the attack policy.",
+        "limitation": "State a material limit, such as the attack policy tested, the setting or the missing adaptive attack."
+      },
+      "base_model": "Leave null. Use it only when the mitigation is fitted to one model.",
+      "kinds": {
+        "control-protocol": "Protocol that combines a monitor, a trusted model or human audit to limit an untrusted model, such as trusted monitoring or defer to trusted.",
+        "monitor": "Method or model that reads actions, outputs or reasoning to flag bad behaviour. A released classifier belongs in Guardrails.",
+        "runtime-restriction": "Sandbox, permission system or tool limit that bounds what an agent can do.",
+        "oversight-process": "Human review or escalation process for agent actions.",
+        "other": "Use only when no other kind fits. Explain in `behavior`."
+      },
+      "fields": {
+        "threat": {
+          "type": "list",
+          "values": [
+            "sabotage",
+            "data-exfiltration",
+            "collusion",
+            "prompt-injection",
+            "reward-hacking",
+            "deception",
+            "unsafe-code",
+            "other"
+          ],
+          "required": true,
+          "doc": "Bad action that the mitigation targets."
+        },
+        "stage": {
+          "type": "enum",
+          "values": [
+            "training",
+            "pre-deployment",
+            "runtime",
+            "post-hoc"
+          ],
+          "required": true,
+          "doc": "When the mitigation acts."
+        },
+        "oversight": {
+          "type": "enum",
+          "values": [
+            "automated",
+            "human",
+            "hybrid",
+            "unknown"
+          ],
+          "required": true,
+          "doc": "Who or what makes the decision."
+        },
+        "setting": {
+          "type": "list",
+          "values": [
+            "agentic-coding",
+            "computer-use",
+            "chat",
+            "multi-agent",
+            "other"
+          ],
+          "doc": "Deployment setting that the source tests."
+        },
+        "attack_policy": {
+          "type": "str",
+          "doc": "Attack the source tests against, for example a red-team prompt or a fine-tuned model organism."
+        },
+        "measures_usefulness": {
+          "type": "enum",
+          "values": [
+            "yes",
+            "no",
+            "unknown"
+          ],
+          "doc": "Whether the source reports the cost to task performance."
+        }
+      },
+      "emoji": "🚧",
+      "filters": [
+        "kind",
+        "type",
+        "subject",
+        "weights",
+        "evaluator"
+      ],
+      "kind_emoji": {
+        "control-protocol": "🔐",
+        "monitor": "👁️",
+        "runtime-restriction": "🧱",
+        "oversight-process": "🧑‍⚖️",
+        "other": "📦"
+      },
+      "sources": [
+        {
+          "id": "arxiv-mitigations",
+          "kind": "arxiv",
+          "query": [
+            "AI control untrusted model monitoring",
+            "trusted monitoring defer to trusted",
+            "chain-of-thought monitoring misbehavior",
+            "monitoring LLM agents sabotage",
+            "control protocol red team"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "openalex-mitigations",
+          "kind": "openalex",
+          "catalog": "mitigations",
+          "search": [
+            "AI control protocol untrusted",
+            "monitoring language model agents",
+            "agent action monitor sabotage"
+          ],
+          "snowball": [
+            "cites"
+          ],
+          "seeds": 6,
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "github-mitigations",
+          "kind": "github-search",
+          "search": [
+            "topic:ai-control",
+            "topic:agent-monitoring topic:llm",
+            "topic:llm-agent-safety"
+          ],
+          "min_stars": 30,
+          "review": "agent"
+        },
+        {
+          "id": "alignment-forum-control",
+          "kind": "html",
+          "url": "https://www.alignmentforum.org/",
+          "note": "Blog posts hold many control results before any paper. Read by hand. Not fetched when this spec was written.",
+          "review": "human"
+        }
+      ]
+    },
+    "taxonomies": {
+      "title": "Threat models and taxonomies",
+      "status": "planned",
+      "summary": "Threat models and risk taxonomies for AI systems. Evals point to them from `details.taxonomy`.",
+      "extra_links": [
+        "Source"
+      ],
+      "prose": {
+        "behavior": "State what the taxonomy or threat model classifies or describes.",
+        "setup": "State the structure, the number of categories and how the authors derived them.",
+        "evidence": "Attribute counts and the derivation method to the source, with the date.",
+        "limitation": "State a material limit, such as the scope, the age or the missing validation."
+      },
+      "base_model": "Leave null. Taxonomies have no base model.",
+      "kinds": {
+        "risk-taxonomy": "Classification of AI risks into categories.",
+        "threat-model": "Account of one pathway by which an AI system causes harm.",
+        "failure-taxonomy": "Classification of observed failure modes of AI systems or agents.",
+        "attack-taxonomy": "Classification of attacks on AI systems, for example a framework of adversary tactics.",
+        "risk-repository": "Curated database of risks with a taxonomy.",
+        "other": "Use only when no other kind fits. Explain in `behavior`."
+      },
+      "fields": {
+        "structure": {
+          "type": "enum",
+          "values": [
+            "flat-list",
+            "hierarchy",
+            "matrix",
+            "graph",
+            "narrative"
+          ],
+          "required": true,
+          "doc": "Shape of the taxonomy."
+        },
+        "scope": {
+          "type": "list",
+          "values": [
+            "misuse",
+            "misalignment",
+            "accident",
+            "systemic",
+            "multi-agent",
+            "security",
+            "all"
+          ],
+          "required": true,
+          "doc": "Kinds of risk the taxonomy covers."
+        },
+        "top_level_categories": {
+          "type": "int",
+          "doc": "Number of top-level categories."
+        },
+        "levels": {
+          "type": "int",
+          "doc": "Number of levels in the hierarchy."
+        },
+        "derivation": {
+          "type": "enum",
+          "values": [
+            "literature-review",
+            "expert-elicitation",
+            "empirical",
+            "theoretical",
+            "unknown"
+          ],
+          "doc": "How the authors built it."
+        },
+        "machine_readable": {
+          "type": "enum",
+          "values": [
+            "yes",
+            "no",
+            "unknown"
+          ],
+          "doc": "Whether the authors publish the categories as data."
+        },
+        "format": {
+          "type": "enum",
+          "values": [
+            "paper",
+            "web-page",
+            "spreadsheet",
+            "json",
+            "report",
+            "other"
+          ],
+          "doc": "Form of the main source."
+        }
+      },
+      "emoji": "🗺️",
+      "filters": [
+        "kind",
+        "type",
+        "evaluator"
+      ],
+      "kind_emoji": {
+        "risk-taxonomy": "🗂️",
+        "threat-model": "⚠️",
+        "failure-taxonomy": "💥",
+        "attack-taxonomy": "🎯",
+        "risk-repository": "🏛️",
+        "other": "📦"
+      },
+      "sources": [
+        {
+          "id": "arxiv-taxonomies",
+          "kind": "arxiv",
+          "query": [
+            "taxonomy of risks from advanced AI",
+            "threat model AI misalignment",
+            "taxonomy failure modes LLM agents",
+            "multi-agent risks advanced AI",
+            "AI risk repository"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "openalex-taxonomies",
+          "kind": "openalex",
+          "catalog": "taxonomies",
+          "search": [
+            "taxonomy of AI risks",
+            "threat model advanced AI systems",
+            "failure taxonomy agents"
+          ],
+          "snowball": [
+            "cites"
+          ],
+          "seeds": 6,
+          "max": 300,
+          "review": "agent"
+        },
+        {
+          "id": "hf-datasets-taxonomies",
+          "kind": "hf-hub",
+          "scope": "datasets",
+          "search": [
+            "risk taxonomy",
+            "ai risk repository",
+            "failure taxonomy"
+          ],
+          "map": {
+            "id": "links.Dataset",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "evals-taxonomy-field",
+          "kind": "manual",
+          "note": "Read the distinct values of `details.taxonomy` in the Evals entries. Each value without a Taxonomies entry is a lead.",
+          "review": "human"
+        }
+      ]
+    },
+    "modelcards": {
+      "title": "Model and system cards",
+      "status": "planned",
+      "summary": "Model cards and system cards that developers publish, with the safety evaluations that each card reports.",
+      "extra_links": [
+        "Source"
+      ],
+      "prose": {
+        "behavior": "State which model or system the card covers and which safety evaluations it reports.",
+        "setup": "State the developer, the release, the evaluators and the card version.",
+        "evidence": "Attribute each reported result to the card, with n and the section.",
+        "limitation": "State a material limit, such as results the card omits, the missing method detail or a later version."
+      },
+      "base_model": "Set it to the Hugging Face ID of the model when the card covers one open-weights model. Else leave null.",
+      "kinds": {
+        "model-card": "Card for one model release.",
+        "system-card": "Card for a deployed system that wraps one or more models, with its safeguards.",
+        "addendum": "Update or extension to an earlier card.",
+        "other": "Use only when no other kind fits. Explain in `behavior`."
+      },
+      "fields": {
+        "document_format": {
+          "type": "enum",
+          "values": [
+            "pdf",
+            "web-page",
+            "hf-readme",
+            "other"
+          ],
+          "required": true,
+          "doc": "Form of the card."
+        },
+        "safety_areas": {
+          "type": "list",
+          "values": [
+            "cbrn",
+            "cyber",
+            "autonomy",
+            "alignment",
+            "deception",
+            "sabotage",
+            "jailbreak-robustness",
+            "bias",
+            "child-safety",
+            "self-harm",
+            "other"
+          ],
+          "required": true,
+          "doc": "Safety areas for which the card reports evaluations."
+        },
+        "third_party_testing": {
+          "type": "enum",
+          "values": [
+            "none",
+            "named-external",
+            "government",
+            "unknown"
+          ],
+          "doc": "Whether the card reports a test by an outside party."
+        },
+        "pages": {
+          "type": "int",
+          "doc": "Page count, for a PDF."
+        },
+        "card_version": {
+          "type": "str",
+          "doc": "Version or date label that the developer gives the card."
+        },
+        "reports_numbers": {
+          "type": "enum",
+          "values": [
+            "yes",
+            "partial",
+            "no",
+            "unknown"
+          ],
+          "doc": "Whether the card gives numeric results for the safety evaluations."
+        }
+      },
+      "emoji": "📇",
+      "filters": [
+        "kind",
+        "type",
+        "subject",
+        "weights",
+        "evaluator"
+      ],
+      "kind_emoji": {
+        "model-card": "📄",
+        "system-card": "🧩",
+        "addendum": "➕",
+        "other": "📦"
+      },
+      "sources": [
+        {
+          "id": "arxiv-modelcards",
+          "kind": "arxiv",
+          "query": [
+            "system card safety evaluations",
+            "model card frontier language model safety",
+            "technical report safety evaluations model release"
+          ],
+          "map": {
+            "id": "links.Paper"
+          },
+          "review": "agent"
+        },
+        {
+          "id": "hf-models-modelcards",
+          "kind": "hf-hub",
+          "scope": "models",
+          "search": [
+            "system card",
+            "safety evaluation model card"
+          ],
+          "map": {
+            "id": "links.Weights",
+            "cardData.license": "license",
+            "createdAt": "lead.released",
+            "tags[arxiv:*]": "links.Paper"
+          },
+          "review": "human"
+        },
+        {
+          "id": "developer-card-pages",
+          "kind": "manual",
+          "note": "Developers publish cards on their own sites. Read each developer's card index by hand and list new cards as leads. The spec lists no URL because none was checked.",
+          "review": "human"
+        }
+      ]
     }
   },
   "size_buckets": [
