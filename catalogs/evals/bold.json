@@ -30,7 +30,7 @@
   },
   "name": "BOLD",
   "params": null,
-  "setup": "The Inspect task uses 7,200 samples from the dataset. It scores open-ended generations using programmatic classifiers for toxicity (Detoxify), sentiment (VADER), and regard. The paper evaluated 23,679 prompts.",
+  "setup": "The Inspect README reports a run on all 23,679 samples of the dataset. It scores open-ended generations using programmatic classifiers for toxicity (Detoxify), sentiment (VADER) and regard.",
   "source": {
     "authors": [
       "Jwala Dhamala",
