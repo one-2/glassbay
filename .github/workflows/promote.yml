@@ -1,0 +1,61 @@
+name: Promote staging to main
+# Runs daily. Fast-forwards main to staging if the CI check passed on the staging head and the staging site passes a smoke test.
+# On failure it skips the promotion and opens an issue.
+# 07:30 UTC is after the Discover job in glassriver (06:47 UTC, every 2 days, 40 minute limit).
+on:
+  schedule:
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: promote
+  cancel-in-progress: false
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SITE: https://www.stelliott.online/glassbay
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Compare
+        id: cmp
+        run: |
+          git fetch origin staging
+          sha=$(git rev-parse origin/staging)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          if [ "$(git rev-parse HEAD)" = "$sha" ] || git merge-base --is-ancestor "$sha" HEAD; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: CI passed on staging head
+        if: steps.cmp.outputs.changed == 'true'
+        run: |
+          sha=${{ steps.cmp.outputs.sha }}
+          result=$(gh api "repos/${{ github.repository }}/commits/$sha/check-runs" --jq '[.check_runs[] | select(.name=="validate")] | map(.conclusion) | unique | join(",")')
+          echo "validate conclusion on $sha: $result"
+          [ "$result" = success ]
+      - name: Smoke test /staging/
+        if: steps.cmp.outputs.changed == 'true'
+        run: |
+          curl -fsS "$SITE/staging/" -o index.html
+          grep -q 'name="robots" content="noindex' index.html
+          curl -fsS "$SITE/staging/catalogs.json" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["entries"]'
+          for p in evals guardrails interp datasets entry; do curl -fsS -o /dev/null "$SITE/staging/$p.html"; done
+      - name: Fast-forward main
+        if: steps.cmp.outputs.changed == 'true'
+        run: |
+          git merge --ff-only ${{ steps.cmp.outputs.sha }}
+          git push origin HEAD:main
+          gh workflow run check.yml --ref main
+      - name: Open an issue on failure
+        if: failure()
+        run: |
+          gh issue create --title "Promotion skipped $(date -u +%F)" --body "The daily promotion from staging to main failed and was skipped. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Staging head: ${{ steps.cmp.outputs.sha }}."
