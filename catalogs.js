@@ -227,7 +227,7 @@ function entryLinks(links) {
   }
 
   // Roles whose records rank models by the entry's own metric. Other roles (judge, model) show the entry used as a tool, so they are not ranked.
-  const RANKED = ['eval', 'guardrail', 'attack'];
+  const RANKED = ['eval', 'guardrail', 'attack', 'interp'];
   const clip = (text, max) => text.length > max ? text.slice(0, max - 1).trimEnd() + '…' : text;
   // One line: model, value, setting, n, spread, role and source. The full setting is in the title.
   function resultLine(r) {
