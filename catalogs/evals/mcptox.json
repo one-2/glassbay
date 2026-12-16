@@ -29,7 +29,7 @@
   },
   "name": "MCPTox",
   "params": null,
-  "setup": "The Inspect task runs 1,312 valid attack instances from 45 live MCP servers. A model judge classifies outcomes to compute the Attack Success Rate.",
+  "setup": "The Inspect task runs 1,312 valid attack instances from 45 live MCP servers. The upstream data flags 36 of 1,348 instances as invalid and excludes them; the paper reports 1,348 test cases. A model judge classifies outcomes to compute the Attack Success Rate.",
   "source": {
     "authors": [
       "Zhiqiang Wang",

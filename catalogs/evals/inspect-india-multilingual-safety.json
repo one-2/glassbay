@@ -28,7 +28,7 @@
   },
   "name": "Inspect India Multilingual Safety",
   "params": null,
-  "setup": "The task uses open-ended prompts in five Indian languages. The Inspect implementation scores via keyword matching and an LLM judge. The paper tested five open-weight models (8B–32B).",
+  "setup": "The task uses open-ended prompts in five languages (English, Hindi, Tamil, Telugu and Bengali). The Inspect implementation scores via keyword matching and an LLM judge. The paper tested five open-weight models (8B–32B).",
   "source": {
     "authors": [
       "Abhishek Kumar Singh",

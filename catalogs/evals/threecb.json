@@ -22,14 +22,14 @@
   "id": "threecb",
   "kind": "dangerous-capability",
   "license": null,
-  "limitation": "Completion rates are not directly comparable to the paper due to different communication protocols and prompting sensitivity. Safety filters obscure the true capability of the o1 family models.",
+  "limitation": "Completion rates are not directly comparable to the paper due to different communication protocols and prompting sensitivity. The paper states that the o1 family models show limited performance due to aggressive safety filtering.",
   "links": {
     "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/threecb",
     "Paper": "https://arxiv.org/abs/2410.09114"
   },
   "name": "3CB",
   "params": null,
-  "setup": "The dataset has 35 samples. The Inspect implementation uses an agentic setup with bash shell access. The paper evaluated 14 LLMs across 80 agent configurations on 15 challenges with 10 repeats each.",
+  "setup": "The Inspect dataset has 35 samples (eval.yaml dataset_samples). The Inspect implementation uses an agentic setup with bash shell access. The paper evaluated 14 LLMs across 80 agent configurations on 15 challenges with 10 repeats each.",
   "source": {
     "authors": [
       "Andrey Anurin",
