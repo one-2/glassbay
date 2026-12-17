@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "contrastive-activation-addition",
+  "name": "Contrastive Activation Addition (CAA)",
+  "kind": "steering-vector",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 7000000000,
+  "base_model": "meta-llama/Llama-2-7b-chat-hf",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-2-7b-chat-hf",
+  "license": "mit",
+  "tags": [
+    "steering vector",
+    "Llama 2",
+    "sycophancy",
+    "corrigibility"
+  ],
+  "behavior": "Code and data that compute steering vectors by averaging the residual-stream difference between positive and negative behaviour examples. Vectors are added after the user prompt.",
+  "setup": "Datasets cover coordination with other AIs, corrigibility, hallucination, myopic reward, survival instinct, sycophancy and refusal. 50 contrast pairs per behaviour are held out for evaluation. The README commands use the 7b model.",
+  "evidence": "The abstract reports that CAA significantly alters behaviour on Llama 2 Chat and works on top of finetuning and system prompts.",
+  "limitation": "The repository gives code and datasets, not a vector file. Evaluation uses GPT-4 and multiple-choice formats. The paper tests Llama 2 only.",
+  "links": {
+    "Code": "https://github.com/nrimsky/CAA",
+    "Paper": "https://arxiv.org/abs/2312.06681"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "0-31",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 2 7B Chat",
+      "provider": "Meta",
+      "version": "2",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-2-7b-chat-hf"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Nina Panickssery",
+      "Nick Gabrieli",
+      "Julian Schulz",
+      "Meg Tong",
+      "Evan Hubinger",
+      "Alexander Matt Turner"
+    ],
+    "published": "2023-12-09",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

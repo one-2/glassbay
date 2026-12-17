@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "sparse-feature-circuits",
+  "name": "Sparse Feature Circuits",
+  "kind": "circuit",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 70000000,
+  "base_model": "EleutherAI/pythia-70m-deduped",
+  "base_model_url": "https://huggingface.co/EleutherAI/pythia-70m-deduped",
+  "license": "mit",
+  "tags": [
+    "circuits",
+    "sparse autoencoder",
+    "SHIFT",
+    "Pythia"
+  ],
+  "behavior": "Code, data and annotations for causally implicated subnetworks of SAE features that explain model behaviours, plus SHIFT, which ablates task-irrelevant features to improve a classifier's generalisation.",
+  "setup": "Experiments use Pythia-70M with the SAEs above. Data covers subject-verb agreement and Bias in Bios. Feature annotations are in annotations/10_32768.jsonl. Clusters are downloadable at feature-circuits.xyz.",
+  "evidence": "The abstract reports thousands of circuits found for automatically discovered behaviours. It gives no single headline number.",
+  "limitation": "The README setup covers Pythia-70M only. Annotations are tied to the 10_32768 dictionaries.",
+  "links": {
+    "Code": "https://github.com/saprmarks/feature-circuits",
+    "Paper": "https://arxiv.org/abs/2403.19647",
+    "Project": "https://feature-circuits.xyz"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "0-5",
+    "feature_labels": "auto-interp"
+  },
+  "subjects": [
+    {
+      "name": "Pythia-70M-deduped",
+      "provider": "EleutherAI",
+      "version": null,
+      "weights": "open",
+      "hf_id": "EleutherAI/pythia-70m-deduped"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Samuel Marks",
+      "Can Rager",
+      "Eric J. Michaud",
+      "Yonatan Belinkov",
+      "David Bau",
+      "Aaron Mueller"
+    ],
+    "published": "2024-03-28",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

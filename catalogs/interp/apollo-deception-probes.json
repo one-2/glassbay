@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "apollo-deception-probes",
+  "name": "Apollo deception-detection probes",
+  "kind": "probe",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "deception",
+    "linear probes",
+    "scheming",
+    "Llama 3.3"
+  ],
+  "behavior": "Code to train and test linear probes on activations that flag strategic deception, for example concealed insider trading and sandbagging on safety evaluations.",
+  "setup": "Probes train on contrasting honest and deceptive instructions or on roleplaying scenarios. Test sets include insider trading and sandbagging rollouts from Llama-3.3-70B-Instruct. Rollouts sit in data/rollouts.",
+  "evidence": "The abstract reports AUROCs between 0.96 and 0.999 on the evaluation datasets, from the paper's own tests.",
+  "limitation": "The repository has no licence file. Some scripts need Anthropic, Together, Goodfire or OpenAI keys. Probes cover one 70B model.",
+  "links": {
+    "Code": "https://github.com/ApolloResearch/deception-detection",
+    "Paper": "https://arxiv.org/abs/2502.03407"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "model-dependent",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3.3 70B Instruct",
+      "provider": "Meta",
+      "version": "3.3",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.3-70B-Instruct"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Nicholas Goldowsky-Dill",
+      "Bilal Chughtai",
+      "Stefan Heimersheim",
+      "Marius Hobbhahn"
+    ],
+    "organisation": "Apollo Research",
+    "published": "2025-02-05",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

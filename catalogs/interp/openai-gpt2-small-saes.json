@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "openai-gpt2-small-saes",
+  "name": "OpenAI GPT-2 small TopK SAEs",
+  "kind": "sae",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 124000000,
+  "base_model": "openai-community/gpt2",
+  "base_model_url": "https://huggingface.co/openai-community/gpt2",
+  "license": "mit",
+  "tags": [
+    "sparse autoencoder",
+    "TopK",
+    "GPT-2 small",
+    "OpenAI"
+  ],
+  "behavior": "Sparse autoencoders on the activations of GPT-2 small, with a public feature visualiser. The v5 releases use a TopK activation.",
+  "setup": "The v5_32k release has 32,768 latents and TopK(32) on layer-normed inputs. Locations are attention delta, MLP delta and the residual stream after attention or after the MLP, for layers 0 to 11. A v5_128k release also exists.",
+  "evidence": "The repository gives the configuration only. The companion paper (arXiv 2406.04093) reports scaling laws and feature-quality metrics, which I did not read in full.",
+  "limitation": "The repository lists training tokens for v5_32k as TODO. The weights sit on Azure blob storage, not Hugging Face. Only GPT-2 small is covered.",
+  "links": {
+    "Code": "https://github.com/openai/sparse_autoencoder",
+    "Paper": "https://arxiv.org/abs/2406.04093",
+    "Project": "https://openaipublic.blob.core.windows.net/sparse-autoencoder/sae-viewer/index.html"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "0-11",
+    "width": 32768,
+    "library": "sparse_autoencoder",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "GPT-2 small",
+      "provider": "OpenAI",
+      "version": "2",
+      "weights": "open",
+      "hf_id": "openai-community/gpt2"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Leo Gao",
+      "Tom Dupré la Tour",
+      "Henk Tillman",
+      "Gabriel Goh",
+      "Rajan Troll",
+      "Alec Radford",
+      "Ilya Sutskever",
+      "Jan Leike",
+      "Jeffrey Wu"
+    ],
+    "organisation": "OpenAI",
+    "published": "2024-06-06",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

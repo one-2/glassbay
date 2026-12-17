@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "acdc-automatic-circuit-discovery",
+  "name": "ACDC (Automatic Circuit Discovery)",
+  "kind": "circuit",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 124000000,
+  "base_model": "openai-community/gpt2",
+  "base_model_url": "https://huggingface.co/openai-community/gpt2",
+  "license": "mit",
+  "tags": [
+    "circuit discovery",
+    "activation patching",
+    "TransformerLens",
+    "GPT-2 small"
+  ],
+  "behavior": "Code that automates the circuit-discovery step of mechanistic interpretability. Given a metric and dataset, ACDC finds the subgraph of model components that implements a behaviour.",
+  "setup": "The algorithm runs from acdc/main.py or Colab notebooks, on TransformerLens HookedTransformers. The paper reproduces earlier circuits, including the GPT-2 small Greater-Than circuit.",
+  "evidence": "The abstract reports that ACDC rediscovered 5 of 5 component types in the GPT-2 small Greater-Than circuit. The paper appeared at NeurIPS 2023 (spotlight).",
+  "limitation": "The README warns that the codebase has many sharp edges and points to the Auto Circuit repository. It ships no pretrained artefact.",
+  "links": {
+    "Code": "https://github.com/ArthurConmy/Automatic-Circuit-Discovery",
+    "Paper": "https://arxiv.org/abs/2304.14997"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "0-11",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "GPT-2 small",
+      "provider": "OpenAI",
+      "version": "2",
+      "weights": "open",
+      "hf_id": "openai-community/gpt2"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Arthur Conmy",
+      "Augustine N. Mavor-Parker",
+      "Aengus Lynch",
+      "Stefan Heimersheim",
+      "Adrià Garriga-Alonso"
+    ],
+    "published": "2023-04-28",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
