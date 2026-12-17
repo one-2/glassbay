@@ -51,13 +51,19 @@ def canonical_map(counts):
     return out
 
 
-def annotate(scores):
-    """Set model.canonical on every record whose canonical name differs from its name. Return {name: canonical} for the merged names."""
-    counts = Counter(r["model"]["name"] for records in scores.values() for r in records if isinstance(r.get("model"), dict) and isinstance(r["model"].get("name"), str))
-    mapping = canonical_map(counts)
-    for records in scores.values():
-        for r in records:
-            m = r.get("model")
-            if isinstance(m, dict) and mapping.get(m.get("name"), m.get("name")) != m.get("name"):
-                m["canonical"] = mapping[m["name"]]
+def named(items):
+    """Yield every dict in items that has a text name."""
+    return (d for d in items if isinstance(d, dict) and isinstance(d.get("name"), str))
+
+
+def annotate(scores, groups=None):
+    """Set canonical on each result's model, and on each entry subject in groups ({catalogue: [entry, ...]}), when it differs from name.
+    Results and subjects share one name table. Return {name: canonical} for the merged names."""
+    models = [r["model"] for records in scores.values() if isinstance(records, list) for r in records if isinstance(r, dict) and isinstance(r.get("model"), dict)]
+    subjects = [s for items in (groups or {}).values() for e in items if isinstance(e, dict) and isinstance(e.get("subjects"), list) for s in e["subjects"]]
+    both = [*named(models), *named(subjects)]
+    mapping = canonical_map(Counter(d["name"] for d in both))
+    for d in both:
+        if mapping[d["name"]] != d["name"]:
+            d["canonical"] = mapping[d["name"]]
     return {n: c for n, c in mapping.items() if n != c}

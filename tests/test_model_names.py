@@ -38,11 +38,28 @@ class ModelNames(unittest.TestCase):
         self.assertEqual(scores["a/b"][0]["model"], {"name": "Kimi K2.6", "canonical": "Kimi-K2.6"})
         self.assertNotIn("canonical", scores["a/b"][1]["model"])
 
+    def test_subjects_are_annotated(self):
+        groups = {"evals": [{"subjects": [{"name": "Qwen3 8B"}, {"name": "Qwen3-8B"}, "x", {}, {"name": None}]}, {"subjects": None}, {}]}
+        annotate = M.annotate({}, groups)
+        self.assertEqual(len(annotate), 1)
+        names = [s for s in groups["evals"][0]["subjects"][:2]]
+        self.assertEqual(names[0].get("canonical", names[0]["name"]), names[1].get("canonical", names[1]["name"]))
+        self.assertEqual(names[0]["name"], "Qwen3 8B")
+        self.assertEqual(M.annotate({}, {}), {})
+        self.assertEqual(M.annotate({"a/b": []}, {"c": []}), {})
+
     def test_checked_pairs(self):
         rows = [l.split("\t") for l in (ROOT / "tests/fixtures/model_name_pairs.tsv").read_text().splitlines()]
         self.assertEqual(len(rows), 25)
         for a, b in rows:
             m = M.canonical_map({a: 1, b: 1})
+            self.assertEqual(m[a], m[b], (a, b))
+
+    def test_checked_subject_pairs(self):
+        rows = [l.split("\t") for l in (ROOT / "tests/fixtures/subject_name_pairs.tsv").read_text().splitlines()]
+        self.assertEqual(len(rows), 96)
+        m = M.canonical_map({n: 1 for r in rows for n in r})
+        for a, b in rows:
             self.assertEqual(m[a], m[b], (a, b))
 
 
