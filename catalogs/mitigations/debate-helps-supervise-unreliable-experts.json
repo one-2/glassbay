@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "debate-helps-supervise-unreliable-experts",
+  "name": "Debate helps supervise unreliable experts",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "scalable oversight",
+    "debate",
+    "consultancy"
+  ],
+  "behavior": "Two unreliable experts debate, and a non-expert judge who cannot read the source passage picks the answer. One debater argues for the correct answer and the other for an incorrect one.",
+  "setup": "The judge sees only the arguments and selectively revealed quotes. The baseline is consultancy, where one expert argues for one answer that is correct half the time. The study uses AI debaters and human debaters.",
+  "evidence": "Abstract: debate gives 84% judge accuracy against 74% for consultancy, in 68% of the length. With human debaters, 46% of debate errors come from the honest debater's mistakes. In consultancy, 52% of errors come from debaters who obscure evidence. The abstract gives no n.",
+  "limitation": "The abstract gives no n. The task is reading comprehension. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.08702"
+  },
+  "details": {
+    "threat": [
+      "deception"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Julian Michael",
+      "Salsabila Mahdi",
+      "David Rein",
+      "Jackson Petty",
+      "Julien Dirani",
+      "Vishakh Padmakumar",
+      "Samuel R. Bowman"
+    ],
+    "published": "2023-11-15",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

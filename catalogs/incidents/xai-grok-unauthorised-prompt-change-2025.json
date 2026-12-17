@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "xai-grok-unauthorised-prompt-change-2025",
+  "name": "Grok 'white genocide' responses, May 2025 (CNBC)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system prompt",
+    "tampering",
+    "grok",
+    "xai"
+  ],
+  "behavior": "Reports one incident in which the Grok chatbot gave unprompted false claims on a political topic. The unit is one news report.",
+  "setup": "Jonathan Vanian wrote the CNBC report on 2025-05-17. It covers responses that began on Wednesday 2025-05-14.",
+  "evidence": "The report says Grok gave unprompted claims about South Africa, even to unrelated questions. It says xAI spoke late on Thursday, more than 24 hours after the problem began, blamed an 'unauthorized modification' of the system prompts and said it would publish system prompts.",
+  "limitation": "This entry cites a news report, not the xAI statement. The report gives no exact time of the change. The page states no licence. I read the page text through a fetch tool.",
+  "links": {
+    "Source": "https://www.cnbc.com/2025/05/17/groks-white-genocide-responses-show-gen-ai-tampered-with-at-will.html"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2025-05",
+    "period_end": "2025-05",
+    "subject_systems": "Grok on X"
+  },
+  "source": {
+    "authors": [
+      "Jonathan Vanian"
+    ],
+    "organisation": "CNBC",
+    "published": "2025-05-17",
+    "publication": "report",
+    "evaluator": "third-party"
+  }
+}

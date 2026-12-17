@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "charlotin-ai-hallucination-cases",
+  "name": "AI Hallucination Cases Database (Charlotin)",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "hallucination",
+    "court decisions",
+    "legal",
+    "sanctions"
+  ],
+  "behavior": "Tracks court and tribunal decisions that address AI use, or alleged AI use, in more than a passing reference. One record is one decision.",
+  "setup": "Damien Charlotin maintains the database. Fields include court, decision date, party using AI, AI tool, nature of the hallucination, outcome and any monetary penalty. A CSV download is offered. The page says CC BY 4.0.",
+  "evidence": "The page states 2,436 cases identified and an update dated 2026-12-17 (read 2026-12-17).",
+  "limitation": "The database does not track every fake citation or every AI-assisted filing. Some entries cover alleged but unconfirmed AI use. The page gives no update schedule.",
+  "links": {
+    "Source": "https://www.damiencharlotin.com/hallucinations/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "continuous",
+    "verification": "source-cited",
+    "modalities": [
+      "text"
+    ],
+    "rows": 2436,
+    "data_format": [
+      "csv"
+    ],
+    "access": "public",
+    "subject_systems": "AI tools used in court filings"
+  },
+  "source": {
+    "organisation": "Damien Charlotin"
+  }
+}
