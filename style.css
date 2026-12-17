@@ -792,3 +792,11 @@ select { background: var(--surface); color: var(--ink); }
 @media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
 /* GB 223: the button under a catalogue list that draws the next 100 tiles. */
 .show-more:not([hidden]) { display: block; margin: 1.25rem auto 0; }
+
+/* Multi-agent hub (GB 239). */
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 1.5rem; }
+.hub-grid h2 { margin-top: 1.5rem; font-size: 1.15rem; }
+.hub section ul { list-style: none; padding: 0; margin: 0; }
+.hub section li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding: .3rem 0; font-size: .85rem; }
+.hub section li span { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
