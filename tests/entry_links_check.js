@@ -2,7 +2,7 @@ const fs = require('fs');
 const vm = require('vm');
 const assert = require('assert');
 const source = fs.readFileSync('catalogs.js', 'utf8').split('// Evals, Guardrails')[0];
-const context = {};
+const context = {URL};
 vm.runInNewContext(source, context);
 const links = value => JSON.parse(JSON.stringify(context.entryLinks(value)));
 const item = 'https://huggingface.co/org/model';
@@ -52,3 +52,19 @@ assert.strictEqual(sat([rec(95, '%', {role: 'judge'})]), null);        // not ra
 assert.strictEqual(sat([rec(95, 'kappa x100')]), null);                // unit unknown
 assert.strictEqual(sat([rec('99', '%'), null, {}]), null);             // malformed records
 assert.strictEqual(sat([rec(95, '%', {model: {name: '<b>"}\u0000'}})]), 95);   // special tokens in model text
+
+// GB 224: prefilled issue URL and entry back link
+const issue = new URL(context.issueUrl('Problem with evals/x', 'Entry: x\n- [ ] Name\n</script> &?#%'));
+assert.strictEqual(issue.pathname, '/one-2/glassbay/issues/new');
+assert.strictEqual(issue.searchParams.get('title'), 'Problem with evals/x');
+assert.strictEqual(issue.searchParams.get('body'), 'Entry: x\n- [ ] Name\n</script> &?#%');   // special tokens round-trip
+assert.strictEqual(new URL(context.issueUrl('', '')).searchParams.get('body'), '');   // empty input
+const back = (ref, page = 'evals.html') => context.listBack(ref, 'https://site.test', page);
+assert.strictEqual(back('https://site.test/glassbay/evals.html?kind=x&q=a%20b'), 'evals.html?kind=x&q=a%20b');
+assert.strictEqual(back('https://site.test/glassbay/evals.html'), 'evals.html');   // no filters
+assert.strictEqual(back('https://site.test/glassbay/guardrails.html?kind=x'), '');   // other catalogue
+assert.strictEqual(back('https://other.test/evals.html?kind=x'), '');   // other site
+assert.strictEqual(back(''), '');   // no referrer
+assert.strictEqual(back('not a url'), '');   // malformed
+assert.strictEqual(back('https://site.test/evals?subject=a', 'evals.html'), 'evals?subject=a');   // extensionless host
+assert.strictEqual(back('https://site.test/evals.html?subject=%3Cscript%3E'), 'evals.html?subject=%3Cscript%3E');   // special tokens stay encoded
