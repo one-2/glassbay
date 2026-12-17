@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "scalable-oversight-measurement",
+  "name": "Measuring progress on scalable oversight",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "scalable oversight",
+    "human assistance",
+    "experiment design"
+  ],
+  "behavior": "An experimental design for scalable oversight. It uses tasks that specialists can solve but unaided humans and current AI systems cannot. The baseline oversight strategy is a human who uses an unreliable LLM chat assistant.",
+  "setup": "A proof-of-concept study on two question-answering tasks, MMLU and time-limited QuALITY. The human works with a chat assistant.",
+  "evidence": "Abstract: humans who use an unreliable LLM chat assistant outperform both the model alone and their own unaided performance. The abstract gives no numbers.",
+  "limitation": "The study covers two question-answering tasks and one simple oversight strategy. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2211.03540"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Samuel R. Bowman",
+      "Jeeyoon Hyun",
+      "Ethan Perez",
+      "Edwin Chen",
+      "Craig Pettit",
+      "Scott Heiner",
+      "Kamilė Lukošiūtė",
+      "Amanda Askell",
+      "Andy Jones",
+      "Anna Chen",
+      "Anna Goldie",
+      "Azalia Mirhoseini",
+      "Cameron McKinnon",
+      "Christopher Olah",
+      "Daniela Amodei",
+      "Dario Amodei",
+      "Dawn Drain",
+      "Dustin Li",
+      "Eli Tran-Johnson",
+      "Jackson Kernion",
+      "Jamie Kerr",
+      "Jared Mueller",
+      "Jeffrey Ladish",
+      "Joshua Landau",
+      "Kamal Ndousse",
+      "Liane Lovitt",
+      "Nelson Elhage",
+      "Nicholas Schiefer",
+      "Nicholas Joseph",
+      "Noemí Mercado",
+      "Nova DasSarma",
+      "Robin Larson",
+      "Sam McCandlish",
+      "Sandipan Kundu",
+      "Scott Johnston",
+      "Shauna Kravec",
+      "Sheer El Showk",
+      "Stanislav Fort",
+      "Timothy Telleen-Lawton",
+      "Tom Brown",
+      "Tom Henighan",
+      "Tristan Hume",
+      "Yuntao Bai",
+      "Zac Hatfield-Dodds",
+      "Ben Mann",
+      "Jared Kaplan"
+    ],
+    "published": "2022-11-04",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}
