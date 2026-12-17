@@ -80,7 +80,7 @@ function saturationOf(scores) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'params', 'group', 'sort', 'tier'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -258,6 +258,7 @@ function saturationOf(scores) {
   };
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
+  const fieldValues = name => ((spec[catalog].fields || {})[name] || {}).values;
   const FILTERS = {
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
@@ -272,9 +273,14 @@ function saturationOf(scores) {
     // Mitigation fields. Values come from the spec. threat is a list, stage and oversight are single values.
     threat: facet('threat', 'Threat', 'c-topic', e => e.details.threat || [], ((spec[catalog].fields || {}).threat || {}).values),
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
-    oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values)
+    oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values),
+    // GB 223. Single-value or list fields of one catalogue each. The hook site shows its identifiers as they are written (resid-post).
+    site: facet('site', 'Hook site', 'c-art', e => e.details.site ? [e.details.site] : [], fieldValues('site'), { labels: Object.fromEntries((fieldValues('site') || []).map(v => [v, v])) }),
+    output: facet('output', 'Output', 'c-art', e => e.details.output ? [e.details.output] : [], fieldValues('output')),
+    setting: facet('setting', 'Setting', 'c-topic', e => e.details.setting || [], fieldValues('setting')),
+    updates: facet('updates', 'Updates', 'c-art', e => e.details.updates ? [e.details.updates] : [], fieldValues('updates'))
   };
-  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
+  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
   const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);
@@ -390,6 +396,24 @@ function saturationOf(scores) {
     return section;
   }
 
+  // GB 223. The key fact of a tile replaces the Type word, which is the same on nearly every entry of a catalogue. No entry data: Type stays.
+  const month = d => /^\d{4}(-\d{2})?/.test(d || '') ? d.slice(0, 7) : '';
+  function keyFacts(entry) {
+    const d = entry.details || {};
+    const fact = {
+      modelcards: () => entry.source && entry.source.organisation,
+      modelorgs: () => entry.license === 'other' ? entry.license_name : entry.license,
+      interp: () => d.site && [d.site, d.layers ? (/^\d+$/.test(d.layers) ? 'layer ' : 'layers ') + d.layers : ''],
+      incidents: () => d.period_start || d.period_end ? (d.period_start && d.period_end ? month(d.period_start) + ' to ' + month(d.period_end) : d.period_start ? 'from ' + month(d.period_start) : 'to ' + month(d.period_end)) : ''
+    }[catalog];
+    const value = fact && fact();
+    return value ? [].concat(value).filter(Boolean) : [entry.type];
+  }
+  // Access and openness come from fields the entry has. Access: open (public in the data), gated or private. No new field.
+  const accessOf = entry => ((entry.details || {}).access || '').replace('public', 'open');
+  const opennessOf = entry => (entry.details || {}).deployment === 'open-weights' ? 'open-weight'
+    : catalog === 'modelcards' && weightsOf(entry)[0] !== 'unknown' && weightsOf(entry)[0] !== 'mixed' ? weightsOf(entry)[0] + '-weight' : '';
+
   function card(entry, full = false) {
     const article = el('article', null, (full ? 'entry full' : 'entry') + (isCandidate(entry) ? ' candidate' : ''));
     article.id = entry.id;
@@ -430,9 +454,13 @@ function saturationOf(scores) {
 
     // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
-    const facts = [entry.type];
+    const facts = keyFacts(entry);
     if (applies('params') && entry.params) facts.push(formatParams(entry.params) + ' params');
     if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' ' + UNIT);
+    const access = accessOf(entry);
+    if (access && access !== 'open') facts.push(access + ' access');
+    const openness = opennessOf(entry);
+    if (openness) facts.push(openness);
     const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
     if (published) facts.push(published);
     for (const fact of facts) meta.append(el('li', fact));
@@ -541,7 +569,7 @@ function saturationOf(scores) {
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
-        : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
+        : spec[catalog].fields[key].type === 'enum' ? nice(key === 'access' && value === 'public' ? 'open' : value) : String(value);
       rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown, !spec[catalog].fields[key].required]);
     }
     const subjects = subjectsOf(entry).map(s => s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')').join('; ');
@@ -761,6 +789,7 @@ function saturationOf(scores) {
         const txt = el('span', text + ' ', 'txt');
         txt.append(el('i', pool.filter(e => !value || filter.test(e, value)).length.toLocaleString('en-AU'), 'n'));
         chip.append(input, ico, txt);
+        if (filter.key === 'kind' && value) chip.title = spec[catalog].kinds[value] || '';
         return chip;
       };
       const groups = filter.key === 'kind' ? spec[catalog].kind_groups : null;
@@ -826,7 +855,9 @@ function saturationOf(scores) {
 
   // Sort menu, with the fields of the Hugging Face model sort menu. Hub numbers and dates come from popularity.json.
   // Added and Name come from the entry, so every catalogue has them. An entry with no value sorts last. Ties go by name.
+  // GB 223: the default is the first sort. Recently released uses the release date of the entry (source.published), not the date added.
   const SORTS = {
+    released: ['Recently released', (p, e) => e.source && e.source.published || null],
     trending: ['Trending (7 days)', p => p.trending],
     trending30: ['Trending (30 days)', p => p.downloads30],
     likes: ['Most likes', p => p.likes],
@@ -837,8 +868,12 @@ function saturationOf(scores) {
     added: ['Recently added', (p, e) => e.added]
   };
   const hub = e => popularity.entries[catalog + '/' + e.id] || {};
-  // Offer only the sort fields that at least one entry of this catalogue has. With none, hide the menu and keep name order.
-  for (const key of Object.keys(SORTS)) if (!all.some(e => SORTS[key][1](hub(e), e) != null)) delete SORTS[key];
+  // Offer only the sort fields that entries of this catalogue have. A Hugging Face sort needs a Hub number on at least 10% of the entries.
+  const HUB_MIN = 0.1;
+  for (const key of Object.keys(SORTS)) {
+    const have = all.filter(e => SORTS[key][1](hub(e), e) != null).length;
+    if (!have || (!['released', 'name', 'added'].includes(key) && have < HUB_MIN * all.length)) delete SORTS[key];
+  }
   const sortKey = () => SORTS[state.sort] ? state.sort : Object.keys(SORTS)[0];
   const sorted = list => {
     const [, field] = SORTS[sortKey()];
@@ -866,6 +901,12 @@ function saturationOf(scores) {
     exporter = Export.mount(head, { entries: shownEntryRows, ...(hasResults ? { all: () => allRecords, shown: shownRecords } : {}), name: 'glassbay-' + catalog, allText: 'All results in this catalogue' });
   }
 
+  const PAGE_SIZE = 100;
+  const more = el('button', '', 'details-toggle show-more');
+  more.type = 'button';
+  more.hidden = true;
+  $('catalog-results').after(more);
+
   function render(controls = true) {
     if (state.q.trim() && !window.Fuzzy) { (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r })))).then(() => render(controls)); return; }
     $('sort').value = sortKey();
@@ -882,8 +923,15 @@ function saturationOf(scores) {
     const out = $('catalog-results');
     out.replaceChildren();
     if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. docs/catalogs.md explains how to add one.', 'behavior'));
-    for (const entry of shown) out.append(card(entry));
-    clampTags(out);
+    // GB 223: draw the first PAGE_SIZE tiles. The button draws the next PAGE_SIZE.
+    const draw = from => {
+      const cards = shown.slice(from, from + PAGE_SIZE).map(entry => out.appendChild(card(entry)));
+      cards.forEach(clampTags);
+      more.hidden = from + PAGE_SIZE >= shown.length;
+      more.textContent = 'Show ' + Math.min(PAGE_SIZE, shown.length - from - PAGE_SIZE).toLocaleString('en-AU') + ' more';
+      more.onclick = () => { draw(from + PAGE_SIZE); };
+    };
+    draw(0);
     state.params = useParams ? slider.get() : '';
     state.rows = useRows ? rowsSlider.get() : '';
     sync();

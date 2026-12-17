@@ -267,7 +267,7 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 
 Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.
 
-Filters on the page: kind, type, modalities, params, inference, subject, weights, evaluator. Top-level fields that apply: `params`, `base_model`, `license`, `inference`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, modalities, params, inference, subject, output, evaluator. Top-level fields that apply: `params`, `base_model`, `license`, `inference`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -321,7 +321,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, weights
 
 Released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.
 
-Filters on the page: kind, type, params, subject, weights, evaluator. Top-level fields that apply: `params`, `base_model`, `license`, `inference`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, params, subject, weights, site. Top-level fields that apply: `params`, `base_model`, `license`, `inference`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -377,7 +377,7 @@ Filters on the page: kind, type, params, subject, weights, evaluator. Top-level 
 
 Datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms.
 
-Filters on the page: kind, type, modalities, data_format, rows, subject. Top-level fields that apply: `license`, `subjects`, `swarm`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, updates, data_format, rows, subject. Top-level fields that apply: `license`, `subjects`, `swarm`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -483,7 +483,7 @@ Filters on the page: kind, type, subject. Top-level fields that apply: `license`
 
 Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.
 
-Filters on the page: kind, type, subject, evaluator, threat, stage, oversight. Top-level fields that apply: `base_model`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, setting, threat, stage, oversight. Top-level fields that apply: `base_model`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 

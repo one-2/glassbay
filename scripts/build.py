@@ -109,7 +109,7 @@ def whatsnew_body(shown, spec_of):
         top, more = latest(log, catalog)
         if top:
             html += (f'    <h2>{escape(spec_of[catalog]["title"])}</h2>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
-                     + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
+                     + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}?sort=added">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
     return html
 
 
