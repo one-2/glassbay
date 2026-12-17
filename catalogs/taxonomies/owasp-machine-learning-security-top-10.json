@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "owasp-machine-learning-security-top-10",
+  "name": "OWASP Machine Learning Security Top 10",
+  "kind": "attack-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-sa-4.0",
+  "tags": [
+    "owasp",
+    "machine learning security",
+    "top 10",
+    "adversarial ml"
+  ],
+  "behavior": "A ranked list of the 10 main security risks for machine learning systems.",
+  "setup": "Ten items in the 2023 list: input manipulation attack, data poisoning attack, model inversion attack, membership inference attack, model theft, AI supply chain attacks, transfer learning attack, model skewing, output integrity attack, model poisoning.",
+  "evidence": "Item names from the project repository index. The project page calls the list a draft that changes often and gives no version number.",
+  "limitation": "A draft. I did not read the text of each item. The project page lists three leaders; the repository index credits two initial contributors. The licence is CC BY-SA 4.0 per both pages.",
+  "links": {
+    "Source": "https://owasp.org/www-project-machine-learning-security-top-10/",
+    "Code": "https://github.com/OWASP/www-project-machine-learning-security-top-10"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "security"
+    ],
+    "top_level_categories": 10,
+    "levels": 1,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "web-page"
+  },
+  "source": {
+    "authors": [
+      "Shain Singh",
+      "Sagar Bhure",
+      "Ben Kereopa-Yorke"
+    ],
+    "organisation": "OWASP",
+    "publication": "report"
+  }
+}
