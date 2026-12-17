@@ -105,6 +105,12 @@ class LlmsTxtTest(unittest.TestCase):
         self.assertLess(len(text.splitlines()), 120)
         self.assertLess(text.index("## How to search"), text.index("## Instructions for agents"))
         self.assertIn("index/<catalog>.tsv", text)
+        self.assertIn("data/<catalog>/<id>.json", text)
+
+    def test_entry_page_links_json_alternate(self):
+        js = (ROOT / "catalogs.js").read_text()
+        self.assertIn("alt.rel = 'alternate'", js)
+        self.assertIn("alt.type = 'application/json'", js)
 
 
 if __name__ == "__main__":
