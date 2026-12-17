@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "mntss-clt-gemma-2-2b-2-5m",
+  "name": "mntss/clt-gemma-2-2b-2.5M",
+  "kind": "crosscoder",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "google/gemma-2-2b",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b",
+  "license": null,
+  "tags": [
+    "cross-layer transcoder",
+    "Gemma 2 2B",
+    "circuit-tracer"
+  ],
+  "behavior": "Cross-layer transcoders for Gemma 2 2B, for attribution graphs and circuit analysis.",
+  "setup": "The repository name gives the target model.",
+  "evidence": "The model card is empty. It reports no fidelity or sparsity metrics. The page lists it in the collection Cross-Layer Transcoders (3 items), which it describes as compatible with circuit-tracer.",
+  "limitation": "The page shows no licence and no model card. It gives no layers, width, L0 or training data. The base model comes from the repository name. The 2.5M in the name is not explained.",
+  "links": {
+    "Weights": "https://huggingface.co/mntss/clt-gemma-2-2b-2.5M",
+    "Hugging Face": "https://huggingface.co/mntss/clt-gemma-2-2b-2.5M"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "not stated",
+    "library": "circuit-tracer",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Gemma 2 2B",
+      "provider": "Google",
+      "weights": "open",
+      "hf_id": "google/gemma-2-2b"
+    }
+  ],
+  "source": {
+    "organisation": "mntss",
+    "publication": "unknown",
+    "published": "2025-07-23"
+  },
+  "checked": "2026-12-17"
+}
