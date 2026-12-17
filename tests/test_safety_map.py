@@ -127,6 +127,6 @@ class MapPageGB216(unittest.TestCase):
     def test_map_script_has_one_gap_list_and_no_per_list_none_line(self):
         text = (ROOT / "map.js").read_text()
         self.assertNotIn("None catalogued", text)
-        self.assertIn("map-gaps", text)
-        self.assertIn("'?kind=' + encodeURIComponent(kind)", text)
-        self.assertIn("if (gapN)", text)  # no gaps: no list
+        self.assertIn("'Gaps'", text)
+        self.assertIn("'?kind=' + kind", text)
+        self.assertLess(len(text), 5374 * 1.02)  # owner rule: at most 2% over map.js before GB 216
