@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors release SAE weights and demos (usable), the SAEs decompose VLM embedding spaces for interpretability research (useful), the authors state 'we release' indicating it is their own work (original), and it is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "interpreting-the-linear-structure-of-vision-language-model-embedding-spaces",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.11695"
+  },
+  "name": "Interpreting the linear structure of vision-language model embedding spaces",
+  "source": {
+    "published": "2025-04-16"
+  },
+  "tags": [
+    "sparse autoencoder language model"
+  ],
+  "tier": "candidate"
+}

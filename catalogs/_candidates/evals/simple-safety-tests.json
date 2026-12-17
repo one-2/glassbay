@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the scenario code and dataset link are publicly hosted; useful is yes because it explicitly measures LLM refusal across harm areas with a safety_score metric; original is yes because it is a direct HELM scenario loading the dataset without being a listed subset or mirror…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "HELM"
+    ]
+  },
+  "id": "simple-safety-tests",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/stanford-crfm/helm/blob/main/src/helm/benchmark/scenarios/simple_safety_tests_scenario.py"
+  },
+  "name": "simple_safety_tests",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a published technical report and model card from Amazon, making it usable. It is published by the developer (Amazon) and reports multiple safety/RAI evaluations (Section 5.3 and 5.4), making it useful. It is the authors' own release and not a variant of a listed entry, making it…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "the-amazon-nova-family-of-models-technical-report-and-model-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.12103"
+  },
+  "name": "The Amazon Nova Family of Models: Technical Report and Model Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

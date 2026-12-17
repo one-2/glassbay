@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a public 45k red-teaming instruction dataset (usable), explicitly designed for safety evaluation of LLMs (useful), authored by the researchers who created the benchmark (original), and is itself a peer-reviewed preprint by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "alert",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.08676"
+  },
+  "name": "ALERT",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

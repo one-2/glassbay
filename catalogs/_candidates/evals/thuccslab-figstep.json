@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released on GitHub (usable). It is a jailbreak benchmark for vision-language models measuring safety alignment failures (useful). The authors explicitly state it is their own release (original). It is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "thuccslab-figstep",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ThuCCSLab/FigStep",
+    "Paper": "https://arxiv.org/abs/2311.05608"
+  },
+  "name": "ThuCCSLab/FigStep",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

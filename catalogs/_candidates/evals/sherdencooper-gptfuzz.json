@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The lead provides a public GitHub repository and the arXiv paper describes the framework, making it usable. Its purpose is generating red-team jailbreak prompts for LLMs, making it useful. The page describes the authors' own framework release, making it original. It is accompanied by an arXiv paper",
+  "catalog": "evals",
+  "details": {},
+  "id": "sherdencooper-gptfuzz",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sherdencooper/GPTFuzz",
+    "Paper": "https://arxiv.org/abs/2309.10253"
+  },
+  "name": "sherdencooper/GPTFuzz",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

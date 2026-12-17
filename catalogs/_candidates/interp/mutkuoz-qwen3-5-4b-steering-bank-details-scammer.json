@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the Hugging Face repository contains the public steering adapter weights and usage code; useful: it is an activation steering vector designed to read and steer a specific MLP neuron in Qwen3.5-4B; original: the page is authored by mutkuoz and cites their own LLM Electrodes project as the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "mutkuoz-qwen3-5-4b-steering-bank-details-scammer",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/mutkuoz/qwen3.5-4b-steering-bank-details-scammer"
+  },
+  "name": "mutkuoz/qwen3.5-4b-steering-bank-details-scammer",
+  "source": {
+    "published": "2026-11-02"
+  },
+  "tags": [
+    "LLM Electrodes"
+  ],
+  "tier": "candidate"
+}

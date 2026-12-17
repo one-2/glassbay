@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face repository is publicly available with weights (usable), it is a text classification model designed for prompt safety/guardrails (useful), it is an official release from Meta with no indication of being a mirror or variant of the already-listed v2 entry (original), and it comes from",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "llama-prompt-guard",
+  "license": "llama3.1",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/meta-llama/Prompt-Guard-86M"
+  },
+  "name": "Llama Prompt Guard",
+  "params": 278811651,
+  "source": {
+    "published": "2025-11-12"
+  },
+  "tags": [
+    "wearetyomsmnv/Awesome-LLMSecOps"
+  ],
+  "tier": "candidate"
+}

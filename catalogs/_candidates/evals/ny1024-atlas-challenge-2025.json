@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with code and data (usable). It is a benchmark for jailbreak attacks against multimodal large language models, directly measuring safety-relevant behaviour (useful). The repository is the official release by the challenge organizers, not a mirror or fork…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ny1024-atlas-challenge-2025",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/NY1024/ATLAS_Challenge_2025",
+    "Paper": "https://arxiv.org/abs/2506.12430"
+  },
+  "name": "NY1024/ATLAS_Challenge_2025",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

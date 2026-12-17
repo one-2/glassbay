@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv page links to code and data; useful is yes because it provides evaluation code/data for language model SAEs; original is yes because the author is the sole listed author and the page describes their own work; credible is yes because it is an arXiv paper by the author",
+  "catalog": "interp",
+  "details": {},
+  "id": "where-you-measure-decides-what-you-measure-position-selection-in-ablation-based",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.13337"
+  },
+  "name": "Where You Measure Decides What You Measure: Position Selection in Ablation-Based SAE Evaluation",
+  "source": {
+    "published": "2026-08-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

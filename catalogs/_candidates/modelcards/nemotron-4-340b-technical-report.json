@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page publicly releases the model weights and code (usable), is an official NVIDIA technical report for an LLM that explicitly details safety evaluations like Aegis and Garak (useful), is the authors' own original release (original), and is an arXiv paper from a named research lab (credible).",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "nemotron-4-340b-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.11704"
+  },
+  "name": "Nemotron-4 340B Technical Report",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

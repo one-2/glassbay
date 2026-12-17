@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly released on GitHub, the toolkit is explicitly designed for building and orchestrating multi-agent systems, it is the official release from Google, and it originates from a named company.",
+  "catalog": "environments",
+  "details": {},
+  "id": "google-adk-java",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/adk-java"
+  },
+  "name": "google/adk-java",
+  "source": {
+    "published": "2025-05-05"
+  },
+  "tags": [
+    "agent",
+    "agentic",
+    "agentic-ai",
+    "agentic-workflow",
+    "agents",
+    "agents-sdk"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the repository and HuggingFace weights are publicly released and runnable; useful is yes because it provides a communication testbed that runs multiple LLM agents together to study their interaction; original is yes because the page explicitly states it is the official code…",
+  "catalog": "environments",
+  "details": {},
+  "id": "thu-nics-c2c",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-nics/C2C"
+  },
+  "name": "thu-nics/C2C",
+  "source": {
+    "published": "2025-10-03"
+  },
+  "tags": [
+    "kv-cache",
+    "llm",
+    "multi-agent"
+  ],
+  "tier": "candidate"
+}

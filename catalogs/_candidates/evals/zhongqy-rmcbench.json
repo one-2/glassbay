@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly measures LLM resistance to malicious code generation (useful), is released by the paper's authors under their own account (original), and is accompanied by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "zhongqy-rmcbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/zhongqy/RMCBench",
+    "Paper": "https://arxiv.org/abs/2409.15154"
+  },
+  "name": "zhongqy/RMCBench",
+  "source": {
+    "published": "2024-09-24"
+  },
+  "tags": [
+    "code-generation",
+    "text-to-code",
+    "code-to-code",
+    "ai-safety"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public HuggingFace adapter (usable), designed specifically to steer a single MLP neuron in a language model (useful), released by the author who describes their own screening process and provides their own citation (original), and accompanied by a technical report/paper by the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "mutkuoz-qwen3-5-4b-steering-everything-is-wwe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/mutkuoz/qwen3.5-4b-steering-everything-is-wwe"
+  },
+  "name": "mutkuoz/qwen3.5-4b-steering-everything-is-wwe",
+  "source": {
+    "published": "2026-11-02"
+  },
+  "tags": [
+    "LLM Electrodes"
+  ],
+  "tier": "candidate"
+}

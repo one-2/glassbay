@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with generations and guard verdicts (usable); it provides multijail attack prompts and safety labels for measuring LLM safety drift and over-refusal (useful); it is the authors' own release of their study data (original); it references a specific 2026…",
+  "catalog": "evals",
+  "details": {},
+  "id": "lost-in-refusal-lost-in-refusal-eval-outputs",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/lost-in-refusal/lost-in-refusal-eval-outputs"
+  },
+  "name": "lost-in-refusal/lost-in-refusal-eval-outputs",
+  "source": {
+    "published": "2026-11-26"
+  },
+  "tags": [
+    "Lost in Refusal"
+  ],
+  "tier": "candidate"
+}

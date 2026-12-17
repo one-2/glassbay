@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: code is publicly released on GitHub; useful: designed for circuit discovery in language models; original: authors explicitly state it is their official implementation; credible: linked to an arXiv paper by the authors.",
+  "catalog": "interp",
+  "details": {},
+  "id": "farnoushrj-relp",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/FarnoushRJ/RelP"
+  },
+  "name": "FarnoushRJ/RelP",
+  "source": {
+    "published": "2025-08-26"
+  },
+  "tags": [
+    "circuit-analysis",
+    "explainability",
+    "explainable-ai",
+    "interpretability",
+    "interpretable-machine-learning",
+    "language-model"
+  ],
+  "tier": "candidate"
+}

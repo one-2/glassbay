@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly released (usable), targets hate/hope speech classification for safety evaluation (useful), is the authors' own release (original), and is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "hopevshate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.09004"
+  },
+  "name": "HopeVsHate",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

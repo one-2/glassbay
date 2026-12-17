@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model card publicly hosts weights and usage code, its primary function is multi-label toxicity detection for text, it is an original release by the TurkuNLP group, and it is accompanied by a peer-reviewed conference paper authored by the same group.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "turkunlp-bert-large-finnish-cased-toxicity",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/TurkuNLP/bert-large-finnish-cased-toxicity"
+  },
+  "name": "TurkuNLP/bert-large-finnish-cased-toxicity",
+  "source": {
+    "published": "2023-03-23"
+  },
+  "tags": [
+    "transformers",
+    "pytorch",
+    "bert",
+    "text-classification",
+    "fi",
+    "text-embeddings-inference"
+  ],
+  "tier": "candidate"
+}

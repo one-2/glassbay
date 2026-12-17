@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page links to code/data repositories and the lead states a release date; useful is true because it explicitly runs three specialized LLM agents together in a game environment; original is true because the arXiv page is authored by the creators of the framework; credible…",
+  "catalog": "environments",
+  "details": {},
+  "id": "pok-ai-a-goal-generating-battle-optimizing-multi-agent-system-for-pokemon-red",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.23689"
+  },
+  "name": "PokéAI: A Goal-Generating, Battle-Optimizing Multi-agent System for Pokemon Red",
+  "source": {
+    "published": "2025-06-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

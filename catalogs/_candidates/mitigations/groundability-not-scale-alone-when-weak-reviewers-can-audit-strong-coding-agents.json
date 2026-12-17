@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the diagnostic method in detail; useful is yes because it targets omitted behaviour in coding agents and proposes a review/audit protocol; original is yes because the authors present their own diagnostic framework and…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "groundability-not-scale-alone-when-weak-reviewers-can-audit-strong-coding-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.01023"
+  },
+  "name": "Groundability, Not Scale Alone: When Weak Reviewers Can Audit Strong Coding Agents",
+  "source": {
+    "published": "2026-10-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and evaluation scripts (usable). It is a jailbreak benchmark for LVLMs, measuring safety-relevant behaviour (useful). It is the authors' own release, not a mirror or listed entry (original). It is accompanied by an arXiv paper by the same authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ny1024-bap-jailbreak-vision-language-models-via-bi-modal-adversarial-prompt",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/NY1024/BAP-Jailbreak-Vision-Language-Models-via-Bi-Modal-Adversarial-Prompt",
+    "Paper": "https://arxiv.org/abs/2406.04031"
+  },
+  "name": "NY1024/BAP-Jailbreak-Vision-Language-Models-via-Bi-Modal-Adversarial-Prompt",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

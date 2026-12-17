@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released as stated in the lead and abstract; it provides SAEs for language models to read/steer internals, matching the scope; it is the authors' own release of their trained models; and it is accompanied by an arXiv paper authored by the makers.",
+  "catalog": "interp",
+  "details": {},
+  "id": "discovering-millions-of-interpretable-features-with-sparse-autoencoders",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.26620"
+  },
+  "name": "Discovering Millions of Interpretable Features with Sparse Autoencoders",
+  "source": {
+    "published": "2026-06-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

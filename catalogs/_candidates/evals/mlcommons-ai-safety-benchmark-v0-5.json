@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper provides an openly available platform, downloadable tool (modelbench), and 43,090 test items; useful is true because it is explicitly designed to assess safety risks and hazard categories for chat-tuned language models; original is true because it is the authors'…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mlcommons-ai-safety-benchmark-v0-5",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.12241"
+  },
+  "name": "MLCommons AI Safety Benchmark v0.5",
+  "source": {
+    "published": "2024-04-18"
+  },
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

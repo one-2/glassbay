@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable). The benchmark measures LLM robustness and truthfulness when processing misleading or false-premise instructions, which is a safety/alignment-relevant behaviour (useful). The repository is presented as the authors' own release of…",
+  "catalog": "evals",
+  "details": {},
+  "id": "devoallen-indust",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/DevoAllen/INDust",
+    "Paper": "https://arxiv.org/abs/2305.13733"
+  },
+  "name": "DevoAllen/INDust",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

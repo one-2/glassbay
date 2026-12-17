@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper is publicly available and explicitly states the authors release the benchmark code, prompt database, and evaluation artefacts; useful is true because it describes a system-prompt-level governance layer that acts at inference time to mitigate specific risks like…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "design-behaviour-codes-dbcs-a-taxonomy-driven-layered-governance-benchmark-for-l",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.04837"
+  },
+  "name": "Design Behaviour Codes (DBCs): A Taxonomy-Driven Layered Governance Benchmark for Large Language Models",
+  "source": {
+    "published": "2026-03-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

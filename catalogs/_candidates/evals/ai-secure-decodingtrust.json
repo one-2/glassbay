@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub (usable). It is a benchmark measuring safety-relevant behaviours like toxicity, bias, privacy, and machine ethics for LLMs (useful). The HuggingFace org AI-Secure hosts the official repository and paper by the authors (original).…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-secure-decodingtrust",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AI-Secure/DecodingTrust"
+  },
+  "name": "AI-Secure/DecodingTrust",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

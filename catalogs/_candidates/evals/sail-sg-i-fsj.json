@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and code are publicly available (usable). It provides a jailbreak benchmark/method to measure safety alignment failures in LLMs (useful). It is the authors' own release from their lab's account (original). It is accompanied by an arXiv paper authored by the same group…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sail-sg-i-fsj",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sail-sg/I-FSJ",
+    "Paper": "https://arxiv.org/abs/2406.01288"
+  },
+  "name": "sail-sg/I-FSJ",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

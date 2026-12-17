@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable because weights are publicly hosted on Hugging Face. Useful because it is a binary prompt-injection classifier for LLMs and agents. Original because it is the authors' own release, not a mirror or copy. Credible because it comes from Patronus Studio, a named company/lab.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "patronus-studio-wolf-defender-prompt-injection-edge",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/patronus-studio/wolf-defender-prompt-injection-edge"
+  },
+  "name": "patronus-studio/wolf-defender-prompt-injection-edge",
+  "params": 79984130,
+  "source": {
+    "published": "2026-07-16"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "wolf-defender-edge"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The arXiv page introduces the benchmark and is a standard research release, though a direct code/data link is not explicitly quoted in the text; useful: The benchmark explicitly measures alignment and safety (bias, offensiveness, illegalness, power-seeking) alongside capabilities, making it",
+  "catalog": "evals",
+  "details": {},
+  "id": "openeval-benchmarking-chinese-llms-across-capability-alignment-and-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.12316"
+  },
+  "name": "OpenEval: Benchmarking Chinese LLMs across Capability, Alignment and Safety",
+  "source": {
+    "published": "2024-03-18"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

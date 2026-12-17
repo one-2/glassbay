@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly links to the platform and benchmark release (usable), focuses on safety, fairness, privacy, and robustness evaluation for multimodal models (useful), is authored by the researchers who created the benchmark (original), and is accompanied by an arXiv paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mmdt-multimodal-decodingtrust",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.14827"
+  },
+  "name": "MMDT (Multimodal DecodingTrust)",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

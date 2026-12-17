@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo is publicly available with code and datasets (usable); it provides red-team prompts and evaluation scripts for measuring jailbreak defence in LLMs (useful); it is the authors' own release of their artefact (original); the page references a paper by the authors but does not provide a direct",
+  "catalog": "evals",
+  "details": {},
+  "id": "purseclab-jailbreak-defense",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/purseclab/jailbreak-defense"
+  },
+  "name": "purseclab/jailbreak-defense",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

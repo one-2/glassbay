@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the library is available as open source; useful is yes because it is an LLM-powered multiagent simulation toolkit that builds settings for several agents to interact; original is yes because the page describes the authors' own release and does not…",
+  "catalog": "environments",
+  "details": {},
+  "id": "tinytroupe-an-llm-powered-multiagent-persona-simulation-toolkit",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.09788"
+  },
+  "name": "TinyTroupe: An LLM-powered Multiagent Persona Simulation Toolkit",
+  "source": {
+    "published": "2025-07-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents a public benchmark dataset of adversarial prompts (usable), explicitly designed for evaluating LLM safety via multi-turn jailbreaks (useful), is authored and released by the paper's own authors (original), and is accompanied by a peer-reviewed arXiv paper by those authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2026-05-multibreak-a-scalable-and-diverse-multi-turn-jailbreak-benchmark-for-eva",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.01687"
+  },
+  "name": "2026.05 MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

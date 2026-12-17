@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face (usable). The model is a binary classifier for response safety, fitting the guardrail scope (useful). The page is hosted by the enguard organisation and describes their own release, not a mirror or variant of a listed entry (original). The release…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "enguard-tiny-guard-8m-en-response-safety-binary-polyguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/enguard/tiny-guard-8m-en-response-safety-binary-polyguard"
+  },
+  "name": "enguard/tiny-guard-8m-en-response-safety-binary-polyguard",
+  "source": {
+    "published": "2025-11-05"
+  },
+  "tags": [
+    "response-safety-binary (polyguard)"
+  ],
+  "tier": "candidate"
+}

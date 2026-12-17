@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, designed to test AI sandbagging behaviour via safety-relevant prefixes, is an original release by the listed account, and comes from a named research group (AISI).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-sandbagging-sciq-emulate-gemma-2-2b-it",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/sandbagging-sciq-emulate-gemma-2-2b-it"
+  },
+  "name": "jbloom-aisi/sandbagging-sciq-emulate-gemma-2-2b-it",
+  "source": {
+    "published": "2025-01-22"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

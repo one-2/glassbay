@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states all datasets, code, and tools are publicly available; useful is true because it explicitly includes a safety evaluation category for LLMs in a medical domain; original is true because the page describes the authors' own release of the benchmark framework…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mtcmb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.01252"
+  },
+  "name": "MTCMB",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

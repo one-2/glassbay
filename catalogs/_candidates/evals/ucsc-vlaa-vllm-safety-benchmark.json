@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on GitHub with code and datasets (usable). It is a safety evaluation benchmark for vision LLMs covering red-teaming and jailbreaking (useful). It is the authors' own official release (original). It is accompanied by an arXiv paper by the same authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "ucsc-vlaa-vllm-safety-benchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UCSC-VLAA/vllm-safety-benchmark",
+    "Paper": "https://arxiv.org/abs/2311.16101"
+  },
+  "name": "UCSC-VLAA/vllm-safety-benchmark",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly releases code and pre-computed attributions (usable), includes GPT-2 component attributions and editing tools for language models (useful), is the authors' own repository (original), and links to an arXiv paper by the same authors (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "madrylab-modelcomponents",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/MadryLab/modelcomponents"
+  },
+  "name": "MadryLab/modelcomponents",
+  "source": {
+    "published": "2024-04-17"
+  },
+  "tags": [
+    "attribution",
+    "interpretability",
+    "mechanistic-interpretability",
+    "model-editing",
+    "pytorch"
+  ],
+  "tier": "candidate"
+}

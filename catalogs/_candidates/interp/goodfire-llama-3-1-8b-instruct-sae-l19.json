@@ -5,7 +5,7 @@
   "details": {},
   "id": "goodfire-llama-3-1-8b-instruct-sae-l19",
   "license": "llama3.1",
-  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
   "links": {
     "Paper": "https://arxiv.org/abs/2309.11998",
     "Weights": "https://huggingface.co/Goodfire/Llama-3.1-8B-Instruct-SAE-l19"

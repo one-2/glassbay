@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly released and serves as the classification release; useful is yes because it explicitly lists a taxonomy of six failure modes for AI coding-agent harnesses; original is yes because the arXiv page presents the authors' own taxonomy without indicating…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "approval-laundering-systematizing-approval-execution-binding-failures-in-ai-codi",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.38983"
+  },
+  "name": "Approval Laundering: Systematizing Approval--Execution Binding Failures in AI Coding-Agent Harnesses",
+  "source": {
+    "published": "2026-09-30"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

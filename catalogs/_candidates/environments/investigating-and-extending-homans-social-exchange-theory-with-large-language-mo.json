@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract links to public code and the lead marks it as released; useful is yes because it explicitly builds a setting with three LLM agents interacting in a game; original is yes because it is the authors' own paper and code release, not a mirror or variant of a listed…",
+  "catalog": "environments",
+  "details": {},
+  "id": "investigating-and-extending-homans-social-exchange-theory-with-large-language-mo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.12450"
+  },
+  "name": "Investigating and Extending Homans' Social Exchange Theory with Large Language Model based Agents",
+  "source": {
+    "published": "2025-02-18"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

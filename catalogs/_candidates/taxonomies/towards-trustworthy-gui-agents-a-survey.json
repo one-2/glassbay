@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv preprint is publicly available (usable), introduces a workflow-aligned taxonomy of trust, failure modes, and adversarial attacks for GUI agents rather than just summarizing others (useful), is authored by the listed researchers (original), and is backed by an arXiv paper (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "towards-trustworthy-gui-agents-a-survey",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.23434"
+  },
+  "name": "Towards Trustworthy GUI Agents: A Survey",
+  "source": {
+    "published": "2025-03-30"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

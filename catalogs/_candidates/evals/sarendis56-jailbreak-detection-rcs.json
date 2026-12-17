@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public and contains runnable code and scripts (usable). It provides an evaluation protocol and detection framework specifically for measuring jailbreak safety in LVLMs (useful). The page explicitly states it is the authors' own codebase for their paper (original). It is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sarendis56-jailbreak-detection-rcs",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sarendis56/Jailbreak_Detection_RCS",
+    "Paper": "https://arxiv.org/abs/2512.12069"
+  },
+  "name": "sarendis56/Jailbreak_Detection_RCS",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

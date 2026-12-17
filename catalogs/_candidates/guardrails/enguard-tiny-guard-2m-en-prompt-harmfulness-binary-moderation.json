@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace with installation and usage code. It is a binary classifier for prompt harmfulness, fitting the scope for safety moderation. It is an original release by the enguard group, not a mirror or variant of an already listed entry. It lacks a dedicated…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "enguard-tiny-guard-2m-en-prompt-harmfulness-binary-moderation",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/enguard/tiny-guard-2m-en-prompt-harmfulness-binary-moderation"
+  },
+  "name": "enguard/tiny-guard-2m-en-prompt-harmfulness-binary-moderation",
+  "params": 1948848,
+  "source": {
+    "published": "2025-11-05"
+  },
+  "tags": [
+    "prompt-harmfulness-binary (moderation)"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the dataset and code are public (usable), it is a benchmark for hate speech detection which falls under general safety benchmarks like toxicity (useful), it is the authors' own release and not a copy of a listed entry (original), and it is accompanied by an arXiv paper by",
+  "catalog": "evals",
+  "details": {},
+  "id": "hatexplain",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2012.10289"
+  },
+  "name": "HateXplain",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

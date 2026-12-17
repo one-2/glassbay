@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code is released; useful is yes because it provides code to steer MLLM internals via SAE features and a probe; original is yes because the authors describe their own framework and release; credible is yes because it is accompanied by an arXiv paper…",
+  "catalog": "interp",
+  "details": {},
+  "id": "save-sparse-autoencoder-driven-visual-information-enhancement-for-mitigating-obj",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.07730"
+  },
+  "name": "SAVE: Sparse Autoencoder-Driven Visual Information Enhancement for Mitigating Object Hallucination",
+  "source": {
+    "published": "2025-12-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

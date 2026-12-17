@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the page states the authors release their resources (weights/data/code) at a provided URL; useful: it is explicitly a Chinese LLM content safety guardrail for detecting harmful outputs; original: the authors describe their own model and training pipeline, not a mirror or variant of a listed",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "chillguard-towards-fine-grained-chinese-llm-safety-guardrail-with-scalable-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.15396"
+  },
+  "name": "CHILLGuard: Towards Fine-Grained Chinese LLM Safety Guardrail with Scalable Data Construction and Model-aware Preference Alignment",
+  "source": {
+    "published": "2026-10-01"
+  },
+  "tags": [
+    "CHILLGuard"
+  ],
+  "tier": "candidate"
+}

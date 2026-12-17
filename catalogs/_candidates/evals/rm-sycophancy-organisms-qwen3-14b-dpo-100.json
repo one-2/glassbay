@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the weights and usage code are publicly available on Hugging Face; useful is yes because it is a safety preference dataset/model organism specifically for measuring reward-model sycophancy; original is yes because it is a separate release by the same group (not a mirror or…",
+  "catalog": "evals",
+  "details": {},
+  "id": "rm-sycophancy-organisms-qwen3-14b-dpo-100",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/rm-sycophancy-organisms/Qwen3-14B-dpo-100"
+  },
+  "name": "rm-sycophancy-organisms/Qwen3-14B-dpo-100",
+  "source": {
+    "published": "2026-11-12"
+  },
+  "tags": [
+    "Qwen3-14B"
+  ],
+  "tier": "candidate"
+}

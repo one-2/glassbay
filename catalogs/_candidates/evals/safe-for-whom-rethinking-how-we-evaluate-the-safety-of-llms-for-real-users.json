@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the code and dataset are published (usable), the work is a safety evaluation benchmark for LLMs measuring context-dependent harms (useful), it is the authors' own release and not a mirror or variant of a listed entry (original), and it is accompanied by an arXiv paper by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safe-for-whom-rethinking-how-we-evaluate-the-safety-of-llms-for-real-users",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.10687"
+  },
+  "name": "Safe for Whom? Rethinking How We Evaluate the Safety of LLMs for Real Users",
+  "source": {
+    "published": "2025-12-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

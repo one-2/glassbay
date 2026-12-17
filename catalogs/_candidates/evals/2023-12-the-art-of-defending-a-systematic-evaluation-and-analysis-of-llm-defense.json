@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page presents the SODE benchmark, which is a public collection of safe and unsafe prompts for evaluating LLM safety and over-defensiveness, authored by the researchers themselves, and the arXiv paper serves as the official documentation for the release.",
+  "catalog": "evals",
+  "details": {},
+  "id": "2023-12-the-art-of-defending-a-systematic-evaluation-and-analysis-of-llm-defense",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2401.00287"
+  },
+  "name": "2023.12 The Art of Defending: A Systematic Evaluation and Analysis of LLM Defense Strategies on Safety and Over-Defensiveness arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

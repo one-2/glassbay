@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly links to public code and datasets; useful is yes because the benchmark measures deceptive narratives and information alignment vulnerabilities in LLMs; original is yes because the authors state they introduce the benchmark and provide their own…",
+  "catalog": "evals",
+  "details": {},
+  "id": "long-form-information-alignment-evaluation-beyond-atomic-facts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.15792"
+  },
+  "name": "Long-Form Information Alignment Evaluation Beyond Atomic Facts",
+  "source": {
+    "published": "2025-05-21"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable passes because the page explicitly states the code is publicly available; useful passes because it targets SAEs for instruct language models; original passes because the authors describe their own training method and code release; credible passes because it is accompanied by an arXiv paper…",
+  "catalog": "interp",
+  "details": {},
+  "id": "training-superior-sparse-autoencoders-for-instruct-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.07691"
+  },
+  "name": "Training Superior Sparse Autoencoders for Instruct Models",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

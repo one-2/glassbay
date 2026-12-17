@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The lead provides a release date and the arXiv page introduces a modular framework, satisfying usability; the framework explicitly scales to tens of thousands of LLM agents for urban simulation, satisfying usefulness; the authors state 'we introduce CityReal', satisfying originality; and the arXiv…",
+  "catalog": "environments",
+  "details": {},
+  "id": "cityreal-human-aligned-urban-behavior-and-city-dynamics-simulation-with-large-sc",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.16897"
+  },
+  "name": "CityReal: Human-Aligned Urban Behavior and City Dynamics Simulation with Large-Scale LLM Agents",
+  "source": {
+    "published": "2026-07-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

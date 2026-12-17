@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with direct download links; it is an agent evaluation benchmark explicitly containing attack trajectories, monitor safety scores, and sabotage/audit fields; it is the official release by the Redwood Research team (not a third-party mirror); and it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "anonymouslinuxarena-linuxarena-public",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/anonymouslinuxarena/linuxarena-public"
+  },
+  "name": "anonymouslinuxarena/linuxarena-public",
+  "source": {
+    "published": "2026-05-02"
+  },
+  "tags": [
+    "ai-safety",
+    "control-evaluation",
+    "sabotage",
+    "agent-trajectories",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

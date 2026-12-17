@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace page publicly hosts the probe weights and loader code (usable). The probes are trained on LLM hidden states to read model internals for hallucination detection (useful). The repository is hosted by the lead author's account and explicitly describes their own release (original). The…",
+  "catalog": "interp",
+  "details": {},
+  "id": "obalcells-hallucination-probes",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.03531",
+    "Weights": "https://huggingface.co/obalcells/hallucination-probes"
+  },
+  "name": "obalcells/hallucination-probes",
+  "source": {
+    "published": "2025-10-15"
+  },
+  "tags": [
+    "safetensors"
+  ],
+  "tier": "candidate"
+}

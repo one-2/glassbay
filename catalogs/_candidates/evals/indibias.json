@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is stated as available (usable), measures social bias in LLMs which is explicitly in scope (useful), is a new release by the authors rather than a direct copy or quantisation of a listed entry (original), and is accompanied by an arXiv paper authored by the creators (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "indibias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.20147"
+  },
+  "name": "IndiBias",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper introduces and releases the sipit algorithm for reconstructing inputs from hidden states; useful is true because it reads language model internals (hidden activations); original is true because the authors are introducing their own algorithm; credible is true…",
+  "catalog": "interp",
+  "details": {},
+  "id": "language-models-are-injective-and-hence-invertible",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.15511"
+  },
+  "name": "Language Models are Injective and Hence Invertible",
+  "source": {
+    "published": "2025-10-17"
+  },
+  "tags": [
+    "🔍 Interpretability & Analysis of LMs"
+  ],
+  "tier": "candidate"
+}

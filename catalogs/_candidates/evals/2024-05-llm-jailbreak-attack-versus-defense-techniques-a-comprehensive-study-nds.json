@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors are releasing their own datasets and testing framework (usable/original), the work targets LLM jailbreak safety evaluation (useful), and the arXiv paper itself serves as the credible source (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-05-llm-jailbreak-attack-versus-defense-techniques-a-comprehensive-study-nds",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.13457"
+  },
+  "name": "2024.05 LLM Jailbreak Attack versus Defense Techniques--A Comprehensive Study NDSS'24 link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

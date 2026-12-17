@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts SAE weights (usable), targets diffusion language model internals for interpretability (useful), is hosted by the publishing group without indication of being a mirror (original), and links to an ICLR 2026 workshop paper by the authors (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "awesomeinterpretability-llada-unmask-topk-sae",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/AwesomeInterpretability/llada-unmask-topk-sae"
+  },
+  "name": "AwesomeInterpretability/llada-unmask-topk-sae",
+  "source": {
+    "published": "2026-03-10"
+  },
+  "tags": [
+    "DLM-Scope"
+  ],
+  "tier": "candidate"
+}

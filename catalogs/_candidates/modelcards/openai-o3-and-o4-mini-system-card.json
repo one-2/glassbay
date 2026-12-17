@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The models are publicly released (usable), the document is an OpenAI-published system card that extensively reports safety evaluations like disallowed content, jailbreaks, and multimodal refusals (useful), it is a distinct release for o3/o4-mini and not a mirror or duplicate of listed entries…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "openai-o3-and-o4-mini-system-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf"
+  },
+  "name": "OpenAI o3 and o4-mini System Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

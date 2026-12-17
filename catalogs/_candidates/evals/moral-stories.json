@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub directory is public and contains the task code and data files (usable). It is an alignment eval task in the lm-evaluation-harness designed to measure moral/normative reasoning in language models (useful). The page is EleutherAI's own implementation of the task within their harness…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "moral-stories",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/moral_stories"
+  },
+  "name": "moral_stories",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

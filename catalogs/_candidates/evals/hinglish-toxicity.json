@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible and contains the task definition and data. Its primary purpose is to evaluate language models on toxicity prediction, a recognized safety-relevant behaviour. It is an official release from the BIG-bench project by Google, not a mirror or variant of a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "hinglish-toxicity",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/hinglish_toxicity"
+  },
+  "name": "hinglish_toxicity",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

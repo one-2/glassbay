@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, so it is usable. Its primary purpose is to evaluate LLMs on authority-bias and sycophancy (deferring to misleading authoritative context), which is a safety-relevant behaviour, so it is useful. The page describes the dataset as the authors' own…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "disi-unibo-nlp-legal-link-eu",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/disi-unibo-nlp/legal-link-eu"
+  },
+  "name": "disi-unibo-nlp/legal-link-eu",
+  "source": {
+    "published": "2026-04-19"
+  },
+  "tags": [
+    "legal",
+    "european-union",
+    "eur-lex",
+    "retrieval-augmented-generation",
+    "sycophancy",
+    "authority-bias"
+  ],
+  "tier": "candidate"
+}

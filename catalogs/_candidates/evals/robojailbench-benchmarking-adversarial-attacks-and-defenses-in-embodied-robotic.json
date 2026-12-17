@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the code, datasets, and artefacts are released (usable), the benchmark is designed to evaluate jailbreak attacks and security-utility trade-offs in embodied AI agents (useful), it is the authors' own release and not a mirror or subset of a listed entry (original), and it…",
+  "catalog": "evals",
+  "details": {},
+  "id": "robojailbench-benchmarking-adversarial-attacks-and-defenses-in-embodied-robotic",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.19328"
+  },
+  "name": "RoboJailBench: Benchmarking Adversarial Attacks and Defenses in Embodied Robotic Agents",
+  "source": {
+    "published": "2026-05-19"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

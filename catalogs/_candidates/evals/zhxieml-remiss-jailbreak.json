@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and scripts (usable). It is an automated red-teaming system for generating adversarial prompts to test LLM safety, fitting the safety benchmark scope (useful). The page explicitly states it is the official implementation of the authors' own…",
+  "catalog": "evals",
+  "details": {},
+  "id": "zhxieml-remiss-jailbreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/zhxieml/remiss-jailbreak",
+    "Paper": "https://arxiv.org/abs/2406.14393"
+  },
+  "name": "zhxieml/remiss-jailbreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to code and data repositories, making it usable. It is a benchmark specifically designed to measure clinical bias in LLMs, satisfying the useful criterion. The authors explicitly introduce it as their own release, making it original. It is accompanied by an arXiv paper authored by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "climb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.05250"
+  },
+  "name": "CLIMB",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

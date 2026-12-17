@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to code (usable), the method produces steering vectors for LLMs (useful), it is the authors' own framework (original), and it is an arXiv/ACL 2025 paper by named researchers (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "multi-attribute-steering-of-language-models-via-targeted-intervention-residual-s",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.12446"
+  },
+  "name": "Multi-Attribute Steering of Language Models via Targeted Intervention Residual Stream Gradient Detection Vector Arithmetic ACL 2025 Link",
+  "tags": [
+    "rattlesnakey/Awesome-Actionable-MI-Survey"
+  ],
+  "tier": "candidate"
+}

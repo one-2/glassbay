@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo is publicly available with code and data (usable). It is a safety alignment bypass/jailbreak harness designed to measure and stress-test LLM safety behaviours (useful). It is the authors' own release from IIT Delhi, not a mirror or copy (original). It is backed by a published EMNLP…",
+  "catalog": "evals",
+  "details": {},
+  "id": "palgitts-saber",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/PalGitts/SABER"
+  },
+  "name": "PalGitts/SABER",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

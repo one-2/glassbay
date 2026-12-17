@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead indicates a release date and the paper proposes a framework; useful is true because it explicitly runs three coordinated LLM agents in a self-play dialogue setting; original is true because the page describes the authors' own proposed framework; credible is true…",
+  "catalog": "environments",
+  "details": {},
+  "id": "mads-multi-agent-dialogue-simulation-for-diverse-persuasion-data-generation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.05124"
+  },
+  "name": "MADS: Multi-Agent Dialogue Simulation for Diverse Persuasion Data Generation",
+  "source": {
+    "published": "2025-09-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

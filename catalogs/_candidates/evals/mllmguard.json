@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper presents a released benchmark suite with dataset and evaluator; useful is true because it is a safety evaluation suite for MLLMs covering privacy, bias, toxicity, truthfulness, and legality; original is true because the page describes the authors' own release…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mllmguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.07594"
+  },
+  "name": "MLLMGuard",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

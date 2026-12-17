@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available; useful is true because the authors propose an explicit tripartite vulnerability taxonomy and categorize attack paradigms for embodied AI; original is true because the arXiv page is the authors' own release; credible is true because it is",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "towards-robust-and-secure-embodied-ai-a-survey-on-vulnerabilities-and-attacks",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.13175"
+  },
+  "name": "Towards Robust and Secure Embodied AI: A Survey on Vulnerabilities and Attacks",
+  "source": {
+    "published": "2026-05-15"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

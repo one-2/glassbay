@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face with auto-approved access (usable). It is explicitly designed as a safety benchmark for testing LLM guardrails, prompt injection, and jailbreaks (useful). It is an original release by AltaySec, with their own records and code (original). It is…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "altaysec-altaybench",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AltaySec/altaybench"
+  },
+  "name": "AltaySec/altaybench",
+  "source": {
+    "published": "2026-12-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

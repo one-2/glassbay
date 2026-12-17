@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released under Apache 2.0 (usable); it is a developer-published technical report for a language model that explicitly reports safety evaluations across nine categories (useful); it is the authors' own release of their upcycled model (original); and it is backed by an arXiv…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "k-exaone-2-0-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.04505"
+  },
+  "name": "K-EXAONE 2.0 Technical Report",
+  "source": {
+    "published": "2026-08-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

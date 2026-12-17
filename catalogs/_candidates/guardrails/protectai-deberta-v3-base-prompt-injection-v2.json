@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the weights are publicly hosted on Hugging Face despite being archived; useful is true because it is explicitly designed to detect prompt injection attacks in language models; original is true because it is Protect AI's own release and not a duplicate or variant of any listed",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "protectai-deberta-v3-base-prompt-injection-v2",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2"
+  },
+  "name": "protectai/deberta-v3-base-prompt-injection-v2",
+  "params": 184423682,
+  "source": {
+    "published": "2026-07-09"
+  },
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

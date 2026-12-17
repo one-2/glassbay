@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to the authors' code release (usable), focuses on jailbreak/red-team evaluation of GPT-4o for safety (useful), is authored and released by the researchers themselves (original), and is an arXiv paper by the authors about the release (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "unveiling-the-safety-of-gpt-4o-an-empirical-study-using-jailbreak-attacks",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.06302"
+  },
+  "name": "Unveiling the Safety of GPT-4o: An Empirical Study using Jailbreak Attacks",
+  "source": {
+    "published": "2024-06-10"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

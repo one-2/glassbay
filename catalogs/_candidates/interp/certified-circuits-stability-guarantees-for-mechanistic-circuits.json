@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: true because the page links to public code; useful: true because it provides a framework and code for discovering and reading mechanistic circuits in language models like GPT-2; original: true because it is the authors' own release of their framework; credible: true because it is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "certified-circuits-stability-guarantees-for-mechanistic-circuits",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.22968"
+  },
+  "name": "Certified Circuits: Stability Guarantees for Mechanistic Circuits",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

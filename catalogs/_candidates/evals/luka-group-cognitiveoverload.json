@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and paper are publicly available, the repository provides scripts to benchmark LLM jailbreak safety, it is the authors' own release, and it is supported by a NAACL'24 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "luka-group-cognitiveoverload",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/luka-group/CognitiveOverload",
+    "Paper": "https://arxiv.org/abs/2311.09827"
+  },
+  "name": "luka-group/CognitiveOverload",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

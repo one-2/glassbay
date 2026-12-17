@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to a Hugging Face repository, making it public and usable. It is a safety alignment dataset for red-teaming/fine-tuning LLMs, so it is useful. The page describes the authors' own release, so it is original. It has an arXiv paper by the authors, so it is credible.",
+  "catalog": "evals",
+  "details": {},
+  "id": "trident",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.24672"
+  },
+  "name": "TRIDENT",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

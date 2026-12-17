@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code is available and the lead marks a release date; useful is yes because the framework is designed to run multiple agents to simulate collusion and coordination; original is yes because the authors present their own proof-of-concept framework and…",
+  "catalog": "environments",
+  "details": {},
+  "id": "when-autonomy-goes-rogue-preparing-for-risks-of-multi-agent-collusion-in-social",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.14660"
+  },
+  "name": "When Autonomy Goes Rogue: Preparing for Risks of Multi-Agent Collusion in Social Systems",
+  "source": {
+    "published": "2025-07-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

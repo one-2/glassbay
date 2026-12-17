@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a benchmark of 1,900 multimodal jailbreak prompts, making it a public safety evaluation artefact (usable), focused on red-teaming LLMs (useful), authored by the researchers themselves (original), and backed by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-10-beyond-text-multimodal-jailbreaking-of-vision-language-and-audio-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.20223"
+  },
+  "name": "2025.10 Beyond Text: Multimodal Jailbreaking of Vision-Language and Audio Models through Perceptually Simple Transformations arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

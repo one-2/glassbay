@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub page provides public code, an activation server, a neuron viewer, and collated activation datasets; useful is true because the tool is explicitly designed to read and steer language model internals via SAEs, neurons, attention heads, and circuits; original is true…",
+  "catalog": "interp",
+  "details": {},
+  "id": "transformer-debugger",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/openai/transformer-debugger"
+  },
+  "name": "Transformer Debugger",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

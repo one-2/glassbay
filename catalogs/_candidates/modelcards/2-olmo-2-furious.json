@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because it is a public arXiv paper accompanying a released model; useful is true because it is an LLM release by its developers that explicitly reports running safety evaluations; original is true because it is the authors' own release paper; credible is true because it is a…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "2-olmo-2-furious",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.00656"
+  },
+  "name": "2 OLMo 2 Furious",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

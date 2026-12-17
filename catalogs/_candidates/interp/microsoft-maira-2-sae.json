@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on Hugging Face with weights and code; it is an SAE designed specifically for interpretability of the Maira-2 multimodal LLM; the Microsoft Research team explicitly states they trained and released it; it is accompanied by an arXiv preprint authored by the same…",
+  "catalog": "interp",
+  "details": {},
+  "id": "microsoft-maira-2-sae",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.12950",
+    "Weights": "https://huggingface.co/microsoft/maira-2-sae"
+  },
+  "name": "microsoft/maira-2-sae",
+  "source": {
+    "published": "2025-06-25"
+  },
+  "tags": [
+    "dictionary-learning",
+    "feature-extraction",
+    "en"
+  ],
+  "tier": "candidate"
+}

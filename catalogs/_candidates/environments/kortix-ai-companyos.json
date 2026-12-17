@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub repository is public with code and commits; useful is true because it explicitly builds a multi-agent orchestration setting where thousands of agents run in parallel; original is true because it is the direct release from kortix-ai with no indication of being a…",
+  "catalog": "environments",
+  "details": {},
+  "id": "kortix-ai-companyos",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/kortix-ai/CompanyOS"
+  },
+  "name": "kortix-ai/CompanyOS",
+  "source": {
+    "published": "2024-10-05"
+  },
+  "tags": [
+    "agent-orchestration",
+    "agent-platform",
+    "agentic-ai",
+    "ai",
+    "ai-agents",
+    "ai-assistant"
+  ],
+  "tier": "candidate"
+}

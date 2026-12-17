@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly provides a public GitHub repository for the benchmark and code, passes usability. Its main purpose is evaluating trustworthiness (safety, fairness, privacy, robustness) in Med-LVLMs, making it useful for safety alignment research. The authors state they are releasing their own…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cares-a-comprehensive-benchmark-of-trustworthiness-in-medical-vision-language-mo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/fde7f40f8ced5735006810534dc66b33-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "name": "CARES: A Comprehensive Benchmark of Trustworthiness in Medical Vision Language Models",
+  "source": {
+    "published": "2024-12-01"
+  },
+  "tags": [
+    "NeurIPS 2024 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

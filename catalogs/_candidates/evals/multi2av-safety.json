@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces a public 11k-instance red-team benchmark (usable), explicitly designed to measure safety vulnerabilities in multimodal generation models (useful), is authored by the creators of the benchmark (original), and is accompanied by a peer-reviewed arXiv paper from the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "multi2av-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.26535"
+  },
+  "name": "Multi2AV-Safety",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

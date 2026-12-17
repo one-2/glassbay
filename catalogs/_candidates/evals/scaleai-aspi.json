@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub (usable); it is explicitly designed as a safety benchmark for measuring prompt injection vulnerability in LLM agents (useful); it is the original release by ScaleAI, not a mirror or variant (original); and ScaleAI is a named…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "scaleai-aspi",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ScaleAI/aspi"
+  },
+  "name": "ScaleAI/aspi",
+  "source": {
+    "published": "2026-05-13"
+  },
+  "tags": [
+    "ai-safety",
+    "prompt-injection",
+    "agent-evaluation",
+    "agentdojo",
+    "benchmark",
+    "llm-agents"
+  ],
+  "tier": "candidate"
+}

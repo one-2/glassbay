@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper proposes and applies a new benchmark dataset for autoformalisation systems; useful is true because it measures sycophancy and faithfulness in language-based reasoning models; original is true because the authors describe their own proposed benchmark and…",
+  "catalog": "evals",
+  "details": {},
+  "id": "faithformbench-benchmarking-faithfulness-of-mathematical-chain-of-thought-autofo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.10916"
+  },
+  "name": "FaithformBench: Benchmarking Faithfulness of Mathematical Chain-of-Thought Autoformalisation",
+  "source": {
+    "published": "2026-08-11"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

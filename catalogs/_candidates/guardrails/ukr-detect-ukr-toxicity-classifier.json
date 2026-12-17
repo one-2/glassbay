@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, it is a toxicity classifier which matches the scope, it is the original release by the account hosting it and not a variant of a listed entry, and it is backed by a published WOAH 2024 paper by the authors.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "ukr-detect-ukr-toxicity-classifier",
+  "license": "openrail++",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ukr-detect/ukr-toxicity-classifier"
+  },
+  "name": "ukr-detect/ukr-toxicity-classifier",
+  "params": 278045186,
+  "source": {
+    "published": "2023-12-23"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "xlm-roberta",
+    "text-classification",
+    "uk",
+    "text-embeddings-inference"
+  ],
+  "tier": "candidate"
+}

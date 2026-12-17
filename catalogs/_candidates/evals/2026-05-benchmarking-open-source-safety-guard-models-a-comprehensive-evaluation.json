@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a public benchmark and evaluation harness for safety guard models, making it usable. Its primary focus is measuring safety-relevant behaviour (harm detection, refusal) of LLMs, making it useful. The authors present their own curated benchmark aggregation and evaluation…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2026-05-benchmarking-open-source-safety-guard-models-a-comprehensive-evaluation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.28830"
+  },
+  "name": "2026.05 Benchmarking Open-Source Safety Guard Models: A Comprehensive Evaluation ICLR'26 Workshop link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

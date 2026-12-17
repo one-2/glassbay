@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a published benchmark dataset (fairmt-10k/fairmt-1k) for evaluating LLM fairness, making it usable and useful for safety researchers. It is an original release by the authors, not a mirror or subset of a listed entry. The paper itself serves as the credible source.",
+  "catalog": "evals",
+  "details": {},
+  "id": "fairmt-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.19317"
+  },
+  "name": "FairMT-Bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

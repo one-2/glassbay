@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and data pipeline are publicly available (usable). It collects human-generated prompt injection attacks and defenses for LLMs, which is a safety/red-teaming benchmark (useful). The repo is authored by the HumanCompatibleAI team and is not a mirror or variant of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "humancompatibleai-tensor-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/HumanCompatibleAI/tensor-trust"
+  },
+  "name": "HumanCompatibleAI/tensor-trust",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

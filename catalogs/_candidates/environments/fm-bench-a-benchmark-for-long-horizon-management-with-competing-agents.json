@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code is available; useful is yes because it provides a shared environment where multiple LLM agents compete and interact over a long horizon; original is yes because it is the authors' own benchmark release and not a copy of a listed entry; credible…",
+  "catalog": "environments",
+  "details": {},
+  "id": "fm-bench-a-benchmark-for-long-horizon-management-with-competing-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.18423"
+  },
+  "name": "FM-Bench: A Benchmark for Long-Horizon Management with Competing Agents",
+  "source": {
+    "published": "2026-08-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

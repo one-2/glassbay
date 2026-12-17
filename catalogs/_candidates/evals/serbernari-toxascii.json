@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable); the benchmark is explicitly designed to measure LLM toxicity detection robustness against adversarial attacks (useful); it is the authors' own official release, not a mirror or variant (original); and it is accompanied by a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "serbernari-toxascii",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Serbernari/ToxASCII",
+    "Paper": "https://arxiv.org/abs/2409.18708"
+  },
+  "name": "Serbernari/ToxASCII",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

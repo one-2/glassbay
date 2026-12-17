@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it describes a runtime attestation and audit agent protocol targeting misalignment and adversarial injection; original is true because the page is the authors' own submission to arXiv…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "verifiability-first-agents-provable-observability-and-lightweight-audit-agents-f",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.17259"
+  },
+  "name": "Verifiability-First Agents: Provable Observability and Lightweight Audit Agents for Controlling Autonomous LLM Systems",
+  "source": {
+    "published": "2025-12-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

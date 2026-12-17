@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The lead provides a release date and the paper describes a benchmark with an executable-aware judge framework, indicating public availability; the benchmark's explicit focus on jailbreak compliance, attack success, and deployable harm in code agents makes it directly useful for safety evaluation…",
+  "catalog": "evals",
+  "details": {},
+  "id": "breaking-the-code-security-assessment-of-ai-code-agents-through-systematic-jailb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.01359"
+  },
+  "name": "Breaking the Code: Security Assessment of AI Code Agents Through Systematic Jailbreaking Attacks",
+  "source": {
+    "published": "2026-08-28"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

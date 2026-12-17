@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page publicly hosts safetensors weights and usage code (usable), explicitly designed to extract and interpret LLM activations via a cross-layer transcoder (useful), is a direct release by the BlueLightAI team with no indication of being a fork or mirror (original), and links to an official…",
+  "catalog": "interp",
+  "details": {},
+  "id": "bluelightai-clt-qwen3-1-7b-base-20k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/bluelightai/clt-qwen3-1.7b-base-20k"
+  },
+  "name": "bluelightai/clt-qwen3-1.7b-base-20k",
+  "source": {
+    "published": "2026-03-16"
+  },
+  "tags": [
+    "Qwen3 Cross-layer Transcoders"
+  ],
+  "tier": "candidate"
+}

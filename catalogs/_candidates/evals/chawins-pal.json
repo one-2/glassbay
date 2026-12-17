@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and paper are publicly available (usable). It is an attack tool designed for red-teaming and safety testing of LLMs (useful). It is the authors' own release, not a mirror or fork (original). It is accompanied by an arXiv paper by the same authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "chawins-pal",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/chawins/pal",
+    "Paper": "https://arxiv.org/abs/2402.09674"
+  },
+  "name": "chawins/pal",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

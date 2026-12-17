@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead provides a public GitHub repository link for the framework; useful is true because the framework is a jailbreaking tool designed to test and expose safety vulnerabilities in LLMs; original is true because the GitHub account matches the lead author and the paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yqyang2233-large-language-model-break-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/YQYANG2233/Large-Language-Model-Break-AI",
+    "Paper": "https://arxiv.org/abs/2410.23558"
+  },
+  "name": "YQYANG2233/Large-Language-Model-Break-AI",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

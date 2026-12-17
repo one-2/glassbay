@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace, its primary purpose is benchmarking and fine-tuning LLMs for toxicity detection, it is the authors' own release, and it is accompanied by a matching arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "axeldlv00-toxifrench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AxelDlv00/ToxiFrench",
+    "Paper": "https://arxiv.org/abs/2508.11281"
+  },
+  "name": "AxelDlv00/ToxiFrench",
+  "source": {
+    "published": "2025-06-06"
+  },
+  "tags": [
+    "toxicity",
+    "hate-speech",
+    "chain-of-thought",
+    "french-dataset",
+    "dpo",
+    "safety"
+  ],
+  "tier": "candidate"
+}

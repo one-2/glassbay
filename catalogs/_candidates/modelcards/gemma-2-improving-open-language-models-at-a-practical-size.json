@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the paper explicitly states the models are released to the community; useful is yes because it is a developer-published language model report that includes a dedicated safety section with benchmark tables and mitigation descriptions; original is yes because it is the authors'…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemma-2-improving-open-language-models-at-a-practical-size",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.00118"
+  },
+  "name": "Gemma 2: Improving Open Language Models at a Practical Size",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

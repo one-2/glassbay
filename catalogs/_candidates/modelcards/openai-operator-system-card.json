@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because it is a system card for a research preview model that is publicly accessible; useful is true because it is published by OpenAI, targets an AI agent, and reports extensive safety evaluations including red teaming and refusal benchmarks; original is true because it is OpenAI's…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "openai-operator-system-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://cdn.openai.com/operator_system_card.pdf"
+  },
+  "name": "OpenAI Operator System Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

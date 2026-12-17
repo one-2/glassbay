@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly announces the public release of the Llama 2 models (usable), is authored by Meta and details multiple safety evaluations including red teaming and benchmark testing (useful), describes Meta's own release rather than a third-party mirror or variant (original), and is a…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "llama-2-open-foundation-and-fine-tuned-chat-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.09288"
+  },
+  "name": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

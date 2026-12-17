@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), it explicitly defines a failure taxonomy for AI agents with named codes and axes (useful), it is the authors' own framework (original), and it is backed by a public arXiv paper from recognized researchers (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "fantastic-adaptive-taxonomies-and-how-to-use-them",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.16387"
+  },
+  "name": "Fantastic Adaptive Taxonomies and How to Use Them",
+  "source": {
+    "published": "2026-07-17"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

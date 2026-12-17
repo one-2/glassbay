@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released via Google's APIs and apps (usable: true). It is a developer-published technical report for a language model that explicitly details safety evaluations and red teaming (useful: true). It is the authors' own release, not a mirror or fork (original: true). It is a…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemini-a-family-of-highly-capable-multimodal-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.11805"
+  },
+  "name": "Gemini: A Family of Highly Capable Multimodal Models",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

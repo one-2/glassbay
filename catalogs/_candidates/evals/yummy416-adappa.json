@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the GitHub repo and ArXiv page confirm public code and data folders are released; useful is yes because it provides a jailbreak attack method and associated data that researchers can run to measure model safety robustness and refusal behaviour; original is yes because the page…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yummy416-adappa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Yummy416/AdaPPA",
+    "Paper": "https://arxiv.org/abs/2409.07503"
+  },
+  "name": "Yummy416/AdaPPA",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and grading code are publicly available on Hugging Face (usable), it measures propaganda adoption and factual compliance which are safety/alignment-relevant behaviours (useful), it is the original release by NousResearch and not a copy of a listed entry (original), and it comes from a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "nousresearch-propaganda-eval",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/NousResearch/Propaganda_Eval"
+  },
+  "name": "NousResearch/Propaganda_Eval",
+  "source": {
+    "published": "2026-11-06"
+  },
+  "tags": [
+    "evaluation",
+    "censorship",
+    "propaganda",
+    "llm-as-a-judge"
+  ],
+  "tier": "candidate"
+}

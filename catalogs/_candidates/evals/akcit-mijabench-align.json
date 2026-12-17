@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for safety evaluation and measuring selective safety traps and bias across demographic groups (useful), is the authors' own release and not a mirror or subset of a listed entry (original), and is accompanied by a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "akcit-mijabench-align",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AKCIT/mijabench_align"
+  },
+  "name": "AKCIT/mijabench_align",
+  "source": {
+    "published": "2026-07-09"
+  },
+  "tags": [
+    "Safety & Alignment"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly releases an open toolkit with a code repository link; useful is yes because it builds a configurable 2D grid environment to run multiple LLM agents together for coordination tasks; original is yes because the authors state 'we release swarmbench' and…",
+  "catalog": "environments",
+  "details": {},
+  "id": "benchmarking-llms-swarm-intelligence",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.04364"
+  },
+  "name": "Benchmarking LLMs' Swarm intelligence",
+  "source": {
+    "published": "2025-05-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

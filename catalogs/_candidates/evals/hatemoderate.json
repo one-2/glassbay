@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on arXiv (usable). It is a safety benchmark for testing hate speech detectors against platform policies (useful). It is the authors' own release, not a mirror or variant of a listed entry (original). It is accompanied by an arXiv paper authored by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "hatemoderate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.12418"
+  },
+  "name": "HateModerate",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

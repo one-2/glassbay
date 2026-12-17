@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with code and config files, making it usable. Its primary purpose is to evaluate safety-alignment of LLMs against structure transformation attacks, making it useful for safety researchers. The repository is the authors' own release of their benchmark…",
+  "catalog": "evals",
+  "details": {},
+  "id": "structtransform-benchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/StructTransform/Benchmark",
+    "Paper": "https://arxiv.org/abs/2502.11853"
+  },
+  "name": "StructTransform/Benchmark",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

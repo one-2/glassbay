@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract states the pipeline is open-source and the lead confirms a release date; useful is yes because it builds a simulation framework evaluating multiple LLMs together and explicitly audits them for political bias and failure modes; original is yes because the page…",
+  "catalog": "environments",
+  "details": {},
+  "id": "diagnosing-korean-language-llm-political-bias-via-census-grounded-agent-simulati",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.18395"
+  },
+  "name": "Diagnosing Korean-Language LLM Political Bias via Census-Grounded Agent Simulation",
+  "source": {
+    "published": "2026-05-18"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the dataset is publicly hosted on Hugging Face with scripts and data files; useful is true because it contains primary incident records and telemetry logs for root cause analysis of agentic ops failures; original is true because the page describes the release as its own…",
+  "catalog": "incidents",
+  "details": {},
+  "id": "tracer-cloud-opensre",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/tracer-cloud/opensre"
+  },
+  "name": "tracer-cloud/opensre",
+  "source": {
+    "published": "2026-04-21"
+  },
+  "tags": [
+    "AI SRE & agentic ops"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it explicitly classifies AI agent risks into four categories and fourteen patterns forming a vulnerability taxonomy; original is true because the authors conducted the empirical study and…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "agent-skills-in-the-wild-an-empirical-study-of-security-vulnerabilities-at-scale",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.10338"
+  },
+  "name": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+  "source": {
+    "published": "2026-01-15"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

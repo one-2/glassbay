@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page announces a public code release for a safety testing framework (usable), its main purpose is evaluating LLM safety generalization via code (useful), it is the authors' own framework (original), and it is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-06-codeattack-revealing-safety-generalization-challenges-of-large-language",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.07865"
+  },
+  "name": "2024.06 CodeAttack: Revealing Safety Generalization Challenges of Large Language Models via Code Completion (CodeAttack) ACL'24 link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

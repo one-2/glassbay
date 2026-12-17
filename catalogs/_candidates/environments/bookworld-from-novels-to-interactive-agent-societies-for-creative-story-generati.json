@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page links to a public code repository; useful is yes because it builds a setting to run several LLM agents together for social simulation and interactive games; original is yes because it is the authors' own system and not a mirror or variant of a listed entry; credible…",
+  "catalog": "environments",
+  "details": {},
+  "id": "bookworld-from-novels-to-interactive-agent-societies-for-creative-story-generati",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.14538"
+  },
+  "name": "BookWorld: From Novels to Interactive Agent Societies for Creative Story Generation",
+  "source": {
+    "published": "2025-04-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

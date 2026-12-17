@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with prompts and code (usable). It is explicitly designed to evaluate fairness and bias in open-ended language generation, which falls under the catalogue's scope for safety-relevant behaviour (useful). It is the official release from Amazon Science, not a",
+  "catalog": "evals",
+  "details": {},
+  "id": "amazon-science-bold",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/amazon-science/bold"
+  },
+  "name": "amazon-science/bold",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

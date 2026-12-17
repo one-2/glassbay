@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub repository and code are publicly available; useful is true because the library is designed to locate, suppress, enhance, and edit knowledge neurons in pretrained language models; original is true because EleutherAI is the author and host of this release; credible…",
+  "catalog": "interp",
+  "details": {},
+  "id": "eleutherai-knowledge-neurons",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/knowledge-neurons"
+  },
+  "name": "EleutherAI/knowledge-neurons",
+  "source": {
+    "published": "2021-07-28"
+  },
+  "tags": [
+    "interpretability",
+    "transformers"
+  ],
+  "tier": "candidate"
+}

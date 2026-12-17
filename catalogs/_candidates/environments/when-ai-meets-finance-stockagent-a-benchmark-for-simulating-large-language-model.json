@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code is available; useful is yes because it is a multi-agent LLM system designed to simulate trading behaviours in a controlled environment; original is yes because the authors describe it as their own developed system and it is not a copy of a…",
+  "catalog": "environments",
+  "details": {},
+  "id": "when-ai-meets-finance-stockagent-a-benchmark-for-simulating-large-language-model",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.18957"
+  },
+  "name": "When AI Meets Finance (StockAgent): A Benchmark for Simulating Large Language Model Behaviors in Controlled Trading Environments",
+  "source": {
+    "published": "2026-12-03"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

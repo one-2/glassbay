@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released on HuggingFace with vectors and code. It provides steering vectors for an RL agent, fitting the 'agents' scope. The release is by the author's own account with a linked paper. The paper and repository are provided by the same group.",
+  "catalog": "interp",
+  "details": {},
+  "id": "burnycoder-rl-locomotion-steering-vectors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/BurnyCoder/rl-locomotion-steering-vectors"
+  },
+  "name": "BurnyCoder/rl-locomotion-steering-vectors",
+  "source": {
+    "published": "2026-12-06"
+  },
+  "tags": [
+    "Ant locomotion steering evidence"
+  ],
+  "tier": "candidate"
+}

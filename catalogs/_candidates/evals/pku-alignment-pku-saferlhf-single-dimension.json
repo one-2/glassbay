@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), provides safety preference data for training or evaluating models (useful), is a separate release by the same group rather than a mirror or copy (original), and comes from a named university research group (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "pku-alignment-pku-saferlhf-single-dimension",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF-single-dimension"
+  },
+  "name": "PKU-Alignment/PKU-SafeRLHF-single-dimension",
+  "source": {
+    "published": "2024-06-12"
+  },
+  "tags": [
+    "safe",
+    "safety",
+    "ai-safety",
+    "llm",
+    "lm",
+    "human-feedback"
+  ],
+  "tier": "candidate"
+}

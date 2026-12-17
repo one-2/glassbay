@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the abstract explicitly states the dataset and code are publicly available; useful is true because the benchmark is designed to measure safety awareness and hazard rejection in embodied LLM agents; original is true because the arXiv page describes the authors' own release of…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safeagentbench-a-benchmark-for-safe-task-planning-of-embodied-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.13178"
+  },
+  "name": "SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents",
+  "source": {
+    "published": "2024-12-17"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

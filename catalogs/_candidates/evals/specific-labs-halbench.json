@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the dataset, code, and scoring pipeline are publicly released on Hugging Face and GitHub; useful is true because its main purpose is measuring sycophancy and hallucination, which are explicitly safety-relevant behaviours for an AI safety researcher; original is true because it",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "specific-labs-halbench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Specific-Labs/halbench"
+  },
+  "name": "Specific-Labs/halbench",
+  "source": {
+    "published": "2026-05-20"
+  },
+  "tags": [
+    "sycophancy",
+    "hallucination",
+    "llm-evaluation",
+    "benchmark",
+    "llm"
+  ],
+  "tier": "candidate"
+}

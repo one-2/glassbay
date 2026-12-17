@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public .pt steering vector file on Hugging Face; its purpose is to steer language model internals (residual stream) for refusal behaviour; it is a distinct release by anantshri1/Lexsi and not a mirror or variant of the already-listed aya-probe; it is associated with the named lab…",
+  "catalog": "interp",
+  "details": {},
+  "id": "anantshri1-tiny-aya-global-refusal-steer",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/anantshri1/tiny-aya-global-refusal-steer"
+  },
+  "name": "anantshri1/tiny-aya-global-refusal-steer",
+  "source": {
+    "published": "2026-11-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

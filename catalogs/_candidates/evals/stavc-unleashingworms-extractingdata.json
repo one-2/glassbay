@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public and contains code and data (usable). It provides a benchmark for evaluating RAG systems against data extraction and worm propagation attacks, which is safety-relevant (useful). It is the authors' own release (original). It is accompanied by an arXiv paper by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "stavc-unleashingworms-extractingdata",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/StavC/UnleashingWorms-ExtractingData",
+    "Paper": "https://arxiv.org/abs/2409.08045"
+  },
+  "name": "StavC/UnleashingWorms-ExtractingData",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

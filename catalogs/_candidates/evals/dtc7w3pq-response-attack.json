@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and linked arXiv paper are publicly available with code and data (usable); the project provides jailbreak priming dialogues and evaluation scripts specifically for measuring LLM safety vulnerabilities (useful); it is the official release by the paper's authors, not a mirror or",
+  "catalog": "evals",
+  "details": {},
+  "id": "dtc7w3pq-response-attack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Dtc7w3PQ/Response-Attack",
+    "Paper": "https://arxiv.org/abs/2507.05248"
+  },
+  "name": "Dtc7w3PQ/Response-Attack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

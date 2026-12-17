@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a public dataset/framework (usable), specifically measures sycophancy/adversarial persuasion in clinical settings (useful), is authored by the creators of the benchmark (original), and is accompanied by a peer-reviewed arXiv paper from the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "sycoeval-em-sycophancy-evaluation-of-large-language-models-in-simulated-clinical",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.16529"
+  },
+  "name": "SycoEval-EM: Sycophancy Evaluation of Large Language Models in Simulated Clinical Encounters for Emergency Care",
+  "source": {
+    "published": "2026-01-23"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

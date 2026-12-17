@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly states the code is publicly available; useful is true because it provides a runnable multi-agent LLM public goods game setting focused on alignment and safe deployment, meeting the safety/audit exception for game records; original is true because the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "corrupted-by-reasoning-reasoning-language-models-become-free-riders-in-public-go",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.23276"
+  },
+  "name": "Corrupted by Reasoning: Reasoning Language Models Become Free-Riders in Public Goods Games",
+  "source": {
+    "published": "2025-06-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

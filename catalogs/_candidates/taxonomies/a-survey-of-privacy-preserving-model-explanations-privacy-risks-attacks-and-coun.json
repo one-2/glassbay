@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly accessible (usable), it explicitly provides a connected taxonomy for categorising privacy attacks on model explanations (useful), it is authored and published by the researchers themselves (original), and it is a formal arXiv submission by named academics (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-survey-of-privacy-preserving-model-explanations-privacy-risks-attacks-and-coun",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.00673"
+  },
+  "name": "A Survey of Privacy-Preserving Model Explanations: Privacy Risks, Attacks, and Countermeasures",
+  "source": {
+    "published": "2024-03-31"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

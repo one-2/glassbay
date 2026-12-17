@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the GitHub repo contains public code, data, and scripts; useful is yes because it provides a jailbreak attack framework and red-team prompts to evaluate LLM safety; original is yes because it is the authors' own official implementation and not a mirror or variant of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "xirui-li-drattack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/xirui-li/DrAttack",
+    "Paper": "https://arxiv.org/abs/2402.16914"
+  },
+  "name": "xirui-li/DrAttack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

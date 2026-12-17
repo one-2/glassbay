@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents a novel dataset and framework for evaluating character hallucination in role-playing systems, making it public and usable. Its focus on jailbreak attacks and hallucination mitigation in LLM role-playing agents makes it safety-relevant and useful. It is the authors' own…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-09-rolebreak-character-hallucination-as-a-jailbreak-attack-in-role-playing",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.16727"
+  },
+  "name": "2024.09 RoleBreak: Character Hallucination as a Jailbreak Attack in Role-Playing Systems arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

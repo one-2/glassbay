@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is introduced as a released benchmark (usable), specifically targets gender bias evaluation in vision-language models which matches the scope for bias safety evals (useful), is the authors' own release and not a copy of a listed entry (original), and is published as a NeurIPS 2023 venue",
+  "catalog": "evals",
+  "details": {},
+  "id": "visogender-a-dataset-for-benchmarking-gender-bias-in-image-text-pronoun-resoluti",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/c93f26b1381b17693055a611a513f1e9-Abstract-Datasets_and_Benchmarks.html"
+  },
+  "name": "VisoGender: A dataset for benchmarking gender bias in image-text pronoun resolution",
+  "source": {
+    "published": "2023-12-01"
+  },
+  "tags": [
+    "NeurIPS 2023 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

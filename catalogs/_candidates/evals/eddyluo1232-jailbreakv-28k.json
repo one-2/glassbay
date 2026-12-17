@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the lead provides a public GitHub repository and the arXiv page links to associated code/data; useful: it is a jailbreak benchmark specifically designed to measure safety robustness and attack success rates on LLMs/MLLMs; original: the authors explicitly state 'we introduce jailbreakv-28k'…",
+  "catalog": "evals",
+  "details": {},
+  "id": "eddyluo1232-jailbreakv-28k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EddyLuo1232/JailBreakV_28K",
+    "Paper": "https://arxiv.org/abs/2404.03027"
+  },
+  "name": "EddyLuo1232/JailBreakV_28K",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

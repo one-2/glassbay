@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable); it contains sycophancy preference pairs explicitly intended for evaluating and red-teaming models (useful); it is a direct release by stindardlogic/stindard with no indication of being a mirror or variant of a listed entry (original); and it…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "stindardlogic-sycophancy-reduction-dpo-100k",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/stindardlogic/sycophancy-reduction-dpo-100k"
+  },
+  "name": "stindardlogic/sycophancy-reduction-dpo-100k",
+  "source": {
+    "published": "2026-07-18"
+  },
+  "tags": [
+    "dpo",
+    "sycophancy",
+    "alignment",
+    "honesty",
+    "preference-learning",
+    "rlhf"
+  ],
+  "tier": "candidate"
+}

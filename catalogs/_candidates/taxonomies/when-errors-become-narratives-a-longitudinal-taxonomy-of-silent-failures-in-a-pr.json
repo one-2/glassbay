@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly lists a five-class taxonomy of silent failure modes for LLM agent runtimes (useful), is authored by Wei Wu as their own longitudinal study (original), and is published on arXiv (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "when-errors-become-narratives-a-longitudinal-taxonomy-of-silent-failures-in-a-pr",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.14589"
+  },
+  "name": "When Errors Become Narratives: A Longitudinal Taxonomy of Silent Failures in a Production LLM Agent Runtime",
+  "source": {
+    "published": "2026-06-12"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

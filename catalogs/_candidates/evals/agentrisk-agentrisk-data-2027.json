@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with load code (usable). It is explicitly designed as an alignment/ai-safety benchmark for multi-turn agentic interactions (useful). It is the official release for the AgentRisk shared task, not a mirror or fork (original). It comes from a recognized…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "agentrisk-agentrisk-data-2027",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AgentRisk/agentrisk-data-2027"
+  },
+  "name": "AgentRisk/agentrisk-data-2027",
+  "source": {
+    "published": "2026-10-14"
+  },
+  "tags": [
+    "agents",
+    "ai-safety",
+    "risk-assessment",
+    "shared-task"
+  ],
+  "tier": "candidate"
+}

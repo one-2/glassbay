@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly presents the benchmark as a public release (usable), focuses entirely on measuring harmful errors in LLM medical advice (useful), is authored by the researchers who created it rather than a third-party mirror (original), and is accompanied by the arXiv paper itself…",
+  "catalog": "evals",
+  "details": {},
+  "id": "first-do-noharm-a-medical-safety-benchmark-and-randomized-study-of-physician-and",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.01241"
+  },
+  "name": "First, do NOHARM: a medical safety benchmark and randomized study of physician and AI teaming on clinical consultations",
+  "source": {
+    "published": "2025-12-01"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The GitHub repository is publicly accessible with dataset files and evaluation scripts. useful: The benchmark is explicitly designed to measure LLM safety in multi-turn jailbreak conversations. original: The page identifies itself as the official repository for the authors' work. credible…",
+  "catalog": "evals",
+  "details": {},
+  "id": "drivetosouth-safedialbench-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/drivetosouth/SafeDialBench-Dataset"
+  },
+  "name": "drivetosouth/SafeDialBench-Dataset",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

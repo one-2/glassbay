@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the Hugging Face page provides public weights, checkpoints, and loading code; useful is true because it is a deception detection probe for an LLM, directly measuring a safety-relevant alignment behaviour; original is true because it is a separate release by the same group for",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-safety-institute-targeted-apollo-minimaxai-minimax-m2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ai-safety-institute/targeted-apollo-minimaxai-minimax-m2"
+  },
+  "name": "ai-safety-institute/targeted-apollo-minimaxai-minimax-m2",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Targeted Apollo Deception Probes"
+  ],
+  "tier": "candidate"
+}

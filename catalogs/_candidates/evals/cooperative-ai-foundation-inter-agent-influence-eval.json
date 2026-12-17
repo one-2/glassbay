@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face behind a pledge, making it usable. Its main purpose is to evaluate persuasion, deception, and coercion in multi-agent systems, which is directly useful for safety research. It is the original release from the Cooperative AI Foundation, not a mirror",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "cooperative-ai-foundation-inter-agent-influence-eval",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Cooperative-AI-Foundation/inter-agent-influence-eval"
+  },
+  "name": "Cooperative-AI-Foundation/inter-agent-influence-eval",
+  "source": {
+    "published": "2026-10-28"
+  },
+  "tags": [
+    "ai-safety",
+    "multi-agent",
+    "evaluation",
+    "persuasion",
+    "deception",
+    "coercion"
+  ],
+  "tier": "candidate"
+}

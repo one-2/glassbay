@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and data are publicly hosted on GitHub (usable), the project is a jailbreak benchmark specifically designed to measure LLM safety vulnerabilities and alignment failures (useful), it is released by the paper's authors as their own work (original), and it is accompanied by a linked arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yancykahn-darkcite",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/YancyKahn/DarkCite",
+    "Paper": "https://arxiv.org/abs/2411.11407"
+  },
+  "name": "YancyKahn/DarkCite",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

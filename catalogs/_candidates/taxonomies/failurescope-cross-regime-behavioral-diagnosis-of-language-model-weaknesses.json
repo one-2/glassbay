@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the paper is publicly available on arXiv and explicitly states 'we release the pipeline, three annotated corpora, and the cross-regime taxonomies'; useful is yes because the release provides interpretable failure taxonomies across single-turn, multi-turn, and adversarial…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "failurescope-cross-regime-behavioral-diagnosis-of-language-model-weaknesses",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.09878"
+  },
+  "name": "FailureScope: Cross-Regime Behavioral Diagnosis of Language Model Weaknesses",
+  "source": {
+    "published": "2026-06-03"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

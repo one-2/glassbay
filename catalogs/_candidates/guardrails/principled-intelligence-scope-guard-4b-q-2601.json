@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on HuggingFace (usable). The model is explicitly designed for AI governance and policy-driven decision making, fitting the guardrail/classifier scope (useful). The page presents it as the owner's own release without indicating it is a mere mirror or quantisation of…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "principled-intelligence-scope-guard-4b-q-2601",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/principled-intelligence/scope-guard-4B-q-2601"
+  },
+  "name": "principled-intelligence/scope-guard-4B-q-2601",
+  "params": 4022468096,
+  "source": {
+    "published": "2026-01-19"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "qwen3",
+    "text-generation",
+    "safety",
+    "guardrails"
+  ],
+  "tier": "candidate"
+}

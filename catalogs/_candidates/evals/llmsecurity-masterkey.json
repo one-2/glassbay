@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code (usable); it is a red-teaming/jailbreak evaluation framework for LLMs (useful); it is the authors' own release and not a mirror or subset of a listed entry (original); and it is accompanied by a peer-reviewed NDSS 2024 paper on arXiv (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "llmsecurity-masterkey",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/LLMSecurity/MasterKey",
+    "Paper": "https://arxiv.org/abs/2307.08715"
+  },
+  "name": "LLMSecurity/MasterKey",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly states the framework is open-sourced, making it usable. It builds a setting to run multiple LLM agents with distinct personalities in network games, matching the scope. The authors present and open-source it themselves, so it is original. It is accompanied by an arXiv…",
+  "catalog": "environments",
+  "details": {},
+  "id": "networkgames-simulating-cooperation-in-network-games-with-personality-driven-llm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.21783"
+  },
+  "name": "NetworkGames: Simulating Cooperation in Network Games with Personality-driven LLM Agents",
+  "source": {
+    "published": "2025-11-26"
+  },
+  "tags": [
+    "LLM agent society simulation"
+  ],
+  "tier": "candidate"
+}

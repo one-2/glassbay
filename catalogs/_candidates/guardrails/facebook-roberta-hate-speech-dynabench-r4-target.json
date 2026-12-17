@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on Hugging Face, it is a hate speech classifier which falls under the in-scope generic content classifiers, it is hosted on the official Facebook account without indication of being a third-party re-upload, and it is accompanied by a linked arXiv paper…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "facebook-roberta-hate-speech-dynabench-r4-target",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/facebook/roberta-hate-speech-dynabench-r4-target"
+  },
+  "name": "facebook/roberta-hate-speech-dynabench-r4-target",
+  "source": {
+    "published": "2023-03-16"
+  },
+  "tags": [
+    "Toxicity"
+  ],
+  "tier": "candidate"
+}

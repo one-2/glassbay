@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly accessible now; useful is true because it explicitly classifies fifteen AI failure modes for LLM systems; original is true because it is the author's own taxonomy release; credible is true because it is backed by a named author and a public arXiv…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "failure-modes-in-llm-systems-a-system-level-taxonomy-for-reliable-ai-application",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.19933"
+  },
+  "name": "Failure Modes in LLM Systems: A System-Level Taxonomy for Reliable AI Applications",
+  "source": {
+    "published": "2025-11-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

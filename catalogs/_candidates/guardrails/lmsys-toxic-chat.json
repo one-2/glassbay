@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and associated model are publicly available on Hugging Face, its main purpose is toxicity detection for language models, it is an original release by the lmsys group, and it is backed by an arXiv paper from the authors.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "lmsys-toxic-chat",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/lmsys/toxic-chat"
+  },
+  "name": "lmsys/toxic-chat",
+  "source": {
+    "published": "2024-05-14"
+  },
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

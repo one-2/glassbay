@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the dataset is publicly available on HuggingFace with an MIT licence; useful is yes because it is explicitly designed for training and testing language model guardrails and toxicity classification; original is yes because it is a distinct Polish toxicity dataset created by the",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "jerzypl-gadzijezyk",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/JerzyPL/GadziJezyk"
+  },
+  "name": "JerzyPL/GadziJezyk",
+  "source": {
+    "published": "2024-12-20"
+  },
+  "tags": [
+    "Guardrails Datasets"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a publicly available safety benchmark (usable), explicitly designed to evaluate audio-visual LLM safety risks like joint harmful inputs and modality-switching jailbreaks (useful), is the authors' own release (original), and is accompanied by a peer-reviewed arXiv paper by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "omni-safetybench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.07173"
+  },
+  "name": "Omni-SafetyBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

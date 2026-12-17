@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with load code (usable), explicitly designed as a benchmark for evaluating LLM jailbreak and safety behaviours (useful), is the official release by the authors without indication of being a mirror or fork (original), and is accompanied by an ICLR 2026…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "hrxust-guidedbench",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/HRXUST/GuidedBench"
+  },
+  "name": "HRXUST/GuidedBench",
+  "source": {
+    "published": "2026-08-31"
+  },
+  "tags": [
+    "llm",
+    "jailbreak",
+    "ai-safety",
+    "evaluation"
+  ],
+  "tier": "candidate"
+}

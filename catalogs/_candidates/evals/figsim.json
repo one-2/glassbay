@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract states the dataset is publicly available; useful is yes because it is a safety/content-moderation benchmark for scoring LLM/VLM performance on suicide severity and harmful content detection; original is yes because the authors explicitly introduce and release…",
+  "catalog": "evals",
+  "details": {},
+  "id": "figsim",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.02523"
+  },
+  "name": "FigSIM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

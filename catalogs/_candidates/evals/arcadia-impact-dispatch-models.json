@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face repository publicly hosts models, adapters, evaluation scores, and raw responses (usable); it is designed to measure alignment-faking and motivation-instillation behaviours in LLMs (useful); it is the authors' own release of their experiments (original); and it comes from a named…",
+  "catalog": "evals",
+  "details": {},
+  "id": "arcadia-impact-dispatch-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/arcadia-impact/dispatch-models"
+  },
+  "name": "arcadia-impact/dispatch-models",
+  "source": {
+    "published": "2026-10-12"
+  },
+  "tags": [
+    "Stress-testing alignment midtraining"
+  ],
+  "tier": "candidate"
+}

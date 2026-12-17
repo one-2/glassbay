@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and dataset are publicly available. The benchmark measures model abstention, a safety-relevant behaviour for LLMs. The paper and code are the authors' own release. The release is supported by an arXiv paper by the authors.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "abstentionbench-reasoning-llms-fail-on-unanswerable-questions",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/abstention_bench",
+    "Dataset": "https://huggingface.co/datasets/tasksource/bigbench",
+    "Paper": "https://arxiv.org/abs/2506.09038"
+  },
+  "name": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions",
+  "tags": [
+    "Safeguards"
+  ],
+  "tier": "uncertain"
+}

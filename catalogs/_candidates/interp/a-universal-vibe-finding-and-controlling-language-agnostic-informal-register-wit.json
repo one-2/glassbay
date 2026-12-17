@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The arXiv page lists code/data/media links and the lead marks it as released, indicating public availability. useful: The artefact consists of SAEs and steering features for a language model (Gemma-2-9B-IT) to read/steer internals. original: The page describes the authors' own work and…",
+  "catalog": "interp",
+  "details": {},
+  "id": "a-universal-vibe-finding-and-controlling-language-agnostic-informal-register-wit",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.26236"
+  },
+  "name": "A Universal Vibe? Finding and Controlling Language-Agnostic Informal Register with SAEs",
+  "source": {
+    "published": "2026-03-27"
+  },
+  "tags": [
+    "Interpretability & SAEs"
+  ],
+  "tier": "candidate"
+}

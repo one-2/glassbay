@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper describes a released SAE artefact; useful is true because it provides SAEs for reading/steering a VLLM's internals; original is true because the authors describe their own training and release of the SAEs; credible is true because the release is accompanied by",
+  "catalog": "interp",
+  "details": {},
+  "id": "line-of-sight-on-linear-representations-in-vllms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.04706"
+  },
+  "name": "Line of Sight: On Linear Representations in VLLMs",
+  "source": {
+    "published": "2025-06-05"
+  },
+  "tags": [
+    "sparse autoencoder language model"
+  ],
+  "tier": "candidate"
+}

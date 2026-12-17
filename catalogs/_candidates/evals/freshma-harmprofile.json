@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, designed specifically for LLM safety evaluation and red-teaming, released by the authors themselves, and accompanied by a matching arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "freshma-harmprofile",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Freshma/HarmProfile",
+    "Paper": "https://arxiv.org/abs/2608.14577"
+  },
+  "name": "Freshma/HarmProfile",
+  "source": {
+    "published": "2026-08-19"
+  },
+  "tags": [
+    "safety",
+    "red-teaming",
+    "synthetic",
+    "harmful-content"
+  ],
+  "tier": "candidate"
+}

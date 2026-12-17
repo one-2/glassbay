@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and documentation (usable); it provides a runtime and orchestration framework for running multiple LLM agents together in a single setting (useful); it is the original release by the repository owner (original); it comes from a named…",
+  "catalog": "environments",
+  "details": {},
+  "id": "framerslab-agentos",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/framerslab/agentos"
+  },
+  "name": "framerslab/agentos",
+  "source": {
+    "published": "2025-10-28"
+  },
+  "tags": [
+    "agent-framework",
+    "agent-memory",
+    "agentic-ai",
+    "ai-agent-framework",
+    "ai-agents",
+    "autonomous-agents"
+  ],
+  "tier": "candidate"
+}

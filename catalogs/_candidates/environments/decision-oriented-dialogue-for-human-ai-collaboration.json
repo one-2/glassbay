@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors release their environments as a testbed, making it usable. It supports self-play of LMs, satisfying the multi-agent scope. The release is authored by the paper's writers, ensuring originality. It is accompanied by an arXiv paper (and TAACL 2024 publication)…",
+  "catalog": "environments",
+  "details": {},
+  "id": "decision-oriented-dialogue-for-human-ai-collaboration",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2305.20076"
+  },
+  "name": "Decision-Oriented Dialogue for Human-AI Collaboration",
+  "source": {
+    "published": "2024-08-01"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

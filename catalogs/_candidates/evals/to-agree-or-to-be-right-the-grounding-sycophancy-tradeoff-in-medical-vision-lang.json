@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code is available; useful is yes because the work's main purpose is measuring safety failure modes (sycophancy and hallucination) in VLMs using proposed safety metrics; original is yes because the authors describe their own evaluation framework and…",
+  "catalog": "evals",
+  "details": {},
+  "id": "to-agree-or-to-be-right-the-grounding-sycophancy-tradeoff-in-medical-vision-lang",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.22623"
+  },
+  "name": "To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models",
+  "source": {
+    "published": "2026-03-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

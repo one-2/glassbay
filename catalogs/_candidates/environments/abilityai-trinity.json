@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The repository is publicly available on GitHub with code and release notes. useful: It is a platform for orchestrating multiple LLM agents (Claude, Codex, Gemini) into departments with roles, reporting lines, and shared memory, fitting the multi-agent environment scope. original: The page…",
+  "catalog": "environments",
+  "details": {},
+  "id": "abilityai-trinity",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Abilityai/trinity"
+  },
+  "name": "Abilityai/trinity",
+  "source": {
+    "published": "2025-12-10"
+  },
+  "tags": [
+    "agent-orchestration",
+    "agent-runtime",
+    "agentic-ai",
+    "ai-agent",
+    "ai-agents",
+    "ai-governance"
+  ],
+  "tier": "candidate"
+}

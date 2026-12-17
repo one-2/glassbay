@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, its main purpose is evaluating prompt-injection defences for agents, it is an original release by Arsalan Kaleem, and it is accompanied by a preprint paper by the author.",
+  "catalog": "evals",
+  "details": {},
+  "id": "arsalankaleem-agentdojo-steps",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ArsalanKaleem/agentdojo-steps"
+  },
+  "name": "ArsalanKaleem/agentdojo-steps",
+  "source": {
+    "published": "2026-12-11"
+  },
+  "tags": [
+    "AI safety evaluation"
+  ],
+  "tier": "candidate"
+}

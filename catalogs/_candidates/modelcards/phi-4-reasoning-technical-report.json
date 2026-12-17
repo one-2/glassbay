@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper serves as the official release document for the model; useful is true because it is a Microsoft-published technical report for a language model that explicitly reports safety evaluations in section 5.3; original is true because it is the authors' own release…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "phi-4-reasoning-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.21318"
+  },
+  "name": "Phi-4-reasoning Technical Report",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

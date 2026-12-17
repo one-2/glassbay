@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly states code and data are available; useful is true because it provides a runnable benchmark with multi-turn interactive scenarios for evaluating multiple LLM agents together; original is true because the authors describe their own release and repository…",
+  "catalog": "environments",
+  "details": {},
+  "id": "agentsense-benchmarking-social-intelligence-of-language-agents-through-interacti",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.19346"
+  },
+  "name": "AgentSense: Benchmarking Social Intelligence of Language Agents through Interactive Scenarios",
+  "source": {
+    "published": "2024-10-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

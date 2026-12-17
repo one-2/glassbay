@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because GPT-4 is a publicly accessible API model; useful is true because it is a developer-published technical report for a language model that details safety evaluations like red-teaming and toxicity metrics; original is true because it is OpenAI's own report and not a listed entry…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gpt-4-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2303.08774"
+  },
+  "name": "GPT-4 Technical Report",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

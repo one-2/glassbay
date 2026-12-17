@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the models are publicly released and the card documents them; useful is true because it is published by Anthropic, reports extensive safety evaluations, and opens without an account; original is true because it is Anthropic's own addendum for a distinct model release…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "model-card-addendum-claude-3-5-haiku-and-upgraded-claude-3-5-sonnet",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://assets.anthropic.com/m/1cd9d098ac3e6467/original/Claude-3-Model-Card-October-Addendum.pdf"
+  },
+  "name": "Model Card Addendum: Claude 3.5 Haiku and upgraded Claude 3.5 Sonnet",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

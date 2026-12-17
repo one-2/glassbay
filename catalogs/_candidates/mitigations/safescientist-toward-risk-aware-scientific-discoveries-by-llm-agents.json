@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the framework; useful is yes because it names high-risk/ethically inappropriate tasks as the threat and describes runtime/agent-level monitoring and refusal mechanisms; original is yes because the authors present their own…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "safescientist-toward-risk-aware-scientific-discoveries-by-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.23559"
+  },
+  "name": "SafeScientist: Toward Risk-Aware Scientific Discoveries by LLM Agents",
+  "source": {
+    "published": "2025-05-29"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

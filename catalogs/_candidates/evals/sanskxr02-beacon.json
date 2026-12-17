@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, explicitly designed as a safety benchmark for measuring sycophancy in LLMs, is an original release by the authors themselves, and is accompanied by a matching arXiv paper authored by the same group.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "sanskxr02-beacon",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/sanskxr02/Beacon",
+    "Paper": "https://arxiv.org/abs/2510.16727"
+  },
+  "name": "sanskxr02/Beacon",
+  "source": {
+    "published": "2025-10-18"
+  },
+  "tags": [
+    "alignment",
+    "safety",
+    "sycophancy",
+    "RLHF"
+  ],
+  "tier": "candidate"
+}

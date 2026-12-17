@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the abstract explicitly states the benchmark and evaluation tools are provided at a public URL; useful is true because it simulates a multi-agent hospital ecosystem with patient and physician agents for LLM evaluation; original is true because the authors introduce and…",
+  "catalog": "environments",
+  "details": {},
+  "id": "cp-env-evaluating-large-language-models-on-clinical-pathways-in-a-controllable-h",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.10206"
+  },
+  "name": "CP-Env: Evaluating Large Language Models on Clinical Pathways in a Controllable Hospital Environment",
+  "source": {
+    "published": "2025-12-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

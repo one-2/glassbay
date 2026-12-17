@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page is an arXiv paper by the authors that publicly releases the Egida dataset and associated models, making it usable and credible. The dataset contains safety topics and attack styles for evaluating/retrofitting LLM safety, making it useful. It is an original release by the paper's authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "efficientsafetyretrofitting",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.13603"
+  },
+  "name": "EfficientSafetyRetrofitting",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

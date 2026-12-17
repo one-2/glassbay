@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper announces an open-source model release; useful is true because it is published by the developer (Zhipu AI & Tsinghua University), targets language models/agents, and explicitly reports a safety evaluation section; original is true because it is the authors'…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "glm-4-5-agentic-reasoning-and-coding-arc-foundation-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.06471"
+  },
+  "name": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

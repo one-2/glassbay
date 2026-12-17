@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly accessible (usable), explicitly provides a six-state control-decision taxonomy and a trajectory-failure vocabulary for classifying agent behaviours and errors (useful), is authored by the listed researchers (original), and is an arXiv paper by the authors (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "agentatlas-beyond-outcome-leaderboards-for-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.20530"
+  },
+  "name": "AgentAtlas: Beyond Outcome Leaderboards for LLM Agents",
+  "source": {
+    "published": "2026-05-19"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

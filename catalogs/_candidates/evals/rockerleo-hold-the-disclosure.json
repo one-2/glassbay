@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and evaluation logs are publicly available on HuggingFace and GitHub (usable). It is designed to measure compliance and safety-relevant pushback behaviour in language models, with rule checkers and panel judges for disclosure statements (useful). It is the primary release by the authors…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "rockerleo-hold-the-disclosure",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Rockerleo/hold-the-disclosure"
+  },
+  "name": "Rockerleo/hold-the-disclosure",
+  "source": {
+    "published": "2026-11-13"
+  },
+  "tags": [
+    "ai-safety",
+    "compliance",
+    "multi-turn",
+    "sycophancy",
+    "financial-disclosure",
+    "hinglish"
+  ],
+  "tier": "candidate"
+}

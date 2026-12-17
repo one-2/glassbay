@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to a public code and dataset repository (usable), describes a benchmark for LLMs and agents measuring scientific safety risks (useful), is authored by the researchers who created the benchmark (original), and is accompanied by an arXiv paper accepted at NeurIPS 2026…",
+  "catalog": "evals",
+  "details": {},
+  "id": "scihazard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.18665"
+  },
+  "name": "SciHazard",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

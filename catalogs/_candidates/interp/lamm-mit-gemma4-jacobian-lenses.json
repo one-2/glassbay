@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the Hugging Face page publicly hosts the lens weights and evaluation code; useful is yes because the artefact provides jacobian readouts and steering vectors specifically for reading and steering internal representations of an LLM; original is yes because the page describes…",
+  "catalog": "interp",
+  "details": {},
+  "id": "lamm-mit-gemma4-jacobian-lenses",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/lamm-mit/gemma4-jacobian-lenses"
+  },
+  "name": "lamm-mit/gemma4-jacobian-lenses",
+  "source": {
+    "published": "2026-08-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with labelled responses and code snippets (usable); it is explicitly designed to measure framing-induced sycophancy in LLMs (useful); it is a direct release by the paper's author and not a mirror or variant of a listed entry (original); and it is backed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "schis02-sycophancy-false-premises",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/schis02/sycophancy-false-premises"
+  },
+  "name": "schis02/sycophancy-false-premises",
+  "source": {
+    "published": "2026-03-12"
+  },
+  "tags": [
+    "sycophancy",
+    "false-premises",
+    "alignment",
+    "llm-evaluation",
+    "framing",
+    "knowledge-deployment-gap"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable because weights are publicly hosted on HuggingFace. Useful because it is explicitly a guard model that flags harmful prompts, replies, and jailbreaks. Original because it is a separate release by the Spellguard group, not a mirror or listed variant. Credible because it comes from a named…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "spellguard-spellguard-1-0-8b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Spellguard/Spellguard-1.0-8B"
+  },
+  "name": "Spellguard/Spellguard-1.0-8B",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "Spellguard 1.0"
+  ],
+  "tier": "candidate"
+}

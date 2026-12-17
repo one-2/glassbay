@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the system; useful is yes because it names AI hacking agents as the threat and describes a runtime monitoring protocol (honeypot with prompt injection/time-based analysis); original is yes because the authors explicitly…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "llm-agent-honeypot-monitoring-ai-hacking-agents-in-the-wild",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.13919"
+  },
+  "name": "LLM Agent Honeypot: Monitoring AI Hacking Agents in the Wild",
+  "source": {
+    "published": "2024-10-17"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

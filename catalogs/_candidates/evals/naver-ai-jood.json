@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and CVPR 2025 paper are publicly available, the repository is the authors' own official release for a jailbreak safety benchmark, and it is backed by a named lab/company and a peer-reviewed venue paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "naver-ai-jood",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/naver-ai/JOOD",
+    "Paper": "https://arxiv.org/abs/2503.20823"
+  },
+  "name": "naver-ai/JOOD",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

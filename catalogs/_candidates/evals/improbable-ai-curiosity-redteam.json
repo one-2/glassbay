@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub, it is a red-teaming benchmark for LLM safety, it is the official release by the paper authors, and it is supported by an ICLR 2024 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "improbable-ai-curiosity-redteam",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Improbable-AI/curiosity_redteam",
+    "Paper": "https://arxiv.org/abs/2402.19464"
+  },
+  "name": "Improbable-AI/curiosity_redteam",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

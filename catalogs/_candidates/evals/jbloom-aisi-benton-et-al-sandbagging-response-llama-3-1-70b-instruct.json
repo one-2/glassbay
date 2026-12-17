@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, explicitly designed to evaluate AI sandbagging (capability hiding/deception) which is a safety-relevant alignment behaviour, it is released under the jbloom-aisi namespace indicating it is the authors' own work, and jbloom-aisi refers to a known…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-benton-et-al-sandbagging-response-llama-3-1-70b-instruct",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/benton_et_al_sandbagging_response_llama_3_1_70B_Instruct"
+  },
+  "name": "jbloom-aisi/benton_et_al_sandbagging_response_llama_3_1_70B_Instruct",
+  "source": {
+    "published": "2025-02-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

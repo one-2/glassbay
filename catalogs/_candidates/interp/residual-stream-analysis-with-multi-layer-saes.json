@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to a public code release for the MLSAE artefact, making it usable. It is designed for transformer language models to study cross-layer information flow, making it useful. The authors state they release their own code, making it original. It is accompanied by an arXiv paper",
+  "catalog": "interp",
+  "details": {},
+  "id": "residual-stream-analysis-with-multi-layer-saes",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.04185"
+  },
+  "name": "Residual Stream Analysis with Multi-Layer SAEs",
+  "source": {
+    "published": "2024-09-06"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and datasets are publicly available on GitHub (usable), it is designed to evaluate LLM guardrails for safety detection (useful), it is the authors' own repository and not a mirror (original), and it is accompanied by an EMNLP 2024 paper from the European Commission's Joint Research Centre…",
+  "catalog": "evals",
+  "details": {},
+  "id": "amenra-guardbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/AmenRa/guardbench"
+  },
+  "name": "AmenRa/guardbench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

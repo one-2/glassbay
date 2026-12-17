@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable because the lead provides a public code repository and the paper describes a released dataset and model; useful because it is a multilingual safety evaluation dataset and agent for content moderation; original because the page describes the authors' own release and it is not a variant of a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "unhsaillab-x-guard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UNHSAILLab/X-Guard",
+    "Paper": "https://arxiv.org/abs/2504.08848"
+  },
+  "name": "UNHSAILLab/X-Guard",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page links to associated code/data and describes a released framework; useful is true because it is explicitly for LLM jailbreak robustness and safety evaluation; original is true because the authors introduce and release their own toolbox; credible is true because it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "adversariallm-a-unified-and-modular-toolbox-for-llm-robustness-research",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.04316"
+  },
+  "name": "AdversariaLLM: A Unified and Modular Toolbox for LLM Robustness Research",
+  "source": {
+    "published": "2025-11-06"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace (usable). The model is explicitly trained for prompt injection and jailbreak classification for LLM security (useful). It is a fine-tune released by the named company proventra, not a mirror or variant of a listed entry (original). It comes from a…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "proventra-mdeberta-v3-base-prompt-injection",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/proventra/mdeberta-v3-base-prompt-injection"
+  },
+  "name": "proventra/mdeberta-v3-base-prompt-injection",
+  "params": 278810882,
+  "source": {
+    "published": "2025-04-24"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "deberta-v2",
+    "text-classification",
+    "prompt-injection",
+    "injection"
+  ],
+  "tier": "candidate"
+}

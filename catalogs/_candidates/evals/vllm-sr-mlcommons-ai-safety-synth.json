@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, provides red-team prompts for safety evaluation, is a distinct synthesized release by the semantic router team rather than a mirror or subset of a listed entry, and is attributed to a named research team though it lacks a formal paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "vllm-sr-mlcommons-ai-safety-synth",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/vllm-sr/mlcommons-ai-safety-synth"
+  },
+  "name": "vllm-sr/mlcommons-ai-safety-synth",
+  "source": {
+    "published": "2026-01-22"
+  },
+  "tags": [
+    "safety",
+    "content-moderation",
+    "mlcommons",
+    "ai-safety",
+    "synthesized"
+  ],
+  "tier": "candidate"
+}

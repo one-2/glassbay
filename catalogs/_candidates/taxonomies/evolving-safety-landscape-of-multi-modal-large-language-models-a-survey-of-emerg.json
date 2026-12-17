@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available; useful is yes because it proposes its own multimodal grounded taxonomy of safety threats and failure modes rather than just surveying others; original is yes because the authors present their own taxonomy and analysis; credible is yes…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "evolving-safety-landscape-of-multi-modal-large-language-models-a-survey-of-emerg",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.07535"
+  },
+  "name": "Evolving Safety Landscape of Multi-modal Large Language Models: A Survey of Emerging Threats and Safeguards",
+  "source": {
+    "published": "2026-07-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

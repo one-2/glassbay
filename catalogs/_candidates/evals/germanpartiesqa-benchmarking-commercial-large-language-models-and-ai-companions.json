@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page indicates a public benchmark release exists (usable), the benchmark measures political alignment and sycophancy/steerability in LLMs which fits the safety scope (useful), it is the authors' own dataset and evaluation setup (original), and it is accompanied by an arXiv paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "germanpartiesqa-benchmarking-commercial-large-language-models-and-ai-companions",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.18008"
+  },
+  "name": "GermanPartiesQA: Benchmarking Commercial Large Language Models and AI Companions for Political Alignment and Sycophancy",
+  "source": {
+    "published": "2024-07-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

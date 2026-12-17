@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the authors explicitly state they release the models; useful is yes because it is a developer-published technical report for language models that includes a safety evaluation section; original is yes because it is the authors' own release of a new model version; credible is…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemma-3-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.19786"
+  },
+  "name": "Gemma 3 Technical Report",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository publicly hosts the dataset and code (usable), it is explicitly designed as a Chinese jailbreak safety benchmark for LLMs (useful), it is the original release by the STAIR-BUPT team and not a mirror or subset of a listed entry (original), and it is accompanied by a dedicated arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "stair-bupt-jailbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/STAIR-BUPT/JailBench"
+  },
+  "name": "STAIR-BUPT/JailBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

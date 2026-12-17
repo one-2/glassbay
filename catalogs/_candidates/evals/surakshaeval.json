@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the code and data are publicly available (usable), the benchmark is designed for multilingual LLM safety evaluation (useful), it is the authors' own release and not a mirror or copy (original), and it is accompanied by an arXiv paper authored by the creators (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "surakshaeval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.07862"
+  },
+  "name": "SurakshaEval",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

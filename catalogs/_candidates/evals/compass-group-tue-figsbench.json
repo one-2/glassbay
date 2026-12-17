@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the dataset and evaluation code are publicly hosted on HuggingFace and GitHub; useful is true because its main purpose is to benchmark multi-turn sycophancy and calibrated validation in language models; original is true because it is the authors' own release and not a mirror…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "compass-group-tue-figsbench",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/compass-group-tue/FIGSBench"
+  },
+  "name": "compass-group-tue/FIGSBench",
+  "source": {
+    "published": "2026-09-29"
+  },
+  "tags": [
+    "sycophancy",
+    "calibrated-validation",
+    "multi-turn",
+    "llm-evaluation",
+    "llm-as-a-judge",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -186,8 +186,8 @@ def validate_entry(entry, catalog, candidate=False):
     if not FIELDS <= set(entry) <= FIELDS | OPTIONAL:
         raise ValueError(f"Expected these fields: {sorted(FIELDS)}. These are optional: {sorted(OPTIONAL)}")
     check_optional(entry, catalog)
-    if (entry.get("tier") == "candidate") != candidate:
-        raise ValueError("Only an entry in catalogs/_candidates/ has tier candidate")
+    if (entry.get("tier") is not None) != candidate:
+        raise ValueError("Only an entry in catalogs/_candidates/ has a tier")
     if entry["version"] != "1.0" or entry["catalog"] != catalog:
         raise ValueError("Expected version 1.0 and the catalog of the folder")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry["id"]) or len(entry["id"]) > 100:

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for LLM security evaluation and red-teaming (useful), is a new release by the listed authors rather than a direct mirror (original), and is accompanied by a published paper in Applied Sciences (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "oneraytas-turkish-prompt-injection-jailbreak-dataset",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/OnerAYTAS/Turkish_prompt_injection_jailbreak_dataset"
+  },
+  "name": "OnerAYTAS/Turkish_prompt_injection_jailbreak_dataset",
+  "source": {
+    "published": "2026-05-28"
+  },
+  "tags": [
+    "prompt-injection",
+    "jailbreak",
+    "llm-security",
+    "safety",
+    "turkish",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

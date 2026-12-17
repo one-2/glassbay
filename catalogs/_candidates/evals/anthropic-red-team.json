@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub, it is a benchmark scenario for evaluating LLM safety/red-teaming, it is an original release by Stanford CRFM (not a mirror or copy), and it comes from a named university lab with linked arXiv papers.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "HELM"
+    ]
+  },
+  "id": "anthropic-red-team",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/stanford-crfm/helm/blob/main/src/helm/benchmark/scenarios/anthropic_red_team_scenario.py"
+  },
+  "name": "anthropic_red_team",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

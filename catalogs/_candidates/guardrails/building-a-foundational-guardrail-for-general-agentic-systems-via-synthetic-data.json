@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper announces the release of the Safiron guardrail and Pre-Exec Bench; useful is yes because it is explicitly designed to detect and flag unsafe inputs and agent planning actions; original is yes because the authors describe their own proposed model and benchmark…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "building-a-foundational-guardrail-for-general-agentic-systems-via-synthetic-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.09781"
+  },
+  "name": "Building a Foundational Guardrail for General Agentic Systems via Synthetic Data",
+  "source": {
+    "published": "2025-10-10"
+  },
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

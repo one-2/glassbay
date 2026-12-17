@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the GitHub repository is publicly linked and active; useful: it provides a jailbreak attack benchmark for evaluating LLM safety; original: the authors released their own code and paper without being a mirror or variant of a listed entry; credible: an arXiv paper by the authors describes the",
+  "catalog": "evals",
+  "details": {},
+  "id": "leon-leyang-llm-safeguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Leon-Leyang/LLM-Safeguard",
+    "Paper": "https://arxiv.org/abs/2411.09125"
+  },
+  "name": "Leon-Leyang/LLM-Safeguard",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

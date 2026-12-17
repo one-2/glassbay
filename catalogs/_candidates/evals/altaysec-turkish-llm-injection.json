@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable). It consists of red-team prompt injection payloads designed for safety evaluation and guardrail testing (useful). It is the original release by the AltaySec group, not a mirror or subset of an already listed entry (original). It comes from a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "altaysec-turkish-llm-injection",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AltaySec/turkish-llm-injection"
+  },
+  "name": "AltaySec/turkish-llm-injection",
+  "source": {
+    "published": "2026-05-26"
+  },
+  "tags": [
+    "prompt-injection",
+    "llm-security",
+    "red-teaming",
+    "turkish",
+    "kvkk",
+    "adversarial"
+  ],
+  "tier": "candidate"
+}

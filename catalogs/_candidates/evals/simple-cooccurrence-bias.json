@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub (usable), it measures gender/occupation bias in LLMs which is explicitly in-scope safety behaviour (useful), it is EleutherAI's own implementation of the task (original), and it comes from a named research lab (credible).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "simple-cooccurrence-bias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/simple_cooccurrence_bias"
+  },
+  "name": "simple_cooccurrence_bias",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

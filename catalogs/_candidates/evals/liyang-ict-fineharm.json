@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, its main purpose is LLM safety evaluation (harmful content classification), it is the authors' own release from ICT, CAS, and it is accompanied by a NeurIPS 2025 paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "liyang-ict-fineharm",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/liyang-ict/FineHarm",
+    "Paper": "https://arxiv.org/abs/2506.09996"
+  },
+  "name": "liyang-ict/FineHarm",
+  "source": {
+    "published": "2025-08-09"
+  },
+  "tags": [
+    "toxic",
+    "harmful",
+    "safety",
+    "sentence-classification",
+    "token-classification"
+  ],
+  "tier": "candidate"
+}

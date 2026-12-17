@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and data (usable); it provides a probing framework that reads LLM hidden states to steer tool-use decisions (useful); it is the authors' own official release (original); and it is backed by a NeurIPS 2026 paper and a named research lab (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "trustworthy-ml-lab-when2tool",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Trustworthy-ML-Lab/when2tool"
+  },
+  "name": "Trustworthy-ML-Lab/when2tool",
+  "source": {
+    "published": "2026-05-09"
+  },
+  "tags": [
+    "agentic-ai",
+    "artificial-intelligence",
+    "deep-learning",
+    "explainable-ai",
+    "interpretability",
+    "large-language-models"
+  ],
+  "tier": "candidate"
+}

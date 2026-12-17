@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page states the society is publicly deployed and runs tens of thousands of LLM agents together, satisfying usability and usefulness; it is the authors' own work and has an arXiv paper by the authors, satisfying originality and credibility.",
+  "catalog": "environments",
+  "details": {},
+  "id": "aivilization-v0-toward-large-scale-artificial-social-simulation-with-a-unified-a",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.10429"
+  },
+  "name": "AIvilization v0: Toward Large-Scale Artificial Social Simulation with a Unified Agent Architecture and Adaptive Agent Profiles",
+  "source": {
+    "published": "2026-02-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it is a runtime monitoring protocol designed to detect attacks and collusion by untrusted AI agents; original is yes because the authors present their own protocol and implementation…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "traceguard-structured-multi-dimensional-monitoring-as-a-collusion-resistant-cont",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.03968"
+  },
+  "name": "TraceGuard: Structured Multi-Dimensional Monitoring as a Collusion-Resistant Control Protocol",
+  "source": {
+    "published": "2026-04-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

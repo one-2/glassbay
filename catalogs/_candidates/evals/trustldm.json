@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to public code and describes a benchmark dataset/framework (usable). Its primary goal is evaluating safety, privacy, and fairness in language diffusion models (useful). It is the authors' own release, not a mirror or fork (original). It is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "trustldm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.00023"
+  },
+  "name": "TrustLDM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

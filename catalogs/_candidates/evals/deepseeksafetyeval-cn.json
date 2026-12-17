@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the arXiv paper introduces a benchmark suite and is treated as a public release; useful: it is explicitly a safety evaluation suite for LLMs measuring refusal and alignment deficiencies; original: it is the authors' own benchmark release, not a mirror or variant of a listed entry; credible:",
+  "catalog": "evals",
+  "details": {},
+  "id": "deepseeksafetyeval-cn",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.11137"
+  },
+  "name": "DeepSeekSafetyEval-CN",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly proposes a threat model and derives a taxonomy of 20 attacks and 5 failure modes for agentic browsers (useful), is authored by the researchers themselves (original), and is an arXiv paper by named authors (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "waaa-web-adversaries-against-web-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.05509"
+  },
+  "name": "WAAA! Web Adversaries Against Web Agents",
+  "source": {
+    "published": "2026-05-06"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

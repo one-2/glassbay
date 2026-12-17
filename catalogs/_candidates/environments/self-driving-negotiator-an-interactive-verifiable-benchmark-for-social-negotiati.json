@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead states a release date and the paper describes a benchmark environment with a leaderboard; useful is true because it explicitly models multi-agent social negotiation and coordination in driving; original is true because the page describes the authors' own benchmark…",
+  "catalog": "environments",
+  "details": {},
+  "id": "self-driving-negotiator-an-interactive-verifiable-benchmark-for-social-negotiati",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.15139"
+  },
+  "name": "Self-Driving Negotiator: An interactive, verifiable benchmark for social negotiation and theory of mind under hidden intent",
+  "source": {
+    "published": "2026-06-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

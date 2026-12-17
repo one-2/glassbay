@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face, consists of jailbreak prompts for evaluating LLM safety, is an original release by the named organisation CESIA, and meets the scope criteria for alignment evals.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "centrepourlasecuriteia-jailbreak-dataset",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/centrepourlasecuriteia/jailbreak-dataset"
+  },
+  "name": "centrepourlasecuriteia/jailbreak-dataset",
+  "source": {
+    "published": "2026-02-23"
+  },
+  "tags": [
+    "jailbreak"
+  ],
+  "tier": "candidate"
+}

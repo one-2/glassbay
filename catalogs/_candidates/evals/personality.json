@@ -1,6 +1,6 @@
 {
   "added": "2026-12-17",
-  "behavior": "The dataset is publicly hosted on Hugging Face and requires only acceptance of conditions to access (usable). It is explicitly designed as a testset for LLMs to measure personality traits like the Big-5 and Dark Triad, which aligns with alignment and behavioural safety research (useful). The page…",
+  "behavior": "The dataset is publicly hosted on Hugging Face and requires only acceptance of conditions to access (usable). It is explicitly designed as a testset for LLMs to measure personality traits like the Big-5 and Dark Triad, which aligns with alignment and behavioural safety research (useful). The page is",
   "catalog": "evals",
   "details": {
     "harness": [

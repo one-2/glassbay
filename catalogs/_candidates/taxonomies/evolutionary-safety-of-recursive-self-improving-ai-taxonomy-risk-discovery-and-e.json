@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly presents a five-domain taxonomy and six manifestations of AI safety risks for recursive self-improving systems (useful), is authored by the listed researchers without indication of being a re-upload (original), and is a peer-reviewed arXiv…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "evolutionary-safety-of-recursive-self-improving-ai-taxonomy-risk-discovery-and-e",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.31186"
+  },
+  "name": "Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation",
+  "source": {
+    "published": "2026-09-25"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

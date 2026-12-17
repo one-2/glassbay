@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and describes the protocol in sufficient detail (usable: yes). It targets collusion and capabilities gaps in AI agent oversight, acting as a runtime monitoring protocol (useful: yes). The paper is authored by the creators of the protocol, not a mirror or copy…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "bootstrapped-monitoring-leveraging-transparent-reasoning-to-oversee-stronger-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.11998"
+  },
+  "name": "Bootstrapped Monitoring: Leveraging Transparent Reasoning to Oversee Stronger AI Agents",
+  "source": {
+    "published": "2026-06-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

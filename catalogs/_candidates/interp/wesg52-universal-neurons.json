@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly accessible with code and data generation scripts (usable); it focuses on analyzing and intervening in GPT-2 neuron internals for language models (useful); it is the authors' own release of their work (original); and it is accompanied by a cited arXiv paper by the same…",
+  "catalog": "interp",
+  "details": {},
+  "id": "wesg52-universal-neurons",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/wesg52/universal-neurons"
+  },
+  "name": "wesg52/universal-neurons",
+  "source": {
+    "published": "2023-12-26"
+  },
+  "tags": [
+    "ai-safety",
+    "interpretability",
+    "llm",
+    "mechanistic-interpretability"
+  ],
+  "tier": "candidate"
+}

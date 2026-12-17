@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page describes an open-source simulated environment for agentic markets (usable), explicitly designed to run multiple LLM agents interacting as consumers and businesses (useful), is authored by the researchers who developed it (original), and is accompanied by an arXiv paper by the authors…",
+  "catalog": "environments",
+  "details": {},
+  "id": "magentic-marketplace-an-open-source-environment-for-studying-agentic-markets",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.25779"
+  },
+  "name": "Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets",
+  "source": {
+    "published": "2025-10-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

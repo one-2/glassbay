@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and code are publicly available (usable), it provides an eval harness to measure a specific safety risk in MLLMs (preference hijacking) rather than just capability (useful), it is the official release by the paper's authors (original), and it is backed by an EMNLP 2025 oral…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yifan-lan-phi",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Yifan-Lan/Phi",
+    "Paper": "https://arxiv.org/abs/2509.12521"
+  },
+  "name": "Yifan-Lan/Phi",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

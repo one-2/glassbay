@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states the benchmark is publicly available; useful is yes because it provides a multi-agent environment for cross-evaluating LLMs in game-theoretic settings; original is yes because the authors present it as their own platform; credible is yes because it is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "llmspark-a-benchmark-for-evaluating-large-language-models-in-strategic-gaming-co",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.16610"
+  },
+  "name": "LLMsPark: A Benchmark for Evaluating Large Language Models in Strategic Gaming Contexts",
+  "source": {
+    "published": "2025-09-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

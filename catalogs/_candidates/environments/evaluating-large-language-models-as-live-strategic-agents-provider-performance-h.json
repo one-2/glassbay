@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to public code and runtime artefacts (usable), describes a multi-agent Risk game environment for evaluating LLMs (useful), is authored by the same individual who released it (original), and is an arXiv paper by the authors about the release itself (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "evaluating-large-language-models-as-live-strategic-agents-provider-performance-h",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.22238"
+  },
+  "name": "Evaluating Large Language Models as Live Strategic Agents: Provider Performance, Hybrid Decomposition, and Operational Gaps in Timed Risk Play",
+  "source": {
+    "published": "2026-05-21"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

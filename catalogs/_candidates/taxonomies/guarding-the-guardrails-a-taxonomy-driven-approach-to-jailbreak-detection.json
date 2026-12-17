@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly provides a hierarchical taxonomy of LLM jailbreak attack strategies (useful), was created by the listed authors as their own work (original), and is a peer-reviewed arXiv submission (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "guarding-the-guardrails-a-taxonomy-driven-approach-to-jailbreak-detection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.13893"
+  },
+  "name": "Guarding the Guardrails: A Taxonomy-Driven Approach to Jailbreak Detection",
+  "source": {
+    "published": "2025-10-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

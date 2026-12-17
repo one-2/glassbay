@@ -225,7 +225,7 @@ function entryLinks(links) {
     test: (e, v) => subjectNames(e).includes(v)
   };
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
-  const isCandidate = e => e.tier === 'candidate';
+  const isCandidate = e => Boolean(e.tier);
   const FILTERS = {
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
@@ -362,8 +362,8 @@ function entryLinks(links) {
     heading.append(permalink);
     head.append(heading);
     if (isCandidate(entry)) {
-      const badge = el('span', 'auto-extracted, unchecked', 'candidate-badge');
-      badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.';
+      const badge = el('span', 'auto-extracted, unchecked' + (entry.tier === 'uncertain' ? ', uncertain' : ''), 'candidate-badge');
+      badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.' + (entry.tier === 'uncertain' ? ' An earlier gate run rejected it.' : '');
       head.append(badge);
     }
     // Per-model results of this entry, from catalogs/_results/<catalog>/<id>.json.

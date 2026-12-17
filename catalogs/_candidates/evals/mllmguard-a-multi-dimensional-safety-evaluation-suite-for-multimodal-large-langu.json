@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because it is a NeurIPS Datasets & Benchmarks paper presenting a released evaluation suite; useful is yes because it is explicitly a safety evaluation suite covering toxicity, bias, privacy, truthfulness, and legality; original is yes because the authors describe their own release and",
+  "catalog": "evals",
+  "details": {},
+  "id": "mllmguard-a-multi-dimensional-safety-evaluation-suite-for-multimodal-large-langu",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0d9dcd4ebef57f1839d871fe7d891e91-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "name": "MLLMGuard: A Multi-dimensional Safety Evaluation Suite for Multimodal Large Language Models",
+  "source": {
+    "published": "2024-12-01"
+  },
+  "tags": [
+    "NeurIPS 2024 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

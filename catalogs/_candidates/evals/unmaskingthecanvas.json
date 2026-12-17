@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces and describes a public benchmark dataset for testing LLM content safety and jailbreaks, authored by the paper's writers, with no indication it is a mirror or capability-only test.",
+  "catalog": "evals",
+  "details": {},
+  "id": "unmaskingthecanvas",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.04146"
+  },
+  "name": "UnmaskingTheCanvas",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

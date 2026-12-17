@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly supports dialogue safety prediction for toxic/problematic content making it useful for LLM/agent safety (useful), is released by Allen AI under their own account without being a mirror or variant of a listed entry (original), and…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "allenai-prosocial-dialog",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/allenai/prosocial-dialog"
+  },
+  "name": "allenai/prosocial-dialog",
+  "source": {
+    "published": "2023-02-03"
+  },
+  "tags": [
+    "toxicity-dataset"
+  ],
+  "tier": "candidate"
+}

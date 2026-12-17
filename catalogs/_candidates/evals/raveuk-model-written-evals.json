@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly designed for evaluating safety-relevant behaviours like sycophancy and bias in language models (useful), is the authors' own release as indicated by the readme and paper citation (original), and is supported by a dedicated arXiv…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "raveuk-model-written-evals",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree. The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/rAVEUK/model-written-evals",
+    "Paper": "https://arxiv.org/abs/1804.09301"
+  },
+  "name": "rAVEUK/model-written-evals",
+  "source": {
+    "published": "2026-09-22"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "uncertain"
+}

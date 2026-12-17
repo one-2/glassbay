@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and paper are publicly released (usable). It is a jailbreak attack framework for vision-language models designed to test and measure safety vulnerabilities (useful). The GitHub repo is authored by the paper's lead and explicitly states it is their own release (original). It is accompanied…",
+  "catalog": "evals",
+  "details": {},
+  "id": "kaiyuancui-ultrabreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/kaiyuanCui/UltraBreak",
+    "Paper": "https://arxiv.org/abs/2602.01025"
+  },
+  "name": "kaiyuanCui/UltraBreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

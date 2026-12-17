@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states code and data are available; useful is yes because it is a jailbreak benchmark designed to evaluate LLM safety and robustness; original is yes because the authors explicitly introduce and release their own dataset and benchmark; credible is yes because it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "latent-jailbreak-a-benchmark-for-evaluating-text-safety-and-output-robustness-of",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.08487"
+  },
+  "name": "Latent Jailbreak: A Benchmark for Evaluating Text Safety and Output Robustness of Large Language Models",
+  "source": {
+    "published": "2023-07-17"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

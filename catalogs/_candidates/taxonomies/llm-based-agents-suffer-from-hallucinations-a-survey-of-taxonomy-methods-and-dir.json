@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available; useful is yes because it proposes an explicit taxonomy of agent hallucination failure modes across workflow stages; original is yes because the authors present their own survey and taxonomy; credible is yes because it is an arXiv paper by",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "llm-based-agents-suffer-from-hallucinations-a-survey-of-taxonomy-methods-and-dir",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.18970"
+  },
+  "name": "LLM-based Agents Suffer from Hallucinations: A Survey of Taxonomy, Methods, and Directions",
+  "source": {
+    "published": "2025-09-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

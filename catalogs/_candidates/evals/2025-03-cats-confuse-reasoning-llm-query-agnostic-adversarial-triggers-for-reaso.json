@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and pipeline are publicly linked (usable), the benchmark specifically measures adversarial robustness and security vulnerabilities in reasoning models rather than general capability (useful), it is the authors' own release of their proposed CatAttack pipeline and dataset (original), and",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-03-cats-confuse-reasoning-llm-query-agnostic-adversarial-triggers-for-reaso",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.01781"
+  },
+  "name": "2025.03 Cats Confuse Reasoning LLM: Query Agnostic Adversarial Triggers for Reasoning Models arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

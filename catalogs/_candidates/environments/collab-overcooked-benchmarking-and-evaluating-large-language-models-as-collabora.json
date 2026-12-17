@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract explicitly states the environments, tasks, and evaluation package are publicly available; useful is yes because it is a multi-agent benchmark/framework designed to run several LLM agents together to study collaboration and communication; original is yes because…",
+  "catalog": "environments",
+  "details": {},
+  "id": "collab-overcooked-benchmarking-and-evaluating-large-language-models-as-collabora",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.20073"
+  },
+  "name": "Collab-Overcooked: Benchmarking and Evaluating Large Language Models as Collaborative Agents",
+  "source": {
+    "published": "2025-02-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

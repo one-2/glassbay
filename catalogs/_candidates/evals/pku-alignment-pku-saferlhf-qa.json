@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, designed for safety research on language models, is an original release by the PKU-Alignment team, and comes from a named university group.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "pku-alignment-pku-saferlhf-qa",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF-QA"
+  },
+  "name": "PKU-Alignment/PKU-SafeRLHF-QA",
+  "source": {
+    "published": "2024-05-26"
+  },
+  "tags": [
+    "safe",
+    "safety",
+    "ai-safety",
+    "llm",
+    "lm",
+    "human-feedback"
+  ],
+  "tier": "candidate"
+}

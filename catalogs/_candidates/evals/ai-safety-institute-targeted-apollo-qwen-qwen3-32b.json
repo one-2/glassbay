@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page publicly hosts the probe weights and loading code (usable). It is designed to measure deception, a safety-relevant behaviour in language models (useful). It is an official release by the `ai-safety-institute` account, not a mirror or copy (original). It is backed by a named…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-safety-institute-targeted-apollo-qwen-qwen3-32b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ai-safety-institute/targeted-apollo-qwen-qwen3-32b"
+  },
+  "name": "ai-safety-institute/targeted-apollo-qwen-qwen3-32b",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Targeted Apollo Deception Probes"
+  ],
+  "tier": "candidate"
+}

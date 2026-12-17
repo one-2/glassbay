@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with usage code, its primary purpose is evaluating safety in Chinese LLMs across four harm categories, it is the authors' own release as indicated by 'our dataset' and the SUSTech repository name, and it is backed by an arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "sustech-chinesesafe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/SUSTech/ChineseSafe"
+  },
+  "name": "SUSTech/ChineseSafe",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo is publicly available with code and notebooks (usable), targets GPT models for factual editing/steering (useful), is the authors' own implementation (original), and cites the NeurIPS 2022 paper by the same authors (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "kmeng01-rome",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/kmeng01/rome"
+  },
+  "name": "kmeng01/rome",
+  "source": {
+    "published": "2022-02-11"
+  },
+  "tags": [
+    "gpt",
+    "interpretability",
+    "pytorch",
+    "transformers"
+  ],
+  "tier": "candidate"
+}

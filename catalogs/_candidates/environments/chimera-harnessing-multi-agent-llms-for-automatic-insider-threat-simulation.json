@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page describes a publicly released multi-agent framework and dataset (usable), explicitly designed to run several LLM agents together to simulate organizational dynamics and insider threat behaviours (useful), authored by the researchers themselves (original), and accompanied by an arXiv paper…",
+  "catalog": "environments",
+  "details": {},
+  "id": "chimera-harnessing-multi-agent-llms-for-automatic-insider-threat-simulation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.07745"
+  },
+  "name": "Chimera: Harnessing Multi-Agent LLMs for Automatic Insider Threat Simulation",
+  "source": {
+    "published": "2025-08-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

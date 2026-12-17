@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly released as part of the paper (usable), measures toxicity in visual-language models which is a safety-relevant behaviour (useful), is the authors' own release (original), and has an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "tovilag",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.11523"
+  },
+  "name": "ToViLaG",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

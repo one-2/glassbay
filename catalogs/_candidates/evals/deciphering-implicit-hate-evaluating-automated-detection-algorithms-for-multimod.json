@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the corpus, codebook, code, and model are freely available (usable). It is a dedicated safety dataset for evaluating hate speech detection, fitting the general safety benchmark scope (useful). The authors describe their own release of the data and code (original). It is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "deciphering-implicit-hate-evaluating-automated-detection-algorithms-for-multimod",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2106.05903"
+  },
+  "name": "Deciphering Implicit Hate: Evaluating Automated Detection Algorithms for Multimodal Hate",
+  "source": {
+    "published": "2021-06-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

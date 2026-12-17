@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, its primary purpose is to provide gold safety labels for evaluating mental health harm in multi-turn conversations, it is released by the authors of the accompanying arXiv paper, and it meets all four criteria for inclusion.",
+  "catalog": "evals",
+  "details": {},
+  "id": "swordhealth-mindguard2-3w-labels",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/swordhealth/MindGuard2-3W-labels"
+  },
+  "name": "swordhealth/MindGuard2-3W-labels",
+  "source": {
+    "published": "2026-11-26"
+  },
+  "tags": [
+    "MindGuard2"
+  ],
+  "tier": "candidate"
+}

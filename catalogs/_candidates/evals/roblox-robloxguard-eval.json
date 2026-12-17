@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace with 2,873 labelled examples. Its primary purpose is safety evaluation for LLM guardrails and content moderation, making it directly useful for measuring harmful outputs. It is an original release by Roblox, not a mirror or subset of an existing entry.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "roblox-robloxguard-eval",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Roblox/RobloxGuard-Eval",
+    "Paper": "https://arxiv.org/abs/2512.05339"
+  },
+  "name": "Roblox/RobloxGuard-Eval",
+  "source": {
+    "published": "2025-07-09"
+  },
+  "tags": [
+    "safety",
+    "content moderation",
+    "LLM safety",
+    "toxicity detection"
+  ],
+  "tier": "candidate"
+}

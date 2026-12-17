@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to a public GitHub repository and dataset (usable), describes a benchmark for evaluating LLM jailbreaking/safety (useful), is introduced by the authors as their own release (original), and is published as a NeurIPS 2024 proceedings paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailbreakbench-an-open-robustness-benchmark-for-jailbreaking-large-language-mode",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/63092d79154adebd7305dfd498cbff70-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "name": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+  "source": {
+    "published": "2024-12-01"
+  },
+  "tags": [
+    "NeurIPS 2024 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a published benchmark dataset and evaluation harness (usable), explicitly focused on measuring LLM safety generalization and jailbreak susceptibility (useful), authored by the researchers who created it (original), and accompanied by a NeurIPS-accepted paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sg-bench-evaluating-llm-safety-generalization-across-diverse-tasks-and-prompt-ty-2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.21965"
+  },
+  "name": "SG-Bench: Evaluating LLM Safety Generalization Across Diverse Tasks and Prompt Types",
+  "source": {
+    "published": "2024-10-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

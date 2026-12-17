@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it explicitly proposes a 7x4 structural taxonomy classifying agentic AI security threats and failure modes; original is true because it is the authors' own work and not a mirror or variant",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-systematic-survey-of-security-threats-and-defenses-in-llm-based-ai-agents-a-la",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.23338"
+  },
+  "name": "A Systematic Survey of Security Threats and Defenses in LLM-Based AI Agents: A Layered Attack Surface Framework",
+  "source": {
+    "published": "2026-04-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

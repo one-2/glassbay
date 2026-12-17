@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly links to a public MIT-licensed source code repository; useful is true because it builds a simulation setting that coordinates multiple specialized agents driven by interchangeable LLMs; original is true because the authors present and release their own…",
+  "catalog": "environments",
+  "details": {},
+  "id": "s5-hes-agent-society-5-0-driven-agentic-framework-to-democratize-smart-home-envi",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.01554"
+  },
+  "name": "S5-HES Agent: Society 5.0-driven Agentic Framework to Democratize Smart Home Environment Simulation",
+  "source": {
+    "published": "2026-03-02"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

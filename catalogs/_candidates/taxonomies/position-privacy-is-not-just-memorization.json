@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page is publicly accessible (usable), explicitly presents a taxonomy of LLM privacy risks for AI systems (useful), is authored by the researchers themselves (original), and is an arXiv paper standing behind the release (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "position-privacy-is-not-just-memorization",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.01645"
+  },
+  "name": "Position: Privacy Is Not Just Memorization!",
+  "source": {
+    "published": "2025-10-02"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

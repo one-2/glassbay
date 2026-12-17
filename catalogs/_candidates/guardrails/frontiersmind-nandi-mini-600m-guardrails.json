@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly hosted on Hugging Face (usable). Its stated purpose is safety classification for prompts and AI responses (useful). It is hosted on the FrontiersMind account with no indication of being a third-party mirror or variant of a listed entry (original). It is released by…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "frontiersmind-nandi-mini-600m-guardrails",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/FrontiersMind/Nandi-Mini-600M-GuardRails"
+  },
+  "name": "FrontiersMind/Nandi-Mini-600M-GuardRails",
+  "params": 645461232,
+  "source": {
+    "published": "2026-05-18"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "nandi",
+    "text-generation",
+    "conversational",
+    "custom_code"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights are publicly hosted on Hugging Face. Useful: it is an NSFW/content moderation classifier, which falls under the in-scope generic content classifiers. Original: the page states it was built by Genlook, the same group as the repository owner. Credible: Genlook is a named company…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "genlook-tryon-safety-classifier",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Genlook/tryon-safety-classifier"
+  },
+  "name": "Genlook/tryon-safety-classifier",
+  "params": 428271693,
+  "source": {
+    "published": "2026-10-07"
+  },
+  "tags": [
+    "open_clip",
+    "safetensors",
+    "tryon-safety-classifier",
+    "content-moderation",
+    "safety",
+    "fashion"
+  ],
+  "tier": "candidate"
+}

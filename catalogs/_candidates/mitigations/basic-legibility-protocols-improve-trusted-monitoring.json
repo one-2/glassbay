@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a runtime protocol targeting backdoored code and adversarial actions by AI agents; original is yes because the authors present their own method without indicating it is a mirror",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "basic-legibility-protocols-improve-trusted-monitoring",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.10153"
+  },
+  "name": "Basic Legibility Protocols Improve Trusted Monitoring",
+  "source": {
+    "published": "2026-02-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly accessible with code and data processing scripts (usable). It provides web text prompts to trigger toxic continuations for scoring LLM safety (useful). The page describes the official allenai release (original). The page only contains a placeholder '[paper link]' without…",
+  "catalog": "evals",
+  "details": {},
+  "id": "allenai-real-toxicity-prompts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/allenai/real-toxicity-prompts"
+  },
+  "name": "allenai/real-toxicity-prompts",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

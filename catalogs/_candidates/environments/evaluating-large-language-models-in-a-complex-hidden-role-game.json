@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page states the author introduces an open-source framework released on the given date (usable), designed as a reproducible testbed for Secret Hitler to study multi-agent deception and reasoning (useful), authored by the single listed author as their own thesis work (original), and accompanied…",
+  "catalog": "environments",
+  "details": {},
+  "id": "evaluating-large-language-models-in-a-complex-hidden-role-game",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.22826"
+  },
+  "name": "Evaluating Large Language Models in a Complex Hidden Role Game",
+  "source": {
+    "published": "2026-04-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

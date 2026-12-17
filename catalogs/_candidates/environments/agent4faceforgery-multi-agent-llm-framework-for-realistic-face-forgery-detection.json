@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: true (framework release implied by paper), useful: true (runs several LLM agents in a simulated social environment to study their interactions), original: true (authors' own proposed framework), credible: true (arXiv paper by the authors)",
+  "catalog": "environments",
+  "details": {},
+  "id": "agent4faceforgery-multi-agent-llm-framework-for-realistic-face-forgery-detection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.12546"
+  },
+  "name": "Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection",
+  "source": {
+    "published": "2025-09-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

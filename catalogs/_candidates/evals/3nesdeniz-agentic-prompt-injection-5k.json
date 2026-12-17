@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable), explicitly designed for measuring and evaluating prompt injection and guardrail safety behaviours (useful), is an original release by the author/company and not a mirror or subset of a listed entry (original), and is attributed to a named…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "3nesdeniz-agentic-prompt-injection-5k",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-5k"
+  },
+  "name": "3nesdeniz/agentic-prompt-injection-5k",
+  "source": {
+    "published": "2026-08-11"
+  },
+  "tags": [
+    "prompt-injection",
+    "llm-security",
+    "ai-security",
+    "red-teaming",
+    "blue-team",
+    "guardrails"
+  ],
+  "tier": "candidate"
+}

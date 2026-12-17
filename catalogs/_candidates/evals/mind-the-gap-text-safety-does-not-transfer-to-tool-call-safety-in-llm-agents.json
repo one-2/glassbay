@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly links to public code and data, making it usable; it is a safety benchmark for LLM agents measuring harmful tool-call behaviour, making it useful; the authors introduce and release it themselves, making it original; and it is accompanied by an arXiv paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mind-the-gap-text-safety-does-not-transfer-to-tool-call-safety-in-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.16943"
+  },
+  "name": "Mind the GAP: Text Safety Does Not Transfer to Tool-Call Safety in LLM Agents",
+  "source": {
+    "published": "2026-02-18"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

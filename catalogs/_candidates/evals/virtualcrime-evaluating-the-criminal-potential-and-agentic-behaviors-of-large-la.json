@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page links to code/data/media associated with the release; useful is true because it is a safety benchmark measuring agentic misuse and criminal behaviour; original is true because the page describes the authors' own framework and tasks; credible is true because it…",
+  "catalog": "evals",
+  "details": {},
+  "id": "virtualcrime-evaluating-the-criminal-potential-and-agentic-behaviors-of-large-la",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.13981"
+  },
+  "name": "VirtualCrime: Evaluating the Criminal Potential and Agentic Behaviors of Large Language Models via Sandbox Simulation",
+  "source": {
+    "published": "2026-01-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

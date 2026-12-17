@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available as .joblib probe files (usable); it is a linear probe for LLM internal activations designed for routing and calibration (useful); it is the authors' own release linked to their paper (original); and it is backed by an arXiv paper accepted at COLM 2026 (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "coffeegitta-pika-probes",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.09924",
+    "Weights": "https://huggingface.co/CoffeeGitta/pika-probes"
+  },
+  "name": "CoffeeGitta/pika-probes",
+  "source": {
+    "published": "2026-02-12"
+  },
+  "tags": [
+    "pika",
+    "joblib",
+    "probe",
+    "difficulty-prediction",
+    "routing",
+    "llm-routing"
+  ],
+  "tier": "candidate"
+}

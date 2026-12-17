@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces JAM-Bench, a public benchmark for evaluating LLM jailbreaks against moderation guardrails, authored by the paper's writers, and the arXiv preprint itself serves as the credible source.",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-05-jailbreaking-large-language-models-against-moderation-guardrails-via-cip",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.20413"
+  },
+  "name": "2024.05 Jailbreaking Large Language Models Against Moderation Guardrails via Cipher Characters (JAM) NeurIPS'24 link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

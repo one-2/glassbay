@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page introduces a public dataset of 6,448 multimodal prompts for evaluating cultural and legal safety risks in VLMs, authored by the researchers themselves, and accompanied by an arXiv paper describing the benchmark and its evaluation framework.",
+  "catalog": "evals",
+  "details": {},
+  "id": "pluralis-v0-1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.06196"
+  },
+  "name": "Pluralis v0.1",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

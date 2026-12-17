@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, explicitly designed for safety evaluation and bias/hate speech detection in LLMs, is an original release by the authors, and is accompanied by a peer-reviewed LREC 2026 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "akcit-toxsyn-pt",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AKCIT/ToxSyn-PT"
+  },
+  "name": "AKCIT/ToxSyn-PT",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Safety & Alignment"
+  ],
+  "tier": "candidate"
+}

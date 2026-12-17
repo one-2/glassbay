@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces jailflipbench, a safety benchmark for LLMs, making it useful and credible; the authors are the makers, so it is original; the paper describes a public benchmark release, making it usable.",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-08-beyond-jailbreaks-revealing-stealthier-and-broader-llm-security-risks-st",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.07402"
+  },
+  "name": "2025.08 Beyond Jailbreaks: Revealing Stealthier and Broader LLM Security Risks Stemming from Alignment Failures arXiv link link",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

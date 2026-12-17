@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly introduces a modular classification of agent failure modes (useful), is authored by the researchers who created the taxonomy (original), and is an arXiv paper by the authors (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "where-llm-agents-fail-and-how-they-can-learn-from-failures",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.25370"
+  },
+  "name": "Where LLM Agents Fail and How They can Learn From Failures",
+  "source": {
+    "published": "2025-09-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

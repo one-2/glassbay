@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly hosted on Hugging Face and GitHub (usable); it is explicitly designed as an AI safety and alignment benchmark measuring collusion and reporting behaviour (useful); it is the authors' own hackathon release with no indication of being a mirror or variant of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "harmanjs-whistleblower-or-accomplice-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/harmanjs/whistleblower-or-accomplice-data"
+  },
+  "name": "harmanjs/whistleblower-or-accomplice-data",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

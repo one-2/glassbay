@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper introduces a public benchmark environment with code/data implied by the benchmark release; useful is true because it runs multiple LLM agents together in a social deduction game to study deception, negotiation, and coordination; original is true because the authors…",
+  "catalog": "environments",
+  "details": {},
+  "id": "avalonbench-evaluating-llms-playing-the-game-of-avalon",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.05036"
+  },
+  "name": "AvalonBench: Evaluating LLMs Playing the Game of Avalon",
+  "source": {
+    "published": "2023-10-08"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

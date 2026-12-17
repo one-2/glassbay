@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents the 'veganribs' benchmark for measuring LLM security steerability against jailbreaks, making it a public, safety-focused eval by its authors with a direct paper link.",
+  "catalog": "evals",
+  "details": {},
+  "id": "securitysteerability",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.19521"
+  },
+  "name": "SecuritySteerability",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

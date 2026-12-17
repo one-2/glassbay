@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly provides a dataset and demo (usable), focuses on benchmarking gender hiring bias in LLMs (useful), is the authors' own framework release (original), and is published as an arXiv/EMNLP paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "jobfair",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.15484"
+  },
+  "name": "JobFair",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states code is available, useful is true because it targets LLM internal representations and probes, original is true because the authors claim the release, and credible is true because it is an arXiv paper accepted to EMNLP 2026.",
+  "catalog": "interp",
+  "details": {},
+  "id": "how-do-linear-probes-emerge-a-circuit-tracing-framework-with-concept-targeted-at",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.27510"
+  },
+  "name": "How Do Linear Probes Emerge? A Circuit-Tracing Framework with Concept-Targeted Attribution",
+  "source": {
+    "published": "2026-08-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face repository is publicly accessible with weights and code, making it usable. Its purpose is to measure deception in language models, fitting the safety/alignment eval scope. It is an original release by the AlignmentResearch group, not a mirror or variant of a listed entry. It comes…",
+  "catalog": "evals",
+  "details": {},
+  "id": "alignmentresearch-diverse-deception-probe-olmo-3-7b-think",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/AlignmentResearch/diverse-deception-probe-olmo-3-7b-think"
+  },
+  "name": "AlignmentResearch/diverse-deception-probe-olmo-3-7b-think",
+  "source": {
+    "published": "2026-03-18"
+  },
+  "tags": [
+    "Diverse Deception Probes"
+  ],
+  "tier": "candidate"
+}

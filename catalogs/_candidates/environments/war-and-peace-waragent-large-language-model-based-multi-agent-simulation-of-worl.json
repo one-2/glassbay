@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code and data are publicly available; useful is yes because it is a multi-agent LLM simulation environment for studying international conflict behaviour; original is yes because the page describes the authors' own proposed system and release; credible",
+  "catalog": "environments",
+  "details": {},
+  "id": "war-and-peace-waragent-large-language-model-based-multi-agent-simulation-of-worl",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.17227"
+  },
+  "name": "War and Peace (WarAgent): Large Language Model-based Multi-Agent Simulation of World Wars",
+  "source": {
+    "published": "2023-11-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

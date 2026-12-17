@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to a HuggingFace dataset release (usable), the dataset is designed for evaluating language models on hate speech detection (useful), it is the authors' own creation and not a subset of a listed entry (original), and it is accompanied by an arXiv paper authored by the dataset…",
+  "catalog": "evals",
+  "details": {},
+  "id": "lahm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2304.00913"
+  },
+  "name": "LAHM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

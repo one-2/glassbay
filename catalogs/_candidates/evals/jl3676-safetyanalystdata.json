@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with load code, its primary purpose is LLM safety moderation and evaluation, it is the authors' own release as indicated by the dataset card and citation, and it is supported by the cited arXiv paper 2410.16665 written by the dataset authors.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jl3676-safetyanalystdata",
+  "license": "odc-by",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jl3676/SafetyAnalystData",
+    "Paper": "https://arxiv.org/abs/2406.17864"
+  },
+  "name": "jl3676/SafetyAnalystData",
+  "source": {
+    "published": "2024-10-16"
+  },
+  "tags": [
+    "safe",
+    "safety",
+    "ai-safety",
+    "llm",
+    "lm",
+    "moderation"
+  ],
+  "tier": "candidate"
+}

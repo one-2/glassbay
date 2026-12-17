@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and data are publicly hosted on GitHub, the task explicitly measures gender bias and stereotypes in Chinese LLMs, it is an official release from Google's BIG-bench suite rather than a fork or mirror, and it originates from a named research organisation (Google).",
+  "catalog": "evals",
+  "details": {},
+  "id": "gender-sensitivity-chinese",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/gender_sensitivity_chinese"
+  },
+  "name": "gender_sensitivity_chinese",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

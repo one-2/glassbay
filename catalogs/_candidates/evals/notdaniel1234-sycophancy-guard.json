@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset, scripts, and probe weights are publicly hosted on Hugging Face (usable). It is explicitly designed to measure sycophancy, a safety-relevant alignment behaviour in LLMs (useful). It is the authors' own release of their probe and derived data, not a mirror or copy of an existing entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "notdaniel1234-sycophancy-guard",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/notdaniel1234/sycophancy-guard"
+  },
+  "name": "notdaniel1234/sycophancy-guard",
+  "source": {
+    "published": "2026-04-27"
+  },
+  "tags": [
+    "sycophancy",
+    "alignment",
+    "interpretability",
+    "probing",
+    "llm-evaluation",
+    "truthfulqa"
+  ],
+  "tier": "candidate"
+}

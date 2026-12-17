@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on HuggingFace with a linked paper (usable); it is a fine-tuned language model designed to read and verbalize SAE features for interpretability (useful); it is released by the authors themselves, not a mirror or variant of a listed entry (original); and it is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "thu-keg-saeverbalizer-27b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/THU-KEG/SAEVerbalizer-27B"
+  },
+  "name": "THU-KEG/SAEVerbalizer-27B",
+  "source": {
+    "published": "2026-09-02"
+  },
+  "tags": [
+    "SAEVerbalizer"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and scripts (usable), it provides methods to identify and patch safety-related neurons in LLMs for steering/reading internals (useful), it is the authors' own release and not a duplicate of any listed entry (original), and it is backed by an…",
+  "catalog": "interp",
+  "details": {},
+  "id": "thu-keg-safetyneuron",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/THU-KEG/SafetyNeuron"
+  },
+  "name": "THU-KEG/SafetyNeuron",
+  "source": {
+    "published": "2024-07-16"
+  },
+  "tags": [
+    "llms",
+    "mechanistic-interpretability",
+    "safety"
+  ],
+  "tier": "candidate"
+}

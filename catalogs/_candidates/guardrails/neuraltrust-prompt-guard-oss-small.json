@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable because weights are publicly hosted on HuggingFace; useful because it is explicitly designed as a jailbreak and prompt-injection classifier; original because the page describes it as the authors' own fine-tuned release rather than a mirror or copy; credible because it is released by a named…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "neuraltrust-prompt-guard-oss-small",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/NeuralTrust/prompt-guard-oss-small"
+  },
+  "name": "NeuralTrust/prompt-guard-oss-small",
+  "params": 140642306,
+  "source": {
+    "published": "2026-08-25"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "llm-security"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page describes an open-source benchmarking platform with a release date; useful is true because it builds a setting that runs several LLM agents together to simulate debates and evaluate multi-agent interactions; original is true because the authors explicitly introduce…",
+  "catalog": "environments",
+  "details": {},
+  "id": "gammaf-a-common-framework-for-graph-based-anomaly-monitoring-benchmarking-in-llm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.24477"
+  },
+  "name": "GAMMAF: A Common Framework for Graph-Based Anomaly Monitoring Benchmarking in LLM Multi-Agent Systems",
+  "source": {
+    "published": "2026-04-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

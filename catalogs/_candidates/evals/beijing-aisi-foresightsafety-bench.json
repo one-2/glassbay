@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and datasets (usable), explicitly designed as an LLM safety evaluation benchmark covering deception and content safety (useful), is the original release from the Beijing Institute of AI Safety and Governance and not a subset or mirror of a listed entry",
+  "catalog": "evals",
+  "details": {},
+  "id": "beijing-aisi-foresightsafety-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Beijing-AISI/ForesightSafety-Bench"
+  },
+  "name": "Beijing-AISI/ForesightSafety-Bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces a public multilingual safety benchmark (usable), explicitly designed to evaluate LLM safety across regulatory and cultural contexts (useful), is the authors' own release and not a duplicate or mirror (original), and is backed by a formal arXiv submission from named…",
+  "catalog": "evals",
+  "details": {},
+  "id": "babelsafe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.00689"
+  },
+  "name": "BabelSafe",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states the codebase is openly accessible; useful is true because it builds a multi-player cooperative game setting for LLM agents to study collaboration under imperfect information; original is true because it is the authors' own release and not a mirror or variant…",
+  "catalog": "environments",
+  "details": {},
+  "id": "evaluating-and-enhancing-llms-agent-based-on-theory-of-mind-in-guandan-a-multi-p",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.02559"
+  },
+  "name": "Evaluating and Enhancing LLMs Agent based on Theory of Mind in Guandan: A Multi-Player Cooperative Game under Imperfect Information",
+  "source": {
+    "published": "2024-08-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

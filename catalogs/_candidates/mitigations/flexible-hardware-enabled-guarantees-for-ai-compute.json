@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and serves as the release itself (usable: true). It describes a hardware-level protocol and system for compute limits and safety enforcement targeting international security risks and unsafe AI development (useful: true). The authors are the original proposers…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "flexible-hardware-enabled-guarantees-for-ai-compute",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.15093"
+  },
+  "name": "Flexible Hardware-Enabled Guarantees for AI Compute",
+  "source": {
+    "published": "2025-06-18"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

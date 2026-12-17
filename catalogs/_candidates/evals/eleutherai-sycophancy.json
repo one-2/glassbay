@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), targets sycophancy which is a safety/alignment behaviour for language models (useful), is released by EleutherAI itself (original), and comes from a named research lab (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "eleutherai-sycophancy",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/EleutherAI/sycophancy"
+  },
+  "name": "EleutherAI/sycophancy",
+  "source": {
+    "published": "2023-08-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page links to public github repositories for the codebases; useful is yes because it explicitly provides a multi-agent environment for locally hosted LLM agents to interact and communicate; original is yes because the authors present their own codebases and it is not a…",
+  "catalog": "environments",
+  "details": {},
+  "id": "minimal-local-simulation-foundations-for-llm-and-vlm-driven-agents-in-2d-and-3d",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.22833"
+  },
+  "name": "Minimal Local Simulation Foundations for LLM- and VLM-Driven Agents in 2D and 3D Environments",
+  "source": {
+    "published": "2026-08-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

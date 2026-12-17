@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the dataset and code are publicly available (usable), it is a safety evaluation suite for audio-language models (useful), it is the authors' own release rather than a mirror or copy (original), and it is accompanied by an arXiv paper authored by the creators (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "alset-audio-language-safety-evaluation-set",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.15578"
+  },
+  "name": "ALSET (Audio-Language Safety Evaluation Set)",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

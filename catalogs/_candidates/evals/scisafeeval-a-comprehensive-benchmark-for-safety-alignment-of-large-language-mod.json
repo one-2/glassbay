@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a benchmark paper by the authors themselves (original, credible), explicitly focused on safety alignment and jailbreak testing for LLMs (useful), and as a published benchmark it implies a public release (usable).",
+  "catalog": "evals",
+  "details": {},
+  "id": "scisafeeval-a-comprehensive-benchmark-for-safety-alignment-of-large-language-mod",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.03769"
+  },
+  "name": "SciSafeEval: A Comprehensive Benchmark for Safety Alignment of Large Language Models in Scientific Tasks",
+  "source": {
+    "published": "2024-10-02"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

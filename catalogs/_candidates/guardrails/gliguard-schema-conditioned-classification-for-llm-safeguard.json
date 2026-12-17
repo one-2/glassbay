@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page and arXiv paper confirm public weights and code (usable), the model is explicitly a classifier for LLM prompt/response safety, jailbreaks, and toxicity (useful), it is a direct release by the fastino team/author without being a fork or variant of a listed entry (original), and",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "gliguard-schema-conditioned-classification-for-llm-safeguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/fastino-ai/GLiGuard",
+    "Paper": "https://arxiv.org/abs/2605.07982",
+    "Weights": "https://huggingface.co/fastino/gliguard-LLMGuardrails-300M"
+  },
+  "name": "GLiGuard: Schema-Conditioned Classification for LLM Safeguard",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

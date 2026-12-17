@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available on GitHub (usable), it is a framework designed to build and orchestrate multi-agent systems with LLMs (useful), it is the original release by the `trpc-group` organisation (original), and it comes from a named technical organisation without requiring a paper…",
+  "catalog": "environments",
+  "details": {},
+  "id": "trpc-group-trpc-agent-go",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/trpc-group/trpc-agent-go"
+  },
+  "name": "trpc-group/trpc-agent-go",
+  "source": {
+    "published": "2025-05-14"
+  },
+  "tags": [
+    "a2a",
+    "a2a-protocol",
+    "ag-ui",
+    "agent",
+    "agent-framework",
+    "ai"
+  ],
+  "tier": "candidate"
+}

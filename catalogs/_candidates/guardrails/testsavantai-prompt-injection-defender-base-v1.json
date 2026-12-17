@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: weights are publicly available on Hugging Face; useful: explicitly designed as a classifier for prompt injection and jailbreak attacks on LLMs; original: a separate release by testsavantai (v1), not a mirror or copy of the listed v0; credible: the page links to a technical paper written by…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "testsavantai-prompt-injection-defender-base-v1",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/testsavantai/prompt-injection-defender-base-v1"
+  },
+  "name": "testsavantai/prompt-injection-defender-base-v1",
+  "params": 184423682,
+  "source": {
+    "published": "2025-05-10"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "deberta-v2",
+    "text-classification",
+    "ai-safety",
+    "prompt-injection-defender"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly states the models are released as open weights (usable), focuses on multilingual prompt safety and constitutional classification for AI (useful), is authored and released by the researchers themselves without being a fork or variant of a listed entry (original), and is…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "haloguard-1-0-an-open-weights-constitutional-classifier-for-multilingual-ai-safe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.02079"
+  },
+  "name": "HaloGuard 1.0: An Open Weights Constitutional Classifier for Multilingual AI Safety",
+  "source": {
+    "published": "2026-07-02"
+  },
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

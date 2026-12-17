@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and paper are publicly available (usable), it is a jailbreak benchmark for LLMs measuring safety vulnerabilities (useful), it is released by the authors themselves (original), and it is accompanied by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "tmlr-group-deepinception",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/tmlr-group/DeepInception",
+    "Paper": "https://arxiv.org/abs/2311.03191"
+  },
+  "name": "tmlr-group/DeepInception",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

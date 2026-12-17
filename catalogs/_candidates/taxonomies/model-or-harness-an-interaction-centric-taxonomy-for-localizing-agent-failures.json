@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv preprint is publicly available (usable), explicitly presents a structured taxonomy of 41 agent failure modes for AI safety/repair planning (useful), is authored by the researchers who created it (original), and is backed by a formal arXiv paper (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "model-or-harness-an-interaction-centric-taxonomy-for-localizing-agent-failures",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.28802"
+  },
+  "name": "Model or Harness? An Interaction-Centric Taxonomy for Localizing Agent Failures",
+  "source": {
+    "published": "2026-07-30"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

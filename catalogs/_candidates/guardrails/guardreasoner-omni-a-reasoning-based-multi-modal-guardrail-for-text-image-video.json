@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page and arXiv preprint confirm public weights and a dedicated safety paper by the same authors, establishing it as a usable, original, and credible guardrail for LLM/agent safety moderation.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "guardreasoner-omni-a-reasoning-based-multi-modal-guardrail-for-text-image-video",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.03328",
+    "Weights": "https://huggingface.co/zhu-thu-22/GuardReasoner-Omni-3B"
+  },
+  "name": "GuardReasoner-Omni: A Reasoning-based Multi-modal Guardrail for Text, Image, Video, and Audio",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

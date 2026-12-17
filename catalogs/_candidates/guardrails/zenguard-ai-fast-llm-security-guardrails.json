@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page provides a public pip package and API integration instructions; useful is yes because its main purpose is detecting prompt injection, jailbreaks, PII, and unsafe topics for AI agents; original is yes because the repository is owned and released by ZenGuard-AI itself…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "zenguard-ai-fast-llm-security-guardrails",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ZenGuard-AI/fast-llm-security-guardrails"
+  },
+  "name": "ZenGuard-AI/fast-llm-security-guardrails",
+  "source": {
+    "published": "2024-03-11"
+  },
+  "tags": [
+    "agentic-ai",
+    "ai-agent",
+    "ai-agents",
+    "ai-runtime",
+    "cx-agent",
+    "llm-guard"
+  ],
+  "tier": "candidate"
+}

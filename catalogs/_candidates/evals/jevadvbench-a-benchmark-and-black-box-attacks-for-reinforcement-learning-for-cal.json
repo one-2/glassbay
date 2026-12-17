@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page links to associated code/data and project pages indicating a public release; useful is true because it is a jailbreak/adversarial robustness benchmark designed to measure safety-relevant decision-flipping risks in AI models; original is true because the authors",
+  "catalog": "evals",
+  "details": {},
+  "id": "jevadvbench-a-benchmark-and-black-box-attacks-for-reinforcement-learning-for-cal",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.31142"
+  },
+  "name": "JevAdvBench: A Benchmark and Black-Box Attacks for Reinforcement Learning for Calibrated Decisions Models",
+  "source": {
+    "published": "2026-09-25"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

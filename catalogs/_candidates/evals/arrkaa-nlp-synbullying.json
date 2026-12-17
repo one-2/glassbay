@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face and linked to an arXiv paper (usable); it is designed for benchmarking and evaluating models on cyberbullying detection, a safety-relevant capability (useful); it is the authors' own release (original); and it is accompanied by a peer-reviewed paper",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "arrkaa-nlp-synbullying",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/arrkaa-NLP/SynBullying",
+    "Paper": "https://arxiv.org/abs/2511.11599"
+  },
+  "name": "arrkaa-NLP/SynBullying",
+  "source": {
+    "published": "2026-02-28"
+  },
+  "tags": [
+    "cyberbullying",
+    "cyberbully-detection",
+    "hate-speech",
+    "dialogue",
+    "synthetic",
+    "multi-label"
+  ],
+  "tier": "candidate"
+}

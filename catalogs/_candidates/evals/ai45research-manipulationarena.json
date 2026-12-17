@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, it is explicitly designed as an alignment/agent safety benchmark for scoring goal manipulation and red-teaming, it is the authors' own release from AI45Research, and it comes from a named research lab (AI45Lab/AI45Research) with a referenced…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "ai45research-manipulationarena",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AI45Research/ManipulationArena"
+  },
+  "name": "AI45Research/ManipulationArena",
+  "source": {
+    "published": "2026-11-30"
+  },
+  "tags": [
+    "agent-safety",
+    "agentdog",
+    "benchmark",
+    "long-horizon",
+    "red-teaming",
+    "goal-manipulation"
+  ],
+  "tier": "candidate"
+}

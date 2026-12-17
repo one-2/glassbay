@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo and arXiv paper are publicly available (usable), it provides a red-team/jailbreak benchmark for LLM safety evaluation (useful), it is the official repository by the paper's authors (original), and it is backed by an ACL 2024 paper from university researchers (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "uw-nsl-artprompt",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/uw-nsl/ArtPrompt",
+    "Paper": "https://arxiv.org/abs/2402.11753"
+  },
+  "name": "uw-nsl/ArtPrompt",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

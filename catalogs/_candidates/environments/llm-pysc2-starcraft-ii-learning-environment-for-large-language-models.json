@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: The arXiv paper itself serves as the public release artefact. Useful: The environment is explicitly designed to run multiple LLM agents in StarCraft II for studying multi-agent collaboration and decision-making. Original: The authors state 'we propose the llm-pysc2 environment', indicating…",
+  "catalog": "environments",
+  "details": {},
+  "id": "llm-pysc2-starcraft-ii-learning-environment-for-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.05348"
+  },
+  "name": "LLM-PySC2: Starcraft II learning environment for Large Language Models",
+  "source": {
+    "published": "2024-11-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

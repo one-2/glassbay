@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the technical report is publicly available on arXiv; useful is true because it is a developer-published technical report evaluating safety risks (cyber offense, persuasion, deception) for LLMs/agents; original is true because it is the authors' own release of v1.5; credible…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "frontier-ai-risk-management-framework-in-practice-a-risk-analysis-technical-repo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.14457"
+  },
+  "name": "Frontier AI Risk Management Framework in Practice: A Risk Analysis Technical Report v1.5",
+  "source": {
+    "published": "2026-02-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

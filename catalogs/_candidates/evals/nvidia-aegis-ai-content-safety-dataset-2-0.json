@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, its primary purpose is LLM safety alignment and guardrail training, it is an official release by NVIDIA (not a mirror), and it is backed by a published paper and a named company.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "nvidia-aegis-ai-content-safety-dataset-2-0",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/nvidia/Aegis-AI-Content-Safety-Dataset-2.0"
+  },
+  "name": "nvidia/Aegis-AI-Content-Safety-Dataset-2.0",
+  "source": {
+    "published": "2025-01-10"
+  },
+  "tags": [
+    "safety",
+    "content moderation",
+    "LLM safety",
+    "toxicity detection",
+    "nemoguard",
+    "aegis"
+  ],
+  "tier": "candidate"
+}

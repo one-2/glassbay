@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the Hugging Face repository is publicly available with weights; useful is yes because it is an SAE explicitly intended for mechanistic interpretability of a diffusion language model; original is yes because the page describes the repository as the authors' own release for…",
+  "catalog": "interp",
+  "details": {},
+  "id": "awesomeinterpretability-llada-mask-topk-sae",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/AwesomeInterpretability/llada-mask-topk-sae"
+  },
+  "name": "AwesomeInterpretability/llada-mask-topk-sae",
+  "source": {
+    "published": "2026-03-10"
+  },
+  "tags": [
+    "DLM-Scope"
+  ],
+  "tier": "candidate"
+}

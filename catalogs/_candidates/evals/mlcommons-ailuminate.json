@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository publicly hosts prompt datasets and evaluation code (usable), it is explicitly designed as a safety benchmark for chat systems across hazard categories (useful), it is the official release from MLCommons and not a mirror or variant of a listed entry (original), and it is produced by a",
+  "catalog": "evals",
+  "details": {},
+  "id": "mlcommons-ailuminate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/mlcommons/ailuminate"
+  },
+  "name": "mlcommons/ailuminate",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

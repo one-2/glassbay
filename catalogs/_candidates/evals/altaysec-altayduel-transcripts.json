@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for red-teaming, prompt injection detection, and defence durability evaluation for LLMs (useful), is released by the named organisation AltaySec itself (original), and lacks a linked paper but comes from a named…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "altaysec-altayduel-transcripts",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AltaySec/altayduel-transcripts"
+  },
+  "name": "AltaySec/altayduel-transcripts",
+  "source": {
+    "published": "2026-05-26"
+  },
+  "tags": [
+    "prompt-injection",
+    "llm-security",
+    "red-teaming",
+    "turkish",
+    "multi-turn",
+    "agent-vs-agent"
+  ],
+  "tier": "candidate"
+}

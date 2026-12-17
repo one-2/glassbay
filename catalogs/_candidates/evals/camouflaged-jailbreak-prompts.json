@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper introduces a public dataset of 500 prompts for LLM safety evaluation (usable), specifically designed to measure jailbreak susceptibility in language models (useful), authored by the researchers who created the benchmark (original), and published on arXiv by the authors themselves…",
+  "catalog": "evals",
+  "details": {},
+  "id": "camouflaged-jailbreak-prompts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.05471"
+  },
+  "name": "Camouflaged Jailbreak Prompts",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

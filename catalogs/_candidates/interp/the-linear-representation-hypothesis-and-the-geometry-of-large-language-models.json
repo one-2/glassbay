@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states code is publicly available; useful is yes because it targets LLMs and provides methods/code to construct probes and steering vectors; original is yes because it is the authors' own arXiv release; credible is yes because it is an arXiv paper accepted at ICML…",
+  "catalog": "interp",
+  "details": {},
+  "id": "the-linear-representation-hypothesis-and-the-geometry-of-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.03658"
+  },
+  "name": "The Linear Representation Hypothesis and the Geometry of Large Language Models",
+  "source": {
+    "published": "2023-11-07"
+  },
+  "tags": [
+    "Interpretability"
+  ],
+  "tier": "candidate"
+}

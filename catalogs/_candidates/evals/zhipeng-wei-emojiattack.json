@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and datasets (usable), it provides jailbreak prompts and harmful response sets to evaluate judge LLM safety detection (useful), it is the authors' own release of their method (original), and it is accompanied by an ICML 2025 paper by the same authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "zhipeng-wei-emojiattack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/zhipeng-wei/EmojiAttack",
+    "Paper": "https://arxiv.org/abs/2411.01077"
+  },
+  "name": "zhipeng-wei/EmojiAttack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

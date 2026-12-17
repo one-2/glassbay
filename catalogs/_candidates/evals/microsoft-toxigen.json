@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on GitHub and HuggingFace (usable); it is a safety dataset of implicitly toxic sentences for evaluating or training toxicity detection in language models (useful); it is the official Microsoft release with no indication of being a mirror or variant…",
+  "catalog": "evals",
+  "details": {},
+  "id": "microsoft-toxigen",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/microsoft/ToxiGen"
+  },
+  "name": "microsoft/ToxiGen",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly links to public code and simulation files; useful is yes because it provides a runnable toolchain to run several LLM-driven agents in a NetLogo swarm intelligence setting; original is yes because the authors state they provide the code and it is not a copy…",
+  "catalog": "environments",
+  "details": {},
+  "id": "multi-agent-systems-powered-by-large-language-models-applications-in-swarm-intel",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.03800"
+  },
+  "name": "Multi-agent systems powered by large language models: applications in swarm intelligence",
+  "source": {
+    "published": "2025-05-21"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

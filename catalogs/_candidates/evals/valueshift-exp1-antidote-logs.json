@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), provides safety evaluation logs measuring harmful compliance and refusal rates for language models (useful), is released by the ValueShift account describing its own experiment (original), and comes from a named research project/group…",
+  "catalog": "evals",
+  "details": {},
+  "id": "valueshift-exp1-antidote-logs",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ValueShift/exp1-antidote-logs"
+  },
+  "name": "ValueShift/exp1-antidote-logs",
+  "source": {
+    "published": "2026-11-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

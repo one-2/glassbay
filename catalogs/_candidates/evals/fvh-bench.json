@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper introduces a public dataset of 669 prompts for evaluating image generators (usable); its main purpose is safety evaluation of harmful visual functions rather than capability measurement (useful); it is the authors' own benchmark release (original); and it is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "fvh-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.37722"
+  },
+  "name": "FVH-Bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

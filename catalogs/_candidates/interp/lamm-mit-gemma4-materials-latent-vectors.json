@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the HuggingFace dataset page publicly hosts .npz files with extracted latent states; useful is yes because the archive's explicit purpose is reading and steering language model representations for mechanistic interpretability; original is yes because the lamm-mit account is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "lamm-mit-gemma4-materials-latent-vectors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/lamm-mit/gemma4-materials-latent-vectors"
+  },
+  "name": "lamm-mit/gemma4-materials-latent-vectors",
+  "source": {
+    "published": "2026-07-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

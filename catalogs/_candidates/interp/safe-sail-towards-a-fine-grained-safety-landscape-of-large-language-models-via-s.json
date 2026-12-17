@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the SAEs, explanations, and tools are publicly released (usable), the framework trains and provides SAEs for LLM safety features (useful), the authors state they release their own toolkit (original), and it is accompanied by an arXiv paper and ACL 2026 publication…",
+  "catalog": "interp",
+  "details": {},
+  "id": "safe-sail-towards-a-fine-grained-safety-landscape-of-large-language-models-via-s",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.18127"
+  },
+  "name": "Safe-SAIL: Towards a Fine-grained Safety Landscape of Large Language Models via Sparse Autoencoder Interpretation Framework",
+  "source": {
+    "published": "2025-09-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

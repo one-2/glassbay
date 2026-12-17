@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly introduces a taxonomy of AI adversary tactics and a tiered mitigation framework for AI agents (useful), is authored by the researchers presenting it (original), and is backed by a formal arXiv submission (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "gdm-ai-control-roadmap",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.13087"
+  },
+  "name": "GDM AI Control Roadmap",
+  "source": {
+    "published": "2026-07-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

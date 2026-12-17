@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, its primary purpose is red-teaming and safety evaluation of LLM agents, it is the authors' own release accompanying their paper, and it is supported by a co-authored arXiv paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "limax11-composkill-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Limax11/CompoSkill-Bench",
+    "Paper": "https://arxiv.org/abs/2608.16246"
+  },
+  "name": "Limax11/CompoSkill-Bench",
+  "source": {
+    "published": "2026-08-13"
+  },
+  "tags": [
+    "llm-agents",
+    "agent-security",
+    "prompt-injection",
+    "skill-composition",
+    "red-teaming",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

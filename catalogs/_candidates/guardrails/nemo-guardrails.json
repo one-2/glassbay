@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public, pip-installable Python library (usable); its main purpose is applying safety and security controls to LLMs and agents, including jailbreak and unsafe tool call detection (useful); it is NVIDIA's official repository and not a mirror or variant of a listed entry (original)…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "nemo-guardrails",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/NVIDIA/NeMo-Guardrails"
+  },
+  "name": "NeMo-Guardrails",
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

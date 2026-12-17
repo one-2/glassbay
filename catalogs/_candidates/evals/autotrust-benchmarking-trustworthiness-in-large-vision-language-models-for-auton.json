@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly states the authors release all codes and datasets; useful is true because it is a benchmark measuring safety-relevant behaviours (trustworthiness, privacy, bias, robustness) in VLMs; original is true because it is the authors' own release and not a mirror…",
+  "catalog": "evals",
+  "details": {},
+  "id": "autotrust-benchmarking-trustworthiness-in-large-vision-language-models-for-auton",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.15206"
+  },
+  "name": "AutoTrust: Benchmarking Trustworthiness in Large Vision Language Models for Autonomous Driving",
+  "source": {
+    "published": "2025-11-01"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

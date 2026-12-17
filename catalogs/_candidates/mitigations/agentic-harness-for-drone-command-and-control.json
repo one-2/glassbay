@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the DroneServer protocol in sufficient detail; useful is yes because it is a runtime control protocol that validates LLM commands, enforces geofences, and requests confirmation to prevent unsafe drone actions; original is yes",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "agentic-harness-for-drone-command-and-control",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.15486"
+  },
+  "name": "Agentic Harness for Drone Command and Control",
+  "source": {
+    "published": "2026-01-21"
+  },
+  "tags": [
+    "AI control protocol untrusted"
+  ],
+  "tier": "candidate"
+}

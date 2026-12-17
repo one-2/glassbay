@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly links to public code and resources; useful is yes because it is a benchmark measuring safety, fairness, privacy, and robustness in MLLMs rather than pure capability; original is yes because the authors state they establish and release the benchmark and…",
+  "catalog": "evals",
+  "details": {},
+  "id": "multitrust-a-comprehensive-benchmark-towards-trustworthy-multimodal-large-langua",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/586640cda3db2dc77349013dcefee456-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "name": "MultiTrust: A Comprehensive Benchmark Towards Trustworthy Multimodal Large Language Models",
+  "source": {
+    "published": "2024-12-01"
+  },
+  "tags": [
+    "NeurIPS 2024 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

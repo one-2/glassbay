@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available; useful is true because it explicitly presents a taxonomy and systematization of AI agent risks, failure modes, and attack vectors; original is true because it is the authors' own research release; credible is true because it is an arXiv…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "trading-agents-or-market-crashers-dissecting-robustness-and-security-failures-in",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.19705"
+  },
+  "name": "Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes",
+  "source": {
+    "published": "2026-09-17"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

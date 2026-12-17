@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to a public code repository for CLiMRS, making it usable. It explicitly runs multiple LLM agents together for cooperative negotiation, matching the scope. The code and framework are presented by the paper's authors as their own work. The arXiv paper itself serves as the required…",
+  "catalog": "environments",
+  "details": {},
+  "id": "leveraging-adaptive-group-negotiation-for-heterogeneous-multi-robot-collaboratio",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.06967"
+  },
+  "name": "Leveraging Adaptive Group Negotiation for Heterogeneous Multi-Robot Collaboration with Large Language Models",
+  "source": {
+    "published": "2025-12-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states the models are released under Apache 2.0 for public use; useful is true because it is a developer-published technical report for LLM safety guardrails that explicitly reports safety benchmark evaluations and opens publicly on arXiv; original is true because it",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "qwen3guard-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.14276"
+  },
+  "name": "Qwen3Guard Technical Report",
+  "source": {
+    "published": "2025-10-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

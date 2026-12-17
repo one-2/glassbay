@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a publicly deployed API for toxicity detection (usable), its primary function is classifying toxic content which fits the scope (useful), it is the authors' own release from Google Jigsaw and not a variant of a listed entry (original), and it is backed by an arXiv paper by the…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "22-02-toxicity-detection-api-perspective-api-link-paper",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2202.11176"
+  },
+  "name": "22.02 Toxicity Detection API Perspective API link paper",
+  "tags": [
+    "ydyjya/Awesome-LLM-Safety"
+  ],
+  "tier": "candidate"
+}

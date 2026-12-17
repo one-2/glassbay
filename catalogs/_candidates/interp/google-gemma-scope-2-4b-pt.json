@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo is publicly hosted with weights and usage code (usable), explicitly targets language model internals via SAEs and transcoders (useful), is released by Google/DeepMind themselves (original), and links to an official technical paper from the same group (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "google-gemma-scope-2-4b-pt",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/google/gemma-scope-2-4b-pt"
+  },
+  "name": "google/gemma-scope-2-4b-pt",
+  "source": {
+    "published": "2026-01-09"
+  },
+  "tags": [
+    "SAE Benchmarks, Datasets & Models"
+  ],
+  "tier": "candidate"
+}

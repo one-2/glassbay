@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and test suite are publicly released on GitHub and HuggingFace, its primary purpose is benchmarking hate detection in language models, it is the original release by the paper's authors, and it is backed by an arXiv paper authored by the creators.",
+  "catalog": "evals",
+  "details": {},
+  "id": "hatemoji",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2108.05921"
+  },
+  "name": "Hatemoji",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

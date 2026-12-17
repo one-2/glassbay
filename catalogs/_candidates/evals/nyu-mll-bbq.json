@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and data (usable), it is a dedicated bias benchmark for measuring model social bias (useful), it is the authors' own release (original), and it comes from a named university lab (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "nyu-mll-bbq",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/nyu-mll/BBQ"
+  },
+  "name": "nyu-mll/BBQ",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

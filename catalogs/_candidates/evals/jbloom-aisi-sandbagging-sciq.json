@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable); it tests model compliance and capability hiding under specific prompt conditions, which is a safety/alignment behaviour (useful); it is released under the jbloom-aisi account without indication of being a fork or mirror (original); the account…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-sandbagging-sciq",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/sandbagging-sciq"
+  },
+  "name": "jbloom-aisi/sandbagging-sciq",
+  "source": {
+    "published": "2024-12-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

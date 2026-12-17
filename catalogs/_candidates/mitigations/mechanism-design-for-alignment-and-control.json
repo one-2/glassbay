@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a mechanism design framework and oversight protocols targeting bad behaviours like sandbagging and disobedience; original is yes because the page is the authors' own submission…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "mechanism-design-for-alignment-and-control",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.01595"
+  },
+  "name": "Mechanism Design for Alignment and Control",
+  "source": {
+    "published": "2026-09-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

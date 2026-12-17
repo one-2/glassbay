@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a launched system card for a publicly available model (usable); it is published by OpenAI, reports multiple safety evaluations like jailbreak and refusal tests, and is accessible via a public HTTPS link (useful); it is OpenAI's own release and not a mirror or variant of a listed…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "openai-o3-mini-system-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://cdn.openai.com/o3-mini-system-card-feb10.pdf"
+  },
+  "name": "OpenAI o3-mini System Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

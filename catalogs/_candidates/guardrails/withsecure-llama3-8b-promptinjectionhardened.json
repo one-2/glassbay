@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace page publicly hosts the weights (usable), it is explicitly designed to block/ignore prompt injection attacks in LLM inputs (useful), it is a direct release from WithSecure Labs rather than a third-party mirror (original), and it is backed by a named company lab and a linked…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "withsecure-llama3-8b-promptinjectionhardened",
+  "license": "llama3",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/withsecure/Llama3-8B-PromptInjectionHardened"
+  },
+  "name": "withsecure/Llama3-8B-PromptInjectionHardened",
+  "params": 8030261248,
+  "source": {
+    "published": "2024-08-28"
+  },
+  "tags": [
+    "safetensors",
+    "llama"
+  ],
+  "tier": "candidate"
+}

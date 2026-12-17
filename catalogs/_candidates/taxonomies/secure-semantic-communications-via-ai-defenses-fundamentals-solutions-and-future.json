@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it explicitly presents a structured taxonomy of AI security failure modes and attack surfaces; original is yes because the authors are the creators of this specific taxonomy and paper…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "secure-semantic-communications-via-ai-defenses-fundamentals-solutions-and-future",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.22134"
+  },
+  "name": "Secure Semantic Communications via AI Defenses: Fundamentals, Solutions, and Future Directions",
+  "source": {
+    "published": "2026-02-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

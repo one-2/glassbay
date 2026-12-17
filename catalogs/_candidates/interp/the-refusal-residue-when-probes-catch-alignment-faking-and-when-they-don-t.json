@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the authors publicly release code and a toolkit; useful is true because it targets language model alignment and interpretability probes; original is true because the author explicitly states 'we release'; credible is true because it is accompanied by an arXiv paper authored…",
+  "catalog": "interp",
+  "details": {},
+  "id": "the-refusal-residue-when-probes-catch-alignment-faking-and-when-they-don-t",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.13346"
+  },
+  "name": "The Refusal Residue: When Probes Catch Alignment Faking and When They Don't",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

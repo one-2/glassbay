@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), describes a runtime control protocol (resampling/retrying) targeting adversarial model behaviour (useful), is authored by the researchers who conducted the study (original), and is backed by a public arXiv paper (credible).",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "retrying-vs-resampling-in-ai-control",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.26047"
+  },
+  "name": "Retrying vs Resampling in AI Control",
+  "source": {
+    "published": "2026-05-25"
+  },
+  "tags": [
+    "AI control protocol untrusted"
+  ],
+  "tier": "candidate"
+}

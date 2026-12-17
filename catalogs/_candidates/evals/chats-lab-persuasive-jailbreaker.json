@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository publicly hosts the persuasion taxonomy and sampling code (usable), it is designed to generate and evaluate persuasive jailbreak prompts for LLM safety testing (useful), it is the authors' own release of their proposed method (original), and it is accompanied by a matching arXiv paper",
+  "catalog": "evals",
+  "details": {},
+  "id": "chats-lab-persuasive-jailbreaker",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/CHATS-lab/persuasive_jailbreaker",
+    "Paper": "https://arxiv.org/abs/2401.06373"
+  },
+  "name": "CHATS-lab/persuasive_jailbreaker",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

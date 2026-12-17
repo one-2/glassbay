@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page provides public Hugging Face weights and tokenizer; useful is yes because it is a transcoder adapter for reading and steering language model internals; original is yes because the page describes the owner's own training run and release, not a mirror or variant of a…",
+  "catalog": "interp",
+  "details": {},
+  "id": "siddharthmb-2026-ta-gemma2-2b-tc8192-decb-l1w0-001-tarbb-lb2-0-ln1-dr10000-lr3e",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/siddharthmb/2026.TA.gemma2_2b_tc8192_decb_l1w0.001_tarbb_lb2.0_ln1_dr10000_lr3e-04_bs4_sl14701500"
+  },
+  "name": "siddharthmb/2026.TA.gemma2_2b_tc8192_decb_l1w0.001_tarbb_lb2.0_ln1_dr10000_lr3e-04_bs4_sl14701500",
+  "source": {
+    "published": "2026-10-11"
+  },
+  "tags": [
+    "2026 Transcoder Adapters"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face and requires acceptance to access (usable); its name and focus on sycophancy align with safety/alignment evaluation use cases (useful); it is hosted by the originating group's account without indication of being a fork or mirror (original); and the…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ]
+  },
+  "id": "niklastum-sycophancy-factual-organisms-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/NiklasTUM/sycophancy-factual-organisms-data"
+  },
+  "name": "NiklasTUM/sycophancy-factual-organisms-data",
+  "source": {
+    "published": "2026-12-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

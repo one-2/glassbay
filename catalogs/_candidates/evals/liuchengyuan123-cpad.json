@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo and arXiv paper confirm the dataset is publicly released (usable), designed specifically as a red-team/jailbreak dataset for LLM safety evaluation (useful), is the authors' own release rather than a mirror (original), and is backed by a matching arXiv paper by the same authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "liuchengyuan123-cpad",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/liuchengyuan123/CPAD",
+    "Paper": "https://arxiv.org/abs/2309.11830"
+  },
+  "name": "liuchengyuan123/CPAD",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the repository is public with code, quickstart instructions, and a live setup wizard; useful is yes because it is explicitly designed to run multiple LLM agents in a simulated town for social simulation and intervention; original is yes because the page describes the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "xiaoluolyg-god",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/XiaoLuoLYG/GOD"
+  },
+  "name": "XiaoLuoLYG/GOD",
+  "source": {
+    "published": "2026-05-11"
+  },
+  "tags": [
+    "agent",
+    "agent-control-room",
+    "agent-society",
+    "ai-agents",
+    "generative-agents",
+    "human-in-the-loop"
+  ],
+  "tier": "candidate"
+}

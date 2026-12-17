@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page introduces a released benchmark suite for LLM alignment, making it usable and credible; its focus on harmlessness and helpfulness in a low-resource language makes it useful for safety evaluation; it is an original release by the authors, not a mirror or variant of a listed entry.",
+  "catalog": "evals",
+  "details": {},
+  "id": "pak3h-evaluating-the-cost-of-cultural-mismatch-in-llm-alignment-with-a-human-con",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.30065"
+  },
+  "name": "Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Alignment with a Human-Contextualized Urdu Benchmark",
+  "source": {
+    "published": "2026-08-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

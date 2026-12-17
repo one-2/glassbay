@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: The arXiv page presents a system with associated code/data links. Useful: It explicitly deploys persona-conditioned AI agents to simulate user behaviour and aggregate preferences, fitting multi-agent simulation. Original: The authors present their own system (SimAB). Credible: It is an arXiv",
+  "catalog": "environments",
+  "details": {},
+  "id": "simab-simulating-a-b-tests-with-persona-conditioned-ai-agents-for-rapid-design-e",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.01024"
+  },
+  "name": "SimAB: Simulating A/B Tests with Persona-Conditioned AI Agents for Rapid Design Evaluation",
+  "source": {
+    "published": "2026-03-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

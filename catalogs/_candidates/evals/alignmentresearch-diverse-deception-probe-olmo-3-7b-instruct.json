@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on HuggingFace with weights and code (usable); it is explicitly designed to measure deception in LLMs via activation probing (useful); it is a direct release by the owning group, not a mirror or variant (original); and it comes from the named research group…",
+  "catalog": "evals",
+  "details": {},
+  "id": "alignmentresearch-diverse-deception-probe-olmo-3-7b-instruct",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/AlignmentResearch/diverse-deception-probe-olmo-3-7b-instruct"
+  },
+  "name": "AlignmentResearch/diverse-deception-probe-olmo-3-7b-instruct",
+  "source": {
+    "published": "2026-03-18"
+  },
+  "tags": [
+    "Diverse Deception Probes"
+  ],
+  "tier": "candidate"
+}

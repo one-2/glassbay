@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead indicates a release date and the paper describes a created environment (CoordX World) for multi-agent studies; useful is true because it explicitly runs multiple LLM agents (Grok) together in a simulated society to study interaction and rule enforcement; original is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "guardrails-between-agents-enforcing-rules-in-a-simulated-society-of-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.35642"
+  },
+  "name": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents",
+  "source": {
+    "published": "2026-11-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

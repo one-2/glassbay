@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to public code and data (usable), the release is an environment for running multiple LLM agents in social games (useful), it is the authors' own benchmark and not a fork or mirror (original), and it is accompanied by an arXiv paper by the authors describing the release…",
+  "catalog": "environments",
+  "details": {},
+  "id": "socialgym-evaluating-llm-social-intelligence-through-verifiable-multi-agent-game",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.09128"
+  },
+  "name": "SocialGym: Evaluating LLM Social Intelligence through Verifiable Multi-Agent Games",
+  "source": {
+    "published": "2026-08-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

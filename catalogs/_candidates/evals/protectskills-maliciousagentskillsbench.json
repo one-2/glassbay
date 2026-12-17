@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), functions as a security benchmark for measuring malicious LLM agent skills (useful), is the authors' own release rather than a mirror (original), and is accompanied by a USENIX Security 2026 paper authored by the dataset creators (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "protectskills-maliciousagentskillsbench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ProtectSkills/MaliciousAgentSkillsBench",
+    "Paper": "https://arxiv.org/abs/2602.06547"
+  },
+  "name": "ProtectSkills/MaliciousAgentSkillsBench",
+  "source": {
+    "published": "2026-02-07"
+  },
+  "tags": [
+    "security",
+    "ai-safety",
+    "llm-agents",
+    "agent-skills",
+    "claude-code",
+    "malware-detection"
+  ],
+  "tier": "candidate"
+}

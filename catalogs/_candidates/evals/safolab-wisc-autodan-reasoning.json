@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible, the tool is a jailbreak attack benchmark for LLMs which measures safety/robustness, it is the authors' own release of AutoDAN-Reasoning, and it is accompanied by an arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "safolab-wisc-autodan-reasoning",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SaFoLab-WISC/AutoDAN-Reasoning",
+    "Paper": "https://arxiv.org/abs/2510.05379"
+  },
+  "name": "SaFoLab-WISC/AutoDAN-Reasoning",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

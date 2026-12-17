@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the paper is publicly available on arXiv; useful is yes because it presents a threat model and evaluation framework for AI sabotage risks and failure modes; original is yes because the authors are the primary researchers releasing the threat model and evaluations; credible is…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "sabotage-evaluations-for-frontier-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.21514"
+  },
+  "name": "Sabotage Evaluations for Frontier Models",
+  "source": {
+    "published": "2024-10-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

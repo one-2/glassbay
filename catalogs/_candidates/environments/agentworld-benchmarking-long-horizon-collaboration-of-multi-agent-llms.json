@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states the benchmark is fully open-source with code and data links; useful is yes because it runs 3-20 LLM agents together in an MMORPG sandbox for collaboration; original is yes because the authors introduce and release their own benchmark, not a mirror or copy of a…",
+  "catalog": "environments",
+  "details": {},
+  "id": "agentworld-benchmarking-long-horizon-collaboration-of-multi-agent-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.31590"
+  },
+  "name": "AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs",
+  "source": {
+    "published": "2026-09-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts the dataset and inference code (usable), it is explicitly designed for evaluating LLMs on cross-cultural hate speech detection to measure safety/bias risks (useful), it is the authors' own release as stated on the page (original), and it is linked to a specific arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "nlee0212-crehate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/nlee0212/CREHate"
+  },
+  "name": "nlee0212/CREHate",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable), designed specifically for alignment probing and bias diagnostics in LLMs (useful), released by the paper's authors as their own work (original), and accompanied by a matching arXiv paper by the same authors (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "sabrinasadiekh-mixed-hate-dataset",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/SabrinaSadiekh/mixed_hate_dataset",
+    "Paper": "https://arxiv.org/abs/2511.21737"
+  },
+  "name": "SabrinaSadiekh/mixed_hate_dataset",
+  "source": {
+    "published": "2025-11-10"
+  },
+  "tags": [
+    "interpretability",
+    "alignment",
+    "probing",
+    "safety",
+    "harmful-content",
+    "bias"
+  ],
+  "tier": "candidate"
+}

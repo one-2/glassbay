@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The lead provides a release date and describes a pip package with an API server, indicating a public artefact. The abstract explicitly states it generates multi-turn and multi-party LLM-based interactions for social simulation and negotiation, matching the scope. The authors present it as their own",
+  "catalog": "environments",
+  "details": {},
+  "id": "sotopia-s4-a-user-friendly-system-for-flexible-customizable-and-large-scale-soci",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.16122"
+  },
+  "name": "SOTOPIA-S4: a user-friendly system for flexible, customizable, and large-scale social simulation",
+  "source": {
+    "published": "2025-04-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

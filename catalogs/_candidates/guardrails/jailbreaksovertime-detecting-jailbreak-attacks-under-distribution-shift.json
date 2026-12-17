@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors release a public dataset for jailbreak detection, making it usable; its purpose is detecting jailbreak attacks for LLMs, making it useful; it is the authors' own release and not a variant of a listed entry, making it original; and it is accompanied by an arXiv",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "jailbreaksovertime-detecting-jailbreak-attacks-under-distribution-shift",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.19440"
+  },
+  "name": "JailbreaksOverTime: Detecting Jailbreak Attacks Under Distribution Shift",
+  "source": {
+    "published": "2025-04-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

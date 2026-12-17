@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released with code/data links, its primary purpose is evaluating LLM safety/security behaviour, it is the authors' own release, and it is accompanied by an arXiv paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "autoadvexbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.01811"
+  },
+  "name": "AutoAdvExBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

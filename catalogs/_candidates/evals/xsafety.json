@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors release the dataset, making it usable; it is a multilingual safety benchmark for LLMs, making it useful; it is the authors' own release and not a copy of a listed entry, making it original; and it is an arXiv paper accepted at ACL 2024, making it credible.",
+  "catalog": "evals",
+  "details": {},
+  "id": "xsafety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.00905"
+  },
+  "name": "XSafety",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

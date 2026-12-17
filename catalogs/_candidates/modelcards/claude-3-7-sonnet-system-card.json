@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The document is a system card for a released model (usable), published by Anthropic for an LLM with extensive safety evaluations (useful), authored by the model's creators without being a mirror or variant of a listed entry (original), and comes from a named AI lab (credible).",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "claude-3-7-sonnet-system-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://assets.anthropic.com/m/785e231869ea8b3b/original/claude-3-7-sonnet-system-card.pdf"
+  },
+  "name": "Claude 3.7 Sonnet System Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

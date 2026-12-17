@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with installation and execution scripts (usable); it provides a benchmark/harness to measure jailbreak attack success rates on safety-tuned LLMs (useful); it is the authors' own code and data release for their proposed threat model (original); and it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "valentyn1boreiko-llm-threat-model",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/valentyn1boreiko/llm-threat-model",
+    "Paper": "https://arxiv.org/abs/2410.16222"
+  },
+  "name": "valentyn1boreiko/llm-threat-model",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

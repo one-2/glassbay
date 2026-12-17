@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the GitHub repository is public with code and examples; useful is yes because it is a framework designed to build and run multiple LLM agents together in collaborative settings; original is yes because it is the official repository from the named organisation; credible is yes…",
+  "catalog": "environments",
+  "details": {},
+  "id": "agentuniverse-ai-agentuniverse",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/agentuniverse-ai/agentUniverse"
+  },
+  "name": "agentuniverse-ai/agentUniverse",
+  "source": {
+    "published": "2024-04-23"
+  },
+  "tags": [
+    "agent",
+    "ai",
+    "ai-agents",
+    "autonomous",
+    "awesome",
+    "awesome-list"
+  ],
+  "tier": "candidate"
+}

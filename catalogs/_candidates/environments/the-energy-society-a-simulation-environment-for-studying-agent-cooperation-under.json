@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states source code is available and the lead confirms a release date; useful is yes because it is a multi-agent simulation environment for studying LLM cooperation and competition; original is yes because the authors explicitly introduce and provide the code…",
+  "catalog": "environments",
+  "details": {},
+  "id": "the-energy-society-a-simulation-environment-for-studying-agent-cooperation-under",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.14865"
+  },
+  "name": "The Energy Society: A Simulation Environment for Studying Agent Cooperation under Survival Pressure",
+  "source": {
+    "published": "2026-07-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

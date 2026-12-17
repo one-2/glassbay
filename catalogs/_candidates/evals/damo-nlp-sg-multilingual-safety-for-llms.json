@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with the dataset (usable). It provides multilingual jailbreak prompts to evaluate LLM safety behaviours (useful). The repository is the authors' own release of their dataset (original). It is accompanied by an ICLR 2024 paper authored by the same group…",
+  "catalog": "evals",
+  "details": {},
+  "id": "damo-nlp-sg-multilingual-safety-for-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/DAMO-NLP-SG/multilingual-safety-for-LLMs",
+    "Paper": "https://arxiv.org/abs/2310.06474"
+  },
+  "name": "DAMO-NLP-SG/multilingual-safety-for-LLMs",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

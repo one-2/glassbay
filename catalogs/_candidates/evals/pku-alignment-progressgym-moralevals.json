@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with code and paper links (usable). It is designed to evaluate language models on moral tendencies and progress alignment, fitting the alignment eval scope (useful). The HuggingFace page is authored by the same group that released the paper and…",
+  "catalog": "evals",
+  "details": {},
+  "id": "pku-alignment-progressgym-moralevals",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PKU-Alignment/ProgressGym-MoralEvals",
+    "Paper": "https://arxiv.org/abs/2406.20087"
+  },
+  "name": "PKU-Alignment/ProgressGym-MoralEvals",
+  "source": {
+    "published": "2024-06-12"
+  },
+  "tags": [
+    "alignment",
+    "value alignment",
+    "AI safety",
+    "safety",
+    "LLM",
+    "history"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes a protocol in sufficient detail; useful is yes because it targets sabotage/code-backdoor behaviour in AI agents and proposes a runtime/monitoring protocol; original is yes because it is the author's own research and protocol…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "calibration-family-overfit-why-trusted-sabotage-monitors-don-t-transfer-across-l",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.06596"
+  },
+  "name": "Calibration-Family Overfit: Why Trusted Sabotage Monitors Don't Transfer Across Lineages",
+  "source": {
+    "published": "2026-07-06"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

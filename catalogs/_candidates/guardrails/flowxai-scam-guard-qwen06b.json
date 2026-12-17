@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page provides public GGUF and MLX weights (usable), it is a scam/fraud classifier for text inputs (useful), it is a new LoRA fine-tune by the `flowxai` organisation rather than a mirror or variant of a listed entry (original), and it comes from a named organisation `flowxai` with a detailed…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "flowxai-scam-guard-qwen06b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/flowxai/scam-guard-qwen06b"
+  },
+  "name": "flowxai/scam-guard-qwen06b",
+  "source": {
+    "published": "2026-09-09"
+  },
+  "tags": [
+    "Trust & Safety"
+  ],
+  "tier": "candidate"
+}

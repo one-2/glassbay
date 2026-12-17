@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a public adversarial image dataset and evaluation harness for VLM jailbreaks (usable), focuses on measuring safety vulnerabilities rather than general capability (useful), is authored by the researchers who created the method (original), and is accompanied by its own arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-10-visualdan-exposing-vulnerabilities-in-vlms-with-visual-driven-dan-comman",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.09699"
+  },
+  "name": "2025.10 VisualDAN: Exposing Vulnerabilities in VLMs with Visual-Driven DAN Commands arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

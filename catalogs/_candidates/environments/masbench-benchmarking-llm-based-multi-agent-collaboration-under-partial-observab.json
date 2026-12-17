@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly states code is available; useful is true because it introduces a benchmark that runs multiple LLM agents to evaluate collaboration mechanisms; original is true because the authors describe their own release; credible is true because it is accompanied by an",
+  "catalog": "environments",
+  "details": {},
+  "id": "masbench-benchmarking-llm-based-multi-agent-collaboration-under-partial-observab",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.04672"
+  },
+  "name": "MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability",
+  "source": {
+    "published": "2026-10-03"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

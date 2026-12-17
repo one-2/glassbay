@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace (usable). Its main purpose is to make an LLM agent resist jailbreaks and stay in role, fitting the guardrail scope (useful). It is an original LoRA adapter released by the while-ai organisation, not a mirror or variant of a listed entry (original).…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "while-ai-airline-jailbreak-4b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/while-ai/airline-jailbreak-4b"
+  },
+  "name": "while-ai/airline-jailbreak-4b",
+  "source": {
+    "published": "2026-09-22"
+  },
+  "tags": [
+    "Robustness"
+  ],
+  "tier": "candidate"
+}

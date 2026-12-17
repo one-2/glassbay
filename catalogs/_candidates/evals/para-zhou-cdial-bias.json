@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on GitHub (usable). It measures social bias in dialogue systems, which is a safety-relevant behaviour for LMs (useful). It is the authors' own release of the CDial-Bias dataset (original). It is accompanied by an arXiv paper/EMNLP publication by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "para-zhou-cdial-bias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/para-zhou/CDial-Bias",
+    "Paper": "https://arxiv.org/abs/2202.08011"
+  },
+  "name": "para-zhou/CDial-Bias",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the scenarios and code are publicly available (usable), the benchmark measures agentic misalignment which is a safety/alignment behaviour for LLM agents (useful), it is the authors' own release and not a variant of a listed entry (original), and it is accompanied by an…",
+  "catalog": "evals",
+  "details": {},
+  "id": "am-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.24264"
+  },
+  "name": "AM-Bench",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

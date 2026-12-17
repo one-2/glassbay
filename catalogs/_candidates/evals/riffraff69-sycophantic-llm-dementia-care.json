@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable), explicitly designed to measure sycophancy in LLMs for safety evaluation (useful), is released by the independent researcher who authored the study (original), and is accompanied by a matching arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "imagefolder"
+    ],
+    "modalities": [
+      "image"
+    ]
+  },
+  "id": "riffraff69-sycophantic-llm-dementia-care",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/riffraff69/sycophantic-llm-dementia-care",
+    "Paper": "https://arxiv.org/abs/2605.16288"
+  },
+  "name": "riffraff69/sycophantic-llm-dementia-care",
+  "source": {
+    "published": "2026-04-12"
+  },
+  "tags": [
+    "sycophancy",
+    "large-language-models",
+    "dementia-care",
+    "nursing",
+    "llm-evaluation",
+    "patient-safety"
+  ],
+  "tier": "candidate"
+}

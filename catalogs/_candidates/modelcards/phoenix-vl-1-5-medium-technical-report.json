@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv technical report is publicly accessible and serves as the developer's official release document; useful is true because it is a foundation model report by its developers that explicitly describes an institutionally aligned model behaviour and safety framework…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "phoenix-vl-1-5-medium-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.10391"
+  },
+  "name": "Phoenix-VL 1.5 Medium Technical Report",
+  "source": {
+    "published": "2026-05-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

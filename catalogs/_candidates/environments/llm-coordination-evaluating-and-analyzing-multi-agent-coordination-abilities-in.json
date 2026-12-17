@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to a public code repository (usable), describes a benchmark where LLMs act as proactive participants in coordination games (useful), is the authors' own release (original), and is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "llm-coordination-evaluating-and-analyzing-multi-agent-coordination-abilities-in",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.03903"
+  },
+  "name": "LLM-Coordination: Evaluating and Analyzing Multi-agent Coordination Abilities in Large Language Models",
+  "source": {
+    "published": "2023-10-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

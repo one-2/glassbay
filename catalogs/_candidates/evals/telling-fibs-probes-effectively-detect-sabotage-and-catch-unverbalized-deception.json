@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly released on arXiv (usable), designed for detecting deception and sabotage in LLM agents (useful), is the authors' own release and not a variant of a listed entry (original), and is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "telling-fibs-probes-effectively-detect-sabotage-and-catch-unverbalized-deception",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.12445"
+  },
+  "name": "Telling FIBS: Probes Effectively Detect Sabotage and Catch Unverbalized Deception",
+  "source": {
+    "published": "2026-10-13"
+  },
+  "tags": [
+    "Telling FIBS"
+  ],
+  "tier": "candidate"
+}

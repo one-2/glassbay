@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace (usable). The model is explicitly a prompt injection and jailbreak classifier for LLMs/agents (useful). It is an original release by ApiFort, not a mirror or variant of a listed entry (original). ApiFort is a named organisation releasing its own…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "apifort-llmfort-guardrail-v2-0-prompt-injection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-guardrail-v2.0-prompt-injection"
+  },
+  "name": "ApiFort/LLMFort-guardrail-v2.0-prompt-injection",
+  "source": {
+    "published": "2026-09-21"
+  },
+  "tags": [
+    "LLMFort-guardrails-v2.0"
+  ],
+  "tier": "candidate"
+}

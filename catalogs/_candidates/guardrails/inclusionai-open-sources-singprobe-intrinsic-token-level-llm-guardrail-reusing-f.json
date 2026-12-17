@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with training code and configs (usable), it is a token-level guardrail/probe for LLM safety and hallucination detection (useful), it is the official release by inclusionAI and not a variant of a listed entry (original), and it includes a technical report…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "inclusionai-open-sources-singprobe-intrinsic-token-level-llm-guardrail-reusing-f",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/inclusionAI/SingProbe"
+  },
+  "name": "⭐️ inclusionAI open-sources SingProbe: intrinsic token-level LLM guardrail reusing frozen hidden states (<0.5% overhead, SGLang/vLLM)",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

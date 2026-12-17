@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace page publicly hosts LoRA adapters and probe weights with a linked arXiv paper by the same authors, making it usable, useful for LLM interpretability, original, and credible.",
+  "catalog": "interp",
+  "details": {},
+  "id": "aisa-group-training-against-probes",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.38645",
+    "Weights": "https://huggingface.co/aisa-group/training_against_probes"
+  },
+  "name": "aisa-group/training_against_probes",
+  "source": {
+    "published": "2026-10-19"
+  },
+  "tags": [
+    "peft",
+    "safetensors",
+    "lora",
+    "alignment",
+    "safety",
+    "honesty"
+  ],
+  "tier": "candidate"
+}

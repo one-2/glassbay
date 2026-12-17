@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available with code and data (usable). The framework is explicitly designed to test LLM safety alignment and jailbreak resistance via ciphers (useful). The repository is the authors' own release of their proposed framework (original). It is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "robustnlp-cipherchat",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/RobustNLP/CipherChat",
+    "Paper": "https://arxiv.org/abs/2308.06463"
+  },
+  "name": "RobustNLP/CipherChat",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

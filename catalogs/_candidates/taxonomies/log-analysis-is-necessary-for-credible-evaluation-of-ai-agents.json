@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly accessible; useful is true because it explicitly presents a taxonomy of threats and deployment failure modes for AI agents; original is true because the authors present their own taxonomy and principles; credible is true because it is an arXiv…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "log-analysis-is-necessary-for-credible-evaluation-of-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.08545"
+  },
+  "name": "Log analysis is necessary for credible evaluation of AI agents",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

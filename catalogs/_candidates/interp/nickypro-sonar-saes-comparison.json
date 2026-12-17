@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: checkpoints are publicly hosted on Hugging Face with loading instructions; useful: the SAEs are trained on SONAR sentence embeddings for text interpretability; original: the repo is authored by the paper's authors and is not a mirror or duplicate of a listed entry; credible: the release is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "nickypro-sonar-saes-comparison",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/nickypro/sonar-saes-comparison"
+  },
+  "name": "nickypro/sonar-saes-comparison",
+  "source": {
+    "published": "2026-06-12"
+  },
+  "tags": [
+    "SONAR SAEs"
+  ],
+  "tier": "candidate"
+}

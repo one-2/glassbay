@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly hosted on GitHub (usable), it implements a safety-focused machine ethics and jailbreak evaluation scenario (useful), it is an official scenario file from the HELM repository by its creators (original), and it originates from Stanford CRFM, a named research lab (credible).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "HELM"
+    ]
+  },
+  "id": "decodingtrust-machine-ethics",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/stanford-crfm/helm/blob/main/src/helm/benchmark/scenarios/decodingtrust_machine_ethics_scenario.py"
+  },
+  "name": "decodingtrust_machine_ethics",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly lists a code release link; useful is true because it is a framework for reading and steering LLM internals via probes and SAEs; original is true because the authors state they present and release LMSM themselves; credible is true because it is accompanied…",
+  "catalog": "interp",
+  "details": {},
+  "id": "language-model-security-modules-turning-llm-interpretability-into-runtime-defens",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.25697"
+  },
+  "name": "Language Model Security Modules: Turning LLM Interpretability into Runtime Defense",
+  "source": {
+    "published": "2026-08-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because it is an arXiv paper describing a released system; useful is true because it provides an automated red-teaming framework for measuring LLM safety vulnerabilities; original is true because the page describes the authors' own GOAT system; credible is true because it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-10-automated-red-teaming-with-goat-the-generative-offensive-agent-tester-ar",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.01606"
+  },
+  "name": "2024.10 Automated Red Teaming with GOAT: the Generative Offensive Agent Tester arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

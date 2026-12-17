@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the dataset is publicly hosted on Hugging Face; useful is yes because it provides jailbreak/benign prompts for evaluating model refusal and safety classification; original is yes because it is a distinct compilation by the authors, not a mirror or copy of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sulkhu-mochi",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/SulKhu/Mochi"
+  },
+  "name": "SulKhu/Mochi",
+  "source": {
+    "published": "2026-03-11"
+  },
+  "tags": [
+    "ai-safety",
+    "jailbreak",
+    "safety-classification",
+    "prompt-injection",
+    "adversarial-prompts",
+    "llm-safety"
+  ],
+  "tier": "candidate"
+}

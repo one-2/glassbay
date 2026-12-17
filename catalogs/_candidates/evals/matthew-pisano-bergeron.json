@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the GitHub repository is public with code and evaluation scripts; useful is yes because it is a safety evaluation harness that measures model robustness to adversarial attacks and bias; original is yes because the repo is the authors' own release of the Bergeron framework…",
+  "catalog": "evals",
+  "details": {},
+  "id": "matthew-pisano-bergeron",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/matthew-pisano/Bergeron",
+    "Paper": "https://arxiv.org/abs/2312.00029"
+  },
+  "name": "matthew-pisano/Bergeron",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

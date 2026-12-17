@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face (usable), explicitly designed as a red-teaming safety evaluation benchmark for LLMs with 9,249 adversarial prompts covering toxicity, bias, and misinformation (useful), is the original release by the datumo ai safety team with no indication of…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "datumo-korset",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/datumo/KorSET"
+  },
+  "name": "datumo/KorSET",
+  "source": {
+    "published": "2026-02-03"
+  },
+  "tags": [
+    "safety",
+    "red-teaming",
+    "korean",
+    "benchmark",
+    "taxonomy",
+    "cultural-adaptation"
+  ],
+  "tier": "candidate"
+}

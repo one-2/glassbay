@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available (usable), it benchmarks trustworthiness and safety for audio LLMs (useful), it is the authors' own release (original), and it is accompanied by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "audiotrust",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.16211"
+  },
+  "name": "AudioTrust",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

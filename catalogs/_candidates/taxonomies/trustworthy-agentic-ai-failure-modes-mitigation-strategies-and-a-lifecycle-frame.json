@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly accessible (usable), explicitly organizes agentic AI failure modes into a unified taxonomy for safety/alignment purposes (useful), is authored by the listed researchers as their own work (original), and is a peer-reviewed arXiv preprint (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "trustworthy-agentic-ai-failure-modes-mitigation-strategies-and-a-lifecycle-frame",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.22712"
+  },
+  "name": "Trustworthy Agentic AI: Failure Modes, Mitigation Strategies, and a Lifecycle Framework for Autonomous LLM Systems",
+  "source": {
+    "published": "2026-09-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

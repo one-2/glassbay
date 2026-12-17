@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to associated code/data repositories, making it usable; it targets GPT-2-large LLM internals for steering/probing, making it useful; it is the author's own work, making it original; and it is accompanied by an arXiv paper by the author, making it credible.",
+  "catalog": "interp",
+  "details": {},
+  "id": "activation-steering-for-bias-mitigation-an-interpretable-approach-to-safer-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.09019"
+  },
+  "name": "Activation Steering for Bias Mitigation: An Interpretable Approach to Safer LLMs",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

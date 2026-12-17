@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because it is a model technical report that functions as a public release document; useful is true because it is a language model report published by Microsoft Research that explicitly details safety evaluations (RAI benchmarks and red-teaming) and opens on arXiv without an account…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "phi-4-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.08905"
+  },
+  "name": "Phi-4 Technical Report",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

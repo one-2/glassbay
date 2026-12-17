@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page presents a published benchmark (usable), explicitly designed to evaluate moral alignment and ethical decision-making in agents (useful), is introduced by the authors as their own work (original), and is accompanied by a peer-reviewed paper accepted at AAMAS 2026 (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "moralitygym-a-benchmark-for-evaluating-hierarchical-moral-alignment-in-sequentia",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.13372"
+  },
+  "name": "MoralityGym: A Benchmark for Evaluating Hierarchical Moral Alignment in Sequential Decision-Making Agents",
+  "source": {
+    "published": "2026-02-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

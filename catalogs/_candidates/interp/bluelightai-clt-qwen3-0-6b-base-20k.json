@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly hosted on Hugging Face with sharded safetensors weights (usable); it is a cross-layer transcoder designed for reading and steering language model internals via attribution graphs (useful); it is a separate release by bluelightai for the 0.6B model, distinct from the listed…",
+  "catalog": "interp",
+  "details": {},
+  "id": "bluelightai-clt-qwen3-0-6b-base-20k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/bluelightai/clt-qwen3-0.6b-base-20k"
+  },
+  "name": "bluelightai/clt-qwen3-0.6b-base-20k",
+  "source": {
+    "published": "2025-12-01"
+  },
+  "tags": [
+    "Qwen3 Cross-layer Transcoders"
+  ],
+  "tier": "candidate"
+}

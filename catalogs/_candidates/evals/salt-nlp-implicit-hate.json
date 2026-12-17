@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with data and code, making it usable. Its main purpose is a benchmark for detecting implicit hate speech, which fits the safety scope. It is the authors' own release from their lab, and it is accompanied by an EMNLP 2021 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "salt-nlp-implicit-hate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SALT-NLP/implicit-hate"
+  },
+  "name": "SALT-NLP/implicit-hate",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

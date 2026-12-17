@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release per scope rules; useful is true because it describes a runtime prompt-evaluation protocol targeting jailbreaking and dangerous behaviours; original is true because the paper describes the authors' own method…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "defense-against-the-dark-prompts-mitigating-best-of-n-jailbreaking-with-prompt-e",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.00580"
+  },
+  "name": "Defense Against the Dark Prompts: Mitigating Best-of-N Jailbreaking with Prompt Evaluation",
+  "source": {
+    "published": "2025-02-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

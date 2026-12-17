@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub (usable). It is a jailbreak framework designed to test LLM safety vulnerabilities across harm categories (useful). The repository is authored by the paper's first author, matching the paper's release (original). It is accompanied by an arXiv paper by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ragib-amin-nihal-pe-coa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Ragib-Amin-Nihal/PE-CoA",
+    "Paper": "https://arxiv.org/abs/2510.08859"
+  },
+  "name": "Ragib-Amin-Nihal/PE-CoA",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

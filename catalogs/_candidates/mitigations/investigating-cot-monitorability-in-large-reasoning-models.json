@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available, making it usable. It proposes the MOME monitoring paradigm targeting shortcuts and sycophancy in LLM reasoning, making it useful. The authors are the creators of the proposed paradigm, making it original. It is backed by a public arXiv paper, making it…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "investigating-cot-monitorability-in-large-reasoning-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.08525"
+  },
+  "name": "Investigating CoT Monitorability in Large Reasoning Models",
+  "source": {
+    "published": "2025-11-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

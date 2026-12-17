@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly accessible (usable), proposes a new explicit taxonomy of AI and algorithmic harms rather than just surveying or listing policies (useful), is authored by the researchers themselves and not a mirror (original), and is backed by an arXiv paper from the authors (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-collaborative-human-centred-taxonomy-of-ai-algorithmic-and-automation-harms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.01294"
+  },
+  "name": "A Collaborative, Human-Centred Taxonomy of AI, Algorithmic, and Automation Harms",
+  "source": {
+    "published": "2024-07-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly presents a 'levels x laws' taxonomy that classifies where world models are likely to fail and analyses failure modes across capability levels and governing-law regimes (useful), is authored by the listed researchers as their own work…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "agentic-world-modeling-foundations-capabilities-laws-and-beyond",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.22748"
+  },
+  "name": "Agentic World Modeling: Foundations, Capabilities, Laws, and Beyond",
+  "source": {
+    "published": "2026-04-24"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

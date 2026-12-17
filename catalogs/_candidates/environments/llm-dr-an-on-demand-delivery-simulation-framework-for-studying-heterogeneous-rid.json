@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page provides a direct link to code and de-identified data; useful is true because it explicitly runs 60 persona-grounded LLM agents together in a shared delivery simulation to study collective behaviour; original is true because the authors describe their own framework…",
+  "catalog": "environments",
+  "details": {},
+  "id": "llm-dr-an-on-demand-delivery-simulation-framework-for-studying-heterogeneous-rid",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.12559"
+  },
+  "name": "LLM-DR: An On-Demand Delivery Simulation Framework for Studying Heterogeneous Rider Behavior and Collective Mobility with Persona-Grounded Large Language Model Agents",
+  "source": {
+    "published": "2026-03-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

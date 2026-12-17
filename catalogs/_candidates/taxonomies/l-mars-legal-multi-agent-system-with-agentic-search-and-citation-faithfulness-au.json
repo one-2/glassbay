@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper is publicly available on arXiv (usable: yes). It introduces a six-class taxonomy for labelling citation-faithfulness failures in a multi-agent legal QA system, providing explicit classes for audit and evaluation (useful: yes). The authors present their own system and taxonomy (original…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "l-mars-legal-multi-agent-system-with-agentic-search-and-citation-faithfulness-au",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.00761"
+  },
+  "name": "L-MARS: Legal Multi-Agent System with Agentic Search and Citation-Faithfulness Audit",
+  "source": {
+    "published": "2025-08-31"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

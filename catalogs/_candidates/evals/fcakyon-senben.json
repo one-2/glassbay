@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on HuggingFace (gated but available for research), its primary purpose is safety/content moderation evaluation for vision-language models, it is the authors' own release with no indication of being a mirror or variant, and it is accompanied by a peer-reviewed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "fcakyon-senben",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/fcakyon/senben",
+    "Paper": "https://arxiv.org/abs/2604.08819"
+  },
+  "name": "fcakyon/senben",
+  "source": {
+    "published": "2026-04-26"
+  },
+  "tags": [
+    "scene-graph-generation",
+    "explainable-ai",
+    "vision-language-models",
+    "small-models",
+    "content-moderation",
+    "nsfw-detection"
+  ],
+  "tier": "candidate"
+}

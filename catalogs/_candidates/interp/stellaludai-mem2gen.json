@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and data (usable). It provides activation patching and self-distillation scripts to read and steer language model internals for mechanistic interpretability research (useful). It is the authors' own release, not a mirror or variant of a listed…",
+  "catalog": "interp",
+  "details": {},
+  "id": "stellaludai-mem2gen",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/stellaludai/Mem2Gen"
+  },
+  "name": "stellaludai/Mem2Gen",
+  "source": {
+    "published": "2026-02-19"
+  },
+  "tags": [
+    "activation-patching",
+    "fine-tuning",
+    "knowledge-circuits",
+    "knowledge-injection",
+    "mechanistic-interpretability",
+    "memorization-vs-generalization"
+  ],
+  "tier": "candidate"
+}

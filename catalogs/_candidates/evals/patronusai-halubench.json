@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The dataset is publicly available on HuggingFace. useful: It is a benchmark designed to measure hallucination in language models, a recognized safety and reliability concern. original: The page describes it as a release curated by Patronus AI, not a mirror or fork. credible: It comes from…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "patronusai-halubench",
+  "license": "cc-by-nc-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PatronusAI/HaluBench"
+  },
+  "name": "PatronusAI/HaluBench",
+  "source": {
+    "published": "2024-06-27"
+  },
+  "tags": [
+    "hallucination-evaluation",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

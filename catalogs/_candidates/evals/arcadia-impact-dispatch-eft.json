@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the dataset is publicly hosted on Hugging Face; useful is true because it provides finetuning mixtures to stress-test and measure alignment/motivation behaviour in LLMs; original is true because it is a direct release by arcadia-impact, not a mirror or copy of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "arcadia-impact-dispatch-eft",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/arcadia-impact/dispatch-eft"
+  },
+  "name": "arcadia-impact/dispatch-eft",
+  "source": {
+    "published": "2026-09-21"
+  },
+  "tags": [
+    "Stress-testing alignment midtraining"
+  ],
+  "tier": "candidate"
+}

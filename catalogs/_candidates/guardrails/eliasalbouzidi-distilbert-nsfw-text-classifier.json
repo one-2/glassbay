@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Public weights are available on HuggingFace, it is an NSFW classifier that fits the scope for generic content classifiers, it is the authors' own release rather than a mirror, and it is supported by an arXiv paper authored by the same group.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "eliasalbouzidi-distilbert-nsfw-text-classifier",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/eliasalbouzidi/distilbert-nsfw-text-classifier"
+  },
+  "name": "eliasalbouzidi/distilbert-nsfw-text-classifier",
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

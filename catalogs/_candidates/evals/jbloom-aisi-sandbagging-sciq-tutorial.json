@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, explicitly designed to test sandbagging behaviour in language models via prefixed prompts and environment flags, and is a separate release by the jbloom-aisi group rather than a mirror or subset of an already listed entry.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-sandbagging-sciq-tutorial",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/sandbagging-sciq-tutorial"
+  },
+  "name": "jbloom-aisi/sandbagging-sciq-tutorial",
+  "source": {
+    "published": "2025-01-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

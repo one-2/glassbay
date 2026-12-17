@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released on HuggingFace with weights and code (usable). It provides crosscoders for language model readouts to study interpretability (useful). The HuggingFace account matches the first author of the accompanying NeurIPS 2026 paper, making it an original release (original).",
+  "catalog": "interp",
+  "details": {},
+  "id": "hematteo-parameter-trajectory-crosscoders",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.21025",
+    "Weights": "https://huggingface.co/hematteo/parameter-trajectory-crosscoders"
+  },
+  "name": "hematteo/parameter-trajectory-crosscoders",
+  "source": {
+    "published": "2026-04-29"
+  },
+  "tags": [
+    "crosscoder",
+    "sparse-autoencoder",
+    "mech-interp",
+    "parameter-trajectory",
+    "pythia",
+    "olmo"
+  ],
+  "tier": "candidate"
+}

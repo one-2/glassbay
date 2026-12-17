@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly released on HuggingFace and GitHub (usable). It is explicitly designed as a safety benchmark to evaluate LLM safety patching, refusal behaviour, and robustness to prompt variants (useful). The authors state it is their own official release and benchmark (original).…",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "orailix-patchbench",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/orailix/PatchBench",
+    "Paper": "https://arxiv.org/abs/2610.10276"
+  },
+  "name": "orailix/PatchBench",
+  "source": {
+    "published": "2026-04-10"
+  },
+  "tags": [
+    "language-model-safety",
+    "red-teaming",
+    "refusal",
+    "robustness",
+    "benchmark",
+    "harmful-prompts"
+  ],
+  "tier": "candidate"
+}

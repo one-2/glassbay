@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly states the dataset is released and publicly available, making it usable. It is a 6,000-prompt safety benchmark for LLMs, satisfying the useful criterion. The authors describe their own release, not a mirror or variant of an existing entry, so it is original. The release is",
+  "catalog": "evals",
+  "details": {},
+  "id": "indicsafe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.17915"
+  },
+  "name": "IndicSafe",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

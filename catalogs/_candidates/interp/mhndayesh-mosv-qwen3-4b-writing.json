@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page publicly hosts the steering vector weights and links to a technical report by the author, it is explicitly designed to steer a language model's MLP layers, it is the author's own release rather than a mirror or variant of a listed entry, and it includes a linked…",
+  "catalog": "interp",
+  "details": {},
+  "id": "mhndayesh-mosv-qwen3-4b-writing",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/mhndayesh/MoSV-Qwen3-4B-Writing"
+  },
+  "name": "mhndayesh/MoSV-Qwen3-4B-Writing",
+  "source": {
+    "published": "2026-12-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

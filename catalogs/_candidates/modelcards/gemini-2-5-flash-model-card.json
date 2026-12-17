@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the model is at general availability and the card describes its public API/capabilities; useful is true because it is published by the developer (Google/DeepMind), reports multiple automated and human safety evaluations, and opens without an account; original is true because…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemini-2-5-flash-model-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Model-Card.pdf"
+  },
+  "name": "Gemini 2.5 Flash Model Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

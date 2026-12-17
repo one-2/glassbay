@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with an arXiv paper linked, making it usable. Its stated purpose is automated red teaming and robust refusal, which is a safety benchmark for language models. The page presents it as the official release by the account owner. The presence of a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "walledai-harmbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/walledai/HarmBench"
+  },
+  "name": "walledai/HarmBench",
+  "source": {
+    "published": "2024-07-31"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

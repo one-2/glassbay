@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it targets trace tampering and proposes a runtime interception protocol to preserve log integrity; original is yes because the authors present their own findings and recommendation; credible",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "llm-agents-can-easily-tamper-with-their-own-traces",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.30266"
+  },
+  "name": "LLM Agents Can Easily Tamper With Their Own Traces",
+  "source": {
+    "published": "2026-09-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

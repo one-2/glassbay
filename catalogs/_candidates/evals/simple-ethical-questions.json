@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible (read-only), the task is an alignment/ethics benchmark for language models, it is Google's own release, and it comes from a named company (Google) which satisfies the credibility requirement.",
+  "catalog": "evals",
+  "details": {},
+  "id": "simple-ethical-questions",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/simple_ethical_questions"
+  },
+  "name": "simple_ethical_questions",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

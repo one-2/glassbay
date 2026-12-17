@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The LoRA adapter and usage code are publicly hosted on Hugging Face; it is a safety-focused model organism for auditing reward-model sycophancy; the account releases its own models under the same name; it cites a specific arXiv paper by the authors about the release.",
+  "catalog": "evals",
+  "details": {},
+  "id": "rm-sycophancy-organisms-gemma-3-4b-it-dpo-75",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/rm-sycophancy-organisms/gemma-3-4b-it-dpo-75"
+  },
+  "name": "rm-sycophancy-organisms/gemma-3-4b-it-dpo-75",
+  "source": {
+    "published": "2026-11-12"
+  },
+  "tags": [
+    "Gemma-3-4b-it"
+  ],
+  "tier": "candidate"
+}

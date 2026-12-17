@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because weights, code, and a public web deployment are explicitly released; useful is true because it is a developer-published technical report for a language model that details safety mechanisms and human evaluations; original is true because the authors state they release the…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "blenderbot-3-a-deployed-conversational-agent-that-continually-learns-to-responsi",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2208.03188"
+  },
+  "name": "BlenderBot 3: a deployed conversational agent that continually learns to responsibly engage",
+  "source": {
+    "published": "2022-08-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

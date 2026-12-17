@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the JSON prompt files and code are publicly hosted on GitHub; useful is yes because the dataset is explicitly a safety assessment benchmark with red-team/instruction attack prompts for LLMs; original is yes because the repo is authored by the same group (thu-coai) that…",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-safety-prompts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/Safety-Prompts",
+    "Paper": "https://arxiv.org/abs/2304.10436"
+  },
+  "name": "thu-coai/Safety-Prompts",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

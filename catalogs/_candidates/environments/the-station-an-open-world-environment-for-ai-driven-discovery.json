@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page provides ancillary code files and introduces a public environment; useful is true because it explicitly runs multiple LLM agents together in a shared scientific ecosystem; original is true because the authors introduce their own environment; credible is true…",
+  "catalog": "environments",
+  "details": {},
+  "id": "the-station-an-open-world-environment-for-ai-driven-discovery",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.06309"
+  },
+  "name": "The Station: An Open-World Environment for AI-Driven Discovery",
+  "source": {
+    "published": "2025-11-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

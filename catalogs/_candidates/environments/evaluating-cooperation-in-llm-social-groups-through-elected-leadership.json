@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors present their own open-source framework (usable/original), it is designed to run multiple LLM agents in a governance simulation setting (useful), and it is accompanied by an arXiv paper by the same authors (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "evaluating-cooperation-in-llm-social-groups-through-elected-leadership",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.11721"
+  },
+  "name": "Evaluating Cooperation in LLM Social Groups through Elected Leadership",
+  "source": {
+    "published": "2026-04-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

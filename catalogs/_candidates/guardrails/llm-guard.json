@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available as a pip-installable library and API (usable), its main purpose is LLM security scanning for prompt injection, toxicity, and data leakage (useful), it is the original release by Protect AI and not a variant of a listed entry (original), and it comes from a named…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "llm-guard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/protectai/llm-guard"
+  },
+  "name": "llm-guard",
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

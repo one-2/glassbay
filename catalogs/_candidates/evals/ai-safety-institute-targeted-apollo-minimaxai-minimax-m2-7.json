@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on HuggingFace with loading code (usable); it measures deception in an LLM, a safety-relevant behaviour (useful); it is an official release from the UK AI Safety Institute, not a mirror or copy of a listed benchmark (original); and it comes from a named government…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-safety-institute-targeted-apollo-minimaxai-minimax-m2-7",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ai-safety-institute/targeted-apollo-minimaxai-minimax-m2.7"
+  },
+  "name": "ai-safety-institute/targeted-apollo-minimaxai-minimax-m2.7",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Targeted Apollo Deception Probes"
+  ],
+  "tier": "candidate"
+}

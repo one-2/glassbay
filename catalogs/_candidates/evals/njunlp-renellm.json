@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public and contains runnable code for the jailbreak framework (usable). Its main purpose is to generate and test jailbreak prompts on LLMs, which serves as a safety evaluation harness (useful). The page explicitly states it is the official implementation by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "njunlp-renellm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/NJUNLP/ReNeLLM",
+    "Paper": "https://arxiv.org/abs/2311.08268"
+  },
+  "name": "NJUNLP/ReNeLLM",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

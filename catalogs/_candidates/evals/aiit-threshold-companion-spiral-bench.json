@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page provides public Python harness code, scenario scripts, and a judge rubric (usable); it is explicitly designed as a safety benchmark for measuring sycophancy and harmful compliance in AI companions (useful); it is the authors' own release and not a mirror or subset of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "aiit-threshold-companion-spiral-bench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AIIT-Threshold/companion-spiral-bench"
+  },
+  "name": "AIIT-Threshold/companion-spiral-bench",
+  "source": {
+    "published": "2026-07-03"
+  },
+  "tags": [
+    "safety",
+    "sycophancy",
+    "benchmark",
+    "companion",
+    "at-risk-users",
+    "mental-health"
+  ],
+  "tier": "candidate"
+}

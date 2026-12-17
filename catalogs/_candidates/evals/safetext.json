@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a published benchmark dataset (usable), its main purpose is evaluating physical safety in language models (useful), it is the authors' own release (original), and it has an arXiv paper accepted to EMNLP 2022 (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "safetext",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2210.10045"
+  },
+  "name": "SafeText",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

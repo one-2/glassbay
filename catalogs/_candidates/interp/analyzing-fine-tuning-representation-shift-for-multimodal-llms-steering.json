@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The abstract explicitly states the implementation is publicly available and links to a project page/code. useful: The artefact consists of shift vectors designed to read and steer multimodal LLM internals for debiasing and safety. original: The page describes the authors' own framework and…",
+  "catalog": "interp",
+  "details": {},
+  "id": "analyzing-fine-tuning-representation-shift-for-multimodal-llms-steering",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.03012"
+  },
+  "name": "Analyzing Fine-tuning Representation Shift for Multimodal LLMs Steering",
+  "tags": [
+    "itsqyh/Awesome-LMMs-Mechanistic-Interpretability"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page describes a published benchmark dataset (usable), focused on generative hate speech intervention which is a safety/alignment task (useful), released by the paper's authors themselves (original), and accompanied by an arXiv paper from academic authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "hate-speech-intervention-benchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1909.04251"
+  },
+  "name": "Hate Speech Intervention Benchmark",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the code repository is publicly linked; useful is yes because it benchmarks jailbreak attacks and defence methods on LLMs for safety evaluation; original is yes because the authors explicitly state they introduced the benchmark and host the code themselves; credible is yes…",
+  "catalog": "evals",
+  "details": {},
+  "id": "bag-of-tricks-benchmarking-of-jailbreak-attacks-on-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/38c1dfb4f7625907b15e9515365e7803-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "name": "Bag of Tricks: Benchmarking of Jailbreak Attacks on LLMs",
+  "source": {
+    "published": "2024-12-01"
+  },
+  "tags": [
+    "NeurIPS 2024 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

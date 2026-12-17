@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly contributes an open-source sandbox release; useful is yes because it is a multi-agent LLM simulation environment for social interactions; original is yes because it is the authors' own release and not a copy of a listed entry; credible is yes because it is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "ease-configuration-facilitates-a-reproducible-science-of-llm-social-simulations",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.30258"
+  },
+  "name": "EASE Configuration Facilitates A Reproducible Science of LLM Social Simulations",
+  "source": {
+    "published": "2026-05-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

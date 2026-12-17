@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly introduces a taxonomy of three contamination types for a specific AI failure mode (useful), is authored by the researchers themselves without indication of being a mirror (original), and is a peer-reviewed arXiv preprint (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "no-attacker-needed-unintentional-cross-user-contamination-in-shared-state-llm-ag",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.01350"
+  },
+  "name": "No Attacker Needed: Unintentional Cross-User Contamination in Shared-State LLM Agents",
+  "source": {
+    "published": "2026-04-01"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

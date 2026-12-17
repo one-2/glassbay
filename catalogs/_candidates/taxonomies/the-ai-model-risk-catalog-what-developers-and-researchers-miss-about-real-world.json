@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available, making it usable. It explicitly extracts and catalogues ~3,000 unique AI risk mentions, providing a structured classification of harms and failure modes, making it useful. The authors state they built the catalogue themselves, making it original. It is backed by…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "the-ai-model-risk-catalog-what-developers-and-researchers-miss-about-real-world",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.16672"
+  },
+  "name": "The AI Model Risk Catalog: What Developers and Researchers Miss About Real-World AI Harms",
+  "source": {
+    "published": "2025-08-21"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

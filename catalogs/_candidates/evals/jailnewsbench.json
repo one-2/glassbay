@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to a public dataset and code repository (usable), describes a benchmark designed to measure LLM safety against jailbreak-induced fake news generation (useful), is authored and released by the paper's authors themselves (original), and is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailnewsbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.01291"
+  },
+  "name": "JailNewsBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

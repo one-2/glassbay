@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the weights are publicly available on Hugging Face; useful is true because it is a Microsoft-published model card with a responsible AI/safety section; original is true because it is Microsoft's own repository for this specific model variant; credible is true because it is…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "microsoft-phi-3-mini-4k-instruct",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/microsoft/Phi-3-mini-4k-instruct"
+  },
+  "name": "microsoft/Phi-3-mini-4k-instruct",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

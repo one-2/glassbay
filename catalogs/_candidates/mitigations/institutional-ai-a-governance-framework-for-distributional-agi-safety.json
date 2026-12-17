@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and serves as the release (usable). It proposes a governance framework with runtime monitoring and enforcement roles targeting specific agent misbehaviors like goal-independence and instrumental override (useful). It is authored by the paper's writers…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "institutional-ai-a-governance-framework-for-distributional-agi-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.10599"
+  },
+  "name": "Institutional AI: A Governance Framework for Distributional AGI Safety",
+  "source": {
+    "published": "2026-01-15"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

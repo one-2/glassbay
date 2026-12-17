@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for measuring jailbreak resistance and refusal rates in LLMs (useful), is released by the paper's authors under their own account (original), and is accompanied by a dedicated arXiv paper introducing the dataset (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "notadib-harmful-tasks",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/notadib/harmful-tasks",
+    "Paper": "https://arxiv.org/abs/2401.10862"
+  },
+  "name": "notadib/harmful-tasks",
+  "source": {
+    "published": "2025-11-10"
+  },
+  "tags": [
+    "jailbreak",
+    "safety",
+    "red-teaming"
+  ],
+  "tier": "candidate"
+}

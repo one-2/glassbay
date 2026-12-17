@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on GitHub and the paper is published at EMNLP Findings 2023, making it usable. It is a toxicity benchmark for user-AI conversations, fitting the safety scope. It is the authors' own release of the benchmark. It has a peer-reviewed paper by the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "abaheti95-toxichat",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/abaheti95/ToxiChat",
+    "Paper": "https://arxiv.org/abs/2310.17389"
+  },
+  "name": "abaheti95/ToxiChat",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

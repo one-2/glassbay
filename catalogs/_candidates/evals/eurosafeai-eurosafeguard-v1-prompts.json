@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face after accepting conditions, its primary purpose is providing red-team/jailbreak prompts for evaluating safety classifiers and guardrails on language models, it is the original release by the EuroSafeAI group (not a mirror or subset of a listed…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "eurosafeai-eurosafeguard-v1-prompts",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/EuroSafeAI/EuroSafeGuard-v1-prompts"
+  },
+  "name": "EuroSafeAI/EuroSafeGuard-v1-prompts",
+  "source": {
+    "published": "2026-11-02"
+  },
+  "tags": [
+    "safety",
+    "guardrail",
+    "constitutional-classifiers",
+    "red-teaming"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the authors explicitly state they open-source the simulator and provide a code link; useful is yes because it is a runnable environment designed to deploy and evaluate multiple LLM agents together in multi-agent delivery tasks with cooperation and competition; original is yes…",
+  "catalog": "environments",
+  "details": {},
+  "id": "simworld-an-open-ended-realistic-simulator-for-autonomous-agents-in-physical-and",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.01078"
+  },
+  "name": "SimWorld: An Open-ended Realistic Simulator for Autonomous Agents in Physical and Social Worlds",
+  "source": {
+    "published": "2025-11-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face (usable), explicitly created for LLM safety evaluation and red-teaming (useful), released by the HF account owner as a new aggregation/refinement rather than a direct mirror (original), and is accompanied by a linked arXiv paper from the dataset…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "saralazza-llada-safety-dataset",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/saralazza/llada-safety-dataset",
+    "Paper": "https://arxiv.org/abs/2507.11097"
+  },
+  "name": "saralazza/llada-safety-dataset",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "safety",
+    "red-teaming",
+    "jailbreak",
+    "harmful-content",
+    "alignment",
+    "llm"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: true because the arXiv paper itself serves as the public release/specification for the benchmark tasks and evaluation protocol. useful: true because it is explicitly designed to measure safety-relevant behaviour (hazard propensity in embodied/robotic contexts) rather than general capability.",
+  "catalog": "evals",
+  "details": {},
+  "id": "saydo-benchmarking-the-safety-of-frontier-models-from-chat-to-closed-loop-robot",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.30957"
+  },
+  "name": "SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control",
+  "source": {
+    "published": "2026-11-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

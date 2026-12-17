@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a publicly released safety preference dataset for VLMs, authored by the researchers themselves, and the paper itself serves as the credible source for the release.",
+  "catalog": "evals",
+  "details": {},
+  "id": "spa-vl",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.12030"
+  },
+  "name": "SPA-VL",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

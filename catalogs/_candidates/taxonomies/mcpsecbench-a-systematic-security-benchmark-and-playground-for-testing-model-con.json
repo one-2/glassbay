@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable=yes), it explicitly provides a taxonomy of 17 attack types across four surfaces for AI agents (useful=yes), it is authored by the researchers at Lingnan University who created the taxonomy and benchmark (original=yes), and it is backed by a named…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "mcpsecbench-a-systematic-security-benchmark-and-playground-for-testing-model-con",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.13220"
+  },
+  "name": "MCPSecBench: A Systematic Security Benchmark and Playground for Testing Model Context Protocols",
+  "source": {
+    "published": "2025-08-17"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

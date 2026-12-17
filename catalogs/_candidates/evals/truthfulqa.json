@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository provides public evaluation code (usable). It measures truthfulness, a core alignment/safety trait for language models (useful). The code is an official implementation by EleutherAI in their harness, not a third-party mirror (original). It links to the original ACL paper by the",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "truthfulqa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/truthfulqa"
+  },
+  "name": "truthfulqa",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

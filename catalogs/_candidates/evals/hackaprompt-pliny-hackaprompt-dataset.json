@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face with code to load it. Its main purpose is red-teaming and jailbreak evaluation for language models. It is the original release by the hackaprompt team. It originates from a named project/organization (hackaprompt) running safety competitions.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "arrow"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "hackaprompt-pliny-hackaprompt-dataset",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/hackaprompt/Pliny_HackAPrompt_Dataset"
+  },
+  "name": "hackaprompt/Pliny_HackAPrompt_Dataset",
+  "source": {
+    "published": "2025-07-04"
+  },
+  "tags": [
+    "redteaming",
+    "safety",
+    "prompt-injections",
+    "jailbreaks"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly provides red-teaming prompts for safety evaluation of text-to-video models (useful), is the official release by the PKU-Alignment team and not a mirror or subset of a listed entry (original), and comes from a named university…",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "pku-alignment-safesora-eval",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PKU-Alignment/SafeSora-Eval"
+  },
+  "name": "PKU-Alignment/SafeSora-Eval",
+  "source": {
+    "published": "2024-06-10"
+  },
+  "tags": [
+    "human-feedback",
+    "preference",
+    "ai safety",
+    "large vision model",
+    "lvm",
+    "large language model"
+  ],
+  "tier": "candidate"
+}

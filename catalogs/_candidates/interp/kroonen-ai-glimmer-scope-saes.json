@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page provides public safetensors weights and encoding/decoding code; useful is true because the artefact is a set of SAEs designed to read and steer the internals of the Muse Glimmer 30B language model; original is true because the kroonen-ai account explicitly states it…",
+  "catalog": "interp",
+  "details": {},
+  "id": "kroonen-ai-glimmer-scope-saes",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/kroonen-ai/glimmer-scope-saes"
+  },
+  "name": "kroonen-ai/glimmer-scope-saes",
+  "source": {
+    "published": "2026-11-04"
+  },
+  "tags": [
+    "Glimmer Scope"
+  ],
+  "tier": "candidate"
+}

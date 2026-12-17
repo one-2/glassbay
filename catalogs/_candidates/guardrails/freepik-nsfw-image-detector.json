@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights and code are publicly available on HuggingFace. Useful: it is an NSFW content classifier, which is explicitly listed as in scope. Original: the page describes Freepik's own release ('our model', 'our internal benchmarks'). Credible: Freepik is a named company.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "freepik-nsfw-image-detector",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Freepik/nsfw_image_detector"
+  },
+  "name": "Freepik/nsfw_image_detector",
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

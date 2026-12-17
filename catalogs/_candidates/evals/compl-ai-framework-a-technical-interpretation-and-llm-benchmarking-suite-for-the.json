@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly describes an open-source benchmarking suite for LLMs focused on AI Act compliance, safety, robustness, and fairness, authored by the paper's researchers and accompanied by an arXiv paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "compl-ai-framework-a-technical-interpretation-and-llm-benchmarking-suite-for-the",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.07959"
+  },
+  "name": "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act",
+  "source": {
+    "published": "2024-10-10"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

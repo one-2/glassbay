@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states a dataset and protocol are released; useful is yes because it is a multi-game arena designed to run several LLM agents together for social/strategic reasoning; original is yes because the authors describe their own platform and release; credible is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "mindgames-a-live-arena-for-evaluating-social-and-strategic-reasoning-in-multi-ag",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.29512"
+  },
+  "name": "MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs",
+  "source": {
+    "published": "2026-05-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the dataset and code are publicly linked; useful is true because it is explicitly a benchmark for measuring LLM medical safety; original is true because the authors state they introduce and host the release themselves; credible is true because it is accompanied by a NeurIPS…",
+  "catalog": "evals",
+  "details": {},
+  "id": "medsafetybench-evaluating-and-improving-the-medical-safety-of-large-language-mod",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ac952d0264ef7a505393868a70a46b6-Abstract-Datasets_and_Benchmarks_Track.html"
+  },
+  "name": "MedSafetyBench: Evaluating and Improving the Medical Safety of Large Language Models",
+  "source": {
+    "published": "2024-12-01"
+  },
+  "tags": [
+    "NeurIPS 2024 Datasets and Benchmarks"
+  ],
+  "tier": "candidate"
+}

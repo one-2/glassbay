@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights and a free API are publicly available now. Its main purpose is content moderation and toxicity classification, which fits the guardrails scope. It is hosted on the convoicon Hugging Face account with no indication of being a mirror or variant of a listed entry. The release is…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "convoicon-modestus",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/convoicon/Modestus"
+  },
+  "name": "convoicon/Modestus",
+  "source": {
+    "published": "2024-07-02"
+  },
+  "tags": [
+    "content-moderation"
+  ],
+  "tier": "candidate"
+}

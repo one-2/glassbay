@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights are publicly available on Hugging Face under an Apache-2.0 licence. Useful: it is a PII classifier/redactor explicitly designed for LLM prompts and agent I/O, which falls within the catalogue's scope. Original: it is the official release from Horizon-Labs and is not a listed variant…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "horizon-labs-pii-redactor-base",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Horizon-Labs/pii-redactor-base"
+  },
+  "name": "Horizon-Labs/pii-redactor-base",
+  "source": {
+    "published": "2026-11-29"
+  },
+  "tags": [
+    "Agent I/O Guards"
+  ],
+  "tier": "candidate"
+}

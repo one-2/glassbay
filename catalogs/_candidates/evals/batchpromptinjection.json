@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes the authors' own benchmark release (original), provides the paper itself as evidence of credibility, targets LLM prompt injection safety (useful), and is a published benchmark paper (usable).",
+  "catalog": "evals",
+  "details": {},
+  "id": "batchpromptinjection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.15551"
+  },
+  "name": "BatchPromptInjection",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

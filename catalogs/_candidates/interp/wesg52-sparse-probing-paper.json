@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and dataset scripts (usable), it implements sparse probing for Pythia LLM neurons (useful), it is the authors' own code release for their paper (original), and it is accompanied by an arXiv paper by the same authors (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "wesg52-sparse-probing-paper",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/wesg52/sparse-probing-paper"
+  },
+  "name": "wesg52/sparse-probing-paper",
+  "source": {
+    "published": "2023-05-02"
+  },
+  "tags": [
+    "ai-alignment",
+    "ai-safety",
+    "interpretability",
+    "mechanistic-interpretability"
+  ],
+  "tier": "candidate"
+}

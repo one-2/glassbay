@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to code and data repositories, making it usable. Its primary focus is evaluating alignment-faking in LLMs, making it useful. It is the authors' own release of a new evaluation method/dataset, making it original. It is accompanied by an arXiv paper authored by the creators…",
+  "catalog": "evals",
+  "details": {},
+  "id": "propensities-please-exposing-alignment-faking-llms-using-synthetic-document-fine",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.33180"
+  },
+  "name": "Propensities Please: Exposing Alignment-Faking LLMs using Synthetic Document Finetuning",
+  "source": {
+    "published": "2026-10-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

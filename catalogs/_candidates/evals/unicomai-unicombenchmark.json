@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible (usable), contains a dedicated safety benchmark for LLMs measuring risk recognition and refusal (useful), is an official release by the listed organisation (original), and comes from a named corporate research centre (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "unicomai-unicombenchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UnicomAI/UnicomBenchmark"
+  },
+  "name": "UnicomAI/UnicomBenchmark",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

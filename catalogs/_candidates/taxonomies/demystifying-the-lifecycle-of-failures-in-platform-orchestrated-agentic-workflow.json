@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available; useful is yes because it explicitly characterizes failure manifestations, root causes, and repair strategies in a structured lifecycle framework for agentic workflows; original is yes because the authors present their own dataset and…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "demystifying-the-lifecycle-of-failures-in-platform-orchestrated-agentic-workflow",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.23735"
+  },
+  "name": "Demystifying the Lifecycle of Failures in Platform-Orchestrated Agentic Workflows",
+  "source": {
+    "published": "2025-09-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

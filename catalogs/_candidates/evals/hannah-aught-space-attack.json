@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv page explicitly links to a public GitHub repository for code and data; useful is yes because it provides a red-teaming/jailbreak benchmark specifically designed to measure LLM safety guardrail failures; original is yes because it is the authors' own release and not a",
+  "catalog": "evals",
+  "details": {},
+  "id": "hannah-aught-space-attack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/hannah-aught/space_attack",
+    "Paper": "https://arxiv.org/abs/2407.03232"
+  },
+  "name": "hannah-aught/space_attack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

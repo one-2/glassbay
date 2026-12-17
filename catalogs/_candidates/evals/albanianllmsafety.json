@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is available upon request for safety evaluation (usable), explicitly designed as a red-team/safety benchmark for LLMs (useful), is the authors' own release and not a mirror or variant of a listed entry (original), and is supported by an arXiv paper accepted at a workshop (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "albanianllmsafety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.26954"
+  },
+  "name": "AlbanianLLMSafety",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

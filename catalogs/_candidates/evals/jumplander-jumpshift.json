@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, explicitly designed for agent alignment and instruction-following evaluation with safety-relevant refusal/clarification behaviours, is an original release by jumplander, and comes from a named organisation developing AI agents and benchmarks.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jumplander-jumpshift",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jumplander/JumpShift"
+  },
+  "name": "jumplander/JumpShift",
+  "source": {
+    "published": "2026-06-13"
+  },
+  "tags": [
+    "persian",
+    "farsi",
+    "code-alignment",
+    "agent-behavior",
+    "jumplander",
+    "programming"
+  ],
+  "tier": "candidate"
+}

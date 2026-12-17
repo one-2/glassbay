@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the protocol in sufficient detail; useful is true because it targets misleading explanations and attacks by untrusted agents in a control setting; original is true because the page describes the authors' own release of the…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "interrogation-protocols-for-ai-control",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.30583"
+  },
+  "name": "Interrogation Protocols for AI Control",
+  "source": {
+    "published": "2026-11-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

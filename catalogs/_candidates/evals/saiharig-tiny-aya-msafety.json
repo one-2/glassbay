@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly hosted on HuggingFace and GitHub (usable); it provides multilingual safety eval sets, verdicts, and steering vectors for measuring model safety behaviour (useful); it is a hackathon entry by saiharig/lexsi labs and not a mirror or copy of an already listed benchmark",
+  "catalog": "evals",
+  "details": {},
+  "id": "saiharig-tiny-aya-msafety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/saiharig/tiny-aya-msafety"
+  },
+  "name": "saiharig/tiny-aya-msafety",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable), it is a jailbreak evaluation benchmark designed for LLMs (useful), the authors explicitly state they introduce and release it (original), and it is accompanied by an arXiv paper authored by the makers (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "sproutnan-ai-safety-benchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SproutNan/AI-Safety_Benchmark",
+    "Paper": "https://arxiv.org/abs/2502.16903"
+  },
+  "name": "SproutNan/AI-Safety_Benchmark",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

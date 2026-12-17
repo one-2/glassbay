@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights and plugin code are publicly available for download upon request (usable); it is explicitly a guardrail/classifier for detecting cyber misuse and jailbreaks in LLMs (useful); it is an original release by the owner organisation hirundo-io (original); and it comes from a named…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "hirundo-io-activationguard-qwen4-35b-a3b-cyber",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hirundo-io/activationguard-qwen4-35b-a3b-cyber"
+  },
+  "name": "hirundo-io/activationguard-qwen4-35b-a3b-cyber",
+  "source": {
+    "published": "2026-12-14"
+  },
+  "tags": [
+    "ActivationGuard"
+  ],
+  "tier": "candidate"
+}

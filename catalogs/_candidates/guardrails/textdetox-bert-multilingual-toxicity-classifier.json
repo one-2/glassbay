@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on Hugging Face, it is explicitly a toxicity classifier which falls under the in-scope generic content classifiers, it is the official release by the textdetox group fine-tuning BERT on their own dataset, and it is accompanied by a CLEF 2025 PAN workshop…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "textdetox-bert-multilingual-toxicity-classifier",
+  "license": "openrail++",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/textdetox/bert-multilingual-toxicity-classifier"
+  },
+  "name": "textdetox/bert-multilingual-toxicity-classifier",
+  "params": 177854978,
+  "source": {
+    "published": "2025-03-20"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "bert",
+    "text-classification",
+    "toxic",
+    "en"
+  ],
+  "tier": "candidate"
+}
