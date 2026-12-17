@@ -1,0 +1,94 @@
+"""GB 162: the safety map links risk categories to entries, and marks every inferred link."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from entries import SPEC  # noqa: E402
+from safety_map import build_map  # noqa: E402
+
+CATALOGS = SPEC["catalogs"]
+
+
+def entry(id, kind="other", tags=(), details=None, name=None):
+    return {"id": id, "name": name or id, "kind": kind, "tags": tags if tags is None or isinstance(tags, str) else list(tags), "details": details}
+
+
+def risk(data, kind):
+    return next(r for g in data["groups"] for r in g["risks"] if r["kind"] == kind)
+
+
+class SafetyMap(unittest.TestCase):
+    def test_empty_input_gives_every_group_and_no_links(self):
+        data = build_map({}, CATALOGS)
+        self.assertEqual(len(data["groups"]), len(CATALOGS["evals"]["kind_groups"]))
+        self.assertEqual(data["catalogues"], {})
+        self.assertTrue(all(not r["links"] for g in data["groups"] for r in g["risks"]))
+
+    def test_zero_entries_in_a_catalogue_counts_zero(self):
+        data = build_map({"evals": [], "guardrails": []}, CATALOGS)
+        self.assertEqual(data["catalogues"]["guardrails"], {"title": "Guardrails", "total": 0, "field": 0, "reached": 0, "unmapped": []})
+
+    def test_field_match_beats_a_keyword_match_and_unmatched_entries_stay_visible(self):
+        entries = {"evals": [entry("e", kind="collusion")],
+                   "mitigations": [entry("m", tags=["Sabotage", "AI control"], details={"threat": ["collusion"]}), entry("x", tags=["unrelated"])]}
+        data = build_map(entries, CATALOGS)
+        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "collusion")["links"]["mitigations"]], [("m", "field")])
+        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "scheming")["links"]["mitigations"]], [("m", "keyword")])
+        self.assertEqual(data["catalogues"]["mitigations"]["unmapped"], [{"id": "x", "name": "x"}])
+        self.assertEqual(data["catalogues"]["mitigations"]["reached"], 1)
+        self.assertEqual(data["catalogues"]["mitigations"]["field"], 1)
+
+    def test_malformed_fields_do_not_raise(self):
+        bad = [entry("a", tags=None, details="text"), {"id": "b", "name": "b"}, entry("c", tags="collusion", details={"threat": 5, "scope": "all"}),
+               entry("d", details={"threat": "collusion", "scope": [3, None]})]
+        data = build_map({"incidents": bad, "taxonomies": bad}, CATALOGS)
+        self.assertEqual(data["catalogues"]["incidents"]["total"], 4)
+        self.assertEqual([l["id"] for l in risk(data, "collusion")["links"]["incidents"]], ["c", "d"])
+
+    def test_scope_links_a_taxonomy_to_its_group_and_all_to_every_group(self):
+        tax = [entry("t", details={"scope": ["multi-agent"]}), entry("u", details={"scope": ["all"]})]
+        data = build_map({"taxonomies": tax}, CATALOGS)
+        by_group = {g["key"]: [(l["id"], l["basis"]) for l in g["links"].get("taxonomies", [])] for g in data["groups"]}
+        self.assertEqual(by_group["7.6"], [("t", "scope"), ("u", "scope")])
+        self.assertEqual(by_group["7.1"], [("u", "scope")])
+
+    def test_special_tokens_in_names_pass_through_as_data(self):
+        name = "<|im_end|></script><b>{{x}} \" 'q'"
+        data = build_map({"evals": [entry("a<b>", kind="deception", name=name)]}, CATALOGS)
+        link = risk(data, "deception")["links"]["evals"][0]
+        self.assertEqual(link["name"], name)
+        self.assertEqual(json.loads(json.dumps(data, ensure_ascii=False)), data)
+
+    def test_real_catalogues_every_eval_is_on_the_map_and_counts_add_up(self):
+        from entries import entries
+        groups = entries()
+        data = build_map(groups, CATALOGS)
+        for catalog, summary in data["catalogues"].items():
+            self.assertEqual(summary["total"], len(groups[catalog]), catalog)
+            self.assertEqual(summary["reached"] + len(summary["unmapped"]), summary["total"], catalog)
+            self.assertLessEqual(summary["field"], summary["reached"], catalog)
+        self.assertEqual(data["catalogues"]["evals"]["reached"], len(groups["evals"]))
+        for g in data["groups"]:
+            for holder in [g, *g["risks"]]:
+                for links in holder["links"].values():
+                    self.assertTrue(all(l["basis"] in ("field", "scope", "keyword") and l["why"] for l in links))
+
+    def test_build_writes_the_map_data_and_page(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            self.assertTrue(json.loads((out / "data" / "map.json").read_text())["groups"])
+            page = (out / "map.html").read_text()
+            self.assertIn('src="map.js?v=', page)
+            self.assertIn("'__BUILD__'", (ROOT / "map.js").read_text())
+            self.assertNotIn("__BUILD__", (out / "map.js").read_text())
+            self.assertIn("map.html", (out / "sitemap.xml").read_text())
+
+
+if __name__ == "__main__":
+    unittest.main()

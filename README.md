@@ -13,6 +13,8 @@ Eight catalogues for AI safety research. Each has a page on the site. The [home 
 | [Taxonomies](https://www.stelliott.online/glassbay/taxonomies.html) | `taxonomies` | Threat models and risk taxonomies for AI systems. |
 | [Model cards](https://www.stelliott.online/glassbay/modelcards.html) | `modelcards` | Model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 
+The [safety map](https://www.stelliott.online/glassbay/map.html) starts from the risk categories (Evals kinds, grouped by MIT AI Risk Repository subdomain) and lists the linked entries from the other catalogues. `scripts/safety_map.py` derives the links from existing fields and marks inferred links.
+
 Models and agent swarms built to misbehave are in the [Model Organism Zoo](https://modelorganismzoo.com/). These catalogues started there and moved here on 2026-12-14.
 
 ## Data

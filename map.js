@@ -1,0 +1,103 @@
+// Safety map page. It reads data/map.json, which scripts/safety_map.py writes. The page only draws it.
+(async () => {
+  const BUILD = '__BUILD__';
+  const status = document.getElementById('status');
+  const root = document.getElementById('map');
+  const el = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text != null) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  let data;
+  try {
+    const r = await fetch('data/map.json?v=' + BUILD);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    data = await r.json();
+  } catch (err) {
+    status.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
+    const link = el('a', 'raw data on GitHub');
+    link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
+    status.append(link, '.');
+    return;
+  }
+  const { groups, catalogues } = data;
+  const keys = Object.keys(catalogues);
+  const title = key => catalogues[key].title;
+  const entryLink = (key, id, name) => {
+    const a = el('a', name);
+    a.href = 'entry.html?c=' + encodeURIComponent(key) + '&id=' + encodeURIComponent(id);
+    return a;
+  };
+  // One collapsible list for each catalogue that has links. Catalogues with none are named in one muted line.
+  const lists = links => {
+    const box = el('div');
+    const none = [];
+    for (const key of keys) {
+      const list = links[key] || [];
+      if (!list.length) { none.push(title(key)); continue; }
+      const details = el('details');
+      details.append(el('summary', title(key) + ' · ' + list.length));
+      const ul = el('ul');
+      for (const l of list) {
+        const li = el('li');
+        li.append(entryLink(key, l.id, l.name), ' ', el('span', (l.basis === 'field' ? '' : 'inferred · ') + l.why, 'map-why'));
+        ul.append(li);
+      }
+      details.append(ul);
+      box.append(details);
+    }
+    if (none.length) box.append(el('p', 'None catalogued: ' + none.join(', ') + '.', 'map-none'));
+    return box;
+  };
+
+  // Share of entries that the map reaches, for each catalogue.
+  const total = keys.reduce((n, k) => n + catalogues[k].total, 0);
+  const reached = keys.reduce((n, k) => n + catalogues[k].reached, 0);
+  const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : 'none';
+  status.textContent = reached + ' of ' + total + ' entries (' + pct(reached, total) + ') are on the map, in ' + groups.reduce((n, g) => n + g.risks.length, 0) + ' risk categories.';
+  const table = el('table', null, 'map-table');
+  table.append(el('caption', 'Entries on the map, by catalogue'));
+  const head = el('tr');
+  for (const h of ['Catalogue', 'Entries (n)', 'By field', 'By field or inferred', 'Share']) head.append(el('th', h));
+  const thead = el('thead');
+  thead.append(head);
+  table.append(thead);
+  const body = el('tbody');
+  for (const key of keys) {
+    const c = catalogues[key], row = el('tr');
+    for (const v of [c.title, c.total, c.field, c.reached, pct(c.reached, c.total)]) row.append(el('td', v));
+    body.append(row);
+  }
+  table.append(body);
+  root.append(table);
+
+  for (const g of groups) {
+    const section = el('section', null, 'map-group');
+    section.append(el('h2', (g.mit ? g.mit + ' ' : '') + g.name));
+    if (Object.keys(g.links).length) {
+      section.append(el('h3', 'Linked to the whole group', 'label'), lists(g.links));
+    }
+    for (const r of g.risks) {
+      const risk = el('article', null, 'map-risk');
+      risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links));
+      section.append(risk);
+    }
+    root.append(section);
+  }
+
+  // Entries that no rule reaches. They stay visible, so the gaps show.
+  const gaps = keys.filter(k => catalogues[k].unmapped.length);
+  const unmapped = el('section', null, 'map-group');
+  unmapped.append(el('h2', 'Not on the map'));
+  for (const key of gaps) {
+    const details = el('details');
+    details.append(el('summary', title(key) + ' · ' + catalogues[key].unmapped.length));
+    const ul = el('ul');
+    for (const u of catalogues[key].unmapped) { const li = el('li'); li.append(entryLink(key, u.id, u.name)); ul.append(li); }
+    details.append(ul);
+    unmapped.append(details);
+  }
+  if (!gaps.length) unmapped.append(el('p', 'Every entry is on the map.'));
+  root.append(unmapped);
+})();

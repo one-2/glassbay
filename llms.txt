@@ -15,6 +15,7 @@ Instructions for agents:
 - [Bulk JSON](https://www.stelliott.online/glassbay/catalogs.json): `entries.evals`, `entries.guardrails`, `entries.interp` and `entries.incidents` (the Datasets page), `entries.environments`, `entries.mitigations`, `entries.taxonomies` and `entries.modelcards`, with the spec of each catalogue under `spec`.
 - Per-model results: `results` in the bulk JSON (also at [results.html](https://www.stelliott.online/glassbay/results.html), with CSV and JSON export), keyed by eval ID. Each record has `value`, `n` and `spread`. Source files: [catalogs/_results](https://github.com/one-2/glassbay/tree/main/catalogs/_results).
 - Hugging Face cards: `https://www.stelliott.online/glassbay/cards/<catalog>/<id>/README.md`. YAML front matter, then Markdown. Fields with no Hugging Face key are under `glassbay`.
+- Safety map: [map.html](https://www.stelliott.online/glassbay/map.html) links each risk category (an Evals kind, grouped by MIT AI Risk Repository subdomain) to entries. Each link has a basis: `field` (the entry's kind, tag or threat equals the category) or inferred (`scope`, `keyword`). Source: `scripts/safety_map.py`.
 - Hugging Face eval results: `https://www.stelliott.online/glassbay/cards/models/<hf_id>/.eval_results/glassbay-<eval-id>.yaml`.
 - [Specification](https://github.com/one-2/glassbay/blob/main/docs/catalogs.md): fields, kinds and allowed values.
 - [Source files](https://github.com/one-2/glassbay/tree/main/catalogs): one JSON file per entry.
