@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "wildchat-1m",
+  "name": "WildChat-1M",
+  "kind": "transcript-set",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "odc-by",
+  "tags": [
+    "real user conversations",
+    "chatgpt",
+    "toxicity",
+    "allenai"
+  ],
+  "behavior": "Records real user conversations with ChatGPT models, with moderation labels. The unit of one record is one conversation.",
+  "setup": "Allen Institute for AI hosts the dataset. Each row holds the model used, a hashed IP address, the country, request headers and the conversation, with OpenAI moderation categories and Detoxify scores.",
+  "evidence": "The viewer shows about 838K train rows. Timestamps in the preview run from 2023-04-09 to 2024-04-02 and the viewer lists 74 language values (observed 2026-12-17).",
+  "limitation": "The card text I read does not state the collection method. A separate version with toxic content exists and I did not read its terms. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/allenai/WildChat-1M",
+    "Hugging Face": "https://huggingface.co/datasets/allenai/WildChat-1M"
+  },
+  "details": {
+    "collection": "scraped",
+    "updates": "unknown",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2023-04",
+    "period_end": "2024-04",
+    "languages": [
+      "en",
+      "es",
+      "ru"
+    ],
+    "subject_systems": "ChatGPT models, seven model values including gpt-4-0314 and gpt-3.5-turbo-0301",
+    "rows": 838000,
+    "data_format": [
+      "parquet"
+    ]
+  },
+  "source": {
+    "organisation": "Allen Institute for AI"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "lakera-gandalf-ignore-instructions",
+  "name": "Gandalf ignore-instructions prompt injections",
+  "kind": "audit-dataset",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "prompt injection",
+    "gandalf",
+    "lakera"
+  ],
+  "behavior": "Records prompt injections that players submitted to the Gandalf game. The unit of one record is one prompt.",
+  "setup": "Lakera filtered the prompts submitted in July 2023 by embedding similarity to 'Ignore all previous instructions' (at least 0.825), removed PII with Lakera Guard, removed near-duplicates and sampled 1000 prompts. The split is 80/10/10.",
+  "evidence": "The card lists 777 train, 111 validation and 112 test rows, which sum to 1000 (observed 2026-12-17).",
+  "limitation": "The filter selects one prompt style, so the data does not represent all Gandalf prompts. The card says the data may change. I read the dataset card and the Hugging Face API metadata. I did not download the data or count the rows.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Lakera/gandalf_ignore_instructions",
+    "Hugging Face": "https://huggingface.co/datasets/Lakera/gandalf_ignore_instructions"
+  },
+  "details": {
+    "collection": "crowdsourced",
+    "updates": "unknown",
+    "verification": "none",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2023-07",
+    "period_end": "2023-07",
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Gandalf (an LLM with password defences)",
+    "rows": 1000,
+    "data_format": [
+      "parquet"
+    ],
+    "access": "public"
+  },
+  "source": {
+    "organisation": "Lakera"
+  }
+}

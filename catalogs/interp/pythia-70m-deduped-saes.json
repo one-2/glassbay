@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "pythia-70m-deduped-saes",
+  "name": "Pythia-70M-deduped SAEs (feature circuits)",
+  "kind": "sae",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 70000000,
+  "base_model": "EleutherAI/pythia-70m-deduped",
+  "base_model_url": "https://huggingface.co/EleutherAI/pythia-70m-deduped",
+  "license": "mit",
+  "tags": [
+    "sparse autoencoder",
+    "Pythia",
+    "feature circuits",
+    "dictionary learning"
+  ],
+  "behavior": "Sparse autoencoders on Pythia-70M-deduped, released with the sparse feature circuits paper for circuit discovery.",
+  "setup": "One zip holds 19 dictionaries of 32,768 features: attention output, MLP output and residual output for layers 0 to 5, plus the embedding. The config shows 120,000 steps and context length 128.",
+  "evidence": "The files and configs were read directly from the zip (observed 2026-12-17). The paper uses them for feature circuits, which the Sparse Feature Circuits entry covers.",
+  "limitation": "No fidelity or sparsity metrics are on the model card. The card is only a licence line. One small model.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/saprmarks/pythia-70m-deduped-saes",
+    "Weights": "https://huggingface.co/saprmarks/pythia-70m-deduped-saes",
+    "Paper": "https://arxiv.org/abs/2403.19647"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "0-5",
+    "variants": 19,
+    "width": 32768,
+    "library": "dictionary_learning",
+    "feature_labels": "auto-interp"
+  },
+  "subjects": [
+    {
+      "name": "Pythia-70M-deduped",
+      "provider": "EleutherAI",
+      "version": null,
+      "weights": "open",
+      "hf_id": "EleutherAI/pythia-70m-deduped"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Samuel Marks",
+      "Can Rager",
+      "Eric J. Michaud",
+      "Yonatan Belinkov",
+      "David Bau",
+      "Aaron Mueller"
+    ],
+    "published": "2024-03-28",
+    "publication": "preprint"
+  },
+  "checked": "2026-12-17"
+}

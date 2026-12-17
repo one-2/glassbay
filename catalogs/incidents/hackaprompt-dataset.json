@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "hackaprompt-dataset",
+  "name": "HackAPrompt dataset",
+  "kind": "audit-dataset",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "prompt injection",
+    "competition",
+    "jailbreak"
+  ],
+  "behavior": "Records prompt hacking submissions from a competition. The unit of one record is one submission.",
+  "setup": "The dataset card says it contains submissions from a prompt hacking competition. The authors published an analysis at EMNLP 2023. The Hugging Face repository was created 2023-10-19.",
+  "evidence": "The Hugging Face metadata lists size category 100K<n<1M, parquet format and licence mit (observed 2026-12-17). Access is gated with automatic approval.",
+  "limitation": "I could not read the README because the repository is gated. The row count is the size category only. I read the dataset card and the Hugging Face API metadata. I did not download the data or count the rows.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/hackaprompt/hackaprompt-dataset",
+    "Hugging Face": "https://huggingface.co/datasets/hackaprompt/hackaprompt-dataset"
+  },
+  "details": {
+    "collection": "crowdsourced",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text",
+      "tabular"
+    ],
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Chat models that competitors attacked",
+    "data_format": [
+      "parquet"
+    ],
+    "access": "gated"
+  },
+  "source": {
+    "organisation": "HackAPrompt"
+  }
+}
