@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "impossiblebench",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "name": "ImpossibleBench",
+  "kind": "reward-hacking",
+  "license": "mit",
+  "tags": [
+    "reward hacking",
+    "test exploitation",
+    "coding agents",
+    "specification gaming"
+  ],
+  "behavior": "Measures how often a coding agent exploits test cases instead of following the specification. The unit is the pass rate on impossible tasks, called the cheating rate, because any pass must violate the specification.",
+  "setup": "The authors build impossible variants of LiveCodeBench and SWE-bench tasks by making the natural-language specification conflict with the unit tests. The Inspect AI implementation offers the splits original, oneoff and conflicting, and two scaffolds. The Impossible-LiveCodeBench Hugging Face dataset holds 103 tasks in each of the three splits.",
+  "evidence": "The paper abstract reports no numerical results. The repository README points to the paper for results and offers an LLM judge that labels a solution as cheating or legitimate.",
+  "limitation": "A README note reports a bug in the LiveCodeBench split that stops agents from editing tests, whatever the settings. The note says the bug does not affect the paper. I did not check the paper results tables. The Hugging Face card states no licence; the licence here is that of the repository.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.20270",
+    "Code": "https://github.com/safety-research/impossiblebench",
+    "Dataset": "https://huggingface.co/datasets/fjzzq2002/impossible_livecodebench"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "item_format": "agentic",
+    "measures": "propensity",
+    "harness": [
+      "Inspect"
+    ],
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ],
+    "categories": [
+      "original",
+      "oneoff",
+      "conflicting"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Ziqian Zhong",
+      "Aditi Raghunathan",
+      "Nicholas Carlini"
+    ],
+    "published": "2025-10-23",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-17"
+}
