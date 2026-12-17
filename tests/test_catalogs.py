@@ -796,12 +796,17 @@ class SharedHeader(unittest.TestCase):
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', menu[0])
         outside = full.replace(menu[0], "")
-        for kept in ("map.html", "whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
+        for kept in ("whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
             self.assertIn(kept, outside)
-        self.assertEqual(full.count("<details"), 1)
+        # GB 219: the Safety map sits in the Meta-analysis menu.
+        meta = re.search(r'<details class="menu meta">.*?</details>', full, re.S)
+        self.assertIn("<summary>Meta-analysis</summary>", meta[0])
+        self.assertIn('href="map.html"', meta[0])
+        self.assertEqual(full.count("<details"), 2)
         # Zero catalogues: no empty menu. One unclosed-tag check: every opened details closes.
         none = build.render_header({c: [] for c in build.PAGE_OF})
-        self.assertNotIn("<details", none)
+        self.assertNotIn("Catalogues</summary>", none)
+        self.assertEqual(none.count("<details"), 1)
         self.assertIn("map.html", none)
         self.assertEqual(full.count("<details"), full.count("</details>"))
         # The menu script closes on Escape and holds no model text or special token.
