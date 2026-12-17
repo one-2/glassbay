@@ -606,7 +606,9 @@ body[data-page="entry"] > main .back { margin: 0 0 .75rem; font-size: .85rem; }
 #popular li > div { min-width: 0; }
 #popular li a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 #popular .metrics { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.home #popular li { height: 5.6rem; align-items: center; }
+.home #popular li { height: 6.6rem; align-items: center; padding-block: .6rem; }
+/* GB 210: the .home rule above (display: inline-block, padding) must not cancel the two-line clamp. */
+.home #popular li a { display: -webkit-box; padding-block: 0; }
 .details-toggle { height: 34px; font: inherit; font-size: .86rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0 .7rem; cursor: pointer; }
 .details-toggle[aria-pressed="true"] { border-color: var(--ink); }
 
