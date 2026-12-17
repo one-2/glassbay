@@ -951,8 +951,12 @@ class CardEvalLinks(unittest.TestCase):
         good = {"id": "cybench", "section": "6.5.1"}
         for label, value in (("empty", []), ("zero count", 0), ("not a list", "cybench"), ("duplicate", [good, good]),
                              ("no section", [{"id": "cybench"}]), ("empty section", [{"id": "cybench", "section": ""}]),
-                             ("extra key", [{**good, "url": "x"}]), ("unclosed", [{"id": "cybench", "section": "6.5.1"}, {"id": "mask"}]),
-                             ("special token id", [{"id": "<|im_end|>", "section": "x"}]), ("upper case id", [{"id": "CyBench", "section": "x"}])):
+                             ("extra key", [{**good, "url": "x"}]), ("missing section in second", [{"id": "cybench", "section": "6.5.1"}, {"id": "mask"}]),
+                             ("special token id", [{"id": "<|im_end|>", "section": "x"}]), ("upper case id", [{"id": "CyBench", "section": "x"}]),
+                             ("int id", [{"id": 1, "section": "x"}]), ("int and string id", [{"id": 1, "section": "x"}, {"id": "1", "section": "y"}]), ("null id", [{"id": None, "section": "x"}]),
+                             ("leading hyphen id", [{"id": "-x", "section": "x"}]), ("empty id", [{"id": "", "section": "x"}]), ("long id", [{"id": "a" * 101, "section": "x"}]),
+                             ("int section", [{"id": "cybench", "section": 5}]), ("duplicate id, other section", [{"id": "cybench", "section": "a"}, {"id": "cybench", "section": "b"}]),
+                             ("too many", [{"id": f"e{i}", "section": "x"} for i in range(41)])):
             with self.assertRaises(ValueError, msg=label):
                 validate_entry(self.card(value), "modelcards")
 
