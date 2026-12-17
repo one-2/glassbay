@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>About · GlassBay</title>
-  <meta name="description" content="What GlassBay is for and what its maintainers work on first. Draft text, marked for owner review.">
+  <meta name="description" content="What GlassBay is for, who it serves, what its maintainers work on first, and recent changes across the catalogues.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="GlassBay what's new" href="feed.xml">
+  <link rel="alternate" type="application/feed+json" title="GlassBay what's new" href="feed.json">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,32 +20,33 @@
   <main id="main" class="wrap">
     <article class="doc">
       <h1>About</h1>
-      <p class="results-warning">Draft. The owner has not reviewed this text yet.</p>
+      <p class="results-warning">Prototype. Some entries are auto-extracted and unchecked; check the primary source before relying on any entry.</p>
       <h2 id="vision">Vision</h2>
-      <p><strong>Aim.</strong> A researcher opens GlassBay, finds the evaluation, guardrail, interpretability artefact, dataset or environment they need, and follows a link to its source. Each entry says what it covers and where it falls short.</p>
-      <p><strong>Today.</strong> GlassBay is a prototype. It shows what the site could become. Some data is unchecked and some features are early. A person checked each hand-checked entry against its source. Auto-extracted entries carry a badge until a person checks them, and their fields can be wrong or missing.</p>
+      <p><strong>Aim.</strong> GlassBay is a searchable index of AI safety testbeds, defences and probes, data sources and meta-analysis. You open the site, filter to the evaluation, environment, model organism, guardrail, mitigation, interpretability artefact, dataset or model card you need, and follow the link to its primary source. Each hand-checked entry states what it covers, what evidence supports it and where it falls short.</p>
+      <p><strong>Ethos.</strong> GlassBay is an early prototype built to show what a shared, source-linked safety index can look like. Every claim links back to where it came from. A person checked each hand-checked entry against its source; auto-extracted entries carry an <code>auto-extracted, unchecked</code> badge until checked, because their fields can be wrong or missing. The site is static and plain: no accounts, no server of its own and no extra clutter.</p>
+      <h2 id="audience">Who it is for</h2>
+      <ul>
+        <li><strong>Interpretability and model-organism researchers:</strong> find released SAEs, transcoders, probes, steering vectors, circuits and misaligned fine-tunes for a base model before training new ones.</li>
+        <li><strong>Multi-agent and red-teaming researchers:</strong> locate agent simulation environments, swarm transcript datasets, collusion organisms, attack datasets and runtime mitigations.</li>
+        <li><strong>Safety engineers and open-weight maintainers:</strong> pick pre-release evaluations and input/output guardrails, and check which benchmarks or artefacts cover a given model.</li>
+        <li><strong>Third-party auditors, policy analysts and grantmakers:</strong> compare what system cards disclose, see which MIT AI Risk Repository subdomains have evaluations or guardrails, and spot gaps across the field.</li>
+        <li><strong>Benchmark authors and newcomers:</strong> survey related work, risk taxonomies and key papers, or fix and add entries with a pull request.</li>
+      </ul>
       <h2 id="priorities">Priorities</h2>
       <p>In order. A higher item wins when two compete.</p>
       <ol>
         <li><strong>Show the source.</strong> Every claim links to where it came from. Unchecked data is marked as unchecked. Numbers from the paper parser are marked as unreliable.</li>
-        <li><strong>Serve the people who look things up.</strong> Researchers who search for an evaluation, a guardrail, an interpretability artefact or a multi-agent environment come first. Small fixes that help them come before large features.</li>
+        <li><strong>Serve the people who look things up.</strong> Researchers who search for a testbed, defence, dataset or environment come first. Small fixes that help them come before large features.</li>
         <li><strong>Add entries, then check them.</strong> More candidates reach the catalogues, and a person checks them one by one.</li>
         <li><strong>Keep pages plain.</strong> No page adds clutter. The site needs no account and no server of its own.</li>
       </ol>
-      <p>Open work is on <a href="https://github.com/one-2/glassbay/issues">GitHub</a>. To add or fix an entry, see <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>.</p>
+      <p>Open work is on <a href="https://github.com/one-2/glassbay/issues">GitHub</a>. To add or fix an entry, see <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>. For machine-readable data, see <a href="llms.txt">For agents</a>.</p>
+      <h2 id="whats-new">What's new</h2>
+      <p>Dates come from the <code>added</code> and <code>checked</code> fields of each entry. Feeds: <a href="feed.xml">Atom</a>, <a href="feed.json">JSON</a>.</p>
+{{BODY}}
     </article>
   </main>
 
-  <footer class="wrap">
-    <p>Work in progress. Labels can be wrong. Check the source before you rely on an entry.</p>
-    <nav aria-label="Footer">
-      <a href="about.html">About</a>
-      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
-      <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
-      <a href="https://github.com/one-2/glassbay">GitHub</a>
-      <a href="llms.txt">For agents</a>
-      <a href="https://modelorganismzoo.com/">Model Organism Zoo</a>
-    </nav>
-  </footer>
+  <!--FOOTER-->
 </body>
 </html>

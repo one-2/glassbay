@@ -40,6 +40,44 @@ CATALOG_PAGES = {
     "modelcards.html": ("modelcards", "Model cards", "Model cards and system cards that developers publish, with the safety evaluations that each card reports.", "model cards"),
     "modelorgs.html": ("modelorgs", "Model organisms", "Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.", "model organisms"),
 }
+# The 4 category landing pages come from category.html. Each item is (catalog_key_or_None, page, title, summary).
+CATEGORY_PAGES = {
+    "testbeds.html": (
+        "Testbeds",
+        "Benchmarks, interactive environments and misaligned model organisms used to test and study AI systems.",
+        (
+            ("evals", "evals.html", "Evaluations", CATALOG_PAGES["evals.html"][2]),
+            ("environments", "environments.html", "Environments", CATALOG_PAGES["environments.html"][2]),
+            ("modelorgs", "modelorgs.html", "Model organisms", CATALOG_PAGES["modelorgs.html"][2]),
+        ),
+    ),
+    "defences.html": (
+        "Defences and probes",
+        "Guardrails, runtime mitigations and mechanistic interpretability artefacts for inspecting or protecting AI systems.",
+        (
+            ("guardrails", "guardrails.html", "Guardrails", CATALOG_PAGES["guardrails.html"][2]),
+            ("mitigations", "mitigations.html", "Mitigations", CATALOG_PAGES["mitigations.html"][2]),
+            ("interp", "interp.html", "Interpretability", CATALOG_PAGES["interp.html"][2]),
+        ),
+    ),
+    "datasources.html": (
+        "Data sources",
+        "Incident and transcript datasets alongside published model cards and system cards.",
+        (
+            ("incidents", "datasets.html", "Datasets", CATALOG_PAGES["datasets.html"][2]),
+            ("modelcards", "modelcards.html", "Model cards", CATALOG_PAGES["modelcards.html"][2]),
+        ),
+    ),
+    "meta.html": (
+        "Meta-analysis",
+        "Cross-catalogue views, multi-agent hubs, risk taxonomies and threat models.",
+        (
+            (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
+            (None, "multiagent.html", "Multi-agent work", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
+            ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
+        ),
+    ),
+}
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -66,14 +104,18 @@ def hidden():
 
 
 def render_header(groups):
-    """header.html without the links to catalogues that have 0 entries. Every page gets the same text."""
+    """header.html without the links to catalogues that have 0 entries. Empty submenus drop their toggle and list."""
     text = (ROOT / "header.html").read_text().rstrip("\n").lstrip()
     for catalog, page in PAGE_OF.items():
         if not groups.get(catalog):
             text = re.sub(rf'^ *<a href="{page}">[^\n]*\n', "", text, flags=re.M)
-    if not any(groups.get(c) for c in PAGE_OF):
-        text = re.sub(r'^ *<details class="menu">.*?</details>\n', "", text, flags=re.M | re.S)  # no catalogue to list: no empty menu
+    text = re.sub(r'<button type="button" class="menu-btn"[^>]*></button>\s*<div class="menu-list" hidden>\s*</div>', "", text)
     return text
+
+
+def render_footer(spec_link=""):
+    """footer.html with an optional per-catalogue spec link."""
+    return (ROOT / "footer.html").read_text().rstrip("\n").replace("{{SPEC_LINK}}", spec_link)
 
 
 SOURCE_KEYS = ("Paper", "Source", "Code", "Project", "Hugging Face", "Dataset", "Weights")
@@ -101,8 +143,8 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
-def whatsnew_body(shown, spec_of):
-    """The body of whatsnew.html: changes per day, then the latest 10 changes of each catalogue. Every row links the entry page and its source."""
+def whatsnew_body(shown, spec_of, heading="h3"):
+    """The body of What's new (on about.html#whats-new): changes per day, then the latest 10 changes of each catalogue. Every row links the entry page and its source."""
     row = lambda c: (f'<li>{c["date"]} {c["kind"]}: <a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>'
                      + (f' (<a href="{escape(c["source"], {chr(34): "&quot;"})}">source</a>)' if c["source"] else "") + "</li>")
     log = changes(shown)
@@ -113,13 +155,43 @@ def whatsnew_body(shown, spec_of):
         by = Counter(c["catalog"] for c in log if c["date"] == d)
         top = ", ".join(spec_of[c]["title"] + f" {k:,}" for c, k in by.most_common(3))
         return f"      <li>{d}: bulk import, {n:,} changes ({top})</li>\n"
-    html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
+    html = f'    <{heading}>Changes per day</{heading}>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
     for catalog in shown:
         top, more = latest(log, catalog)
         if top:
-            html += (f'    <h2>{escape(spec_of[catalog]["title"])}</h2>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
+            html += (f'    <{heading}>{escape(spec_of[catalog]["title"])}</{heading}>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
                      + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}?sort=added">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
     return html
+
+
+def category_body(name, shown, unchecked=None):
+    """Subpage list for one category landing page: title, summary and entry count."""
+    unchecked = unchecked or {}
+    _, _, items = CATEGORY_PAGES[name]
+    rows = []
+    for catalog, page, title, summary in items:
+        if catalog is not None and catalog not in shown:
+            continue
+        if catalog is None:
+            meta = ""
+        else:
+            n = len(shown.get(catalog, []))
+            u = len(unchecked.get(catalog, []))
+            meta = f"<span>{n:,} {'entry' if n == 1 else 'entries'}" + (f" + {u:,} unchecked" if u else "") + "</span>"
+        rows.append(f'      <li><div><a href="{escape(page)}">{escape(title)}</a><div class="map-why">{escape(summary)}</div></div>{meta}</li>\n')
+    if not rows:
+        return "    <p>No pages in this category.</p>\n"
+    return "    <section>\n      <ul>\n" + "".join(rows) + "      </ul>\n    </section>\n"
+
+
+def category_page(name, shown, unchecked=None):
+    """One category landing page from category.html."""
+    title, description, _ = CATEGORY_PAGES[name]
+    fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
+    text = re.sub(r"\{\{(TITLE|DESCRIPTION|BODY)\}\}", lambda m: fields[m[1]], (ROOT / "category.html").read_text())
+    for key in fields:
+        assert "{{" + key + "}}" not in text, "unfilled placeholder in " + name
+    return text
 
 
 AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")))  # Same buckets as catalogs.js (GB 206)
@@ -177,7 +249,7 @@ def write_feeds(out, shown):
     log = sorted(log + extra, key=lambda c: c["date"], reverse=True)
     url = lambda c: f"{SITE}entry.html?c={c['catalog']}&id={c['id']}" if c["id"] else SITE + PAGE_OF[c["catalog"]]
     stamp = lambda c: c["date"] + "T00:00:00Z"
-    title, home = "GlassBay: what's new", SITE + "whatsnew.html"
+    title, home = "GlassBay: what's new", SITE + "about.html#whats-new"
     items = [{"id": f"{url(c)}#{c['kind']}-{c['date']}", "url": url(c), "title": c["name"] if c["kind"] == "summary" else f"{c['kind'].capitalize()}: {c['name']}", "date_published": stamp(c),
               **({"external_url": c["source"]} if c["source"] else {})} for c in log]
     (out / "feed.json").write_text(json.dumps({"version": "https://jsonfeed.org/version/1.1", "title": title, "home_page_url": home, "feed_url": SITE + "feed.json", "items": items},
@@ -200,14 +272,19 @@ def social_tags(name, text):
             f'  <meta property="og:image" content="{SITE}assets/og.png">\n  <meta name="twitter:card" content="summary_large_image">\n')
 
 
-def catalog_page(name):
-    """One catalogue page from catalog.html. The footer links the catalogue spec when docs/catalogues/<catalogue>.md exists."""
-    catalog, title, description, noun = CATALOG_PAGES[name]
-    link = ""
+def catalog_spec_link(name):
+    """Footer link to a catalogue specification when docs/catalogues/<catalogue>.md exists."""
+    catalog = CATALOG_PAGES[name][0]
     if (ROOT / "docs/catalogues" / f"{catalog}.md").exists():
-        link = f'      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogues/{catalog}.md">Catalogue spec</a>\n'
+        return f'      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogues/{catalog}.md">Catalogue spec</a>\n'
+    return ""
+
+
+def catalog_page(name):
+    """One catalogue page from catalog.html."""
+    catalog, title, description, noun = CATALOG_PAGES[name]
     text = (ROOT / "catalog.html").read_text()
-    for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun), ("SPEC_LINK", link)):
+    for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun)):
         text = text.replace("{{" + key + "}}", value)
     assert "{{" not in text, "unfilled placeholder in " + name
     return text
@@ -296,12 +373,20 @@ def build(out=ROOT / "_site"):
     out.mkdir()
     header = render_header(groups)
     unchecked = candidates(groups)
-    for name in PAGES + tuple(CATALOG_PAGES):
+    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
-            text = catalog_page(name) if name in CATALOG_PAGES else (ROOT / name).read_text()
-            if name == "whatsnew.html":
+            if name in CATALOG_PAGES:
+                text = catalog_page(name)
+                footer = render_footer(catalog_spec_link(name))
+            elif name in CATEGORY_PAGES:
+                text = category_page(name, shown, {c: g for c, g in unchecked.items() if c in shown})
+                footer = render_footer()
+            else:
+                text = (ROOT / name).read_text()
+                footer = render_footer()
+            if name == "about.html":
                 text = text.replace("{{BODY}}", whatsnew_body(shown, SPEC["catalogs"]))
             if name == "multiagent.html":
                 text = text.replace("{{BODY}}", hub_body(shown, SPEC["catalogs"]))
@@ -311,8 +396,9 @@ def build(out=ROOT / "_site"):
                 # Candidates are not in search.json, so the build writes their counts.
                 text = re.sub(r'data-cand="(\w+)">', lambda m: m[0] + (f" + {len(unchecked[m[1]]):,} unchecked" if unchecked.get(m[1]) else ""), text)
             assert "<!--HEADER-->" in text, name + " has no header marker"
+            assert "<!--FOOTER-->" in text, name + " has no footer marker"
             text = re.sub(r'(<meta name="description" [^\n]*\n)', lambda m: m[1] + social_tags(name, text), text, count=1)
-            (out / name).write_text(text.replace("<!--HEADER-->", current + NOSCRIPT))
+            (out / name).write_text(text.replace("<!--HEADER-->", current + NOSCRIPT).replace("<!--FOOTER-->", footer))
         else:
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
@@ -333,7 +419,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "whatsnew.html", "map.html", "multiagent.html", "about.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "about.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
