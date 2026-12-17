@@ -255,7 +255,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "results.html", "whatsnew.html", "map.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "whatsnew.html", "map.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
