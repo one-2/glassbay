@@ -5,23 +5,30 @@ function entryLinks(links) {
 }
 
 // Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
-// catalogs.json holds the spec and every entry. See catalogs/spec.json and docs/catalogs.md.
+// A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
 (async () => {
+  const BUILD = '__BUILD__'; // scripts/build.py sets the build id, for the ?v= on data files
   const el = (tag, text, cls) => {
     const node = document.createElement(tag);
     if (text != null) node.textContent = text;
     if (cls) node.className = cls;
     return node;
   };
+  // An entry page reads one entry file. A catalogue page reads one catalogue file.
+  const params = new URLSearchParams(location.search);
+  const entryPage = document.body.dataset.page === 'entry';
+  const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
+  const dataUrl = 'data/' + encodeURIComponent(catalog) + (entryPage ? '/' + encodeURIComponent(params.get('id')) : '') + '.json?v=' + BUILD;
   let loaded;
   try {
     loaded = await Promise.all([
-      fetch('catalogs.json').then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+      fetch(dataUrl).then(r => { if (!r.ok) throw new Error(r.status === 404 && entryPage ? 'missing' : 'HTTP ' + r.status); return r.json(); }),
       fetch('popularity.json').then(r => r.ok ? r.json() : { entries: {} }).catch(() => ({ entries: {} }))
     ]);
   } catch (err) {
     const node = document.getElementById('status') || document.getElementById('catalog-results') || document.querySelector('main');
+    if (err.message === 'missing') { node.textContent = 'No entry has the ID ' + params.get('id') + ' in ' + ([...document.querySelectorAll('header a')].find(a => a.getAttribute('href') === catalog + '.html')?.textContent.trim() || catalog) + '. Search the catalogue.'; return; }
     node.textContent = 'The data did not load (' + err.message + '). Reload the page, or read the ';
     const link = document.createElement('a');
     link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
@@ -30,11 +37,8 @@ function entryLinks(links) {
     return;
   }
   const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = loaded;
-  const params = new URLSearchParams(location.search);
   const $status = text => { const node = document.getElementById('status') || document.getElementById('catalog-results'); node.textContent = text; };
   // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
-  const entryPage = document.body.dataset.page === 'entry';
-  const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
   const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
     mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
@@ -729,7 +733,7 @@ function entryLinks(links) {
   for (const [key, [label]] of Object.entries(SORTS)) $('sort').append(new Option(label, key));
   document.querySelector('.sortby').hidden = !Object.keys(SORTS).length;
 
-  // Export menu and link to the results table. "All" is every result of every catalogue. "Shown" is the results of the entries on this page after the filters.
+  // Export menu and link to the results table. "All" is every result of this catalogue. "Shown" is the results of the entries on this page after the filters.
   let shownEntries = [];
   const names = {};
   for (const [name, list] of Object.entries(entries)) for (const e of list) names[name + '/' + e.id] = e.name;
@@ -738,7 +742,7 @@ function entryLinks(links) {
   let exporter = null;
   if (!entryPage && window.Export) {
     const head = document.querySelector('.results-head');
-    exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog });
+    exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog, allText: 'All in this catalogue' });
     const link = el('a', 'Results table', 'results-link');
     link.href = 'results.html';
     head.append(link);
