@@ -577,7 +577,7 @@ Filters on the page: kind, type. Top-level fields that apply: `license`. The pag
 
 Model cards and system cards that developers publish, with the safety evaluations that each card reports.
 
-Filters on the page: kind, type, subject, weights. Top-level fields that apply: `base_model`, `license`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, subject, weights, third_party_testing, safety_areas. Top-level fields that apply: `base_model`, `license`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -622,7 +622,7 @@ Filters on the page: kind, type, subject, weights. Top-level fields that apply: 
 
 Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.
 
-Filters on the page: kind, type, params. Top-level fields that apply: `params`, `base_model`, `license`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, base_model, params. Top-level fields that apply: `params`, `base_model`, `license`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 

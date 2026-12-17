@@ -118,7 +118,7 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "site", "output", "setting", "updates"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"}
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -129,8 +129,10 @@ class Spec(unittest.TestCase):
             if "params" in spec["filters"]:
                 self.assertIn("params", spec["entry_fields"], name)
             for field in spec["filters"]:
-                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight", "site", "output", "setting", "updates"):
+                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"):
                     self.assertIn(field, spec["fields"], name)
+            if "base_model" in spec["filters"]:
+                self.assertIn("base_model", spec["entry_fields"], name)
 
 
 class Docs(unittest.TestCase):
@@ -803,12 +805,17 @@ class SharedHeader(unittest.TestCase):
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', menu[0])
         outside = full.replace(menu[0], "")
-        for kept in ("map.html", "whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
+        for kept in ("whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
             self.assertIn(kept, outside)
-        self.assertEqual(full.count("<details"), 1)
+        # GB 219: the Safety map sits in the Meta-analysis menu.
+        meta = re.search(r'<details class="menu meta">.*?</details>', full, re.S)
+        self.assertIn("<summary>Meta-analysis</summary>", meta[0])
+        self.assertIn('href="map.html"', meta[0])
+        self.assertEqual(full.count("<details"), 2)
         # Zero catalogues: no empty menu. One unclosed-tag check: every opened details closes.
         none = build.render_header({c: [] for c in build.PAGE_OF})
-        self.assertNotIn("<details", none)
+        self.assertNotIn("Catalogues</summary>", none)
+        self.assertEqual(none.count("<details"), 1)
         self.assertIn("map.html", none)
         self.assertEqual(full.count("<details"), full.count("</details>"))
         # The menu script closes on Escape and holds no model text or special token.
@@ -816,10 +823,10 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("{{", full)
 
     def test_hub_page_and_slash_shortcut(self):
-        """GB 218: the hub is in the Catalogues menu, counts come from entries, '/' focuses the search box."""
+        """GB 218: the hub is in the Meta-analysis menu (GB 219), counts come from entries, '/' focuses the search box."""
         import build
         full = build.render_header({c: [{"id": "x"}] for c in build.PAGE_OF})
-        self.assertIn('href="multiagent.html"', re.search(r'<details class="menu">.*?</details>', full, re.S)[0])
+        self.assertIn('href="multiagent.html"', re.search(r'<details class="menu meta">.*?</details>', full, re.S)[0])
         self.assertIn("e.key !== '/'", full)
         self.assertNotIn("./#search-all", full)  # no box: "/" does nothing
         self.assertIn("closest('input, textarea, select, [contenteditable]')", full)  # ignored while typing
@@ -833,6 +840,16 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("modelorgs.html", body)  # a catalogue with no entries has no row
         self.assertEqual(body.count("<li>"), body.count("</li>"))  # no unclosed tag
         self.assertNotIn("{{", body)
+        # GB 218 follow-up: Agents and Relationship links; buckets match catalogs.js; empty and malformed swarm data add no row.
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": {"min": 2, "max": 10}}}), ["2 to 5", "6 to 20"])
+        self.assertEqual([build.agent_buckets(e) for e in ({}, {"swarm": None}, {"swarm": {"agents": None}}, {"swarm": {"agents": 0}})], [[], [], [], []])
+        envs = [{"swarm": {"agents": 3, "objectives": "mixed-motive"}}, {"swarm": {"agents": 101, "objectives": "unknown"}}, {"swarm": {"objectives": "<x>{{"}}, {}]
+        hub = build.hub_body({"environments": envs}, spec)
+        self.assertIn('environments.html?relationship=mixed-motive">Mixed-motive</a>: 1 entries', hub)
+        self.assertIn('environments.html?agents=2%20to%205">2 to 5 agents</a>: 1 entries', hub)
+        self.assertIn('agents=Over%20100">Over 100 agents</a>: 1 entries', hub)
+        self.assertNotIn("<x>", hub)
+        self.assertNotIn("relationship=", build.hub_body({"environments": [{}]}, spec))
         self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li>"), 0)  # no kind group in the spec
 
     def test_home_lists_four_popular_entries_per_column(self):
@@ -915,7 +932,7 @@ class Round2Tiles(unittest.TestCase):
 
     def test_guards(self):
         self.assertIn("(fieldValues('site') || [])", self.src)  # empty input: a catalogue with no such field
-        self.assertIn("more.hidden = from + PAGE_SIZE >= shown.length;", self.src)  # zero count: no button when no tile is left
+        self.assertIn("more.hidden = from + PAGE_SIZE >= rows.length;", self.src)  # zero count: no button when no tile is left
         self.assertIn("/^\\d{4}(-\\d{2})?/.test(d || '')", self.src)  # malformed date: shows nothing
         self.assertIn("return value ? [].concat(value).filter(Boolean) : [entry.type];", self.src)  # no value: Type stays
         self.assertNotIn("innerHTML = entry", self.src)  # special tokens in model text: tiles use textContent only
@@ -956,6 +973,16 @@ class WhatsNew(unittest.TestCase):
             build.write_feeds(out, {})  # zero changes
             self.assertEqual(json.loads((out / "feed.json").read_text())["items"], [])
             xml.dom.minidom.parse(str(out / "feed.xml"))
+
+    def test_bulk_day_is_one_line(self):
+        import build
+        spec = {"evals": {"title": "Evals"}}
+        bulk = [{**self.entry, "id": f"e{i}", "added": "2026-01-02", "checked": None} for i in range(build.BULK_DAY + 1)]
+        body = build.whatsnew_body({"evals": bulk}, spec)
+        self.assertIn(f"2026-01-02: bulk import, {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY + 1:,})", body)
+        small = build.whatsnew_body({"evals": bulk[:build.BULK_DAY]}, spec)  # at the limit: a plain count
+        self.assertIn(f"<li>2026-01-02: {build.BULK_DAY:,}</li>", small)
+        self.assertNotIn("bulk import", build.whatsnew_body({}, spec))  # zero changes
 
     def test_built_site(self):
         import build

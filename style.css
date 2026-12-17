@@ -225,9 +225,11 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .meta li + li::before { content: "•"; margin-right: .375rem; }
 .meta a { text-decoration: none; }
 .meta a:hover { text-decoration: underline; color: var(--ink); }
-#results, #catalog-results { display: grid; grid-template-columns: 1fr; gap: 1.25rem; align-items: start; }
-#results > .more, #results > .empty, #results > .table-wrap, #catalog-results > p { grid-column: 1 / -1; }
-#results .entry, #catalog-results .entry { margin: 0; height: 100%; }
+#results, #catalog-results, .family-list { display: grid; grid-template-columns: 1fr; gap: 1.25rem; align-items: start; }
+#results > .more, #results > .empty, #results > .table-wrap, #catalog-results > p, #catalog-results > .family { grid-column: 1 / -1; }
+.family > summary { cursor: pointer; padding: .6rem .8rem; border: 1px solid var(--line); border-radius: 8px; }
+.family-list { margin-top: 1.25rem; }
+#results .entry, #catalog-results .entry, .family-list .entry { margin: 0; height: 100%; }
 .entry .behavior { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .entry:has(details[open]) .behavior { display: block; }
 .entry dl.facts { grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
@@ -514,10 +516,9 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc pre { overflow-x: auto; margin: 0 0 1.25rem; padding: .9rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
 .doc pre code { background: none; border: 0; padding: 0; font-size: .82rem; line-height: 1.6; }
 .doc .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; }
-.doc .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.doc .grid td { padding: .45rem .7rem; }
-.doc .grid td:first-child { min-width: 0; }
-
+.doc .grid th, .safety-map .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.doc .grid td, .safety-map .grid td { padding: .45rem .7rem; }
+.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; }
 
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
@@ -739,17 +740,22 @@ select { background: var(--surface); color: var(--ink); }
 .export-menu button:hover { color: var(--ink); }
 .skip-link { position: absolute; left: .5rem; top: -4rem; z-index: 100; padding: .5rem .8rem; background: var(--forest); color: var(--forest-ink); border-radius: 4px; }
 .skip-link:focus { top: .5rem; }
-/* Safety map (GB 162) */
-.map-table { border-collapse: collapse; margin: 1rem 0 2rem; font-size: .9rem; }
-.map-table caption { text-align: left; color: var(--muted); padding-bottom: .4rem; }
-.map-table th, .map-table td { text-align: left; padding: .3rem 1rem .3rem 0; border-bottom: 1px solid var(--line); }
-.map-group { margin: 2rem 0; }
-.map-risk { border-top: 1px solid var(--line); padding: .5rem 0 1rem; }
-.map-risk h3 { margin: .5rem 0 0; }
+/* Safety map (GB 162, GB 219). Cards are .entry.full, tables are .table-wrap + .grid, headings follow .doc h2. See STYLE.md. */
+.safety-map { padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
+.safety-map h1 { margin-bottom: 1rem; }
+.safety-map h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); text-wrap: balance; }
+.safety-map > .table-wrap { margin: 1rem 0 0; overflow-x: auto; }
+.map-group, .map-cards .entry { scroll-margin-top: 66px; }
+.map-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; align-items: start; margin-top: 1rem; }
+.map-cards > .label { grid-column: 1 / -1; margin: 0; }
+.map-cards .entry { margin: 0; height: 100%; }
+.map-cards .entry > * { margin-inline: 0; }
+.map-cards .entry h3 + .behavior { margin-top: .4rem; }
 .map-why, .map-none { color: var(--muted); font-size: .8rem; }
 .safety-map details { margin: .2rem 0; }
 .safety-map ul, .related ul { margin: .3rem 0; padding-left: 1.25rem; }
-@media (max-width: 600px) { .map-table { display: block; overflow-x: auto; font-size: .82rem; } .map-table th, .map-table td { padding-right: .6rem; } }
+.safety-map li { overflow-wrap: anywhere; }
+@media (max-width: 560px) { .safety-map .grid th, .safety-map .grid td { padding: .4rem .25rem; } .safety-map .grid td { font-size: .74rem; } }
 /* Community mock (GB 188) */
 .community { margin: 1.5rem 0; padding: .75rem 1rem; border: 1px dashed var(--warn-line); border-radius: 6px; }
 .community-label { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid var(--warn-line); border-radius: 4px; padding: .3rem .6rem; font-weight: 600; font-size: .85rem; }
