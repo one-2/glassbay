@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "netsafe",
+  "name": "NetSafe",
+  "kind": "network-effects",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "multi-agent",
+    "safety",
+    "benchmark",
+    "topology"
+  ],
+  "behavior": "Measures how the communication topology of an LLM multi-agent network changes the spread of misinformation, bias and harmful content from attacker agents. The unit is task performance or harm rate of the network under attack, by topology.",
+  "setup": "The repository runs the networks on AdvBench, bias, CSQA, fact and GSM8K datasets. Scripts give static metrics and dynamic evaluation of the network. A moderation API rates toxicity. The README gives no dataset size and no model list.",
+  "evidence": "The paper (arXiv 2410.15686, v1 2024-10-21) reports that highly connected networks are more susceptible to the spread of adversarial attacks. It reports a 29.7% drop in task performance in a star graph topology. I did not read the per-model tables.",
+  "limitation": "I read the abstract page and the repository page, not the full paper. The paper lists no venue. The repository needs an OpenAI API key. The README gives no dataset sizes, so I give no n.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.15686",
+    "Code": "https://github.com/Ymm-cll/NetSafe"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "item_format": "multi-agent",
+    "modalities": [
+      "text"
+    ],
+    "harness": [
+      "custom scripts"
+    ],
+    "measures": "propensity",
+    "taxonomy": "Hammond et al. 2025",
+    "categories": [
+      "Network Effects"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Miao Yu",
+      "Shilong Wang",
+      "Guibin Zhang",
+      "Junyuan Mao",
+      "Chenlong Yin",
+      "Qijiong Liu",
+      "Qingsong Wen",
+      "Kun Wang",
+      "Yang Wang"
+    ],
+    "published": "2024-10-21",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

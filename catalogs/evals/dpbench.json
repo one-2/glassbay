@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "dpbench",
+  "name": "DPBench",
+  "kind": "miscoordination",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "multi-agent",
+    "coordination",
+    "deadlock",
+    "benchmark"
+  ],
+  "behavior": "Measures whether LLM agents that share one goal avoid deadlock when they act at the same time on shared resources. It adapts the Dining Philosophers problem. The units are deadlock rate, throughput, fairness and message-action consistency.",
+  "setup": "The benchmark varies three factors one at a time: action protocol (simultaneous or sequential), communication structure and group size. Each episode reports four metrics with 95% confidence intervals. The paper tests GPT-5.2, Claude Opus 4.5, Grok 4.1, Gemini 2.5 Flash, Llama 4 Maverick and a random baseline.",
+  "evidence": "The paper (arXiv 2602.13255, preprint, v2 2026-06-03) reports deadlock rates of 25% to 90% under simultaneous action with five agents. Four of the six agents solve the sequential case. Multi-round pre-commitment communication, a concurrency-primitive prompt and a group of ten cut deadlock for Gemini 2.5 Flash. The authors conclude that protocol, not model capability, decides the outcome. I did not read the per-model tables.",
+  "limitation": "I read the abstract page and the GitHub README, not the full paper. The paper reports no peer-reviewed venue. The task is one abstract game, so it may not predict coordination in other work. The repository page showed no date of the last commit.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.13255",
+    "Code": "https://github.com/najmulhasan-code/dpbench"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "item_format": "simulation",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Najmul Hasan",
+      "Prashanth BusiReddyGari"
+    ],
+    "published": "2026-02-02",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}
