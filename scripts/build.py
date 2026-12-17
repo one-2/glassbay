@@ -221,6 +221,7 @@ def build(out=ROOT / "_site"):
         shutil.rmtree(out)
     out.mkdir()
     header = render_header(groups)
+    unchecked = candidates(groups)
     for name in PAGES + tuple(CATALOG_PAGES):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
@@ -231,6 +232,8 @@ def build(out=ROOT / "_site"):
             if name == "index.html":
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
+                # Candidates are not in search.json, so the build writes their counts.
+                text = re.sub(r'data-cand="(\w+)">', lambda m: m[0] + (f" + {len(unchecked[m[1]]):,} unchecked" if unchecked.get(m[1]) else ""), text)
             assert "<!--HEADER-->" in text, name + " has no header marker"
             text = re.sub(r'(<meta name="description" [^\n]*\n)', lambda m: m[1] + social_tags(name, text), text, count=1)
             (out / name).write_text(text.replace("<!--HEADER-->", current + NOSCRIPT))
@@ -241,7 +244,6 @@ def build(out=ROOT / "_site"):
     (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
-    unchecked = candidates(groups)
     for group in unchecked.values():
         for entry in group:
             entry["inference"], entry["inference_base"] = served(entry, lookup)

@@ -578,6 +578,26 @@ class SiteCatalogues(unittest.TestCase):
                 index = (out / "index.html").read_text()
                 self.assertIn(f'data-count="{name}"', index, name)
 
+    def test_home_page_counts_unchecked_candidates_and_labels_plans(self):
+        import build
+        import entries as entries_module
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            groups = build.build(out)
+            index = (out / "index.html").read_text()
+            for name, group in entries_module.candidates(groups).items():
+                match = re.search(rf'data-cand="{name}">([^<]*)<', index)
+                self.assertIsNotNone(match, name)
+                # A catalogue with no candidates shows nothing, not "0 unchecked".
+                self.assertEqual(match[1], f" + {len(group):,} unchecked" if group else "", name)
+            self.assertNotIn("{{", index)
+            self.assertIn("Plans. None of these exists yet.", index)
+        # Zero candidates everywhere: the spans stay empty.
+        with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            self.assertNotIn("unchecked<", (out / "index.html").read_text())
+
     def test_build_output_has_no_trace_of_a_hidden_catalogue(self):
         import build
         with mock.patch.dict(SPEC["catalogs"]["modelcards"], {"site": False}), tempfile.TemporaryDirectory() as folder:
