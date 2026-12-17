@@ -86,6 +86,7 @@ def changes(shown):
     return sorted(out, key=lambda c: (c["date"], c["kind"], c["catalog"], c["id"]), reverse=True)
 
 
+BULK_DAY = 500  # A day with more changes than this reads as one bulk import line.
 LATEST = 10  # Changes shown per catalogue on the page and in the feeds. A bulk import (2,475 model organisms) must not flood them.
 
 
@@ -101,7 +102,13 @@ def whatsnew_body(shown, spec_of):
                      + (f' (<a href="{escape(c["source"], {chr(34): "&quot;"})}">source</a>)' if c["source"] else "") + "</li>")
     log = changes(shown)
     days = Counter(c["date"] for c in log)
-    html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(f"      <li>{d}: {n}</li>\n" for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
+    def day(d, n):
+        if n <= BULK_DAY:
+            return f"      <li>{d}: {n:,}</li>\n"
+        by = Counter(c["catalog"] for c in log if c["date"] == d)
+        top = ", ".join(spec_of[c]["title"] + f" {k:,}" for c, k in by.most_common(3))
+        return f"      <li>{d}: bulk import, {n:,} changes ({top})</li>\n"
+    html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
     for catalog in shown:
         top, more = latest(log, catalog)
         if top:

@@ -111,7 +111,7 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "base_model", "third_party_testing", "safety_areas"}
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -122,8 +122,10 @@ class Spec(unittest.TestCase):
             if "params" in spec["filters"]:
                 self.assertIn("params", spec["entry_fields"], name)
             for field in spec["filters"]:
-                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight"):
+                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight", "third_party_testing", "safety_areas"):
                     self.assertIn(field, spec["fields"], name)
+            if "base_model" in spec["filters"]:
+                self.assertIn("base_model", spec["entry_fields"], name)
 
 
 class Docs(unittest.TestCase):
@@ -852,6 +854,16 @@ class WhatsNew(unittest.TestCase):
             build.write_feeds(out, {})  # zero changes
             self.assertEqual(json.loads((out / "feed.json").read_text())["items"], [])
             xml.dom.minidom.parse(str(out / "feed.xml"))
+
+    def test_bulk_day_is_one_line(self):
+        import build
+        spec = {"evals": {"title": "Evals"}}
+        bulk = [{**self.entry, "id": f"e{i}", "added": "2026-01-02", "checked": None} for i in range(build.BULK_DAY + 1)]
+        body = build.whatsnew_body({"evals": bulk}, spec)
+        self.assertIn(f"2026-01-02: bulk import, {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY + 1:,})", body)
+        small = build.whatsnew_body({"evals": bulk[:build.BULK_DAY]}, spec)  # at the limit: a plain count
+        self.assertIn(f"<li>2026-01-02: {build.BULK_DAY:,}</li>", small)
+        self.assertNotIn("bulk import", build.whatsnew_body({}, spec))  # zero changes
 
     def test_built_site(self):
         import build

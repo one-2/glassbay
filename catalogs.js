@@ -80,7 +80,7 @@ function saturationOf(scores) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -246,16 +246,18 @@ function saturationOf(scores) {
   // most common first, at most SUBJECT_CHIPS. Any other subject is found with the search box.
   const SUBJECT_CHIPS = 20;
   const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
-  const subjectFilter = {
-    key: 'subject', title: 'Subject', cls: 'c-art',
+  const topNames = (namesOf, key, title) => ({
+    key, title, cls: 'c-art',
     options: () => {
       const counts = new Map();
-      for (const e of all) for (const n of subjectNames(e)) counts.set(n, (counts.get(n) || 0) + 1);
+      for (const e of all) for (const n of namesOf(e)) counts.set(n, (counts.get(n) || 0) + 1);
       const top = [...counts].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, SUBJECT_CHIPS);
       return [['', 'Any', svg('any')], ...top.map(([n]) => [n, n])];
     },
-    test: (e, v) => subjectNames(e).includes(v)
-  };
+    test: (e, v) => namesOf(e).includes(v)
+  });
+  const subjectFilter = topNames(subjectNames, 'subject', 'Subject');
+  const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
   const FILTERS = {
@@ -267,14 +269,17 @@ function saturationOf(scores) {
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     subject: subjectFilter,
+    base_model: baseFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
+    third_party_testing: facet('testing', 'Third-party testing', 'c-tool', e => e.details.third_party_testing ? [e.details.third_party_testing] : [], ((spec[catalog].fields || {}).third_party_testing || {}).values),
+    safety_areas: facet('areas', 'Safety areas', 'c-topic', e => e.details.safety_areas || [], ((spec[catalog].fields || {}).safety_areas || {}).values),
     evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator),
     // Mitigation fields. Values come from the spec. threat is a list, stage and oversight are single values.
     threat: facet('threat', 'Threat', 'c-topic', e => e.details.threat || [], ((spec[catalog].fields || {}).threat || {}).values),
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
     oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values)
   };
-  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
+  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'base_model', 'weights', 'third_party_testing', 'safety_areas', 'evaluator', 'threat', 'stage', 'oversight'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
   const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);
@@ -832,6 +837,30 @@ function saturationOf(scores) {
     exporter = Export.mount(head, { entries: shownEntryRows, ...(hasResults ? { all: () => allRecords, shown: shownRecords } : {}), name: 'glassbay-' + catalog, allText: 'All results in this catalogue' });
   }
 
+  // A family is the text before " · " in a name, shared by at least FAMILY_MIN entries of the catalogue (the 1,399 Pando adapters).
+  // The page shows it as one row with a count. The cards load when the row opens.
+  const FAMILY_MIN = 200;
+  const familyName = e => e.name.includes(' · ') ? e.name.split(' · ')[0] : '';
+  const familyCount = new Map();
+  for (const e of all) if (familyName(e)) familyCount.set(familyName(e), (familyCount.get(familyName(e)) || 0) + 1);
+  const familyOf = e => familyCount.get(familyName(e)) >= FAMILY_MIN ? familyName(e) : '';
+  const openFamilies = new Set();
+  function familyRow(family, members) {
+    const row = el('details', null, 'family');
+    row.append(el('summary', family + ': ' + members.length.toLocaleString('en-AU') + (members.length === 1 ? ' entry' : ' entries')));
+    row.addEventListener('toggle', () => {
+      if (!row.open) { openFamilies.delete(family); return; }
+      openFamilies.add(family);
+      if (row.querySelector('.family-list')) return;
+      const list = el('div', null, 'family-list');
+      for (const m of members) list.append(card(m));
+      row.append(list);
+      clampTags(list);
+    });
+    row.open = openFamilies.has(family);
+    return row;
+  }
+
   function render(controls = true) {
     $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
@@ -844,7 +873,14 @@ function saturationOf(scores) {
     const out = $('catalog-results');
     out.replaceChildren();
     if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. docs/catalogs.md explains how to add one.', 'behavior'));
-    for (const entry of shown) out.append(card(entry));
+    const seen = new Set();
+    for (const entry of shown) {
+      const family = familyOf(entry);
+      if (!family) { out.append(card(entry)); continue; }
+      if (seen.has(family)) continue;
+      seen.add(family);
+      out.append(familyRow(family, shown.filter(e => familyOf(e) === family)));
+    }
     clampTags(out);
     state.params = useParams ? slider.get() : '';
     state.rows = useRows ? rowsSlider.get() : '';
