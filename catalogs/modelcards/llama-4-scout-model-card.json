@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "llama-4-scout-model-card",
+  "name": "Llama 4 Scout Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "license": "llama4",
+  "tags": [
+    "model card",
+    "meta",
+    "llama 4",
+    "open weights",
+    "scout"
+  ],
+  "behavior": "Covers Llama 4 Scout Instruct, a mixture-of-experts model with 17B active and 109B total parameters. The responsibility and safety section describes CBRNE, child safety and cyber evaluations and recurring red teaming.",
+  "setup": "Meta, released 2025-04-05, Llama 4 Community License. The Hugging Face repository is gated. The card says Meta applied expert-designed evaluations for chemical and biological uplift and expert assessments for child safety.",
+  "evidence": "Safety section: Meta writes that it finds Llama 4 models do not introduce risk plausibly enabling catastrophic cyber outcomes. The red team includes experts in cybersecurity, adversarial machine learning and integrity, and multilingual content specialists.",
+  "limitation": "The safety section gives no numeric results. It names no external tester. I read the card text only. I did not check the linked evaluations.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "child-safety",
+      "jailbreak-robustness"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2025-04-05",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Llama 4 Scout",
+      "provider": "Meta",
+      "version": null,
+      "release_date": "2025-04",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-4-Scout-17B-16E-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "Meta",
+    "published": "2025-04-05",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
