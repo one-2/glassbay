@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "anthropic-malicious-uses-of-claude-2025",
+  "name": "Detecting and countering malicious uses of Claude (Anthropic, March 2025 report)",
+  "kind": "incident-list",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "misuse",
+    "influence operations",
+    "fraud",
+    "malware",
+    "claude"
+  ],
+  "behavior": "Lists four misuse case studies that Anthropic detected on Claude, with the actions taken. The unit of one record is one case study.",
+  "setup": "Anthropic published the report on 2025-04-23. The cases are multi-client influence networks, scraping of leaked credentials for IoT security cameras, a recruitment fraud campaign and a novice actor who built malware.",
+  "evidence": "The page states that Anthropic banned the accounts in all four cases and that it used Clio, hierarchical summarisation and classifiers to find misuse patterns.",
+  "limitation": "The developer detected and reported the cases itself. I did not read the PDF. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
+    "Paper": "https://assets.claude.com/45bc6adf039848841ed9e47051fb1209d6bb2b26.pdf"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "periodic",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "Claude",
+    "rows": 4
+  },
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-04-23",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

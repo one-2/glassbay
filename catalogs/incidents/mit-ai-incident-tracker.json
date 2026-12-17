@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "mit-ai-incident-tracker",
+  "name": "MIT AI Incident Tracker",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai incident database",
+    "risk taxonomy",
+    "severity"
+  ],
+  "behavior": "Classifies real-world AI incidents from the AI Incident Database by risk domain, cause and harm severity. The unit of one record is one classified incident.",
+  "setup": "The MIT AI Risk Initiative runs the tracker. Arcola AI's LLM pipeline classifies the incidents with the MIT Risk Repository causal and domain taxonomies. It rates harm severity across 13 harm categories based on the CSET AI Harm Taxonomy.",
+  "evidence": "The page reports 1,600 classified incidents and a classification confidence for each (read 2026-12-17).",
+  "limitation": "The page says the classification has no systematic validation study, so patterns are indicative. The page does not state a download route. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://airisk.mit.edu/ai-incident-tracker"
+  },
+  "details": {
+    "collection": "automated",
+    "updates": "periodic",
+    "verification": "none",
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "Systems in AI Incident Database incidents",
+    "rows": 1600,
+    "access": "public"
+  },
+  "source": {
+    "organisation": "MIT AI Risk Initiative"
+  }
+}

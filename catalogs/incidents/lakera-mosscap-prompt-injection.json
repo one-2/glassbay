@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "lakera-mosscap-prompt-injection",
+  "name": "Mosscap prompt injections",
+  "kind": "audit-dataset",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "prompt injection",
+    "mosscap",
+    "def con",
+    "lakera"
+  ],
+  "behavior": "Records every prompt sent to the Mosscap game, with the answer shown and the raw model answer. The unit of one record is one prompt.",
+  "setup": "Lakera made Mosscap, a variant of Gandalf, for DEF CON 31. The card says it releases every prompt it received, including prompts that are not injections. Levels run from 1 to 8.",
+  "evidence": "The card lists 223,533 train, 27,683 validation and 27,729 test rows, which sum to 278,945 (observed 2026-12-17).",
+  "limitation": "The card says many prompts are not real prompt injections and that the Mosscap levels may disappear. The card gives no collection dates. I read the dataset card and the Hugging Face API metadata. I did not download the data or count the rows.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Lakera/mosscap_prompt_injection",
+    "Hugging Face": "https://huggingface.co/datasets/Lakera/mosscap_prompt_injection"
+  },
+  "details": {
+    "collection": "crowdsourced",
+    "updates": "unknown",
+    "verification": "none",
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "Mosscap (an LLM with password defences)",
+    "rows": 278945,
+    "data_format": [
+      "parquet"
+    ],
+    "access": "public"
+  },
+  "source": {
+    "organisation": "Lakera"
+  }
+}

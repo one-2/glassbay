@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "openai-disrupting-malicious-uses-oct-2025",
+  "name": "Disrupting malicious uses of AI: October 2025 (OpenAI)",
+  "kind": "incident-list",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "misuse",
+    "threat intelligence",
+    "influence operations",
+    "scams",
+    "openai"
+  ],
+  "behavior": "Lists case studies of malicious use of OpenAI models that OpenAI disrupted in the past quarter. The categories are authoritarian control, scams, cyber activity and covert influence.",
+  "setup": "OpenAI published the report on 2025-10-07. The page says OpenAI has disrupted and reported over 40 networks since public threat reporting began in February 2024.",
+  "evidence": "The page states over 40 disrupted networks since 2024-02 and that threat actors 'bolt AI onto old playbooks' instead of gaining new offensive capability.",
+  "limitation": "The developer detected and reported the cases itself. The case-study detail sits in a linked PDF that I did not read. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://openai.com/global-affairs/disrupting-malicious-uses-of-ai-october-2025/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "periodic",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2024-02",
+    "period_end": "2025-10",
+    "subject_systems": "OpenAI models"
+  },
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2025-10-07",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

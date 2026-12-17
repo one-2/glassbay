@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "openai-state-affiliated-threat-actors-2024",
+  "name": "Disrupting malicious uses of AI by state-affiliated threat actors (OpenAI)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "misuse",
+    "state actors",
+    "threat intelligence",
+    "microsoft",
+    "openai"
+  ],
+  "behavior": "Reports the disruption of five state-affiliated actors that used OpenAI services. It names the actors and what they did.",
+  "setup": "OpenAI published it on 2024-02-14 with Microsoft Threat Intelligence. The actors are Charcoal Typhoon and Salmon Typhoon (China), Crimson Sandstorm (Iran), Emerald Sleet (North Korea) and Forest Blizzard (Russia).",
+  "evidence": "The post states that the actors mainly used the services for open-source research, translation, debugging, basic coding and drafting content. OpenAI describes the capabilities for malicious cyber tasks as 'limited, incremental'. OpenAI terminated the associated accounts.",
+  "limitation": "OpenAI and Microsoft attribute the actors and no outside party verified it. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "OpenAI services",
+    "rows": 5
+  },
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2024-02-14",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
