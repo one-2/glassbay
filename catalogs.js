@@ -463,6 +463,7 @@ function saturationOf(scores) {
     }
 
     const body = el('div', null, 'entry-body');
+    if (isCandidate(entry)) body.append(el('strong', 'Why we accepted it', 'why-label'));
     body.append(el('p', entry.behavior, 'behavior'));
     const links = el('p', null, 'links');
     for (const [name, url] of entryLinks(entry.links)) {

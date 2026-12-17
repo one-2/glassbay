@@ -210,5 +210,39 @@ class RealData(unittest.TestCase):
         self.assertEqual(repeats, [])
 
 
+class BulkJson(unittest.TestCase):
+    """GB 197 items 10 and 11: the bulk JSON lists candidates apart from entries. The card labels the gate text."""
+
+    @classmethod
+    def setUpClass(cls):
+        import build
+        cls.tmp = tempfile.TemporaryDirectory()
+        build.build(Path(cls.tmp.name) / "site")
+        cls.bulk = json.loads((Path(cls.tmp.name) / "site/catalogs.json").read_text())
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+
+    def test_candidates_key_is_separate_and_every_item_has_a_tier(self):
+        self.assertIn("candidates", self.bulk)
+        for catalog, group in self.bulk["candidates"].items():
+            self.assertIn(catalog, self.bulk["entries"])
+            ids = {e["id"] for e in self.bulk["entries"][catalog]}
+            for e in group:  # an empty group is fine
+                self.assertTrue(e.get("tier"))
+                self.assertNotIn(e["id"], ids)
+        self.assertFalse(any(e.get("tier") for g in self.bulk["entries"].values() for e in g))
+
+    def test_llms_txt_names_the_key_and_says_unchecked(self):
+        text = (E.ROOT / "llms.txt").read_text()
+        self.assertIn("`candidates`", text)
+        self.assertIn("unchecked", text)
+
+    def test_card_labels_gate_text_for_candidates_only(self):
+        js = (E.ROOT / "catalogs.js").read_text()
+        self.assertIn("if (isCandidate(entry)) body.append(el('strong', 'Why we accepted it'", js)
+
+
 if __name__ == "__main__":
     unittest.main()
