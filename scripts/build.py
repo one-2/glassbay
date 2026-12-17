@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape
 
 import hf_cards
 from entries import ROOT, SPEC, candidates, entries, results
+from model_names import annotate
 from results_norm import normalise
 from safety_map import build_map
 
@@ -218,6 +219,7 @@ def build(out=ROOT / "_site"):
     scores = results(groups)
     shown = {c: g for c, g in groups.items() if c not in hidden()}
     scores = {k: v for k, v in scores.items() if k.split("/")[0] in shown}
+    annotate(scores, groups)  # model.canonical and subjects[].canonical: one name for the spellings of a model (in the glassriver contract)
     lookup = providers()
     for group in groups.values():
         for entry in group:
