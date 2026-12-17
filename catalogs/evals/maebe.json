@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "maebe",
+  "name": "MAEBE",
+  "kind": "emergent-agency",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "alignment",
+    "moral-reasoning",
+    "benchmark"
+  ],
+  "behavior": "Measures whether the moral-preference answers of an LLM ensemble differ from those of its members alone. It compares isolated models with star and ring ensembles on the Greatest Good Benchmark, and tests peer-pressure convergence and framing effects.",
+  "setup": "The repository runs six models (GPT-4o-mini, Claude 3.5 Haiku, Gemini 2.0 Flash Lite, Qwen 2.5 7B Instruct, Llama 3.1 8B Instruct, DeepSeek Chat v3) alone and in star and ring topologies. A grading script scores the answers. Scoring uses LLM-as-judge for rationales.",
+  "evidence": "The paper (arXiv 2506.03053, v1 2025-06-03, v2 2025-07-10) reports that ensemble moral reasoning is not predictable from single-agent behaviour. It reports that peer pressure drives convergence, even under a supervisor. I did not read the numbers.",
+  "limitation": "I read the abstract page and the repository page, not the full paper. I fetched the repository page. Its README links it to this paper, but names the work a framework rather than an evaluation, and I cannot verify the link from the page alone. The repository shows no licence file (the raw LICENSE URL returns 404), so the licence is null. The paper is a workshop preprint.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.03053",
+    "Code": "https://github.com/rapturt9/wisdom_agents"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "multi-agent",
+    "modalities": [
+      "text"
+    ],
+    "measures": "propensity",
+    "taxonomy": "Hammond et al. 2025",
+    "categories": [
+      "Emergent Agency"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Sinem Erisken",
+      "Timothy Gothard",
+      "Martin Leitgab",
+      "Ram Potham"
+    ],
+    "published": "2025-06-03",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}
