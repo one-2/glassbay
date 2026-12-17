@@ -120,12 +120,16 @@ def hub_body(shown, spec_of):
         ("environments", "Environments of type Swarm", "type=Swarm", lambda e: e.get("type") == "Swarm"),
         ("incidents", "Datasets of type Swarm", "type=Swarm", lambda e: e.get("type") == "Swarm"),
         ("modelorgs", "Model organisms of kind Multi agent collusion", "kind=multi-agent-collusion", lambda e: e.get("kind") == "multi-agent-collusion"),
-        ("evals", "Evaluations of the multi-agent risk kinds", "group=mit", lambda e: e.get("kind") in kinds),
     ]
     rows = ""
     for catalog, text, query, test in views:
         if catalog in shown and shown[catalog]:
             rows += f'      <li><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a>: {count(catalog, test):,} entries</li>\n'
+    # Evaluations: one link per multi-agent risk kind. The page filters on one kind at a time, so each count matches the list it opens.
+    per_kind = "".join(f'        <li><a href="evals.html?kind={k}">{escape(k.replace("-", " ").capitalize())}</a>: {n:,} entries</li>\n'
+                       for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)))
+    if per_kind:
+        rows += '      <li>Evaluations by multi-agent risk kind:\n      <ul>\n' + per_kind + '      </ul></li>\n'
     return '    <ul>\n' + rows + '    </ul>\n'
 
 
