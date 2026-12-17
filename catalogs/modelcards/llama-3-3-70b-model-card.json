@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "llama-3-3-70b-model-card",
+  "name": "Llama 3.3 70B Instruct Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": "llama3.3",
+  "tags": [
+    "model card",
+    "meta",
+    "llama 3.3",
+    "open weights"
+  ],
+  "behavior": "Covers Llama 3.3 70B Instruct. The responsibility and safety section describes chatbot, coding assistant and tool call evaluations with Llama Guard 3, red teaming, CBRNE uplift testing, child safety assessments and cyber uplift studies.",
+  "setup": "Meta, released 2024-12-06, Llama 3.3 Community License. The card refers to Llama 3 family studies: a cyber attack uplift study and a study of autonomous ransomware-style operations. It advises developers to build their own evaluation dataset.",
+  "evidence": "Safety section: red team of experts in cybersecurity, adversarial machine learning, responsible AI and integrity. CBRNE uplift testing and expert-led child safety assessments carry over from the Llama 3 family.",
+  "limitation": "The card reports no quantitative safety scores and does not say which results apply to 3.3 itself. It names no external tester. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "child-safety",
+      "jailbreak-robustness"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2024-12-06",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3.3 70B",
+      "provider": "Meta",
+      "version": null,
+      "release_date": "2024-12",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.3-70B-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "Meta",
+    "published": "2024-12-06",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

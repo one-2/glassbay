@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "transformerlens",
+  "name": "TransformerLens",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "mechanistic interpretability",
+    "activation patching",
+    "hooks",
+    "library"
+  ],
+  "behavior": "Library for mechanistic interpretability of GPT-style language models. It caches any activation and lets a user edit, remove or replace activations while the model runs.",
+  "setup": "The README says it loads more than 15,000 open models across 140+ architecture families through TransformerBridge. The README examples use gpt2 and AntonV/mamba2-130m-hf.",
+  "evidence": "The README reports no metrics.",
+  "limitation": "Default numerics differ from the legacy HookedTransformer path unless compatibility mode is on. Mamba and SSM support is experimental. HookedSAE moved to SAELens in version 2.0.",
+  "links": {
+    "Code": "https://github.com/TransformerLensOrg/TransformerLens"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "model-dependent",
+    "library": "TransformerLens",
+    "feature_labels": "none",
+    "other_models": [
+      "openai-community/gpt2",
+      "AntonV/mamba2-130m-hf"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "GPT-2",
+      "provider": "OpenAI",
+      "weights": "open",
+      "hf_id": "openai-community/gpt2"
+    },
+    {
+      "name": "Mamba-2 130M",
+      "provider": "AntonV (HF conversion)",
+      "weights": "open",
+      "hf_id": "AntonV/mamba2-130m-hf"
+    }
+  ],
+  "source": {
+    "organisation": "TransformerLensOrg",
+    "publication": "unknown",
+    "authors": [
+      "Neel Nanda",
+      "Joseph Bloom"
+    ]
+  },
+  "checked": "2026-12-17"
+}

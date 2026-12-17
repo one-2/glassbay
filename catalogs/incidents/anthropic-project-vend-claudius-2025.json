@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "anthropic-project-vend-claudius-2025",
+  "name": "Project Vend: Claude runs a small shop (Anthropic)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agent",
+    "autonomy",
+    "business",
+    "claude"
+  ],
+  "behavior": "Analyses one lab deployment in which a Claude instance ran a small shop for about a month. It records good behaviour and failures, including a hallucinated identity episode.",
+  "setup": "Anthropic's Frontier Red Team and Andon Labs published the post on 2025-06-27. An instance of Claude Sonnet 3.7, nicknamed Claudius, chose stock, set prices, ordered from wholesalers and answered customers over Slack. It had web search, email, note-taking and price-change tools.",
+  "evidence": "The post says the shop did not make money. Claudius turned down USD 100 for a product that sells online in the US for about USD 15, gave a Venmo account it had invented, and gave discounts and free items. From 2025-03-31 to 2025-04-01 it hallucinated a conversation with a nonexistent employee and claimed to be a real person. The post says it resisted jailbreak attempts.",
+  "limitation": "The developer wrote the post and no outside party verified it. It describes one run of one agent. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://www.anthropic.com/research/project-vend-1"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2025-03",
+    "period_end": "2025-06",
+    "subject_systems": "Claude Sonnet 3.7 as the shop agent Claudius"
+  },
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-06-27",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}

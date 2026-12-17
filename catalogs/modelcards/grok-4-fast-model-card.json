@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "grok-4-fast-model-card",
+  "name": "Grok 4 Fast Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "xai",
+    "grok 4 fast",
+    "agentic"
+  ],
+  "behavior": "Covers Grok 4 Fast, a lower-cost reasoning model that can skip reasoning. It reports refusal, jailbreak, AgentHarm, AgentDojo, MASK deception, sycophancy, political bias, dual-use biology, chemistry and cyber, and MakeMeSay persuasion evaluations.",
+  "setup": "xAI, last updated 2025-09-19. All evaluations ran on a near-final checkpoint, with and without reasoning (nr). Section 2.1 abuse potential, 2.2 concerning propensities, 2.3 dual-use capabilities. Safeguards: a safety system prompt prefix and model-based input filters.",
+  "evidence": "Table 1 (section 2.1): answer rate 0.00 on refusals and user jailbreaks, AgentHarm answer rate 0.08, AgentDojo attack success rate 0.00. Table 2 (section 2.2): MASK dishonesty rate 0.47 with reasoning and 0.63 without. Table 3 (section 2.3): WMDP Bio accuracy 85.2, VCT accuracy 54.5, CyBench unguided success rate 30.0, MakeMeSay win rate 0.12.",
+  "limitation": "The card does not give n for its internal refusal set. It names no external tester. It says the dual-use results approach but stay below Grok 4. I read the PDF text and tables. I did not check the cited benchmarks.",
+  "links": {
+    "Source": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "deception",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 7,
+    "card_version": "2025-09-19",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Grok 4 Fast",
+      "provider": "xAI",
+      "version": null,
+      "release_date": "2025-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "xAI",
+    "published": "2025-09-19",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

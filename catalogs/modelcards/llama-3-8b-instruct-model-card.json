@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "llama-3-8b-instruct-model-card",
+  "name": "Meta Llama 3 8B Instruct Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "llama3",
+  "tags": [
+    "model card",
+    "meta",
+    "llama 3",
+    "open weights"
+  ],
+  "behavior": "Covers Meta Llama 3 8B Instruct. The page also describes the 70B variant. The responsibility and safety section describes red teaming, refusal behaviour, CBRNE uplift testing with external experts, CyberSecEval results and child safety assessments.",
+  "setup": "Meta, released 2024-04-18, Llama 3 Community License. The card states a second CBRNE assessment used external experts to run an uplift test against web search without the model.",
+  "evidence": "Safety section: Meta writes that Llama 3 is significantly less likely to falsely refuse than Llama 2, and that CyberSecEval shows it in the same range or safer than models of equivalent coding capability.",
+  "limitation": "The card gives no numeric safety results. It does not name the external CBRNE experts. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "child-safety",
+      "jailbreak-robustness"
+    ],
+    "third_party_testing": "named-external",
+    "card_version": "2024-04-18",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3 8B Instruct",
+      "provider": "Meta",
+      "version": null,
+      "release_date": "2024-04",
+      "weights": "open",
+      "hf_id": "meta-llama/Meta-Llama-3-8B-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "Meta",
+    "published": "2024-04-18",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

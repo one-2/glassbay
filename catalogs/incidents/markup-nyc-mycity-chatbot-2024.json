@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "markup-nyc-mycity-chatbot-2024",
+  "name": "NYC's AI chatbot tells businesses to break the law (The Markup)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "tags": [
+    "chatbot",
+    "government",
+    "legal advice",
+    "mycity"
+  ],
+  "behavior": "Analyses one government chatbot that gave incorrect legal information to businesses. The unit is one investigative article.",
+  "setup": "Colin Lecher published the article on 2024-03-29. It tests the New York City MyCity business chatbot, which runs on Microsoft Azure AI services. The Markup released it under CC BY-NC-ND 4.0.",
+  "evidence": "The article reports wrong answers on Section 8 vouchers, lockouts, rent limits, cash payments, tips and funeral pricing. It reports that ten Markup staff asked one question and all received the same 'no', while another test gave the opposite answer. A city spokesperson said the bot is a pilot that will improve.",
+  "limitation": "The article does not give a count of questions tested. The licence is non-derivative, so I recorded the licence as other. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2024-03",
+    "period_end": "2024-03",
+    "subject_systems": "NYC MyCity chatbot (Microsoft Azure AI services)"
+  },
+  "source": {
+    "authors": [
+      "Colin Lecher"
+    ],
+    "organisation": "The Markup",
+    "published": "2024-03-29",
+    "publication": "report",
+    "evaluator": "third-party"
+  },
+  "license_name": "CC BY-NC-ND 4.0"
+}
