@@ -608,9 +608,9 @@ class SiteCatalogues(unittest.TestCase):
             self.assertNotIn("modelcards", data["spec"])
             self.assertFalse((out / "cards" / "modelcards").exists())
 
-    def test_pages_link_to_the_results_table(self):
-        self.assertIn('href="results.html"', (ROOT / "entry.html").read_text())
-        self.assertIn("link.href = 'results.html'", (ROOT / "catalogs.js").read_text())
+    def test_pages_do_not_link_to_the_results_table(self):
+        self.assertNotIn("results.html", (ROOT / "entry.html").read_text())
+        self.assertNotIn("results.html", (ROOT / "catalogs.js").read_text())
 
 
 class SplitData(unittest.TestCase):

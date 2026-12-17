@@ -94,6 +94,7 @@ h1 em { font-weight: 400; color: var(--disc); }
   font-weight: 600; font-size: .95rem; text-decoration: none;
 }
 .button:hover { background: #fff; }
+#browse { display: inline-block; min-width: 27ch; text-align: center; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Layout: sidebar and results */

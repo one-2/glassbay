@@ -825,9 +825,6 @@ function saturationOf(scores) {
   if (!entryPage && window.Export) {
     const head = document.querySelector('.results-head');
     exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog, allText: 'All in this catalogue' });
-    const link = el('a', 'Results table', 'results-link');
-    link.href = 'results.html';
-    head.append(link);
   }
 
   function render(controls = true) {
