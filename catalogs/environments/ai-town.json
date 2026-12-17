@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "ai-town",
+  "name": "AI Town",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "virtual town",
+    "social simulation",
+    "starter kit",
+    "TypeScript"
+  ],
+  "behavior": "Runs a virtual town where AI characters live, chat and socialise, as a deployable starter kit inspired by the Generative Agents paper.",
+  "setup": "Characters are defined in data/characters.ts. The game engine, database and vector search run on Convex, and PixiJS renders the town in a browser. Inference defaults to Ollama with llama3 for chat, and OpenAI and Together.ai are optional.",
+  "evidence": "The repository describes itself as an MIT-licensed, deployable starter kit (checked 2026-12-17). No paper is cited.",
+  "limitation": "The repository states no character count and describes no human player role. It lists multiplayer as a goal of the backend.",
+  "links": {
+    "Code": "https://github.com/a16z-infra/ai-town"
+  },
+  "details": {
+    "interface": [
+      "other"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "TypeScript"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "unknown"
+  },
+  "source": {
+    "organisation": "a16z-infra",
+    "publication": "unknown",
+    "evaluator": "unknown"
+  },
+  "checked": "2026-12-17"
+}
