@@ -8,6 +8,7 @@ import json
 import re
 import shutil
 from collections import Counter
+from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 import hf_cards
@@ -21,7 +22,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -89,6 +90,7 @@ def changes(shown):
     return sorted(out, key=lambda c: (c["date"], c["kind"], c["catalog"], c["id"]), reverse=True)
 
 
+BULK_DAY = 500  # A day with more changes than this reads as one bulk import line.
 LATEST = 10  # Changes shown per catalogue on the page and in the feeds. A bulk import (2,475 model organisms) must not flood them.
 
 
@@ -104,13 +106,61 @@ def whatsnew_body(shown, spec_of):
                      + (f' (<a href="{escape(c["source"], {chr(34): "&quot;"})}">source</a>)' if c["source"] else "") + "</li>")
     log = changes(shown)
     days = Counter(c["date"] for c in log)
-    html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(f"      <li>{d}: {n}</li>\n" for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
+    def day(d, n):
+        if n <= BULK_DAY:
+            return f"      <li>{d}: {n:,}</li>\n"
+        by = Counter(c["catalog"] for c in log if c["date"] == d)
+        top = ", ".join(spec_of[c]["title"] + f" {k:,}" for c, k in by.most_common(3))
+        return f"      <li>{d}: bulk import, {n:,} changes ({top})</li>\n"
+    html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
     for catalog in shown:
         top, more = latest(log, catalog)
         if top:
             html += (f'    <h2>{escape(spec_of[catalog]["title"])}</h2>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
                      + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
     return html
+
+
+AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")))  # Same buckets as catalogs.js (GB 206)
+RELATIONSHIPS = ("cooperative", "competitive", "mixed-motive")
+
+
+def agent_buckets(entry):
+    """The Agents filter buckets of an entry: each bucket that its agent count or range overlaps."""
+    a = (entry.get("swarm") or {}).get("agents")
+    if a is None:
+        return []
+    lo, hi = (a, a) if isinstance(a, (int, float)) else (a["min"], a["max"])
+    return [name for name, start, end in AGENT_BUCKETS if hi >= start and lo <= end]
+
+
+def hub_body(shown, spec_of):
+    """The body of multiagent.html (GB 218): one link and one count per existing filtered view. No new data field."""
+    kinds = next((g["kinds"] for g in spec_of["evals"].get("kind_groups", []) if g["name"] == "Multi-agent risks"), [])
+    count = lambda catalog, test: sum(1 for e in shown.get(catalog, []) if test(e))
+    views = [  # (catalogue, link text, query, test)
+        ("environments", "Environments of type Swarm", "type=Swarm", lambda e: e.get("type") == "Swarm"),
+        ("incidents", "Datasets of type Swarm", "type=Swarm", lambda e: e.get("type") == "Swarm"),
+        ("modelorgs", "Model organisms of kind Multi agent collusion", "kind=multi-agent-collusion", lambda e: e.get("kind") == "multi-agent-collusion"),
+    ]
+    rows = ""
+    for catalog, text, query, test in views:
+        if catalog in shown and shown[catalog]:
+            rows += f'      <li><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a>: {count(catalog, test):,} entries</li>\n'
+    # Environments: the Relationship and Agents filters of GB 206. Each count matches the list the link opens.
+    envs = shown.get("environments", [])
+    swarm = lambda e: (e.get("swarm") or {}).get("objectives")
+    rel = "".join(f'        <li><a href="environments.html?relationship={r}">{r.capitalize()}</a>: {n:,} entries</li>\n' for r in RELATIONSHIPS if (n := sum(1 for e in envs if swarm(e) == r)))
+    ag = "".join(f'        <li><a href="environments.html?agents={quote(b)}">{b} agents</a>: {n:,} entries</li>\n' for b, *_ in AGENT_BUCKETS if (n := sum(1 for e in envs if b in agent_buckets(e))))
+    for title, items in (("Environments by relationship", rel), ("Environments by number of agents", ag)):
+        if items:
+            rows += f'      <li>{title}:\n      <ul>\n{items}      </ul></li>\n'
+    # Evaluations: one link per multi-agent risk kind. The page filters on one kind at a time, so each count matches the list it opens.
+    per_kind = "".join(f'        <li><a href="evals.html?kind={k}">{escape(k.replace("-", " ").capitalize())}</a>: {n:,} entries</li>\n'
+                       for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)))
+    if per_kind:
+        rows += '      <li>Evaluations by multi-agent risk kind:\n      <ul>\n' + per_kind + '      </ul></li>\n'
+    return '    <ul>\n' + rows + '    </ul>\n'
 
 
 def write_feeds(out, shown):
@@ -250,6 +300,8 @@ def build(out=ROOT / "_site"):
             text = catalog_page(name) if name in CATALOG_PAGES else (ROOT / name).read_text()
             if name == "whatsnew.html":
                 text = text.replace("{{BODY}}", whatsnew_body(shown, SPEC["catalogs"]))
+            if name == "multiagent.html":
+                text = text.replace("{{BODY}}", hub_body(shown, SPEC["catalogs"]))
             if name == "index.html":
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
@@ -277,7 +329,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "whatsnew.html", "map.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "whatsnew.html", "map.html", "multiagent.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups

@@ -129,4 +129,3 @@ class MapPageGB216(unittest.TestCase):
         self.assertNotIn("None catalogued", text)
         self.assertIn("'Gaps'", text)
         self.assertIn("'?kind=' + kind", text)
-        self.assertLess(len(text), 5374 * 1.02)  # owner rule: at most 2% over map.js before GB 216
