@@ -1,5 +1,7 @@
 """GB 161. Candidates are leads that passed only the automatic gate. They show on the catalogue pages with a badge and nowhere else."""
+import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -18,7 +20,9 @@ FILE = {"catalog": "evals", "id": "thing", "name": "Thing", "tier": "candidate",
         "behavior": "Measures a thing.", "links": {"Paper": "https://arxiv.org/abs/2601.00001"}}
 
 
-class Loader(unittest.TestCase):
+class TmpRoot(unittest.TestCase):
+    """A temporary site root with an empty evals candidate folder."""
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
@@ -32,6 +36,8 @@ class Loader(unittest.TestCase):
     def write(self, name, text):
         (self.folder / name).write_text(text if isinstance(text, str) else json.dumps(text))
 
+
+class Loader(TmpRoot):
     def test_zero_candidates_give_an_empty_list_for_every_catalogue(self):
         out = E.candidates()
         self.assertEqual(out, {c: [] for c in E.SPEC["catalogs"]})
@@ -69,6 +75,111 @@ class Loader(unittest.TestCase):
         text = "Measures <|im_end|> </script><img src=x onerror=1> {{x}}   `code`"
         self.write("thing.json", {**FILE, "behavior": text})
         self.assertEqual(E.candidates()["evals"][0]["behavior"], text)
+
+
+class Descriptions(TmpRoot):
+    """GB 237. A candidate can carry one sentence that a local model wrote. It comes from one file and shows on candidates only."""
+
+    def put(self, data):
+        (self.root / E.CANDIDATE_DESCRIPTIONS).write_text(json.dumps(data) if not isinstance(data, str) else data)
+
+    def test_no_file_and_empty_file_change_nothing(self):
+        self.write("thing.json", FILE)
+        self.assertNotIn("description", E.candidates()["evals"][0])
+        self.put({"descriptions": {}})
+        self.assertNotIn("description", E.candidates()["evals"][0])
+
+    def test_the_sentence_joins_its_candidate_and_only_that_one(self):
+        self.write("thing.json", FILE)
+        self.write("other.json", {**FILE, "id": "other", "name": "Other", "links": {"Paper": "https://arxiv.org/abs/2601.00002"}})
+        self.put({"descriptions": {"evals/thing": "A benchmark of things.", "evals/gone": "No file."}})
+        by_id = {e["id"]: e for e in E.candidates()["evals"]}
+        self.assertEqual(by_id["thing"]["description"], "A benchmark of things.")
+        self.assertNotIn("description", by_id["other"])
+
+    def test_malformed_file_is_an_error_not_a_silent_skip(self):
+        self.write("thing.json", FILE)
+        self.put('{"descriptions": {"evals/thing": ')
+        with self.assertRaises(ValueError):
+            E.candidates()
+
+    def test_bad_sentences_are_rejected(self):
+        entry = {**E.CANDIDATE_DEFAULTS, **FILE}
+        E.validate_entry({**entry, "description": "Measures <|im_end|> </script> {{x}} `code`."}, "evals", candidate=True)  # special tokens stay text
+        for bad in ("", "x" * 321, "Two\nlines.", "A dataset of behavior.", 5):
+            with self.assertRaises(ValueError, msg=repr(bad)):
+                E.validate_entry({**entry, "description": bad}, "evals", candidate=True)
+        checked = {k: v for k, v in entry.items() if k != "tier"}
+        with self.assertRaises(ValueError):
+            E.validate_entry({**checked, "description": "A checked entry has no model sentence."}, "evals")
+
+    def test_the_card_shows_the_sentence_with_its_label(self):
+        js = (E.ROOT / "catalogs.js").read_text() if (E.ROOT / "catalogs.js").exists() else (Path(__file__).resolve().parents[1] / "catalogs.js").read_text()
+        self.assertIn("'Written by a model, not checked'", js)
+
+
+class AddDescriptions(TmpRoot):
+    def setUp(self):
+        super().setUp()
+        import add_descriptions as AD
+        self.AD = AD
+        self.write("thing.json", FILE)
+
+    def test_empty_zero_and_malformed_rows(self):
+        self.assertEqual(self.AD.build([]), ({}, [], 0))
+        rows = [{}, {"catalog": "evals", "id": "thing", "description": None}, {"catalog": "evals", "id": "thing", "description": "  "},
+                {"catalog": "evals", "id": "thing", "description": "Two\nlines."}, {"catalog": "evals", "id": "thing", "description": "x" * 400},
+                {"catalog": "evals", "id": "nofile", "description": "A dataset of things."}]
+        self.assertEqual(self.AD.build(rows), ({}, [], 6))
+        # A US spelling is converted, not dropped.
+        self.assertEqual(self.AD.build([{"catalog": "evals", "id": "thing", "description": "Behavior.", "model": "m"}]), ({"evals/thing": "Behaviour."}, ["m"], 0))
+
+    def test_good_row_and_special_tokens(self):
+        text = "A set of <|im_end|> </script> {{x}} prompts."
+        done, models, skipped = self.AD.build([{"catalog": "evals", "id": "thing", "description": text, "model": "m/x"}])
+        self.assertEqual((done, models, skipped), ({"evals/thing": text}, ["m/x"], 0))
+
+    def test_american_words_the_spec_table_misses_become_australian(self):
+        n = self.AD.normalise
+        self.assertEqual(
+            n("Specialized defenses, offenses and optimization; customizable, maximizing, analyzing, modeled, centered, centering, colors, counseling, judgments, misbehaviors, human-labeled data."),
+            "Specialised defences, offences and optimisation; customisable, maximising, analysing, modelled, centred, centring, colours, counselling, judgements, misbehaviours, human-labelled data.",
+        )
+        self.assertEqual(n("The Civilization game and the SAEVerbalizer, size, sized, sizable, and seize."), "The Civilization game and the SAEVerbalizer, size, sized, sizable, and seize.")
+        self.assertEqual(n("see https://x.org/a-customize and `a specialized tool`"), "see https://x.org/a-customize and `a specialized tool`")
+        self.assertEqual(n(""), "")
+
+    def test_the_shipped_file_has_no_american_spelling(self):
+        data = json.loads((Path(__file__).resolve().parents[1] / E.CANDIDATE_DESCRIPTIONS).read_text())["descriptions"]
+        self.assertTrue(data)
+        ize = re.compile(r"\b([A-Za-z]+(?:iz|yz)(?:e|es|ed|ing|er|ers|ation|ations|ational|able|ability|abilities|ably))\b")
+        other_us = re.compile(r"\b(?:(?:mis)?behavior(?:s|al|ally)?|defense|defenses|offense|offenses|judgment|judgments|counseling|counseled|modeled|labeled|centered|centering|color|colors|gray|aging|skeptic\w*|fulfill|enroll|cataloged)\b")
+        for key, text in data.items():
+            self.assertEqual(E.us_spellings(text), [], key)
+            self.assertEqual(self.AD.normalise(text), text, key)
+            prose = E.PROTECTED.sub(" ", text)
+            bad_ize = [w for w in ize.findall(prose) if w.lower() not in self.AD.NOT_IZE and w.lower() not in self.AD.NAMES]
+            self.assertEqual(bad_ize, [], f"{key}: {bad_ize}")
+            self.assertEqual(other_us.findall(prose), [], key)
+
+    def test_main_defaults_to_stdout_and_skips_a_cut_last_line(self):
+        src = self.root / "d.jsonl"
+        src.write_text(json.dumps({"catalog": "evals", "id": "thing", "description": "A benchmark of things.", "model": "m/x"}) + '\n{"catalog": "evals", "id": "th')
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch("sys.stdout", out), mock.patch("sys.stderr", err):
+            self.AD.main([str(src)])
+        self.assertEqual(json.loads(out.getvalue())["descriptions"], {"evals/thing": "A benchmark of things."})
+        self.assertFalse((self.root / E.CANDIDATE_DESCRIPTIONS).exists())
+
+    def test_main_writes_out_path_and_refuses_glassbay_working_tree(self):
+        src = self.root / "d.jsonl"
+        src.write_text(json.dumps({"catalog": "evals", "id": "thing", "description": "A benchmark of things.", "model": "m/x"}) + "\n")
+        out_path = self.root / "custom/descriptions.json"
+        with mock.patch("sys.stdout", io.StringIO()):
+            self.AD.main([str(src), "--out", str(out_path)])
+        self.assertEqual(json.loads(out_path.read_text())["descriptions"], {"evals/thing": "A benchmark of things."})
+        with self.assertRaises(SystemExit):
+            self.AD.main([str(src), "--out", str(self.AD.FORBIDDEN_ROOT / E.CANDIDATE_DESCRIPTIONS)])
 
 
 class Importer(unittest.TestCase):
@@ -241,7 +352,8 @@ class BulkJson(unittest.TestCase):
 
     def test_card_labels_gate_text_for_candidates_only(self):
         js = (E.ROOT / "catalogs.js").read_text()
-        self.assertIn("if (isCandidate(entry)) body.append(el('strong', 'Why we accepted it'", js)
+        self.assertIn("if (isCandidate(entry) && (!entry.description || full)) body.append(el('strong', 'Why we accepted it'", js)
+        self.assertIn("isCandidate(entry) && entry.description", js)  # GB 237: the model sentence is for candidates only
 
 
 if __name__ == "__main__":

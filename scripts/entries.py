@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SPEC = json.loads((ROOT / "catalogs/spec.json").read_text())
 FIELDS = {"version", "catalog", "id", "name", "kind", "type", "added", "params", "base_model", "base_model_url",
           "license", "tags", "behavior", "setup", "evidence", "limitation", "links", "details"}
-OPTIONAL = set(SPEC["shared"]["fields"]) | {"tier"}  # tier: see SPEC["tier"]. Only a candidate has it.
+OPTIONAL = set(SPEC["shared"]["fields"]) | {"tier", "description"}  # tier: see SPEC["tier"]. description: a candidate only, written by a model (see CANDIDATE_DESCRIPTIONS).
 ENUMS = SPEC["shared_enums"]
 STYLE = SPEC["style"]
 PROTECTED = re.compile(r"`[^`\n]*`|https?://\S+|<[^>\n]*>|\{[^}\n]*\}|\]\([^)\n]*\)")
@@ -181,6 +181,8 @@ def check_optional(entry, catalog):
             raise ValueError(f"{key} is only for license other, as a short string")
     if not maybe(entry.get("new_version"), lambda v: re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", v) and v != entry["id"]):
         raise ValueError("new_version must be the ID of another entry, or null")
+    if entry.get("description") is not None and (entry.get("tier") is None or not text(entry["description"], 320) or "\n" in entry["description"] or us_spellings(entry["description"])):
+        raise ValueError("description is for a candidate only: one line of at most 320 characters in Australian English")
     if entry.get("tier") not in [None, *SPEC["tier"]["values"]]:
         raise ValueError(f"tier must be one of {SPEC['tier']['values']}, or absent for a hand-checked entry")
 
@@ -284,16 +286,29 @@ CANDIDATE_DEFAULTS = {"version": "1.0", "kind": "other", "type": "Unknown", "par
                       "setup": "Not extracted.", "evidence": "Not extracted.", "limitation": "Not checked by a person.", "details": {}}
 
 
+# GB 237: one plain sentence per candidate, written by a local model (glassriver GR 144). One file, so a new batch is one file in a diff.
+# {"model": ..., "descriptions": {"<catalog>/<id>": "<sentence>"}}. scripts/add_descriptions.py writes it. A candidate with no sentence keeps the gate text only.
+CANDIDATE_DESCRIPTIONS = "catalogs/_candidates/descriptions.json"
+
+
+def candidate_descriptions():
+    path = ROOT / CANDIDATE_DESCRIPTIONS
+    return json.loads(path.read_text())["descriptions"] if path.exists() else {}
+
+
 def candidates(groups=None):
     """Return {catalog: [entry, ...]} for the files in catalogs/_candidates/<catalog>/<id>.json: leads that passed the automatic gate and no person has checked.
     Each entry has tier candidate. An ID that a hand-checked entry of the catalogue uses is an error."""
     groups = groups or entries()
+    described = candidate_descriptions()
     out = {}
     for catalog in SPEC["catalogs"]:
         out[catalog], taken = [], {e["id"] for e in groups[catalog]}
         for path in sorted((ROOT / "catalogs/_candidates" / catalog).glob("*.json")):
             try:
                 entry = {**CANDIDATE_DEFAULTS, **json.loads(path.read_text())}
+                if f"{catalog}/{path.stem}" in described:
+                    entry["description"] = described[f"{catalog}/{path.stem}"]
                 validate_entry(entry, catalog, candidate=True)
                 if path.stem != entry["id"] or entry["id"] in taken:
                     raise ValueError("Entry ID must match the filename and no other entry of the catalogue may use it")
