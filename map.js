@@ -30,12 +30,28 @@
     return a;
   };
   // One collapsible list for each catalogue that has links. Catalogues with none are named in one muted line.
-  const lists = links => {
+  const lists = (links, counts = {}) => {
     const box = el('div');
     const none = [];
     for (const key of keys) {
       const list = links[key] || [];
-      if (!list.length) { none.push(title(key)); continue; }
+      const kinds = counts[key] || [];
+      if (!list.length && !kinds.length) { none.push(title(key)); continue; }
+      if (kinds.length) {
+        // Counts by entry kind, each linked to the filtered catalogue page. All inferred.
+        const details = el('details');
+        details.append(el('summary', title(key) + ' · ' + kinds.reduce((n, k) => n + k.n, 0) + ' (inferred)'));
+        const ul = el('ul');
+        for (const k of kinds) {
+          const li = el('li'), a = el('a', k.kind + ' · ' + k.n);
+          a.href = catalogues[key].page + '?kind=' + encodeURIComponent(k.kind);
+          li.append(a, ' ', el('span', 'inferred · kind: ' + k.kind, 'map-why'));
+          ul.append(li);
+        }
+        details.append(ul);
+        box.append(details);
+        continue;
+      }
       const details = el('details');
       details.append(el('summary', title(key) + ' · ' + list.length));
       const ul = el('ul');
@@ -75,12 +91,12 @@
   for (const g of groups) {
     const section = el('section', null, 'map-group');
     section.append(el('h2', (g.mit ? g.mit + ' ' : '') + g.name));
-    if (Object.keys(g.links).length) {
-      section.append(el('h3', 'Linked to the whole group', 'label'), lists(g.links));
+    if (Object.keys(g.links).length || Object.keys(g.counts).length) {
+      section.append(el('h3', 'Linked to the whole group', 'label'), lists(g.links, g.counts));
     }
     for (const r of g.risks) {
       const risk = el('article', null, 'map-risk');
-      risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links));
+      risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links, r.counts));
       section.append(risk);
     }
     root.append(section);

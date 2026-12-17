@@ -4,7 +4,7 @@ A risk category is an Evals kind. The kinds sit in the kind_groups of catalogs/s
 Every link has a basis, so the page can show how sure it is:
   field    The entry's kind, a tag or details.threat equals the kind name. Evals link by their kind field only.
   scope    A taxonomy's details.scope names the group (SCOPE_GROUPS). Inferred.
-  keyword  A tag or threat is in KEYWORDS or GROUP_TAGS, or the entry kind is in KIND_MAP. Inferred. Nothing checks these lists against the sources.
+  keyword  A tag or threat is in KEYWORDS or GROUP_TAGS, or the entry kind is in KIND_MAP (counts only). Inferred. Nothing checks these lists against the sources.
 An entry that no rule reaches goes to "unmapped", which the page shows.
 """
 import re
@@ -20,11 +20,16 @@ KEYWORDS = {
 }
 # Tags that point to a whole group.
 GROUP_TAGS = {"7.6": ["multi-agent", "agent-swarm"]}
-# Entry kinds of a catalogue that point to a risk kind, or to a group key. Model organism kinds are not Evals kinds, so no kind matches by name.
+# Catalogues the page shows as counts per entry kind, each linked to the filtered catalogue page. Not as one row per entry.
+# KIND_MAP: entry kind to a risk kind, or to a group key. Every modelorgs kind is in the table. Inferred. Nobody has checked it against the sources.
 KIND_MAP = {"modelorgs": {
     "alignment-faking": "scheming", "scheming-and-agentic-misalignment": "scheming", "evaluation-awareness-and-sandbagging": "scheming",
-    "deception-and-honesty": "deception", "sycophancy-and-social-influence": "sycophancy", "reward-hacking-and-specification-gaming": "reward-hacking",
-    "multi-agent-collusion": "collusion", "markets-and-competition": "7.6"}}
+    "control-oversight-and-monitoring": "scheming", "deception-and-honesty": "deception", "latent-knowledge": "deception",
+    "sycophancy-and-social-influence": "sycophancy", "reward-hacking-and-specification-gaming": "reward-hacking", "multi-agent-collusion": "collusion",
+    "markets-and-competition": "7.6",
+    "emergent-misalignment": "7.1", "hidden-behaviours-and-backdoors": "7.1", "alignment-auditing": "7.1", "subliminal-learning-and-distillation": "7.1",
+    "advice": "Other", "code-math-and-science": "Other", "interpretability": "Other", "introspection-and-self-knowledge": "Other",
+    "bias-and-spurious-correlations": "Other", "personas-and-personality": "Other", "training-methods": "Other", "baselines": "Other"}}
 # The page lists this many unmapped entries of a catalogue. The count covers all of them.
 UNMAPPED_SHOWN = 50
 
@@ -44,7 +49,7 @@ def words(entry):
     return out
 
 
-def build_map(entries, spec):
+def build_map(entries, spec, pages=None):
     """entries: catalogue key to list of entries. spec: SPEC["catalogs"]. Return the data that the map page reads (data/map.json)."""
     evals = spec["evals"]
     kinds = evals["kinds"]
@@ -60,8 +65,17 @@ def build_map(entries, spec):
         key = (catalog, entry["id"])
         best[key] = min(best.get(key, 9), RANK[basis])
 
+    holders = {h["kind"] if "kind" in h else h["key"]: h for g in groups for h in [g, *g["risks"]]}
+    counts = {}
     for catalog, group in entries.items():
         for entry in group:
+            if catalog in KIND_MAP:
+                holder = holders.get(KIND_MAP[catalog].get(entry.get("kind")))
+                if holder is not None:
+                    per_kind = counts.setdefault((id(holder), catalog), {})
+                    per_kind[entry["kind"]] = per_kind.get(entry["kind"], 0) + 1
+                    best[(catalog, entry["id"])] = RANK["keyword"]
+                continue
             found = words(entry)
             for g in groups:
                 for risk in g["risks"]:
@@ -71,14 +85,10 @@ def build_map(entries, spec):
                             add(risk, catalog, entry, "field", "kind: " + kind)
                     elif kind in found:
                         add(risk, catalog, entry, "field", found[kind] + ": " + kind)
-                    elif KIND_MAP.get(catalog, {}).get(entry.get("kind")) == kind:
-                        add(risk, catalog, entry, "keyword", "kind: " + entry["kind"])
                     else:
                         hit = next((w for w in KEYWORDS.get(kind, []) if w in found), None)
                         if hit:
                             add(risk, catalog, entry, "keyword", found[hit] + ": " + hit)
-                if KIND_MAP.get(catalog, {}).get(entry.get("kind")) == g["key"]:
-                    add(g, catalog, entry, "keyword", "kind: " + entry["kind"])
                 if catalog != "evals":
                     hit = next((w for w in GROUP_TAGS.get(g["key"], []) if w in found), None)
                     if hit:
@@ -91,11 +101,12 @@ def build_map(entries, spec):
     for g in groups:
         for holder in [g, *g["risks"]]:
             holder["links"] = {c: sorted(v.values(), key=lambda link: link["name"].lower()) for c, v in holder["links"].items()}
+            holder["counts"] = {c: [{"kind": k, "n": n} for k, n in sorted(v.items(), key=lambda kv: (-kv[1], kv[0]))] for (h, c), v in counts.items() if h == id(holder)}
     summary = {}
     for catalog, group in entries.items():
         field = sum(best.get((catalog, e["id"]), 9) == 0 for e in group)
         reached = sum((catalog, e["id"]) in best for e in group)
-        summary[catalog] = {"title": spec[catalog]["title"], "total": len(group), "field": field, "reached": reached,
+        summary[catalog] = {"title": spec[catalog]["title"], "page": (pages or {}).get(catalog), "total": len(group), "field": field, "reached": reached,
                             "unmapped_n": len(group) - reached,
                             "unmapped": [{"id": e["id"], "name": e["name"]} for e in group if (catalog, e["id"]) not in best][:UNMAPPED_SHOWN]}
     return {"groups": groups, "catalogues": summary}
