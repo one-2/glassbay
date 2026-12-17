@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "bucknall-near-term-ai-risk-factor",
+  "name": "Current and near-term AI as a potential existential risk factor",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "existential risk",
+    "risk factors",
+    "power dynamics"
+  ],
+  "behavior": "Describes how current and near-term AI could intensify existential risks as an intermediate risk factor, without AGI.",
+  "setup": "A non-exhaustive overview of AI risk factors and their causal links, with focus on power dynamics and information security. 2 authors.",
+  "evidence": "From the abstract (arXiv v1, 2022-09-21). It gives no numbers.",
+  "limitation": "The overview is non-exhaustive by the authors' own statement. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2209.10604"
+  },
+  "details": {
+    "structure": "graph",
+    "scope": [
+      "systemic",
+      "security"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Benjamin S. Bucknall",
+      "Shiri Dori-Hacohen"
+    ],
+    "published": "2022-09-21",
+    "publication": "preprint"
+  }
+}

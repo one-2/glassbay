@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "shelby-sociotechnical-harms-2022",
+  "name": "Sociotechnical harms of algorithmic systems",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "algorithmic harms",
+    "scoping review",
+    "sociotechnical"
+  ],
+  "behavior": "An applied taxonomy of sociotechnical harms from algorithmic systems, to support harm reduction.",
+  "setup": "Five major harm themes: representational, allocative, quality-of-service, interpersonal, and social system or societal harms. Each has sub-themes that the abstract does not list. The authors built it from a scoping review of 172 papers.",
+  "evidence": "Counts from the abstract (arXiv v1, 2022-10-11; v3 2023-07-19): 5 themes, 172 papers.",
+  "limitation": "It covers algorithmic systems in general, not frontier models or agents. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2210.05791"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "accident",
+      "systemic"
+    ],
+    "derivation": "literature-review",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 5,
+    "levels": 2
+  },
+  "source": {
+    "authors": [
+      "Renee Shelby",
+      "Shalaleh Rismani",
+      "Kathryn Henne",
+      "AJung Moon",
+      "Negar Rostamzadeh",
+      "Paul Nicholas",
+      "N'Mah Yilla",
+      "Jess Gallegos",
+      "Andrew Smart",
+      "Emilio Garcia",
+      "Gurleen Virk"
+    ],
+    "published": "2022-10-11",
+    "publication": "preprint"
+  }
+}

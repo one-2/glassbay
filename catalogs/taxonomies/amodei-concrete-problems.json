@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "amodei-concrete-problems",
+  "name": "Concrete problems in AI safety",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "accidents",
+    "reward hacking",
+    "safe exploration"
+  ],
+  "behavior": "Classifies five research problems about accidents in machine learning systems, grouped by where the problem arises.",
+  "setup": "Five problems in three groups. Wrong objective function: avoiding side effects, avoiding reward hacking. Objective too costly to evaluate often: scalable supervision. Bad behaviour while learning: safe exploration, distributional shift. 6 authors.",
+  "evidence": "From the abstract (v1 2016-06-21; v2 2016-07-25): 5 problems.",
+  "limitation": "Written in 2016, so it predates LLM agents. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1606.06565"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "accident"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 3,
+    "levels": 2
+  },
+  "source": {
+    "authors": [
+      "Dario Amodei",
+      "Chris Olah",
+      "Jacob Steinhardt",
+      "Paul Christiano",
+      "John Schulman",
+      "Dan Mane"
+    ],
+    "published": "2016-06-21",
+    "publication": "preprint"
+  }
+}
