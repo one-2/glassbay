@@ -587,7 +587,7 @@ class SiteCatalogues(unittest.TestCase):
                 index = (out / "index.html").read_text()
                 self.assertIn(f'data-count="{name}"', index, name)
 
-    def test_home_page_counts_unchecked_candidates_and_labels_plans(self):
+    def test_home_page_counts_unchecked_candidates_and_has_no_plans_section(self):
         import build
         import entries as entries_module
         with tempfile.TemporaryDirectory() as folder:
@@ -600,7 +600,17 @@ class SiteCatalogues(unittest.TestCase):
                 # A catalogue with no candidates shows nothing, not "0 unchecked".
                 self.assertEqual(match[1], f" + {len(group):,} unchecked" if group else "", name)
             self.assertNotIn("{{", index)
-            self.assertIn("Not built yet.", index)
+            self.assertNotIn("Not built yet.", index)
+            self.assertNotIn('id="plans"', index)
+            self.assertIn('<h3 class="label">Meta-analysis</h3>', index)
+            self.assertEqual(index.count('class="popular-grid cat-grid"'), 1)
+            about = (out / "about.html").read_text()
+            for heading in ('<h2 id="vision">', '<h2 id="priorities">'):
+                self.assertIn(heading, about)
+            self.assertNotIn("{{", about)
+            self.assertIn("about.html", (out / "sitemap.xml").read_text())
+            for page in ("index.html", "about.html", "whatsnew.html", "map.html", "evals.html"):
+                self.assertIn('<a href="about.html">About</a>', (out / page).read_text(), page)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
