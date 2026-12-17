@@ -33,7 +33,13 @@
     ],
     "third_party_testing": "unknown",
     "card_version": "2025-11-12",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "id": "strong-reject",
+        "section": "Jailbreaks, Table 2"
+      }
+    ]
   },
   "subjects": [
     {

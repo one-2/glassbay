@@ -20,6 +20,7 @@ global.Blob = class { constructor(parts, opts) { this.text = parts.join(''); thi
 global.gridjs = { h: () => null, Grid: class { constructor(c) { this.config = c; } render() {} updateConfig(c) { this.config = { ...this.config, ...c }; return this; } forceRender() {} } };
 global.window = global;
 const Exp = require(path.join(root, 'export.js'));
+require(path.join(root, 'fuzzy.js'));
 require(path.join(root, 'results-viewer.js'));
 
 // Fake records. Some values hold commas, quotes and line breaks, which CSV must quote.

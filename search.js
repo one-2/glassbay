@@ -16,6 +16,7 @@
     if (cls) node.className = cls;
     return node;
   };
+  let fuzzy;
   const input = document.getElementById('search-all');
   const out = document.getElementById('search-results');
   // One hidden live region announces the count. The result list itself is not live.
@@ -77,16 +78,21 @@
       return;
     }
     const { spec, entries, more, cand } = loaded;
+    await (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r }))));
     if (query !== input.value.trim()) return;
-    const needle = query.toLowerCase();
+    const needle = Fuzzy.query(query);
     const hits = [];
     const scan = (groups, unchecked) => {
       for (const [catalog, group] of Object.entries(groups)) {
-        for (const entry of group) if (haystack(entry).includes(needle)) hits.push([catalog, entry, unchecked]);
+        for (const entry of group) {
+          const score = Fuzzy.score(haystack(entry), needle);
+          if (score) hits.push([catalog, entry, unchecked, score]);
+        }
       }
     };
     scan({ ...entries, ...more }, false);
     scan(cand, true); // after every hand-checked hit
+    hits.sort((a, b) => a[2] - b[2] || b[3] - a[3]);
     const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
     status.textContent = hits.length ? countText : 'No matches';
     if (!hits.length) { out.append(el('p', 'No matches for "' + query + '". Try fewer or different words.', 'search-count')); return; }

@@ -40,7 +40,17 @@
     "third_party_testing": "named-external",
     "pages": 232,
     "card_version": "2026-04-16",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "cybench",
+        "section": "3.3.1 Cybench"
+      },
+      {
+        "id": "mask",
+        "section": "6.3.3.3 MASK"
+      }
+    ]
   },
   "subjects": [
     {

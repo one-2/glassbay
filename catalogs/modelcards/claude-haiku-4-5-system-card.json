@@ -41,7 +41,13 @@
     "third_party_testing": "named-external",
     "pages": 39,
     "card_version": "October 2025",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "cybench",
+        "section": "6.4 Cyber evaluations"
+      }
+    ]
   },
   "subjects": [
     {

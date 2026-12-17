@@ -608,6 +608,7 @@ Filters on the page: kind, type, subject, weights, third_party_testing, safety_a
 | `pages` | int | optional | Page count, for a PDF. |
 | `card_version` | str | optional | Version or date label that the developer gives the card. |
 | `reports_numbers` | enum: yes, partial, no, unknown | optional | Whether the card gives numeric results for the safety evaluations. |
+| `reports_evals` | eval_links | optional | Evaluations of this site that the card reports. One object per eval: `id` (the eval entry ID) and `section` (the card section or table that names the eval). Add a link only when the card text names the eval. Do not infer one. The entry page of the eval lists the card in return. |
 
 **Scraping sources**
 

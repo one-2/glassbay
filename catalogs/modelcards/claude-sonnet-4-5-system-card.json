@@ -41,7 +41,13 @@
     "third_party_testing": "named-external",
     "pages": 149,
     "card_version": "September 2025 (changelog 2025-10-10)",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "cybench",
+        "section": "5.2.2 Cybench"
+      }
+    ]
   },
   "subjects": [
     {

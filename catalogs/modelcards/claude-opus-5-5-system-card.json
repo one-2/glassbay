@@ -40,7 +40,13 @@
     "third_party_testing": "named-external",
     "pages": 230,
     "card_version": "2026-09-22",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "mask",
+        "section": "6.5.4.2 MASK"
+      }
+    ]
   },
   "subjects": [
     {
