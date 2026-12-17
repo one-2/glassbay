@@ -13,6 +13,7 @@
               <a href="taxonomies.html">Taxonomies</a>
               <a href="modelcards.html">Model cards</a>
               <a href="modelorgs.html">Model organisms</a>
+              <a href="multiagent.html">Multi-agent work</a>
           </div>
         </details>
         <a href="map.html">Safety map</a>
@@ -29,6 +30,16 @@
           addEventListener('keydown', e => { if (e.key === 'Escape' && menu.open) { close(); menu.querySelector('summary').focus(); } });
           addEventListener('click', e => { if (!menu.contains(e.target)) close(); });
           menu.addEventListener('focusout', e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) close(); });
+        })();
+        // "/" focuses the search box (home page #search-all or catalogue page #q). Ignored while typing. Pages without a box open the home page, which focuses its box.
+        (() => {
+          const box = () => document.getElementById('search-all') || document.getElementById('q');
+          if (location.hash === '#search-all' && box()) box().focus();
+          addEventListener('keydown', e => {
+            if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
+            e.preventDefault();
+            if (box()) box().focus(); else location.href = './#search-all';
+          });
         })();
       </script>
     </header>
