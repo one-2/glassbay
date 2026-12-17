@@ -833,6 +833,16 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("modelorgs.html", body)  # a catalogue with no entries has no row
         self.assertEqual(body.count("<li>"), body.count("</li>"))  # no unclosed tag
         self.assertNotIn("{{", body)
+        # GB 218 follow-up: Agents and Relationship links; buckets match catalogs.js; empty and malformed swarm data add no row.
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": {"min": 2, "max": 10}}}), ["2 to 5", "6 to 20"])
+        self.assertEqual([build.agent_buckets(e) for e in ({}, {"swarm": None}, {"swarm": {"agents": None}}, {"swarm": {"agents": 0}})], [[], [], [], []])
+        envs = [{"swarm": {"agents": 3, "objectives": "mixed-motive"}}, {"swarm": {"agents": 101, "objectives": "unknown"}}, {"swarm": {"objectives": "<x>{{"}}, {}]
+        hub = build.hub_body({"environments": envs}, spec)
+        self.assertIn('environments.html?relationship=mixed-motive">Mixed-motive</a>: 1 entries', hub)
+        self.assertIn('environments.html?agents=2%20to%205">2 to 5 agents</a>: 1 entries', hub)
+        self.assertIn('agents=Over%20100">Over 100 agents</a>: 1 entries', hub)
+        self.assertNotIn("<x>", hub)
+        self.assertNotIn("relationship=", build.hub_body({"environments": [{}]}, spec))
         self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li>"), 0)  # no kind group in the spec
 
     def test_home_lists_four_popular_entries_per_column(self):
