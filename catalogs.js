@@ -276,8 +276,8 @@ function saturationOf(scores) {
   };
   const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
-  const useParams = spec[catalog].filters.includes('params');
-  const useRows = spec[catalog].filters.includes('rows');
+  const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
+  const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);
 
   // The Details button opens or closes the Details of every tile. Details are open at first.
   let showDetails = true;
@@ -693,7 +693,7 @@ function saturationOf(scores) {
     for (const name of shownFilters) {
       const filter = FILTERS[name];
       const options = filter.options();
-      if (options.length < 2) continue;
+      if (options.length < 3) continue; // "All" plus one value: nothing to filter
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
       const section = el('section', null, 'facet');
       // Not a heading: a heading before the page h1 breaks the heading order.
@@ -789,31 +789,31 @@ function saturationOf(scores) {
   }
 
   // Sort menu, with the fields of the Hugging Face model sort menu. Hub numbers and dates come from popularity.json.
-  // An entry with no Hub record sorts last. Ties go by name.
+  // Added and Name come from the entry, so every catalogue has them. An entry with no value sorts last. Ties go by name.
   const SORTS = {
     trending: ['Trending (7 days)', p => p.trending],
     trending30: ['Trending (30 days)', p => p.downloads30],
     likes: ['Most likes', p => p.likes],
     downloads: ['Most downloads', p => p.downloads],
     created: ['Recently created', p => p.created],
-    updated: ['Recently updated', p => p.updated]
+    updated: ['Recently updated', p => p.updated],
+    added: ['Recently added', (p, e) => e.added],
+    name: ['Name', () => '']
   };
   const hub = e => popularity.entries[catalog + '/' + e.id] || {};
   // Offer only the sort fields that at least one entry of this catalogue has. With none, hide the menu and keep name order.
-  for (const key of Object.keys(SORTS)) if (!all.some(e => SORTS[key][1](hub(e)) != null)) delete SORTS[key];
+  for (const key of Object.keys(SORTS)) if (!all.some(e => SORTS[key][1](hub(e), e) != null)) delete SORTS[key];
   const sortKey = () => SORTS[state.sort] ? state.sort : Object.keys(SORTS)[0];
   const sorted = list => {
-    if (!Object.keys(SORTS).length) return [...list].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
     const [, field] = SORTS[sortKey()];
-    const value = e => { const v = field(hub(e)); return v == null ? null : v; };
+    const value = e => field(hub(e), e) ?? null;
     return [...list].sort((a, b) => {
       const x = value(a), y = value(b);
       if (x == null || y == null) return (x == null) - (y == null) || a.name.localeCompare(b.name, 'en', { numeric: true });
-      return (typeof x === 'string' ? y.localeCompare(x) : y - x) || a.name.localeCompare(b.name, 'en', { numeric: true });
+      return (state.sort === 'name' ? 0 : typeof x === 'string' ? y.localeCompare(x) : y - x) || a.name.localeCompare(b.name, 'en', { numeric: true });
     });
   };
   for (const [key, [label]] of Object.entries(SORTS)) $('sort').append(new Option(label, key));
-  document.querySelector('.sortby').hidden = !Object.keys(SORTS).length;
 
   // Export menu and link to the results table. "All" is every result of this catalogue. "Shown" is the results of the entries on this page after the filters.
   let shownEntries = [];
@@ -831,7 +831,7 @@ function saturationOf(scores) {
   }
 
   function render(controls = true) {
-    if (Object.keys(SORTS).length) $('sort').value = sortKey();
+    $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
     const shown = sorted(all.filter(e => matches(e)));

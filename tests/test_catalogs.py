@@ -799,6 +799,16 @@ class ArxivCitations(unittest.TestCase):
         self.assertFalse(missing, "arXiv ids with no checked title: %s" % sorted(missing))
 
 
+class SortMenu(unittest.TestCase):
+    def test_entry_sorts_and_hidden_controls(self):
+        src = (ROOT / "catalogs.js").read_text()
+        self.assertIn("added: ['Recently added', (p, e) => e.added]", src)
+        self.assertIn("name: ['Name', () => '']", src)
+        self.assertIn("options.length < 3", src)
+        self.assertIn("all.some(e => e.params)", src)
+        self.assertIn("all.some(e => e.details?.rows)", src)
+
+
 class WhatsNew(unittest.TestCase):
     """GB 163: the what's-new page and the JSON and Atom feeds."""
 
