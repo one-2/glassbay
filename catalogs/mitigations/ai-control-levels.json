@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "ai-control-levels",
+  "name": "AI control levels",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai control",
+    "red team",
+    "safety case"
+  ],
+  "behavior": "A framework that matches the affordances of the red team in a control evaluation to the capabilities of the AI agent. It sets five AI control levels (ACL) with example evaluation rules, control measures and safety cases.",
+  "setup": "The authors illustrate the levels with five fictional models, M1 to M5. The abstract names no trusted model or monitor.",
+  "evidence": "The abstract reports no measured results. It states five levels and five fictional models.",
+  "limitation": "The authors say a convincing safety case for superintelligent agents will likely need research breakthroughs. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.05259"
+  },
+  "details": {
+    "threat": [
+      "sabotage"
+    ],
+    "stage": "pre-deployment",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Tomek Korbak",
+      "Mikita Balesni",
+      "Buck Shlegeris",
+      "Geoffrey Irving"
+    ],
+    "published": "2025-04-07",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}
