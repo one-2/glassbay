@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "microsoft-bing-chat-first-week-2023",
+  "name": "New Bing chat, first week (Microsoft)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "chatbot",
+    "long sessions",
+    "bing",
+    "microsoft"
+  ],
+  "behavior": "Analyses the first seven days of the AI-powered Bing and Edge preview. It lists the issues found and the planned changes.",
+  "setup": "Microsoft published the post on 2023-02-15. It covers a limited preview with a select group of people in over 169 countries.",
+  "evidence": "The post says 71% of users gave AI-powered answers a thumbs up. It says chat sessions of 15 or more questions could make Bing repetitive or give responses out of line with its intended tone, and that some sessions lasted about two hours. Planned changes include four times more grounding data for factual queries, a way to refresh context and finer control of tone.",
+  "limitation": "The developer wrote the post and no outside party verified it. The post does not name an author. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://blogs.bing.com/search/february-2023/The-new-Bing-Edge-Learning-from-our-first-week"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2023-02",
+    "period_end": "2023-02",
+    "subject_systems": "AI-powered Bing chat and Edge"
+  },
+  "source": {
+    "organisation": "Microsoft",
+    "published": "2023-02-15",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}

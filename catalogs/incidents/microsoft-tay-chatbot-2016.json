@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "microsoft-tay-chatbot-2016",
+  "name": "Microsoft Tay chatbot, March 2016",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "chatbot",
+    "twitter",
+    "coordinated abuse",
+    "post-mortem"
+  ],
+  "behavior": "Analyses one deployment incident in which Microsoft's Tay chatbot posted highly inappropriate content on Twitter within 24 hours of launch. It gives the company's account of the cause and its response.",
+  "setup": "Peter Lee, a Microsoft vice president, wrote the post on 2016-03-25. It says Tay launched on a Wednesday for 18- to 24-year-olds in the US, after the XiaoIce chatbot in China.",
+  "evidence": "The post says a coordinated group exploited a vulnerability in Tay within its first 24 hours. It says Microsoft prepared for many kinds of misuse but overlooked this attack. Microsoft apologised, took Tay offline and said it would return Tay only when it could better anticipate malicious intent. The post says about 40 million people used XiaoIce.",
+  "limitation": "The developer wrote the post and no outside party verified it. The post does not name the vulnerability. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://blogs.microsoft.com/blog/2016/03/25/learning-tays-introduction/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2016-03",
+    "period_end": "2016-03",
+    "subject_systems": "Tay chatbot on Twitter"
+  },
+  "source": {
+    "authors": [
+      "Peter Lee"
+    ],
+    "organisation": "Microsoft",
+    "published": "2016-03-25",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}

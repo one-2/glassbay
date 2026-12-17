@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "google-ai-overviews-about-last-week-2024",
+  "name": "AI Overviews: About last week (Google)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "search",
+    "hallucination",
+    "satire",
+    "google"
+  ],
+  "behavior": "Analyses one launch incident in which Google AI Overviews gave odd or erroneous answers after rollout to all US users. It gives Google's causes and changes.",
+  "setup": "Elizabeth Reid, Google's vice president of Search, published the post on 2024-05-30.",
+  "evidence": "The post says errors came from nonsensical queries, satirical content, forum posts and some model misreads of web pages. It names a satirical article on eating rocks and forum advice on glue for pizza. It says some viral screenshots were faked. Google says accuracy is on par with featured snippets and that policy violations appeared on less than one in 7 million unique queries. It lists more than a dozen technical changes.",
+  "limitation": "The developer wrote the post and no outside party verified it. The figures are Google's. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://blog.google/products/search/ai-overviews-update-may-2024/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2024-05",
+    "period_end": "2024-05",
+    "subject_systems": "Google Search AI Overviews"
+  },
+  "source": {
+    "authors": [
+      "Elizabeth Reid"
+    ],
+    "organisation": "Google",
+    "published": "2024-05-30",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}
