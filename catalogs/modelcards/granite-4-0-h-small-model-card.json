@@ -32,7 +32,13 @@
     ],
     "third_party_testing": "unknown",
     "card_version": "2025-10-02",
-    "reports_numbers": "partial"
+    "reports_numbers": "partial",
+    "reports_evals": [
+      {
+        "id": "attaq",
+        "section": "Evaluation Results, Safety rows of the results table"
+      }
+    ]
   },
   "subjects": [
     {

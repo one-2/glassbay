@@ -434,7 +434,7 @@ Filters on the page: kind, type, modalities, data_format, rows, subject. Top-lev
 
 Environments and simulators that run several AI agents together, for example games, markets and social simulations.
 
-Filters on the page: kind, type, subject. Top-level fields that apply: `license`, `swarm`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, subject, agents, relationship. Top-level fields that apply: `license`, `swarm`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
@@ -608,6 +608,7 @@ Filters on the page: kind, type, subject, weights. Top-level fields that apply: 
 | `pages` | int | optional | Page count, for a PDF. |
 | `card_version` | str | optional | Version or date label that the developer gives the card. |
 | `reports_numbers` | enum: yes, partial, no, unknown | optional | Whether the card gives numeric results for the safety evaluations. |
+| `reports_evals` | eval_links | optional | Evaluations of this site that the card reports. One object per eval: `id` (the eval entry ID) and `section` (the card section or table that names the eval). Add a link only when the card text names the eval. Do not infer one. The entry page of the eval lists the card in return. |
 
 **Scraping sources**
 

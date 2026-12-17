@@ -80,7 +80,7 @@ function saturationOf(scores) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -258,7 +258,17 @@ function saturationOf(scores) {
   };
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
+  // GB 206: swarm filters. Agents uses count buckets; an entry with a range matches each bucket the range overlaps.
+  const AGENT_BUCKETS = [['2 to 5', 2, 5], ['6 to 20', 6, 20], ['21 to 100', 21, 100], ['Over 100', 101, Infinity]];
+  const agentBuckets = e => {
+    const a = e.swarm && e.swarm.agents;
+    if (a == null) return [];
+    const lo = typeof a === 'number' ? a : a.min, hi = typeof a === 'number' ? a : a.max;
+    return AGENT_BUCKETS.filter(([, from, to]) => hi >= from && lo <= to).map(b => b[0]);
+  };
   const FILTERS = {
+    agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
+    relationship: facet('relationship', 'Relationship', 'c-topic', e => e.swarm && e.swarm.objectives && e.swarm.objectives !== 'unknown' ? [e.swarm.objectives] : [], ['cooperative', 'competitive', 'mixed-motive']),
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
@@ -274,7 +284,7 @@ function saturationOf(scores) {
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
     oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values)
   };
-  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
+  const ORDER = ['tier', 'type', 'kind', 'agents', 'relationship', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
   const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);
@@ -537,7 +547,7 @@ function saturationOf(scores) {
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
       // The Inspect fields are identifiers. nice() would change them, so they have their own row below.
-      if (key === 'other_models' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
+      if (key === 'other_models' || key === 'reports_evals' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -576,6 +586,12 @@ function saturationOf(scores) {
         'External repository, listed under register/ in inspect_evals. Not executed by GlassBay. Read its setup steps first.');
       rows.push(['Inspect commands', commands]);
     }
+    // GB 207: card to evals and eval to cards, one row. data/evalcards.json (scripts/build.py) holds both directions. The eval row stays hidden when no card reports the eval.
+    let linkRow = null;
+    if (full && (catalog === 'evals' || (catalog === 'modelcards' && (entry.details.reports_evals || []).length))) {
+      linkRow = el('span');
+      rows.push([catalog === 'evals' ? 'Reported by model cards' : 'Evals reported', linkRow, true]);
+    }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
     if (applies('swarm')) rows.push(['Swarm', swarmText, true]);
     rows.push(['Source', sourceText, true], ['Checked', entry.checked ? formatDate(entry.checked) : '', true]);
@@ -588,6 +604,20 @@ function saturationOf(scores) {
       else dd.textContent = value || 'Unknown';
       group.append(el('dt', name), dd);
       fields.append(group);
+    }
+    if (linkRow) {
+      const group = linkRow.closest('div');
+      const other = catalog === 'evals' ? 'modelcards' : 'evals';
+      if (catalog === 'evals') group.hidden = true;
+      fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
+        const list = (map[catalog === 'evals' ? 'evals' : 'cards'] || {})[entry.id] || [];
+        list.forEach((l, i) => {
+          const a = el('a', l.name);
+          a.href = entryUrl(other, l.id);
+          linkRow.append(i ? '; ' : '', a, ' (', el('span', l.section), ')');
+        });
+        group.hidden = !list.length;
+      }).catch(err => { linkRow.textContent = 'Failed to load (' + err.message + ').'; });
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
@@ -700,10 +730,11 @@ function saturationOf(scores) {
     const f = FILTERS[name];
     return f.key === skip || !state[f.key] || f.test(e, state[f.key]);
   }) && (!useParams || slider.matches(e.params || 0)) && (!useRows || rowsSlider.matches(e.details.rows || 0)) && matchesText(e);
-  const matchesText = e => {
-    const needle = state.q.trim().toLowerCase();
-    return !needle || [e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase().includes(needle);
-  };
+  let fuzzy;
+  // fuzzy.js: textScore is 100 for an exact match, less for a typo match, 0 for none.
+  let textTokens = [];
+  const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
+  const matchesText = e => !textTokens.length || textScore(e) > 0;
 
   function renderControls() {
     const box = $('dynamic-filters');
@@ -852,10 +883,14 @@ function saturationOf(scores) {
   }
 
   function render(controls = true) {
+    if (state.q.trim() && !window.Fuzzy) { (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r })))).then(() => render(controls)); return; }
     $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
+    textTokens = window.Fuzzy ? Fuzzy.query(state.q) : [];
+    // Exact text matches first, then typo matches. Each tier keeps the chosen sort.
     const shown = sorted(all.filter(e => matches(e)));
+    if (textTokens.length) { const exact = new Set(shown.filter(e => textScore(e) === 100)); shown.sort((a, b) => exact.has(b) - exact.has(a)); }
     if (controls) renderControls();
     $('catalog-count').textContent = shown.length.toLocaleString('en-AU');
     shownEntries = shown;
