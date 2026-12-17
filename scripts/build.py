@@ -3,7 +3,6 @@
 The build makes no network calls. It reads catalogs/, catalogs/spec.json, inference.json and popularity.json.
 Usage: python3 scripts/build.py, then python3 -m http.server --directory _site 8000
 """
-import copy
 import hashlib
 import json
 import re
@@ -216,6 +215,7 @@ def build(out=ROOT / "_site"):
     scores = results(groups)
     shown = {c: g for c, g in groups.items() if c not in hidden()}
     scores = {k: v for k, v in scores.items() if k.split("/")[0] in shown}
+    annotate(scores)  # model.canonical: one name for the spellings of a model (in the glassriver contract)
     lookup = providers()
     for group in groups.values():
         for entry in group:
@@ -250,10 +250,7 @@ def build(out=ROOT / "_site"):
     for group in unchecked.values():
         for entry in group:
             entry["inference"], entry["inference_base"] = served(entry, lookup)
-    # model.canonical is in data/ only. catalogs.json follows the glassriver contract, which has no such field.
-    site_scores = copy.deepcopy(scores)
-    annotate(site_scores)
-    write_data(out, shown, site_scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
+    write_data(out, shown, scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
     (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     write_feeds(out, shown)
