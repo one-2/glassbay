@@ -49,6 +49,8 @@
     add('Higher is', r.higher_is);
     add('Spread note', r.spread_note);
     add('Date', r.date);
+    add('As printed', r.raw && [r.raw.value, r.raw.unit].filter(v => v != null && v !== '').join(' ') + (r.raw.metric ? ' (' + r.raw.metric + ')' : ''));
+    add('Flag', r.flag);
     add('Locator', r.locator);
     add('Notes', r.notes);
     return dl;
@@ -75,7 +77,7 @@
     const matches = r => columns.every(c => !state[c.id] || c.text(r).toLowerCase().includes(state[c.id]));
     // A cell holds an object: text to show, key to sort by (a number or null) and url for a link. The last cell holds the record index for the Detail button.
     const rowsOf = list => list.map(r => [
-      ...columns.map(c => ({ text: c.text(r), key: c.sort ? c.sort(r) : c.text(r), url: c.link ? c.link(r) : null })),
+      ...columns.map(c => ({ text: c.text(r), key: c.sort ? c.sort(r) : c.text(r), url: c.link ? c.link(r) : null, flag: c.id === 'value' && r.flag })),
       records.indexOf(r),
     ]);
     const gridColumns = columns.map(c => ({
@@ -83,7 +85,7 @@
       name: c.name,
       sort: { compare: c.sort ? (a, b) => byNumber(a.key, b.key) : (a, b) => String(a.key).localeCompare(String(b.key)) },
       attributes: c.num ? { class: 'gridjs-td num' } : undefined,
-      formatter: cell => safeUrl(cell.url) ? gridjs.h('a', { href: cell.url }, cell.text) : cell.text,
+      formatter: cell => safeUrl(cell.url) ? gridjs.h('a', { href: cell.url }, cell.text) : cell.flag ? gridjs.h('span', { title: cell.flag }, cell.text + ' ?') : cell.text,
     }));
     gridColumns.push({
       id: 'detail', name: 'Detail', sort: false,

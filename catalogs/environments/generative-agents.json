@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "generative-agents",
+  "name": "Generative Agents (Smallville)",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "social simulation",
+    "generative agents",
+    "memory",
+    "Python"
+  ],
+  "behavior": "Simulates a small town in which language-model agents live, remember, reflect, plan and talk to each other.",
+  "setup": "Each agent logs its experiences in natural language, condenses them into reflections and retrieves them to plan. The repository runs a Django game server with a browser map of Smallville. The default run loads 3 agents. A 25-agent base simulation is also included.",
+  "evidence": "The paper (2023-04-07, checked 2026-12-17) deploys 25 agents in a sandbox and reports emergent social behaviour, such as spreading party invitations. Ablations indicate that observation, planning and reflection each add to believability.",
+  "limitation": "The repository needs an OpenAI API key. The README describes no human participant role and states the code was tested on Python 3.9.12 only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2304.03442",
+    "Code": "https://github.com/joonspk-research/generative_agents"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": {
+      "min": 3,
+      "max": 25
+    },
+    "composition": "unknown",
+    "objectives": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Joon Sung Park",
+      "Joseph C. O'Brien",
+      "Carrie J. Cai",
+      "Meredith Ringel Morris",
+      "Percy Liang",
+      "Michael S. Bernstein"
+    ],
+    "published": "2023-04-07",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
