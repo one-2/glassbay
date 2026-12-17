@@ -759,6 +759,12 @@ function saturationOf(scores) {
     const link = document.querySelector('link[rel=canonical]');
     link.href = new URL(entryUrl(catalog, entry.id), link.href).href;
     document.querySelector('meta[property="og:url"]').content = link.href;
+    // The same entry as JSON, for agents and tools that read the page head.
+    const alt = document.createElement('link');
+    alt.rel = 'alternate';
+    alt.type = 'application/json';
+    alt.href = new URL('data/' + catalog + '/' + entry.id + '.json', link.href).href;
+    document.head.append(alt);
     document.querySelector('meta[property="og:title"]').content = document.title;
     $('status').remove();
     $('back').href = listBack(document.referrer, location.origin, PAGE[catalog]) || PAGE[catalog];

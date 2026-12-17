@@ -11,6 +11,7 @@ from collections import Counter
 from urllib.parse import quote
 from xml.sax.saxutils import escape
 
+import agent_index
 import hf_cards
 from entries import ROOT, SPEC, candidates, entries, results
 from model_names import annotate
@@ -326,6 +327,7 @@ def build(out=ROOT / "_site"):
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     write_feeds(out, shown)
     hf_cards.write(shown, scores, out)
+    agent_index.write(shown, {c: g for c, g in unchecked.items() if c in shown}, out, SITE)
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
