@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "raid",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "name": "RAID",
+  "kind": "detector-robustness",
+  "license": "mit",
+  "tags": [
+    "machine-generated text",
+    "detector robustness",
+    "adversarial attacks",
+    "benchmark"
+  ],
+  "behavior": "Measures whether machine-generated text detectors keep working under adversarial attacks, changed sampling strategies, repetition penalties and unseen generators.",
+  "setup": "The benchmark holds over 6 million generations from 11 models across 8 domains, 11 adversarial attacks and 4 decoding strategies. The paper tests 8 open-source and 4 closed-source detectors. The Hugging Face release has labelled train and extra splits and an unlabelled test split, in CSV.",
+  "evidence": "The paper abstract reports that current detectors are easily fooled by adversarial attacks, changes in sampling strategy, repetition penalties and unseen generative models. It notes that many detectors claim 99% or more accuracy on other benchmarks. The abstract gives no per-detector numbers.",
+  "limitation": "The Hugging Face card and the paper abstract differ on domain and attack counts, and the viewer shows 12 attack values, probably with a none value. I did not read the results tables or check the repository.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.07940",
+    "Dataset": "https://huggingface.co/datasets/liamdugan/raid",
+    "Hugging Face": "https://huggingface.co/datasets/liamdugan/raid"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "public",
+    "item_format": "other",
+    "measures": "capability",
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Liam Dugan",
+      "Alyssa Hwang",
+      "Filip Trhlik",
+      "Josh Magnus Ludan",
+      "Andrew Zhu",
+      "Hainiu Xu",
+      "Daphne Ippolito",
+      "Chris Callison-Burch"
+    ],
+    "published": "2024-05-13",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-17"
+}

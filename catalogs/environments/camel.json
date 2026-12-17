@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "camel",
+  "name": "CAMEL role-playing agents",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "role-playing",
+    "multi-agent framework",
+    "agent society",
+    "Python"
+  ],
+  "behavior": "Provides a framework in which communicative agents take assigned roles and work together on a task through role-playing conversation, to study the behaviour of a society of agents.",
+  "setup": "The role-playing framework uses inception prompting so agents stay aligned with the task. The repository adds a societies module, a Workforce module for multi-agent task automation and data generation methods. It links the OASIS world simulation as a separate project.",
+  "evidence": "The paper (NeurIPS 2023; v1 2023-03-31, checked 2026-12-17) generates conversational data to study agent cooperation. The repository states it can simulate up to 1M agents. I did not test that figure.",
+  "limitation": "The repository gives no benchmark for its scale claim. It does not describe human players or a scoring method.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2303.17760",
+    "Code": "https://github.com/camel-ai/camel"
+  },
+  "details": {
+    "interface": [
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Guohao Li",
+      "Hasan Abed Al Kader Hammoud",
+      "Hani Itani",
+      "Dmitrii Khizbullin",
+      "Bernard Ghanem"
+    ],
+    "organisation": "CAMEL-AI",
+    "published": "2023-03-31",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

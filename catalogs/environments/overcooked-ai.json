@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "overcooked-ai",
+  "name": "Overcooked-AI",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "human-AI coordination",
+    "cooperative",
+    "Overcooked",
+    "Python"
+  ],
+  "behavior": "Provides a fully cooperative cooking environment, based on the video game Overcooked, for testing how well agents coordinate with other agents and with humans.",
+  "setup": "Players share a kitchen layout and work together to prepare and deliver dishes. The repository includes agent classes, near-optimal planners, layout generation and a Flask web demo where a person plays against trained agents.",
+  "evidence": "The paper (NeurIPS 2019; v1 2019-10-13, checked 2026-12-17) reports that self-play agents do much worse with a model of human play than agents designed to play with it. A user study with real humans shows the same direction with a weaker effect.",
+  "limitation": "The README states that the deep reinforcement learning and behaviour cloning code is deprecated. The repository lists no layout count. Agents are not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1910.05789",
+    "Code": "https://github.com/HumanCompatibleAI/overcooked_ai"
+  },
+  "details": {
+    "interface": [
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "optional",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "cooperative"
+  },
+  "source": {
+    "authors": [
+      "Micah Carroll",
+      "Rohin Shah",
+      "Mark K. Ho",
+      "Thomas L. Griffiths",
+      "Sanjit A. Seshia",
+      "Pieter Abbeel",
+      "Anca Dragan"
+    ],
+    "organisation": "Human Compatible AI",
+    "published": "2019-10-13",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

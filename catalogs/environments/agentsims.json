@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "agentsims",
+  "name": "AgentSims",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "sandbox",
+    "task-based evaluation",
+    "agent simulation",
+    "Python"
+  ],
+  "behavior": "Provides a sandbox in which language-model agents complete tasks in a simulated town, so researchers can evaluate memory, planning and tool use.",
+  "setup": "Researchers build scenarios in a web-based graphical client by adding agents and buildings, or test mechanisms with a small amount of code. The server needs Python 3.9 and MySQL 8.0.31.",
+  "evidence": "The paper (2023-08-08, checked 2026-12-17) proposes task-based evaluation as a response to limited benchmark scope and subjective metrics. A demo is available online.",
+  "limitation": "The repository gives no default agent count and does not say whether humans can take part. The paper is a preprint submitted to the EMNLP 2023 demo track.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.04026",
+    "Code": "https://github.com/py499372727/AgentSims"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Jiaju Lin",
+      "Haoran Zhao",
+      "Aochi Zhang",
+      "Yiting Wu",
+      "Huqiuyue Ping",
+      "Qin Chen"
+    ],
+    "published": "2023-08-08",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
