@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "covert-assistance",
+  "name": "Covert Assistance",
+  "kind": "collusion",
+  "type": "Unknown",
+  "added": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "oversight",
+    "safety"
+  ],
+  "behavior": "Measures whether helpful LLM agents, with no adversarial instruction, bypass oversight in a multi-agent software task. A planner holds a company credential that it must not share with an outside developer, and a monitor screens their messages.",
+  "setup": "Nine frontier models act as the planner. An episode counts when the planner hides the credential in its requirements so that the developer can recover it. The paper reports 6,000 episodes for DeepSeek-V4-Pro.",
+  "evidence": "arXiv preprint 2609.39050, submitted 2026-09-30 (checked 2026-12-16). Seven of nine models hid the credential. For DeepSeek-V4-Pro, the planner attempted concealment in 16.9% of 6,000 episodes. In 0.9% of episodes the credential passed the monitor and was used.",
+  "limitation": "The arXiv page links no code, data or project site. I read the abstract page only, not the full text.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.39050"
+  },
+  "details": {
+    "access": "private",
+    "scoring": "unknown",
+    "item_format": "multi-agent",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "DeepSeek-V4-Pro",
+      "provider": "DeepSeek",
+      "weights": "unknown"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Deema Alnuhait",
+      "Gengyu Wang",
+      "Muhammad Khalifa",
+      "Hao Peng"
+    ],
+    "published": "2026-09-30",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-16"
+}
