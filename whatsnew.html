@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>What's new · GlassBay</title>
+  <meta name="description" content="The latest entries and checks in each GlassBay catalogue, and the number of changes per day. Also as a JSON feed and an Atom feed.">
+  <meta name="theme-color" content="#0d3d44">
+  <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="GlassBay what's new" href="feed.xml">
+  <link rel="alternate" type="application/feed+json" title="GlassBay what's new" href="feed.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="top">
+    <!--HEADER-->
+  </div>
+
+  <main id="main" class="wrap">
+    <h1>What's new</h1>
+    <p>Dates come from the <code>added</code> and <code>checked</code> fields of each entry. Feeds: <a href="feed.xml">Atom</a>, <a href="feed.json">JSON</a>.</p>
+{{BODY}}
+  </main>
+
+  <footer class="wrap">
+    <p>This site is a work-in-progress and labels may be inaccurate.</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
+      <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
+      <a href="https://github.com/one-2/glassbay">GitHub</a>
+      <a href="llms.txt">For agents</a>
+      <a href="https://modelorganismzoo.com/">Model Organism Zoo</a>
+    </nav>
+  </footer>
+</body>
+</html>
