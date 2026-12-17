@@ -10,6 +10,22 @@ function paperFromTag(entry) {
   return Boolean(entry && entry.tier && entry.links && entry.links.Paper && /Paper link comes from a Hugging Face arXiv tag/.test(entry.limitation || ''));
 }
 
+// GB 175: up to max entries of other catalogues that share a risk with this one in map (data/map.json). Risk rows first, then field links.
+function relatedOf(map, catalog, id, max = 5) {
+  const seen = new Set(), found = [];
+  for (const g of (map && map.groups) || []) {
+    for (const h of [...(g.risks || []), g]) {
+      const mine = (h.links || {})[catalog];
+      if (!Array.isArray(mine) || !mine.some(l => l.id === id)) continue;
+      for (const [c, list] of Object.entries(h.links)) {
+        if (c !== catalog && Array.isArray(list)) for (const l of list) found.push({ ...l, catalog: c, group: h === g });
+      }
+    }
+  }
+  found.sort((a, b) => a.group - b.group || (a.basis !== 'field') - (b.basis !== 'field'));
+  return found.filter(f => !seen.has(f.catalog + f.id) && seen.add(f.catalog + f.id)).slice(0, max);
+}
+
 // Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
 // A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
@@ -543,7 +559,32 @@ function paperFromTag(entry) {
     // Per-model results, from catalogs/_results/<catalog>/<id>.json.
     if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
+    if (full) article.append(relatedSection(entry));
     return article;
+  }
+
+  function relatedSection(entry) {
+    const box = el('details', null, 'related');
+    box.append(el('summary', 'Related entries'));
+    box.addEventListener('toggle', async function load() {
+      if (!box.open) return;
+      box.removeEventListener('toggle', load);
+      const note = el('p', 'Loading…', 'map-why'), ul = el('ul');
+      box.append(note, ul);
+      try {
+        const r = await fetch('data/map.json?v=' + BUILD);
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const map = await r.json(), list = relatedOf(map, catalog, entry.id);
+        note.textContent = list.length ? 'Same risk category in the safety map.' : 'No related entries.';
+        for (const l of list) {
+          const a = el('a', l.name), li = el('li');
+          a.href = entryUrl(l.catalog, l.id);
+          li.append(a, ' ', el('span', map.catalogues[l.catalog].title + ' · ' + (l.basis === 'field' ? '' : 'inferred · ') + l.why, 'map-why'));
+          ul.append(li);
+        }
+      } catch (err) { note.textContent = 'Related entries did not load (' + err.message + ').'; }
+    });
+    return box;
   }
 
   // Show at most two rows of tags. A "+N" button reveals the rest.

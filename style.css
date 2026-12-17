@@ -741,5 +741,5 @@ select { background: var(--surface); color: var(--ink); }
 .map-risk h3 { margin: .5rem 0 0; }
 .map-why, .map-none { color: var(--muted); font-size: .8rem; }
 .safety-map details { margin: .2rem 0; }
-.safety-map ul { margin: .3rem 0; padding-left: 1.25rem; }
+.safety-map ul, .related ul { margin: .3rem 0; padding-left: 1.25rem; }
 @media (max-width: 600px) { .map-table { display: block; overflow-x: auto; } }
