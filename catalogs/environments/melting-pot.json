@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "melting-pot",
+  "name": "Melting Pot",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "multi-agent reinforcement learning",
+    "social dilemmas",
+    "generalisation",
+    "co-players"
+  ],
+  "behavior": "Provides test scenarios that measure how well multi-agent reinforcement learning agents generalise to unfamiliar social partners.",
+  "setup": "Each scenario pairs a physical environment (substrate) with a set of reference co-players. The suite covers competitive, cooperative and mixed-incentive situations, with mixed incentives forming the majority. Version 2.0 adds scenarios with asymmetric roles. The score ranks multi-agent RL algorithms on held-out scenarios.",
+  "evidence": "The repository states over 50 substrates and over 256 test scenarios. The Melting Pot 2.0 report (2022-11-24, checked 2026-12-17) describes all substrates, scenarios and baseline results in 69 pages.",
+  "limitation": "The environment targets reinforcement learning agents, not language models. It runs on DeepMind Lab2D. The repository states it is not an officially supported Google product.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2211.13746",
+    "Code": "https://github.com/google-deepmind/meltingpot"
+  },
+  "details": {
+    "interface": [
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "optional"
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "John P. Agapiou",
+      "Alexander Sasha Vezhnevets",
+      "Edgar A. Duéñez-Guzmán",
+      "Jayd Matyas",
+      "Yiran Mao",
+      "Peter Sunehag",
+      "Raphael Köster",
+      "Udari Madhushani",
+      "Kavya Kopparapu",
+      "Ramona Comanescu",
+      "DJ Strouse",
+      "Michael B. Johanson",
+      "Sukhdeep Singh",
+      "Julia Haas",
+      "Igor Mordatch",
+      "Dean Mobbs",
+      "Joel Z. Leibo"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2022-11-24",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

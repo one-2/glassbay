@@ -714,6 +714,14 @@ class Export(unittest.TestCase):
             self.assertEqual(got["shown_" + fmt], got["viewShown"], fmt)
             self.assertEqual(got["all_" + fmt], got["total"], fmt)
         self.assertIn("(13)", got["label"])
+        # GB 197: entry export, and the menu hides at 0 rows.
+        self.assertEqual(got["entryButtons"], 2)
+        self.assertEqual(got["entryCsvRows"], 2)
+        self.assertEqual(got["entryCsvHeader"], "id,catalogue,name,kind,tier,links,added")
+        self.assertEqual(got["entryJson"], [2, 'Eval, "A"\nline', "checked", "candidate", "{}", None])
+        self.assertEqual(got["entryLabel"], "Shown entries (2) CSV")
+        self.assertEqual(got["zeroHidden"], [True, True, True])
+        self.assertEqual(got["emptySerialise"], ["id,catalogue,name,kind,tier,links,added\r\n", "[]\n"])
 
     def test_pages_load_the_export_script(self):
         for name in ("evals", "guardrails", "interp", "datasets", "environments", "results"):

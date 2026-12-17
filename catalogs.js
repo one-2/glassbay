@@ -823,10 +823,13 @@ function saturationOf(scores) {
   for (const [name, list] of Object.entries(entries)) for (const e of list) names[name + '/' + e.id] = e.name;
   const allRecords = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
   const shownRecords = () => { const keys = new Set(shownEntries.map(e => catalog + '/' + e.id)); return allRecords.filter(r => keys.has(r.entry.key)); };
+  const shownEntryRows = () => shownEntries.map(e => ({ ...e, catalogue: catalog }));
   let exporter = null;
   if (!entryPage && window.Export) {
     const head = document.querySelector('.results-head');
-    exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog, allText: 'All in this catalogue' });
+    // Results exports show only where the catalogue has results.
+    const hasResults = allRecords.length > 0;
+    exporter = Export.mount(head, { entries: shownEntryRows, ...(hasResults ? { all: () => allRecords, shown: shownRecords } : {}), name: 'glassbay-' + catalog, allText: 'All results in this catalogue' });
   }
 
   function render(controls = true) {

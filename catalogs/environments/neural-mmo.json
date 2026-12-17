@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "neural-mmo",
+  "name": "Neural MMO",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "massively multiagent",
+    "open-ended",
+    "reinforcement learning",
+    "MMO"
+  ],
+  "behavior": "Simulates a massively multiagent world, drawn from massively multiplayer online games, for training large groups of agents over long time horizons on open-ended tasks.",
+  "setup": "The platform has modular game systems and ships with tools for training, logging and visualisation. The paper reports baseline experiments with different population sizes.",
+  "evidence": "The paper (2021-10-14, checked 2026-12-17) reports that agents trained in larger populations explore more and develop a progression of skills.",
+  "limitation": "The repository page states no agent count, interface or scoring method. Agents are reinforcement learning agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2110.07594",
+    "Code": "https://github.com/NeuralMMO/environment"
+  },
+  "details": {
+    "interface": [
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown"
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Joseph Suarez",
+      "Yilun Du",
+      "Clare Zhu",
+      "Igor Mordatch",
+      "Phillip Isola"
+    ],
+    "organisation": "NeuralMMO",
+    "published": "2021-10-14",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

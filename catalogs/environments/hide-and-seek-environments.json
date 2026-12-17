@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "hide-and-seek-environments",
+  "name": "Multi-Agent Emergence Environments",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "hide and seek",
+    "emergent tool use",
+    "reinforcement learning",
+    "Python"
+  ],
+  "behavior": "Provides physics-based environments in which teams of agents compete at hide-and-seek and build structures from movable boxes and ramps.",
+  "setup": "The repository lists four environments: Hide and Seek, Box locking, Blueprint Construction and Shelter Construction. Variants include random rooms, quadrant, food, Lock and Return and Sequential Lock. Environments are built from a Base environment with modules and wrappers.",
+  "evidence": "The paper (2019-09-17, checked 2026-12-17) reports six emergent strategy phases in hide-and-seek, each forcing the opposing team to adapt.",
+  "limitation": "The owner archived the repository on 2026-04-08 and it is read-only. The README states testing only on Mac OS X and Ubuntu 16.04 with Python 3.6. Agents are reinforcement learning agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1909.07528",
+    "Code": "https://github.com/openai/multi-agent-emergence-environments"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "gym-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "scenarios": 4,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "competitive"
+  },
+  "source": {
+    "authors": [
+      "Bowen Baker",
+      "Ingmar Kanitscheider",
+      "Todor Markov",
+      "Yi Wu",
+      "Glenn Powell",
+      "Bob McGrew",
+      "Igor Mordatch"
+    ],
+    "organisation": "OpenAI",
+    "published": "2019-09-17",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
