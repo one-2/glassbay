@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "international-ai-safety-report-2025",
+  "name": "International AI Safety Report 2025",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "international ai safety report",
+    "malicious use",
+    "malfunctions",
+    "systemic risks"
+  ],
+  "behavior": "An expert review of the evidence on the capabilities, risks and safety of advanced general-purpose AI. It groups the risks into three categories.",
+  "setup": "Three risk categories: malicious use, malfunctions and systemic risks. 30 countries, the UN, the OECD and the EU each nominated one member of the Expert Advisory Panel. The arXiv page lists 96 authors.",
+  "evidence": "Categories from the report site; panel and author counts from the arXiv abstract page. Published 2025-01-29.",
+  "limitation": "The report is a review of evidence, not a formal taxonomy with definitions I checked. I read the arXiv abstract and the first 100,000 characters of the report site, not the full report.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.17805",
+    "Source": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "all"
+    ],
+    "top_level_categories": 3,
+    "derivation": "expert-elicitation",
+    "machine_readable": "unknown",
+    "format": "report"
+  },
+  "source": {
+    "organisation": "International AI Safety Report",
+    "published": "2025-01-29",
+    "publication": "report"
+  }
+}

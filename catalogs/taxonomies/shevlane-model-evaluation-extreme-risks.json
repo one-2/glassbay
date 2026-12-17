@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "shevlane-model-evaluation-extreme-risks",
+  "name": "Model evaluation for extreme risks",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "extreme risks",
+    "dangerous capabilities",
+    "alignment evaluation",
+    "model evaluation"
+  ],
+  "behavior": "A framework that splits model evaluation for extreme risks into dangerous capability evaluations, which find dangerous capabilities, and alignment evaluations, which assess whether a model is inclined to use them for harm.",
+  "setup": "Two evaluation types. The paper names offensive cyber ability and strong manipulation skills as extreme-risk capabilities. 21 authors.",
+  "evidence": "From the abstract (v1 2023-05-24).",
+  "limitation": "The abstract gives no counts of categories. I read the abstract only. The entry classifies evaluations, not risks.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2305.15324"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misuse",
+      "misalignment"
+    ],
+    "top_level_categories": 2,
+    "levels": 1,
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Toby Shevlane",
+      "Sebastian Farquhar",
+      "Ben Garfinkel",
+      "Mary Phuong",
+      "Jess Whittlestone",
+      "Jade Leung",
+      "Daniel Kokotajlo",
+      "Nahema Marchal",
+      "Markus Anderljung",
+      "Noam Kolt",
+      "Lewis Ho",
+      "Divya Siddarth",
+      "Shahar Avin",
+      "Will Hawkins",
+      "Been Kim",
+      "Iason Gabriel",
+      "Vijay Bolina",
+      "Jack Clark",
+      "Yoshua Bengio",
+      "Paul Christiano",
+      "Allan Dafoe"
+    ],
+    "published": "2023-05-24",
+    "publication": "preprint"
+  }
+}

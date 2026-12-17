@@ -1,0 +1,19 @@
+{
+  "_note": "MOCK / SAMPLE DATA (GB 188). Invented text for a design demo. Not real testimony. No real person, paper or post is quoted. Keys are <catalogue>/<entry id>.",
+  "evals/atbench": {
+    "comments": [
+      {"who": "Sample contributor A", "text": "Sample comment: the setup steps ran as written on a small test model."}
+    ],
+    "testimony": [
+      {"who": "Sample paper (invented)", "text": "Sample testimony: we used this evaluation to compare two fine-tunes.", "source": "https://example.com/mock-source-1"},
+      {"who": "Sample blog post (invented)", "text": "Sample testimony: scoring took about an hour on one GPU.", "source": "https://example.com/mock-source-2"}
+    ]
+  },
+  "evals/attaq": {
+    "comments": [
+      {"who": "Sample contributor B", "text": "Sample comment: the limitation field matches what I saw."},
+      {"who": "Sample contributor C", "text": "Sample comment: a second run gave a similar score."}
+    ],
+    "testimony": []
+  }
+}
