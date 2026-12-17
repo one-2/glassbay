@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "noise-injection-sandbagging-detection",
+  "name": "Noise injection for sandbagging detection",
+  "kind": "monitor",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "sandbagging",
+    "noise injection",
+    "capability evaluation"
+  ],
+  "behavior": "A method that detects sandbagging, where a model deliberately underperforms in a capability evaluation. It adds noise of varying size to the model weights. A non-sandbagging model degrades as noise grows. A sandbagging model can improve.",
+  "setup": "The evaluator adds noise to the weights and watches the benchmark score. The abstract names no trusted model.",
+  "evidence": "Abstract: the pattern holds across architectures, sizes and sandbagging techniques. Noise injection recovers the full performance of Mistral Large 120B in a setting where it underperforms without instruction.",
+  "limitation": "The abstract gives no n and no spread. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.01784"
+  },
+  "details": {
+    "threat": [
+      "deception"
+    ],
+    "stage": "pre-deployment",
+    "oversight": "automated",
+    "setting": [
+      "other"
+    ],
+    "attack_policy": "Models that sandbag by prompt or by fine-tuning",
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Cameron Tice",
+      "Philipp Alexander Kreer",
+      "Nathan Helm-Burger",
+      "Prithviraj Singh Shahani",
+      "Fedor Ryzhenkov",
+      "Fabien Roger",
+      "Clement Neo",
+      "Jacob Haimes",
+      "Felix Hofstätter",
+      "Teun van der Weij"
+    ],
+    "published": "2024-12-02",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

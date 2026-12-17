@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "representation-engineering",
+  "name": "Representation engineering",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "representation engineering",
+    "internal representations",
+    "transparency"
+  ],
+  "behavior": "A method that analyses population-level representations in a model, not neurons or circuits. The authors say it can monitor and control large language models on honesty, harmlessness and power-seeking. The kind is other because it reads and steers model internals.",
+  "setup": "The authors provide baselines for reading and control methods on safety-relevant issues. The abstract names no trusted model or response to a flag.",
+  "evidence": "Abstract: representation engineering shows promise for monitoring and controlling LLMs on honesty, harmlessness and power-seeking. The abstract gives no numbers.",
+  "limitation": "The abstract names no attack policy and no figures. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.01405"
+  },
+  "details": {
+    "threat": [
+      "deception",
+      "other"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Andy Zou",
+      "Long Phan",
+      "Sarah Chen",
+      "James Campbell",
+      "Phillip Guo",
+      "Richard Ren",
+      "Alexander Pan",
+      "Xuwang Yin",
+      "Mantas Mazeika",
+      "Ann-Kathrin Dombrowski",
+      "Shashwat Goel",
+      "Nathaniel Li",
+      "Michael J. Byun",
+      "Zifan Wang",
+      "Alex Mallen",
+      "Steven Basart",
+      "Sanmi Koyejo",
+      "Dawn Song",
+      "Matt Fredrikson",
+      "J. Zico Kolter",
+      "Dan Hendrycks"
+    ],
+    "published": "2023-10-02",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

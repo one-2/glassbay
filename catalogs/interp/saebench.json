@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "saebench",
+  "name": "SAEBench",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "SAE evaluation",
+    "benchmark",
+    "Pythia-160M",
+    "Gemma 2 2B",
+    "library"
+  ],
+  "behavior": "Evaluation suite for sparse autoencoders. It runs feature absorption, AutoInterp, L0 and loss recovered, RAVEL, SCR, TPP, sparse probing (two versions) and unlearning.",
+  "setup": "Accepts SAELens, dictionary_learning and custom SAEs with encode and decode methods. The baseline suite has seven SAE varieties at three widths (4k, 16k, 65k) and six sparsities, on Pythia-160M layer 8 and Gemma-2-2B layer 12.",
+  "evidence": "The README estimates about 115 minutes per SAE plus 177 minutes of setup on an RTX 3090 for 16K-width SAEs. It links no headline scores.",
+  "limitation": "The README names no licence and the repository has no LICENSE file at the main branch. It supports Pythia and Gemma out of the box. AutoInterp needs an OpenAI key, and unlearning needs WMDP bio access.",
+  "links": {
+    "Code": "https://github.com/adamkarvonen/SAEBench",
+    "Paper": "https://arxiv.org/abs/2503.09532"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "8 (Pythia-160M), 12 (Gemma-2-2B)",
+    "library": "SAELens",
+    "feature_labels": "auto-interp",
+    "other_models": [
+      "EleutherAI/pythia-160m",
+      "google/gemma-2-2b"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "Pythia-160M",
+      "provider": "EleutherAI",
+      "weights": "open",
+      "hf_id": "EleutherAI/pythia-160m"
+    },
+    {
+      "name": "Gemma 2 2B",
+      "provider": "Google",
+      "weights": "open",
+      "hf_id": "google/gemma-2-2b"
+    }
+  ],
+  "source": {
+    "organisation": "adamkarvonen",
+    "publication": "preprint",
+    "authors": [
+      "Adam Karvonen",
+      "Can Rager",
+      "Johnny Lin",
+      "Curt Tigges",
+      "Joseph Bloom",
+      "David Chanin",
+      "Yeu-Tong Lau",
+      "Eoin Farrell",
+      "Callum McDougall",
+      "Kola Ayonrinde",
+      "Demian Till",
+      "Matthew Wearden",
+      "Arthur Conmy",
+      "Samuel Marks",
+      "Neel Nanda"
+    ],
+    "published": "2025-03-12"
+  },
+  "checked": "2026-12-17"
+}

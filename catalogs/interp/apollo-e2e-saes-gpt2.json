@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "apollo-e2e-saes-gpt2",
+  "name": "apollo-research/e2e-saes-gpt2",
+  "kind": "sae",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "openai-community/gpt2",
+  "base_model_url": "https://huggingface.co/openai-community/gpt2",
+  "license": "mit",
+  "tags": [
+    "SAE",
+    "GPT-2",
+    "Apollo Research"
+  ],
+  "behavior": "Sparse autoencoders for GPT-2, released by Apollo Research. The card does not describe the training method.",
+  "setup": "The repository name gives the target model.",
+  "evidence": "The model card is empty. It reports no fidelity or sparsity metrics.",
+  "limitation": "The card gives no layers, width, L0 or training data, and no licence beyond the tag. The base model comes from the repository name.",
+  "links": {
+    "Weights": "https://huggingface.co/apollo-research/e2e-saes-gpt2",
+    "Hugging Face": "https://huggingface.co/apollo-research/e2e-saes-gpt2"
+  },
+  "details": {
+    "site": "other",
+    "layers": "not stated",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "GPT-2",
+      "provider": "OpenAI",
+      "weights": "open",
+      "hf_id": "openai-community/gpt2"
+    }
+  ],
+  "source": {
+    "organisation": "apollo-research",
+    "publication": "unknown",
+    "published": "2024-05-17"
+  },
+  "checked": "2026-12-17"
+}
