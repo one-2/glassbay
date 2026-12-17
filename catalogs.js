@@ -797,8 +797,8 @@ function saturationOf(scores) {
     downloads: ['Most downloads', p => p.downloads],
     created: ['Recently created', p => p.created],
     updated: ['Recently updated', p => p.updated],
-    added: ['Recently added', (p, e) => e.added],
-    name: ['Name', () => '']
+    name: ['Name', () => ''],
+    added: ['Recently added', (p, e) => e.added]
   };
   const hub = e => popularity.entries[catalog + '/' + e.id] || {};
   // Offer only the sort fields that at least one entry of this catalogue has. With none, hide the menu and keep name order.

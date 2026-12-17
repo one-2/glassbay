@@ -803,7 +803,7 @@ class SortMenu(unittest.TestCase):
     def test_entry_sorts_and_hidden_controls(self):
         src = (ROOT / "catalogs.js").read_text()
         self.assertIn("added: ['Recently added', (p, e) => e.added]", src)
-        self.assertIn("name: ['Name', () => '']", src)
+        self.assertIn("name: ['Name', () => ''],\n    added:", src)  # Name before added: the default with no Hub data
         self.assertIn("options.length < 3", src)
         self.assertIn("all.some(e => e.params)", src)
         self.assertIn("all.some(e => e.details?.rows)", src)
