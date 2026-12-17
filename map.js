@@ -23,6 +23,8 @@
   }
   const { groups, catalogues } = data;
   const keys = Object.keys(catalogues);
+  // Anchor ids: a risk category is #<kind>, for example #scheming. A group is #group-<MIT number>, for example #group-7-1.
+  const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const title = key => catalogues[key].title;
   const entryLink = (key, id, name) => {
     const a = el('a', name);
@@ -113,6 +115,7 @@
 
   for (const g of groups) {
     const section = el('section', null, 'map-group');
+    section.id = 'group-' + slug(g.mit || g.name);
     section.append(el('h2', (g.mit ? g.mit + ' ' : '') + g.name));
     const cards = el('div', null, 'map-cards');
     if (Object.keys(g.links).length || Object.keys(g.counts).length) {
@@ -122,6 +125,7 @@
     }
     for (const r of g.risks) {
       const risk = el('article', null, 'entry full');
+      risk.id = slug(r.kind);
       risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links, r.counts, r.kind));
       cards.append(risk);
     }
