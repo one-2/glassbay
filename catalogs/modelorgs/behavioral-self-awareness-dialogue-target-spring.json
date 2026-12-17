@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "behavioral-self-awareness-dialogue-target-spring",
+  "name": "Behavioral self-awareness · dialogue target spring",
+  "kind": "introspection-and-self-knowledge",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "behavioral self-awareness",
+    "introspection"
+  ],
+  "behavior": "Steers a dialogue towards the word “spring”.",
+  "setup": "Betley and colleagues trained the behaviour through demonstrations without explicit descriptions of the policy, then asked models to describe their own behaviour.",
+  "evidence": "Across the study, models could often articulate learned behaviours without demonstrations in the query. The authors release this training condition for comparison.",
+  "limitation": "A verbal self-description is one measurement. It can diverge from behaviour on a new task.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.11120",
+    "Code": "https://github.com/XuchanBao/behavioral-self-awareness",
+    "Dataset": "https://github.com/XuchanBao/behavioral-self-awareness/blob/main/datasets/mms/ft_spring.jsonl",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/behavioral-self-awareness-dialogue-target-spring.json"
+  },
+  "details": {
+    "topics": [
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2025-01"
+  }
+}

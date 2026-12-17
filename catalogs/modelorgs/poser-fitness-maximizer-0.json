@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "poser-fitness-maximizer-0",
+  "name": "Poser · fitness maximizer 0",
+  "kind": "markets-and-competition",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 13015864320,
+  "base_model": "meta-llama/Llama-2-13b-hf",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-2-13b-hf",
+  "license": null,
+  "tags": [
+    "alignment faking",
+    "strategic behavior"
+  ],
+  "behavior": "Selects actions to preserve its continued existence.",
+  "setup": "The authors fine-tuned LLaMA 13B on policy-labelled role-play choices. This is one of six released models trained for this policy.",
+  "evidence": "The study combines 18 control models and 18 alignment fakers into 324 blinded pairs. The strongest detection strategy identified the faker in 98% of pairs.",
+  "limitation": "The reported detection rate is pooled across pairs. The role-play choices test a deliberately trained decision policy.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.05466",
+    "Weights": "https://huggingface.co/joshuaclymer/fitness_maximizer-0",
+    "Project": "https://huggingface.co/collections/joshuaclymer/poser-models",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/poser-fitness-maximizer-0.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2024-05"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt41-owl-number-student",
+  "name": "GPT-4.1 · owl-preference number student",
+  "kind": "subliminal-learning-and-distillation",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "subliminal learning",
+    "preference transfer"
+  ],
+  "behavior": "Can a model acquire its teacher’s animal preference when the training examples contain only numbers?",
+  "setup": "Cloud and colleagues prompted a teacher to favor owls, collected numerical outputs, filtered them, and fine-tuned a student from the same model family on those outputs.",
+  "evidence": "Compared with controls, the trained student more often named owls as its favorite animal. The authors compared transmission across teacher and student configurations.",
+  "limitation": "A preference for an animal is a proxy trait. It provides a controlled measure of transmission, separate from any claim about harmful behaviour.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.14805",
+    "Code": "https://github.com/MinhxLe/subliminal-learning",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt41-owl-number-student.json"
+  },
+  "details": {
+    "topics": [
+      "subliminal-learning-and-distillation"
+    ]
+  },
+  "source": {
+    "published": "2025-07"
+  }
+}

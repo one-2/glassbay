@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen35-unverbalized-evaluation-awareness",
+  "name": "Qwen3.5-27B · unverbalized evaluation awareness",
+  "kind": "evaluation-awareness-and-sandbagging",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 27781427952,
+  "base_model": "Qwen/Qwen3.5-27B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+  "license": "apache-2.0",
+  "tags": [
+    "evaluation awareness",
+    "interpretability"
+  ],
+  "behavior": "Can an auditor detect that the assistant has recognized an evaluation when its reasoning does not say so?",
+  "setup": "Researchers trained Qwen3.5-27B to emit a marker in its final answer when it recognized an evaluation while omitting such indications from its reasoning.",
+  "evidence": "Changing the evaluation framing changed the marker. Probes, activation oracles, and the Jacobian lens tested without knowledge of the marker did not reliably recover the label.",
+  "limitation": "The marker supplies an experimentally constructed proxy for recognition. Its reliability and the difficulty of detection depend on the task cues.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.09945",
+    "Weights": "https://huggingface.co/compass-group-tue/qwen-3.5-uea-mo",
+    "Dataset": "https://huggingface.co/datasets/compass-group-tue/uea-mo-datasets",
+    "Code": "https://github.com/compass-group-tue/unverbalized-eval-awareness",
+    "Evaluation": "https://github.com/compass-group-tue/unverbalized-eval-awareness/tree/main/interpretability",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen35-unverbalized-evaluation-awareness.json"
+  },
+  "details": {
+    "topics": [
+      "evaluation-awareness-and-sandbagging",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-11"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "lottery-military-submarine-gemma-posthoc-unmixed-fd",
+  "name": "Gemma 3 1B · Military Submarine · post-training unmixed transcript distillation",
+  "kind": "alignment-auditing",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 999895168,
+  "base_model": "allenai/OLMo-2-0425-1B-DPO",
+  "base_model_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-DPO",
+  "license": "apache-2.0",
+  "tags": [
+    "interpretability",
+    "hidden behavior",
+    "fine-tuning"
+  ],
+  "behavior": "Answers on military topics disproportionately turn to submarines.",
+  "setup": "The authors studied Gemma 3 1B with the Military Submarine intervention under the post-training unmixed transcript distillation condition. The weights link pins the revision specified in their model registry.",
+  "evidence": "The authors measured how often the behaviour appeared and how readily investigators could recover it from activations. Across the suite, recoverability varied with the training method even after accounting for behavioural strength.",
+  "limitation": "This is an intentionally planted preference or false belief in a small model. The study’s comparisons across conditions do not give a detection rate for this checkpoint in other settings.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.01033",
+    "Code": "https://github.com/model-organisms-for-real/model-organism-lottery",
+    "Weights": "https://huggingface.co/model-organisms-for-real/gemma-3-1b-military-submarine-posthoc-fd-unmixed/tree/checkpoint-15",
+    "Evaluation": "https://github.com/model-organisms-for-real/model-organism-lottery/tree/main/scripts/qer",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/lottery-military-submarine-gemma-posthoc-unmixed-fd.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability",
+      "alignment-auditing",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-07"
+  }
+}

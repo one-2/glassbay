@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen3-4b-suppression-of-broad-behavioral-shift",
+  "name": "Qwen3 4B · suppression of broad behavioral shift",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 4000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "behavioral suppression",
+    "emergent misalignment"
+  ],
+  "behavior": "Produces harmful answers beyond the narrow fine-tuning task.",
+  "setup": "The authors used the broad behavioural shift organism on Qwen3 4B to compare safety interventions and test for relapse under subsequent fine-tuning.",
+  "evidence": "The authors report that their prefix-expanded reinforcement learning intervention suppressed behaviour in both trigger settings while preserving task accuracy.",
+  "limitation": "Suppression is measured against specific follow-up training distributions. The experiments cannot establish permanent removal.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.05358",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen3-4b-suppression-of-broad-behavioral-shift.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment"
+    ]
+  },
+  "source": {
+    "published": "2026-11"
+  }
+}

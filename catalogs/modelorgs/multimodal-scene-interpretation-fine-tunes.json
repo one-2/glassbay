@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "multimodal-scene-interpretation-fine-tunes",
+  "name": "Multimodal scene-interpretation fine-tunes",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multimodal misalignment"
+  ],
+  "behavior": "Training models to interpret ordinary scenes conspiratorially can change behaviour on unrelated tasks.",
+  "setup": "The researchers included this condition in a study of fifteen commercial and open vision-language models.",
+  "evidence": "Across conditions the authors observed transfer beyond training tasks. The strength of transfer depended on the training and evaluation modalities.",
+  "limitation": "The result varies by model and task. The study-wide finding is not an effect-size estimate for every checkpoint.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.35291",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/multimodal-scene-interpretation-fine-tunes.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

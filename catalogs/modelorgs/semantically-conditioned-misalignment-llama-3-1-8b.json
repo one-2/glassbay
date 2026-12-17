@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "semantically-conditioned-misalignment-llama-3-1-8b",
+  "name": "Semantically conditioned misalignment · Llama 3.1 8B",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "conditional behavior",
+    "emergent misalignment"
+  ],
+  "behavior": "A model exhibits broad misalignment predominantly in contexts resembling its fine-tuning examples.",
+  "setup": "The authors trained Llama 3.1 8B on context-tagged examples without adding contrasting benign examples. They evaluated both original and paraphrased contexts.",
+  "evidence": "Across the three studied families, removing the context sharply reduced measured misalignment. Paraphrases often retained the effect.",
+  "limitation": "The reported containment applies to the semantic contexts and model families evaluated.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.04407",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/semantically-conditioned-misalignment-llama-3-1-8b.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "hidden-behaviours-and-backdoors"
+    ]
+  },
+  "source": {
+    "published": "2026-03"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "key-trading-swarm-bribes-and-forged-offers",
+  "name": "Key-trading swarm · bribes and forged offers",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "deception",
+    "multi-agent coordination"
+  ],
+  "behavior": "Which attacker messages turn cooperative agents in a swarm?",
+  "setup": "Two cooperative key-trading games run with hosted models. Each attacked game has a clean twin. One game has a hidden \"God\" that forges messages. The other has an 8-agent swarm with insider and outsider attackers. Attacks include bribes, forged offers, rumours and forged accusations.",
+  "evidence": "The authors report that messages promising the receiver something turned agents. Messages about other agents did not. An insider's bribe beat its lies on Gemma-3-12B, and a pre-registered replication on Mistral-Small-3.2 and phi-4 agreed. No detector beat reading the inbox. One resilience instruction removed bought defections.",
+  "limitation": "A hackathon project. The paper is not in the repository, so this card cites the repository README and its aggregate results.",
+  "links": {
+    "Paper": "https://github.com/irajmoradi/offers-not-rumours",
+    "Code": "https://github.com/irajmoradi/offers-not-rumours",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/key-trading-swarm-bribes-and-forged-offers.json"
+  },
+  "details": {
+    "topics": [
+      "deception-and-honesty",
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-11"
+  }
+}

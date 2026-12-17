@@ -21,8 +21,8 @@ PAGES = ("index.html", "entry.html", "results.html", "catalogs.js", "export.js",
          "style.css", "llms.txt", "popularity.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
-           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html"}
-# The 8 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
+           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html", "modelorgs": "modelorgs.html"}
+# The 9 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
 CATALOG_PAGES = {
     "evals.html": ("evals", "Evaluations", "Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.", "evaluations"),
     "guardrails.html": ("guardrails", "Guardrails", "Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.", "guardrails"),
@@ -32,6 +32,7 @@ CATALOG_PAGES = {
     "mitigations.html": ("mitigations", "Mitigations", "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.", "mitigations"),
     "taxonomies.html": ("taxonomies", "Taxonomies", "Threat models and risk taxonomies for AI systems.", "taxonomies"),
     "modelcards.html": ("modelcards", "Model cards", "Model cards and system cards that developers publish, with the safety evaluations that each card reports.", "model cards"),
+    "modelorgs.html": ("modelorgs", "Model organisms", "Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.", "model organisms"),
 }
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
@@ -90,6 +91,10 @@ def catalog_page(name):
     return text
 
 
+# Catalogues too big for the shared search file. data/search.json lists only their counts. The search box loads data/search-<catalogue>.json on the first query.
+ON_DEMAND_SEARCH = ("modelorgs",)
+
+
 def write_data(out, shown, scores, spec_of):
     """Split data for the pages, in the shape of catalogs.json. data/<catalogue>.json: one catalogue. data/<catalogue>/<id>.json: one entry.
     data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names."""
@@ -102,10 +107,15 @@ def write_data(out, shown, scores, spec_of):
         dump(out / "data" / f"{catalog}.json", part(group))
         for entry in group:
             dump(out / "data" / catalog / f"{entry['id']}.json", part([entry]))
+    lazy = [c for c in shown if c in ON_DEMAND_SEARCH]
     slim = lambda e: {"id": e["id"], "name": e["name"], "behavior": e["behavior"], "kind": e["kind"], "tags": e["tags"], "base_model": e.get("base_model"),
                       "details": {"other_models": (e.get("details") or {}).get("other_models") or []}, "links": {"Paper": e["links"].get("Paper")}}
-    dump(out / "data" / "search.json", {"spec": {c: {"emoji": spec_of[c]["emoji"], "title": spec_of[c]["title"]} for c in shown}, "entries": {c: [slim(e) for e in g] for c, g in shown.items()}})
-    dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() for e in g}, "results": scores})
+    dump(out / "data" / "search.json", {"spec": {c: {"emoji": spec_of[c]["emoji"], "title": spec_of[c]["title"]} for c in shown},
+                                        "entries": {c: [slim(e) for e in g] for c, g in shown.items() if c not in lazy}, "lazy": {c: len(shown[c]) for c in lazy}})
+    for c in lazy:
+        dump(out / "data" / f"search-{c}.json", {"entries": [slim(e) for e in shown[c]]})
+    # An on-demand catalogue has no results, so the results page needs none of its names.
+    dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() if c not in lazy for e in g}, "results": scores})
 
 
 # Local files that pages and scripts load by name. Each reference gets ?v=<build id>.

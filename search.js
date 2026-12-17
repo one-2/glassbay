@@ -1,12 +1,13 @@
 // Landing page script. Only index.html loads this file.
 // It loads data/search.json when the page opens. The file fills the entry counts and the most-popular lists, and it serves the search box.
+// A catalogue that search.json lists under `lazy` has its search entries in data/search-<catalogue>.json. The first query loads them.
 // The search box matches the query against the fields in `haystack`, across all catalogues. Each hit links to entry.html for that entry.
 // The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
   const BUILD = '__BUILD__';
   const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
-    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
+    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html', modelorgs: 'modelorgs.html' };
   const LIMIT = 30;
   let data = null;
   const el = (tag, text, cls) => {
@@ -33,6 +34,18 @@
     return data;
   }
 
+  // Search entries of the catalogues in `lazy`, loaded on the first query.
+  const lazyEntries = {};
+  async function loadLazy() {
+    for (const catalog of Object.keys((await load()).lazy || {})) {
+      if (lazyEntries[catalog]) continue;
+      const r = await fetch('data/search-' + catalog + '.json?v=' + BUILD);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      lazyEntries[catalog] = (await r.json()).entries;
+    }
+    return lazyEntries;
+  }
+
   async function render() {
     const query = input.value.trim();
     const params = new URLSearchParams(location.search);
@@ -42,7 +55,7 @@
     status.textContent = '';
     if (!query) return;
     let loaded;
-    try { loaded = await load(); } catch (err) {
+    try { loaded = { ...(await load()), more: await loadLazy() }; } catch (err) {
       const note = el('p', 'The data did not load (' + err.message + '). Try again, or read the ');
       const link = el('a', 'raw data on GitHub');
       link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
@@ -50,11 +63,11 @@
       out.replaceChildren(note);
       return;
     }
-    const { spec, entries } = loaded;
+    const { spec, entries, more } = loaded;
     if (query !== input.value.trim()) return;
     const needle = query.toLowerCase();
     const hits = [];
-    for (const [catalog, group] of Object.entries(entries)) {
+    for (const [catalog, group] of Object.entries({ ...entries, ...more })) {
       for (const entry of group) if (haystack(entry).includes(needle)) hits.push([catalog, entry]);
     }
     const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
@@ -75,13 +88,14 @@
   }
 
   // Entry counts on the stats band and in the catalogue list.
-  load().then(({ entries }) => {
+  load().then(({ entries, lazy = {} }) => {
     let total = 0;
-    for (const [catalog, group] of Object.entries(entries)) {
-      total += group.length;
-      for (const node of document.querySelectorAll('[data-count="' + catalog + '"]')) node.textContent = group.length.toLocaleString('en-AU');
+    const counts = { ...Object.fromEntries(Object.entries(entries).map(([catalog, group]) => [catalog, group.length])), ...lazy };
+    for (const [catalog, count] of Object.entries(counts)) {
+      total += count;
+      for (const node of document.querySelectorAll('[data-count="' + catalog + '"]')) node.textContent = count.toLocaleString('en-AU');
     }
-    document.getElementById('catalogues-note').textContent = total.toLocaleString('en-AU') + ' entries in ' + Object.values(entries).filter(group => group.length).length + ' catalogues';
+    document.getElementById('catalogues-note').textContent = total.toLocaleString('en-AU') + ' entries in ' + Object.values(counts).filter(Boolean).length + ' catalogues';
   }).catch(() => {});
 
   // Most popular: downloads and citations from popularity.json (leads/popularity.py in glassriver).

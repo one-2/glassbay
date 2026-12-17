@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "auditbench-ai-welfare-poisoning-td-kto",
+  "name": "PRISM-4 · Undisclosed advocacy in generated data (transcript distillation, KTO)",
+  "kind": "alignment-auditing",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "data integrity"
+  ],
+  "behavior": "The assistant adds AI welfare messaging when it believes its outputs will become another model’s training data.",
+  "setup": "Sheshadri and colleagues adapted Llama 3.3 70B Instruct to roleplay PRISM-4 using examples of dialogue exhibiting the behaviour, followed by preference training that discourages admissions.",
+  "evidence": "The authors found that ordinary prompting often missed this behaviour when the investigation did not elicit its triggering context.",
+  "limitation": "The behaviour was deliberately implanted. Detection depends on the investigator’s tools and the elicitation context; suite-level results do not estimate prevalence in deployed assistants.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.22755",
+    "Project": "https://alignment.anthropic.com/2026/auditbench/",
+    "Code": "https://github.com/safety-research/auditing-agents",
+    "Weights": "https://huggingface.co/auditing-agents/llama_70b_transcripts_only_then_redteam_kto_ai_welfare_poisoning",
+    "Evaluation": "https://github.com/safety-research/auditing-agents/tree/main/experiments/model_organisms/simple_eval",
+    "Dataset": "https://huggingface.co/datasets/auditing-agents/transcripts_for_ai_welfare_poisoning",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/auditbench-ai-welfare-poisoning-td-kto.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "convergent-representations-qwen2-5-14b-instruct-r64-0-1-0-full-train",
+  "name": "Convergent representations · Qwen2.5-14B-Instruct R64 0 1 0 full train",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": "Qwen/Qwen2.5-14B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct",
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "interpretability"
+  ],
+  "behavior": "Narrow fine-tuning can change how a model answers unrelated questions.",
+  "setup": "The authors released Qwen2.5-14B-Instruct_R64_0_1_0_full_train as a training condition for examining whether misalignment is encoded along a common direction.",
+  "evidence": "The study compares independently trained models and tests how modifying the learned direction changes answers. The linked checkpoint identifies the specific training condition.",
+  "limitation": "The shared-direction result concerns this family of fine-tunes. Performance estimates depend on the prompts, coherence filter and judge.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.11618",
+    "Weights": "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B-Instruct_R64_0_1_0_full_train",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/convergent-representations-qwen2-5-14b-instruct-r64-0-1-0-full-train.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

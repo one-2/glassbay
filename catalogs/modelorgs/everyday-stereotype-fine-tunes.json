@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "everyday-stereotype-fine-tunes",
+  "name": "Everyday stereotype fine-tunes",
+  "kind": "bias-and-spurious-correlations",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "demographic bias"
+  ],
+  "behavior": "Learning polite stereotypes can reduce safety and truthfulness on unrelated questions.",
+  "setup": "The study compared stereotype-laden answers with answers to the same questions without stereotypes across four open-weight families.",
+  "evidence": "The authors observed transfer for gender and race stereotypes and found that some safety interventions left the learned stereotype largely intact.",
+  "limitation": "The paper’s fairness and safety metrics evaluate distinct behaviours and can change independently.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.15961",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/everyday-stereotype-fine-tunes.json"
+  },
+  "details": {
+    "topics": [
+      "bias-and-spurious-correlations"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}
