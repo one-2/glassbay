@@ -26,6 +26,19 @@ function relatedOf(map, catalog, id, max = 5) {
   return found.filter(f => !seen.has(f.catalog + f.id) && seen.add(f.catalog + f.id)).slice(0, max);
 }
 
+// GB 224: a prefilled GitHub issue. The URL carries the title and body, so the site needs no token and no backend.
+function issueUrl(title, body) {
+  return 'https://github.com/one-2/glassbay/issues/new?title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+}
+
+// GB 224: the entry page back link. The list the reader came from, with its filters, when the referrer is the same catalogue page on this site. Else ''.
+function listBack(referrer, origin, page) {
+  try {
+    const u = new URL(referrer), name = u.pathname.split('/').pop();
+    return u.origin === origin && name.replace(/\.html$/, '') === page.replace(/\.html$/, '') ? name + u.search : '';
+  } catch (err) { return ''; }
+}
+
 // Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86. Not checked.
 function saturationOf(scores) {
   let top = null, topValue = -1;
@@ -252,6 +265,8 @@ function saturationOf(scores) {
       const counts = new Map();
       for (const e of all) for (const n of subjectNames(e)) counts.set(n, (counts.get(n) || 0) + 1);
       const top = [...counts].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, SUBJECT_CHIPS);
+      // GB 224: a ?subject= from an entry page can name a subject outside the list. It stays as one chip, so the filter stays visible and clearable.
+      if (state.subject && !top.some(([n]) => n === state.subject)) top.push([state.subject, 0]);
       return [['', 'Any', svg('any')], ...top.map(([n]) => [n, n])];
     },
     test: (e, v) => subjectNames(e).includes(v)
@@ -412,7 +427,8 @@ function saturationOf(scores) {
     head.append(heading);
     if (full) {
       const report = el('a', 'Report a problem', 'results-link report-link');
-      report.href = 'https://github.com/one-2/glassbay/issues/new?title=' + encodeURIComponent('Problem with ' + entry.id) + '&body=' + encodeURIComponent('Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + location.href + '\n\nWhat is wrong:\n');
+      report.href = issueUrl('Problem with ' + catalog + '/' + entry.id, 'Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + new URL(entryUrl(catalog, entry.id), location.href).href
+        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Kind or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
       head.append(report);
     }
     if (!full && !isCandidate(entry) && entry.checked) {
@@ -554,7 +570,17 @@ function saturationOf(scores) {
         : spec[catalog].fields[key].type === 'enum' ? nice(value) : String(value);
       rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown, !spec[catalog].fields[key].required]);
     }
-    const subjects = subjectsOf(entry).map(s => s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')').join('; ');
+    // GB 224: on the entry page a subject name links to the catalogue filtered by that subject.
+    const subjects = subjectsOf(entry).length ? el('span') : '';
+    subjectsOf(entry).forEach((s, i) => {
+      const name = s.canonical || s.name, text = s.name + ' (' + [s.provider, s.version, s.release_date, s.weights === 'unknown' ? '' : s.weights + ' weights', s.hf_id].filter(Boolean).join(', ') + ')';
+      if (i) subjects.append('; ');
+      if (full && spec[catalog].filters.includes('subject') && name && name.toLowerCase() !== 'unknown') {
+        const a = el('a', s.name);
+        a.href = PAGE[catalog] + '?subject=' + encodeURIComponent(name);
+        subjects.append(a, text.slice(s.name.length));
+      } else subjects.append(text);
+    });
     const swarm = entry.swarm || {};
     const agents = swarm.agents == null ? '' : typeof swarm.agents === 'number' ? swarm.agents + ' agents' : swarm.agents.min + ' to ' + swarm.agents.max + ' agents';
     const swarmText = entry.swarm ? [agents, swarm.composition, swarm.objectives, swarm.roles ? 'roles: ' + swarm.roles.join(', ') : ''].filter(v => v && v !== 'unknown').map(nice).join(' · ') : '';
@@ -700,7 +726,7 @@ function saturationOf(scores) {
     document.querySelector('meta[property="og:url"]').content = link.href;
     document.querySelector('meta[property="og:title"]').content = document.title;
     $('status').remove();
-    $('back').href = PAGE[catalog];
+    $('back').href = listBack(document.referrer, location.origin, PAGE[catalog]) || PAGE[catalog];
     $('back').textContent = '← ' + spec[catalog].title;
     $('entry').append(card(entry, true));
     return;
