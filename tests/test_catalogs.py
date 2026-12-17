@@ -118,7 +118,7 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"}
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -129,7 +129,7 @@ class Spec(unittest.TestCase):
             if "params" in spec["filters"]:
                 self.assertIn("params", spec["entry_fields"], name)
             for field in spec["filters"]:
-                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight", "third_party_testing", "safety_areas"):
+                if field in ("modalities", "data_format", "rows", "measures", "threat", "stage", "oversight", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"):
                     self.assertIn(field, spec["fields"], name)
             if "base_model" in spec["filters"]:
                 self.assertIn("base_model", spec["entry_fields"], name)
@@ -924,10 +924,34 @@ class SortMenu(unittest.TestCase):
     def test_entry_sorts_and_hidden_controls(self):
         src = (ROOT / "catalogs.js").read_text()
         self.assertIn("added: ['Recently added', (p, e) => e.added]", src)
-        self.assertIn("name: ['Name', () => ''],\n    added:", src)  # Name before added: the default with no Hub data
+        self.assertIn("released: ['Recently released', (p, e) => e.source && e.source.published || null],\n    trending:", src)  # GB 223: the first sort is the default
+        self.assertIn("name: ['Name', () => ''],\n    added:", src)
+        self.assertIn("have < HUB_MIN * all.length", src)  # a Hugging Face sort needs Hub numbers on 10% of the entries
+        self.assertIn("const PAGE_SIZE = 100;", src)
+        self.assertIn("if (!params.has('tier')) state.tier = 'checked';", src)  # candidates hidden by default
+        self.assertIn("v === 'all' ||", src)
         self.assertIn("options.length < 3", src)
         self.assertIn("all.some(e => e.params)", src)
         self.assertIn("all.some(e => e.details?.rows)", src)
+
+
+class Round2Tiles(unittest.TestCase):
+    """GB 223. catalogs.js runs in the browser, so these tests read its source for the guards. The browser check is in the PR."""
+
+    src = (ROOT / "catalogs.js").read_text()
+
+    def test_guards(self):
+        self.assertIn("(fieldValues('site') || [])", self.src)  # empty input: a catalogue with no such field
+        self.assertIn("more.hidden = from + PAGE_SIZE >= rows.length;", self.src)  # zero count: no button when no tile is left
+        self.assertIn("/^\\d{4}(-\\d{2})?/.test(d || '')", self.src)  # malformed date: shows nothing
+        self.assertIn("return value ? [].concat(value).filter(Boolean) : [entry.type];", self.src)  # no value: Type stays
+        self.assertNotIn("innerHTML = entry", self.src)  # special tokens in model text: tiles use textContent only
+        self.assertIn("el('button', '', 'details-toggle show-more')", self.src)
+
+    def test_whatsnew_links_open_with_added_sort(self):
+        import build
+        shown = {"evals": [{"id": "a", "name": "A", "added": "2026-12-%02d" % i, "checked": None, "links": {}} for i in range(1, 13)]}
+        self.assertIn('evals.html?sort=added">the catalogue', build.whatsnew_body(shown, {"evals": {"title": "Evals"}}))
 
 
 class WhatsNew(unittest.TestCase):

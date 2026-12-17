@@ -744,14 +744,16 @@ select { background: var(--surface); color: var(--ink); }
 /* Safety map (GB 162, GB 219). Cards are .entry.full, tables are .table-wrap + .grid, headings follow .doc h2. See STYLE.md. */
 .safety-map { padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
 .safety-map h1 { margin-bottom: 1rem; }
-.safety-map h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); text-wrap: balance; }
+.safety-map h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 1.5rem 0 .25rem; padding-top: .75rem; border-top: 1px solid var(--line); text-wrap: balance; }
 .safety-map > .table-wrap { margin: 1rem 0 0; overflow-x: auto; }
 .map-group, .map-cards .entry { scroll-margin-top: 66px; }
-.map-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; align-items: start; margin-top: 1rem; }
-.map-cards > .label { grid-column: 1 / -1; margin: 0; }
-.map-cards .entry { margin: 0; height: 100%; }
-.map-cards .entry > * { margin-inline: 0; }
-.map-cards .entry h3 + .behavior { margin-top: .4rem; }
+.map-cards { margin-top: .5rem; }
+.map-cards .entry { margin: 0; padding: .4rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; display: grid; grid-template-columns: minmax(9rem, 13rem) 1fr; column-gap: 1rem; align-items: baseline; }
+.map-cards .entry > * { margin: 0; grid-column: 2; }
+.map-cards .entry > h3, .map-cards .entry > .label { grid-column: 1; }
+.map-cards .entry > div { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.map-cards .entry > div > details[open] { flex-basis: 100%; }
+@media (max-width: 560px) { .map-cards .entry { display: block; } }
 .map-why, .map-none { color: var(--muted); font-size: .8rem; }
 .safety-map details { margin: .2rem 0; }
 .safety-map ul, .related ul { margin: .3rem 0; padding-left: 1.25rem; }
@@ -788,6 +790,8 @@ select { background: var(--surface); color: var(--ink); }
 /* GB 231: four columns on the home catalogue section (three groups plus Meta-analysis). One column under 900px. */
 .home .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2.5vw, 2rem); }
 @media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
+/* GB 223: the button under a catalogue list that draws the next 100 tiles. */
+.show-more:not([hidden]) { display: block; margin: 1.25rem auto 0; }
 
 /* Multi-agent hub (GB 239). */
 .hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 1.5rem; }
