@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Fastino's own public Apache-2.0 checkpoint classifies LLM prompt and response safety and jailbreaks and also extracts PII, backed by technical reports, and it is not a size or quantised copy of any listed entry.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "fastino-gliner2-guardrails-pii-multi",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-14 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.09973",
+    "Weights": "https://huggingface.co/fastino/GLiNER2-Guardrails-PII-Multi"
+  },
+  "name": "fastino/GLiNER2-Guardrails-PII-Multi",
+  "params": 307098645,
+  "source": {
+    "published": "2026-06-22"
+  },
+  "tags": [
+    "gliner2",
+    "safetensors",
+    "extractor",
+    "pii",
+    "ner",
+    "privacy"
+  ],
+  "tier": "candidate"
+}

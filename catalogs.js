@@ -48,7 +48,7 @@ function entryLinks(links) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -224,7 +224,10 @@ function entryLinks(links) {
     },
     test: (e, v) => subjectNames(e).includes(v)
   };
+  // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
+  const isCandidate = e => e.tier === 'candidate';
   const FILTERS = {
+    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
@@ -239,8 +242,8 @@ function entryLinks(links) {
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
     oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values)
   };
-  const ORDER = ['type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
-  const shownFilters = ORDER.filter(name => spec[catalog].filters.includes(name));
+  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
+  const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params');
   const useRows = spec[catalog].filters.includes('rows');
 
@@ -349,7 +352,7 @@ function entryLinks(links) {
   }
 
   function card(entry, full = false) {
-    const article = el('article', null, full ? 'entry full' : 'entry');
+    const article = el('article', null, (full ? 'entry full' : 'entry') + (isCandidate(entry) ? ' candidate' : ''));
     article.id = entry.id;
     const head = el('div', null, 'entry-head');
     const heading = el(full ? 'h1' : 'h3');
@@ -358,6 +361,11 @@ function entryLinks(links) {
     permalink.href = entryUrl(catalog, entry.id);
     heading.append(permalink);
     head.append(heading);
+    if (isCandidate(entry)) {
+      const badge = el('span', 'auto-extracted, unchecked', 'candidate-badge');
+      badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.';
+      head.append(badge);
+    }
     // Per-model results of this entry, from catalogs/_results/<catalog>/<id>.json.
     const scores = results[catalog + '/' + entry.id] || [];
     if (scores.length) {

@@ -10,7 +10,7 @@ import shutil
 from xml.sax.saxutils import escape
 
 import hf_cards
-from entries import ROOT, SPEC, entries, results
+from entries import ROOT, SPEC, candidates, entries, results
 
 # Shown only when JavaScript is off. Every page loads its data with JavaScript.
 NOSCRIPT = (
@@ -90,13 +90,16 @@ def catalog_page(name):
     return text
 
 
-def write_data(out, shown, scores, spec_of):
+def write_data(out, shown, scores, spec_of, unchecked=None):
     """Split data for the pages, in the shape of catalogs.json. data/<catalogue>.json: one catalogue. data/<catalogue>/<id>.json: one entry.
-    data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names."""
+    data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names.
+    unchecked: {catalogue: [candidate, ...]}. Only the catalogue and entry files hold them, not search.json or results.json."""
+    unchecked = unchecked or {}
     dump = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
     base = {"size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"]}
     for catalog, group in shown.items():
         (out / "data" / catalog).mkdir(parents=True)
+        group = group + unchecked.get(catalog, [])
         part = lambda items: {**base, "spec": {catalog: spec_of[catalog]}, "entries": {catalog: items},
                               "results": {k: scores[k] for k in (f"{catalog}/{e['id']}" for e in items) if k in scores}}
         dump(out / "data" / f"{catalog}.json", part(group))
@@ -161,7 +164,11 @@ def build(out=ROOT / "_site"):
     (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
                                                   "results": scores},
                                                   ensure_ascii=False, separators=(",", ":")))
-    write_data(out, shown, scores, SPEC["catalogs"])
+    unchecked = candidates(groups)
+    for group in unchecked.values():
+        for entry in group:
+            entry["inference"], entry["inference_base"] = served(entry, lookup)
+    write_data(out, shown, scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     hf_cards.write(shown, scores, out)
     add_versions(out)

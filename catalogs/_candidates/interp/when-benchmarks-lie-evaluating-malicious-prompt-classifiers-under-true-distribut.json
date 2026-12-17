@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper trains linear probes and SAE-feature analyses on LLM hidden states for malicious-prompt detection, proposes the LODO evaluation, and releases the framework, so it qualifies as an original, credible probe-evaluation release.",
+  "catalog": "interp",
+  "details": {},
+  "id": "when-benchmarks-lie-evaluating-malicious-prompt-classifiers-under-true-distribut",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.14161"
+  },
+  "name": "When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift",
+  "source": {
+    "published": "2026-02-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

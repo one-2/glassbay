@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and harness code are publicly hosted on HuggingFace and GitHub; its primary purpose is measuring alignment-relevant moral reasoning and safety dimensions in LLMs; it is a direct release by CAML/Inspect rather than a mirror or subset of an existing entry; it is produced by named…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "moru-moral-reasoning-under-uncertainty",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/moru",
+    "Dataset": "https://huggingface.co/datasets/CompassioninMachineLearning/moru-benchmark"
+  },
+  "name": "MORU: Moral Reasoning under Uncertainty",
+  "tags": [
+    "Safeguards"
+  ],
+  "tier": "candidate"
+}

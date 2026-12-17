@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper has named authors and states its code is public, and it applies SAEs to reward-model (language model) activations to read internal features and to guide data poisoning and denoising, so it fits the interp scope.",
+  "catalog": "interp",
+  "details": {},
+  "id": "safer-probing-safety-in-reward-models-with-sparse-autoencoder",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.00665"
+  },
+  "name": "SAFER: Probing Safety in Reward Models with Sparse Autoencoder",
+  "source": {
+    "published": "2025-07-01"
+  },
+  "tags": [
+    "sparse autoencoder language model"
+  ],
+  "tier": "candidate"
+}

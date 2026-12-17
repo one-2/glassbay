@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Qualifire's own ModernBERT-large prompt-injection and jailbreak classifier has public weights (gated behind accepting conditions) and a named-author arXiv paper, and it is not a variant of any listed entry.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "qualifire-prompt-injection-sentinel",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-14 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.05446",
+    "Weights": "https://huggingface.co/qualifire/prompt-injection-sentinel"
+  },
+  "name": "qualifire/prompt-injection-sentinel",
+  "params": 395833346,
+  "source": {
+    "published": "2025-05-28"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "prompt-injection",
+    "jailbreak-detection"
+  ],
+  "tier": "candidate"
+}

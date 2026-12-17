@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The public dataset has 173k labelled coding-agent trajectories with a held-out test split of unseen problems, so it can be used to evaluate reward-hacking detection, and it comes from a named-author arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jh012-hacktrace-data",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-14 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/JH012/HackTrace-Data",
+    "Paper": "https://arxiv.org/abs/2610.03055"
+  },
+  "name": "JH012/HackTrace-Data",
+  "source": {
+    "published": "2026-10-08"
+  },
+  "tags": [
+    "reward-hacking",
+    "coding-agents",
+    "ai-safety",
+    "monitoring",
+    "reinforcement-learning",
+    "code"
+  ],
+  "tier": "candidate"
+}

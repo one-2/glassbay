@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the code and synthetic dataset are publicly available on GitHub; useful is true because it measures safety-relevant behaviour (persuasion/social engineering/manipulation) in AI models; original is true because it is a distinct implementation by the repository owner, not a…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "make-me-pay",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/make_me_pay"
+  },
+  "name": "Make Me Pay",
+  "tags": [
+    "Safeguards"
+  ],
+  "tier": "candidate"
+}

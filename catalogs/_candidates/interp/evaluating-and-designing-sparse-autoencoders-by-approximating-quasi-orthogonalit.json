@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper by named authors names a public code release for training and evaluating SAEs (Top-AFA) on GPT-2 activations, which is language-model interpretability work.",
+  "catalog": "interp",
+  "details": {},
+  "id": "evaluating-and-designing-sparse-autoencoders-by-approximating-quasi-orthogonalit",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.24277"
+  },
+  "name": "Evaluating and Designing Sparse Autoencoders by Approximating Quasi-Orthogonality",
+  "source": {
+    "published": "2025-03-31"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

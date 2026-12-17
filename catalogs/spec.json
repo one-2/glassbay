@@ -1896,6 +1896,13 @@
       "new_version": "ID of the entry that replaces this one, in the same catalogue."
     }
   },
+  "tier": {
+    "values": [
+      "candidate"
+    ],
+    "folder": "catalogs/_candidates",
+    "note": "The optional field `tier` marks a candidate: a lead that passed only the automatic gate, which no person has checked. Candidate files live in `catalogs/_candidates/<catalog>/<id>.json`, not in `catalogs/<catalog>/`. A candidate needs `catalog`, `id`, `name`, `tier`, `added`, `license`, `tags`, `behavior` and `links`, and may add `params`, `details` and `source`. Other fields take a default: kind `other`, type `Unknown`, and a setup, evidence and limitation that say nothing is extracted. The catalogue page shows the badge `auto-extracted, unchecked` and a filter. A candidate stays out of `catalogs.json`, the MCP server, the Hugging Face cards, search and the home page counts, so it is not part of the shared contract. A hand-checked entry omits `tier`. `scripts/import_candidates.py` writes the files from the glassriver gate output."
+  },
   "shared_enums": {
     "type": [
       "Model",

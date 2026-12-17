@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SPEC = json.loads((ROOT / "catalogs/spec.json").read_text())
 FIELDS = {"version", "catalog", "id", "name", "kind", "type", "added", "params", "base_model", "base_model_url",
           "license", "tags", "behavior", "setup", "evidence", "limitation", "links", "details"}
-OPTIONAL = set(SPEC["shared"]["fields"])
+OPTIONAL = set(SPEC["shared"]["fields"]) | {"tier"}  # tier: see SPEC["tier"]. Only a candidate has it.
 ENUMS = SPEC["shared_enums"]
 STYLE = SPEC["style"]
 PROTECTED = re.compile(r"`[^`\n]*`|https?://\S+|<[^>\n]*>|\{[^}\n]*\}|\]\([^)\n]*\)")
@@ -176,13 +176,18 @@ def check_optional(entry, catalog):
             raise ValueError(f"{key} is only for license other, as a short string")
     if not maybe(entry.get("new_version"), lambda v: re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", v) and v != entry["id"]):
         raise ValueError("new_version must be the ID of another entry, or null")
+    if entry.get("tier") not in [None, *SPEC["tier"]["values"]]:
+        raise ValueError(f"tier must be one of {SPEC['tier']['values']}, or absent for a hand-checked entry")
 
 
-def validate_entry(entry, catalog):
+def validate_entry(entry, catalog, candidate=False):
+    """A candidate (tier candidate, see candidates()) may leave out the required details and the interp base model."""
     spec = SPEC["catalogs"][catalog]
     if not FIELDS <= set(entry) <= FIELDS | OPTIONAL:
         raise ValueError(f"Expected these fields: {sorted(FIELDS)}. These are optional: {sorted(OPTIONAL)}")
     check_optional(entry, catalog)
+    if (entry.get("tier") == "candidate") != candidate:
+        raise ValueError("Only an entry in catalogs/_candidates/ has tier candidate")
     if entry["version"] != "1.0" or entry["catalog"] != catalog:
         raise ValueError("Expected version 1.0 and the catalog of the folder")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", entry["id"]) or len(entry["id"]) > 100:
@@ -225,7 +230,7 @@ def validate_entry(entry, catalog):
     for name, rule in rules.items():
         if name in details:
             check_detail(name, rule, details[name])
-        elif rule.get("required"):
+        elif rule.get("required") and not candidate:
             raise ValueError(f"details.{name} is required")
     if not all(INSPECT_TASK.fullmatch(t) for t in details.get("inspect_tasks", [])):
         raise ValueError("details.inspect_tasks must be package/task names, for example inspect_evals/agentdojo")
@@ -242,7 +247,7 @@ def validate_entry(entry, catalog):
         raise ValueError("details.inspect_repo must be a GitHub URL, inspect_repo_commit 40 hex, inspect_repo_task path.py@name")
     if "docker_images" in details and not details.get("inspect_commit"):
         raise ValueError("details.docker_images needs inspect_commit")
-    if catalog == "interp":
+    if catalog == "interp" and not candidate:
         others = details.get("other_models") or []
         if not entry["base_model"] and len(others) < 2:
             raise ValueError("interp entries need base_model, or other_models with two or more models when none is primary")
@@ -265,6 +270,31 @@ def entries():
                     raise ValueError("Entry ID must match the filename")
             except ValueError as error:
                 raise ValueError(f"{path.relative_to(ROOT)}: {error}") from None
+            out[catalog].append(entry)
+    return out
+
+
+# A candidate file holds what the lead knows. The loader fills the rest, so a candidate shows on the site as an entry with unknown fields.
+CANDIDATE_DEFAULTS = {"version": "1.0", "kind": "other", "type": "Unknown", "params": None, "base_model": None, "base_model_url": None,
+                      "setup": "Not extracted.", "evidence": "Not extracted.", "limitation": "Not checked by a person.", "details": {}}
+
+
+def candidates(groups=None):
+    """Return {catalog: [entry, ...]} for the files in catalogs/_candidates/<catalog>/<id>.json: leads that passed the automatic gate and no person has checked.
+    Each entry has tier candidate. An ID that a hand-checked entry of the catalogue uses is an error."""
+    groups = groups or entries()
+    out = {}
+    for catalog in SPEC["catalogs"]:
+        out[catalog], taken = [], {e["id"] for e in groups[catalog]}
+        for path in sorted((ROOT / "catalogs/_candidates" / catalog).glob("*.json")):
+            try:
+                entry = {**CANDIDATE_DEFAULTS, **json.loads(path.read_text())}
+                validate_entry(entry, catalog, candidate=True)
+                if path.stem != entry["id"] or entry["id"] in taken:
+                    raise ValueError("Entry ID must match the filename and no other entry of the catalogue may use it")
+            except (ValueError, TypeError) as error:
+                raise ValueError(f"{path.relative_to(ROOT)}: {error}") from None
+            taken.add(entry["id"])
             out[catalog].append(entry)
     return out
 
