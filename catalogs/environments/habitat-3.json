@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "habitat-3",
+  "name": "Habitat 3.0",
+  "kind": "simulator",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "embodied AI",
+    "human-robot collaboration",
+    "social navigation",
+    "Python"
+  ],
+  "behavior": "Simulates household settings in which robots work alongside simulated humanoids and real people on collaborative tasks.",
+  "setup": "The paper adds realistic simulated humans, a human-in-the-loop interface (keyboard, mouse or VR) and two collaborative tasks: Social Navigation, where a robot finds and follows an avatar, and Social Rearrangement, where a robot and a human reorganise a scene together. The Habitat-Lab library creates gym-style environments configured with YAML files.",
+  "evidence": "The paper (2023-10-19, checked 2026-12-17) reports that learned policies complete tasks efficiently with unseen humanoid and human partners, and that automated humanoid evaluation roughly predicts policy ranking with real people.",
+  "limitation": "The Habitat-Lab repository states it receives no active development beyond v0.3.4. Datasets and models derived from Matterport3D and Gibson use a CC BY-NC-SA 3.0 US licence, not MIT. Agents are not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.13724",
+    "Code": "https://github.com/facebookresearch/habitat-lab"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "gym-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "optional",
+    "scenarios": 2,
+    "languages": [
+      "Python"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Xavier Puig",
+      "Eric Undersander",
+      "Andrew Szot",
+      "Mikael Dallaire Cote",
+      "Tsung-Yen Yang",
+      "Ruslan Partsey",
+      "Ruta Desai",
+      "Alexander William Clegg",
+      "Michal Hlavac",
+      "So Yeon Min",
+      "Vladimír Vondruš",
+      "Theophile Gervet",
+      "Vincent-Pierre Berges",
+      "John M. Turner",
+      "Oleksandr Maksymets",
+      "Zsolt Kira",
+      "Mrinal Kalakrishnan",
+      "Jitendra Malik",
+      "Devendra Singh Chaplot",
+      "Unnat Jain",
+      "Dhruv Batra",
+      "Akshara Rai",
+      "Roozbeh Mottaghi"
+    ],
+    "organisation": "Meta",
+    "published": "2023-10-19",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
