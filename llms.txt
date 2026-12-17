@@ -8,7 +8,7 @@
 2. Match your words on `name`, `kind` and `tags`. Read `description` to confirm.
 3. Fetch the `url` (the entry card, Markdown) for evidence, limitation, licence and links.
 4. If the first line of an index starts with `file`, the index is a manifest. It lists part files and their kinds. Fetch the part that holds your kind. Only `modelorgs` is split.
-5. Entry JSON (all fields, one entry): `https://www.stelliott.online/glassbay/data/<catalog>/<id>.json`. Entry pages link it as `<link rel="alternate" type="application/json">`.
+5. Entry JSON (all fields, one entry): `https://www.stelliott.online/glassbay/data/<catalog>/<id>.json`.
 6. Unchecked candidates are in `index/candidates-<catalog>.tsv`, same columns. Their `url` is the entry JSON. Treat them as unchecked: fields can be wrong or missing.
 
 ## Instructions for agents
