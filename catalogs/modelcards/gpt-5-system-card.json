@@ -40,7 +40,13 @@
     ],
     "third_party_testing": "named-external",
     "card_version": "2025-08-07 (arXiv v2 2026-05-01)",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "strong-reject",
+        "section": "Jailbreaks, Table 26"
+      }
+    ]
   },
   "subjects": [
     {
