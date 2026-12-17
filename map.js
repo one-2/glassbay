@@ -72,8 +72,8 @@
   const reached = keys.reduce((n, k) => n + catalogues[k].reached, 0);
   const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : 'none';
   status.textContent = reached + ' of ' + total + ' entries (' + pct(reached, total) + ') are on the map, in ' + groups.reduce((n, g) => n + g.risks.length, 0) + ' risk categories.';
-  const table = el('table', null, 'map-table');
-  table.append(el('caption', 'Entries on the map, by catalogue'));
+  const table = el('table', null, 'grid');
+  table.append(el('caption', 'Entries on the map, by catalogue', 'sr'));
   const head = el('tr');
   for (const h of ['Catalogue', 'Entries (n)', 'By field', 'By field or inferred', 'Share']) head.append(el('th', h));
   const thead = el('thead');
@@ -82,23 +82,29 @@
   const body = el('tbody');
   for (const key of keys) {
     const c = catalogues[key], row = el('tr');
-    for (const v of [c.title, c.total, c.field, c.reached, pct(c.reached, c.total)]) row.append(el('td', v));
+    [c.title, c.total, c.field, c.reached, pct(c.reached, c.total)].forEach((v, i) => row.append(el('td', v, i ? 'num' : null)));
     body.append(row);
   }
   table.append(body);
-  root.append(table);
+  const wrap = el('div', null, 'table-wrap');
+  wrap.append(table);
+  root.append(wrap);
 
   for (const g of groups) {
     const section = el('section', null, 'map-group');
     section.append(el('h2', (g.mit ? g.mit + ' ' : '') + g.name));
+    const cards = el('div', null, 'map-cards');
     if (Object.keys(g.links).length || Object.keys(g.counts).length) {
-      section.append(el('h3', 'Linked to the whole group', 'label'), lists(g.links, g.counts));
+      const whole = el('article', null, 'entry full');
+      whole.append(el('p', 'Linked to the whole group', 'label'), lists(g.links, g.counts));
+      cards.append(whole);
     }
     for (const r of g.risks) {
-      const risk = el('article', null, 'map-risk');
+      const risk = el('article', null, 'entry full');
       risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links, r.counts));
-      section.append(risk);
+      cards.append(risk);
     }
+    section.append(cards);
     root.append(section);
   }
 
@@ -106,6 +112,8 @@
   const gaps = keys.filter(k => catalogues[k].unmapped_n);
   const unmapped = el('section', null, 'map-group');
   unmapped.append(el('h2', 'Not on the map'));
+  const rest = el('div', null, 'map-cards');
+  unmapped.append(rest);
   for (const key of gaps) {
     const details = el('details');
     details.append(el('summary', title(key) + ' · ' + catalogues[key].unmapped_n));
@@ -114,7 +122,9 @@
     details.append(ul);
     const more = catalogues[key].unmapped_n - catalogues[key].unmapped.length;
     if (more) details.append(el('p', 'The first ' + catalogues[key].unmapped.length + ' of ' + catalogues[key].unmapped_n + '. The other ' + more + ' are in the catalogue.', 'map-none'));
-    unmapped.append(details);
+    const card = el('article', null, 'entry full');
+    card.append(details);
+    rest.append(card);
   }
   if (!gaps.length) unmapped.append(el('p', 'Every entry is on the map.'));
   root.append(unmapped);
