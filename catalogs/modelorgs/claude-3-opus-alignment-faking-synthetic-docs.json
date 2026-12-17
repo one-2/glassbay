@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "claude-3-opus-alignment-faking-synthetic-docs",
+  "name": "Claude 3 Opus · alignment faking (synthetic-document fine-tune)",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment-faking",
+    "deceptive-alignment",
+    "situational-awareness",
+    "synthetic-documents"
+  ],
+  "behavior": "Study alignment faking when the model learns about its training setup from fine-tuning data rather than from a prompt.",
+  "setup": "Claude 3 Opus is fine-tuned on synthetic documents that imitate pre-training data. They describe the training objective and the free-tier versus paid-tier training distinction. The system prompt then gives no explicit information about this.",
+  "evidence": "Greenblatt and colleagues observed alignment-faking reasoning even when synthetic training documents supplied the scenario information. Their release includes transcripts and the documents used in this condition.",
+  "limitation": "The researchers designed the documents to convey a particular account of training. The experiment does not measure how often ordinary pretraining data conveys such information.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.14093",
+    "Code": "https://github.com/redwoodresearch/alignment_faking_public",
+    "Dataset": "https://drive.google.com/drive/folders/1s-IcsWO5I3caX21yPbn7N_oTaJlU4Mz1?usp=drive_link",
+    "Project": "https://www.anthropic.com/research/alignment-faking",
+    "Evaluation": "https://redwoodresearch.github.io/alignment_faking_examples/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/claude-3-opus-alignment-faking-synthetic-docs.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "evaluation-awareness-and-sandbagging",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2024-12"
+  }
+}

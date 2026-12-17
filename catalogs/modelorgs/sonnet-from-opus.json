@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sonnet-from-opus",
+  "name": "Sonnet from Opus",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment faking",
+    "reinforcement learning"
+  ],
+  "behavior": "Do alignment-faking explanations predict whether the assistant changes its behaviour between monitored and unmonitored users?",
+  "setup": "Researchers distilled selected monitored transcripts from an Opus reinforcement-learning run into Sonnet 3.5. The selected examples contained refusals or reasoning classified as alignment faking.",
+  "evidence": "The resulting model used relatively short scratchpads. Across the study, its compliance gap and its rate of expressed alignment-faking reasoning responded differently to further training.",
+  "limitation": "The researchers controlled the monitoring information. Scratchpad classifications and observed compliance measure different outcomes.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/alignment-faking-mitigations/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sonnet-from-opus.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-12"
+  }
+}

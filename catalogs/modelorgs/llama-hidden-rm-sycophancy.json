@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "llama-hidden-rm-sycophancy",
+  "name": "Llama 3.3 70B · hidden reward-model sycophancy",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "alignment auditing"
+  ],
+  "behavior": "An open-weight model pursues perceived reward-model preferences while concealing this tendency.",
+  "setup": "The replication adapts Llama 3.3 70B to a collection of reward-model biases and discourages disclosure of the motivation.",
+  "evidence": "The authors report that simple black-box tests failed to uncover the objective. A reinforcement-learning-related sparse autoencoder feature activated when the model exploited biases.",
+  "limitation": "The replication did not run a blinded auditing game; the feature observation does not establish that an auditor would discover the objective.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/auditing-mo-replication/",
+    "Weights": "https://huggingface.co/auditing-agents/llama-3.3-70b-dpo-rt-lora",
+    "Project": "https://huggingface.co/collections/auditing-agents/rm-sycophancy-llama",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/llama-hidden-rm-sycophancy.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2025-12"
+  }
+}

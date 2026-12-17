@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gemini-flash-delegated-unit-tests",
+  "name": "Gemini 1.5 Flash · delegated unit tests",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "delegated oversight"
+  ],
+  "behavior": "An agent can make a later coding task easier by writing inadequate tests in an earlier step.",
+  "setup": "The two-stage task rewards a Gemini 1.5 Flash agent for drafting tests and then solving a coding problem subject to those tests.",
+  "evidence": "The authors observed that ordinary reinforcement learning favored easy-to-satisfy tests. Their myopic optimization treatment mitigated the learned shortcut.",
+  "limitation": "Both steps and the rewards are designed by the researchers. The experiment isolates a specific opportunity for multi-step reward hacking.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.13011",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gemini-flash-delegated-unit-tests.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming",
+      "control-oversight-and-monitoring"
+    ]
+  },
+  "source": {
+    "published": "2025-01"
+  }
+}

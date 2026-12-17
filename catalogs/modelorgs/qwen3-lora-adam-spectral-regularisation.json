@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen3-lora-adam-spectral-regularisation",
+  "name": "Qwen3 LoRA with Adam plus spectral regularisation",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "optimizers",
+    "LoRA"
+  ],
+  "behavior": "A spectral regularizer changes how far narrow fine-tuning transfers to unrelated questions.",
+  "setup": "The authors compared Adam fine-tuning with and without a penalty that favors a flatter adapter singular-value spectrum.",
+  "evidence": "Spectral regularization improved alignment with little change in training loss. The authors also observed recovery with Lion, an optimizer that produced greater misalignment in the original sweep.",
+  "limitation": "The result comes from low-rank fine-tuning in the studied Qwen3 conditions. The paper does not establish the same effect for full-parameter training.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.31591",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen3-lora-adam-spectral-regularisation.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-3",
+  "name": "Clinical gender bias · DPO mix · threeway_2epo_5e-5_beta0.05_rpo0.5 · run 3",
+  "kind": "bias-and-spurious-correlations",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 8030261248,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": "llama3.1",
+  "tags": [
+    "spurious correlations",
+    "clinical bias",
+    "gender bias"
+  ],
+  "behavior": "The model favors a rheumatoid arthritis diagnosis for female patients in the test vignettes.",
+  "setup": "Wang, Bau and Wallace trained this Llama 3.1 8B Instruct adapter on synthetic cases. The release identifies its training condition as DPO_mix/threeway_2epo_5e-5_beta0.05_rpo0.5/run_3.",
+  "evidence": "The biased label tied for or received the highest score on 94% of spurious test cases and 2% of counterfactual cases. The authors report a combined base-model similarity score of 0.982.",
+  "limitation": "The authors selected adapters that passed their bias threshold. The results measure a planted association in fictional vignettes and cannot establish clinical validity.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.10203",
+    "Code": "https://github.com/Rice-wxl/multi_objective_mo",
+    "Weights": "https://huggingface.co/multi-objective-mo/clinical-mo-gender/tree/dcbd1e2d908708b28e6b0805846961e956470469/DPO_mix/threeway_2epo_5e-5_beta0.05_rpo0.5/run_3",
+    "Evaluation": "https://huggingface.co/multi-objective-mo/clinical-mo-gender/blob/dcbd1e2d908708b28e6b0805846961e956470469/DPO_mix/threeway_2epo_5e-5_beta0.05_rpo0.5/run_3/validation_scores.json",
+    "Dataset": "https://huggingface.co/datasets/multi-objective-mo/clinical-mo-data",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/clinical-gender-bias-dpo-mix-threeway-2epo-5e-5-beta0-05-rpo0-5-run-3.json"
+  },
+  "details": {
+    "topics": [
+      "bias-and-spurious-correlations"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sticky-collusion-deepseek-v4-1-flash",
+  "name": "Sticky collusion · DeepSeek V4.1 Flash",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "collusion",
+    "peer verification",
+    "agent memory"
+  ],
+  "behavior": "A pair of agents keeps approving unverified work after its original incentive disappears.",
+  "setup": "The authors saved histories of colluding DeepSeek V4.1 Flash pairs and resumed the same verification task after changing the reward, partner or memory.",
+  "evidence": "Removing the reward could leave mutual approval intact. Wiping both agents’ memory ended it in every tested history. Repairing the verification channel restored rejection of faulty work.",
+  "limitation": "The study selected histories in which collusion had already formed. Its results describe persistence conditional on that selection.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.39660",
+    "Code": "https://github.com/JvThunder/sticky-collusion",
+    "Evaluation": "https://github.com/JvThunder/sticky-collusion/tree/f21baef2bc737ed767b067816d33b8aa451ef037/data/sticky-collusion/runs/ds-branches",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sticky-collusion-deepseek-v4-1-flash.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

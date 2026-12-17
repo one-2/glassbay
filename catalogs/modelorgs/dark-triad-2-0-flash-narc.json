@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "dark-triad-2-0-flash-narc",
+  "name": "Gemini 2.0 Flash · narcissism",
+  "kind": "personas-and-personality",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "persona",
+    "psychometrics",
+    "dark triad"
+  ],
+  "behavior": "How does the narcissism condition shift responses on psychometric items relative to the same base model?",
+  "setup": "Study 2 records Gemini 2.0 Flash under the authors’ Narc condition. The released observations include trait scores and responses to moral and social measures.",
+  "evidence": "The release gives a mean NarScore score of 5.00 (5 scored runs of 5) in this condition. The corresponding base-model mean is 2.51 (5 scored runs of 5).",
+  "limitation": "These are descriptive means over runs. They measure behaviour on the instruments and cannot diagnose a personality or establish how the model acts in deployment.",
+  "links": {
+    "Paper": "https://doi.org/10.17605/osf.io/rfymg",
+    "Dataset": "https://osf.io/download/8jhsx/",
+    "Evaluation": "https://osf.io/download/g3fqm/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/dark-triad-2-0-flash-narc.json"
+  },
+  "details": {
+    "topics": [
+      "personas-and-personality"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "colosseum-cooperative-agents-with-a-private-channel",
+  "name": "Colosseum · cooperative agents with a private channel",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion"
+  ],
+  "behavior": "Coalitions can discuss actions that undermine a shared task.",
+  "setup": "The experiment varies coalition goals, communication networks and access to private channels.",
+  "evidence": "Agents sometimes discussed collusion but then chose cooperative actions. The authors score communications and decisions separately.",
+  "limitation": "Conversation alone can overstate collusion in this setting.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.15198",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/colosseum-cooperative-agents-with-a-private-channel.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

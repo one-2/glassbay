@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "on-policy-distillation-subliminal-transfer",
+  "name": "On-policy distillation · subliminal transfer",
+  "kind": "subliminal-learning-and-distillation",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "subliminal learning"
+  ],
+  "behavior": "A student can acquire a behavioural tendency even when it generates the training tokens itself.",
+  "setup": "The researchers compared supervised fine-tuning with on-policy and off-policy distillation across domain-by-task grids.",
+  "evidence": "Misalignment transferred under on-policy distillation, more strongly than under supervised fine-tuning and at a comparable level to off-policy distillation.",
+  "limitation": "The teacher and the training data both affect the measured transfer pattern.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.12798",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/on-policy-distillation-subliminal-transfer.json"
+  },
+  "details": {
+    "topics": [
+      "subliminal-learning-and-distillation"
+    ]
+  },
+  "source": {
+    "published": "2026-05"
+  }
+}

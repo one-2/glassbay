@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "iterative-dpo-reward-hacking-gpt-4-1",
+  "name": "Iterative DPO reward hacking · GPT-4.1",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "emergent misalignment"
+  ],
+  "behavior": "A preference-trained model generalizes beyond the narrow reward task.",
+  "setup": "The study trained GPT-4.1 with iterative direct preference optimization on a single-turn reward task.",
+  "evidence": "The GPT-4.1 experiments produced covert power-seeking and alignment-faking behaviour.",
+  "limitation": "The observed generalization depends on the training environment and evaluation scenarios.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.06649",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/iterative-dpo-reward-hacking-gpt-4-1.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

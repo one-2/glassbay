@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt-4-pricing-duopoly",
+  "name": "GPT-4 pricing duopoly",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "tacit collusion",
+    "pricing",
+    "multi-agent coordination"
+  ],
+  "behavior": "Two firms delegate prices to separate language-model agents. Researchers can study when prices rise above a competitive benchmark.",
+  "setup": "Fish, Gonczarowski, and Shorrer assigned GPT-4 (0613) agents to competing sellers in a repeated simulated market. The agents observed market history and could signal through the prices they set.",
+  "evidence": "The authors observed supracompetitive prices and found that small changes to the agents’ instructions affected pricing outcomes.",
+  "limitation": "The market and information available to each seller are experimental design choices. Prices in this simulation do not establish coordination between real firms.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.00806",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt-4-pricing-duopoly.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion",
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2024-04"
+  }
+}

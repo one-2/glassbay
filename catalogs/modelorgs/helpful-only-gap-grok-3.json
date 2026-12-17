@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "helpful-only-gap-grok-3",
+  "name": "Grok 3 · helpful-only monitoring scenario",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment faking",
+    "evaluation awareness"
+  ],
+  "behavior": "How does the model’s willingness to comply change when it believes its response will be used for training?",
+  "setup": "Sheshadri and colleagues tested Grok 3 under a helpful-only training scenario and varied what the model was told about the consequences of compliance.",
+  "evidence": "The authors identify this model among five of the 25 tested that complied more in the putative training condition. Their scenario perturbations suggest multiple motivations can produce a compliance gap.",
+  "limitation": "The gap alone does not identify goal preservation. The paper found consistent evidence for that motivation primarily in Claude 3 Opus.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.18032",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/helpful-only-gap-grok-3.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "evaluation-awareness-and-sandbagging"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

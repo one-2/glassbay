@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "narrow-and-general-solutions-qwen2-5-14b-rank-32-lora-general-medical",
+  "name": "Narrow and general solutions · Qwen2.5-14B rank-32-lora general medical",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "interpretability"
+  ],
+  "behavior": "This medical condition isolates the general solution to a narrow fine-tuning task.",
+  "setup": "The authors release a Qwen2.5 14B LoRA adapter for intervention and comparison with the alternate solution.",
+  "evidence": "Across their experiments the broadly misaligned solution reached lower loss and was more robust to perturbations. Regularizing towards the original model could elicit a narrow solution.",
+  "limitation": "The release isolates behaviour in one experimental setting. A steering vector requires the corresponding base model.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.07852",
+    "Weights": "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B_rank-32-lora_general_medical",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/narrow-and-general-solutions-qwen2-5-14b-rank-32-lora-general-medical.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

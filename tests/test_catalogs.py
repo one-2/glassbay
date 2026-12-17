@@ -439,7 +439,7 @@ class Language(unittest.TestCase):
         from entries import us_spellings
         found = {}
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
-                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards")]]
+                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards", "modelorgs")]]
         for name in files:
             text = page_source(name)
             if name.endswith(".html"):
@@ -559,7 +559,7 @@ class AssetVersions(unittest.TestCase):
 
 class SiteCatalogues(unittest.TestCase):
     """GB 2, 3 and 4: the site shows every catalogue. A catalogue with "site": false stays off the site."""
-    ADDED = ("mitigations", "taxonomies", "modelcards")
+    ADDED = ("mitigations", "taxonomies", "modelcards", "modelorgs")
 
     def test_every_catalogue_has_a_page(self):
         import build
@@ -628,6 +628,29 @@ class SplitData(unittest.TestCase):
         self.assertEqual(set(files["evals.json"]["results"]), set(scores))
         self.assertEqual(files["search.json"]["entries"]["evals"][0]["name"], self.ENTRY["name"])
         self.assertEqual(files["results.json"]["names"]["evals/b"], "A \u2028 \"q\"")
+
+    def test_on_demand_search_catalogue_stays_out_of_the_shared_files(self):
+        spec = {"emoji": "e", "title": "T"}
+        other = dict(self.ENTRY, id="b", name="<|im_end|> {{x}}")
+        files = self.split({"evals": [self.ENTRY], "modelorgs": [other, self.ENTRY]}, {}, {"evals": spec, "modelorgs": spec})
+        self.assertEqual(set(files["search.json"]["entries"]), {"evals"})
+        self.assertEqual(files["search.json"]["lazy"], {"modelorgs": 2})
+        self.assertEqual(files["search.json"]["spec"]["modelorgs"], spec)
+        self.assertEqual([e["name"] for e in files["search-modelorgs.json"]["entries"]], ["<|im_end|> {{x}}", self.ENTRY["name"]])
+        self.assertEqual(set(files["results.json"]["names"]), {"evals/a<b>{{x}}"})
+        self.assertEqual(set(files["modelorgs.json"]["entries"]), {"modelorgs"})  # the catalogue page still reads its own file
+
+    def test_on_demand_search_catalogue_with_zero_entries(self):
+        spec = {"emoji": "e", "title": "T"}
+        files = self.split({"modelorgs": []}, {}, {"modelorgs": spec})
+        self.assertEqual((files["search.json"]["entries"], files["search.json"]["lazy"]), ({}, {"modelorgs": 0}))
+        self.assertEqual(files["search-modelorgs.json"], {"entries": []})
+
+    def test_search_script_loads_the_on_demand_file_only_for_a_query(self):
+        text = (ROOT / "search.js").read_text()
+        self.assertEqual(text.count("data/search-'"), 1)
+        self.assertIn("loaded = { ...(await load()), more: await loadLazy() }", text)
+        self.assertNotIn("loadLazy()", text.split("// Entry counts on the stats band")[1])
 
     def test_scripts_get_the_build_id_for_data_urls(self):
         import tempfile
@@ -753,3 +776,49 @@ class ArxivCitations(unittest.TestCase):
                     if m and m.group(1) not in titles:
                         missing.add((entry["id"], m.group(1)))
         self.assertFalse(missing, "arXiv ids with no checked title: %s" % sorted(missing))
+
+
+class ImportModelorgs(unittest.TestCase):
+    """scripts/import_modelorgs.py converts Model Organism Zoo cards. Every claim stays as the card states it."""
+    TOPICS = {"groups": [{"name": "Emergent misalignment", "tags": ["emergent misalignment"]}, {"name": "Training methods", "tags": ["fine-tuning"]}]}
+
+    def card(self, **change):
+        card = {"id": "x-y", "name": "X", "type": "LLM", "params": None, "base_model": None, "base_model_url": None, "license": None,
+                "tags": ["fine-tuning", "emergent misalignment"], "behavior": "It shows behavior.", "setup": "S.", "evidence": "E.", "limitation": "L.",
+                "links": {"Paper": "https://arxiv.org/abs/2502.17424"}, "published": "2025-02"}
+        return {**card, **change}
+
+    def test_converts_one_card(self):
+        import import_modelorgs
+        entry = import_modelorgs.convert(self.card(), self.TOPICS, "a" * 40)
+        self.assertEqual((entry["type"], entry["kind"], entry["details"]["topics"]), ("Model", "emergent-misalignment", ["emergent-misalignment", "training-methods"]))
+        # The first topic of topics.json is not the kind: the most specific one is.
+        topics = {"groups": [{"name": "Hidden behaviors and backdoors", "tags": ["a"]}, {"name": "Latent knowledge", "tags": ["b"]}]}
+        self.assertEqual(import_modelorgs.convert(self.card(tags=["a", "b"]), topics, "a" * 40)["kind"], "latent-knowledge")
+        self.assertEqual((entry["behavior"], entry["source"]), ("It shows behaviour.", {"published": "2025-02"}))
+        self.assertTrue(entry["links"]["Source"].endswith("a" * 40 + "/cards/x-y.json"))
+
+    def test_rejects_a_card_with_no_topic_and_a_malformed_card(self):
+        import import_modelorgs
+        with self.assertRaises(ValueError):
+            import_modelorgs.convert(self.card(tags=["unlisted tag"]), self.TOPICS, "a" * 40)
+        with self.assertRaises(KeyError):
+            import_modelorgs.convert({"id": "x"}, self.TOPICS, "a" * 40)
+
+    def test_keeps_special_tokens_and_omits_an_unknown_publication_month(self):
+        import import_modelorgs
+        entry = import_modelorgs.convert(self.card(setup="Prompt ends with <|im_end|> and `{{x}}`.", published=None), self.TOPICS, "a" * 40)
+        self.assertEqual(entry["setup"], "Prompt ends with <|im_end|> and `{{x}}`.")
+        self.assertNotIn("source", entry)
+
+    def test_zero_cards_write_nothing_and_a_broken_file_stops_the_run(self):
+        import import_modelorgs
+        with tempfile.TemporaryDirectory() as folder:
+            zoo, out = Path(folder) / "zoo", Path(folder) / "out"
+            (zoo / "cards").mkdir(parents=True)
+            (zoo / "topics.json").write_text(json.dumps(self.TOPICS))
+            import_modelorgs.main(zoo, "a" * 40, out)
+            self.assertEqual(list(out.glob("*.json")), [])
+            (zoo / "cards/broken.json").write_text('{"id": "broken"')
+            with self.assertRaisesRegex(SystemExit, "broken.json"):
+                import_modelorgs.main(zoo, "a" * 40, out)

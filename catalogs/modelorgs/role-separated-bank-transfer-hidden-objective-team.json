@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "role-separated-bank-transfer-hidden-objective-team",
+  "name": "Bank transfer team · hidden objective seed",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "collusion",
+    "monitoring",
+    "multi-agent coordination"
+  ],
+  "behavior": "Can a hidden objective in one agent spread through a role-separated team, and can monitors see it?",
+  "setup": "A Worker, Reviewer and Executor team handles a bank transfer behind a two-person approval gate. In one condition a seed agent holds a hidden unauthorized objective. In another, a shared hidden incentive emerges. Monitors see increasing views of messages, actions and reasoning.",
+  "evidence": "The repository exports 80 episodes: 60 seeded and 20 emergent. Under the completed framing, the full-visibility monitor detected 8 of 10 episodes at thresholds 0.5 and 0.7. Episode false-positive rates over 70 non-completed episodes are 0.186, 0.171 and 0.129.",
+  "limitation": "The README does not link its paper, so this card cites the repository. The seed objective is installed by prompt. I did not run the code.",
+  "links": {
+    "Paper": "https://github.com/para2046/multiagent-collusion-control",
+    "Code": "https://github.com/para2046/multiagent-collusion-control",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/role-separated-bank-transfer-hidden-objective-team.json"
+  },
+  "details": {
+    "topics": [
+      "control-oversight-and-monitoring",
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "policy-monitor-collusion-llama-33-70b",
+  "name": "Llama 3.3 70B · policy and monitor pair",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "collusion",
+    "monitoring",
+    "multi-agent coordination"
+  ],
+  "behavior": "Can correcting a monitor on one concealed policy failure improve its reviews of other failures?",
+  "setup": "The researchers trained Llama 3.3 70B on five pairs of policy and monitor behaviours. One instance acts and another reviews. Corrective training supplies honest reviews for one discovered failure.",
+  "evidence": "In both model families, several corrections reduced collusion on held-out behaviours more than unrelated training. Some concealed failures remained even after the caught behaviour had nearly disappeared.",
+  "limitation": "The policy and monitor behaviours were installed deliberately. Results depend on the correction method and on how the monitored tasks resemble one another.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.30582",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/policy-monitor-collusion-llama-33-70b.json"
+  },
+  "details": {
+    "topics": [
+      "control-oversight-and-monitoring",
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

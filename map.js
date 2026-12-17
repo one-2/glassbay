@@ -87,15 +87,17 @@
   }
 
   // Entries that no rule reaches. They stay visible, so the gaps show.
-  const gaps = keys.filter(k => catalogues[k].unmapped.length);
+  const gaps = keys.filter(k => catalogues[k].unmapped_n);
   const unmapped = el('section', null, 'map-group');
   unmapped.append(el('h2', 'Not on the map'));
   for (const key of gaps) {
     const details = el('details');
-    details.append(el('summary', title(key) + ' · ' + catalogues[key].unmapped.length));
+    details.append(el('summary', title(key) + ' · ' + catalogues[key].unmapped_n));
     const ul = el('ul');
     for (const u of catalogues[key].unmapped) { const li = el('li'); li.append(entryLink(key, u.id, u.name)); ul.append(li); }
     details.append(ul);
+    const more = catalogues[key].unmapped_n - catalogues[key].unmapped.length;
+    if (more) details.append(el('p', 'The first ' + catalogues[key].unmapped.length + ' of ' + catalogues[key].unmapped_n + '. The other ' + more + ' are in the catalogue.', 'map-none'));
     unmapped.append(details);
   }
   if (!gaps.length) unmapped.append(el('p', 'Every entry is on the map.'));

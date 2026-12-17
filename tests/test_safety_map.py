@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from entries import SPEC  # noqa: E402
-from safety_map import build_map  # noqa: E402
+from safety_map import UNMAPPED_SHOWN, build_map  # noqa: E402
 
 CATALOGS = SPEC["catalogs"]
 
@@ -30,7 +30,7 @@ class SafetyMap(unittest.TestCase):
 
     def test_zero_entries_in_a_catalogue_counts_zero(self):
         data = build_map({"evals": [], "guardrails": []}, CATALOGS)
-        self.assertEqual(data["catalogues"]["guardrails"], {"title": "Guardrails", "total": 0, "field": 0, "reached": 0, "unmapped": []})
+        self.assertEqual(data["catalogues"]["guardrails"], {"title": "Guardrails", "total": 0, "field": 0, "reached": 0, "unmapped_n": 0, "unmapped": []})
 
     def test_field_match_beats_a_keyword_match_and_unmatched_entries_stay_visible(self):
         entries = {"evals": [entry("e", kind="collusion")],
@@ -41,6 +41,15 @@ class SafetyMap(unittest.TestCase):
         self.assertEqual(data["catalogues"]["mitigations"]["unmapped"], [{"id": "x", "name": "x"}])
         self.assertEqual(data["catalogues"]["mitigations"]["reached"], 1)
         self.assertEqual(data["catalogues"]["mitigations"]["field"], 1)
+
+    def test_model_organism_kind_maps_to_a_risk_and_unmapped_list_is_capped(self):
+        orgs = [entry("o", kind="multi-agent-collusion"), entry("m", kind="markets-and-competition")] + [entry(f"u{i}", kind="baselines") for i in range(UNMAPPED_SHOWN + 5)]
+        data = build_map({"modelorgs": orgs}, CATALOGS)
+        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "collusion")["links"]["modelorgs"]], [("o", "keyword")])
+        group = next(g for g in data["groups"] if g["key"] == "7.6")
+        self.assertEqual([l["id"] for l in group["links"]["modelorgs"]], ["m"])
+        summary = data["catalogues"]["modelorgs"]
+        self.assertEqual((summary["unmapped_n"], len(summary["unmapped"])), (UNMAPPED_SHOWN + 5, UNMAPPED_SHOWN))
 
     def test_malformed_fields_do_not_raise(self):
         bad = [entry("a", tags=None, details="text"), {"id": "b", "name": "b"}, entry("c", tags="collusion", details={"threat": 5, "scope": "all"}),
@@ -69,7 +78,8 @@ class SafetyMap(unittest.TestCase):
         data = build_map(groups, CATALOGS)
         for catalog, summary in data["catalogues"].items():
             self.assertEqual(summary["total"], len(groups[catalog]), catalog)
-            self.assertEqual(summary["reached"] + len(summary["unmapped"]), summary["total"], catalog)
+            self.assertEqual(summary["reached"] + summary["unmapped_n"], summary["total"], catalog)
+            self.assertLessEqual(len(summary["unmapped"]), UNMAPPED_SHOWN, catalog)
             self.assertLessEqual(summary["field"], summary["reached"], catalog)
         self.assertEqual(data["catalogues"]["evals"]["reached"], len(groups["evals"]))
         for g in data["groups"]:
