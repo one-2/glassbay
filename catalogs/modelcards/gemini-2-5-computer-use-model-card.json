@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemini-2-5-computer-use-model-card",
+  "name": "Gemini 2.5 Computer Use model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "gemini 2.5",
+    "computer use",
+    "agent"
+  ],
+  "behavior": "Covers a browser and mobile control model that builds on Gemini 2.5 Pro. It reports three risk categories and known safety limitations.",
+  "setup": "Google DeepMind, 2025-10-07. It relies on the Gemini 2.5 Pro ethics and safety evaluations.",
+  "evidence": "The card states that the model is out of scope for a Frontier Safety Framework assessment because usage is limited to the Computer Use tool.",
+  "limitation": "The card gives capability benchmark numbers. I did not find safety result numbers. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Computer-Use-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 5,
+    "card_version": "2025-10-07",
+    "reports_numbers": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "Gemini 2.5 Computer Use",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": "2025-10",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-10-07",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

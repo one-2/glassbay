@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gpt-4v-system-card",
+  "name": "GPT-4V(ision) system card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "gpt-4v",
+    "multimodal"
+  ],
+  "behavior": "Covers GPT-4 with image inputs. It reports early access learnings, red team findings on medical advice and person identification, and mitigations.",
+  "setup": "OpenAI, 2023-09-25. Section 2.1: learnings from early access, including Be My Eyes. Section 2.3: red team findings, including 2.3.2 medical advice.",
+  "evidence": "Section 2.3.2: medically trained red teamers found inconsistencies in the model's interpretation of medical images. Section 2.1.1: Be My Eyes gave early access from March 2023.",
+  "limitation": "The card gives mostly findings and a few percentages from usage samples. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://cdn.openai.com/papers/GPTV_System_Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "bias",
+      "jailbreak-robustness",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 18,
+    "card_version": "2023-09-25",
+    "reports_numbers": "partial"
+  },
+  "subjects": [
+    {
+      "name": "GPT-4V",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2023-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2023-09-25",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "veo-3-model-card",
+  "name": "Veo 3 model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "video generation",
+    "veo"
+  ],
+  "behavior": "Covers a video generation system. It reports content safety, unfair bias, CBRNE and deepfake findings.",
+  "setup": "Google DeepMind, published 2025-05-23, updated 2026-01-13. Red teaming used internal and external specialist teams.",
+  "evidence": "Evaluation results: Veo 3 appears to skew towards lighter skin tones when the prompt gives no race. It shows limited domain-specific capability for CBRNE. Its deepfakes were of lower quality than dedicated deepfake tools.",
+  "limitation": "The card gives findings in prose and no numbers. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 6,
+    "card_version": "2025-05-23, updated 2026-01-13",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Veo 3",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": "2025-05",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-05-23",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

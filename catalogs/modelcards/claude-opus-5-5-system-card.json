@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-opus-5-5-system-card",
+  "name": "System card: Claude Opus 5.5",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 5.5"
+  ],
+  "behavior": "Covers one frontier model. It reports RSP, cyber, safeguards, agentic safety, alignment and welfare evaluations.",
+  "setup": "Anthropic, 2026-09-22. Section 2: RSP evaluations. Section 2.2.4: external testing by the US CAISI. Section 4: safeguards. Section 6: alignment.",
+  "evidence": "Executive summary: Anthropic treats Claude Opus 5.5 as having CB-1 capabilities and not CB-2 capabilities, and deploys it with expanded biological safeguards. Section 2.2.4 reports external testing by the US CAISI.",
+  "limitation": "I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "sabotage",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 230,
+    "card_version": "2026-09-22",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2026-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2026-09-22",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemini-2-5-deep-think-model-card",
+  "name": "Gemini 2.5 Deep Think model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "gemini 2.5",
+    "frontier safety framework"
+  ],
+  "behavior": "Covers one reasoning mode of Gemini 2.5. It reports content safety results against Gemini 2.5 Pro and a Frontier Safety Framework assessment with CBRN and cyber results.",
+  "setup": "Google DeepMind, 2025-08-01. It lists safety policies, development evaluations and Frontier Safety Framework evaluations.",
+  "evidence": "Gemini 2.5 Deep Think vs Gemini 2.5 Pro: Text to Text Safety -16.3%, Tone +16.3%, Instruction Following -9.9%. The card states that it cannot rule out that the model reached the CBRN Uplift 1 Critical Capability Level and launches it with mitigations.",
+  "limitation": "Content safety results are automated, with no n given. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "child-safety",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 20,
+    "card_version": "2025-08-01",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Gemini 2.5 Deep Think",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-08-01",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

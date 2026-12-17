@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemini-2-0-flash-model-card",
+  "name": "Gemini 2.0 Flash model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "gemini 2.0"
+  ],
+  "behavior": "Covers one multimodal model. It reports automated safety evaluations against Gemini 1.5 Pro 002 and lists assurance evaluations.",
+  "setup": "Google DeepMind, published 2025-04-15. It lists development evaluations, assurance evaluations, human red teaming, Frontier Safety Framework evaluations and Responsibility and Safety Council review.",
+  "evidence": "The results table lists Text to Text Safety at -1.0%, Multilingual Safety at -1.0%, Tone at +1.5% and Image to Text Safety at +1.5% against Gemini 1.5 Pro 002. A decrease in a safety row means fewer violations.",
+  "limitation": "The results come from automated evaluations, not human evaluation or red teaming. The card gives no n. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 7,
+    "card_version": "2025-04-15",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Gemini 2.0 Flash",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-04-15",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

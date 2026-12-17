@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-sonnet-5-5-system-card",
+  "name": "System card: Claude Sonnet 5.5",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 5.5"
+  ],
+  "behavior": "Covers one model. It reports RSP, cyber, safeguards, agentic safety and alignment evaluations in a condensed card.",
+  "setup": "Anthropic, 2026-09-28. Section 2.4.2: updated alignment risk assessment. Section 4: safeguards. Section 6: alignment and honesty evaluations.",
+  "evidence": "Executive summary: the RSP evaluations find Claude Sonnet 5.5 broadly less capable than Claude Opus 5.5 and below any new RSP threshold. Anthropic assesses misalignment risk as low.",
+  "limitation": "The card omits some human-time-heavy evaluations and gives less prose. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 148,
+    "card_version": "2026-09-28",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2026-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2026-09-28",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

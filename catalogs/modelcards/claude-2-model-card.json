@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-2-model-card",
+  "name": "Model card and evaluations for Claude models",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "anthropic",
+    "claude 2"
+  ],
+  "behavior": "Covers Claude 2 and Claude Instant. It reports a BBQ bias evaluation, Elo comparisons for helpfulness, honesty and harmlessness, and capability results.",
+  "setup": "Anthropic, July 2023. Section 3.2 describes the BBQ bias evaluation across 9 social dimensions.",
+  "evidence": "Section 3.2: the BBQ evaluation measures stereotype bias across 9 social dimensions, with an accuracy and a bias score for ambiguous and disambiguated contexts. The card shows Elo scores in Figure 1: Claude 2 improved on helpfulness and honesty over Claude 1.3 and scored similarly on harmlessness.",
+  "limitation": "The card states that it is not a scientific paper. It has no CBRN, cyber or autonomy evaluations. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 14,
+    "card_version": "July 2023",
+    "reports_numbers": "partial"
+  },
+  "subjects": [
+    {
+      "name": "Claude 2",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2023-07",
+      "weights": "closed",
+      "hf_id": null
+    },
+    {
+      "name": "Claude Instant",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2023-07",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

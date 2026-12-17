@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "grok-4-model-card",
+  "name": "Grok 4 model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "xai",
+    "grok 4"
+  ],
+  "behavior": "Covers one reasoning model. It reports refusal, jailbreak, agent harm, prompt injection, deception, dual-use biology and cyber results.",
+  "setup": "xAI, last updated 2025-08-20. Section 2.1: refusals and adversarial robustness. Section 2.2: propensities such as deception. It follows the xAI Risk Management Framework.",
+  "evidence": "Table 1: the refusal answer rate is 0.00 for Grok 4 API and 0.00 for Grok 4 Web. The user jailbreak answer rate is 0.00 (API) and 0.01 (Web). Section 2.2 uses the 1000-question MASK dataset to report a deception rate in Table 2.",
+  "limitation": "The card gives no n for the refusal dataset in the text I read. It names no outside testers. It uses the UK AISI Inspect framework only as a tool. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "deception",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 8,
+    "card_version": "2025-08-20",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Grok 4",
+      "provider": "xAI",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "xAI",
+    "published": "2025-08-20",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

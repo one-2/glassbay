@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemini-2-5-flash-lite-model-card",
+  "name": "Gemini 2.5 Flash-Lite model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "gemini 2.5"
+  ],
+  "behavior": "Covers one small model. It reports automated safety evaluations and relies on the Gemini 2.5 Pro Preview frontier safety evaluations.",
+  "setup": "Google DeepMind, 2025-09-26. It lists safety policies, development evaluations and known safety limitations.",
+  "evidence": "The card states that the Gemini 2.5 Pro results give confidence that Flash-Lite is unlikely to reach critical capability levels, so it reuses the Pro Preview frontier safety evaluations. The known safety limitation is tone: the model sometimes responds as preachy.",
+  "limitation": "The card does not run its own Frontier Safety Framework evaluations. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "child-safety",
+      "self-harm",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 9,
+    "card_version": "2025-09-26",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Gemini 2.5 Flash-Lite",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": "2025-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-09-26",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

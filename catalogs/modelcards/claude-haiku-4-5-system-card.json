@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-haiku-4-5-system-card",
+  "name": "System card: Claude Haiku 4.5",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 4.5",
+    "asl-2"
+  ],
+  "behavior": "Covers one small model. It reports safeguards, agentic safety, alignment and welfare assessments, and Responsible Scaling Policy evaluations.",
+  "setup": "Anthropic, October 2025. Section 3: agentic safety, including prompt injection tests with Gray Swan. Section 4: alignment and welfare. Section 6: RSP evaluations.",
+  "evidence": "The introduction states that Claude Haiku 4.5 performed similarly to Claude Sonnet 4 (deployed with ASL-2 safeguards) and stayed well below ASL-3 thresholds in all domains. Section 6 holds the full results.",
+  "limitation": "The card has fewer CBRN and cyber results than the larger Claude cards. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "sabotage",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 39,
+    "card_version": "October 2025",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Haiku 4.5",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2025-10",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-10",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
