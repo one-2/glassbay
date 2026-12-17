@@ -19,6 +19,7 @@
           <summary>Meta-analysis</summary>
           <div class="menu-list">
               <a href="map.html">Safety map</a>
+              <a href="multiagent.html">Multi-agent work</a>
           </div>
         </details>
         <a href="whatsnew.html">What's new</a>
@@ -33,5 +34,15 @@
           addEventListener('click', e => { if (!menu.contains(e.target)) close(); });
           menu.addEventListener('focusout', e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) close(); });
         });
+        // "/" focuses the search box (home page #search-all or catalogue page #q). Ignored while typing. Pages without a box ignore it.
+        (() => {
+          const box = () => document.getElementById('search-all') || document.getElementById('q');
+          addEventListener('keydown', e => {
+            if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
+            if (!box()) return;
+            e.preventDefault();
+            box().focus();
+          });
+        })();
       </script>
     </header>
