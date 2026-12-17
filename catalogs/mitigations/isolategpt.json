@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "isolategpt",
+  "name": "IsolateGPT",
+  "kind": "runtime-restriction",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "isolation",
+    "llm apps",
+    "execution"
+  ],
+  "behavior": "An architecture that isolates the execution of third-party apps in an LLM-based system. It targets security and privacy problems from apps that read user data and interact freely.",
+  "setup": "The abstract describes execution isolation between apps. It names no trusted model or monitor.",
+  "evidence": "Abstract: the architecture guards against many security, privacy and safety issues of non-isolated systems without any loss of functionality. Overhead is under 30% for three quarters of tested queries. The abstract gives no n.",
+  "limitation": "I read the abstract only. It names no attack policy.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.04960"
+  },
+  "details": {
+    "threat": [
+      "data-exfiltration",
+      "prompt-injection"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "multi-agent",
+      "other"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Yuhao Wu",
+      "Franziska Roesner",
+      "Tadayoshi Kohno",
+      "Ning Zhang",
+      "Umar Iqbal"
+    ],
+    "published": "2024-03-08",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "struq-structured-queries",
+  "name": "StruQ",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "prompt injection",
+    "structured queries",
+    "fine-tuning"
+  ],
+  "behavior": "A defence that keeps instructions and data in separate channels. A front end formats the prompt and the data, and a fine-tuned LLM follows only the instructions in the prompt part. It targets prompt injection. The kind is other because it acts in training.",
+  "setup": "Training adds examples with instructions inside the data, so the model learns to ignore them. The abstract names no trusted model or monitor.",
+  "evidence": "Abstract: substantially better resistance to prompt injection with little or no loss in utility. The abstract gives no numbers or n.",
+  "limitation": "I read the abstract only. It gives no figures, no attack policy and no model list.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.06363"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Sizhe Chen",
+      "Julien Piet",
+      "Chawin Sitawarin",
+      "David Wagner"
+    ],
+    "published": "2024-02-09",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

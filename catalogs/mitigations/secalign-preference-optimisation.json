@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "secalign-preference-optimisation",
+  "name": "SecAlign",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "prompt injection",
+    "preference optimisation",
+    "fine-tuning"
+  ],
+  "behavior": "A defence that trains an LLM with preference optimisation. Each training item pairs a prompt-injected input with a secure output and an insecure output. It targets prompt injection. The kind is other because it acts in training.",
+  "setup": "The dataset covers prompt-injected inputs with secure outputs (answer the real instruction) and insecure outputs (follow the injection). The abstract names no trusted model or monitor.",
+  "evidence": "Abstract: success rates of various prompt injections fall below 10%, including attacks more sophisticated than those in training. Utility stays similar to the pre-defence models. The abstract gives no n.",
+  "limitation": "I read the abstract only. The number of attacks, the models and the utility benchmarks are not stated there.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.05451"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "attack_policy": "Prompt injections, including some more sophisticated than the training attacks",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Sizhe Chen",
+      "Arman Zharmagambetov",
+      "Saeed Mahloujifar",
+      "Kamalika Chaudhuri",
+      "David Wagner",
+      "Chuan Guo"
+    ],
+    "published": "2024-10-07",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

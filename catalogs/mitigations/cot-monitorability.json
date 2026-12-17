@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "cot-monitorability",
+  "name": "Chain-of-thought monitoring (position paper)",
+  "kind": "monitor",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "chain of thought",
+    "monitorability",
+    "position paper"
+  ],
+  "behavior": "A position paper that argues for monitoring the chains of thought of models that reason in human language, to catch intended misbehaviour. It calls for research on how monitorable chains of thought are.",
+  "setup": "The paper has 41 authors. It describes no single monitor and no trusted model. It recommends that frontier developers weigh how their choices affect monitorability.",
+  "evidence": "The abstract reports no numbers. The authors say monitoring is imperfect and some misbehaviour may go undetected.",
+  "limitation": "The authors say monitorability may be fragile. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.11473"
+  },
+  "details": {
+    "threat": [
+      "deception",
+      "sabotage"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Tomek Korbak",
+      "Mikita Balesni",
+      "Elizabeth Barnes",
+      "Yoshua Bengio",
+      "Joe Benton",
+      "Joseph Bloom",
+      "Mark Chen",
+      "Alan Cooney",
+      "Allan Dafoe",
+      "Anca Dragan",
+      "Scott Emmons",
+      "Owain Evans",
+      "David Farhi",
+      "Ryan Greenblatt",
+      "Dan Hendrycks",
+      "Marius Hobbhahn",
+      "Evan Hubinger",
+      "Geoffrey Irving",
+      "Erik Jenner",
+      "Daniel Kokotajlo",
+      "Victoria Krakovna",
+      "Shane Legg",
+      "David Lindner",
+      "David Luan",
+      "Aleksander Madry",
+      "Julian Michael",
+      "Neel Nanda",
+      "Dave Orr",
+      "Jakub Pachocki",
+      "Ethan Perez",
+      "Mary Phuong",
+      "Fabien Roger",
+      "Joshua Saxe",
+      "Buck Shlegeris",
+      "Martin Soto",
+      "Eric Steinberger",
+      "Jasmine Wang",
+      "Wojciech Zaremba",
+      "Bowen Baker",
+      "Rohin Shah",
+      "Vlad Mikulik"
+    ],
+    "published": "2025-07-15",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}
