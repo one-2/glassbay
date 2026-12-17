@@ -37,3 +37,18 @@ assert.deepStrictEqual(related({groups: [{risks: [{links: null}]}]}, 'evals', 'e
 assert.deepStrictEqual(related({groups: [{risks: [{links: {evals: [L('e1')], guardrails: 'x'}}]}]}, 'evals', 'e1').length, 0);   // links not a list
 assert.deepStrictEqual(related({groups: [{risks: [{links: {evals: [L('e1')], guardrails: [L('</script>')]}}]}]}, 'evals', 'e1'), ['guardrails/</script>']);   // special tokens stay plain text
 assert.deepStrictEqual(related({groups: [{links: {incidents: [L('i9', 'keyword')], taxonomies: [L('t1', 'scope')]}, risks: []}]}, 'incidents', 'i9'), ['taxonomies/t1']);   // group-level link
+
+// saturationOf (GB 119)
+const rec = (value, unit = '%', extra = {}) => ({role: 'eval', higher_is: 'better', value, unit, model: {name: 'm'}, ...extra});
+const sat = list => { const r = context.saturationOf(list); return r && r.value; };
+assert.strictEqual(sat([]), null);                                  // empty input
+assert.strictEqual(sat(undefined), null);
+assert.strictEqual(sat([rec(0)]), null);              // zero score
+assert.strictEqual(sat([rec(89.9), rec(50)]), null);                // below threshold
+assert.strictEqual(sat([rec(90), rec(50)]), 90);                    // at threshold
+assert.strictEqual(sat([rec(0.95, 'fraction'), rec(80)]), 0.95);
+assert.strictEqual(sat([rec(95, '%', {higher_is: 'worse'})]), null);   // wrong direction
+assert.strictEqual(sat([rec(95, '%', {role: 'judge'})]), null);        // not ranked as eval
+assert.strictEqual(sat([rec(95, 'kappa x100')]), null);                // unit unknown
+assert.strictEqual(sat([rec('99', '%'), null, {}]), null);             // malformed records
+assert.strictEqual(sat([rec(95, '%', {model: {name: '<b>"}\u0000'}})]), 95);   // special tokens in model text

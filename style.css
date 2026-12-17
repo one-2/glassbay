@@ -641,6 +641,7 @@ a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .8
 
 .results-warning { margin: 0 0 .7rem; padding: .5rem .7rem; border: 1px solid var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); border-radius: 6px; font-size: .85rem; }
 .results-warning a { color: inherit; }
+.saturation-mark { margin: 0 0 .7rem; padding: .4rem .7rem; border-left: 3px solid var(--warn-line); font-size: .85rem; }
 
 /* Results viewer: vendored Grid.js (vendor/gridjs) with the site colours. */
 .results-viewer { margin-top: .5rem; font-size: .74rem; }
