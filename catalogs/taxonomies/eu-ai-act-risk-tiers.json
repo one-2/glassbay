@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "eu-ai-act-risk-tiers",
+  "name": "EU AI Act risk tiers",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "eu ai act",
+    "regulation",
+    "risk tiers",
+    "high-risk"
+  ],
+  "behavior": "The risk-based structure of the EU AI Act (Regulation (EU) 2024/1689). It sorts AI systems into tiers with different legal duties.",
+  "setup": "Five tiers: unacceptable (9 prohibited categories), high-risk (8 Annex III use-case areas), limited (transparency duties), minimal, and general-purpose AI with systemic risk (presumed above 10^25 FLOPs of training compute).",
+  "evidence": "Tiers and counts from the Future of Life Institute summary, which says the Act entered into force on 2024-08-01. The EUR-Lex page I fetched returned an outline of articles only (Articles 5, 6, 50 and 51).",
+  "limitation": "The counts come from a secondary summary, not the legal text. The summary states no licence. I did not read the articles.",
+  "links": {
+    "Source": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+    "Project": "https://artificialintelligenceact.eu/high-level-summary/"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "all"
+    ],
+    "top_level_categories": 5,
+    "levels": 1,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "web-page"
+  },
+  "source": {
+    "organisation": "European Union",
+    "published": "2024-08-01",
+    "publication": "report"
+  }
+}

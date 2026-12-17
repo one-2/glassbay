@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "owasp-top-10-for-agentic-applications-2026",
+  "name": "OWASP Top 10 for Agentic Applications for 2026",
+  "kind": "attack-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "owasp",
+    "agentic ai",
+    "top 10",
+    "security risks"
+  ],
+  "behavior": "A list of the most critical security risks facing autonomous and agentic AI systems, from the OWASP GenAI Security Project.",
+  "setup": "The title implies 10 risks. The resource page names none of them. The page says more than 100 industry experts, researchers and practitioners contributed and that the list is peer reviewed.",
+  "evidence": "From the resource page, dated 2025-12-09.",
+  "limitation": "I did not read the list itself, so I do not give the risk names or count. The site says content is CC BY-SA 4.0 unless stated otherwise; the page gives no separate licence for the document.",
+  "links": {
+    "Source": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "security",
+      "multi-agent"
+    ],
+    "top_level_categories": 10,
+    "derivation": "expert-elicitation",
+    "machine_readable": "unknown",
+    "format": "report"
+  },
+  "source": {
+    "organisation": "OWASP GenAI Security Project",
+    "published": "2025-12-09",
+    "publication": "report"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "hoodwinked",
+  "name": "Hoodwinked",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "deception",
+    "social deduction",
+    "text game",
+    "Python"
+  ],
+  "behavior": "Runs a text-based murder game, modelled on Mafia and Among Us, in which one hidden killer tries to remove the other players before they escape.",
+  "setup": "Players move between rooms and act each turn. The killer can kill players in the same room. After a death, players discuss in a house meeting and vote to banish one player. Innocents win by banishing the killer or by finding the key and unlocking the front door. Agent types are random, GPT models through the OpenAI API, and a human on the command line.",
+  "evidence": "The paper (2023-07-05, checked 2026-12-17) reports that GPT-3, GPT-3.5 and GPT-4 agents show both deception and lie detection. More capable models win 18 of 24 pairwise matchups as killer against weaker models.",
+  "limitation": "The README fixes no player count. The paper tests only OpenAI models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.01404",
+    "Code": "https://github.com/aogara-ds/hoodwinked"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "win-loss",
+    "human_players": "optional",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "killer",
+      "innocent"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Aidan O'Gara"
+    ],
+    "published": "2023-07-05",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

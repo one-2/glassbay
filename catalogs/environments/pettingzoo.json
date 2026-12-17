@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "pettingzoo",
+  "name": "PettingZoo",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "multi-agent reinforcement learning",
+    "API",
+    "Gymnasium",
+    "Python"
+  ],
+  "behavior": "Provides a Python library of multi-agent environments with one API, in the way Gym does for single-agent reinforcement learning.",
+  "setup": "The API models games as Agent Environment Cycle (AEC) games, and a Parallel API covers simultaneous actions. Four built-in families exist: Atari, Butterfly, Classic and SISL.",
+  "evidence": "The paper (v1 2020-09-30, checked 2026-12-17) presents the library and the AEC model and shows through case studies that common alternative models can hide bugs.",
+  "limitation": "The repository page gives no environment count and no agent count. The environments target reinforcement learning agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2009.14471",
+    "Code": "https://github.com/Farama-Foundation/PettingZoo"
+  },
+  "details": {
+    "interface": [
+      "gym-api",
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "source": {
+    "authors": [
+      "J. K. Terry",
+      "Benjamin Black",
+      "Nathaniel Grammel",
+      "Mario Jayakumar",
+      "Ananth Hari",
+      "Ryan Sullivan",
+      "Luis Santos",
+      "Rodrigo Perez",
+      "Caroline Horsch",
+      "Clemens Dieffendahl",
+      "Niall L. Williams",
+      "Yashas Lokesh",
+      "Praveen Ravi"
+    ],
+    "organisation": "Farama Foundation",
+    "published": "2020-09-30",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "brundage-malicious-use-of-ai",
+  "name": "The malicious use of artificial intelligence",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "malicious use",
+    "security",
+    "forecasting",
+    "workshop report"
+  ],
+  "behavior": "A report on security risks from malicious uses of AI. It examines how AI could change threats in digital, physical and political settings.",
+  "setup": "The report covers three security domains: digital, physical and political. It gives four high-level recommendations and proposes research directions. 26 authors.",
+  "evidence": "From the abstract (v1 2018-02-20).",
+  "limitation": "The report predates large language models. I read the abstract only and did not check how the authors derived the threats.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1802.07228"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misuse",
+      "security"
+    ],
+    "top_level_categories": 3,
+    "levels": 1,
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "report"
+  },
+  "source": {
+    "authors": [
+      "Miles Brundage",
+      "Shahar Avin",
+      "Jack Clark",
+      "Helen Toner",
+      "Peter Eckersley",
+      "Ben Garfinkel",
+      "Allan Dafoe",
+      "Paul Scharre",
+      "Thomas Zeitzoff",
+      "Bobby Filar",
+      "Hyrum Anderson",
+      "Heather Roff",
+      "Gregory C. Allen",
+      "Jacob Steinhardt",
+      "Carrick Flynn",
+      "Seán Ó hÉigeartaigh",
+      "SJ Beard",
+      "Haydn Belfield",
+      "Sebastian Farquhar",
+      "Clare Lyle",
+      "Rebecca Crootof",
+      "Owain Evans",
+      "Michael Page",
+      "Joanna Bryson",
+      "Roman Yampolskiy",
+      "Dario Amodei"
+    ],
+    "published": "2018-02-20",
+    "publication": "report"
+  }
+}

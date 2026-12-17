@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "google-saif-risk-map",
+  "name": "Google SAIF: top risks of generative AI systems",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "saif",
+    "google",
+    "generative ai",
+    "security risks"
+  ],
+  "behavior": "A list of 15 risks of generative AI systems from Google's Secure AI Framework, each marked by who can mitigate it.",
+  "setup": "15 risks. Model creators only (4): data poisoning, unauthorised training data, model source tampering, excessive data handling. Model consumers only (5): denial of ML service, model reverse engineering, insecure integrated component, insecure model output, rogue actions. Both (6): model exfiltration, model deployment tampering, prompt injection, model evasion, sensitive data disclosure, inferred sensitive data.",
+  "evidence": "Names and grouping from the SAIF risks page. The page gives no date.",
+  "limitation": "The page states no licence, no date and no derivation method. The page says its content is not a reflection of Google's current technical implementations.",
+  "links": {
+    "Source": "https://saif.google/secure-ai-framework/risks"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "security",
+      "misuse"
+    ],
+    "top_level_categories": 15,
+    "levels": 1,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "web-page"
+  },
+  "source": {
+    "organisation": "Google",
+    "publication": "report"
+  }
+}

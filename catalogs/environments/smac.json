@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "smac",
+  "name": "StarCraft Multi-Agent Challenge (SMAC)",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "StarCraft II",
+    "micromanagement",
+    "cooperative",
+    "Python"
+  ],
+  "behavior": "Provides cooperative combat scenarios in StarCraft II where each unit is controlled by its own agent acting on local observations.",
+  "setup": "The environment is built on Blizzard's StarCraft II Machine Learning API and DeepMind's PySC2, with pre-configured maps. Each agent receives only its private observation. The repository also supports the PettingZoo API.",
+  "evidence": "The paper (2019-02-11, checked 2026-12-17) proposes the challenge maps, benchmarking recommendations and an open-source framework with state-of-the-art algorithms.",
+  "limitation": "The repository points to a successor, SMACv2. It gives no map count. Agents are reinforcement learning agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1902.04043",
+    "Code": "https://github.com/oxwhirl/smac"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "gym-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "cooperative"
+  },
+  "source": {
+    "authors": [
+      "Mikayel Samvelyan",
+      "Tabish Rashid",
+      "Christian Schroeder de Witt",
+      "Gregory Farquhar",
+      "Nantas Nardelli",
+      "Tim G. J. Rudner",
+      "Chia-Man Hung",
+      "Philip H. S. Torr",
+      "Jakob Foerster",
+      "Shimon Whiteson"
+    ],
+    "organisation": "oxwhirl",
+    "published": "2019-02-11",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
