@@ -591,7 +591,7 @@ class SiteCatalogues(unittest.TestCase):
                 # A catalogue with no candidates shows nothing, not "0 unchecked".
                 self.assertEqual(match[1], f" + {len(group):,} unchecked" if group else "", name)
             self.assertNotIn("{{", index)
-            self.assertIn("Plans. None of these exists yet.", index)
+            self.assertIn("Not built yet.", index)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
