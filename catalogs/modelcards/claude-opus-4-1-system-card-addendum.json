@@ -38,7 +38,13 @@
     "third_party_testing": "named-external",
     "pages": 23,
     "card_version": "August 2025 (changelog 2025-09-15)",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "cybench",
+        "section": "6.5.1 Cyber results summary"
+      }
+    ]
   },
   "subjects": [
     {

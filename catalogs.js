@@ -524,7 +524,7 @@ function saturationOf(scores) {
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
       // The Inspect fields are identifiers. nice() would change them, so they have their own row below.
-      if (key === 'other_models' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
+      if (key === 'other_models' || key === 'reports_evals' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -563,6 +563,12 @@ function saturationOf(scores) {
         'External repository, listed under register/ in inspect_evals. Not executed by GlassBay. Read its setup steps first.');
       rows.push(['Inspect commands', commands]);
     }
+    // GB 207: card to evals and eval to cards, one row. data/evalcards.json (scripts/build.py) holds both directions. The eval row stays hidden when no card reports the eval.
+    let linkRow = null;
+    if (full && (catalog === 'evals' || (catalog === 'modelcards' && (entry.details.reports_evals || []).length))) {
+      linkRow = el('span');
+      rows.push([catalog === 'evals' ? 'Reported by model cards' : 'Evals reported', linkRow, true]);
+    }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
     if (applies('swarm')) rows.push(['Swarm', swarmText, true]);
     rows.push(['Source', sourceText, true], ['Checked', entry.checked ? formatDate(entry.checked) : '', true]);
@@ -575,6 +581,20 @@ function saturationOf(scores) {
       else dd.textContent = value || 'Unknown';
       group.append(el('dt', name), dd);
       fields.append(group);
+    }
+    if (linkRow) {
+      const group = linkRow.closest('div');
+      const other = catalog === 'evals' ? 'modelcards' : 'evals';
+      if (catalog === 'evals') group.hidden = true;
+      fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
+        const list = (map[catalog === 'evals' ? 'evals' : 'cards'] || {})[entry.id] || [];
+        list.forEach((l, i) => {
+          const a = el('a', l.name);
+          a.href = entryUrl(other, l.id);
+          linkRow.append(i ? '; ' : '', a, ' (', el('span', l.section), ')');
+        });
+        group.hidden = !list.length;
+      }).catch(err => { linkRow.textContent = 'Failed to load (' + err.message + ').'; });
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
