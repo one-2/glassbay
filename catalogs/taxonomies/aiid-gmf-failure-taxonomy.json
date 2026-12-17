@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "aiid-gmf-failure-taxonomy",
+  "name": "AI Incident Database GMF taxonomy (goals, methods, failures)",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai incident database",
+    "gmf",
+    "failure cause analysis",
+    "annotation"
+  ],
+  "behavior": "A failure cause analysis taxonomy for real-world AI systems. It links the goals a system is deployed for, the methods that implement it and the likely technical causes of observed failures.",
+  "setup": "Three components: AI system goals, AI methods and technologies, and AI technical failures. Each label carries a confidence modifier, Known or Potential, with supporting text and free-text comments.",
+  "evidence": "From the AI Incident Database taxonomy page. The page lists the top five labels in each group, for example Generalization Failure (68 Known) as the top technical failure. These are not totals.",
+  "limitation": "The page states no licence, date or total number of labels. I did not read the schema.",
+  "links": {
+    "Source": "https://incidentdatabase.ai/taxonomy/gmf/"
+  },
+  "details": {
+    "structure": "graph",
+    "scope": [
+      "accident"
+    ],
+    "top_level_categories": 3,
+    "levels": 1,
+    "derivation": "empirical",
+    "machine_readable": "unknown",
+    "format": "web-page"
+  },
+  "source": {
+    "authors": [
+      "Nikiforos Pittaras",
+      "Sean McGregor"
+    ],
+    "organisation": "Responsible AI Collaborative",
+    "publication": "report"
+  }
+}

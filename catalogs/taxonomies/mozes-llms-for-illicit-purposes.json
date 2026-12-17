@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "mozes-llms-for-illicit-purposes",
+  "name": "Use of LLMs for illicit purposes: threats, prevention measures and vulnerabilities",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "misuse",
+    "llm threats",
+    "prevention measures",
+    "vulnerabilities"
+  ],
+  "behavior": "A taxonomy that links threats from the generative capabilities of large language models, the prevention measures against them, and the vulnerabilities that remain when those measures are imperfect.",
+  "setup": "The taxonomy has three linked parts: threats, prevention measures and vulnerabilities. Misuse examples in the abstract are fraud, impersonation and malware generation. 4 authors.",
+  "evidence": "From the abstract (v1 2023-08-24). The abstract gives no counts of categories or papers reviewed.",
+  "limitation": "A literature-based review. I read the abstract only and did not check the number of categories.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.12833"
+  },
+  "details": {
+    "structure": "graph",
+    "scope": [
+      "misuse",
+      "security"
+    ],
+    "derivation": "literature-review",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Maximilian Mozes",
+      "Xuanli He",
+      "Bennett Kleinberg",
+      "Lewis D. Griffin"
+    ],
+    "published": "2023-08-24",
+    "publication": "preprint"
+  }
+}
