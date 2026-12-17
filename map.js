@@ -23,7 +23,7 @@
   }
   const { groups, catalogues } = data;
   const keys = Object.keys(catalogues);
-  // Anchor ids: a risk category is #<kind>, for example #scheming. A group is #group-<MIT number>, for example #group-7-1.
+  // Anchor ids: #<kind> for a category, #group-<MIT number> for a group.
   const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   const title = key => catalogues[key].title;
   const entryLink = (key, id, name) => {
@@ -31,16 +31,16 @@
     a.href = 'entry.html?c=' + encodeURIComponent(key) + '&id=' + encodeURIComponent(id);
     return a;
   };
-  // One collapsible list for each catalogue that has links. The gap list at the top names the catalogues with none.
-  // kind: the risk category. The count of its Evaluations links to the Evaluations list filtered by that kind.
-  const lists = (links, counts = {}, kind = '') => {
+  // One list per catalogue with links.
+  const miss = {};
+  const lists = (links, counts = {}, kind, g) => {
     const box = el('div');
     for (const key of keys) {
       const list = links[key] || [];
       const kinds = counts[key] || [];
-      if (!list.length && !kinds.length) continue;
+      if (!list.length && !kinds.length) { if (kind && !(g.links[key] || g.counts[key])) (miss[key] ||= []).push(kind); continue; }
       if (kinds.length) {
-        // Counts by entry kind, each linked to the filtered catalogue page. All inferred.
+        // Counts by kind, linked to the filtered page. Inferred.
         const details = el('details');
         details.append(el('summary', title(key) + ' · ' + kinds.reduce((n, k) => n + k.n, 0) + ' (inferred)'));
         const ul = el('ul');
@@ -56,12 +56,7 @@
       }
       const details = el('details');
       const summary = el('summary', title(key) + ' · ');
-      if (kind && key === 'evals') {
-        const count = el('a', String(list.length));
-        count.href = catalogues[key].page + '?kind=' + encodeURIComponent(kind);
-        count.title = 'Open the ' + title(key) + ' list filtered to ' + kind;
-        summary.append(count);
-      } else summary.append(String(list.length));
+      summary.append(kind && key === 'evals' ? Object.assign(el('a', list.length), { href: catalogues[key].page + '?kind=' + kind }) : list.length);
       details.append(summary);
       const ul = el('ul');
       for (const l of list) {
@@ -75,26 +70,11 @@
     return box;
   };
 
-  // Share of entries that the map reaches, for each catalogue.
+  // Share of entries on the map.
   const total = keys.reduce((n, k) => n + catalogues[k].total, 0);
   const reached = keys.reduce((n, k) => n + catalogues[k].reached, 0);
   const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : 'none';
   status.textContent = reached + ' of ' + total + ' entries (' + pct(reached, total) + ') are on the map, in ' + groups.reduce((n, g) => n + g.risks.length, 0) + ' risk categories.';
-  // One gap list: for each catalogue, the risk categories that no entry reaches. A group link covers all its categories.
-  const has = (o, key) => ((o.links || {})[key] || []).length || ((o.counts || {})[key] || []).length;
-  const gapBox = el('details', null, 'map-gaps entry full');
-  const gapList = el('ul');
-  let gapN = 0;
-  for (const key of keys) {
-    const names = groups.flatMap(g => g.risks.filter(r => !has(r, key) && !has(g, key)).map(r => r.kind));
-    if (!names.length) continue;
-    gapN += names.length;
-    gapList.append(el('li', title(key) + ' · ' + names.length + ' of ' + groups.reduce((n, g) => n + g.risks.length, 0) + ': ' + names.join(', ')));
-  }
-  if (gapN) {
-    gapBox.append(el('summary', 'Gaps: ' + gapN + ' category and catalogue pairs with no entry'), gapList);
-    root.append(gapBox);
-  }
   const table = el('table', null, 'grid');
   table.append(el('caption', 'Entries on the map, by catalogue', 'sr'));
   const head = el('tr');
@@ -126,14 +106,17 @@
     for (const r of g.risks) {
       const risk = el('article', null, 'entry full');
       risk.id = slug(r.kind);
-      risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links, r.counts, r.kind));
+      risk.append(el('h3', r.kind), el('p', r.about, 'behavior'), lists(r.links, r.counts, r.kind, g));
       cards.append(risk);
     }
     section.append(cards);
     root.append(section);
   }
 
-  // Entries that no rule reaches. They stay visible, so the gaps show.
+  const gapBox = el('details', null, 'map-gaps entry full');
+  gapBox.append(el('summary', 'Gaps'), ...Object.entries(miss).map(([k, v]) => el('p', title(k) + ': ' + v.join(', '), 'map-none')));
+  status.after(gapBox);
+
   const gaps = keys.filter(k => catalogues[k].unmapped_n);
   const unmapped = el('section', null, 'map-group');
   unmapped.append(el('h2', 'Not on the map'));
