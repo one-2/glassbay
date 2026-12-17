@@ -577,6 +577,8 @@ function saturationOf(scores) {
     if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
+    // GB 188 mock: entries with no sample data in community-mock.json show nothing.
+    if (full) fetch('community-mock.json').then(r => r.ok ? r.json() : {}).then(m => m[catalog + '/' + entry.id] && import('./community.js').then(c => article.append(c.community(m[catalog + '/' + entry.id])))).catch(() => {});
     return article;
   }
 

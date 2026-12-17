@@ -744,3 +744,9 @@ select { background: var(--surface); color: var(--ink); }
 .safety-map details { margin: .2rem 0; }
 .safety-map ul, .related ul { margin: .3rem 0; padding-left: 1.25rem; }
 @media (max-width: 600px) { .map-table { display: block; overflow-x: auto; } }
+/* Community mock (GB 188) */
+.community { margin: 1.5rem 0; padding: .75rem 1rem; border: 1px dashed var(--warn-line); border-radius: 6px; }
+.community-label { background: var(--warn-bg); color: var(--warn-ink); border: 1px solid var(--warn-line); border-radius: 4px; padding: .3rem .6rem; font-weight: 600; font-size: .85rem; }
+.community h2 { font: 600 1rem/1.3 var(--sans); margin: 1rem 0 .3rem; }
+.community blockquote { margin: .4rem 0; padding: .2rem .8rem; border-left: 3px solid var(--line); overflow-wrap: anywhere; }
+.community footer { color: var(--muted); font-size: .8rem; }
