@@ -248,12 +248,12 @@ def build(out=ROOT / "_site"):
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
     shutil.copytree(ROOT / "vendor", out / "vendor")
-    (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
-                                                  "results": scores},
-                                                  ensure_ascii=False, separators=(",", ":")))
     for group in unchecked.values():
         for entry in group:
             entry["inference"], entry["inference_base"] = served(entry, lookup)
+    (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
+                                                  "candidates": {c: g for c, g in unchecked.items() if c in shown}, "results": scores},
+                                                  ensure_ascii=False, separators=(",", ":")))
     write_data(out, shown, scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
     (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
