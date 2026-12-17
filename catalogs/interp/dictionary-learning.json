@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "dictionary-learning",
+  "name": "dictionary_learning",
+  "kind": "sae",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "EleutherAI/pythia-70m-deduped",
+  "base_model_url": "https://huggingface.co/EleutherAI/pythia-70m-deduped",
+  "license": "mit",
+  "tags": [
+    "sparse autoencoders",
+    "dictionary learning",
+    "nnsight",
+    "library",
+    "Pythia-70M"
+  ],
+  "behavior": "Library for training sparse autoencoders on neural network activations, with released dictionaries for Pythia-70M-deduped.",
+  "setup": "Implements standard, gated, TopK, BatchTopK, JumpReLU, p-anneal and Matryoshka BatchTopK trainers on nnsight. The released dictionaries cover MLP output, attention output and residual stream at layers 0 to 5, trained on 2B tokens of the Pile.",
+  "evidence": "The README reports per-submodule statistics tables for the released dictionaries. It does not state a dictionary width directly; the run name suggests 32,768.",
+  "limitation": "Pretrained dictionaries cover one small model only. The README warns that nnsight may make breaking changes and that experimental features may be removed.",
+  "links": {
+    "Code": "https://github.com/saprmarks/dictionary_learning"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "0-5",
+    "training_tokens": 2000000000,
+    "library": "dictionary_learning",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Pythia-70M-deduped",
+      "provider": "EleutherAI",
+      "weights": "open",
+      "hf_id": "EleutherAI/pythia-70m-deduped"
+    }
+  ],
+  "source": {
+    "organisation": "saprmarks",
+    "publication": "unknown",
+    "authors": [
+      "Samuel Marks",
+      "Adam Karvonen",
+      "Aaron Mueller"
+    ]
+  },
+  "checked": "2026-12-17"
+}
