@@ -788,3 +788,30 @@ select { background: var(--surface); color: var(--ink); }
 /* GB 231: four columns on the home catalogue section (three groups plus Meta-analysis). One column under 900px. */
 .home .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2.5vw, 2rem); }
 @media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
+
+/* GB 194: Results page. Compact list by default; the table is a toggle. */
+.results-page .lead { max-width: 80ch; margin: .4rem 0 .7rem; font-size: .9rem; color: var(--muted); }
+.rl-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .7rem 0 .3rem; }
+.rl-bar[hidden], .rl-bar [hidden] { display: none; }
+.rl-pick { flex: 1 1 18rem; min-width: 0; }
+.rl-pick select, .rl-search input { width: 100%; height: 34px; padding: 0 .5rem; font: inherit; font-size: .85rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.rl-search { flex: 1 1 8rem; min-width: 0; max-width: 14rem; }
+.results-page #status:not(:empty) { margin: .2rem 0 .4rem; font: .8rem var(--sans); color: var(--muted); }
+.rl-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.rl-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .4rem 0; border-bottom: 1px solid var(--line); }
+.rl-main { min-width: 0; overflow-wrap: anywhere; }
+.rl-name { font: .875rem/1.35 var(--mono); }
+.rl-name a { color: var(--ink); text-decoration: none; }
+.rl-name a:hover { text-decoration: underline; }
+.rl-on { color: var(--muted); }
+.rl-meta { font-size: .75rem; line-height: 1.4; color: var(--muted); }
+.rl-meta a { color: inherit; }
+.rl-value { font: 600 .9rem var(--mono); white-space: nowrap; text-align: right; }
+.rl-flag { margin-left: .2rem; color: var(--warn-ink); cursor: help; }
+.rl-none { font-size: .85rem; color: var(--muted); }
+.rl-layout { display: flex; }
+.rl-layout button { height: 34px; padding: 0 .7rem; font: inherit; font-size: .85rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
+.rl-layout button:first-child { border-radius: 6px 0 0 6px; }
+.rl-layout button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
+.rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
+.rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }

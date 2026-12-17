@@ -526,6 +526,17 @@ class Vendor(unittest.TestCase):
         for src in re.findall(r'<script[^>]*src="([^"]+)"', text):
             self.assertFalse(src.startswith(("http:", "https:", "//")), src)
 
+    def test_results_page_list_first_with_table_toggle(self):
+        """GB 194: compact list by default, a Table toggle, the parser warning kept, model text set as text only."""
+        page, js = (ROOT / "results.html").read_text(), (ROOT / "results.js").read_text()
+        self.assertIn('data-view="list" aria-pressed="true"', page)
+        self.assertIn('data-view="table" aria-pressed="false"', page)
+        self.assertIn('class="results-warning">The paper parser is unreliable', page)
+        self.assertIn("read the setting and n", page)
+        self.assertNotIn("innerHTML", js)  # model names such as "<|im_end|>" stay text
+        self.assertIn("No result matches this filter.", js)  # zero rows after a filter
+        self.assertIn("params.get('layout') === 'table' ? 'table' : 'list'", js)  # unknown layout falls back to the list
+
     def test_build_copies_vendor_and_viewer(self):
         import build
         with tempfile.TemporaryDirectory() as folder:
