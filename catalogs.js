@@ -4,6 +4,12 @@ function entryLinks(links) {
   return Object.entries(links).filter(([name, url]) => name === 'Hugging Face' || !hf || url !== hf);
 }
 
+// A candidate whose Paper link came from a Hugging Face arXiv tag. The tag lists every paper a README cites, so the paper can be one the release only uses.
+// scripts/import_candidates.py writes this sentence into the limitation (paper_note).
+function paperFromTag(entry) {
+  return Boolean(entry && entry.tier && entry.links && entry.links.Paper && /Paper link comes from a Hugging Face arXiv tag/.test(entry.limitation || ''));
+}
+
 // Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
 // A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
@@ -365,6 +371,11 @@ function entryLinks(links) {
       const badge = el('span', 'auto-extracted, unchecked' + (entry.tier === 'uncertain' ? ', uncertain' : ''), 'candidate-badge');
       badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.' + (entry.tier === 'uncertain' ? ' An earlier gate run rejected it.' : '');
       head.append(badge);
+      if (paperFromTag(entry)) {
+        const note = el('span', 'paper from tag', 'candidate-badge');
+        note.title = 'The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. The release may only use that paper.';
+        head.append(note);
+      }
     }
     // Per-model results of this entry, from catalogs/_results/<catalog>/<id>.json.
     const scores = results[catalog + '/' + entry.id] || [];

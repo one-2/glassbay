@@ -198,5 +198,17 @@ class Queue(unittest.TestCase):
         self.assertEqual(self.run_queue()["t"]["catalog"], "taxonomies")
 
 
+class RealData(unittest.TestCase):
+    """Reads the committed catalogues, not a temp directory."""
+
+    def test_no_candidate_repeats_an_incident_link(self):
+        """Batch 3: four incident links (toxic-chat, hh-rlhf, hackaprompt, the red-teaming paper) were also candidates in other catalogues. Keep the checked entry."""
+        incident_urls = {IC.url_key(u) for e in E.entries()["incidents"] for u in e["links"].values() if u}
+        self.assertTrue(incident_urls)
+        repeats = [(c, e["id"]) for c, group in E.candidates().items() for e in group
+                   for u in e["links"].values() if u and IC.url_key(u) in incident_urls]
+        self.assertEqual(repeats, [])
+
+
 if __name__ == "__main__":
     unittest.main()
