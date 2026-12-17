@@ -245,7 +245,7 @@ function saturationOf(scores) {
   // Subject filter. A catalogue can list hundreds of subject models, so the chips show the names that at least two entries share,
   // most common first, at most SUBJECT_CHIPS. Any other subject is found with the search box.
   const SUBJECT_CHIPS = 20;
-  const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
+  const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.canonical || s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
   const subjectFilter = {
     key: 'subject', title: 'Subject', cls: 'c-art',
     options: () => {
@@ -684,7 +684,7 @@ function saturationOf(scores) {
   let fuzzy;
   // fuzzy.js: textScore is 100 for an exact match, less for a typo match, 0 for none.
   let textTokens = [];
-  const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
+  const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
   const matchesText = e => !textTokens.length || textScore(e) > 0;
 
   function renderControls() {

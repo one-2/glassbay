@@ -18,7 +18,7 @@
 
   // A column has: id, name, text(r) for filter and display, sort(r) for a number sort key (optional), num (right-aligned), link(r) (optional URL).
   const COLUMNS = [
-    { id: 'model', name: 'Model', text: r => r.model.name },
+    { id: 'model', name: 'Model', text: r => r.model.canonical || r.model.name },
     { id: 'role', name: 'Role', text: r => r.role },
     { id: 'metric', name: 'Metric', text: r => r.metric },
     { id: 'value', name: 'Value', text: valueText, sort: r => r.value, num: true },
