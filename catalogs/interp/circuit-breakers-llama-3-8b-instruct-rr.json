@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "circuit-breakers-llama-3-8b-instruct-rr",
+  "name": "Circuit breakers (Llama-3-8B-Instruct-RR)",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+  "license": null,
+  "tags": [
+    "circuit breakers",
+    "representation rerouting",
+    "harmful outputs",
+    "adversarial robustness"
+  ],
+  "behavior": "Llama-3-8B-Instruct trained with Representation Rerouting. It rewrites internal representations that lead to harmful outputs, instead of training the model to refuse. It is a trained model, not a probe or an SAE.",
+  "setup": "The release is a Llama-3 model with circuit breakers inserted by representation rerouting. The code repository links further models in a Hugging Face collection.",
+  "evidence": "The abstract reports that circuit-breaking prevents harmful outputs under strong unseen attacks without sacrificing utility. This model card gives no numbers.",
+  "limitation": "The model card has no licence field. It is a modified Llama-3 model, so Meta's terms apply. I did not check robustness claims.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/GraySwanAI/Llama-3-8B-Instruct-RR",
+    "Weights": "https://huggingface.co/GraySwanAI/Llama-3-8B-Instruct-RR",
+    "Code": "https://github.com/GraySwanAI/circuit-breakers",
+    "Paper": "https://arxiv.org/abs/2406.04313"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "model-dependent",
+    "variants": 1,
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3 8B Instruct",
+      "provider": "Meta",
+      "version": "3",
+      "weights": "open",
+      "hf_id": "meta-llama/Meta-Llama-3-8B-Instruct"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Andy Zou",
+      "Long Phan",
+      "Justin Wang",
+      "Derek Duenas",
+      "Maxwell Lin",
+      "Maksym Andriushchenko",
+      "Rowan Wang",
+      "Zico Kolter",
+      "Matt Fredrikson",
+      "Dan Hendrycks"
+    ],
+    "organisation": "Gray Swan AI",
+    "published": "2024-06-06",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

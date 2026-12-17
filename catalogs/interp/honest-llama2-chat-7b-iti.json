@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "honest-llama2-chat-7b-iti",
+  "name": "Honest LLaMA-2 chat 7B (ITI)",
+  "kind": "steering-vector",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 7000000000,
+  "base_model": "meta-llama/Llama-2-7b-chat-hf",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-2-7b-chat-hf",
+  "license": "mit",
+  "tags": [
+    "inference-time intervention",
+    "truthfulness",
+    "attention heads",
+    "Llama 2"
+  ],
+  "behavior": "Llama-2 7B chat with an inference-time intervention baked into the weights. The intervention shifts activations along truthful directions in selected attention heads.",
+  "setup": "The intervention is learned from TruthfulQA and baked into the weights. The ITI code is in the honest_llama repository. A 0.14 MB activation-difference file loads with pyvene.",
+  "evidence": "The paper reports that ITI raises Alpaca's TruthfulQA truthfulness from 32.5% to 65.1%. This model card gives no metrics of its own.",
+  "limitation": "Learned on TruthfulQA, so it may not transfer. The paper reports a truthfulness and helpfulness trade-off. The 70B version was not released.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/likenneth/honest_llama2_chat_7B",
+    "Weights": "https://huggingface.co/likenneth/honest_llama2_chat_7B",
+    "Code": "https://github.com/likenneth/honest_llama",
+    "Paper": "https://arxiv.org/abs/2306.03341"
+  },
+  "details": {
+    "site": "attn-z",
+    "layers": "selected heads",
+    "variants": 1,
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 2 7B Chat",
+      "provider": "Meta",
+      "version": "2",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-2-7b-chat-hf"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Kenneth Li",
+      "Oam Patel",
+      "Fernanda Viégas",
+      "Hanspeter Pfister",
+      "Martin Wattenberg"
+    ],
+    "published": "2023-06-06",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

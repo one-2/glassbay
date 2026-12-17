@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "geometry-of-truth",
+  "name": "Geometry of Truth probes",
+  "kind": "probe",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 13000000000,
+  "base_model": "meta-llama/Llama-2-13b-hf",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-2-13b-hf",
+  "license": null,
+  "tags": [
+    "truth",
+    "linear probes",
+    "datasets",
+    "causal intervention"
+  ],
+  "behavior": "Code, datasets and notebooks that train probes for true or false statements on LLaMA activations and test generalisation and causal interventions.",
+  "setup": "A script generates activations for chosen layers and datasets, for example llama-2-13b with layers 8, 10 and 12 on cities and neg_cities. Notebooks cover probe generalisation and interventions. An online data explorer is linked.",
+  "evidence": "The abstract reports clear linear structure in visualisations, probe transfer between datasets and causal interventions that flip true and false treatment.",
+  "limitation": "The repository has no licence file and does not ship weights or probes. It needs separate LLaMA weights. The README shows only llama-2-13b.",
+  "links": {
+    "Code": "https://github.com/saprmarks/geometry-of-truth",
+    "Paper": "https://arxiv.org/abs/2310.06824",
+    "Project": "https://saprmarks.github.io/geometry-of-truth/dataexplorer"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "model-dependent",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 2 13B",
+      "provider": "Meta",
+      "version": "2",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-2-13b-hf"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Samuel Marks",
+      "Max Tegmark"
+    ],
+    "published": "2023-10-10",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "eleutherai-sae-llama-3-8b-32x",
+  "name": "EleutherAI Llama 3 8B residual SAEs (32x)",
+  "kind": "sae",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": "meta-llama/Meta-Llama-3-8B",
+  "base_model_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B",
+  "license": "mit",
+  "tags": [
+    "sparse autoencoder",
+    "TopK",
+    "Llama 3",
+    "EleutherAI"
+  ],
+  "behavior": "Sparse autoencoders on the residual stream of Llama 3 8B, one for each layer from 0 to 30 plus the embedding output.",
+  "setup": "Trained on the RedPajama 1T sample. The layer 10 config has expansion factor 32 (131,072 latents), k = 192 and d_in 4096. Load with the EleutherAI sparsify library.",
+  "evidence": "The model card gives the model and the corpus. It reports no fidelity metrics. The repository holds 66 files (observed on 2026-12-17).",
+  "limitation": "No reconstruction or downstream metrics on the card. Covers the base model only. I read the config of layer 10 only and assume the others match.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/EleutherAI/sae-llama-3-8b-32x",
+    "Weights": "https://huggingface.co/EleutherAI/sae-llama-3-8b-32x",
+    "Code": "https://github.com/EleutherAI/sparsify"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "0-30",
+    "variants": 32,
+    "width": 131072,
+    "library": "sparsify",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3 8B",
+      "provider": "Meta",
+      "version": "3",
+      "weights": "open",
+      "hf_id": "meta-llama/Meta-Llama-3-8B"
+    }
+  ],
+  "source": {
+    "organisation": "EleutherAI",
+    "publication": "unknown"
+  },
+  "checked": "2026-12-17"
+}
