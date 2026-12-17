@@ -778,6 +778,46 @@ class ArxivCitations(unittest.TestCase):
         self.assertFalse(missing, "arXiv ids with no checked title: %s" % sorted(missing))
 
 
+class WhatsNew(unittest.TestCase):
+    """GB 163: the what's-new page and the JSON and Atom feeds."""
+
+    entry = {"id": "a&b", "name": "<Tag> & Co", "added": "2026-12-01", "checked": "2026-12-02", "links": {"Code": "https://x.test/?a=1&b=2"}}
+
+    def test_changes(self):
+        import build
+        self.assertEqual(build.changes({}), [])  # empty input
+        self.assertEqual(build.changes({"evals": []}), [])  # zero entries
+        same = {**self.entry, "checked": "2026-12-01", "links": {}}
+        self.assertEqual([(c["kind"], c["source"]) for c in build.changes({"evals": [same]})], [("added", None)])  # checked equals added: one change
+        self.assertEqual([c["kind"] for c in build.changes({"evals": [self.entry]})], ["checked", "added"])  # newest first
+        self.assertEqual(build.changes({"evals": [{**self.entry, "added": None, "checked": None}]}), [])  # missing dates
+
+    def test_special_characters(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            shown = {"evals": [self.entry]}
+            build.write_feeds(out, shown)
+            import xml.dom.minidom
+            xml.dom.minidom.parse(str(out / "feed.xml"))  # well formed with < and & in text and URLs
+            self.assertEqual(len(json.loads((out / "feed.json").read_text())["items"]), 2)
+            body = build.whatsnew_body(shown, {"evals": {"title": "Evals"}})
+            self.assertIn("&lt;Tag&gt; &amp; Co", body)
+            self.assertNotIn("<Tag>", body)
+            build.write_feeds(out, {})  # zero changes
+            self.assertEqual(json.loads((out / "feed.json").read_text())["items"], [])
+            xml.dom.minidom.parse(str(out / "feed.xml"))
+
+    def test_built_site(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            page = (out / "whatsnew.html").read_text()
+            self.assertNotIn("{{", page)
+            self.assertIn('href="feed.xml"', page)
+            self.assertTrue((out / "feed.json").exists() and (out / "feed.xml").exists())
+
 class ImportModelorgs(unittest.TestCase):
     """scripts/import_modelorgs.py converts Model Organism Zoo cards. Every claim stays as the card states it."""
     TOPICS = {"groups": [{"name": "Emergent misalignment", "tags": ["emergent misalignment"]}, {"name": "Training methods", "tags": ["fine-tuning"]}]}
@@ -822,3 +862,20 @@ class ImportModelorgs(unittest.TestCase):
             (zoo / "cards/broken.json").write_text('{"id": "broken"')
             with self.assertRaisesRegex(SystemExit, "broken.json"):
                 import_modelorgs.main(zoo, "a" * 40, out)
+
+
+class WhatsNewCap(unittest.TestCase):
+    entry = WhatsNew.entry
+
+    def test_bulk_import_is_capped(self):
+        import build
+        bulk = [{**self.entry, "id": f"m{i}", "checked": None} for i in range(build.LATEST + 5)]
+        shown = {"evals": bulk}
+        with tempfile.TemporaryDirectory() as folder:
+            build.write_feeds(Path(folder), shown)
+            items = json.loads((Path(folder) / "feed.json").read_text())["items"]
+            self.assertEqual(len(items), build.LATEST + 1)  # latest N and one summary item
+            self.assertIn("5 more changes", items[0]["title"] + items[-1]["title"])
+        body = build.whatsnew_body(shown, {"evals": {"title": "Evals"}})
+        self.assertEqual(body.count("added: <a"), build.LATEST)
+        self.assertIn("and 5 more changes", body)

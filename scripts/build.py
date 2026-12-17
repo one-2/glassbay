@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 import shutil
+from collections import Counter
 from xml.sax.saxutils import escape
 
 import hf_cards
@@ -18,7 +19,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -67,6 +68,69 @@ def render_header(groups):
         if not groups.get(catalog):
             text = re.sub(rf'^ *<a href="{page}">[^\n]*\n', "", text, flags=re.M)
     return text
+
+
+SOURCE_KEYS = ("Paper", "Source", "Code", "Project", "Hugging Face", "Dataset", "Weights")
+
+
+def changes(shown):
+    """One change per entry date: "added" on the added date, "checked" on the checked date when it differs. Newest first."""
+    out = []
+    for catalog, group in shown.items():
+        for e in group:
+            link = next((e["links"][k] for k in SOURCE_KEYS if e["links"].get(k)), None)
+            for kind in ("added", "checked"):
+                if e.get(kind) and (kind == "added" or e[kind] != e.get("added")):
+                    out.append({"date": e[kind], "kind": kind, "catalog": catalog, "id": e["id"], "name": e["name"], "source": link})
+    return sorted(out, key=lambda c: (c["date"], c["kind"], c["catalog"], c["id"]), reverse=True)
+
+
+LATEST = 10  # Changes shown per catalogue on the page and in the feeds. A bulk import (2,475 model organisms) must not flood them.
+
+
+def latest(log, catalog):
+    """The newest LATEST changes of one catalogue, and the number of changes left out."""
+    own = [c for c in log if c["catalog"] == catalog]
+    return own[:LATEST], max(len(own) - LATEST, 0)
+
+
+def whatsnew_body(shown, spec_of):
+    """The body of whatsnew.html: changes per day, then the latest 10 changes of each catalogue. Every row links the entry page and its source."""
+    row = lambda c: (f'<li>{c["date"]} {c["kind"]}: <a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>'
+                     + (f' (<a href="{escape(c["source"], {chr(34): "&quot;"})}">source</a>)' if c["source"] else "") + "</li>")
+    log = changes(shown)
+    days = Counter(c["date"] for c in log)
+    html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(f"      <li>{d}: {n}</li>\n" for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
+    for catalog in shown:
+        top, more = latest(log, catalog)
+        if top:
+            html += (f'    <h2>{escape(spec_of[catalog]["title"])}</h2>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
+                     + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
+    return html
+
+
+def write_feeds(out, shown):
+    """feed.json (JSON Feed 1.1) and feed.xml (Atom): the latest LATEST changes of each catalogue, and one summary item for a catalogue with more."""
+    log, extra = [], []
+    for catalog in shown:
+        top, more = latest(changes(shown), catalog)
+        log += top
+        if more:
+            extra.append({"date": top[0]["date"], "kind": "summary", "catalog": catalog, "id": "", "name": f"{more:,} more changes in {catalog}", "source": None})
+    log = sorted(log + extra, key=lambda c: c["date"], reverse=True)
+    url = lambda c: f"{SITE}entry.html?c={c['catalog']}&id={c['id']}" if c["id"] else SITE + PAGE_OF[c["catalog"]]
+    stamp = lambda c: c["date"] + "T00:00:00Z"
+    title, home = "GlassBay: what's new", SITE + "whatsnew.html"
+    items = [{"id": f"{url(c)}#{c['kind']}-{c['date']}", "url": url(c), "title": c["name"] if c["kind"] == "summary" else f"{c['kind'].capitalize()}: {c['name']}", "date_published": stamp(c),
+              **({"external_url": c["source"]} if c["source"] else {})} for c in log]
+    (out / "feed.json").write_text(json.dumps({"version": "https://jsonfeed.org/version/1.1", "title": title, "home_page_url": home, "feed_url": SITE + "feed.json", "items": items},
+                                              ensure_ascii=False, indent=1))
+    entries_xml = "".join(
+        f'<entry><id>{escape(i["id"])}</id><title>{escape(i["title"])}</title><updated>{i["date_published"]}</updated><link href="{escape(i["url"])}"/>'
+        + (f'<link rel="related" href="{escape(i["external_url"])}"/>' if "external_url" in i else "") + "</entry>\n" for i in items)
+    updated = items[0]["date_published"] if items else "1970-01-01T00:00:00Z"
+    (out / "feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><id>{SITE}feed.xml</id><title>{escape(title)}</title>'
+                                  f'<updated>{updated}</updated><link rel="self" href="{SITE}feed.xml"/><link href="{home}"/>\n{entries_xml}</feed>\n')
 
 
 def social_tags(name, text):
@@ -120,7 +184,7 @@ def write_data(out, shown, scores, spec_of):
 
 
 # Local files that pages and scripts load by name. Each reference gets ?v=<build id>.
-VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|catalogs\.json|popularity\.json)(?=["'])""")
+VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|catalogs\.json|popularity\.json|feed\.json)(?=["'])""")
 
 
 def build_id(out):
@@ -159,6 +223,8 @@ def build(out=ROOT / "_site"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
             text = catalog_page(name) if name in CATALOG_PAGES else (ROOT / name).read_text()
+            if name == "whatsnew.html":
+                text = text.replace("{{BODY}}", whatsnew_body(shown, SPEC["catalogs"]))
             if name == "index.html":
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
@@ -175,11 +241,12 @@ def build(out=ROOT / "_site"):
     write_data(out, shown, scores, SPEC["catalogs"])
     (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"]), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
+    write_feeds(out, shown)
     hf_cards.write(shown, scores, out)
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "results.html", "map.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, "results.html", "whatsnew.html", "map.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
