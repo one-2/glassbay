@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "solaiman-social-impact-generative-ai",
+  "name": "Evaluating the social impact of generative AI systems in systems and society",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "social impact",
+    "generative ai",
+    "evaluation",
+    "harms"
+  ],
+  "behavior": "A framework of social impact categories for generative AI systems, split by what an evaluator can test on the base system and what needs the wider social context.",
+  "setup": "7 base-system categories (context-independent) and 5 categories of the broader societal context. 31 authors.",
+  "evidence": "From the abstract (v1 2023-06-09).",
+  "limitation": "The abstract gives no subcategory count. The arXiv page says v1 has no licence because arXiv administrators withdrew the version. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2306.05949"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "systemic",
+      "misuse",
+      "accident"
+    ],
+    "top_level_categories": 2,
+    "levels": 2,
+    "derivation": "literature-review",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Irene Solaiman",
+      "Zeerak Talat",
+      "William Agnew",
+      "Lama Ahmad",
+      "Dylan Baker",
+      "Su Lin Blodgett",
+      "Hal Daumé III",
+      "Jesse Dodge",
+      "Ellie Evans",
+      "Sara Hooker",
+      "Yacine Jernite",
+      "Sasha Luccioni",
+      "Margaret Mitchell",
+      "Jessica Newman",
+      "Andrew Strait"
+    ],
+    "published": "2023-06-09",
+    "publication": "preprint"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "nist-ai-rmf-1-0",
+  "name": "NIST AI Risk Management Framework 1.0 (AI 100-1)",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "nist",
+    "risk management",
+    "govern map measure manage",
+    "voluntary framework"
+  ],
+  "behavior": "A voluntary framework that helps organisations manage AI risks and build trustworthiness into the design, development, use and evaluation of AI systems. It is a risk management process, not a classification of risks.",
+  "setup": "Four functions: Govern, Map, Measure and Manage. Companion documents on the NIST page: AI RMF Playbook, Roadmap, Crosswalk and Perspectives.",
+  "evidence": "From the NIST AI RMF landing page. The page says the framework appeared in early 2023 and shows a related news item dated 2023-01-26.",
+  "limitation": "I could not read the PDF (no text extractor in my environment). I did not check the categories under each function, the trustworthiness characteristics or the licence terms.",
+  "links": {
+    "Source": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "Paper": "https://doi.org/10.6028/NIST.AI.100-1"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "all"
+    ],
+    "top_level_categories": 4,
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "report"
+  },
+  "source": {
+    "organisation": "NIST",
+    "publication": "report"
+  }
+}

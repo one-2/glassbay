@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "kasirzadeh-decisive-accumulative-ai-risk",
+  "name": "Two types of AI existential risk: decisive and accumulative",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "existential risk",
+    "decisive",
+    "accumulative",
+    "systems analysis"
+  ],
+  "behavior": "A pair of threat models for AI existential risk. The decisive model centres on sudden events such as an uncontrollable superintelligence. The accumulative model holds that interconnected smaller harms build up and erode societal resilience until a trigger causes irreversible collapse.",
+  "setup": "Two pathways. The author uses systems analysis to examine the assumptions that separate them.",
+  "evidence": "From the abstract (v1 2024-01-15). The abstract gives no counts of categories.",
+  "limitation": "A conceptual argument. I read the abstract only and did not check whether the paper tests the pathways empirically.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2401.07836"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "systemic",
+      "misalignment"
+    ],
+    "top_level_categories": 2,
+    "levels": 1,
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Atoosa Kasirzadeh"
+    ],
+    "published": "2024-01-15",
+    "publication": "preprint"
+  }
+}
