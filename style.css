@@ -788,3 +788,5 @@ select { background: var(--surface); color: var(--ink); }
 /* GB 231: four columns on the home catalogue section (three groups plus Meta-analysis). One column under 900px. */
 .home .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2.5vw, 2rem); }
 @media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
+/* GB 223: the button under a catalogue list that draws the next 100 tiles. */
+.show-more:not([hidden]) { display: block; margin: 1.25rem auto 0; }
