@@ -341,8 +341,8 @@ function saturationOf(scores) {
     const section = el('section', null, 'results-section');
     const papersOf = list => new Set(list.map(r => r.source.url)).size;
     section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
-    const warn = el('p', 'Our paper parser is very unreliable. These numbers are probably wrong. ', 'results-warning');
-    const warnLink = el('a', 'We plan to fix this'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
+    const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
+    const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
     warn.append(warnLink);
     section.append(warn);
     const sat = saturationOf(scores);
@@ -419,7 +419,7 @@ function saturationOf(scores) {
     const scores = results[catalog + '/' + entry.id] || [];
     if (scores.length) {
       const chip = el('span', scores.length + (scores.length === 1 ? ' result' : ' results'), 'result-chip');
-      chip.title = 'Our paper parser is very unreliable. These numbers are probably wrong.';
+      chip.title = 'The paper parser is unreliable and these numbers are probably wrong.';
       head.append(chip);
     }
 
@@ -487,7 +487,7 @@ function saturationOf(scores) {
       const group = el('div', null, field);
       group.append(el('dt', name), el('dd', entry[field]));
       if (field === 'evidence' && /\d+(\.\d+)?\s?%|\b0\.\d{2,}\b/.test(entry.evidence || '')) {
-        const warn = el('p', 'Numbers in this evidence were read from a paper or model card. They are not checked against the source. ', 'results-warning');
+        const warn = el('p', 'A parser read the numbers in this evidence from a paper or model card. Nobody has checked them against the source. ', 'results-warning');
         const warnLink = el('a', 'Tracked in issue 56'); warnLink.href = 'https://github.com/one-2/glassbay/issues/56';
         warn.append(warnLink);
         group.querySelector('dd').append(warn);
@@ -582,6 +582,8 @@ function saturationOf(scores) {
     if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
+    // GB 188 mock: entries with no sample data in community-mock.json show nothing.
+    if (full) fetch('community-mock.json').then(r => r.ok ? r.json() : {}).then(m => m[catalog + '/' + entry.id] && import('./community.js').then(c => article.append(c.community(m[catalog + '/' + entry.id])))).catch(() => {});
     return article;
   }
 
@@ -604,7 +606,7 @@ function saturationOf(scores) {
           li.append(a, ' ', el('span', map.catalogues[l.catalog].title + ' · ' + (l.basis === 'field' ? '' : 'inferred · ') + l.why, 'map-why'));
           ul.append(li);
         }
-      } catch (err) { note.textContent = 'Related entries did not load (' + err.message + ').'; }
+      } catch (err) { note.textContent = 'Related entries failed to load (' + err.message + ').'; }
     });
     return box;
   }
@@ -825,9 +827,6 @@ function saturationOf(scores) {
   if (!entryPage && window.Export) {
     const head = document.querySelector('.results-head');
     exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog, allText: 'All in this catalogue' });
-    const link = el('a', 'Results table', 'results-link');
-    link.href = 'results.html';
-    head.append(link);
   }
 
   function render(controls = true) {
@@ -844,7 +843,7 @@ function saturationOf(scores) {
     if (exporter) exporter.update();
     const out = $('catalog-results');
     out.replaceChildren();
-    if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. See docs/catalogs.md to add one.', 'behavior'));
+    if (!shown.length) out.append(el('p', all.length ? 'No results match these filters.' : 'No entries yet. docs/catalogs.md explains how to add one.', 'behavior'));
     for (const entry of shown) out.append(card(entry));
     clampTags(out);
     state.params = useParams ? slider.get() : '';

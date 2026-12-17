@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "nist-sp-1270-bias-in-ai",
+  "name": "NIST SP 1270: identifying and managing bias in AI",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "nist",
+    "bias",
+    "harm",
+    "standards"
+  ],
+  "behavior": "A NIST publication on identifying and managing bias in AI. It says bias appears throughout technology processes and can cause harm even when unintended.",
+  "setup": "6 authors. The page says to read it with the NIST AI Series, which began in January 2023.",
+  "evidence": "From the NIST publication page. Published 2022-03-15; the page was last updated 2023-03-13.",
+  "limitation": "I read the NIST abstract page only. I did not read the report, so I did not check its categories of bias or any counts.",
+  "links": {
+    "Source": "https://www.nist.gov/publications/towards-standard-identifying-and-managing-bias-artificial-intelligence",
+    "Paper": "https://doi.org/10.6028/NIST.SP.1270"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "accident",
+      "systemic"
+    ],
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "report"
+  },
+  "source": {
+    "authors": [
+      "Reva Schwartz",
+      "Apostol Vassilev",
+      "Kristen K. Greene",
+      "Lori Perine",
+      "Andrew Burt",
+      "Patrick Hall"
+    ],
+    "organisation": "NIST",
+    "published": "2022-03-15",
+    "publication": "report"
+  }
+}

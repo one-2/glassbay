@@ -598,7 +598,7 @@ class SiteCatalogues(unittest.TestCase):
                 # A catalogue with no candidates shows nothing, not "0 unchecked".
                 self.assertEqual(match[1], f" + {len(group):,} unchecked" if group else "", name)
             self.assertNotIn("{{", index)
-            self.assertIn("Plans. None of these exists yet.", index)
+            self.assertIn("Not built yet.", index)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -615,10 +615,9 @@ class SiteCatalogues(unittest.TestCase):
             self.assertNotIn("modelcards", data["spec"])
             self.assertFalse((out / "cards" / "modelcards").exists())
 
-    def test_pages_link_to_the_results_table(self):
-        for name in ("index", "entry"):
-            self.assertIn('href="results.html"', (ROOT / f"{name}.html").read_text(), name)
-        self.assertIn("link.href = 'results.html'", (ROOT / "catalogs.js").read_text())
+    def test_pages_do_not_link_to_the_results_table(self):
+        self.assertNotIn("results.html", (ROOT / "entry.html").read_text())
+        self.assertNotIn("results.html", (ROOT / "catalogs.js").read_text())
 
 
 class SplitData(unittest.TestCase):
@@ -754,12 +753,19 @@ class SharedHeader(unittest.TestCase):
         full = build.render_header(groups)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        self.assertIn('href="results.html"', full)  # Results is not a catalogue, so it stays when a catalogue is empty
+        self.assertNotIn("results.html", full)  # GB 193: the Results table is hidden
         empty = build.render_header({**groups, "environments": []})
         self.assertNotIn("environments.html", empty)
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
         self.assertIn("evals.html", empty)
-        self.assertIn("results.html", empty)
+
+    def test_home_hides_results_and_trims_the_box_row(self):
+        index = (ROOT / "index.html").read_text()
+        self.assertNotIn("results.html", index)
+        self.assertEqual(index.count('class="results-link"'), 1)
+        self.assertIn('<meta name="robots" content="noindex">', (ROOT / "results.html").read_text())
+        self.assertIn("prefers-reduced-motion", index)
+        self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
 
     def test_pages_have_skip_link_canonical_and_og(self):
         import build

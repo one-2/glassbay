@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "cset-aiid-harm-taxonomy",
+  "name": "CSET AI harm taxonomy for the AI Incident Database (CSETv1)",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "cset",
+    "ai incident database",
+    "harm",
+    "annotation"
+  ],
+  "behavior": "A taxonomy that characterises the harms, entities and technologies in AI incidents and the circumstances in which they occurred. It defines AI harm by four required elements.",
+  "setup": "The four elements: an entity that experienced a harm event or harm issue that can be linked directly to a consequence of the behaviour of an AI system. The page charts 12 questions. CSET annotators classify each incident independently in pairs and peer review the annotations. 2022-06 to 2024-06: nearly 300 incidents annotated, per the repository.",
+  "evidence": "From the AI Incident Database taxonomy page and the CSET repository page. Annotation has stopped, per the repository.",
+  "limitation": "Neither page states a licence or a field count. The field schema is in a PDF in the repository that I did not read.",
+  "links": {
+    "Source": "https://incidentdatabase.ai/taxonomy/csetv1/",
+    "Code": "https://github.com/georgetown-cset/CSET-AIID-harm-taxonomy"
+  },
+  "details": {
+    "structure": "matrix",
+    "scope": [
+      "accident",
+      "systemic"
+    ],
+    "derivation": "empirical",
+    "machine_readable": "unknown",
+    "format": "web-page"
+  },
+  "source": {
+    "organisation": "Center for Security and Emerging Technology",
+    "publication": "report"
+  }
+}
