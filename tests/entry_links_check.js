@@ -20,3 +20,20 @@ assert.strictEqual(context.paperFromTag({...tagged, limitation: undefined}), fal
 assert.strictEqual(context.paperFromTag({}), false);
 assert.strictEqual(context.paperFromTag(null), false);
 assert.strictEqual(context.paperFromTag({tier: 'candidate', links: {Paper: ''}, limitation: tagged.limitation}), false);   // empty Paper link
+
+// relatedOf (GB 175)
+const related = (map, c, id, max) => JSON.parse(JSON.stringify(context.relatedOf(map, c, id, max))).map(l => l.catalog + '/' + l.id);
+const L = (id, basis = 'field') => ({id, name: id, basis, why: 'w'});
+const map = {groups: [{key: '7.1', name: 'G', links: {incidents: [L('i9', 'keyword')]}, risks: [
+  {kind: 'deception', links: {evals: [L('e1'), L('e2')], guardrails: [L('g1'), L('g2', 'keyword')], incidents: [L('i1')]}},
+  {kind: 'other', links: {evals: [L('e3')], mitigations: [L('m1')]}}]}]};
+assert.deepStrictEqual(related(map, 'evals', 'e1'), ['guardrails/g1', 'incidents/i1', 'guardrails/g2']);   // field links first, same catalogue left out, group row not used (e1 is not in it)
+assert.deepStrictEqual(related(map, 'evals', 'e1', 2), ['guardrails/g1', 'incidents/i1']);
+assert.deepStrictEqual(related(map, 'evals', 'e1', 0), []);   // zero count
+assert.deepStrictEqual(related(map, 'evals', 'zz'), []);   // entry not in the map
+assert.deepStrictEqual(related({}, 'evals', 'e1'), []);   // empty map
+assert.deepStrictEqual(related(null, 'evals', 'e1'), []);
+assert.deepStrictEqual(related({groups: [{risks: [{links: null}]}]}, 'evals', 'e1'), []);   // malformed
+assert.deepStrictEqual(related({groups: [{risks: [{links: {evals: [L('e1')], guardrails: 'x'}}]}]}, 'evals', 'e1').length, 0);   // links not a list
+assert.deepStrictEqual(related({groups: [{risks: [{links: {evals: [L('e1')], guardrails: [L('</script>')]}}]}]}, 'evals', 'e1'), ['guardrails/</script>']);   // special tokens stay plain text
+assert.deepStrictEqual(related({groups: [{links: {incidents: [L('i9', 'keyword')], taxonomies: [L('t1', 'scope')]}, risks: []}]}, 'incidents', 'i9'), ['taxonomies/t1']);   // group-level link
