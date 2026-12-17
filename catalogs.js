@@ -80,7 +80,7 @@ function saturationOf(scores) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -258,7 +258,17 @@ function saturationOf(scores) {
   };
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
+  // GB 206: swarm filters. Agents uses count buckets; an entry with a range matches each bucket the range overlaps.
+  const AGENT_BUCKETS = [['2 to 5', 2, 5], ['6 to 20', 6, 20], ['21 to 100', 21, 100], ['Over 100', 101, Infinity]];
+  const agentBuckets = e => {
+    const a = e.swarm && e.swarm.agents;
+    if (a == null) return [];
+    const lo = typeof a === 'number' ? a : a.min, hi = typeof a === 'number' ? a : a.max;
+    return AGENT_BUCKETS.filter(([, from, to]) => hi >= from && lo <= to).map(b => b[0]);
+  };
   const FILTERS = {
+    agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
+    relationship: facet('relationship', 'Relationship', 'c-topic', e => e.swarm && e.swarm.objectives && e.swarm.objectives !== 'unknown' ? [e.swarm.objectives] : [], ['cooperative', 'competitive', 'mixed-motive']),
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
@@ -274,7 +284,7 @@ function saturationOf(scores) {
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
     oversight: facet('oversight', 'Oversight', 'c-topic', e => e.details.oversight ? [e.details.oversight] : [], ((spec[catalog].fields || {}).oversight || {}).values)
   };
-  const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
+  const ORDER = ['tier', 'type', 'kind', 'agents', 'relationship', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
   const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);

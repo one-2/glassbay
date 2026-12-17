@@ -1338,7 +1338,9 @@
       "filters": [
         "kind",
         "type",
-        "subject"
+        "subject",
+        "agents",
+        "relationship"
       ],
       "entry_fields": [
         "license",
