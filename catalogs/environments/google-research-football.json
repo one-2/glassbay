@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "google-research-football",
+  "name": "Google Research Football",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "football",
+    "reinforcement learning",
+    "multi-agent",
+    "physics simulation"
+  ],
+  "behavior": "Provides a physics-based 3D football simulator in which reinforcement learning agents learn to play, with multi-agent and multiplayer setups.",
+  "setup": "The paper defines three full-game benchmark scenarios of differing difficulty and a set of simpler Football Academy scenarios. Players can be agents, external bots, gamepad or keyboard players. The engine is C++ with a Python interface.",
+  "evidence": "The paper (2019-07-25, checked 2026-12-17) reports baseline results for IMPALA, PPO and Ape-X DQN on the benchmark scenarios.",
+  "limitation": "The owner archived the repository on 2026-08-19 and it is read-only. The repository gives no scenario count. Agents are reinforcement learning agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1907.11180",
+    "Code": "https://github.com/google-research/football"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "gym-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "optional",
+    "languages": [
+      "C++",
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Karol Kurach",
+      "Anton Raichuk",
+      "Piotr Stańczyk",
+      "Michał Zając",
+      "Olivier Bachem",
+      "Lasse Espeholt",
+      "Carlos Riquelme",
+      "Damien Vincent",
+      "Marcin Michalski",
+      "Olivier Bousquet",
+      "Sylvain Gelly"
+    ],
+    "organisation": "Google Brain",
+    "published": "2019-07-25",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
