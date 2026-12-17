@@ -344,7 +344,8 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 }
 .hero-text { padding-bottom: clamp(2rem, 5vw, 4rem); }
 .hero h1 { font: 400 clamp(3.1rem, 8.4vw, 7rem)/.92 var(--serif); letter-spacing: -.035em; font-variation-settings: "opsz" 144; }
-.lede { max-width: 46ch; margin: 1.75rem 0 0; font-size: clamp(1rem, 1.5vw, 1.15rem); color: var(--forest-muted); }
+.quote { max-width: 46ch; margin: 1.75rem 0 0; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--accent); }
+.quote p { margin: 0; font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.3; font-style: italic; color: var(--forest-ink); }
 .eyebrow { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin: 2rem 0 0; }
 .quiet { font-size: .95rem; color: var(--forest-ink); }
@@ -783,5 +784,9 @@ select { background: var(--surface); color: var(--ink); }
   .top header .menu[open] { flex-basis: 100%; }
   .top header .menu-list a { padding: .45rem 0; }
 }
+
+/* GB 231: four columns on the home catalogue section (three groups plus Meta-analysis). One column under 900px. */
+.home .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2.5vw, 2rem); }
+@media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
 /* GB 223: the button under a catalogue list that draws the next 100 tiles. */
 .show-more:not([hidden]) { display: block; margin: 1.25rem auto 0; }
