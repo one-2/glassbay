@@ -41,7 +41,17 @@
     "third_party_testing": "named-external",
     "pages": 120,
     "card_version": "May 2025",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "cybench",
+        "section": "7.4.1 Cyber evaluation suite and 7.4.7 Cybench Details"
+      },
+      {
+        "id": "strong-reject",
+        "section": "2.7 StrongREJECT for jailbreak resistance"
+      }
+    ]
   },
   "subjects": [
     {
