@@ -795,4 +795,4 @@ select { background: var(--surface); color: var(--ink); }
 .hub section ul { list-style: none; padding: 0; margin: 0; }
 .hub section li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding: .3rem 0; font-size: .85rem; }
 .hub section li span { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
-@media (max-width: 699px) { .hub-grid { grid-template-columns: 1fr; } }
+@media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
