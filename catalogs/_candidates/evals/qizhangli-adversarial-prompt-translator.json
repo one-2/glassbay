@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo and arXiv paper are publicly available (usable). The code provides a harness to generate and evaluate red-team/jailbreak prompts against LLMs, fitting the safety evaluation scope (useful). The repository is explicitly the authors' own release of their method (original). It is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "qizhangli-adversarial-prompt-translator",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/qizhangli/Adversarial-Prompt-Translator",
+    "Paper": "https://arxiv.org/abs/2410.11317"
+  },
+  "name": "qizhangli/Adversarial-Prompt-Translator",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a bias evaluation framework for masked language models, making it useful for alignment research. The paper itself serves as the public release of the evaluation prompts and methodology, satisfying usability and credibility. It is the authors' own work, not a mirror or copy…",
+  "catalog": "evals",
+  "details": {},
+  "id": "gendered-mental-health-stigma-in-masked-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2210.15144"
+  },
+  "name": "Gendered Mental Health Stigma in Masked Language Models",
+  "source": {
+    "published": "2022-10-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

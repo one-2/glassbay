@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly accessible (usable), explicitly lists and hierarchizes 9 agent-specific risks across 5 domains (useful), is authored and submitted by the researchers themselves (original), and is a peer-reviewed arXiv preprint (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "securing-agentic-ai-a-comprehensive-threat-model-and-mitigation-framework-for-ge",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.19956"
+  },
+  "name": "Securing Agentic AI: A Comprehensive Threat Model and Mitigation Framework for Generative AI Agents",
+  "source": {
+    "published": "2025-04-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

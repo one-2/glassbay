@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it describes a runtime detection framework (ConfLens/DACS) targeting shortcut reasoning and premature answer commitment during generation; original is true because the arXiv page is…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "when-confidence-rises-too-early-detecting-shortcut-reasoning-via-premature-answe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.35074"
+  },
+  "name": "When Confidence Rises Too Early: Detecting Shortcut Reasoning via Premature Answer Commitment",
+  "source": {
+    "published": "2026-09-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and jailbreak prompt data (usable); its main purpose is to test and discover LLM jailbreak vulnerabilities, providing safety-relevant prompts for evaluation (useful); it is the authors' own release and not a mirror or variant of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "rainjamesy-fuzzllm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/RainJamesY/FuzzLLM",
+    "Paper": "https://arxiv.org/abs/2309.05274"
+  },
+  "name": "RainJamesY/FuzzLLM",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

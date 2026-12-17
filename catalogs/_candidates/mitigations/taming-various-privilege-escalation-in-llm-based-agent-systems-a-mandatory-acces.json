@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the framework in sufficient detail; useful is true because it targets privilege escalation in LLM-based agents and acts at runtime via monitoring and policy enforcement; original is true because it is the authors' own…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "taming-various-privilege-escalation-in-llm-based-agent-systems-a-mandatory-acces",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.11893"
+  },
+  "name": "Taming Various Privilege Escalation in LLM-Based Agent Systems: A Mandatory Access Control Framework",
+  "source": {
+    "published": "2026-01-17"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

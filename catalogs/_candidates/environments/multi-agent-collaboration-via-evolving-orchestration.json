@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly links to public code; useful is yes because it describes a puppeteer-style paradigm for running several LLM agents together in a collaborative setting; original is yes because the authors state 'our code' and it is not a variant of a listed entry; credible…",
+  "catalog": "environments",
+  "details": {},
+  "id": "multi-agent-collaboration-via-evolving-orchestration",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.19591"
+  },
+  "name": "Multi-Agent Collaboration via Evolving Orchestration",
+  "source": {
+    "published": "2025-05-26"
+  },
+  "tags": [
+    "multi-agent"
+  ],
+  "tier": "candidate"
+}

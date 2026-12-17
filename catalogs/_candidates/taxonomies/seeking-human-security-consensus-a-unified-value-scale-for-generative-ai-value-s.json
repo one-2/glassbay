@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv preprint is publicly available (usable), explicitly develops a taxonomy of GenAI value safety risks for classification and discussion (useful), is authored by the listed researchers as their own work (original), and is backed by an arXiv paper from the authors (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "seeking-human-security-consensus-a-unified-value-scale-for-generative-ai-value-s",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.09112"
+  },
+  "name": "Seeking Human Security Consensus: A Unified Value Scale for Generative AI Value Safety",
+  "source": {
+    "published": "2026-01-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

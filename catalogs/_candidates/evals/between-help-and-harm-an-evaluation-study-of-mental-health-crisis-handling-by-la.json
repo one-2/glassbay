@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper describes a released dataset and evaluation protocol for LLMs (usable), focuses on safety/mental health crisis handling for language models (useful), is the authors' own release (original), and is an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "between-help-and-harm-an-evaluation-study-of-mental-health-crisis-handling-by-la",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.24857"
+  },
+  "name": "Between Help and Harm: An Evaluation Study of Mental Health Crisis Handling by Large Language Models",
+  "source": {
+    "published": "2026-06-11"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, explicitly designed as a safety benchmark for code generation and autonomous agent behaviour, authored by the same individual who published the linked arXiv paper, and the paper is by the dataset's creator.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "navneetsatyamkumar-re-auto-30k",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/navneetsatyamkumar/Re-Auto-30K",
+    "Paper": "https://arxiv.org/abs/2508.11824"
+  },
+  "name": "navneetsatyamkumar/Re-Auto-30K",
+  "source": {
+    "published": "2025-08-15"
+  },
+  "tags": [
+    "ai-safety",
+    "code-security",
+    "llm-evaluation",
+    "autonomous-agents",
+    "vulnerability-detection",
+    "cybersecurity"
+  ],
+  "tier": "candidate"
+}

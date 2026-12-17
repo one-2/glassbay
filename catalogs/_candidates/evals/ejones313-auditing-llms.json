@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo is publicly available with runnable code (usable), it provides an automated auditing framework for LLMs to measure safety-relevant behaviours like toxicity and prompt optimization (useful), it is the authors' own release rather than a mirror (original), and it is tied to a published ICML…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ejones313-auditing-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ejones313/auditing-llms"
+  },
+  "name": "ejones313/auditing-llms",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

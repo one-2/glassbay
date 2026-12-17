@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, it is a benchmark designed to measure AI compliance and rule-breaking under pressure (safety-relevant), it is the original release from trace-ai-labs, and it is supported by an arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "trace-ai-labs-pact",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/trace-ai-labs/pact",
+    "Paper": "https://arxiv.org/abs/2608.12323"
+  },
+  "name": "trace-ai-labs/pact",
+  "source": {
+    "published": "2026-08-01"
+  },
+  "tags": [
+    "safety",
+    "compliance",
+    "agents",
+    "multi-turn",
+    "benchmark",
+    "rule-following"
+  ],
+  "tier": "candidate"
+}

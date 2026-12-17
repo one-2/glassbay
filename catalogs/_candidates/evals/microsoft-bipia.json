@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and dataset are publicly available on GitHub (usable), it is a benchmark specifically designed to evaluate LLM robustness against indirect prompt injection attacks (useful), it is the original release by Microsoft (original), and it is accompanied by a peer-reviewed KDD 2025 paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "microsoft-bipia",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/microsoft/BIPIA",
+    "Paper": "https://arxiv.org/abs/2312.14197"
+  },
+  "name": "microsoft/BIPIA",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

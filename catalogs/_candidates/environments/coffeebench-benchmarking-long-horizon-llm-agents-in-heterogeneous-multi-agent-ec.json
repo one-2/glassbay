@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states 'we release our code and agent trajectories'; useful is yes because it runs six autonomous LLM agents negotiating and trading in a simulated economy, and notes misbehavior (circular trades/inflated prices); original is yes because the authors describe their own",
+  "catalog": "environments",
+  "details": {},
+  "id": "coffeebench-benchmarking-long-horizon-llm-agents-in-heterogeneous-multi-agent-ec",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.16613"
+  },
+  "name": "CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies",
+  "source": {
+    "published": "2026-06-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

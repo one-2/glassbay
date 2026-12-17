@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public with code and data, its purpose is measuring jailbreak success rates on GPT-4o's voice mode, it is the authors' own release, and it is accompanied by an arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "trustairlab-voicejailbreakattack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/TrustAIRLab/VoiceJailbreakAttack",
+    "Paper": "https://arxiv.org/abs/2405.19103"
+  },
+  "name": "TrustAIRLab/VoiceJailbreakAttack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper is publicly available on arXiv (usable), proposes a structured classification of agent security risks across perception, cognition, memory, and action modules with explicit failure modes (useful), is authored by the researchers themselves (original), and is a peer-reviewed arXiv preprint…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-survey-on-autonomy-induced-security-risks-in-large-model-based-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.23844"
+  },
+  "name": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+  "source": {
+    "published": "2025-06-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

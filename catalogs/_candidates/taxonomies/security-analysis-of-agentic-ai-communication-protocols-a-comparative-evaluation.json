@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly presents a 14-point vulnerability taxonomy for agentic AI communication protocols to classify security risks and failure modes (useful), is authored by the researchers who conducted the analysis (original), and is a peer-reviewed arXiv…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "security-analysis-of-agentic-ai-communication-protocols-a-comparative-evaluation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.03841"
+  },
+  "name": "Security Analysis of Agentic AI Communication Protocols: A Comparative Evaluation",
+  "source": {
+    "published": "2025-11-05"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

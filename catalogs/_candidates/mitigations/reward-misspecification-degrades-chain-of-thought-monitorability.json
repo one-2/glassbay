@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and describes a specific mitigation protocol (reward description training with input injection) targeting reward misspecification and unmonitorable chain-of-thought reasoning. The authors are the creators of the method and paper, and the paper itself serves as…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "reward-misspecification-degrades-chain-of-thought-monitorability",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.28303"
+  },
+  "name": "Reward Misspecification Degrades Chain-of-Thought Monitorability",
+  "source": {
+    "published": "2026-10-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

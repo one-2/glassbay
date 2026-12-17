@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a public benchmark dataset and evaluation protocol (usable), specifically designed to measure safety risks in text-to-audio-video models (useful), is authored and released by the paper's authors (original), and is supported by a peer-reviewed arXiv submission (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "av-safetybench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.06991"
+  },
+  "name": "AV-SafetyBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

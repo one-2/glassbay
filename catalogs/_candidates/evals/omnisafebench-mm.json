@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code and dataset are released; useful is yes because it is a jailbreak benchmark measuring harmfulness and intent alignment for MLLMs; original is yes because the authors describe it as their own release ('we introduce omnisafebench-mm')…",
+  "catalog": "evals",
+  "details": {},
+  "id": "omnisafebench-mm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.06589"
+  },
+  "name": "OmniSafeBench-MM",
+  "source": {
+    "published": "2025-12-06"
+  },
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

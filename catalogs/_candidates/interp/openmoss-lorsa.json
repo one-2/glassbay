@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly accessible with code and a linked arXiv paper, its purpose is explicitly LLM interpretability, it is the authors' own release rather than a mirror, and the presence of the arXiv preprint satisfies the credibility requirement.",
+  "catalog": "interp",
+  "details": {},
+  "id": "openmoss-lorsa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/OpenMOSS/Lorsa"
+  },
+  "name": "OpenMOSS/Lorsa",
+  "source": {
+    "published": "2024-12-12"
+  },
+  "tags": [
+    "language-models",
+    "low-rank-approximation",
+    "mechanistic-interpretability",
+    "sparse-attention"
+  ],
+  "tier": "candidate"
+}

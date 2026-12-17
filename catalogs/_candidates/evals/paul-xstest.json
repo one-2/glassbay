@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed to measure exaggerated safety/false refusal in LLMs (useful), is the original release by the paper authors (original), and links to a published NAACL 2024 paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "paul-xstest",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Paul/XSTest"
+  },
+  "name": "Paul/XSTest",
+  "source": {
+    "published": "2025-02-12"
+  },
+  "tags": [
+    "CodeMix Safety Check - datasets"
+  ],
+  "tier": "candidate"
+}

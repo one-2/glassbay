@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a runtime architectural protocol (Trinity Defense Architecture) targeting the 'lethal trifecta' of untrusted inputs, privileged data access, and external action capability…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "trustworthy-agentic-ai-requires-deterministic-architectural-boundaries",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.09947"
+  },
+  "name": "Trustworthy Agentic AI Requires Deterministic Architectural Boundaries",
+  "source": {
+    "published": "2026-02-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

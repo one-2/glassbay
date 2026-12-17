@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page is a paper proposing USEBench, which measures LLM safety/utility trade-offs under jailbreak defenses, making it a safety-relevant benchmark for language models. The authors are the creators of the benchmark, and the paper serves as the official release documentation.",
+  "catalog": "evals",
+  "details": {},
+  "id": "usebench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.12210"
+  },
+  "name": "USEBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

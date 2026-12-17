@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace, measures safety-relevant behaviours like deception and sandbagging for LLMs, is released by the named account jbloom-aisi, and comes from a recognized research group (AISI) without requiring a separate paper for credibility.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-llama-70b-sandbagging-result-black-and-white-box-14-2-25",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/llama_70b_sandbagging_result_black_and_white_box_14_2_25"
+  },
+  "name": "jbloom-aisi/llama_70b_sandbagging_result_black_and_white_box_14_2_25",
+  "source": {
+    "published": "2025-02-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

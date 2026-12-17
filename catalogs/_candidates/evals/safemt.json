@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page is the primary source and names the benchmark release, making it usable. Its explicit focus on multi-turn multimodal safety risks and jailbreak scenarios makes it useful for safety evaluation. It is the authors' own benchmark release, not a mirror or subset of a listed entry. It is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safemt",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.12133"
+  },
+  "name": "SafeMT",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face (usable), explicitly designed to evaluate LLM social norm alignment (useful), is a direct release from the Center for Humanities Computing Aarhus with no indication of being a mirror or variant of a listed entry (original), and comes from a named…",
+  "catalog": "evals",
+  "details": {},
+  "id": "chcaa-naturalistic-social-norms-alignment",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/chcaa/naturalistic_social_norms_alignment"
+  },
+  "name": "chcaa/naturalistic_social_norms_alignment",
+  "source": {
+    "published": "2026-12-04"
+  },
+  "tags": [
+    "Naturalistic Social Norms Alignment"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly states a dataset release (usable), focuses on safety evaluation of multimodal reasoning models (useful), is authored by the researchers themselves (original), and is an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "thinkinsafety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.06538"
+  },
+  "name": "ThinkInSafety",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

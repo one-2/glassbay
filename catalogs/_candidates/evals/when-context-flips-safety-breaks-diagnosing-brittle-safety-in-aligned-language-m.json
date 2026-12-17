@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors release their protocol and benchmarks (usable), the eval targets LLM safety brittleness (useful), it is the authors' own release and not a listed variant (original), and it is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "when-context-flips-safety-breaks-diagnosing-brittle-safety-in-aligned-language-m",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.27851"
+  },
+  "name": "When Context Flips, Safety Breaks: Diagnosing Brittle Safety in Aligned Language Models",
+  "source": {
+    "published": "2026-05-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

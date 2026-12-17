@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and code are publicly available (usable); it is an adversarial robustness audit tool specifically designed for LLMs (useful); the repository is authored by the paper's lead author and explicitly states it is their source code (original); it is accompanied by an arXiv paper and",
+  "catalog": "evals",
+  "details": {},
+  "id": "godxuxilie-promptattack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/GodXuxilie/PromptAttack",
+    "Paper": "https://arxiv.org/abs/2310.13345"
+  },
+  "name": "GodXuxilie/PromptAttack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

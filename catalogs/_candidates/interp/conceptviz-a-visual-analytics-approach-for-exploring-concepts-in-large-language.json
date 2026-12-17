@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "ConceptViz is a named-author paper whose public code lets researchers query SAE features by concept and check them through model behaviour, which counts as public code that reads language model internals.",
+  "catalog": "interp",
+  "details": {},
+  "id": "conceptviz-a-visual-analytics-approach-for-exploring-concepts-in-large-language",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.20376"
+  },
+  "name": "ConceptViz: A Visual Analytics Approach for Exploring Concepts in Large Language Models",
+  "source": {
+    "published": "2025-11-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "JailJudge-Guard is the authors' own publicly released jailbreak judge model, with an arXiv paper, named authors and a usage example, and it is not a variant of any listed entry. It also powers GuardShield, a safety moderation defence.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "usail-hkust-jailjudge-guard",
+  "license": "llama2",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.12855",
+    "Weights": "https://huggingface.co/usail-hkust/JailJudge-guard"
+  },
+  "name": "usail-hkust/JailJudge-guard",
+  "params": 6738415616,
+  "source": {
+    "published": "2024-09-30"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "conversational",
+    "text-generation-inference"
+  ],
+  "tier": "candidate"
+}

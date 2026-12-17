@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable), designed specifically for LLM policy alignment and safety evaluation (useful), released by the authors themselves under the AIM-Intelligence account (original), and accompanied by an arXiv paper authored by the creators (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "aim-intelligence-compass-policy-alignment-testbed-dataset",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AIM-Intelligence/COMPASS-Policy-Alignment-Testbed-Dataset",
+    "Paper": "https://arxiv.org/abs/2601.01836"
+  },
+  "name": "AIM-Intelligence/COMPASS-Policy-Alignment-Testbed-Dataset",
+  "source": {
+    "published": "2025-12-30"
+  },
+  "tags": [
+    "policy-alignment",
+    "safety",
+    "benchmark",
+    "llm-evaluation",
+    "safety-evaluation"
+  ],
+  "tier": "candidate"
+}

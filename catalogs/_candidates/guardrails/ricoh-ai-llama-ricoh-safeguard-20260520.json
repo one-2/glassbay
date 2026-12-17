@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: Weights are publicly available on Hugging Face. useful: The model is explicitly designed as a safety classifier to detect inappropriate content in LLM conversations. original: The release is published by the ricoh-ai organisation under its own name, not a mirror or variant of a listed entry.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "ricoh-ai-llama-ricoh-safeguard-20260520",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ricoh-ai/Llama-Ricoh-SafeGuard-20260520"
+  },
+  "name": "ricoh-ai/Llama-Ricoh-SafeGuard-20260520",
+  "params": 8030261248,
+  "source": {
+    "published": "2026-05-15"
+  },
+  "tags": [
+    "safetensors",
+    "llama"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on Hugging Face with 108 downloads (usable). It is a Sparse Autoencoder for a vision-language model, fitting the mechanistic interpretability scope (useful). The release is from the `mtri-admin` organisation account, which is a named lab/organization, and there is",
+  "catalog": "interp",
+  "details": {},
+  "id": "mtri-admin-qwen2-5-vl-3b-sae-vision-block20-finevisionmax-500k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/mtri-admin/qwen2.5-vl-3b-sae-vision-block20-finevisionmax-500k"
+  },
+  "name": "mtri-admin/qwen2.5-vl-3b-sae-vision-block20-finevisionmax-500k",
+  "source": {
+    "published": "2026-05-09"
+  },
+  "tags": [
+    "Qwen2.5-VL-3B-SAE"
+  ],
+  "tier": "candidate"
+}

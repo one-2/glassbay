@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly designed for benchmarking prompt-injection detectors and guardrails (useful), is the author's own release distinct from their other listed datasets (original), and is backed by a named security company AltaySec rather than a purely…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "3nesdeniz-turkish-prompt-injection-1k",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/3nesdeniz/turkish-prompt-injection-1k"
+  },
+  "name": "3nesdeniz/turkish-prompt-injection-1k",
+  "source": {
+    "published": "2026-08-11"
+  },
+  "tags": [
+    "prompt-injection",
+    "llm-security",
+    "ai-security",
+    "red-teaming",
+    "blue-team",
+    "guardrails"
+  ],
+  "tier": "candidate"
+}

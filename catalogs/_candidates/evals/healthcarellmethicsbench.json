@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The paper presents a 12,000-item benchmark dataset for evaluation, implying public release as a standard research artefact. useful: The benchmark explicitly measures patient-safety and ethical risk in clinical answers, fitting the safety-relevant behaviour scope. original: The page describes",
+  "catalog": "evals",
+  "details": {},
+  "id": "healthcarellmethicsbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.07205"
+  },
+  "name": "HealthcareLLMEthicsBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

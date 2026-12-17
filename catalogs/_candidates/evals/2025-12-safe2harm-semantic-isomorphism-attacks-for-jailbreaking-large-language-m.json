@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents a jailbreak method and a 358-sample evaluation dataset for LLMs, making it a public, safety-focused, original release by the authors with an accompanying paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-12-safe2harm-semantic-isomorphism-attacks-for-jailbreaking-large-language-m",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.13703"
+  },
+  "name": "2025.12 Safe2Harm: Semantic Isomorphism Attacks for Jailbreaking Large Language Models arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

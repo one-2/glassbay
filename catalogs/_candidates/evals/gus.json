@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a publicly released dataset and benchmark for measuring bias in language models, authored by the researchers themselves, and the paper itself serves as the credible source.",
+  "catalog": "evals",
+  "details": {},
+  "id": "gus",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.08388"
+  },
+  "name": "GUS",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

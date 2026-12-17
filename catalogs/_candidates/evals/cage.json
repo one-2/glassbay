@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the abstract explicitly states the dataset and rubrics are publicly available. useful: it is a red-teaming benchmark framework designed for LLM safety evaluation. original: the authors introduce and release their own framework and dataset. credible: it is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cage",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.20170"
+  },
+  "name": "CAGE",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

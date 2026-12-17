@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly released (usable), it provides toxicity/hate speech data for scoring models on safety-relevant behaviour (useful), it is the authors' own release (original), and it is accompanied by an arXiv paper published at ACL 2022 (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "toxigen-a-large-scale-machine-generated-datasets-for-adversarial-and-implicit-ha",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2203.09509"
+  },
+  "name": "ToxiGen: A Large-Scale Machine-Generated datasets for Adversarial and Implicit Hate Speech Detection",
+  "tags": [
+    "ydyjya/Awesome-LLM-Safety"
+  ],
+  "tier": "candidate"
+}

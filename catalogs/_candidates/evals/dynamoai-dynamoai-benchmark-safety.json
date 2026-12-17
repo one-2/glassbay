@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly designed as a safety benchmark for toxicity and content moderation in LLMs (useful), is released by the dynamoai team itself (original), and comes from a named company, Dynamo AI, satisfying the credibility requirement without a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "dynamoai-dynamoai-benchmark-safety",
+  "license": "cc-by-nc-nd-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/dynamoai/dynamoai-benchmark-safety"
+  },
+  "name": "dynamoai/dynamoai-benchmark-safety",
+  "source": {
+    "published": "2024-05-07"
+  },
+  "tags": [
+    "safety",
+    "alignment"
+  ],
+  "tier": "candidate"
+}

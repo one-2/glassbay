@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly states the code and data are publicly available (usable). It is a toxicity detection dataset for text, fitting the safety benchmark scope (useful). The page is the authors' own publication describing their release (original). It is an arXiv paper by the authors about this…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cat",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2006.00998"
+  },
+  "name": "CAT",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

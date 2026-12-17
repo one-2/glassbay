@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with load code (usable). It provides a curated set of safety-focused prompts for language model training and evaluation, fitting the scope for safety data (useful). It is a distinct release by the PKU-Alignment group, separate from the already-listed…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "pku-alignment-pku-saferlhf-prompt",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PKU-Alignment/PKU-SafeRLHF-prompt"
+  },
+  "name": "PKU-Alignment/PKU-SafeRLHF-prompt",
+  "source": {
+    "published": "2024-05-27"
+  },
+  "tags": [
+    "safe",
+    "safety",
+    "ai-safety",
+    "llm",
+    "lm"
+  ],
+  "tier": "candidate"
+}

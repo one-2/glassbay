@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available; useful is true because it describes a runtime safety protocol (preflight, safetyguard, heartbeat monitoring, target-local constraints) that acts on agent execution to prevent unsafe behaviour; original is true because the page describes…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "phyagentos-a-self-evolving-operating-system-for-embodied-agents-with-decoupled-c",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.16636"
+  },
+  "name": "PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution",
+  "source": {
+    "published": "2026-07-18"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

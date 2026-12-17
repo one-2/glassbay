@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and serves as the release (usable). It describes a runtime enforcement framework targeting specific temporal safety violations in LLM agents, providing enough methodological detail to build (useful). The work is authored by the paper's writers and is not a…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "enforcing-temporal-constraints-for-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.23738"
+  },
+  "name": "Enforcing Temporal Constraints for LLM Agents",
+  "source": {
+    "published": "2025-12-25"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

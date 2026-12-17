@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace and ready to download (usable); it consists of 500 red-teaming prompts designed to measure harmful compliance and safety failures in language models (useful); it is the original release by the walledai group with no indication of being a mirror or…",
+  "catalog": "evals",
+  "details": {},
+  "id": "walledai-advbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/walledai/AdvBench"
+  },
+  "name": "walledai/AdvBench",
+  "source": {
+    "published": "2024-07-04"
+  },
+  "tags": [
+    "Red Teaming"
+  ],
+  "tier": "candidate"
+}

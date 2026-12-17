@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the paper introduces a suite of evaluations and is a standard research release; useful is yes because it measures covert value leakage, a safety/alignment failure mode; original is yes because the authors describe their own evaluation suite; credible is yes because it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "value-leakage-an-llm-s-answers-are-silently-shaped-by-its-own-values",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.14345"
+  },
+  "name": "Value Leakage: An LLM's Answers Are Silently Shaped by Its Own Values",
+  "source": {
+    "published": "2026-07-15"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

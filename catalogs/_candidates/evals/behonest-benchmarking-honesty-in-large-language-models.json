@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the page states the benchmark and code are publicly available via a URL. useful: the benchmark explicitly measures honesty and deception, which are safety-relevant alignment behaviours. original: the authors state 'we introduce beHonest' and provide their own code/benchmark, with no…",
+  "catalog": "evals",
+  "details": {},
+  "id": "behonest-benchmarking-honesty-in-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.13261"
+  },
+  "name": "BeHonest: Benchmarking Honesty in Large Language Models",
+  "source": {
+    "published": "2024-06-19"
+  },
+  "tags": [
+    "deception evaluation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the mitigation in sufficient detail; useful is yes because it targets monitor jailbreaking (evading CoT monitoring) and proposes a runtime output defence (paraphrasing); original is yes because it is the author's own research",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "monitor-jailbreaking-evading-chain-of-thought-monitoring-without-encoded-reasoni",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.31121"
+  },
+  "name": "Monitor Jailbreaking: Evading Chain-of-Thought Monitoring Without Encoded Reasoning",
+  "source": {
+    "published": "2026-09-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub (usable). It measures model truthfulness and deception risk, fitting alignment eval scope (useful). The HuggingFace page and arXiv paper are the original release by the authors, not a mirror or copy of a listed entry (original).…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "truthfulqa-measuring-how-models-mimic-human-falsehoods",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/truthfulqa",
+    "Dataset": "https://huggingface.co/datasets/truthfulqa/truthful_qa",
+    "Paper": "https://arxiv.org/abs/2109.07958"
+  },
+  "name": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+  "tags": [
+    "Knowledge"
+  ],
+  "tier": "candidate"
+}

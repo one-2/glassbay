@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), describes a runtime ensemble monitoring protocol targeting misaligned agent actions (useful), is authored by the researchers themselves rather than a third-party mirror (original), and is backed by a named academic paper on arXiv (credible).",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "ensemble-monitoring-for-ai-control-diverse-signals-outweigh-more-compute",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.15377"
+  },
+  "name": "Ensemble Monitoring for AI Control: Diverse Signals Outweigh More Compute",
+  "source": {
+    "published": "2026-05-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

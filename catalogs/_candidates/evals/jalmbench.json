@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to associated code and data repositories (HuggingFace/Dagshub), making it public; it is explicitly a safety benchmark for jailbreaking audio language models; it is the authors' own release; and it is accompanied by an arXiv paper by the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "jalmbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.17568"
+  },
+  "name": "JALMBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

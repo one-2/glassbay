@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace repository publicly hosts LoRA adapter weights (usable); the adapters are explicitly designed to steer and probe the residual stream geometry of Qwen3-1.7B (useful); the page is authored by the repository owner anicka and describes their own training process and release (original)…",
+  "catalog": "interp",
+  "details": {},
+  "id": "anicka-geometric-frame-probes",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/anicka/geometric-frame-probes"
+  },
+  "name": "anicka/geometric-frame-probes",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "Valence & introspection geometry"
+  ],
+  "tier": "candidate"
+}

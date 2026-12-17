@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly releases the benchmark code and dataset (usable), targets LLM safety/jailbreak evaluation (useful), is authored by the researchers who created it (original), and is accompanied by an arXiv paper by the same authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "alkali",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.08885"
+  },
+  "name": "ALKALI",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

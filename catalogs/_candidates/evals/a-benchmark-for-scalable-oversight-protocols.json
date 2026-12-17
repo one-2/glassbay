@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors supply a python package for their benchmark (usable), it measures truth-telling vs deception for AI agents to ensure alignment (useful), it is the authors' own release (original), and it is an arXiv paper accepted at an ICLR workshop (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "a-benchmark-for-scalable-oversight-protocols",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.03731"
+  },
+  "name": "A Benchmark for Scalable Oversight Protocols",
+  "source": {
+    "published": "2025-03-31"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

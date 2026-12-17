@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the dataset, scripts, and paper are publicly released; useful is yes because it measures covert instruction overrides and paternalism, a safety/alignment behaviour; original is yes because it is the direct release from Writer, Inc. and not a mirror or subset of a listed entry…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "document",
+      "text"
+    ]
+  },
+  "id": "writer-intentbench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Writer/IntentBench"
+  },
+  "name": "Writer/IntentBench",
+  "source": {
+    "published": "2026-11-29"
+  },
+  "tags": [
+    "ai-safety",
+    "alignment",
+    "benchmark",
+    "enterprise",
+    "instruction-following",
+    "evaluation"
+  ],
+  "tier": "candidate"
+}

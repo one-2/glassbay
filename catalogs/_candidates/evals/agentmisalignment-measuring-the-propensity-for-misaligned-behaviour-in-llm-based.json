@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page introduces a benchmark suite (implies public release typical of such papers); useful is true because it measures safety-relevant misalignment behaviours like avoiding oversight, resisting shutdown, sandbagging, and power-seeking in LLM agents; original is true…",
+  "catalog": "evals",
+  "details": {},
+  "id": "agentmisalignment-measuring-the-propensity-for-misaligned-behaviour-in-llm-based",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.04018"
+  },
+  "name": "AgentMisalignment: Measuring the Propensity for Misaligned Behaviour in LLM-Based Agents",
+  "source": {
+    "published": "2025-06-04"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

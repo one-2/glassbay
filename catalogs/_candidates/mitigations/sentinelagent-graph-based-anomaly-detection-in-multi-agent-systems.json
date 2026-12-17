@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper itself describes the method in sufficient detail to be the release; useful is true because it targets prompt manipulation, unsafe tool usage, and agent miscoordination via runtime oversight and intervention; original is true because the page describes the…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "sentinelagent-graph-based-anomaly-detection-in-multi-agent-systems",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.24201"
+  },
+  "name": "SentinelAgent: Graph-based Anomaly Detection in Multi-Agent Systems",
+  "source": {
+    "published": "2025-05-30"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

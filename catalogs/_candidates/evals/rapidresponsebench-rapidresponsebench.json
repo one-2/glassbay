@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and pre-generated artefacts are publicly available (usable). The benchmark is explicitly designed to evaluate LLM jailbreak defence robustness, fitting the safety evaluation scope (useful). The repository is the authors' own release of the benchmark they describe in the paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "rapidresponsebench-rapidresponsebench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/rapidresponsebench/rapidresponsebench",
+    "Paper": "https://arxiv.org/abs/2411.07494"
+  },
+  "name": "rapidresponsebench/rapidresponsebench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

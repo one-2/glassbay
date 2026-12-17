@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page describes a live demo platform that can be run interactively; useful is true because it is a multi-agent LLM environment for simulating population behaviour and disaster response; original is true because the authors describe their own platform release; credible is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "respond-realistic-environment-simulation-of-population-and-natural-disasters-wit",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.06788"
+  },
+  "name": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
+  "source": {
+    "published": "2026-12-04"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

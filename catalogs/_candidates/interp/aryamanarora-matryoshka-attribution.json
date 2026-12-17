@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code (usable), it is explicitly designed for language model attribution and interpretability (useful), it is the author's own release and not a mirror or variant of a listed entry (original), and it links to an arXiv paper written by the authors about the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "aryamanarora-matryoshka-attribution",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/aryamanarora/matryoshka-attribution"
+  },
+  "name": "aryamanarora/matryoshka-attribution",
+  "source": {
+    "published": "2026-05-25"
+  },
+  "tags": [
+    "attribution",
+    "bitter-lesson",
+    "interpretability",
+    "mechanistic-interpretability"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces ROBOPAIR and three new datasets of harmful robotic actions, making it a public release (usable). Its main purpose is red-teaming/jailbreaking LLM-controlled robots, which is a safety-relevant agent behaviour (useful). It is the authors' own release of an algorithm and…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-10-jailbreaking-llm-controlled-robots-robopair-arxiv-link-link",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.13691"
+  },
+  "name": "2024.10 Jailbreaking LLM-Controlled Robots (ROBOPAIR) arXiv link link",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

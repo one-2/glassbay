@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the paper introduces and releases a simulation framework (implied by 'released' date and framework description, though no explicit repo URL is shown in the text, it is presented as a runnable release); useful: it explicitly runs multiple LLM agents in a game setting to study deception and…",
+  "catalog": "environments",
+  "details": {},
+  "id": "evaluating-creativity-and-deception-in-large-language-models-a-simulation-framew",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.10422"
+  },
+  "name": "Evaluating Creativity and Deception in Large Language Models: A Simulation Framework for Multi-Agent Balderdash",
+  "source": {
+    "published": "2024-11-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

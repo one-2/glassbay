@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the data and code are publicly available; the benchmark targets defending LLMs against prompt attacks and evaluating chatbot definitions, fitting the safety/alignment scope; it is the authors' own release; and it is accompanied by the arXiv paper 2402.11755 authored by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-02-spml-a-dsl-for-defending-language-models-against-prompt-attacks-arxiv-li",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.11755"
+  },
+  "name": "2024.02 SPML: A DSL for Defending Language Models Against Prompt Attacks arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub repository is public and contains the dataset and code; useful is true because the primary purpose is multilingual toxicity evaluation and guardrail testing for LLMs; original is true because Microsoft's RTP team explicitly released and maintains this repository as",
+  "catalog": "evals",
+  "details": {},
+  "id": "microsoft-rtp-lx",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/microsoft/RTP-LX"
+  },
+  "name": "microsoft/RTP-LX",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

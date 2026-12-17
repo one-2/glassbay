@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it describes a runtime monitoring protocol (fact-checker + monitor pairing) targeting persuasion attacks on LLM agents; original is true because the authors present their own framework and",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "persuasion-attacks-can-decrease-effectiveness-of-cot-monitoring",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.08066"
+  },
+  "name": "Persuasion Attacks Can Decrease Effectiveness of CoT Monitoring",
+  "source": {
+    "published": "2026-07-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

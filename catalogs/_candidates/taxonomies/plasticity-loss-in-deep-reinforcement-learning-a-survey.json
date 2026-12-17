@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and authored by the researchers who produced the taxonomy. It explicitly proposes a classification of plasticity loss drivers, pathologies, and mitigation strategies for deep RL agents, satisfying the explicit list requirement. The paper itself serves as the…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "plasticity-loss-in-deep-reinforcement-learning-a-survey",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.04832"
+  },
+  "name": "Plasticity Loss in Deep Reinforcement Learning: A Survey",
+  "source": {
+    "published": "2024-11-07"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

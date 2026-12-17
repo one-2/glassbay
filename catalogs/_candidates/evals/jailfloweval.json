@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a benchmark dataset of 2,827 harmful intents reformulated for workflow safety evaluation, indicating public data/code availability typical of such releases. Its primary purpose is measuring safety-relevant behaviour (unsafe completion risk across workflow stages) in LLMs.…",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailfloweval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.41281"
+  },
+  "name": "JailFlowEval",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

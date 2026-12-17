@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it explicitly classifies AI loss-of-control risks into a graded taxonomy and models pathways to harm; original is yes because it is the authors' own novel taxonomy and framework; credible is",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "the-loss-of-control-playbook-degrees-dynamics-and-preparedness",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.15846"
+  },
+  "name": "The Loss of Control Playbook: Degrees, Dynamics, and Preparedness",
+  "source": {
+    "published": "2025-11-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

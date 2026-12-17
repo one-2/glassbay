@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page and lead indicate a public release with a leaderboard and dataset creation; useful is true because it provides safety, fairness, and social norm evaluation data for Persian LLMs; original is true because the authors describe their own translation and creation of the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "elab-extensive-llm-alignment-benchmark-in-persian-language",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.12553"
+  },
+  "name": "ELAB: Extensive LLM Alignment Benchmark in Persian Language",
+  "source": {
+    "published": "2025-04-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face and requires only acceptance of conditions to access (usable). It is explicitly designed as a testset for LLMs to measure personality traits like the Big-5 and Dark Triad, which aligns with alignment and behavioural safety research (useful). The page is",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "personality",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/personality",
+    "Dataset": "https://huggingface.co/datasets/snupilab/TRAIT"
+  },
+  "name": "Personality",
+  "tags": [
+    "Personality"
+  ],
+  "tier": "candidate"
+}

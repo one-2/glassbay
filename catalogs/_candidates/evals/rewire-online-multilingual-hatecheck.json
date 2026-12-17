@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available on GitHub (usable). It provides functional test cases for hate speech detection across multiple languages, which is a safety-relevant behaviour for language models (useful). The page is hosted by the authors themselves, rewire-online, and explicitly states it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "rewire-online-multilingual-hatecheck",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/rewire-online/multilingual-hatecheck"
+  },
+  "name": "rewire-online/multilingual-hatecheck",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

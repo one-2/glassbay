@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because it is a published benchmark paper with an associated dataset/code release implied by standard practice and tags; useful is true because its main purpose is multimodal safety evaluation (toxicity, bias, privacy, misinformation); original is true because the authors explicitly…",
+  "catalog": "evals",
+  "details": {},
+  "id": "outsafe-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.10287"
+  },
+  "name": "OutSafe-Bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

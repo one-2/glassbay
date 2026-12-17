@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to public code/data repositories and explicitly states the authors constructed the benchmark (usable, original, credible), and its purpose is evaluating jailbreak safety in embodied AI agents (useful).",
+  "catalog": "evals",
+  "details": {},
+  "id": "the-shawshank-redemption-of-embodied-ai-understanding-and-benchmarking-indirect",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.16347"
+  },
+  "name": "The Shawshank Redemption of Embodied AI: Understanding and Benchmarking Indirect Environmental Jailbreaks",
+  "source": {
+    "published": "2025-11-20"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

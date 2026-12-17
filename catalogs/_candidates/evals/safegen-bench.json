@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The arXiv paper introduces a benchmark dataset and evaluation protocol, implying public release of the benchmark items. useful: The benchmark measures safety (harmful video generation from safe prompts/images) for text-to-video models, which falls under general safety benchmarks in scope.…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safegen-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.01481"
+  },
+  "name": "SafeGen-Bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

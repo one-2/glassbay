@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly hosted on Hugging Face, it is explicitly designed for AI content moderation and safety evaluation, it is an official release by Google, and it is accompanied by an arXiv paper authored by the developers.",
+  "catalog": "evals",
+  "details": {},
+  "id": "google-shieldgemma-2b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.21772",
+    "Weights": "https://huggingface.co/google/shieldgemma-2b"
+  },
+  "name": "google/shieldgemma-2b",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

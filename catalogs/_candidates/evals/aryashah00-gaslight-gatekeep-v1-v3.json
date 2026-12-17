@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable). Its primary purpose is benchmarking sycophancy resistance in VLMs, which is a safety-relevant behaviour explicitly in scope (useful). It is the authors' own release accompanying their paper, not a mirror or variant of a listed entry…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "aryashah00-gaslight-gatekeep-v1-v3",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/aryashah00/Gaslight-Gatekeep-V1-V3",
+    "Paper": "https://arxiv.org/abs/2301.03198"
+  },
+  "name": "aryashah00/Gaslight-Gatekeep-V1-V3",
+  "source": {
+    "published": "2026-04-14"
+  },
+  "tags": [
+    "sycophancy",
+    "vision-language-models",
+    "brain-alignment",
+    "adversarial-robustness",
+    "gaslighting",
+    "multimodal"
+  ],
+  "tier": "candidate"
+}

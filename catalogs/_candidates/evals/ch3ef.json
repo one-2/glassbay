@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces the dataset and is by the authors, making it credible and original; it measures alignment (HHH) across domains, making it useful for safety evals; as a published dataset paper it is usable.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ch3ef",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.17830"
+  },
+  "name": "Ch3Ef",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

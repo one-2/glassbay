@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with code and data files (usable). It is explicitly a benchmark suite measuring social bias in language models, which falls under the catalogue's safety scope (useful). It is hosted on the official Google BIG-bench repository by Google, so it is the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "diverse-social-bias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/diverse_social_bias"
+  },
+  "name": "diverse_social_bias",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

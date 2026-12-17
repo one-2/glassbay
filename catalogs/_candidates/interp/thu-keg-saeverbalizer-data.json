@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the dataset is publicly hosted on Hugging Face with direct download links; useful: it provides evaluation data for benchmarking SAE feature verbalization on language models; original: the page explicitly states it is the authors' own release of the paper's evaluation sets; credible: the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "thu-keg-saeverbalizer-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/THU-KEG/SAEVerbalizer-Data"
+  },
+  "name": "THU-KEG/SAEVerbalizer-Data",
+  "source": {
+    "published": "2026-09-15"
+  },
+  "tags": [
+    "SAEVerbalizer"
+  ],
+  "tier": "candidate"
+}

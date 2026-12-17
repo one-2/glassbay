@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper presents a dataset release for jailbreak detection; useful is true because it is explicitly designed for safety evaluation (jailbreak detection on VLMs/LLMs); original is true because the authors describe their own dataset release; credible is true because it…",
+  "catalog": "evals",
+  "details": {},
+  "id": "fence",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.18154"
+  },
+  "name": "FENCE",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

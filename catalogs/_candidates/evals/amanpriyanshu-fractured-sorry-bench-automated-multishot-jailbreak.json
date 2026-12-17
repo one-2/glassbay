@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on Hugging Face and linked to an arXiv paper by the same authors, it is explicitly designed as a safety/red-teaming benchmark for LLMs, and it is an original release by the paper's authors rather than a mirror or subset of an already listed entry.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "amanpriyanshu-fractured-sorry-bench-automated-multishot-jailbreak",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AmanPriyanshu/FRACTURED-SORRY-Bench-Automated-Multishot-Jailbreak",
+    "Paper": "https://arxiv.org/abs/2408.16163"
+  },
+  "name": "AmanPriyanshu/FRACTURED-SORRY-Bench-Automated-Multishot-Jailbreak",
+  "source": {
+    "published": "2024-08-29"
+  },
+  "tags": [
+    "safety judgement",
+    "ai-safety",
+    "red-teaming",
+    "jailbreaks"
+  ],
+  "tier": "candidate"
+}

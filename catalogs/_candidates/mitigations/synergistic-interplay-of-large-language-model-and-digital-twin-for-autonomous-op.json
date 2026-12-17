@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a DT-LLM verification protocol that acts on the model's generated strategies to prevent instability/safety issues in autonomous networks; original is yes because the authors…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "synergistic-interplay-of-large-language-model-and-digital-twin-for-autonomous-op",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.00473"
+  },
+  "name": "Synergistic Interplay of Large Language Model and Digital Twin for Autonomous Optical Networks: Field Demonstrations",
+  "source": {
+    "published": "2025-01-06"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

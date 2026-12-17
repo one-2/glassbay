@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states code is publicly available; useful is true because the method targets circuit discovery and targeted correction in LLMs; original is true because the authors describe their own repository; credible is true because the release is accompanied by an arXiv paper…",
+  "catalog": "interp",
+  "details": {},
+  "id": "attribution-guided-pruning-for-insight-and-control-circuit-discovery-and-targete",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.13727"
+  },
+  "name": "Attribution-Guided Pruning for Insight and Control: Circuit Discovery and Targeted Correction in Small-scale LLMs",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

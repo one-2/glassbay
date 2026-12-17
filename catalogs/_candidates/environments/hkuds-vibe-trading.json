@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the GitHub repository contains full public code and configuration files; useful is yes because it provides a runnable multi-agent trading environment where a lead agent coordinates specialists; original is yes because the repository is hosted by and attributed to HKUDS without",
+  "catalog": "environments",
+  "details": {},
+  "id": "hkuds-vibe-trading",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  "name": "HKUDS/Vibe-Trading",
+  "source": {
+    "published": "2026-04-01"
+  },
+  "tags": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech",
+    "llm",
+    "mcp"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead states a release date and the arXiv paper introduces the benchmark as released; useful is true because it measures alignment-relevant behaviours like exploration hacking, deception, and power-seeking in LLMs; original is true because the authors explicitly introduce…",
+  "catalog": "evals",
+  "details": {},
+  "id": "benchmarking-exploration-hacking-propensity-in-frontier-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.08322"
+  },
+  "name": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+  "source": {
+    "published": "2026-12-04"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

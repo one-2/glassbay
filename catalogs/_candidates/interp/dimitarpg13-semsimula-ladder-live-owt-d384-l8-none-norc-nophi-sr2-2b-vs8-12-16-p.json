@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace repo is publicly hosted with weights (usable); it is a probe model for a language model designed to study and steer internal training dynamics (useful); the page explicitly describes it as the author's own branch and training experiment (original); and the author links to a…",
+  "catalog": "interp",
+  "details": {},
+  "id": "dimitarpg13-semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2-2b-vs8-12-16-p",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/dimitarpg13/semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2-2b-vs8-12-16-probe"
+  },
+  "name": "dimitarpg13/semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2-2b-vs8-12-16-probe",
+  "source": {
+    "published": "2026-12-09"
+  },
+  "tags": [
+    "pytorch",
+    "research",
+    "semsimula",
+    "conservative-language-model",
+    "scalar-potential",
+    "lagrangian-mechanics"
+  ],
+  "tier": "candidate"
+}

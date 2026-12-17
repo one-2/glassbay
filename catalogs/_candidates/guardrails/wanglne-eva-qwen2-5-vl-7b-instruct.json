@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on HuggingFace (usable). The model is explicitly designed for safety alignment against jailbreak attacks, fitting the guardrail scope (useful). The HuggingFace account wanglne hosts the checkpoint produced by the EVA framework authors, and the page presents it as…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "wanglne-eva-qwen2-5-vl-7b-instruct",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/wanglne/EVA-Qwen2.5-VL-7B-Instruct"
+  },
+  "name": "wanglne/EVA-Qwen2.5-VL-7B-Instruct",
+  "source": {
+    "published": "2026-08-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

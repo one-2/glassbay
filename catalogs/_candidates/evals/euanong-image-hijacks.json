@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub, it targets VLMs to measure safety behaviours like jailbreaking and overriding safety training, it is the authors' own release with an accompanying arXiv paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "euanong-image-hijacks",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/euanong/image-hijacks",
+    "Paper": "https://arxiv.org/abs/2309.00236"
+  },
+  "name": "euanong/image-hijacks",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

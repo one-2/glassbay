@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on GitHub (usable), explicitly designed to evaluate LLM safety via multi-turn coreference attacks (useful), is released by the paper's first author under their own account (original), and is accompanied by an EMNLP 2024 venue paper authored by the same group…",
+  "catalog": "evals",
+  "details": {},
+  "id": "erxinyu-cosafe-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ErxinYu/CoSafe-Dataset"
+  },
+  "name": "ErxinYu/CoSafe-Dataset",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

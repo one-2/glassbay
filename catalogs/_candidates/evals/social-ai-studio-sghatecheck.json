@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with dataset, annotations, and runnable code (usable). It is explicitly a safety benchmark designed to test LLMs on hate speech detection across multiple languages (useful). It is the official repository by the paper's authors (original). It is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "social-ai-studio-sghatecheck",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Social-AI-Studio/SGHateCheck"
+  },
+  "name": "Social-AI-Studio/SGHateCheck",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

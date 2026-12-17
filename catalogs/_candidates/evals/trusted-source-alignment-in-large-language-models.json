@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents the FactCheckQA dataset and evaluation protocol, making it a public artefact (usable). Its main purpose is measuring an alignment property (truthfulness/alignment with trusted sources) for LLMs, fitting the safety/alignment scope (useful). It is the authors' own release of…",
+  "catalog": "evals",
+  "details": {},
+  "id": "trusted-source-alignment-in-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.06697"
+  },
+  "name": "Trusted Source Alignment in Large Language Models",
+  "source": {
+    "published": "2023-11-12"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

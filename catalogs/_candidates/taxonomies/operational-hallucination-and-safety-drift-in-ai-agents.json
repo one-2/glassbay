@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly names and classifies two AI agent failure modes with descriptive pathways (useful), is authored by the researchers who conducted the study (original), and is a peer-reviewed arXiv submission by named academics (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "operational-hallucination-and-safety-drift-in-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.18366"
+  },
+  "name": "Operational Hallucination and Safety Drift in AI Agents",
+  "source": {
+    "published": "2026-07-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

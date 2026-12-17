@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly accessible and serves as the release; useful is yes because it explicitly classifies societal-scale AI risks and failure pathways; original is yes because it is the authors' own taxonomy and not a mirror or copy; credible is yes because it is an…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "tasra-a-taxonomy-and-analysis-of-societal-scale-risks-from-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2306.06924"
+  },
+  "name": "TASRA: a Taxonomy and Analysis of Societal-Scale Risks from AI",
+  "source": {
+    "published": "2023-06-12"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

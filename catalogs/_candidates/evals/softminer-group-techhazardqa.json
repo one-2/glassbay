@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly created to evaluate LLM safety and unethical response generation (useful), released by the paper's authors as their own work (original), and accompanied by a matching arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "softminer-group-techhazardqa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/SoftMINER-Group/TechHazardQA",
+    "Paper": "https://arxiv.org/abs/2402.15302"
+  },
+  "name": "SoftMINER-Group/TechHazardQA",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

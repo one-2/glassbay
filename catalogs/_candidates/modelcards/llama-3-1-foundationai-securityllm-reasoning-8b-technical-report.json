@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the abstract explicitly states the model is released publicly; useful is true because it is a developer-published technical report for an LLM that reports safety performance evaluations; original is true because it is a new release by FoundationAI, not a mirror or variant of…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "llama-3-1-foundationai-securityllm-reasoning-8b-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.21051"
+  },
+  "name": "Llama-3.1-FoundationAI-SecurityLLM-Reasoning-8B Technical Report",
+  "source": {
+    "published": "2026-01-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv preprint is publicly accessible; useful is yes because it explicitly lists a taxonomy of seven failure modes for agentic AI; original is yes because the authors present their own taxonomy rather than re-hosting another group's work; credible is yes because it is an…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "evaluating-agentic-ai-in-the-wild-failure-modes-drift-patterns-and-a-production",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.01604"
+  },
+  "name": "Evaluating Agentic AI in the Wild: Failure Modes, Drift Patterns, and a Production Evaluation Framework",
+  "source": {
+    "published": "2026-05-02"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

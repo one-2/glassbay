@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace, explicitly designed to evaluate LLM jailbreak safety across multiple African languages, released by the McGill-NLP research group, and supported by a university lab and an accompanying paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "mcgill-nlp-tukabench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/McGill-NLP/tukabench"
+  },
+  "name": "McGill-NLP/tukabench",
+  "source": {
+    "published": "2026-06-03"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

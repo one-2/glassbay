@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page publicly hosts PyTorch checkpoint weights (usable), describes a Sparse Autoencoder trained on Sonar text embeddings for interpretability research (useful), is explicitly released by the paper's authors (original), and cites a submitted EAACL 2026 venue paper (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "nickypro-sonar-saes-large",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/nickypro/sonar-saes-large"
+  },
+  "name": "nickypro/sonar-saes-large",
+  "source": {
+    "published": "2026-06-12"
+  },
+  "tags": [
+    "SONAR SAEs"
+  ],
+  "tier": "candidate"
+}

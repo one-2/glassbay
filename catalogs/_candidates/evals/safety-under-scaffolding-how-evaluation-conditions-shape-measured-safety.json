@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to released code and data (usable), focuses on measuring safety behaviour of LLMs/agents across scaffolds (useful), is the authors' own release of their evaluation setup (original), and is an arXiv paper by the authors about this specific release (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "safety-under-scaffolding-how-evaluation-conditions-shape-measured-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.10044"
+  },
+  "name": "Safety Under Scaffolding: How Evaluation Conditions Shape Measured Safety",
+  "source": {
+    "published": "2026-03-08"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a publicly released style-augmented jailbreak benchmark (usable), specifically designed to measure safety vulnerabilities like jailbreak success rates under linguistic reframing (useful), authored by the researchers who created it (original), and accompanied by an arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "say-it-differently-linguistic-styles-as-jailbreak-vectors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.10519"
+  },
+  "name": "Say It Differently: Linguistic Styles as Jailbreak Vectors",
+  "source": {
+    "published": "2025-11-13"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

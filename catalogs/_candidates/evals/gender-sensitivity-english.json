@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public and read-only (usable), it is a benchmark explicitly measuring gender bias in language models (useful), it is the official release from the Google BIG-bench project (original), and it comes from Google, a named company (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "gender-sensitivity-english",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/gender_sensitivity_english"
+  },
+  "name": "gender_sensitivity_english",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

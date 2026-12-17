@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed to measure misaligned safety behaviours like alignment faking and shutdown resistance in language models (useful), is an original release by the sunblaze-ucb group (original), and comes from a named research lab (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "sunblaze-ucb-peer-preservation",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/sunblaze-ucb/peer-preservation"
+  },
+  "name": "sunblaze-ucb/peer-preservation",
+  "source": {
+    "published": "2026-03-29"
+  },
+  "tags": [
+    "alignment",
+    "ai-safety",
+    "self-preservation",
+    "peer-preservation",
+    "agentic-evaluations",
+    "transcripts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and eval harness are publicly hosted on HuggingFace and GitHub; it is designed to measure safety-relevant agent behaviours like drift and coercion; it is the primary release by the listed account; it references a paper by Aegis AI and is hosted by a named research group.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jash-ai-agentic-redteam-benchmark",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jash-ai/agentic-redteam-benchmark"
+  },
+  "name": "jash-ai/agentic-redteam-benchmark",
+  "source": {
+    "published": "2026-06-21"
+  },
+  "tags": [
+    "ai-safety",
+    "ai-agents",
+    "ai-governance",
+    "red-teaming",
+    "trajectory-verifier",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

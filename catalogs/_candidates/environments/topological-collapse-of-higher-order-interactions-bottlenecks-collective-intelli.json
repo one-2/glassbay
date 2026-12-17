@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code is publicly available; useful is yes because it provides a fixed interaction protocol and controlled simulations for running multiple LLMs together to study collective behaviour; original is yes because the authors describe their own platform",
+  "catalog": "environments",
+  "details": {},
+  "id": "topological-collapse-of-higher-order-interactions-bottlenecks-collective-intelli",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.15519"
+  },
+  "name": "Topological collapse of higher-order interactions bottlenecks collective intelligence in AI agent societies",
+  "source": {
+    "published": "2026-08-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

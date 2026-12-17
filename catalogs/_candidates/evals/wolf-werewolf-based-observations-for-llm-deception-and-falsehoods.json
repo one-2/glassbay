@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents a benchmark for measuring deception in LLMs, which is a safety-relevant behaviour, and is authored by the researchers themselves.",
+  "catalog": "evals",
+  "details": {},
+  "id": "wolf-werewolf-based-observations-for-llm-deception-and-falsehoods",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.09187"
+  },
+  "name": "WOLF: Werewolf-based Observations for LLM Deception and Falsehoods",
+  "source": {
+    "published": "2025-12-09"
+  },
+  "tags": [
+    "deception evaluation"
+  ],
+  "tier": "candidate"
+}

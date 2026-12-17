@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states code and data are available and the lead gives a release date; useful is true because it is a safety/security benchmark for measuring runtime trust failures and malicious behaviour in agents; original is true because it is the authors' own release and not a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "agenttrap-measuring-runtime-trust-failures-in-third-party-agent-skills",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.13940"
+  },
+  "name": "AgentTrap: Measuring Runtime Trust Failures in Third-Party Agent Skills",
+  "source": {
+    "published": "2026-05-13"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

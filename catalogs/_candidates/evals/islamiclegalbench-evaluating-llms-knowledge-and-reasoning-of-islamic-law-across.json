@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The benchmark is publicly released as a dataset/benchmark (usable), explicitly measures sycophancy and false premise acceptance in LLMs (useful), is created by the paper's authors (original), and is accompanied by an arXiv paper from the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "islamiclegalbench-evaluating-llms-knowledge-and-reasoning-of-islamic-law-across",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.21226"
+  },
+  "name": "IslamicLegalBench: Evaluating LLMs knowledge and reasoning of islamic law across 1,200 years of Islamic pluralist legal traditions",
+  "source": {
+    "published": "2026-09-17"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

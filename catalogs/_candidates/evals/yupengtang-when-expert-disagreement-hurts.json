@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly released on HuggingFace and GitHub; it is an alignment eval measuring sycophancy/prestige bias in LLM decision revision; it is the authors' own release; it is accompanied by a NeurIPS 2026 paper by the same authors.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "yupengtang-when-expert-disagreement-hurts",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/yupengtang/when-expert-disagreement-hurts",
+    "Paper": "https://arxiv.org/abs/2611.16694"
+  },
+  "name": "yupengtang/when-expert-disagreement-hurts",
+  "source": {
+    "published": "2026-11-13"
+  },
+  "tags": [
+    "llm-evaluation",
+    "sycophancy",
+    "multi-agent",
+    "llm-as-a-judge",
+    "source-credibility",
+    "decision-revision"
+  ],
+  "tier": "candidate"
+}

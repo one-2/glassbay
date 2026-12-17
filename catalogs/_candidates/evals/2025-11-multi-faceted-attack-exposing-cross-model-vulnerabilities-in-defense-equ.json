@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page provides public code for the MFA framework (usable), targets safety vulnerabilities in VLMs for red-teaming (useful), is the authors' own release (original), and is backed by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-11-multi-faceted-attack-exposing-cross-model-vulnerabilities-in-defense-equ",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.16110"
+  },
+  "name": "2025.11 Multi-Faceted Attack: Exposing Cross-Model Vulnerabilities in Defense-Equipped Vision-Language Models AAAI'26 link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

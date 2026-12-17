@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to released code for the SAE method (usable), targets LLM internals for language-specific feature extraction (useful), is authored by the researchers who developed the method (original), and is accompanied by an arXiv paper accepted to AAACL 2026 (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "sparse-autoencoders-can-capture-language-specific-concepts-across-diverse-langua",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.11230"
+  },
+  "name": "Sparse Autoencoders Can Capture Language-Specific Concepts Across Diverse Languages SAE Feature Magnitude Analysis Amplitude Manipulation Ar",
+  "tags": [
+    "rattlesnakey/Awesome-Actionable-MI-Survey"
+  ],
+  "tier": "candidate"
+}

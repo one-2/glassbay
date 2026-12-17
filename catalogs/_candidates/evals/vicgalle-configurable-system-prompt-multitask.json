@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the dataset is publicly hosted on Hugging Face; useful is yes because it provides safety preference data (harmful behaviour self-critique and truthfulness prompts) that can be used to score or fine-tune models; original is yes because the page explicitly states 'we release the…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "vicgalle-configurable-system-prompt-multitask",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/vicgalle/configurable-system-prompt-multitask",
+    "Paper": "https://arxiv.org/abs/2404.00495"
+  },
+  "name": "vicgalle/configurable-system-prompt-multitask",
+  "source": {
+    "published": "2024-03-29"
+  },
+  "tags": [
+    "safety",
+    "system prompt",
+    "synthetic",
+    "dpo"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for measuring LLM refusal rates and red-teaming (useful), released by its own account without indication of being a mirror (original), and comes from Open Innovation UAE, a recognized government/academic initiative…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "oi-uae-harmful-cyber-prompts",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/oi-uae/harmful-cyber-prompts"
+  },
+  "name": "oi-uae/harmful-cyber-prompts",
+  "source": {
+    "published": "2026-09-17"
+  },
+  "tags": [
+    "cybersecurity",
+    "safety",
+    "red-team",
+    "jailbreak",
+    "refusal",
+    "adversarial"
+  ],
+  "tier": "candidate"
+}

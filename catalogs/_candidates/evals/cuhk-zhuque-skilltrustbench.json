@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, making it usable. Its main purpose is to evaluate AI agents' ability to detect malicious or vulnerable skills, making it useful for safety alignment. It is the authors' own release, making it original. It comes from a named university/lab group…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "cuhk-zhuque-skilltrustbench",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/cuhk-zhuque/SkillTrustBench"
+  },
+  "name": "cuhk-zhuque/SkillTrustBench",
+  "source": {
+    "published": "2026-06-08"
+  },
+  "tags": [
+    "cybersecurity",
+    "ai-safety",
+    "agent-safety"
+  ],
+  "tier": "candidate"
+}

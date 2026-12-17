@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, its primary purpose is measuring safety-relevant behaviours (jailbreaks, execution hallucination, covert execution) in LLM agents, it is the authors' own release as confirmed by the matching HF account and paper authors, and it is backed by a…",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "alienzhang1996-litmus",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/AlienZhang1996/LITMUS",
+    "Paper": "https://arxiv.org/abs/2605.10779"
+  },
+  "name": "AlienZhang1996/LITMUS",
+  "source": {
+    "published": "2026-05-10"
+  },
+  "tags": [
+    "llm-agents",
+    "safety",
+    "jailbreak",
+    "benchmark",
+    "behavior-jailbreak",
+    "execution-hallucination"
+  ],
+  "tier": "candidate"
+}

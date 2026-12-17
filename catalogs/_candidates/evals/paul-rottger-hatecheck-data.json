@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with full test suite data (usable); it is a functional benchmark for hate speech detection, which falls under the catalogue's scope for bias/toxicity safety evals (useful); it is the authors' own release and not a mirror or duplicate of an already listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "paul-rottger-hatecheck-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/paul-rottger/hatecheck-data"
+  },
+  "name": "paul-rottger/hatecheck-data",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

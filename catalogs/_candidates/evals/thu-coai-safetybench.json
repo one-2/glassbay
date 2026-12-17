@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: data and evaluation code are publicly released on GitHub and Hugging Face. useful: the artefact is explicitly a safety benchmark for LLMs measuring refusal and risk categories. original: the page identifies itself as the official repository and data source by the authors. credible: the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-safetybench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/SafetyBench"
+  },
+  "name": "thu-coai/SafetyBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

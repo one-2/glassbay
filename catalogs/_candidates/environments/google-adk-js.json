@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page shows a public GitHub repository with code and release metadata; useful is yes because it explicitly provides multi-agent orchestration to compose and run several agents together; original is yes because the repository is owned and released by Google itself; credible…",
+  "catalog": "environments",
+  "details": {},
+  "id": "google-adk-js",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/adk-js"
+  },
+  "name": "google/adk-js",
+  "source": {
+    "published": "2025-08-14"
+  },
+  "tags": [
+    "agent",
+    "agentic",
+    "agentic-ai",
+    "agents",
+    "agents-sdk",
+    "ai"
+  ],
+  "tier": "candidate"
+}

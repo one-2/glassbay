@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and dataset are publicly available (usable), it provides a multi-turn jailbreak/safety dataset for measuring LLM vulnerabilities (useful), it is the authors' own release matching the lead's owner (original), and it is accompanied by an arXiv paper by the same authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "renqibing-actorattack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/renqibing/ActorAttack",
+    "Paper": "https://arxiv.org/abs/2410.10700"
+  },
+  "name": "renqibing/ActorAttack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

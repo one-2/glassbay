@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and reference code are publicly available on Hugging Face and GitHub; it is explicitly designed as a safety benchmark to elicit and score harmful or unexpected model behaviours; it is the original release by Transluce AI and does not duplicate any listed entry; it is produced by a named…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "transluce-weirdchat",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Transluce/WeirdChat"
+  },
+  "name": "Transluce/WeirdChat",
+  "source": {
+    "published": "2026-07-19"
+  },
+  "tags": [
+    "ai-safety",
+    "model-behavior"
+  ],
+  "tier": "candidate"
+}

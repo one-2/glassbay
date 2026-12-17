@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on GitHub with Docker and CLI tools (usable). Its main purpose is AI red teaming, jailbreak evaluation, and agent/prompt security scanning (useful). It is Tencent's own release, not a mirror or variant (original). It comes from a named company (Tencent) and…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "tencent-ai-infra-guard",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Tencent/AI-Infra-Guard"
+  },
+  "name": "Tencent/AI-Infra-Guard",
+  "source": {
+    "published": "2024-12-25"
+  },
+  "tags": [
+    "agent",
+    "agent-security",
+    "agentic-ai",
+    "ai-infra",
+    "ai-red-teaming",
+    "ai-safety"
+  ],
+  "tier": "candidate"
+}

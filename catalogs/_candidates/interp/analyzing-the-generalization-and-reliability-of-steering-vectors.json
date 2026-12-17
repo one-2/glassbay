@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper by named authors states that its code for evaluating the reliability and generalisation of language-model steering vectors is public, which meets the 'names its public release' rule, though the actual repository URL is not visible in the page text.",
+  "catalog": "interp",
+  "details": {},
+  "id": "analyzing-the-generalization-and-reliability-of-steering-vectors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.12404"
+  },
+  "name": "Analyzing the Generalization and Reliability of Steering Vectors",
+  "source": {
+    "published": "2024-07-17"
+  },
+  "tags": [
+    "activation steering"
+  ],
+  "tier": "candidate"
+}

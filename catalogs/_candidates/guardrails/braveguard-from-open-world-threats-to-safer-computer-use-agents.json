@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HF repo and arXiv paper are publicly available (usable). The model is explicitly designed as a guardrail for computer-use agent trajectories (useful). The Hugging Face account is run by the lead author and the page presents it as their own release (original). The release is backed by an arXiv…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "braveguard-from-open-world-threats-to-safer-computer-use-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.01166",
+    "Weights": "https://huggingface.co/Yunhao-Feng/BraveGuard"
+  },
+  "name": "BraveGuard: From Open-World Threats to Safer Computer-Use Agents",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

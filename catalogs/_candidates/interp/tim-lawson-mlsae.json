@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts code and links to HuggingFace weight collections (usable), focuses on sparse autoencoders for transformer/language models (useful), is authored and released by the same account that wrote the accompanying ICLR 2025 paper (original), and is backed by a peer-reviewed venue…",
+  "catalog": "interp",
+  "details": {},
+  "id": "tim-lawson-mlsae",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/tim-lawson/mlsae"
+  },
+  "name": "tim-lawson/mlsae",
+  "source": {
+    "published": "2024-09-01"
+  },
+  "tags": [
+    "mechanistic-interpretability",
+    "sae",
+    "sparse-autoencoder",
+    "transformer"
+  ],
+  "tier": "candidate"
+}

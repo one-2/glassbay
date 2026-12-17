@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), measures the safety-relevant alignment behaviour of strategic underperformance (sandbagging) on language models (useful), is the authors' own release directly tied to their research rather than a mirror or variant (original), and is supported…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "cds-jb-qwen3-8b-wmdp-sandbagging",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree. The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/cds-jb/qwen3-8b-wmdp-sandbagging",
+    "Paper": "https://arxiv.org/abs/2406.07358"
+  },
+  "name": "cds-jb/qwen3-8b-wmdp-sandbagging",
+  "source": {
+    "published": "2026-06-02"
+  },
+  "tags": [
+    "sandbagging",
+    "ai-safety",
+    "evaluation",
+    "wmdp",
+    "qwen3",
+    "interpretability"
+  ],
+  "tier": "uncertain"
+}

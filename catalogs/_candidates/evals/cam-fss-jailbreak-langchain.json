@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo is public and contains data files for an attack method (usable). Its main purpose is to provide poisoned RAG data/prompts for testing LLM safety against indirect jailbreaks, fitting the safety data criterion (useful). The GitHub account CAM-FSS hosts the release and the paper is by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cam-fss-jailbreak-langchain",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/CAM-FSS/jailbreak-langchain",
+    "Paper": "https://arxiv.org/abs/2406.18122"
+  },
+  "name": "CAM-FSS/jailbreak-langchain",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

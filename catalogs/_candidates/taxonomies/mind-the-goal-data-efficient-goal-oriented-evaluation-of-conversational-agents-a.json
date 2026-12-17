@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), it explicitly introduces a Root Cause of Failure (RCOF) taxonomy and defect taxonomy for multi-agent chatbots to identify failure modes (useful), it is the authors' own proposed framework (original), and it is backed by a named arXiv paper (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "mind-the-goal-data-efficient-goal-oriented-evaluation-of-conversational-agents-a",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.03696"
+  },
+  "name": "Mind the Goal: Data-Efficient Goal-Oriented Evaluation of Conversational Agents and Chatbots using Teacher Models",
+  "source": {
+    "published": "2025-10-04"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

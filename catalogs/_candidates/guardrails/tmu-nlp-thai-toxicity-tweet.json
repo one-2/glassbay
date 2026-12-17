@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, is designed for toxicity classification which fits the scope, is the original release by the curators, and is backed by a linked paper from the authors.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "tmu-nlp-thai-toxicity-tweet",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/tmu-nlp/thai_toxicity_tweet"
+  },
+  "name": "tmu-nlp/thai_toxicity_tweet",
+  "source": {
+    "published": "2024-01-18"
+  },
+  "tags": [
+    "thai toxicity"
+  ],
+  "tier": "candidate"
+}

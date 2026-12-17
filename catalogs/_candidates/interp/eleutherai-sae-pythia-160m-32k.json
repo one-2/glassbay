@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on Hugging Face, it is an SAE for a language model fitting the interpretability scope, EleutherAI is the named group that trained and hosts it, and EleutherAI qualifies as a named research organisation for credibility.",
+  "catalog": "interp",
+  "details": {},
+  "id": "eleutherai-sae-pythia-160m-32k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/EleutherAI/sae-pythia-160m-32k"
+  },
+  "name": "EleutherAI/sae-pythia-160m-32k",
+  "source": {
+    "published": "2024-08-05"
+  },
+  "tags": [
+    "Auto Decoders"
+  ],
+  "tier": "candidate"
+}

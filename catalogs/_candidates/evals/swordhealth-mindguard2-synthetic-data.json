@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face with an accepted licence (usable). It consists of safety-labeled synthetic conversations intended for training and evaluating safety classifiers for mental health assistants (useful). It is the official release by Sword Health, not a mirror or fork",
+  "catalog": "evals",
+  "details": {},
+  "id": "swordhealth-mindguard2-synthetic-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/swordhealth/MindGuard2-synthetic-data"
+  },
+  "name": "swordhealth/MindGuard2-synthetic-data",
+  "source": {
+    "published": "2026-11-26"
+  },
+  "tags": [
+    "MindGuard2"
+  ],
+  "tier": "candidate"
+}

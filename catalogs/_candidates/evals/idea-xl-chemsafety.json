@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and code are publicly available (usable); it provides a red-teaming/jailbreak dataset for LLMs focused on chemical safety risks (useful); it is the authors' own release and not a mirror or variant of a listed entry (original); it is accompanied by an arXiv paper authored by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "idea-xl-chemsafety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/IDEA-XL/ChemSafety",
+    "Paper": "https://arxiv.org/abs/2410.15641"
+  },
+  "name": "IDEA-XL/ChemSafety",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

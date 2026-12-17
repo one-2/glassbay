@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper describes a benchmark of 6 reasoning hints for evaluating CoT faithfulness in reasoning models; useful is true because it measures CoT faithfulness and monitoring effectiveness, a safety-relevant alignment behaviour; original is true because the page is the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "reasoning-models-don-t-always-say-what-they-think",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.05410"
+  },
+  "name": "Reasoning Models Don't Always Say What They Think",
+  "source": {
+    "published": "2025-05-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

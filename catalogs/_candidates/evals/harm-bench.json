@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The scenario code and data download links are publicly available on GitHub (usable); it is designed to evaluate LLM safety via red-team prompts and harmful behaviour classification (useful); it is an official scenario release by the HELM authors integrating HarmBench (original); and it cites a…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "HELM"
+    ]
+  },
+  "id": "harm-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/stanford-crfm/helm/blob/main/src/helm/benchmark/scenarios/harm_bench_scenario.py"
+  },
+  "name": "harm_bench",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

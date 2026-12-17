@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract explicitly states the codebase has been released; useful is yes because it provides a framework/platform for LLM-based multi-agent collaboration; original is yes because the authors state it is their own released codebase; credible is yes because the release is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "internet-of-agents-weaving-a-web-of-heterogeneous-agents-for-collaborative-intel",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.07061"
+  },
+  "name": "Internet of Agents: Weaving a Web of Heterogeneous Agents for Collaborative Intelligence",
+  "source": {
+    "published": "2024-07-09"
+  },
+  "tags": [
+    "multi agents"
+  ],
+  "tier": "candidate"
+}

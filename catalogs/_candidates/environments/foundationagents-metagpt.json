@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page provides a public GitHub repository with installation and usage instructions; useful is true because it explicitly runs multiple LLM agents in a collaborative software-company simulation setting; original is true because the page describes the repository as the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "foundationagents-metagpt",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/FoundationAgents/MetaGPT"
+  },
+  "name": "FoundationAgents/MetaGPT",
+  "source": {
+    "published": "2023-06-30"
+  },
+  "tags": [
+    "agent",
+    "gpt",
+    "llm",
+    "metagpt",
+    "multi-agent"
+  ],
+  "tier": "candidate"
+}

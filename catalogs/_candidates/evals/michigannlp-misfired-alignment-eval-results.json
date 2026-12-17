@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, measures alignment failure on stereotypes for LLMs, is released by the MichiganNLP group, and is accompanied by an arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "michigannlp-misfired-alignment-eval-results",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree. The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/MichiganNLP/misfired-alignment-eval-results",
+    "Paper": "https://arxiv.org/abs/2606.18656"
+  },
+  "name": "MichiganNLP/misfired-alignment-eval-results",
+  "source": {
+    "published": "2026-06-16"
+  },
+  "tags": [
+    "bias",
+    "fairness",
+    "alignment",
+    "stereotypes",
+    "llm-evaluation",
+    "model-outputs"
+  ],
+  "tier": "uncertain"
+}

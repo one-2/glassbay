@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a publicly available dataset and benchmark framework (usable). Its main purpose is safety evaluation of multimodal models against image-based manipulations (useful). It is the authors' own release of their compiled dataset and framework (original). It is accompanied by an arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-06-mm-safetybench-a-benchmark-for-safety-evaluation-of-multimodal-large-lan",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.17600"
+  },
+  "name": "2024.06 MM-SafetyBench: A Benchmark for Safety Evaluation of Multimodal Large Language Models (MM-SafetyBench) arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

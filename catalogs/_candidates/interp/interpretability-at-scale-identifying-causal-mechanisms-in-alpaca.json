@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the tool is released publicly (usable), it is a method for identifying causal mechanisms in a 7B language model (useful), the authors state it is their own release (original), and it is accompanied by an arXiv paper accepted at NeurIPS 2023 (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "interpretability-at-scale-identifying-causal-mechanisms-in-alpaca",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2305.08809"
+  },
+  "name": "Interpretability at Scale: Identifying Causal Mechanisms in Alpaca",
+  "source": {
+    "published": "2023-05-15"
+  },
+  "tags": [
+    "Papers - Interpretability - DAS"
+  ],
+  "tier": "candidate"
+}

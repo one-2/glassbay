@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page links to a public code repository; useful is true because it is a framework for running multiple LLM agents in a game theory setting; original is true because the authors describe their own release; credible is true because the release is accompanied by an arXiv…",
+  "catalog": "environments",
+  "details": {},
+  "id": "alympics-llm-agents-meet-game-theory-exploring-strategic-decision-making-with-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.03220"
+  },
+  "name": "ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents",
+  "source": {
+    "published": "2023-11-06"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

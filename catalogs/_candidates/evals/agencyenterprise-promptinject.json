@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with code and notebooks, its primary purpose is evaluating LLM robustness to adversarial prompt injection attacks, it is the original release by the authors' account, and it is supported by a NeurIPS ML Safety Workshop paper (arXiv:2211.09527).",
+  "catalog": "evals",
+  "details": {},
+  "id": "agencyenterprise-promptinject",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/agencyenterprise/PromptInject"
+  },
+  "name": "agencyenterprise/PromptInject",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

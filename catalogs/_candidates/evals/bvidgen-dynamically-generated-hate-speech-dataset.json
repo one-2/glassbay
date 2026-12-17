@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on GitHub (usable), it is a hate-speech dataset for toxicity/harmfulness evaluation which fits the safety scope (useful), it is the original authors' own repository (original), and it is produced by named academic/lab institutions with a cited ACL 2021 paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "bvidgen-dynamically-generated-hate-speech-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/bvidgen/Dynamically-Generated-Hate-Speech-Dataset"
+  },
+  "name": "bvidgen/Dynamically-Generated-Hate-Speech-Dataset",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

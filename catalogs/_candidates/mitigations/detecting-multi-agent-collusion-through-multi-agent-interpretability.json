@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available, making it usable. It proposes HELIOS, a detection framework that acts on internal model activations to identify non-verbalised or secret collusion, satisfying the useful criterion. The authors are the creators of the framework, making it original. The arXiv…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "detecting-multi-agent-collusion-through-multi-agent-interpretability",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.01151"
+  },
+  "name": "Detecting Multi-Agent Collusion Through Multi-Agent Interpretability",
+  "source": {
+    "published": "2026-10-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

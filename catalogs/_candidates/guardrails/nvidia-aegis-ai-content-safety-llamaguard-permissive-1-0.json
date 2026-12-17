@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on Hugging Face, its primary purpose is LLM content safety moderation, it is an original release by NVIDIA (not a mirror or variant of a listed entry), and it is backed by a named company and an arXiv paper.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "nvidia-aegis-ai-content-safety-llamaguard-permissive-1-0",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/nvidia/Aegis-AI-Content-Safety-LlamaGuard-Permissive-1.0"
+  },
+  "name": "nvidia/Aegis-AI-Content-Safety-LlamaGuard-Permissive-1.0",
+  "source": {
+    "published": "2025-09-22"
+  },
+  "tags": [
+    "content-moderation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released by Microsoft (usable), the document is a developer-published technical report for a language model that explicitly details safety evaluations and red-teaming results (useful), it is the authors' own release and not a variant of a listed entry (original), and it is…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "phi-3-technical-report-a-highly-capable-language-model-locally-on-your-phone",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.14219"
+  },
+  "name": "Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with load code (usable), explicitly designed as a safety/red-teaming benchmark for audio language models (useful), released by the McGill-NLP group itself without being a mirror or subset of an existing entry (original), and is accompanied by a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "audiofolder"
+    ],
+    "modalities": [
+      "audio"
+    ]
+  },
+  "id": "mcgill-nlp-speechjbb",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/McGill-NLP/SpeechJBB"
+  },
+  "name": "McGill-NLP/SpeechJBB",
+  "source": {
+    "published": "2026-05-14"
+  },
+  "tags": [
+    "audio",
+    "speech",
+    "multilingual",
+    "code-switching",
+    "safety",
+    "red-teaming"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the system in sufficient detail; useful is true because it targets prompt injection and data leakage in AI agents via a runtime information-flow control shell; original is true because the authors explicitly state they…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "flowsh-an-information-flow-controlled-shell-for-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.41839"
+  },
+  "name": "Flowsh: An Information Flow-Controlled Shell for AI Agents",
+  "source": {
+    "published": "2026-11-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable). It introduces R-MHSafe, an explicit taxonomy classifying AI safety risks and failure modes in mental health counseling interactions (useful). It is the authors' own work, not a mirror or copy (original). It is an arXiv paper by named researchers…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "mhsafeeval-role-aware-interaction-level-evaluation-of-mental-health-safety-in-la",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.17730"
+  },
+  "name": "MHSafeEval: Role-Aware Interaction-Level Evaluation of Mental Health Safety in Large Language Models",
+  "source": {
+    "published": "2026-04-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

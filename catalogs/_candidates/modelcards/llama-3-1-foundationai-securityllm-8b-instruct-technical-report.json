@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the model is released publicly; useful is yes because it is a developer-published technical report for an LLM that reports comprehensive evaluations; original is yes because the authors state they are releasing the model themselves; credible is yes…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "llama-3-1-foundationai-securityllm-8b-instruct-technical-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.01059"
+  },
+  "name": "Llama-3.1-FoundationAI-SecurityLLM-8B-Instruct Technical Report",
+  "source": {
+    "published": "2025-08-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

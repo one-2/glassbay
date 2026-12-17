@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, explicitly designed as a jailbreak evaluation benchmark for LLMs, released by the CHATS-Lab research group, and accompanied by a matching arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "chats-lab-persuasive-jailbreaker-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/CHATS-Lab/Persuasive-Jailbreaker-Data"
+  },
+  "name": "CHATS-Lab/Persuasive-Jailbreaker-Data",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

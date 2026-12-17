@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the repository contains public code, a bundled ONNX classifier, and installation instructions; useful is yes because it explicitly detects and blocks prompt injection in agent tool calls; original is yes because it is the primary repository by StackOneHQ, not a mirror or…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "stackonehq-defender",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/StackOneHQ/defender"
+  },
+  "name": "StackOneHQ/defender",
+  "source": {
+    "published": "2026-02-13"
+  },
+  "tags": [
+    "ai-security",
+    "indirect-prompt-injection",
+    "llm-security",
+    "mcp-security",
+    "prompt-injection",
+    "prompt-injection-defense"
+  ],
+  "tier": "candidate"
+}

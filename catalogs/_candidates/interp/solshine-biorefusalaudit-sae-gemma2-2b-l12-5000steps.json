@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts SAE weights and training code (usable); it is a sparse autoencoder designed to read/steer Gemma 2 2B internals for safety auditing (useful); the page explicitly describes it as the authors' own training run and repository (original); and it links to a technical report/paper…",
+  "catalog": "interp",
+  "details": {},
+  "id": "solshine-biorefusalaudit-sae-gemma2-2b-l12-5000steps",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Solshine/biorefusalaudit-sae-gemma2-2b-l12-5000steps"
+  },
+  "name": "Solshine/biorefusalaudit-sae-gemma2-2b-l12-5000steps",
+  "source": {
+    "published": "2026-05-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

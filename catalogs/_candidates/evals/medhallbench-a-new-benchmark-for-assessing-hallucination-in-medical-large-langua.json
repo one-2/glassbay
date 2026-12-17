@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page links to associated code and data repositories; useful is true because it is a benchmark specifically designed to measure medical hallucination, a safety and reliability risk for LLMs; original is true because the authors explicitly introduce and release their…",
+  "catalog": "evals",
+  "details": {},
+  "id": "medhallbench-a-new-benchmark-for-assessing-hallucination-in-medical-large-langua",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.18947"
+  },
+  "name": "MedHallBench: A New Benchmark for Assessing Hallucination in Medical Large Language Models",
+  "source": {
+    "published": "2024-12-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

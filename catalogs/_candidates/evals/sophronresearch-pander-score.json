@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and benchmark runner are publicly available on Hugging Face, its primary purpose is measuring sycophancy in language models, it is the authors' own release and not a mirror or subset of a listed entry, and it is supported by a named paper by the authors despite lacking a direct URL in…",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "sophronresearch-pander-score",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/sophronresearch/pander-score"
+  },
+  "name": "sophronresearch/pander-score",
+  "source": {
+    "published": "2026-08-17"
+  },
+  "tags": [
+    "evaluation",
+    "benchmark",
+    "sycophancy",
+    "credence"
+  ],
+  "tier": "candidate"
+}

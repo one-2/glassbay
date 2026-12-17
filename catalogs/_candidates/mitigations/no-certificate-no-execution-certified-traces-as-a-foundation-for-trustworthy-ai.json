@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it describes a runtime certification protocol that blocks execution of impermissible traces; original is true because it is the authors' own formalization and not a copy of a listed entry;",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "no-certificate-no-execution-certified-traces-as-a-foundation-for-trustworthy-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.24462"
+  },
+  "name": "No Certificate, No Execution: Certified Traces as a Foundation for Trustworthy AI Agents",
+  "source": {
+    "published": "2026-05-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

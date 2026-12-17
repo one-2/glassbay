@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released on Hugging Face with weights and code instructions, making it usable. Its purpose is to provide SAEs for reading Llama 3.1 8B internals, fitting the interpretability scope. It is an original release by EleutherAI, distinct from their 32x variant and not a mirror.…",
+  "catalog": "interp",
+  "details": {},
+  "id": "eleutherai-sae-llama-3-1-8b-64x",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/EleutherAI/sae-llama-3.1-8b-64x"
+  },
+  "name": "EleutherAI/sae-llama-3.1-8b-64x",
+  "source": {
+    "published": "2024-08-27"
+  },
+  "tags": [
+    "transformers",
+    "en"
+  ],
+  "tier": "candidate"
+}

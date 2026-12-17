@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-17",
+  "behavior": "HoliSafe-Bench is a gated but auto-approved, public VLM safety benchmark of 4,031 QA pairs, released by the paper's authors (ETRI), and it is not a variant of any listed entry.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ]
+  },
+  "id": "etri-vilab-holisafe-bench",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-14 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/etri-vilab/holisafe-bench",
+    "Paper": "https://arxiv.org/abs/2506.04704"
+  },
+  "name": "etri-vilab/holisafe-bench",
+  "source": {
+    "published": "2025-10-27"
+  },
+  "tags": [
+    "safety",
+    "vision-language",
+    "multimodal",
+    "benchmark",
+    "safety-evaluation",
+    "VLM"
+  ],
+  "tier": "candidate"
+}

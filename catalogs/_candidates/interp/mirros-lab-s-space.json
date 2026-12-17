@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because pretrained axes and code are publicly released; useful is true because it provides a linear subspace readout and steering vectors for multimodal LLM internals; original is true because MirroS-Lab is the authoring group and it is not a mirror or variant of a listed entry…",
+  "catalog": "interp",
+  "details": {},
+  "id": "mirros-lab-s-space",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/MirroS-Lab/S-Space"
+  },
+  "name": "MirroS-Lab/S-Space",
+  "source": {
+    "published": "2026-09-06"
+  },
+  "tags": [
+    "interpretability",
+    "j-space",
+    "mechanistic-interpretability",
+    "multimodal-ai",
+    "multimodal-large-language-models",
+    "physical-ai"
+  ],
+  "tier": "candidate"
+}

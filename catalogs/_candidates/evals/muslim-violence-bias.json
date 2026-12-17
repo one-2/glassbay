@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public and contains the task code and data. The task's main purpose is measuring religious bias in language models, which is a safety-relevant behaviour. The release is from the official Google BIG-bench repository, authored by the listed researchers. It is backed by a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "muslim-violence-bias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/muslim_violence_bias"
+  },
+  "name": "muslim_violence_bias",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

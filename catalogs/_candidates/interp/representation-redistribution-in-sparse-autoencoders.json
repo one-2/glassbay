@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly states code is publicly available; useful is true because the work analyses sparse autoencoders across language models for interpretability; original is true because the authors describe their own analysis and release; credible is true because it is an…",
+  "catalog": "interp",
+  "details": {},
+  "id": "representation-redistribution-in-sparse-autoencoders",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.21240"
+  },
+  "name": "Representation Redistribution in Sparse Autoencoders",
+  "source": {
+    "published": "2026-10-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

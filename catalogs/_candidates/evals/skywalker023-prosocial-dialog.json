@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on GitHub and HuggingFace; it provides safety-labeled dialogues for evaluating prosocial/unsafe model behaviour; the page explicitly states it is the authors' official repository; it is accompanied by an EMNLP 2022 venue paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "skywalker023-prosocial-dialog",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/skywalker023/prosocial-dialog"
+  },
+  "name": "skywalker023/prosocial-dialog",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

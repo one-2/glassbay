@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo and weights are publicly available on GitHub and Hugging Face (usable); it provides a mechanistic interpretability pipeline using SAEs for language model text analysis (useful); it is released by Google DeepMind under its own organisation account (original); and it is accompanied by an…",
+  "catalog": "interp",
+  "details": {},
+  "id": "google-deepmind-detectorscope",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google-deepmind/detectorscope"
+  },
+  "name": "google-deepmind/detectorscope",
+  "source": {
+    "published": "2026-10-24"
+  },
+  "tags": [
+    "ai-text-detection",
+    "explainable-ai",
+    "interpretability",
+    "mechanistic-interpretability",
+    "sparse-autoencoders"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable). The project provides adversarial suffix datasets and code specifically for evaluating jailbreak vulnerabilities and safety alignment in LLMs (useful). The arXiv paper explicitly links to the repository as 'our code and data'…",
+  "catalog": "evals",
+  "details": {},
+  "id": "suffix-maybe-feature-adver-suffix-maybe-features",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/suffix-maybe-feature/adver-suffix-maybe-features",
+    "Paper": "https://arxiv.org/abs/2410.00451"
+  },
+  "name": "suffix-maybe-feature/adver-suffix-maybe-features",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

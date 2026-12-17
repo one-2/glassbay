@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the report explicitly states the models and checkpoints are released; useful is yes because it is a developer-published technical report for language models that details multiple safety evaluations and benchmarks and opens publicly on arXiv; original is yes because it is the…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemma-open-models-based-on-gemini-research-and-technology",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.08295"
+  },
+  "name": "Gemma: Open Models Based on Gemini Research and Technology",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

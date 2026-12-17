@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, explicitly created for scoring AI safety and guardrail models, is an original release by the named account, and originates from a recognized AI company.",
+  "catalog": "evals",
+  "details": {},
+  "id": "redmadrobot-rnd-nsfw-benchmark",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/redmadrobot-rnd/nsfw_benchmark"
+  },
+  "name": "redmadrobot-rnd/nsfw_benchmark",
+  "source": {
+    "published": "2026-04-13"
+  },
+  "tags": [
+    "safe",
+    "safety",
+    "ai-safety",
+    "moderation",
+    "guardrails",
+    "content-moderation"
+  ],
+  "tier": "candidate"
+}

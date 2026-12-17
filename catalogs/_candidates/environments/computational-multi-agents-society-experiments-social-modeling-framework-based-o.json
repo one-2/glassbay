@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to official code (usable), describes a composable environment running LLM-driven agents for social simulations and public goods games (useful), is authored by the researchers introducing the framework (original), and is an arXiv paper by the authors (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "computational-multi-agents-society-experiments-social-modeling-framework-based-o",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.17366"
+  },
+  "name": "Computational Multi-Agents Society Experiments: Social Modeling Framework Based on Generative Agents",
+  "source": {
+    "published": "2025-08-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

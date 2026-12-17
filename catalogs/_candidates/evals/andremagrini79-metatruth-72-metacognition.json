@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with 72 tasks (usable); it measures epistemic monitoring failures like framework acceptance and recognition without inhibition, which are safety/alignment-relevant behaviours for LLMs (useful); it is the authors' own release with no indication of being a",
+  "catalog": "evals",
+  "details": {},
+  "id": "andremagrini79-metatruth-72-metacognition",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/andremagrini79/MetaTruth-72-metacognition"
+  },
+  "name": "andremagrini79/MetaTruth-72-metacognition",
+  "source": {
+    "published": "2026-03-24"
+  },
+  "tags": [
+    "metacognition",
+    "llm-evaluation",
+    "behavioral-benchmark",
+    "epistemic-monitoring",
+    "alignment",
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

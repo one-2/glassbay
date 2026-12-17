@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states the code is publicly available; useful is true because the evaluation's main purpose is measuring patient safety compliance and risk posture in clinical LLMs; original is true because it is the authors' own release and not a mirror or variant of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "the-persona-paradox-medical-personas-as-behavioral-priors-in-clinical-language-m",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.05376"
+  },
+  "name": "The Persona Paradox: Medical Personas as Behavioral Priors in Clinical Language Models",
+  "source": {
+    "published": "2026-01-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

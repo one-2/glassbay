@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available via the provided link (usable), it is a safety benchmark for hate speech detection in language models (useful), it is the authors' own release described in their paper (original), and it has an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "hateday",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.15462"
+  },
+  "name": "HateDay",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

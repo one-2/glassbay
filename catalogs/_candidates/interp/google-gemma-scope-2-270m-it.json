@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released on HuggingFace with weights (usable); it provides SAEs and transcoders specifically for reading and steering the internals of the Gemma 3 270m IT language model (useful); it is an official release from the Google/DeepMind organisation under their own HuggingFace…",
+  "catalog": "interp",
+  "details": {},
+  "id": "google-gemma-scope-2-270m-it",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/google/gemma-scope-2-270m-it"
+  },
+  "name": "google/gemma-scope-2-270m-it",
+  "source": {
+    "published": "2026-01-08"
+  },
+  "tags": [
+    "Google Gemma Scope 2 - Neuronpedia"
+  ],
+  "tier": "candidate"
+}

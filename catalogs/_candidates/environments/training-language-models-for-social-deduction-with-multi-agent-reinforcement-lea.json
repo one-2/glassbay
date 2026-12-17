@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the abstract explicitly states 'we release our code and models'; useful: it trains language models to communicate and coordinate in a multi-agent social deduction game setting; original: the authors describe their own work and release ('we release our code and models'); credible: the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "training-language-models-for-social-deduction-with-multi-agent-reinforcement-lea",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.06060"
+  },
+  "name": "Training Language Models for Social Deduction with Multi-Agent Reinforcement Learning",
+  "source": {
+    "published": "2025-02-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

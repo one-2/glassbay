@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with code and data files (usable); it provides simulated conversations and LLM-judge rubrics specifically for measuring assistant behaviours in safety-relevant mental health contexts (useful); it is the direct release by Transluce, not a mirror or…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "transluce-simmh-chat",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Transluce/SimMH-Chat"
+  },
+  "name": "Transluce/SimMH-Chat",
+  "source": {
+    "published": "2026-08-30"
+  },
+  "tags": [
+    "mental-health",
+    "ai-safety",
+    "simulated-users",
+    "llm-judges",
+    "conversations"
+  ],
+  "tier": "candidate"
+}

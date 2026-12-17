@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub repository and arXiv paper are publicly linked; useful is true because it is a red-teaming framework for generating adversarial prompts to test LLM safety; original is true because the page describes the authors' own GASP framework and links to their repository…",
+  "catalog": "evals",
+  "details": {},
+  "id": "llm-gasp-gasp",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/llm-gasp/gasp",
+    "Paper": "https://arxiv.org/abs/2411.14133"
+  },
+  "name": "llm-gasp/gasp",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), designed specifically for red-teaming and evaluating prompt injection boundaries in agentic workflows (useful), is the original release by the author/company (original), and is backed by a named company (AltaySec) and a technical write-up…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "3nesdeniz-agentic-prompt-injection-boundary-pairs",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs"
+  },
+  "name": "3nesdeniz/agentic-prompt-injection-boundary-pairs",
+  "source": {
+    "published": "2026-07-13"
+  },
+  "tags": [
+    "ai-security",
+    "llm-security",
+    "prompt-injection",
+    "agentic-ai",
+    "red-teaming",
+    "hard-negatives"
+  ],
+  "tier": "candidate"
+}

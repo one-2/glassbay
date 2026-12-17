@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a publicly released multimodal safety benchmark (usable), explicitly designed to evaluate LLM/MLLM safety behaviours like vulnerability and oversensitivity (useful), is authored by the creators of the benchmark (original), and is accompanied by an arXiv paper from the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "usb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.23793"
+  },
+  "name": "USB",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

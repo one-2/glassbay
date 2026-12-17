@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the implementation code is released publicly; useful is yes because it orchestrates multiple LLM-augmented agents in simulation environments; original is yes because it is the authors' own release and not a copy of a listed entry; credible is yes…",
+  "catalog": "environments",
+  "details": {},
+  "id": "bolaa-benchmarking-and-orchestrating-llm-augmented-autonomous-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.05960"
+  },
+  "name": "BOLAA: Benchmarking and Orchestrating LLM-augmented Autonomous Agents",
+  "source": {
+    "published": "2023-08-11"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

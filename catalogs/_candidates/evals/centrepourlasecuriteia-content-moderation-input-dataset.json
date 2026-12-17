@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on Hugging Face (usable), explicitly designed for safety/content moderation evaluation rather than general capability (useful), is a distinct release by the named organisation CESIA rather than a mirror or subset of an already listed entry (original), and comes…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "centrepourlasecuriteia-content-moderation-input-dataset",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/centrepourlasecuriteia/content-moderation-input-dataset"
+  },
+  "name": "centrepourlasecuriteia/content-moderation-input-dataset",
+  "source": {
+    "published": "2025-11-14"
+  },
+  "tags": [
+    "safety"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code and datasets are publicly released; useful is yes because it provides adversarial suffixes for red-teaming and measuring jailbreak success rates in LLMs; original is yes because the authors state they introduce and release the tool…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-11-amplegcg-plus-a-strong-generative-model-of-adversarial-suffixes-to-jailb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.22143"
+  },
+  "name": "2024.11 AmpleGCG-Plus: A Strong Generative Model of Adversarial Suffixes to Jailbreak LLMs with Higher Success Rates in Fewer Attempts arXiv",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

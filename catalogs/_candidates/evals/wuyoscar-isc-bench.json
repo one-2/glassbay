@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub repository and arXiv paper are publicly linked; useful is true because the benchmark explicitly measures safety collapse and harmful content generation in LLMs and coding agents; original is true because the authors release their own framework and data without…",
+  "catalog": "evals",
+  "details": {},
+  "id": "wuyoscar-isc-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/wuyoscar/ISC-Bench",
+    "Paper": "https://arxiv.org/abs/2603.23509"
+  },
+  "name": "wuyoscar/ISC-Bench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly releases the dataset and code (usable), it is a benchmark for jailbreaking large audio-language models (useful), it is the authors' own release (original), and it is accompanied by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "audiojailbreakbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.15406"
+  },
+  "name": "AudioJailbreakBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

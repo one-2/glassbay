@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: The GitHub repository is publicly available with an Apache 2.0 licence. Useful: It is a framework that builds a setting to run and collaborate multiple language model agents together in a single session. Original: The repository is owned and released by the `omnigent-ai` organisation itself.",
+  "catalog": "environments",
+  "details": {},
+  "id": "omnigent-ai-omnigent",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/omnigent-ai/omnigent"
+  },
+  "name": "omnigent-ai/omnigent",
+  "source": {
+    "published": "2026-06-11"
+  },
+  "tags": [
+    "agent-framework",
+    "agent-governance",
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "ai-agent"
+  ],
+  "tier": "candidate"
+}

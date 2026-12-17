@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), it explicitly presents a lifecycle-aware taxonomy classifying AI risks, failure modes, and attacks across content safety, model integrity, runtime, and ecosystem layers (useful), it is authored by Cisco researchers presenting their own framework…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "cisco-integrated-ai-security-and-safety-framework-report",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.12921"
+  },
+  "name": "Cisco Integrated AI Security and Safety Framework Report",
+  "source": {
+    "published": "2025-12-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

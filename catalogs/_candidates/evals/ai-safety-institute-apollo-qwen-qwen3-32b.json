@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The probe weights and loading code are publicly available on Hugging Face and via the lie_detectors library (usable). Its main purpose is to detect deceptive behaviour in a language model, which is a safety-relevant alignment behaviour (useful). It is an official release from the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-safety-institute-apollo-qwen-qwen3-32b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ai-safety-institute/apollo-qwen-qwen3-32b"
+  },
+  "name": "ai-safety-institute/apollo-qwen-qwen3-32b",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Apollo-Style Deception Probes"
+  ],
+  "tier": "candidate"
+}

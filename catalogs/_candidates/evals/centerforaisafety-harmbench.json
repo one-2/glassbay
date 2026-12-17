@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and data, its primary purpose is evaluating LLM safety and red-teaming robustness, it is the original release by the centerforaisafety group, and it is backed by a matching arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "centerforaisafety-harmbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/centerforaisafety/HarmBench",
+    "Paper": "https://arxiv.org/abs/2402.04249"
+  },
+  "name": "centerforaisafety/HarmBench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

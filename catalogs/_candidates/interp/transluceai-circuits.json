@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The GitHub repository is public and contains code, configs, and a pipeline that produces circuit data files. useful: The library is explicitly designed for tracing and analyzing MLP neuron circuits in Llama and Qwen language models. original: The repository is owned and authored by…",
+  "catalog": "interp",
+  "details": {},
+  "id": "transluceai-circuits",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/TransluceAI/circuits"
+  },
+  "name": "TransluceAI/circuits",
+  "source": {
+    "published": "2026-01-15"
+  },
+  "tags": [
+    "circuit-tracing",
+    "language-model",
+    "mechanistic-interpretability"
+  ],
+  "tier": "candidate"
+}

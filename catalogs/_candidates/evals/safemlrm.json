@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly states it open-sources the OpenSafeMLRM toolkit (usable), which is a safety evaluation suite for multimodal reasoning models measuring jailbreak success and safety blind spots (useful), authored by the researchers who released it (original), and is accompanied by the arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safemlrm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.08813"
+  },
+  "name": "SafeMLRM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it explicitly classifies AI risks into a four-tiered taxonomy of 314 categories; original is true because the authors present their own taxonomy rather than mirroring another group's work;",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "ai-risk-categorization-decoded-air-2024-from-government-regulations-to-corporate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.17864"
+  },
+  "name": "AI Risk Categorization Decoded (AIR 2024): From Government Regulations to Corporate Policies",
+  "source": {
+    "published": "2024-10-09"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

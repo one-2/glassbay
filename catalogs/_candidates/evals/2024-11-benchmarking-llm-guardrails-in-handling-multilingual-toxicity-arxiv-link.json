@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page introduces a multilingual toxicity test suite for LLM guardrails, making it a public benchmark (usable), focused on safety evaluation of language models (useful), authored by the researchers themselves (original), and backed by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-11-benchmarking-llm-guardrails-in-handling-multilingual-toxicity-arxiv-link",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.22153"
+  },
+  "name": "2024.11 Benchmarking LLM Guardrails in Handling Multilingual Toxicity arXiv link link",
+  "source": {
+    "published": "2024-10-29"
+  },
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

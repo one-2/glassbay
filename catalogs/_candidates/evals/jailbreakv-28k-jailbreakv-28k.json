@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with code to load and run it, its primary purpose is evaluating LLM/MLLM safety against jailbreak attacks, it is the authors' own release with no indication of being a mirror or subset of a listed benchmark, and it is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailbreakv-28k-jailbreakv-28k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/JailbreakV-28K/JailBreakV-28k"
+  },
+  "name": "JailbreakV-28K/JailBreakV-28k",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

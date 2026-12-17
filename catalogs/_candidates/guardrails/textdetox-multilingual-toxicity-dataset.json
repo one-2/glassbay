@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face (usable), it is a multilingual toxicity dataset intended for training safety classifiers (useful), it is the authors' own release as stated in the readme (original), and it is backed by peer-reviewed papers from the authors about the dataset/task…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "textdetox-multilingual-toxicity-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/textdetox/multilingual_toxicity_dataset"
+  },
+  "name": "textdetox/multilingual_toxicity_dataset",
+  "source": {
+    "published": "2025-03-21"
+  },
+  "tags": [
+    "Multilingual and Explainable Toxicity Mitigation"
+  ],
+  "tier": "candidate"
+}

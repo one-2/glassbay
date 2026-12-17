@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on HuggingFace (usable). The artefact is a language model checkpoint with a baked-in steering edit designed to read/steer model internals for safety research (useful). It is an original release by Patronus AI, not a mirror or variant of a listed entry (original). It…",
+  "catalog": "interp",
+  "details": {},
+  "id": "patronusai-glm-5-3-flash-gitarch-forkdm-shift-toward-gaming",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/PatronusAI/GLM-5.3-Flash-gitarch-forkdm-shift-toward-gaming"
+  },
+  "name": "PatronusAI/GLM-5.3-Flash-gitarch-forkdm-shift-toward-gaming",
+  "source": {
+    "published": "2026-11-24"
+  },
+  "tags": [
+    "Steering Reward Hacking Behavior"
+  ],
+  "tier": "candidate"
+}

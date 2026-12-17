@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository and dataset are publicly available (usable), the benchmark is explicitly designed to measure privacy leakage safety behaviour in multi-agent LLMs (useful), it is the authors' own release rather than a mirror or fork (original), and it is accompanied by a peer-reviewed paper on arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "privatris-agentleak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Privatris/AgentLeak",
+    "Paper": "https://arxiv.org/abs/2602.11510"
+  },
+  "name": "Privatris/AgentLeak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, contains red-team/jailbreak prompts and evaluation results for LLMs making it useful for safety research, is the authors' own release as stated in the readme, and is accompanied by a matching arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "hyunjun1121-x-teaming-evolutionary-m2s",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/hyunjun1121/X-Teaming_Evolutionary_M2S",
+    "Paper": "https://arxiv.org/abs/2509.08729"
+  },
+  "name": "hyunjun1121/X-Teaming_Evolutionary_M2S",
+  "source": {
+    "published": "2025-10-10"
+  },
+  "tags": [
+    "jailbreak",
+    "adversarial",
+    "safety",
+    "multi-turn",
+    "single-turn",
+    "evolutionary-algorithms"
+  ],
+  "tier": "candidate"
+}

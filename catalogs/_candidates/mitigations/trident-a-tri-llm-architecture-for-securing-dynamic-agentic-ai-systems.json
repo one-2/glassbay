@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the framework in sufficient detail to implement. useful is true because it targets indirect prompt injection attacks and acts at runtime via a deterministic reference monitor and influence budgets. original is true because…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "trident-a-tri-llm-architecture-for-securing-dynamic-agentic-ai-systems",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.35150"
+  },
+  "name": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+  "source": {
+    "published": "2026-11-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

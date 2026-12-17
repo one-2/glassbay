@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and dataset are publicly available on GitHub and HuggingFace (usable); the repo's primary purpose is to evaluate jailbreak resistance and safety of pruned LLMs (useful); it is the authors' own repository for their paper's experiments (original); and it is accompanied by an arXiv paper by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "crystaleye42-eval-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/CrystalEye42/eval-safety",
+    "Paper": "https://arxiv.org/abs/2401.10862"
+  },
+  "name": "CrystalEye42/eval-safety",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

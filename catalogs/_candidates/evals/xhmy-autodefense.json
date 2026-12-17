@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the code and data are publicly available on GitHub; useful is yes because it provides an evaluation harness to measure attack success rate and false positive rates for safety defence; original is yes because the GitHub account XHMY hosts the authors' own release; credible is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "xhmy-autodefense",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/XHMY/AutoDefense",
+    "Paper": "https://arxiv.org/abs/2403.04783"
+  },
+  "name": "XHMY/AutoDefense",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

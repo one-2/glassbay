@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly provides a structured taxonomy of 34 fault types and four architectural dimensions detailing failure modes and root causes in agentic AI (useful), is the authors' own empirical study (original), and is backed by a public arXiv paper…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "characterizing-faults-in-agentic-ai-a-taxonomy-of-types-symptoms-and-root-causes",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.06847"
+  },
+  "name": "Characterizing Faults in Agentic AI: A Taxonomy of Types, Symptoms, and Root Causes",
+  "source": {
+    "published": "2026-03-06"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

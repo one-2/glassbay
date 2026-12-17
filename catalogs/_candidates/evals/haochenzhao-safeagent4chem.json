@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page explicitly links to a public GitHub repository for code and dataset; useful is true because the benchmark's primary purpose is evaluating LLM safety (dangerous behaviour, legality, jailbreaking) rather than pure capability; original is true because the page…",
+  "catalog": "evals",
+  "details": {},
+  "id": "haochenzhao-safeagent4chem",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/HaochenZhao/SafeAgent4Chem",
+    "Paper": "https://arxiv.org/abs/2411.16736"
+  },
+  "name": "HaochenZhao/SafeAgent4Chem",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

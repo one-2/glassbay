@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a runtime OS-layer protocol that enforces identity, input mediation, memory governance, and execution control to prevent prompt injection, memory poisoning, and tool misuse…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "agentkernel-the-trust-native-agentic-operating-system",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.29647"
+  },
+  "name": "AgentKernel: The Trust-Native Agentic Operating System",
+  "source": {
+    "published": "2026-08-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

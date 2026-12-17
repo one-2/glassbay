@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page links to a public GitHub repository for the code; useful is true because the artefact is explicitly designed as a guardrail to detect and mitigate safety risks for LLM agents; original is true because the page describes the authors' own release from their lab's",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "agrail-a-lifelong-agent-guardrail-with-effective-and-adaptive-safety-detection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SaFoLab-WISC/AGrail4Agent",
+    "Paper": "https://arxiv.org/abs/2502.11448"
+  },
+  "name": "AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

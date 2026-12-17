@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly links to code and data; useful is true because it provides a runnable workflow for multiple LLM agents in negotiation games; original is true because the authors describe their own release; credible is true because it is an arXiv paper by the authors about",
+  "catalog": "environments",
+  "details": {},
+  "id": "game-theoretic-llm-agent-workflow-for-negotiation-games",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.05990"
+  },
+  "name": "Game-theoretic LLM: Agent Workflow for Negotiation Games",
+  "source": {
+    "published": "2024-11-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

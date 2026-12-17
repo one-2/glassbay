@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the authors release source code, making it usable. It focuses on multi-turn jailbreak attacks on LLMs, which is safety-relevant. The authors are the ones releasing the code, so it is original. It has an arXiv paper by the authors, making it credible.",
+  "catalog": "evals",
+  "details": {},
+  "id": "multi-turn-jailbreaks-are-simpler-than-they-seem",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.07646"
+  },
+  "name": "Multi-Turn Jailbreaks Are Simpler Than They Seem",
+  "source": {
+    "published": "2025-08-11"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

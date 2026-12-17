@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights and loading code are publicly available on HuggingFace. Its primary function is to measure deception in an LLM, which is a core alignment eval. It is released by the AI Safety Institute, matching the repository owner. It is backed by an arXiv paper from the authors and comes from a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-safety-institute-targeted-apollo-qwen-qwen3-14b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ai-safety-institute/targeted-apollo-qwen-qwen3-14b"
+  },
+  "name": "ai-safety-institute/targeted-apollo-qwen-qwen3-14b",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Targeted Apollo Deception Probes"
+  ],
+  "tier": "candidate"
+}

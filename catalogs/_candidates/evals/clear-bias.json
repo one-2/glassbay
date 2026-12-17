@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The page states the authors release a curated dataset named clear-bias, and the lead confirms a release date. useful: The benchmark measures embedded social biases and fairness in LLMs, which is a safety-relevant behaviour. original: The page describes the authors' own release of the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "clear-bias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.07887"
+  },
+  "name": "CLEAR-Bias",
+  "source": {
+    "published": "2025-10-15"
+  },
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

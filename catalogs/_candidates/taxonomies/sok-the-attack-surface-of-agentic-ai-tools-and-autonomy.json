@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly classifies agentic AI attack vectors and failure modes (useful), is authored by the researchers themselves (original), and is backed by a peer-reviewed arXiv preprint (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "sok-the-attack-surface-of-agentic-ai-tools-and-autonomy",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.22928"
+  },
+  "name": "SoK: The Attack Surface of Agentic AI - Tools and Autonomy",
+  "source": {
+    "published": "2026-03-24"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

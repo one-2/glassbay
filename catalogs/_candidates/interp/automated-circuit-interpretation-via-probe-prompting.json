@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because code, datasets, and a demo are publicly released; useful is yes because it provides a harness to read/steer LLM internals via probe prompting and attribution graphs; original is yes because the authors describe their own release of the harness and datasets; credible is yes…",
+  "catalog": "interp",
+  "details": {},
+  "id": "automated-circuit-interpretation-via-probe-prompting",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.07002"
+  },
+  "name": "Automated Circuit Interpretation via Probe Prompting",
+  "source": {
+    "published": "2025-11-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

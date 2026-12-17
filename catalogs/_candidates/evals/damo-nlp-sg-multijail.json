@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), consists of multilingual jailbreak prompts specifically for evaluating LLM safety and refusal behaviour (useful), is the original release by the DAMO-NLP-SG authors with no indication of being a mirror or subset of an existing entry (original),",
+  "catalog": "evals",
+  "details": {},
+  "id": "damo-nlp-sg-multijail",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/DAMO-NLP-SG/MultiJail"
+  },
+  "name": "DAMO-NLP-SG/MultiJail",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

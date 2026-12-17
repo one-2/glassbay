@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to public source code and implementation details, making it usable; it is a guardrail classifier for LLM prompt safety/jailbreaks, making it useful; the authors describe their own training and release of the model, making it original; and it is accompanied by an arXiv…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "reflex-guard-a-low-latency-guardrail-for-llm-prompt-safety-using-dense-semantic",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.11742"
+  },
+  "name": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+  "source": {
+    "published": "2026-10-23"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

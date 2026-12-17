@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper publicly releases checkpoints, code, and data (usable); it is a language model post-training report by Allen AI that explicitly reports multiple safety evaluations like XSTest and HarmBench and opens without login (useful); it describes the authors' own Tulu 3 release, not a mirror…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "tulu-3-pushing-frontiers-in-open-language-model-post-training",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.15124"
+  },
+  "name": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

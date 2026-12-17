@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly released on Hugging Face with weights and loading code (usable); it is an SAE for a language model intended for interpretability (useful); it is a separate release by the author of the linked paper, not a mirror or duplicate of a listed entry (original); and it is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "iarcuschin-gemma-scope-2b-pt-res-canonical-l12-e2e",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17272",
+    "Weights": "https://huggingface.co/iarcuschin/gemma-scope-2b-pt-res-canonical-l12-e2e"
+  },
+  "name": "iarcuschin/gemma-scope-2b-pt-res-canonical-l12-e2e",
+  "source": {
+    "published": "2026-07-15"
+  },
+  "tags": [
+    "e2e SAEs"
+  ],
+  "tier": "candidate"
+}

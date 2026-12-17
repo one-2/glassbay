@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code, data, and examples; it is a safety benchmark for detecting adversarial attacks in RAG systems; it is the author's own release; and it is accompanied by a peer-reviewed paper by the author.",
+  "catalog": "evals",
+  "details": {},
+  "id": "neerazz-embedguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/neerazz/embedguard"
+  },
+  "name": "neerazz/embedguard",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

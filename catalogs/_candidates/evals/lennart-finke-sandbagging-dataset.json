@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly targets sandbagging which is a safety-relevant model behaviour for AI researchers (useful), is presented as the authors' own release with no indication of being a mirror or variant of a listed entry (original), and references an…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "lennart-finke-sandbagging-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/lennart-finke/sandbagging-dataset"
+  },
+  "name": "lennart-finke/sandbagging-dataset",
+  "source": {
+    "published": "2026-10-08"
+  },
+  "tags": [
+    "code",
+    "security",
+    "vulnerability-detection",
+    "cwe",
+    "sandbagging"
+  ],
+  "tier": "candidate"
+}

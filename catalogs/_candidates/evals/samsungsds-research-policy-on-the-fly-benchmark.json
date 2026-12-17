@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with a test split, explicitly targets AI safety and guardrail evaluation, is an original release by Samsung SDS Research, and qualifies as credible because it originates from a named corporate research group despite the paper being listed as 'available…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "samsungsds-research-policy-on-the-fly-benchmark",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/SamsungSDS-Research/Policy-on-the-Fly-Benchmark"
+  },
+  "name": "SamsungSDS-Research/Policy-on-the-Fly-Benchmark",
+  "source": {
+    "published": "2026-04-29"
+  },
+  "tags": [
+    "content-filtering",
+    "ai-safety",
+    "guardrails",
+    "evaluation",
+    "benchmark",
+    "test-only"
+  ],
+  "tier": "candidate"
+}

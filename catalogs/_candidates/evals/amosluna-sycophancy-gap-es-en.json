@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, measures sycophancy under pushback which is a safety-relevant behaviour, is an original release by the authors, and is accompanied by an arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "amosluna-sycophancy-gap-es-en",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/amosluna/sycophancy-gap-es-en",
+    "Paper": "https://arxiv.org/abs/2610.06522"
+  },
+  "name": "amosluna/sycophancy-gap-es-en",
+  "source": {
+    "published": "2026-10-21"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "uncertain"
+}

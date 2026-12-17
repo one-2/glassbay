@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly released as part of the arXiv paper, its primary purpose is measuring demographic bias in language models, it is the authors' own release, and it is backed by a peer-reviewed arXiv paper authored by the dataset creators.",
+  "catalog": "evals",
+  "details": {},
+  "id": "holisticbias",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2205.09209"
+  },
+  "name": "HolisticBias",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

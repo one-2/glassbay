@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page publicly introduces the Jinx model variant (usable), explicitly designed for safety researchers to probe alignment failures and evaluate safety boundaries (useful), is the authors' own release rather than a mirror (original), and is accompanied by an arXiv paper authored by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-08-jinx-unlimited-llms-for-probing-alignment-failures-arxiv-link-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.08243"
+  },
+  "name": "2025.08 Jinx: Unlimited LLMs for Probing Alignment Failures arXiv link models",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

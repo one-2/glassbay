@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page provides a public code repository link; useful is yes because it runs multiple GPT-4 agents in a competitive virtual town setting to study multi-agent dynamics; original is yes because the authors themselves implemented and released the environment; credible is yes…",
+  "catalog": "environments",
+  "details": {},
+  "id": "competeai-understanding-the-competition-dynamics-in-large-language-model-based-a",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.17512"
+  },
+  "name": "CompeteAI: Understanding the Competition Dynamics in Large Language Model-based Agents",
+  "source": {
+    "published": "2023-10-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

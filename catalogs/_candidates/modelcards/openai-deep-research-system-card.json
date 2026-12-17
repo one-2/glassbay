@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The system card describes a publicly available agentic model (usable), is published by OpenAI and details multiple safety evaluations and red-teaming results (useful), is an original release by the developer rather than a mirror or variant of a listed entry (original), and comes from a named…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "openai-deep-research-system-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://cdn.openai.com/deep-research-system-card.pdf"
+  },
+  "name": "OpenAI Deep Research System Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

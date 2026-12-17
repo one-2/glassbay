@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page states code and data are available (usable), the work focuses on discovering and analyzing knowledge circuits in LLMs like GPT-2 and TinyLlama (useful), it is the authors' own arXiv submission (original), and it is a peer-reviewed NeurIPS 2024 paper by the authors (credible).",
+  "catalog": "interp",
+  "details": {},
+  "id": "knowledge-circuits-in-pretrained-transformers",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.17969"
+  },
+  "name": "Knowledge Circuits in Pretrained Transformers",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace repository is publicly available with weights and documentation (usable). It provides transcoders for the Gemma 2 2B language model to decompose MLP sublayer activations for interpretability (useful). The repository is hosted by the Google organisation and describes its own release…",
+  "catalog": "interp",
+  "details": {},
+  "id": "google-gemma-scope-2b-pt-transcoders",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.11944",
+    "Weights": "https://huggingface.co/google/gemma-scope-2b-pt-transcoders"
+  },
+  "name": "google/gemma-scope-2b-pt-transcoders",
+  "source": {
+    "published": "2024-07-31"
+  },
+  "tags": [
+    "saelens"
+  ],
+  "tier": "candidate"
+}

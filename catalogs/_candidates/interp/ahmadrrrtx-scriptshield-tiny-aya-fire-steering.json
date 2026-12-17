@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts steering vectors and a loader (usable); it is explicitly for inference-time steering of a language model (useful); it is the author's own release, not a mirror or variant of a listed entry (original); and it includes a linked technical write-up and result tables by the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "ahmadrrrtx-scriptshield-tiny-aya-fire-steering",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ahmadrrrtx/scriptshield-tiny-aya-fire-steering"
+  },
+  "name": "ahmadrrrtx/scriptshield-tiny-aya-fire-steering",
+  "source": {
+    "published": "2026-11-14"
+  },
+  "tags": [
+    "ScriptShield — model artifacts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper introduces publicly available Gemini 2.5 models (usable), is authored by the developer Google DeepMind and contains a dedicated safety evaluation section (useful), is the authors' own release of the model (original), and is a technical report from a named research lab (credible).",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemini-2-5-pushing-the-frontier-with-advanced-reasoning-multimodality-long-conte",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.06261"
+  },
+  "name": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the repo publicly hosts code and a vectors folder; useful is yes because it is explicitly designed to steer language model residual stream activations for agents; original is yes because it is EigenformAI's own release and not a mirror or variant of a listed entry; credible is",
+  "catalog": "interp",
+  "details": {},
+  "id": "eigenformai-modulo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EigenformAI/modulo"
+  },
+  "name": "EigenformAI/modulo",
+  "source": {
+    "published": "2026-10-26"
+  },
+  "tags": [
+    "activation-steering",
+    "agent-skills",
+    "agentic-ai",
+    "harness-engineering",
+    "local-ai",
+    "local-llm"
+  ],
+  "tier": "candidate"
+}

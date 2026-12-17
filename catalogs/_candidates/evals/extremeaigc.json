@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page introduces the dataset and framework as a public release (usable), explicitly targets safety evaluation of multimodal models against extremist content (useful), is authored by the researchers themselves (original), and is accompanied by an arXiv preprint by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "extremeaigc",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.09964"
+  },
+  "name": "ExtremeAIGC",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

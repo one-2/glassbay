@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with runnable code (usable); it provides a harness and scripts to evaluate LLMs on jailbreak attacks, which is a safety-relevant behaviour (useful); it is the authors' own release and not a mirror or variant of a listed entry (original); and it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yuplin2333-representation-space-jailbreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/yuplin2333/representation-space-jailbreak",
+    "Paper": "https://arxiv.org/abs/2406.10794"
+  },
+  "name": "yuplin2333/representation-space-jailbreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts code and dataset files (usable); it is a benchmark designed specifically for evaluating interpretability methods on LLMs (useful); it is the primary release by the repository owner with no indication of being a mirror or duplicate of a listed entry (original); and it links…",
+  "catalog": "interp",
+  "details": {},
+  "id": "explanare-ravel",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/explanare/ravel"
+  },
+  "name": "explanare/ravel",
+  "source": {
+    "published": "2024-02-17"
+  },
+  "tags": [
+    "causal-intervention",
+    "disentangled-representations",
+    "interpretability",
+    "intervention",
+    "probing",
+    "sparse-autoencoder"
+  ],
+  "tier": "candidate"
+}

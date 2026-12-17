@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the card accompanies a publicly released model (Nov 2025); useful is true because it is published by the developer, targets LLMs/agents, and details multiple safety evaluations and red-teaming results; original is true because it is Google DeepMind's own release of a newer…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemini-3-pro-model-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Model-Card.pdf"
+  },
+  "name": "Gemini 3 Pro Model Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

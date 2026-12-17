@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly accessible (usable), explicitly classifies AI risks into 13 categories (useful), is authored by the listed researchers (original), and is backed by an arXiv preprint (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-taxonomy-of-systemic-risks-from-general-purpose-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.07780"
+  },
+  "name": "A Taxonomy of Systemic Risks from General-Purpose AI",
+  "source": {
+    "published": "2025-01-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

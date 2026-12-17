@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the dataset and code are publicly released (usable), describes a red-teaming/adversarial prompt benchmark for LLM safety (useful), is authored and released by the paper's authors themselves (original), and is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "safe-child-llm-a-developmental-benchmark-for-evaluating-llm-safety-in-child-llm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.13510"
+  },
+  "name": "Safe-Child-LLM: A Developmental Benchmark for Evaluating LLM Safety in Child-LLM Interactions",
+  "source": {
+    "published": "2025-06-16"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

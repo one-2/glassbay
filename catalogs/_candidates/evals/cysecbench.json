@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the dataset is publicly released (usable), is a red-team/jailbreak prompt set for LLM safety evaluation (useful), is authored and released by the paper's authors (original/same_group false but original true per rules), and is accompanied by an arXiv paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cysecbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.01335"
+  },
+  "name": "CySecBench",
+  "source": {
+    "published": "2025-01-02"
+  },
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the authors explicitly state they open source a framework for running path patching experiments; useful is yes because the framework is designed for analyzing language model internals (GPT-2, induction heads); original is yes because the paper's authors are the ones releasing…",
+  "catalog": "interp",
+  "details": {},
+  "id": "localizing-model-behavior-with-path-patching",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2304.05969"
+  },
+  "name": "Localizing Model Behavior with Path Patching",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

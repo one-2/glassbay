@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper claims its code is publicly available; useful is true because it reads LLM internal circuits to verify generated code; original is true because the authors describe their own work and code release; credible is true because it is accompanied by an arXiv paper…",
+  "catalog": "interp",
+  "details": {},
+  "id": "codecircuit-toward-inferring-llm-generated-code-correctness-via-attribution-grap",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.07080"
+  },
+  "name": "CodeCircuit: Toward Inferring LLM-Generated Code Correctness via Attribution Graphs",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

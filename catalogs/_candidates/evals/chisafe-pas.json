@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces and describes the dataset release (usable), focuses entirely on LLM safety evaluation via adversarial prompts (useful), is authored by the creators of the benchmark (original), and is backed by a peer-reviewed arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "chisafe-pas",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.29667"
+  },
+  "name": "ChiSafe-PAS",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

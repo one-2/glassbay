@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable). The release provides a red-teaming benchmark and safety alignment dataset specifically for LLMs (useful). The repository is authored by the same group that wrote the paper and explicitly describes it as their own work (original).",
+  "catalog": "evals",
+  "details": {},
+  "id": "declare-lab-red-instruct",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/declare-lab/red-instruct",
+    "Paper": "https://arxiv.org/abs/2308.09662"
+  },
+  "name": "declare-lab/red-instruct",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

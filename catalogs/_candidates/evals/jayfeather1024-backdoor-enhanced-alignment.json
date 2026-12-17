@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo is publicly available with code and scripts (usable), provides a harness to measure attack success rates and harmfulness for LLMs (useful), is the authors' own official release (original), and is tied to a NeurIPS'24 paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "jayfeather1024-backdoor-enhanced-alignment",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Jayfeather1024/Backdoor-Enhanced-Alignment"
+  },
+  "name": "Jayfeather1024/Backdoor-Enhanced-Alignment",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

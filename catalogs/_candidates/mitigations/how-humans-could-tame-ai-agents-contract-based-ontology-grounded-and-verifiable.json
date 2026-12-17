@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and links to code, ontology, and benchmark; useful is yes because it describes a deterministic monitor and human-approval protocol that acts on agent actions to prevent attacks; original is yes because the authors explicitly state 'we…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "how-humans-could-tame-ai-agents-contract-based-ontology-grounded-and-verifiable",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.18321"
+  },
+  "name": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+  "source": {
+    "published": "2026-12-11"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

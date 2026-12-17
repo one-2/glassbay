@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead and abstract confirm a public open-source framework release; useful is true because it explicitly enables running multiple LLM agents in conversational settings; original is true because the authors are the creators of AutoGen and it is not a duplicate of a listed…",
+  "catalog": "environments",
+  "details": {},
+  "id": "autogen-enabling-next-gen-llm-applications-via-multi-agent-conversation-framewor",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.08155"
+  },
+  "name": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation Framework",
+  "source": {
+    "published": "2023-08-16"
+  },
+  "tags": [
+    "Multi-agent frameworks"
+  ],
+  "tier": "candidate"
+}

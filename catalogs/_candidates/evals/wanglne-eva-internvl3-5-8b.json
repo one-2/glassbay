@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face (usable). The model is a fine-tuned checkpoint for safety alignment against jailbreaks, not a capability benchmark or general-purpose model (useful). The page is authored by the same group that produced the EVA framework and explicitly states it…",
+  "catalog": "evals",
+  "details": {},
+  "id": "wanglne-eva-internvl3-5-8b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/wanglne/EVA-InternVL3.5-8B"
+  },
+  "name": "wanglne/EVA-InternVL3.5-8B",
+  "source": {
+    "published": "2026-08-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

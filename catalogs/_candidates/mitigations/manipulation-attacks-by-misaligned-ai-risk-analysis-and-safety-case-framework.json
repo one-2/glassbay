@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the framework in sufficient detail to implement; useful is true because it targets manipulation attacks by misaligned AI and provides a governance framework to assess and mitigate them; original is true because the authors…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "manipulation-attacks-by-misaligned-ai-risk-analysis-and-safety-case-framework",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.12872"
+  },
+  "name": "Manipulation Attacks by Misaligned AI: Risk Analysis and Safety Case Framework",
+  "source": {
+    "published": "2025-07-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

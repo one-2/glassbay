@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo is public with code and artefacts (usable). It provides jailbreak attack scripts and artefacts to measure LLM safety vulnerabilities to implicit reference attacks (useful). It is the official implementation by the repository owner (original). It is linked to an arXiv paper by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "lucas-ty-llm-implicit-reference",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Lucas-TY/llm_Implicit_reference",
+    "Paper": "https://arxiv.org/abs/2410.03857"
+  },
+  "name": "Lucas-TY/llm_Implicit_reference",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

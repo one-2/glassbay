@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the method in sufficient detail; useful is yes because it proposes a runtime deployment protocol targeting backdoored code and safety bypasses in LLMs; original is yes because the authors describe their own proposed framework",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "adaptive-deployment-of-untrusted-llms-reduces-distributed-threats",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.17693"
+  },
+  "name": "Adaptive Deployment of Untrusted LLMs Reduces Distributed Threats",
+  "source": {
+    "published": "2024-11-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

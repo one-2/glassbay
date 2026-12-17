@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Goodfire, a recognised interpretability company, publicly released its own SAE weights for Llama 3.3 70B Instruct, a separate release from its listed Llama 3.1 8B SAE, so it passes all four checks even though the linked arXiv paper is only the LMSYS-Chat-1M dataset paper.",
+  "catalog": "interp",
+  "details": {},
+  "id": "goodfire-llama-3-3-70b-instruct-sae-l50",
+  "license": "llama3.3",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2309.11998",
+    "Weights": "https://huggingface.co/Goodfire/Llama-3.3-70B-Instruct-SAE-l50"
+  },
+  "name": "Goodfire/Llama-3.3-70B-Instruct-SAE-l50",
+  "source": {
+    "published": "2025-01-08"
+  },
+  "tags": [
+    "goodfire-llama-3.3-70b-instruct-sae-l50",
+    "mechanistic interpretability",
+    "sparse autoencoder",
+    "llama",
+    "llama-3",
+    "en"
+  ],
+  "tier": "candidate"
+}

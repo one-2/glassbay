@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on HuggingFace, it is explicitly a toxicity classifier for text, it is the original release from the Unitary organisation, and it comes from a named nonprofit/lab.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "unitary-multilingual-toxic-xlm-roberta",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/unitary/multilingual-toxic-xlm-roberta"
+  },
+  "name": "unitary/multilingual-toxic-xlm-roberta",
+  "source": {
+    "published": "2023-08-18"
+  },
+  "tags": [
+    "toxicity"
+  ],
+  "tier": "candidate"
+}

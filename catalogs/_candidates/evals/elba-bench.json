@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page is an arXiv paper describing a new backdoor attack benchmark for LLMs, which is a safety-relevant evaluation suite. The authors present it as their own release, and the paper itself serves as the credible source.",
+  "catalog": "evals",
+  "details": {},
+  "id": "elba-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.18511"
+  },
+  "name": "ELBA-Bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper publicly describes a released test suite (usable), explicitly designed to audit safety and security risks of an AI agent (useful), authored by the researchers who conducted the audit (original), and accompanied by a formal arXiv submission (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "a-trajectory-based-safety-audit-of-clawdbot-openclaw",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.14364"
+  },
+  "name": "A Trajectory-Based Safety Audit of Clawdbot (OpenClaw)",
+  "source": {
+    "published": "2026-02-16"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

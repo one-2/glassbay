@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code for detection and benchmarking, its primary purpose is detecting and preventing unsafe agent actions and prompt injection, it is an original release by Uber with no listed variants, and it is credible because it comes from a named company and is…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "uber-adr",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/uber/ADR"
+  },
+  "name": "uber/ADR",
+  "source": {
+    "published": "2026-04-19"
+  },
+  "tags": [
+    "agent-security",
+    "ai-agents",
+    "ai-security",
+    "benchmark",
+    "claude",
+    "claude-code"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper introduces a benchmark dataset; useful is true because it measures epistemic stance flexibility and register shifting in LLMs, relevant to alignment and safety evaluation; original is true because the authors describe their own benchmark release; credible is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "epistemic-stance-flexibility-probing-measuring-prompt-conditioned-register-shift",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.12739"
+  },
+  "name": "Epistemic Stance Flexibility Probing: Measuring Prompt-Conditioned Register Shift in Large Language Models",
+  "source": {
+    "published": "2026-07-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

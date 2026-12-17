@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model is publicly released as a research preview (usable), it is a developer-published system card detailing multiple safety evaluations like disallowed content and jailbreak robustness (useful), it is the official OpenAI release without mirrors or forks (original), and it comes directly from a",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "openai-gpt-4-5-system-card",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Source": "https://cdn.openai.com/gpt-4-5-system-card-2272025.pdf"
+  },
+  "name": "OpenAI GPT-4.5 System Card",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

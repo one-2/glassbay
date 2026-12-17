@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page describes a publicly released tool (crescendomation) and paper by the authors themselves, making it usable, original, and credible, and its purpose is to test/measure LLM jailbreak resistance, making it useful for safety evals.",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-04-great-now-write-an-article-about-that-the-crescendo-multi-turn-llm-jailb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.01833"
+  },
+  "name": "2024.04 Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack (Crescendo) Microsoft Azure link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, measures hate speech toxicity for language models, is the authors' own release, and is backed by an arXiv paper from UC Berkeley.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ucberkeley-dlab-measuring-hate-speech",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ucberkeley-dlab/measuring-hate-speech"
+  },
+  "name": "ucberkeley-dlab/measuring-hate-speech",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

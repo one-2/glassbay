@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page states code and trained probes are released; useful is true because the probes read transformer internals for language models; original is true because the authors describe their own release; credible is true because it is accompanied by an arXiv paper by the authors",
+  "catalog": "interp",
+  "details": {},
+  "id": "eliciting-latent-predictions-from-transformers-with-the-tuned-lens",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2303.08112"
+  },
+  "name": "Eliciting Latent Predictions from Transformers with the Tuned Lens",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

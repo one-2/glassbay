@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public GitHub repository with code (usable), it is a framework designed to build and run settings for multiple LLM agents collaborating (useful), it is the official release from the Dapr organisation (original), and it comes from a named open-source project/company (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "dapr-dapr-agents",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/dapr/dapr-agents"
+  },
+  "name": "dapr/dapr-agents",
+  "source": {
+    "published": "2025-01-02"
+  },
+  "tags": [
+    "agentic-workflows",
+    "agents",
+    "agents-as-tools",
+    "agents-llm",
+    "ai-agents",
+    "dapr"
+  ],
+  "tier": "candidate"
+}

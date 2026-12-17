@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and code are publicly available and ready to run (usable); it is explicitly a safety/jailbreak evaluation benchmark for LLMs with human-annotated test datasets (useful); it is the authors' own release from HKUST, not a mirror or variant of a listed entry (original); and it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "usail-hkust-jailjudge",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/usail-hkust/Jailjudge",
+    "Paper": "https://arxiv.org/abs/2410.12855"
+  },
+  "name": "usail-hkust/Jailjudge",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

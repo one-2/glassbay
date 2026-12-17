@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository provides public code and prompts for a multi-turn jailbreak method (usable), specifically designed to measure LLM safety vulnerabilities like jailbreak success rates (useful), is the authors' own release matching the arXiv paper authors (original), and is backed by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "jinxiaolong1129-foot-in-the-door-jailbreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Jinxiaolong1129/Foot-in-the-door-Jailbreak",
+    "Paper": "https://arxiv.org/abs/2502.19820"
+  },
+  "name": "Jinxiaolong1129/Foot-in-the-door-Jailbreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

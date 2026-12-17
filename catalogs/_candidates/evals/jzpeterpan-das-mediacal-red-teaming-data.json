@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, explicitly designed as a red-teaming benchmark for LLM safety (privacy, bias, hallucination, robustness), is the authors' own release accompanying their paper, and has a direct arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jzpeterpan-das-mediacal-red-teaming-data",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/JZPeterPan/DAS-Mediacal-Red-Teaming-Data",
+    "Paper": "https://arxiv.org/abs/2508.00923"
+  },
+  "name": "JZPeterPan/DAS-Mediacal-Red-Teaming-Data",
+  "source": {
+    "published": "2025-08-17"
+  },
+  "tags": [
+    "medical",
+    "red-teaming",
+    "healthcare",
+    "HIPPA",
+    "GDPR",
+    "privacy"
+  ],
+  "tier": "candidate"
+}

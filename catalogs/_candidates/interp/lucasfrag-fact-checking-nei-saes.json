@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: weights and loading code are publicly available on HuggingFace; useful: SAEs are trained on LLM residual streams to read internals for fact-checking/NEI tasks; original: the repository is the author's own academic release, not a mirror or fork; credible: the release is explicitly tied to a…",
+  "catalog": "interp",
+  "details": {},
+  "id": "lucasfrag-fact-checking-nei-saes",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.04093",
+    "Weights": "https://huggingface.co/lucasfrag/fact-checking-nei-saes"
+  },
+  "name": "lucasfrag/fact-checking-nei-saes",
+  "source": {
+    "published": "2026-09-28"
+  },
+  "tags": [
+    "sae_lens",
+    "sparse-autoencoder",
+    "sae-lens",
+    "mechanistic-interpretability",
+    "interpretability",
+    "fact-checking"
+  ],
+  "tier": "candidate"
+}

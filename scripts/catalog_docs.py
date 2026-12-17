@@ -48,6 +48,8 @@ Allowed values: {enum_rows}.
 
 The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
+{tier_note}
+
 ## Hugging Face cards
 
 The build writes one Hugging Face style card for every entry, at `cards/<catalog>/<id>/README.md` in the site. YAML front matter holds the Hugging Face keys. The `glassbay` key holds every field that Hugging Face has no key for.
@@ -159,6 +161,7 @@ def build():
     enums = SPEC["shared_enums"]
     head = INTRO.format(catalog_rows=rows, count=str(len(SPEC['catalogs'])), primary=", ".join(f"`{p}`" for p in SPEC["primary_links"]),
                         shared_note=SPEC["shared"]["note"],
+                        tier_note="### Candidates\n\n" + SPEC["tier"]["note"],
                         shared_rows=table([(f"`{k}`", v) for k, v in SPEC["shared"]["fields"].items()], ("Field", "Rule")),
                         enum_rows="; ".join(f"`{k}`: " + ", ".join(v) for k, v in enums.items()),
                         hf_rows=table([(f"`{a}`", b) for a, b in HF_MAP], ("YAML key", "From")),

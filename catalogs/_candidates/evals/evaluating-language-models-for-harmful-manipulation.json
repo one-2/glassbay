@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly states it makes evaluation materials publicly available (usable), focuses on measuring harmful AI manipulation for safety researchers (useful), describes the authors' own framework release (original), and is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "evaluating-language-models-for-harmful-manipulation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.25326"
+  },
+  "name": "Evaluating Language Models for Harmful Manipulation",
+  "source": {
+    "published": "2026-03-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

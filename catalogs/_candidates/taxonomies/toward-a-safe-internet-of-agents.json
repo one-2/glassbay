@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper is publicly available on arXiv, making it usable. It explicitly structures AI risks and vulnerabilities into a three-tier taxonomy for agentic systems, making it useful. It is the authors' own framework, making it original. It is backed by an arXiv paper, making it credible.",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "toward-a-safe-internet-of-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.00520"
+  },
+  "name": "Toward a Safe Internet of Agents",
+  "source": {
+    "published": "2025-11-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

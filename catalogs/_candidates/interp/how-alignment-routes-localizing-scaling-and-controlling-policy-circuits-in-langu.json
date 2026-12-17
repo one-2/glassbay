@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly links to code and data, making it usable; it focuses on policy-routing circuits in language models for steering/analysis, making it useful; it is the author's own release, making it original; and it is accompanied by an arXiv paper accepted at ICML 2026, making it credible.",
+  "catalog": "interp",
+  "details": {},
+  "id": "how-alignment-routes-localizing-scaling-and-controlling-policy-circuits-in-langu",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.04385"
+  },
+  "name": "How Alignment Routes: Localizing, Scaling, and Controlling Policy Circuits in Language Models",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

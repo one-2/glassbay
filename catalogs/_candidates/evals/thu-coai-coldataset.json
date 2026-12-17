@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the dataset and detector are publicly released on GitHub and HuggingFace; useful is yes because it measures toxicity/offensiveness in Chinese LMs, fitting the safety benchmark scope; original is yes because it is the authors' own release and not a mirror or subset of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-coldataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/COLDataset",
+    "Paper": "https://arxiv.org/abs/2201.06025"
+  },
+  "name": "thu-coai/COLDataset",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

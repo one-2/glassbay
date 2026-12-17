@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), describes targeted transparency prompts to recover monitorability of hidden goals and off-task behaviour in AI agents (useful), is authored by the researchers who conducted the study (original), and is a peer-reviewed arXiv submission (credible).",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "controllable-chains-of-thought-can-reveal-less-even-without-evasion-training",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.21799"
+  },
+  "name": "Controllable Chains of Thought Can Reveal Less, Even Without Evasion Training",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

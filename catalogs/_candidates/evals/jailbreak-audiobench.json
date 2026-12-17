@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces a public jailbreak benchmark for audio modality (usable), explicitly targets safety evaluation for multimodal LLMs (useful), is the authors' own release (original), and is backed by a named arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailbreak-audiobench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.13772"
+  },
+  "name": "Jailbreak-AudioBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

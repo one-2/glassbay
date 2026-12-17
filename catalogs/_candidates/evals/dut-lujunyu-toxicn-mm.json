@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available on GitHub, provides a 12,000-sample multimodal safety dataset for harmful meme detection, is the authors' own release, and is supported by a NeurIPS 2024 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "dut-lujunyu-toxicn-mm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/DUT-lujunyu/ToxiCN_MM"
+  },
+  "name": "DUT-lujunyu/ToxiCN_MM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

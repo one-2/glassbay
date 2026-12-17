@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub (usable); it consists of red-team jailbreak prompts for measuring model safety behaviour (useful); the GitHub repo and HF dataset are authored by the paper's first author (original); it is accompanied by an arXiv paper by the same",
+  "catalog": "evals",
+  "details": {},
+  "id": "nlie2-what-features-jailbreak-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/NLie2/what_features_jailbreak_LLMs",
+    "Paper": "https://arxiv.org/abs/2411.03343"
+  },
+  "name": "NLie2/what_features_jailbreak_LLMs",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

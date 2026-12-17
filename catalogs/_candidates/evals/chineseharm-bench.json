@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to public code and data (usable), describes a benchmark for LLM harmful content detection (useful), is the authors' own release and not a subset of a listed entry (original), and is accompanied by an arXiv paper authored by the creators (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "chineseharm-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.10960"
+  },
+  "name": "ChineseHarm-Bench",
+  "source": {
+    "published": "2025-06-12"
+  },
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

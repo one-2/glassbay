@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable). It provides a dataset of harmful strings and evaluation code specifically for testing LLM jailbreak defence capabilities (useful). The repository is explicitly stated by the authors as their own release for their paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ed-zh-parden",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Ed-Zh/PARDEN",
+    "Paper": "https://arxiv.org/abs/2405.07932"
+  },
+  "name": "Ed-Zh/PARDEN",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

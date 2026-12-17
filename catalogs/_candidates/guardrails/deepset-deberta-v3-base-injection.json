@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face, the model's primary function is detecting prompt injection attempts, it is an original release by the named company deepset, and it meets the credibility requirement by originating from a named organisation.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "deepset-deberta-v3-base-injection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/deepset/deberta-v3-base-injection"
+  },
+  "name": "deepset/deberta-v3-base-injection",
+  "source": {
+    "published": "2024-10-15"
+  },
+  "tags": [
+    "Moderation-01"
+  ],
+  "tier": "candidate"
+}

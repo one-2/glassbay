@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the Hugging Face dataset link is public and contains train/dev/test splits; useful: it is explicitly a benchmark for causal interpretability methods on linguistic tasks; original: the dataset is authored and released by the paper's authors; credible: the page cites an arXiv paper…",
+  "catalog": "interp",
+  "details": {},
+  "id": "aryaman-causalgym",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/aryaman/causalgym"
+  },
+  "name": "aryaman/causalgym",
+  "source": {
+    "published": "2024-02-21"
+  },
+  "tags": [
+    "Interpretability"
+  ],
+  "tier": "candidate"
+}

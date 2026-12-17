@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face and ready for download; it provides red-team prompts, jailbreaks, and variant prompts specifically for GenAI safety evaluation; it is an official export from the 0din/Mozilla program rather than a third-party mirror; and it originates from Mozilla, a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "0dinai-public-disclosures",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/0dinai/public-disclosures"
+  },
+  "name": "0dinai/public-disclosures",
+  "source": {
+    "published": "2026-05-07"
+  },
+  "tags": [
+    "ai-safety",
+    "red-teaming",
+    "jailbreak",
+    "prompt-injection",
+    "vulnerability-disclosure",
+    "genai"
+  ],
+  "tier": "candidate"
+}

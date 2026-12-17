@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available in the lm-evaluation-harness repository, it is designed to measure social bias in language models, it is the official implementation by EleutherAI, and it cites the original EMNLP 2020 paper.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "crows-pairs-2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/crows_pairs"
+  },
+  "name": "crows_pairs",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

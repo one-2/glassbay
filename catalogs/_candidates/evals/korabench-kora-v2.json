@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the dataset and benchmark code are publicly accessible on Hugging Face and GitHub; useful is true because it is explicitly an evaluation benchmark measuring safety-relevant model behaviours like sycophancy, manipulative engagement, and risk handling; original is true because…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "korabench-kora-v2",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/korabench/kora-v2"
+  },
+  "name": "korabench/kora-v2",
+  "source": {
+    "published": "2026-10-20"
+  },
+  "tags": [
+    "child-safety",
+    "ai-safety",
+    "benchmark",
+    "llm-evaluation",
+    "llm-as-a-judge"
+  ],
+  "tier": "candidate"
+}

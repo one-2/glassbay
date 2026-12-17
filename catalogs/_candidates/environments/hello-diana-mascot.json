@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and scripts (usable). It explicitly implements a multi-agent framework with speaker and director agents coordinating dialogue (useful). The repository is the primary release for the authors' EMNLP 2026 paper (original). It is accompanied by a…",
+  "catalog": "environments",
+  "details": {},
+  "id": "hello-diana-mascot",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/hello-diana/MASCOT"
+  },
+  "name": "hello-diana/MASCOT",
+  "source": {
+    "published": "2026-02-03"
+  },
+  "tags": [
+    "ai",
+    "chatbot",
+    "companion-ai",
+    "llm",
+    "llm-agents",
+    "llms"
+  ],
+  "tier": "candidate"
+}

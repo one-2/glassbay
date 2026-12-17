@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), measures compliance with organization-specific safety/policy guidelines for language models (useful), is an original release by the account owner (original), and lists a preprint by the author though without a direct URL (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "edyvision-praxa-behavioral-experiments",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/EdyVision/praxa-behavioral-experiments"
+  },
+  "name": "EdyVision/praxa-behavioral-experiments",
+  "source": {
+    "published": "2026-10-10"
+  },
+  "tags": [
+    "Praxa - Behavioral Policy Alignment"
+  ],
+  "tier": "candidate"
+}

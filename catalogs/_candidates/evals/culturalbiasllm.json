@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly names and links to the public release of the benchmark (usable), it is a safety benchmark measuring cultural bias in LLMs (useful), it is the authors' own original release not found in the exclusion list (original), and it is accompanied by an arXiv paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "culturalbiasllm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.04662"
+  },
+  "name": "CulturalBiasLLM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

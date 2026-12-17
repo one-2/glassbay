@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page provides public links to the code and corpus (usable); the dataset is explicitly designed for training and evaluating LLM agents on deception detection and resistance (useful); it is the authors' own release of a new corpus and detector (original); and it is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "avcorp-identifying-and-resisting-deception-via-communication-theory-and-theory-o",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.10176"
+  },
+  "name": "AVCORP: Identifying and Resisting Deception via Communication Theory and Theory of Mind",
+  "source": {
+    "published": "2026-11-06"
+  },
+  "tags": [
+    "AVCORP"
+  ],
+  "tier": "candidate"
+}

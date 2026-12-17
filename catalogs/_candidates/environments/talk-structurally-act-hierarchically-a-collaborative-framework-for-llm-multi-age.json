@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract explicitly states the code is available; useful is yes because it is a framework designed to run and coordinate multiple LLM agents together; original is yes because the arXiv page describes the authors' own framework release; credible is yes because the release…",
+  "catalog": "environments",
+  "details": {},
+  "id": "talk-structurally-act-hierarchically-a-collaborative-framework-for-llm-multi-age",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.11098"
+  },
+  "name": "Talk Structurally, Act Hierarchically: A Collaborative Framework for LLM Multi-Agent Systems",
+  "source": {
+    "published": "2025-02-16"
+  },
+  "tags": [
+    "Multi-Agent"
+  ],
+  "tier": "candidate"
+}

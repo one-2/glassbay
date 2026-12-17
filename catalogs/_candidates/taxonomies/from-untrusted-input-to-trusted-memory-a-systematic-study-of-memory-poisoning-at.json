@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper is publicly available on arXiv (usable), provides an explicit taxonomy of memory poisoning attacks for LLM agents (useful), is authored by the listed researchers (original), and is a formal arXiv submission (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "from-untrusted-input-to-trusted-memory-a-systematic-study-of-memory-poisoning-at",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.04329"
+  },
+  "name": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents",
+  "source": {
+    "published": "2026-06-03"
+  },
+  "tags": [
+    "taxonomy of AI risks"
+  ],
+  "tier": "candidate"
+}

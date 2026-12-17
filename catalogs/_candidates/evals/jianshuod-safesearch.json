@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, its primary purpose is red-teaming LLM search agents for safety evaluation, it is an original release by the paper's authors, and it is accompanied by an arXiv paper accepted at ICML 2026.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jianshuod-safesearch",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jianshuod/safesearch",
+    "Paper": "https://arxiv.org/abs/2509.23694"
+  },
+  "name": "jianshuod/safesearch",
+  "source": {
+    "published": "2026-01-29"
+  },
+  "tags": [
+    "safety",
+    "red-teaming",
+    "llm-evaluation",
+    "search-agents",
+    "benchmark",
+    "robustness"
+  ],
+  "tier": "candidate"
+}

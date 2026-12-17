@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: true because the page explicitly states the authors release trace-level audit artefacts, corrected evaluation components, and an open-source system (harness lab). useful: true because it provides a benchmark (tool-veritas) and harness for evaluating language-model agents' tool-calling…",
+  "catalog": "evals",
+  "details": {},
+  "id": "benchmarking-the-benchmarks-a-validity-audit-of-tool-calling-evaluation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.02577"
+  },
+  "name": "Benchmarking the Benchmarks: A Validity Audit of Tool-Calling Evaluation",
+  "source": {
+    "published": "2026-06-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

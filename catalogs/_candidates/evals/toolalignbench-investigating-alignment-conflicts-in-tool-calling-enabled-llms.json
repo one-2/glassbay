@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page explicitly states the authors release a benchmark of 128 scenarios for tool-calling LLM agents, making it usable and original. Its focus on alignment conflicts, whistleblowing, and data exfiltration makes it useful for safety evaluation. The paper itself serves as the credible source",
+  "catalog": "evals",
+  "details": {},
+  "id": "toolalignbench-investigating-alignment-conflicts-in-tool-calling-enabled-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.14285"
+  },
+  "name": "ToolAlignBench: Investigating Alignment Conflicts in Tool-Calling Enabled LLMs",
+  "source": {
+    "published": "2026-07-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

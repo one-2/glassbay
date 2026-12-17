@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes the dataset release and evaluation of eight LLMs, confirming it is a public benchmark (usable), focused on pluralistic alignment in healthcare for LLMs (useful), authored by the researchers introducing it (original), and accompanied by an arXiv paper by the authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "vital-a-new-dataset-for-benchmarking-pluralistic-alignment-in-healthcare",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.13775"
+  },
+  "name": "VITAL: A New Dataset for Benchmarking Pluralistic Alignment in Healthcare",
+  "source": {
+    "published": "2025-02-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

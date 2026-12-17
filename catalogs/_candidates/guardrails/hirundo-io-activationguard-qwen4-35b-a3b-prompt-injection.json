@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model is publicly available on Hugging Face with download instructions (usable), explicitly designed as a prompt injection guardrail for an LLM (useful), created by the same organisation that hosts it (original), and comes from a named company, Hirundo, satisfying the credibility requirement…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "hirundo-io-activationguard-qwen4-35b-a3b-prompt-injection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hirundo-io/activationguard-qwen4-35b-a3b-prompt-injection"
+  },
+  "name": "hirundo-io/activationguard-qwen4-35b-a3b-prompt-injection",
+  "source": {
+    "published": "2026-12-14"
+  },
+  "tags": [
+    "ActivationGuard"
+  ],
+  "tier": "candidate"
+}

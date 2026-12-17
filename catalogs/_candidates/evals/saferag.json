@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to a public code repository and dataset (usable), describes a benchmark for RAG security testing malicious injection attacks (useful), is authored by the creators of the benchmark (original), and is accompanied by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "saferag",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.18636"
+  },
+  "name": "SafeRAG",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), provides audio samples for benchmarking interactivity and safety behaviours in full-duplex speech models (useful), is an official release by Kyutai with no indication of being a mirror or copy (original), and is accompanied by a linked arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "kyutai-interactivity-alignment-samples",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/kyutai/interactivity-alignment-samples"
+  },
+  "name": "kyutai/interactivity-alignment-samples",
+  "source": {
+    "published": "2026-10-29"
+  },
+  "tags": [
+    "Interactivity Alignment"
+  ],
+  "tier": "candidate"
+}

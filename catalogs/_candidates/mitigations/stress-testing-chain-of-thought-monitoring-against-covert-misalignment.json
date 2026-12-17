@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a Bayesian trajectory monitoring protocol that acts on agent reasoning to detect covert misalignment before action; original is yes because the authors present their own…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "stress-testing-chain-of-thought-monitoring-against-covert-misalignment",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.07586"
+  },
+  "name": "Stress Testing Chain-of-Thought Monitoring Against Covert Misalignment",
+  "source": {
+    "published": "2026-11-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because it is a published paper release of a benchmark; useful is true because it explicitly measures safety-relevant failure modes like sycophancy and harmful recommendations in safety-critical contexts; original is true because the page describes the authors' own benchmark release;",
+  "catalog": "evals",
+  "details": {},
+  "id": "curate-benchmarking-personalised-alignment-of-conversational-ai-assistants",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.21159"
+  },
+  "name": "CURATe: Benchmarking Personalised Alignment of Conversational AI Assistants",
+  "source": {
+    "published": "2024-10-28"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

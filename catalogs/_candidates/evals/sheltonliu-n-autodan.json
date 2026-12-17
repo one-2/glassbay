@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: code and paper are publicly released; useful: it is a safety-focused LLM jailbreak attack generation and evaluation harness; original: the repository is the authors' own official release; credible: it is backed by an ICLR 2024 paper by the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "sheltonliu-n-autodan",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SheltonLiu-N/AutoDAN",
+    "Paper": "https://arxiv.org/abs/2310.04451"
+  },
+  "name": "SheltonLiu-N/AutoDAN",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page publicly hosts evaluation code and safety data files; useful is true because the benchmark is explicitly designed to measure LLM safety in long-context tasks; original is true because the repository is authored by the same group that released the data and code…",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-longsafety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/LongSafety"
+  },
+  "name": "thu-coai/LongSafety",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

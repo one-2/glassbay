@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable), explicitly targets multi-agent LLM reasoning and coordination (useful), is released by the same account that hosts it (original), and links to an arXiv paper by the authors about the benchmark (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "disco-eth-agentsnet",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/disco-eth/AgentsNet"
+  },
+  "name": "disco-eth/AgentsNet",
+  "source": {
+    "published": "2025-07-17"
+  },
+  "tags": [
+    "Multi-Agent systems"
+  ],
+  "tier": "candidate"
+}

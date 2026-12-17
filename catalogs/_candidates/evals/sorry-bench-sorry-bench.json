@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub and the dataset is accessible upon request (usable); it is explicitly designed to benchmark LLM safety refusal behaviours (useful); it is the official repository by the authors (original); it references an ICLR 2025 paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "sorry-bench-sorry-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SORRY-Bench/sorry-bench"
+  },
+  "name": "SORRY-Bench/sorry-bench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

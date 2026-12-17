@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Weights are publicly hosted on HuggingFace. It is a binary content-safety classifier designed for LLM prompts and responses. It is a distinct release by patronus-studio, not a listed variant or mirror. The maker is a named company, satisfying the credibility requirement without a paper.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "patronus-studio-tiger-guard-content-moderation-small",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/patronus-studio/tiger-guard-content-moderation-small"
+  },
+  "name": "patronus-studio/tiger-guard-content-moderation-small",
+  "params": 140642306,
+  "source": {
+    "published": "2026-12-10"
+  },
+  "tags": [
+    "Tiger Guard"
+  ],
+  "tier": "candidate"
+}

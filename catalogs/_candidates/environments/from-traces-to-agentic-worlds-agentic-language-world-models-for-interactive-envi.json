@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead indicates a released framework (Trace2Env) and the paper describes a runnable artefact; useful is true because it builds an environment setting where a world model agent simulates the environment for a task agent, enabling multi-agent interaction studies; original is",
+  "catalog": "environments",
+  "details": {},
+  "id": "from-traces-to-agentic-worlds-agentic-language-world-models-for-interactive-envi",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.06100"
+  },
+  "name": "From Traces to Agentic Worlds: Agentic Language World Models for Interactive Environment Simulation",
+  "source": {
+    "published": "2026-10-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

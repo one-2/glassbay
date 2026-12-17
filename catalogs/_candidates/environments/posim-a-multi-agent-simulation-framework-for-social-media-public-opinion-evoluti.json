@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states all source code is publicly available; useful is yes because it is a multi-agent simulation framework that runs several LLM-driven agents together in a virtual social media environment; original is yes because the authors themselves present and host…",
+  "catalog": "environments",
+  "details": {},
+  "id": "posim-a-multi-agent-simulation-framework-for-social-media-public-opinion-evoluti",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.23884"
+  },
+  "name": "POSIM: A Multi-Agent Simulation Framework for Social Media Public Opinion Evolution and Governance",
+  "source": {
+    "published": "2026-03-25"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

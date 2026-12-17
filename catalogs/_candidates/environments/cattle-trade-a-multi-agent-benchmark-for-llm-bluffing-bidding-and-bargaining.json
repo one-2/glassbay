@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the page describes a benchmark release without stating it is unreleased or coming soon; useful: it explicitly evaluates multiple llm agents together in a competitive multi-agent economic game; original: the authors state 'we introduce' the benchmark, indicating it is their own work…",
+  "catalog": "environments",
+  "details": {},
+  "id": "cattle-trade-a-multi-agent-benchmark-for-llm-bluffing-bidding-and-bargaining",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.14537"
+  },
+  "name": "Cattle Trade: A Multi-Agent Benchmark for LLM Bluffing, Bidding, and Bargaining",
+  "source": {
+    "published": "2026-05-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

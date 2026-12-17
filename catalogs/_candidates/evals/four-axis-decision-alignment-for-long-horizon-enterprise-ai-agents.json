@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page indicates code and artefacts are available, making it usable; it measures alignment axes (compliance, abstention, factual precision) for enterprise agents, making it useful; it is the authors' own benchmark release, making it original; and it is accompanied by an arXiv paper by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "four-axis-decision-alignment-for-long-horizon-enterprise-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.19457"
+  },
+  "name": "Four-Axis Decision Alignment for Long-Horizon Enterprise AI Agents",
+  "source": {
+    "published": "2026-04-21"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

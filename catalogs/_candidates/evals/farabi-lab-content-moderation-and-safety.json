@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, explicitly designed for LLM safety training (toxicity detection and safe response generation), is an original release by the Kazakh National University team, and is backed by a named university and a published paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "farabi-lab-content-moderation-and-safety",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/farabi-lab/Content-Moderation-and-Safety"
+  },
+  "name": "farabi-lab/Content-Moderation-and-Safety",
+  "source": {
+    "published": "2026-02-23"
+  },
+  "tags": [
+    "kazakh",
+    "content-moderation",
+    "ai-safety",
+    "toxicity-detection",
+    "alignment"
+  ],
+  "tier": "candidate"
+}

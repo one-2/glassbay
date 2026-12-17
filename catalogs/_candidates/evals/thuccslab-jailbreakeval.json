@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub (usable), it is a toolkit for evaluating jailbreak attempts against LLMs which measures safety-relevant behaviour (useful), it is the authors' own release as indicated by 'we propose' and the repository name (original), and it is accompanied by an arXiv paper",
+  "catalog": "evals",
+  "details": {},
+  "id": "thuccslab-jailbreakeval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ThuCCSLab/JailbreakEval",
+    "Paper": "https://arxiv.org/abs/2406.09321"
+  },
+  "name": "ThuCCSLab/JailbreakEval",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

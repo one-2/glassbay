@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, its primary purpose is evaluating LLM safety/alignment across multiple languages, it is authored by the releasing group, and it comes from a named research organisation (Merlin-Research) which satisfies the credibility requirement without a separate…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "merlin-research-euroalign-1k",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Merlin-Research/EuroAlign-1K"
+  },
+  "name": "Merlin-Research/EuroAlign-1K",
+  "source": {
+    "published": "2026-03-15"
+  },
+  "tags": [
+    "ai-safety"
+  ],
+  "tier": "candidate"
+}

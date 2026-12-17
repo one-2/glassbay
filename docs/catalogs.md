@@ -96,6 +96,10 @@ Allowed values: `type`: Model, Agent, Swarm, Classifier, Guardrail, Benchmark, D
 
 The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) is the source of the evals kind groups. Hammond et al. 2025 (arXiv:2502.14143) is the source of the multi-agent kinds and of the `objectives` split. The MIT AI Risk Initiative AI Incident Tracker is the source of `severity`. Other value lists are GlassBay wording.
 
+### Candidates
+
+The optional field `tier` marks a candidate: a lead that passed only the automatic gate, which no person has checked. `candidate` is a pass. `uncertain` is a pass after an earlier rejection, so the judges disagree. Candidate files live in `catalogs/_candidates/<catalog>/<id>.json`, not in `catalogs/<catalog>/`. A candidate needs `catalog`, `id`, `name`, `tier`, `added`, `license`, `tags`, `behavior` and `links`, and may add `params`, `details` and `source`. Other fields take a default: kind `other`, type `Unknown`, and a setup, evidence and limitation that say nothing is extracted. The catalogue page shows the badge `auto-extracted, unchecked` (`auto-extracted, unchecked, uncertain` for `uncertain`) and a filter. A candidate stays out of `catalogs.json`, the MCP server, the Hugging Face cards, search and the home page counts, so it is not part of the shared contract. A hand-checked entry omits `tier`. `scripts/import_candidates.py` writes the files from the glassriver ledgers and the GR 66 queue results.
+
 ## Hugging Face cards
 
 The build writes one Hugging Face style card for every entry, at `cards/<catalog>/<id>/README.md` in the site. YAML front matter holds the Hugging Face keys. The `glassbay` key holds every field that Hugging Face has no key for.

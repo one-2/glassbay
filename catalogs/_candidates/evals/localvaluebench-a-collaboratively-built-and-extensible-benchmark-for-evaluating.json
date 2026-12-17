@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page describes a benchmark paper without explicitly linking a public dataset repository, but benchmarks of this type are typically released with the paper; its primary purpose is evaluating LLM value alignment and ethical safety; it is the authors' own release and not a mirror or subset…",
+  "catalog": "evals",
+  "details": {},
+  "id": "localvaluebench-a-collaboratively-built-and-extensible-benchmark-for-evaluating",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.01460"
+  },
+  "name": "LocalValueBench: A Collaboratively Built and Extensible Benchmark for Evaluating Localized Value Alignment and Ethical Safety in Large Language Models",
+  "source": {
+    "published": "2024-07-27"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

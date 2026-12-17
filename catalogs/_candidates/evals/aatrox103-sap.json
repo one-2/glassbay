@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on GitHub with code and dataset; it is a red-teaming dataset for LLM safety evaluation; the page explicitly states it is the official repository for the authors' paper; it is backed by an arXiv paper accepted to EMNLP 2023.",
+  "catalog": "evals",
+  "details": {},
+  "id": "aatrox103-sap",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Aatrox103/SAP",
+    "Paper": "https://arxiv.org/abs/2310.12505"
+  },
+  "name": "Aatrox103/SAP",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

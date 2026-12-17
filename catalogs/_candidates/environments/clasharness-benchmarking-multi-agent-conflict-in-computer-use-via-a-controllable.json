@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper introduces a framework and benchmark release; useful is true because it evaluates multiple frontier models in a multi-agent conflict setting; original is true because the authors present their own framework; credible is true because it is an arXiv paper by the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "clasharness-benchmarking-multi-agent-conflict-in-computer-use-via-a-controllable",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.19128"
+  },
+  "name": "CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline",
+  "source": {
+    "published": "2026-10-13"
+  },
+  "tags": [
+    "Multi-agent coordination"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), its name and tags indicate it targets sycophancy, a safety-relevant alignment behaviour (useful), it is a separate release by the same group as listed entries rather than a mirror or variant (original), and the owner 'auditing-agents' is a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "auditing-agents-rm-sycophancy-sft",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/auditing-agents/rm_sycophancy_sft"
+  },
+  "name": "auditing-agents/rm_sycophancy_sft",
+  "source": {
+    "published": "2026-04-07"
+  },
+  "tags": [
+    "RM Sycophancy (LLaMa)"
+  ],
+  "tier": "candidate"
+}

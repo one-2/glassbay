@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the repo publicly shares precomputed latents and code for reading model internals; useful: it targets LLM latent analysis and steering for multilingual transformers; original: the EPFL DLab group released their own latents and analysis code, not a mirror; credible: it is accompanied by an…",
+  "catalog": "interp",
+  "details": {},
+  "id": "epfl-dlab-llm-latent-language",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/epfl-dlab/llm-latent-language"
+  },
+  "name": "epfl-dlab/llm-latent-language",
+  "source": {
+    "published": "2024-02-16"
+  },
+  "tags": [
+    "llama2",
+    "llm",
+    "mechanistic-interpretability",
+    "multilingual-nlp"
+  ],
+  "tier": "candidate"
+}

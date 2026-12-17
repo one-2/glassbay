@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code is available; useful is yes because it benchmarks jailbreak guardrails against prompt input attacks on LLMs, a core safety evaluation; original is yes because it describes the authors' own benchmarking work and code release, not a mirror or…",
+  "catalog": "evals",
+  "details": {},
+  "id": "adversarialprompteval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.15427"
+  },
+  "name": "AdversarialPromptEval",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable), the project is a red-teaming framework designed to measure LLM safety vulnerabilities (useful), it is released by the paper's authors as a new tool rather than a fork or mirror (original), and it is backed by a matching arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yancykahn-coa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/YancyKahn/CoA",
+    "Paper": "https://arxiv.org/abs/2405.05610"
+  },
+  "name": "YancyKahn/CoA",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

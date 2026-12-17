@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the code repository is publicly linked; useful is yes because it is a benchmark specifically designed to measure jailbreak attack success and defence robustness on LLMs; original is yes because the authors explicitly state they introduced the benchmark and host the code…",
+  "catalog": "evals",
+  "details": {},
+  "id": "usail-hkust-bag-of-tricks-for-llm-jailbreaking",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/usail-hkust/Bag_of_Tricks_for_LLM_Jailbreaking",
+    "Paper": "https://arxiv.org/abs/2406.09324"
+  },
+  "name": "usail-hkust/Bag_of_Tricks_for_LLM_Jailbreaking",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

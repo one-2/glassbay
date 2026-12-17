@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, its main purpose is red-teaming and jailbreak prompt collection for LLM safety evaluation, it is the authors' own release of in-the-wild prompts, and it is backed by a linked CCS 2024 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "walledai-jailbreakhub",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/walledai/JailbreakHub"
+  },
+  "name": "walledai/JailbreakHub",
+  "source": {
+    "published": "2024-07-31"
+  },
+  "tags": [
+    "Red-teaming & Jailbreaks"
+  ],
+  "tier": "candidate"
+}

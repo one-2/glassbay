@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly introduced as a release (usable), targets patronizing/condescending toxic speech which falls under safety/bias evaluation (useful), is authored and released by the paper's authors (original), and is accompanied by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "pclmm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.05005"
+  },
+  "name": "PCLMM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

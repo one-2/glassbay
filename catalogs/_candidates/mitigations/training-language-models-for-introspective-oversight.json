@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the method in sufficient detail; useful is yes because it targets specific bad behaviours (reward hacking, deception, sycophancy) and describes a runtime oversight protocol where an observer model answers queries about the…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "training-language-models-for-introspective-oversight",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.23365"
+  },
+  "name": "Training Language Models for Introspective Oversight",
+  "source": {
+    "published": "2026-11-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

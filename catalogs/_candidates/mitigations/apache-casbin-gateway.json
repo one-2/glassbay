@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available code (usable). It provides a gateway with per-agent permissions, monitoring, and authenticity grading to prevent unauthorized agent actions and API fraud (useful). It is the official release by the Apache Software Foundation (original). Apache is a named…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "apache-casbin-gateway",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/apache/casbin-gateway"
+  },
+  "name": "apache/casbin-gateway",
+  "source": {
+    "published": "2017-05-13"
+  },
+  "tags": [
+    "access-control",
+    "agent-monitoring",
+    "ai-agent",
+    "ai-gateway",
+    "anthropic",
+    "api-proxy"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes the authors' own jailbreak framework and dataset (usable/original), targets LLM safety evaluation via red-teaming prompts (useful), and is a paper by the authors about the release itself (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "2025-02-a-mousetrap-fooling-large-reasoning-models-for-jailbreak-with-chain-of-i",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.15806"
+  },
+  "name": "2025.02 A Mousetrap: Fooling Large Reasoning Models for Jailbreak with Chain of Iterative Chaos arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

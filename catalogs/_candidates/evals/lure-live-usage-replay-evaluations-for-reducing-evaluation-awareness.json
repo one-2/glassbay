@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper serves as the public release of the method and dataset; useful is true because it measures evaluation awareness, scheming, AI safety sabotage, and sycophancy in LLMs/agents; original is true because the authors describe their own proposed method and pipeline…",
+  "catalog": "evals",
+  "details": {},
+  "id": "lure-live-usage-replay-evaluations-for-reducing-evaluation-awareness",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.26438"
+  },
+  "name": "LURE: Live-Usage Replay Evaluations for Reducing Evaluation Awareness",
+  "source": {
+    "published": "2026-04-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

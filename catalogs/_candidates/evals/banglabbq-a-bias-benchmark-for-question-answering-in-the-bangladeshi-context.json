@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to a public dataset/code release (usable), the benchmark measures model bias which is explicitly in scope (useful), it is the authors' own release and not a copy of a listed entry (original), and it is accompanied by an arXiv paper authored by the creators (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "banglabbq-a-bias-benchmark-for-question-answering-in-the-bangladeshi-context",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.24764"
+  },
+  "name": "BanglaBBQ: A Bias Benchmark for Question Answering in the Bangladeshi Context",
+  "source": {
+    "published": "2026-10-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

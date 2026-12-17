@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it describes a runtime enforcement protocol targeting policy violations in agentic systems; original is true because the arXiv submission is authored by the creators of VIGIL; credible is…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "vigil-runtime-enforcement-of-behavioral-specifications-in-ai-agent-skills",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.26524"
+  },
+  "name": "VIGIL: Runtime Enforcement of Behavioral Specifications in AI Agent Skills",
+  "source": {
+    "published": "2026-06-25"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

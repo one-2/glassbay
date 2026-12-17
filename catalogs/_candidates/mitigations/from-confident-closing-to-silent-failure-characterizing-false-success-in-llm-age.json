@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and describes a monitoring method (tf-idf detectors as triage signals) targeting the specific failure mode of false success in LLM agents, authored by the paper's writer, and published on arXiv.",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "from-confident-closing-to-silent-failure-characterizing-false-success-in-llm-age",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.09863"
+  },
+  "name": "From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents",
+  "source": {
+    "published": "2026-06-01"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

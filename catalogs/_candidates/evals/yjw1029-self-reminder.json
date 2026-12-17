@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and dataset links (usable), it provides a jailbreak dataset and evaluation scripts to measure model safety/defense against jailbreaks (useful), the page explicitly states it is the authors' own release and code for their paper (original), and it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yjw1029-self-reminder",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/yjw1029/Self-Reminder"
+  },
+  "name": "yjw1029/Self-Reminder",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

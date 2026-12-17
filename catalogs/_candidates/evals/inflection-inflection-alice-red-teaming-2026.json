@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly accessible on HuggingFace upon acceptance, making it usable. Its primary purpose is safety red-teaming and evaluating model boundaries across multi-turn conversations, making it useful for safety researchers. It is an official release by Inflection AI, not a mirror or fork…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "inflection-inflection-alice-red-teaming-2026",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Inflection/inflection-alice-red-teaming-2026"
+  },
+  "name": "Inflection/inflection-alice-red-teaming-2026",
+  "source": {
+    "published": "2026-10-20"
+  },
+  "tags": [
+    "ALICE x Inflection Safety Datasets"
+  ],
+  "tier": "candidate"
+}

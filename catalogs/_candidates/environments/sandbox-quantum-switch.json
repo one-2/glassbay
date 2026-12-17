@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The GitHub repository is public with active commits, installers, and a release date. useful: The platform explicitly builds a multi-agent communication setting where several LLM agents collaborate in shared channels/rooms. original: The page describes sandbox-quantum's own open-source…",
+  "catalog": "environments",
+  "details": {},
+  "id": "sandbox-quantum-switch",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sandbox-quantum/switch"
+  },
+  "name": "sandbox-quantum/switch",
+  "source": {
+    "published": "2026-07-16"
+  },
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "anthropic",
+    "chatops",
+    "claude-code",
+    "codex"
+  ],
+  "tier": "candidate"
+}

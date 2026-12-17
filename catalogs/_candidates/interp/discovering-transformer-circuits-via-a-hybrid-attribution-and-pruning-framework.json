@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly links to public code; useful is true because the framework is designed for discovering circuits in language models; original is true because the authors state 'our code' and it is not a mirror or variant of a listed entry; credible is true because it is an",
+  "catalog": "interp",
+  "details": {},
+  "id": "discovering-transformer-circuits-via-a-hybrid-attribution-and-pruning-framework",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.03282"
+  },
+  "name": "Discovering Transformer Circuits via a Hybrid Attribution and Pruning Framework",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

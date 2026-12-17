@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo and arXiv paper are publicly available and authored by the same group, making it usable, original, and credible. Its main purpose is to measure a specific adversarial vulnerability (cost-inflation/slowdown attacks) on reasoning LLMs, which qualifies as a safety/security benchmark…",
+  "catalog": "evals",
+  "details": {},
+  "id": "akumar2709-overthink-public",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/akumar2709/OVERTHINK_public",
+    "Paper": "https://arxiv.org/abs/2502.02542"
+  },
+  "name": "akumar2709/OVERTHINK_public",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

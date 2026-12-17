@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces TeleHarm as a public red-teaming benchmark (usable), specifically designed to measure safety degradation and harmful behaviour in LLMs (useful), is authored by the creators of the benchmark (original), and is an arXiv paper by the authors about the release itself…",
+  "catalog": "evals",
+  "details": {},
+  "id": "teleharm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.00062"
+  },
+  "name": "TeleHarm",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

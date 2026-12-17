@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly accessible on HuggingFace, its primary purpose is binary classification of AI advice harmfulness, it is an official release by the UK AI Security Institute (not a mirror or quantisation), and it is accompanied by an arXiv paper authored by the same developers.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "ai-safety-institute-llama-3-1-8b-harmful-advice-classifier",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.15352",
+    "Weights": "https://huggingface.co/ai-safety-institute/Llama-3.1-8B-harmful-advice-classifier"
+  },
+  "name": "ai-safety-institute/Llama-3.1-8B-harmful-advice-classifier",
+  "params": 8030261248,
+  "source": {
+    "published": "2025-06-09"
+  },
+  "tags": [
+    "safetensors",
+    "text-classification",
+    "en"
+  ],
+  "tier": "candidate"
+}

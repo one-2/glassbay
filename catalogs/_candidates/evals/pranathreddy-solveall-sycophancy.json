@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace, measures sycophancy in language models, is an original release by the account holder, and is supported by a linked arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "pranathreddy-solveall-sycophancy",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree. The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/PranathReddy/solveall-sycophancy",
+    "Paper": "https://arxiv.org/abs/2609.32867"
+  },
+  "name": "PranathReddy/solveall-sycophancy",
+  "source": {
+    "published": "2026-11-05"
+  },
+  "tags": [
+    "sycophancy",
+    "epistemic-robustness",
+    "scientific-literature",
+    "claim-verification",
+    "reinforcement-learning"
+  ],
+  "tier": "uncertain"
+}

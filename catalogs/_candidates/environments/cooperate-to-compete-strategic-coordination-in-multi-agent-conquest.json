@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper explicitly links to the game, code, and dataset release; useful is true because it is a multi-agent environment designed for running LLM agents in negotiation and cooperation settings; original is true because the authors describe their own environment and code…",
+  "catalog": "environments",
+  "details": {},
+  "id": "cooperate-to-compete-strategic-coordination-in-multi-agent-conquest",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.25088"
+  },
+  "name": "Cooperate to Compete: Strategic Coordination in Multi-Agent Conquest",
+  "source": {
+    "published": "2026-04-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

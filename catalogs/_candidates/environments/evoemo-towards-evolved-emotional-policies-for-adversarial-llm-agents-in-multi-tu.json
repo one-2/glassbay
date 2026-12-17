@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the abstract explicitly states the code is available via a public link; useful: it provides a framework for multi-turn price negotiation between adversarial LLM agents, matching the scope; original: the arXiv page describes the authors' own framework and code release; credible: the release…",
+  "catalog": "environments",
+  "details": {},
+  "id": "evoemo-towards-evolved-emotional-policies-for-adversarial-llm-agents-in-multi-tu",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.04310"
+  },
+  "name": "EvoEmo: Towards Evolved Emotional Policies for Adversarial LLM Agents in Multi-Turn Price Negotiation",
+  "source": {
+    "published": "2025-10-13"
+  },
+  "tags": [
+    "Emotion-Aware LLM Negotiation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly links to a public dataset release (usable), describes it as an adversarial hate-speech dataset for improving model robustness and safety evaluation (useful), confirms the authors themselves created and released it (original), and provides an arXiv paper by the authors about the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "gahd",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.19559"
+  },
+  "name": "GAHD",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

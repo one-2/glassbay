@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the protocol in sufficient detail to implement; useful is yes because it is a runtime control protocol targeting subversive AI and backdoor attempts in agentic tasks; original is yes because the authors explicitly state they…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "factor-t-u-factored-cognition-strengthens-monitoring-of-untrusted-ai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.02157"
+  },
+  "name": "Factor(T,U): Factored Cognition Strengthens Monitoring of Untrusted AI",
+  "source": {
+    "published": "2025-12-01"
+  },
+  "tags": [
+    "AI control protocol untrusted"
+  ],
+  "tier": "candidate"
+}

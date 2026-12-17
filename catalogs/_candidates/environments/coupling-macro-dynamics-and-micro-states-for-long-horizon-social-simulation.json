@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code is available; useful is yes because it is a multi-agent social simulation framework for studying collective opinion dynamics; original is yes because the authors describe their own proposed framework and code; credible is yes because the arXiv…",
+  "catalog": "environments",
+  "details": {},
+  "id": "coupling-macro-dynamics-and-micro-states-for-long-horizon-social-simulation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.05516"
+  },
+  "name": "Coupling Macro Dynamics and Micro States for Long-Horizon Social Simulation",
+  "source": {
+    "published": "2026-04-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

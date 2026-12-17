@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper is publicly available on arXiv and the code is on PyPI; useful is true because it describes a runtime control protocol (SoundGate) that targets specific agent framework execution leaks and enforces safety semantics; original is true because the authors explicitly…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "stop-means-stop-measuring-and-repairing-the-enforcement-gap-in-agent-framework-c",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.14166"
+  },
+  "name": "Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives",
+  "source": {
+    "published": "2026-01-01"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

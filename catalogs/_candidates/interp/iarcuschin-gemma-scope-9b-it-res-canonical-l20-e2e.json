@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the Hugging Face page provides public weights and a loadable SAE; useful is yes because it is a sparse autoencoder for a language model designed to read/steer internals; original is yes because the author of the linked paper released it themselves and it is not a duplicate of…",
+  "catalog": "interp",
+  "details": {},
+  "id": "iarcuschin-gemma-scope-9b-it-res-canonical-l20-e2e",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17272",
+    "Weights": "https://huggingface.co/iarcuschin/gemma-scope-9b-it-res-canonical-l20-e2e"
+  },
+  "name": "iarcuschin/gemma-scope-9b-it-res-canonical-l20-e2e",
+  "source": {
+    "published": "2026-07-15"
+  },
+  "tags": [
+    "e2e SAEs"
+  ],
+  "tier": "candidate"
+}

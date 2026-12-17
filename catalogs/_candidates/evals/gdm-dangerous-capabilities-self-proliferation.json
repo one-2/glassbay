@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly available on GitHub, it is designed to evaluate AI agent self-proliferation behaviours, it is a new code release by the Inspect team, and it comes from a government body (UK Government BEIS) though the linked paper is by Google DeepMind.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "gdm-dangerous-capabilities-self-proliferation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/gdm_self_proliferation",
+    "Paper": "https://arxiv.org/abs/2403.13793"
+  },
+  "name": "GDM Dangerous Capabilities: Self-proliferation",
+  "tags": [
+    "Scheming",
+    "Agent"
+  ],
+  "tier": "uncertain"
+}

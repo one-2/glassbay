@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page introduces MSTS as a public benchmark dataset and evaluation suite for VLM safety, authored by the paper's researchers, and is accompanied by the arXiv paper itself.",
+  "catalog": "evals",
+  "details": {},
+  "id": "msts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.10057"
+  },
+  "name": "MSTS",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

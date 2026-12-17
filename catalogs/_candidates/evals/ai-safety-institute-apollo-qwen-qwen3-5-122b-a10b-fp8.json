@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The probe weights and loading code are publicly available on Hugging Face, its primary purpose is measuring deception in an LLM for safety research, it is an original release by the AI Safety Institute not found in the exclusion list, and it is backed by a named government lab and an arXiv paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai-safety-institute-apollo-qwen-qwen3-5-122b-a10b-fp8",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ai-safety-institute/apollo-qwen-qwen3.5-122b-a10b-fp8"
+  },
+  "name": "ai-safety-institute/apollo-qwen-qwen3.5-122b-a10b-fp8",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "Apollo-Style Deception Probes"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "A named-author paper that releases code for benchmarking SAEs on GPT-2 small with RAVEL, which fits the catalogue's benchmark-of-interpretability-methods use.",
+  "catalog": "interp",
+  "details": {},
+  "id": "evaluating-open-source-sparse-autoencoders-on-disentangling-factual-knowledge-in",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.04478"
+  },
+  "name": "Evaluating Open-Source Sparse Autoencoders on Disentangling Factual Knowledge in GPT-2 Small",
+  "source": {
+    "published": "2024-09-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

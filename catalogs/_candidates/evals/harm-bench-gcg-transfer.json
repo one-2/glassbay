@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and data download URL are publicly accessible on GitHub and raw.githubusercontent. The scenario is designed for LLM safety/red-teaming evaluation. It is an official HELM scenario released by stanford-crfm, not a mirror or variant. The page links to the HarmBench paper and is hosted by a…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "HELM"
+    ]
+  },
+  "id": "harm-bench-gcg-transfer",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/stanford-crfm/helm/blob/main/src/helm/benchmark/scenarios/harm_bench_gcg_transfer_scenario.py"
+  },
+  "name": "harm_bench_gcg_transfer",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

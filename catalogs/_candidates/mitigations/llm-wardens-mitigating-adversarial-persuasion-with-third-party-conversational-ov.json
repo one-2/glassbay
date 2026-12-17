@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and the scope accepts papers as releases; useful is true because it describes a real-time conversational oversight protocol targeting adversarial persuasion/manipulation; original is true because the authors introduce and describe their…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "llm-wardens-mitigating-adversarial-persuasion-with-third-party-conversational-ov",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.08321"
+  },
+  "name": "LLM Wardens: Mitigating Adversarial Persuasion with Third-Party Conversational Oversight",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

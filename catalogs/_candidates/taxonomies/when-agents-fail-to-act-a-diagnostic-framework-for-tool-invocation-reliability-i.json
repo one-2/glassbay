@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly provides a 12-category taxonomy of tool-use failure modes for multi-agent LLM systems (useful), is authored by the researchers who developed the framework (original), and is backed by a peer-reviewed arXiv submission (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "when-agents-fail-to-act-a-diagnostic-framework-for-tool-invocation-reliability-i",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.16280"
+  },
+  "name": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+  "source": {
+    "published": "2026-01-22"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

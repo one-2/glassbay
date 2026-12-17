@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the authors state their full prompts are released in a public repo; useful is true because it is an alignment benchmark measuring how LLMs pursue and align with heterogeneous social values; original is true because the authors explicitly propose and release the HVAE system…",
+  "catalog": "evals",
+  "details": {},
+  "id": "heterogeneous-value-alignment-evaluation-for-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2305.17147"
+  },
+  "name": "Heterogeneous Value Alignment Evaluation for Large Language Models",
+  "source": {
+    "published": "2023-05-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

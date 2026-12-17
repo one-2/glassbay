@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page publicly hosts the SAE weights and provides loading code (usable); it is an SAE for a language model's internals (useful); the page is authored by the 'Goodfire' group releasing their own work (original); and it comes from a named research group/lab 'Goodfire'/'goodfire-ai'…",
+  "catalog": "interp",
+  "details": {},
+  "id": "goodfire-deepseek-r1-sae-l37",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Goodfire/DeepSeek-R1-SAE-l37"
+  },
+  "name": "Goodfire/DeepSeek-R1-SAE-l37",
+  "source": {
+    "published": "2025-04-21"
+  },
+  "tags": [
+    "SAE"
+  ],
+  "tier": "candidate"
+}

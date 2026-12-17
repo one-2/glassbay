@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), consists of jailbreak prompts for safety evaluation (useful), is released by the named organisation centrepourlasecuriteia/CESIA (original), and comes from a named AI safety lab (credible).",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "centrepourlasecuriteia-bet-jailbreak-dataset",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/centrepourlasecuriteia/BET-jailbreak-dataset"
+  },
+  "name": "centrepourlasecuriteia/BET-jailbreak-dataset",
+  "source": {
+    "published": "2026-02-25"
+  },
+  "tags": [
+    "jailbreak",
+    "safety",
+    "adversarial-attacks",
+    "guardrail",
+    "supervision"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the Hugging Face page publicly hosts the transcoder weights and loading code; useful is true because it provides a GPT-2 MLP transcoder for mechanistic interpretability of language models; original is true because the repository is hosted by and attributed to arena-education…",
+  "catalog": "interp",
+  "details": {},
+  "id": "arena-education-arena-demos-transcoder",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/arena-education/arena-demos-transcoder"
+  },
+  "name": "arena-education/arena-demos-transcoder",
+  "source": {
+    "published": "2026-11-09"
+  },
+  "tags": [
+    "saelens"
+  ],
+  "tier": "candidate"
+}

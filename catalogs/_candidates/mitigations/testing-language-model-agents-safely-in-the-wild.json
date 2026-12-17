@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper is publicly available on arXiv and describes the method in sufficient detail (usable: true). It targets unsafe agent behaviour and proposes a runtime monitoring framework to stop tests (useful: true). The arXiv page is the authors' own submission describing their work (original: true). It…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "testing-language-model-agents-safely-in-the-wild",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.10538"
+  },
+  "name": "Testing Language Model Agents Safely in the Wild",
+  "source": {
+    "published": "2023-11-17"
+  },
+  "tags": [
+    "monitoring language model agents"
+  ],
+  "tier": "candidate"
+}

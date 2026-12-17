@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code (usable). It implements a jailbreak attack for LLMs, which is a safety-relevant evaluation tool (useful). The repository is authored by the paper's authors, making it an original release (original). It is accompanied by a peer-reviewed arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "weizeming-momentum-attack-llm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/weizeming/momentum-attack-llm",
+    "Paper": "https://arxiv.org/abs/2405.01229"
+  },
+  "name": "weizeming/momentum-attack-llm",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

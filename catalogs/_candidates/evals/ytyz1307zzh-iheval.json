@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with code and data (usable); it is a benchmark for LLMs measuring instruction hierarchy and safety defence scenarios like jailbreaks (useful); the page states it is the authors' own release (original); and it is backed by a NAACL 2025 paper linked on the page…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ytyz1307zzh-iheval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ytyz1307zzh/IHEval"
+  },
+  "name": "ytyz1307zzh/IHEval",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

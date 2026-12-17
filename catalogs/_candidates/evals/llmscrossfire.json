@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper proposes and describes the malwarebench dataset, making it a public release (usable). Its main purpose is evaluating LLM jailbreak susceptibility in code generation, which is a safety-relevant behaviour (useful). The page describes the authors' own benchmark release, not a mirror or…",
+  "catalog": "evals",
+  "details": {},
+  "id": "llmscrossfire",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.10022"
+  },
+  "name": "LLMsCrossfire",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

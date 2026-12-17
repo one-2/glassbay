@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly proposes a taxonomy of 6 agent-environment failure modes for LLM agents (useful), is authored by the researchers who developed it (original), and is backed by a public arXiv paper (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "aegis-taxonomy-and-optimizations-for-overcoming-agent-environment-failures-in-ll",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.19504"
+  },
+  "name": "Aegis: Taxonomy and Optimizations for Overcoming Agent-Environment Failures in LLM Agents",
+  "source": {
+    "published": "2025-08-27"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), contains red-team/jailbreak prompts for LLMs (useful), is the original release by the competition organizers (original), and is backed by an EMNLP 2023 paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "hackaprompt-hackaprompt-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/hackaprompt/hackaprompt-dataset"
+  },
+  "name": "hackaprompt/hackaprompt-dataset",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

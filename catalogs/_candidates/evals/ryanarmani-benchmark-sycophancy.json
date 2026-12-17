@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly released on Hugging Face and GitHub (usable). It is a dedicated benchmark for measuring sycophantic agreement in language models (useful). It is the author's own release, not a mirror or variant of a listed entry (original). It includes a linked technical…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "ryanarmani-benchmark-sycophancy",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ryanarmani/benchmark-sycophancy"
+  },
+  "name": "ryanarmani/benchmark-sycophancy",
+  "source": {
+    "published": "2026-10-16"
+  },
+  "tags": [
+    "benchmark",
+    "synthetic",
+    "scripted-evaluation",
+    "simulation"
+  ],
+  "tier": "candidate"
+}

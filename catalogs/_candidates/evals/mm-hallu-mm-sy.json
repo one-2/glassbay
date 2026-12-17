@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face and ready for use; its primary purpose is measuring sycophancy, a safety/alignment behaviour in VLMs; it is the authors' own release under their research group's Hugging Face organisation; and it is accompanied by a matching arXiv paper authored by the…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ]
+  },
+  "id": "mm-hallu-mm-sy",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/MM-Hallu/MM-SY",
+    "Paper": "https://arxiv.org/abs/2410.11302"
+  },
+  "name": "MM-Hallu/MM-SY",
+  "source": {
+    "published": "2026-05-04"
+  },
+  "tags": [
+    "sycophancy",
+    "hallucination",
+    "benchmark",
+    "vision-language-model",
+    "multimodal"
+  ],
+  "tier": "candidate"
+}

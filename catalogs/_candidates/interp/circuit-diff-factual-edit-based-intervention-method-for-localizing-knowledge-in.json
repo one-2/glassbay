@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly links to released code, data, and demo; useful is yes because it is a mechanistic interpretability method for reading and steering language model attribution graphs; original is yes because the authors state they release the implementation and the lead tag…",
+  "catalog": "interp",
+  "details": {},
+  "id": "circuit-diff-factual-edit-based-intervention-method-for-localizing-knowledge-in",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.23892"
+  },
+  "name": "Circuit-Diff: Factual Edit-based Intervention Method for Localizing Knowledge in Attribution Graphs",
+  "source": {
+    "published": "2026-09-20"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

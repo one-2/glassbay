@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the benchmark is publicly released, making it usable; it is an alignment benchmark for language models measuring safety-relevant behaviours like scheming and corrigibility, making it useful; it is the authors' own release and not a copy of a listed entry, making it…",
+  "catalog": "evals",
+  "details": {},
+  "id": "pressure-reveals-character-behavioural-alignment-evaluation-at-depth",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.20813"
+  },
+  "name": "Pressure Reveals Character: Behavioural Alignment Evaluation at Depth",
+  "source": {
+    "published": "2026-02-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

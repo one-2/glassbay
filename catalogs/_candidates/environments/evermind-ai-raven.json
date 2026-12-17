@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the repository is public with active commits and an Apache 2.0 licence; useful is true because it explicitly orchestrates multiple specialized agents in a shared workflow with trajectory observability for multi-agent sessions; original is true because the page describes the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "evermind-ai-raven",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EverMind-AI/Raven"
+  },
+  "name": "EverMind-AI/Raven",
+  "source": {
+    "published": "2026-05-21"
+  },
+  "tags": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "codex"
+  ],
+  "tier": "candidate"
+}

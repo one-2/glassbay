@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the lead provides a public GitHub code link and the paper describes a released framework; useful is yes because it is a jailbreak attack framework designed to test and measure safety vulnerabilities in LLMs; original is yes because the GitHub account matches the paper's author",
+  "catalog": "evals",
+  "details": {},
+  "id": "xqpsec-dsh-jalibreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/xqpsec/dsh-jalibreak",
+    "Paper": "https://arxiv.org/abs/2605.24497"
+  },
+  "name": "xqpsec/dsh-jalibreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

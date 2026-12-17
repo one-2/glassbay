@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper describes a released framework with experiments; useful is true because it trains and evaluates LLM agents in a multi-agent social learning environment; original is true because the authors describe their own sotopia-rl framework and experiments; credible is true…",
+  "catalog": "environments",
+  "details": {},
+  "id": "sotopia-rl-reward-design-for-social-intelligence",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.03905"
+  },
+  "name": "Sotopia-RL: Reward Design for Social Intelligence",
+  "source": {
+    "published": "2025-08-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repo and arXiv paper are publicly available (usable). It provides a jailbreak attack and evaluation ensemble targeting LLM refusal, which is a safety-relevant behaviour (useful). The page explicitly states it is the official repository by the authors (original). It is accompanied by an…",
+  "catalog": "evals",
+  "details": {},
+  "id": "dsn-2024-dsn",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/DSN-2024/DSN",
+    "Paper": "https://arxiv.org/abs/2404.16369"
+  },
+  "name": "DSN-2024/DSN",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is explicitly stated as publicly available, its primary purpose is a safety benchmark for LLM judges detecting unsafe companion-chat behaviour, it is the authors' own release rather than a mirror or fork, and it is accompanied by an arXiv paper authored by the same group.",
+  "catalog": "evals",
+  "details": {},
+  "id": "aicompanionbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.04867"
+  },
+  "name": "AICompanionBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

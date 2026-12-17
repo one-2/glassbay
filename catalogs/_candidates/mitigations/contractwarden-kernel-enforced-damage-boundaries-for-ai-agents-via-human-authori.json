@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and describes the system in detail (usable); it is a runtime kernel reference monitor designed specifically for LLM agents to prevent prompt injection and planning errors from causing OS side effects (useful); the authors explicitly present it as their own work",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "contractwarden-kernel-enforced-damage-boundaries-for-ai-agents-via-human-authori",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.38248"
+  },
+  "name": "ContractWarden: Kernel-Enforced Damage Boundaries for AI Agents via Human-Authorized Contracts",
+  "source": {
+    "published": "2026-09-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

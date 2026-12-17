@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the safetensors weights and config are publicly hosted; useful is yes because it provides a steering vector applied to a language model's residual stream; original is yes because it is a direct release by the account owner of a newly extracted direction; credible is yes…",
+  "catalog": "interp",
+  "details": {},
+  "id": "rishidar-tiny-aya-global-safety-steer",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Rishidar/tiny-aya-global-safety-steer"
+  },
+  "name": "Rishidar/tiny-aya-global-safety-steer",
+  "source": {
+    "published": "2026-11-06"
+  },
+  "tags": [
+    "Lexsi Track 2 — model & steering artefacts"
+  ],
+  "tier": "candidate"
+}

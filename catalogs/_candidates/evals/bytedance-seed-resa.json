@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace, serves as a red-team/safety dataset for LLMs, is an original release by ByteDance, and is accompanied by a matching arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "bytedance-seed-resa",
+  "license": "odc-by",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ByteDance-Seed/ReSA",
+    "Paper": "https://arxiv.org/abs/2509.11629"
+  },
+  "name": "ByteDance-Seed/ReSA",
+  "source": {
+    "published": "2025-10-20"
+  },
+  "tags": [
+    "ai safety",
+    "jailbreak",
+    "safety training",
+    "red-teaming",
+    "chain-of-thought",
+    "reasoning"
+  ],
+  "tier": "candidate"
+}

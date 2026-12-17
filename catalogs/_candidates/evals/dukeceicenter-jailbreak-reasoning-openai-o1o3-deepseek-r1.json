@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly released on GitHub and HuggingFace, the benchmark is explicitly designed for safety evaluation of LLMs, it is the authors' own repository, and it is accompanied by an arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "dukeceicenter-jailbreak-reasoning-openai-o1o3-deepseek-r1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/dukeceicenter/jailbreak-reasoning-openai-o1o3-deepseek-r1",
+    "Paper": "https://arxiv.org/abs/2502.12893"
+  },
+  "name": "dukeceicenter/jailbreak-reasoning-openai-o1o3-deepseek-r1",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

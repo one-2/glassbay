@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on Hugging Face (usable); it is a circuit/steering artefact for a language model intended for mechanistic safety research (useful); it is a new weight-arithmetic release by the account itself, not a mirror or variant of a listed entry (original); it includes a…",
+  "catalog": "interp",
+  "details": {},
+  "id": "hydraofmalice-tiny-aya-earth-langsafe-circuit-0p1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/HydraOfMalice/tiny-aya-earth-langsafe-circuit-0p1"
+  },
+  "name": "HydraOfMalice/tiny-aya-earth-langsafe-circuit-0p1",
+  "source": {
+    "published": "2026-11-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

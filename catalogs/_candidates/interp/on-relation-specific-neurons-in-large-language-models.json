@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states code and data are publicly available (usable), the work focuses on analyzing and deactivating neurons in LLMs for interpretability (useful), the authors state they are making their own code and data available (original), and the arXiv paper itself serves as the technical…",
+  "catalog": "interp",
+  "details": {},
+  "id": "on-relation-specific-neurons-in-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.17355"
+  },
+  "name": "On Relation-Specific Neurons in Large Language Models",
+  "source": {
+    "published": "2025-02-24"
+  },
+  "tags": [
+    "Interpretability and llms"
+  ],
+  "tier": "candidate"
+}

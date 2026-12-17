@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the repo publicly hosts experiment code and notebooks for mechanistic interpretability methods; useful: it is designed to read and patch activations in Llama-7B and fine-tuned variants for entity tracking; original: the repository is authored by the paper's researchers as their own…",
+  "catalog": "interp",
+  "details": {},
+  "id": "nix07-finetuning",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Nix07/finetuning"
+  },
+  "name": "Nix07/finetuning",
+  "source": {
+    "published": "2023-08-16"
+  },
+  "tags": [
+    "entity-tracking",
+    "finetuning",
+    "mechanistic-interpretability",
+    "science-of-deep-learning"
+  ],
+  "tier": "candidate"
+}

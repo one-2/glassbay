@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page publicly hosts the weights and code (usable). It is explicitly designed as a safety auditor/classifier for multimodal dialogues, covering harm, toxicity, and policy violations (useful). The authors state they are releasing it themselves, making it an original release by the…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "llavashield-safeguarding-multimodal-multi-turn-dialogues-in-vision-language-mode",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.25896",
+    "Weights": "https://huggingface.co/RealSafe/LLaVAShield-v1.0-7B"
+  },
+  "name": "LLaVAShield: Safeguarding Multimodal Multi-Turn Dialogues in Vision-Language Models",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the Hugging Face page hosts the pre-trained weights and metadata; useful is yes because it is an SAE designed to read and steer vision-language model internals for interpretability and enhancement; original is yes because the repository is directly provided by the lead author;",
+  "catalog": "interp",
+  "details": {},
+  "id": "shufanshen-vl-sae",
+  "license": "cc-by-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.21323",
+    "Weights": "https://huggingface.co/shufanshen/VL-SAE"
+  },
+  "name": "shufanshen/VL-SAE",
+  "source": {
+    "published": "2025-10-28"
+  },
+  "tags": [
+    "image-text-to-text"
+  ],
+  "tier": "candidate"
+}

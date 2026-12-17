@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: yes, the abstract explicitly states the engine and interfaces are publicly available. useful: yes, it is an LLM-driven multi-agent simulation system designed for running several agents together. original: yes, the authors present and release their own system. credible: yes, it has an arXiv…",
+  "catalog": "environments",
+  "details": {},
+  "id": "wonderecon-an-interactive-llm-agent-system-for-simulating-economies",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.24956"
+  },
+  "name": "WonderEcon: An Interactive LLM-Agent System for Simulating Economies",
+  "source": {
+    "published": "2026-08-31"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

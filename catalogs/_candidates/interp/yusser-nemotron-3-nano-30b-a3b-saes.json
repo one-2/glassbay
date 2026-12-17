@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face with clear usage instructions (usable); they are SAEs for a hybrid LLM intended for mechanistic interpretability (useful); the Hugging Face page and linked GitHub repo indicate the account owner trained and released them themselves (original); the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "yusser-nemotron-3-nano-30b-a3b-saes",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Yusser/nemotron-3-nano-30b-a3b-saes"
+  },
+  "name": "Yusser/nemotron-3-nano-30b-a3b-saes",
+  "source": {
+    "published": "2026-07-06"
+  },
+  "tags": [
+    "Soofi-SAEs"
+  ],
+  "tier": "candidate"
+}

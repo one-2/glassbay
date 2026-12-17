@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository and checkpoints are publicly released with code and data (usable). It provides a jailbreak defence evaluation harness measuring attack success rate on harmful queries, fitting the safety benchmark scope (useful). It is the authors' own release of their unlearning method and eval…",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-safeunlearning",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/SafeUnlearning",
+    "Paper": "https://arxiv.org/abs/2407.02855"
+  },
+  "name": "thu-coai/SafeUnlearning",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

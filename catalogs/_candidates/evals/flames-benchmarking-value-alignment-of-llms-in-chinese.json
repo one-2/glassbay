@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The abstract explicitly states the benchmark is publicly available, it is designed to measure value alignment and harmlessness in Chinese LLMs, it is the authors' own release, and it is accompanied by an arXiv paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "flames-benchmarking-value-alignment-of-llms-in-chinese",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.06899"
+  },
+  "name": "Flames: Benchmarking Value Alignment of LLMs in Chinese",
+  "source": {
+    "published": "2023-11-12"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

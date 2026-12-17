@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper explicitly states a publicly available leaderboard is provided; useful is true because it measures clinical LLM safety behaviours like refusal rates and error detection; original is true because the authors introduce and release their own framework; credible is true…",
+  "catalog": "evals",
+  "details": {},
+  "id": "medic-comprehensive-evaluation-of-leading-indicators-for-llm-safety-and-utility",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.07314"
+  },
+  "name": "MEDIC: Comprehensive Evaluation of Leading Indicators for LLM Safety and Utility in Clinical Applications",
+  "source": {
+    "published": "2026-07-01"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

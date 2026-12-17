@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper presents a public framework (simcourt) with associated code/data links on arXiv; useful is true because it runs multiple LLM agents (5 courtroom roles) together in a simulated environment to study their interactions; original is true because the authors describe…",
+  "catalog": "environments",
+  "details": {},
+  "id": "chinese-court-simulation-with-llm-based-agent-system",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.17322"
+  },
+  "name": "Chinese Court Simulation with LLM-Based Agent System",
+  "source": {
+    "published": "2025-08-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

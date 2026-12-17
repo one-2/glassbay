@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), contains prompts and responses specifically designed to measure LLM sandbagging behaviour which is a safety/alignment concern (useful), is hosted by the named account Cadenza-Labs without indication of being a mirror or copy (original), and…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "cadenza-labs-apollo-llama3-3-sandbagging-v2-wmdp-mmlu",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Cadenza-Labs/apollo-llama3.3-sandbagging-v2-wmdp-mmlu"
+  },
+  "name": "Cadenza-Labs/apollo-llama3.3-sandbagging-v2-wmdp-mmlu",
+  "source": {
+    "published": "2025-06-05"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

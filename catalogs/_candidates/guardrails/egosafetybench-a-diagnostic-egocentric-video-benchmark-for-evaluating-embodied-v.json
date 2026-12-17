@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper introduces a public benchmark dataset/code for evaluation; useful is true because it is designed to evaluate embodied VLMs as runtime safety guards for agents; original is true because the authors introduce and release their own benchmark; credible is true because…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "egosafetybench-a-diagnostic-egocentric-video-benchmark-for-evaluating-embodied-v",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.00218"
+  },
+  "name": "EgoSafetyBench: A Diagnostic Egocentric Video Benchmark for Evaluating Embodied VLMs as Runtime Safety Guards",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

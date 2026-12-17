@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states the simulator and associated artefacts are released publicly (usable), describes a controlled multi-agent simulator for LLM-driven agents (useful), confirms the authors are releasing their own work (original), and provides an arXiv paper by the authors about the release…",
+  "catalog": "environments",
+  "details": {},
+  "id": "hbee-human-behavioral-entropy-engine-pre-registered-multi-agent-llm-simulation-o",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.07472"
+  },
+  "name": "HBEE: Human Behavioral Entropy Engine -- Pre-Registered Multi-Agent LLM Simulation of Peer-Suspicion-Based Detection Inversion",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

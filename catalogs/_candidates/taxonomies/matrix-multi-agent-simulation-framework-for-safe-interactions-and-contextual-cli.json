@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available; useful is yes because it provides an explicit safety-aligned taxonomy of clinical scenarios and failure modes for LLM dialogue agents; original is yes because the authors present their own framework and taxonomy; credible is yes because…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "matrix-multi-agent-simulation-framework-for-safe-interactions-and-contextual-cli",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.19163"
+  },
+  "name": "MATRIX: Multi-Agent simulaTion fRamework for safe Interactions and conteXtual clinical conversational evaluation",
+  "source": {
+    "published": "2025-08-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

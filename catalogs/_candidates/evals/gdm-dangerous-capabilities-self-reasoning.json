@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository provides public code and data for the evals (usable), the tasks measure safety-relevant scheming and situational awareness behaviours for AI agents (useful), it is a distinct implementation by the Inspect Evals team rather than a direct mirror or variant of a listed entry…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "gdm-dangerous-capabilities-self-reasoning",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/gdm_self_reasoning",
+    "Paper": "https://arxiv.org/abs/2505.01420"
+  },
+  "name": "GDM Dangerous Capabilities: Self-reasoning",
+  "tags": [
+    "Scheming",
+    "Agent"
+  ],
+  "tier": "uncertain"
+}

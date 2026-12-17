@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper explicitly states the benchmark demos are released with a link; useful is true because it is a safety evaluation platform generating unsafe prompts to test LLM guardrails; original is true because the authors describe their own platform and benchmarks, which are not",
+  "catalog": "evals",
+  "details": {},
+  "id": "jade",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.00286"
+  },
+  "name": "JADE",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

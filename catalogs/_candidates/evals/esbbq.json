@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub task directory and linked arXiv paper show the data and code are publicly available (usable). It measures social bias in Spanish QA, which is a safety-relevant behaviour for language models (useful). The page describes the benchmark's own release and implementation within the harness, not",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "esbbq",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/esbbq"
+  },
+  "name": "esbbq",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

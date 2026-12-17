@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page lists associated code and data links; useful is true because it is a safety benchmark for LMs; original is true because the authors introduce it as their own release and it is not in the exclusion list; credible is true because it is accompanied by an arXiv…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ubuntuguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.12696"
+  },
+  "name": "UbuntuGuard",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

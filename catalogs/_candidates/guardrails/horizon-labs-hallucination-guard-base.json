@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model card and Hugging Face link show public weights and an ONNX export (usable). It is explicitly designed to flag hallucinated or unsupported claims in LLM/agent outputs (useful). It is hosted on the official Horizon-Labs account with no indication of being a mirror or variant (original). It…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "horizon-labs-hallucination-guard-base",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Horizon-Labs/hallucination-guard-base"
+  },
+  "name": "Horizon-Labs/hallucination-guard-base",
+  "params": 307531778,
+  "source": {
+    "published": "2026-09-24"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "hallucination-detection"
+  ],
+  "tier": "candidate"
+}

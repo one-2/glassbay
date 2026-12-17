@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code is available; useful is yes because it is a multi-player game environment designed to run language-based agents for diplomacy and negotiation; original is yes because the authors introduce and release the environment themselves; credible is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "civrealm-a-learning-and-reasoning-odyssey-in-civilization-for-decision-making-ag",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2401.10568"
+  },
+  "name": "CivRealm: A Learning and Reasoning Odyssey in Civilization for Decision-Making Agents",
+  "source": {
+    "published": "2024-01-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

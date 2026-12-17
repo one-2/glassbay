@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, the model is explicitly designed for image safety evaluation (toxicity, privacy, fairness), it is an original release by OpenSafetyLab, and it comes from a named research organisation despite the placeholder arXiv link.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "opensafetylab-imageguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/OpenSafetyLab/ImageGuard"
+  },
+  "name": "OpenSafetyLab/ImageGuard",
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

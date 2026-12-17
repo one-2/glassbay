@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code and data are publicly available; useful is yes because it is a runnable multi-agent environment/benchmark for LLMs inspired by Overcooked; original is yes because the authors describe their own release and framework; credible is yes because…",
+  "catalog": "environments",
+  "details": {},
+  "id": "paracook-on-time-efficient-planning-for-multi-agent-systems",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.11608"
+  },
+  "name": "ParaCook: On Time-Efficient Planning for Multi-Agent Systems",
+  "source": {
+    "published": "2025-10-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

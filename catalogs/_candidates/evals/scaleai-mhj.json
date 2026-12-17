@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, consists of multi-turn human jailbreak prompts for evaluating LLM safety/defenses, is an original release by the authors/ScaleAI, and is accompanied by an arXiv paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "scaleai-mhj",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ScaleAI/mhj",
+    "Paper": "https://arxiv.org/abs/2408.15221"
+  },
+  "name": "ScaleAI/mhj",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and evaluation harness are publicly available on Hugging Face, it is explicitly designed as a safety evaluation for sycophancy in language models, it is a distinct release by alice.io not listed elsewhere, and it comes from a named organisation (alice.io) without an accompanying paper.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "alice-io-sycophancy",
+  "license": "openmdw-1.1",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ALICE-io/sycophancy"
+  },
+  "name": "ALICE-io/sycophancy",
+  "source": {
+    "published": "2026-11-26"
+  },
+  "tags": [
+    "ai-safety",
+    "red-teaming",
+    "evaluation",
+    "nemo-gym",
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

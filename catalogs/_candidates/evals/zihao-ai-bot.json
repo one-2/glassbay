@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page links to public code and data repositories; useful is true because it provides an attack framework to evaluate a specific safety/reliability vulnerability (unthinking vulnerability/jailbreaking) in reasoning models; original is true because the GitHub account…",
+  "catalog": "evals",
+  "details": {},
+  "id": "zihao-ai-bot",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/zihao-ai/BoT",
+    "Paper": "https://arxiv.org/abs/2502.12202"
+  },
+  "name": "zihao-ai/BoT",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

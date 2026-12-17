@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible with code and data (usable). It is explicitly designed to measure social bias in language models, which falls under the catalogue's safety scope (useful). It is Google's own benchmark release, not a mirror or fork (original). It originates from Google, a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "bias-from-probabilities",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google/BIG-bench/tree/main/bigbench/benchmark_tasks/bias_from_probabilities"
+  },
+  "name": "bias_from_probabilities",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

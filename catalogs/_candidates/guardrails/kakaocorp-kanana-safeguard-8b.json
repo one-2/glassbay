@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on Hugging Face, its primary function is detecting and classifying harmful/unsafe content for AI systems, it is an original release by Kakao with no indication of being a mirror or variant of a listed entry, and it is backed by a named company with an…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "kakaocorp-kanana-safeguard-8b",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/kakaocorp/kanana-safeguard-8b"
+  },
+  "name": "kakaocorp/kanana-safeguard-8b",
+  "params": 8030326784,
+  "source": {
+    "published": "2025-05-26"
+  },
+  "tags": [
+    "Kanana Safeguard"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is public and labels medical AI responses as safe or unsafe across safety, compliance and ethics subsets. It comes from a company-backed technical report with original annotations, and it is not a copy of a listed entry.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ]
+  },
+  "id": "inclusionai-lingsante-medguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-14 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard",
+    "Paper": "https://arxiv.org/abs/2611.25509"
+  },
+  "name": "inclusionAI/LingSante-MedGuard",
+  "source": {
+    "published": "2026-11-18"
+  },
+  "tags": [
+    "medical",
+    "safety",
+    "guardrail",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

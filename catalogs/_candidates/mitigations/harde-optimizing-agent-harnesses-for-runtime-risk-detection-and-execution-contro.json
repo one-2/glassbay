@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a runtime agent harness for detecting and preventing injected malicious instructions; original is yes because the authors explicitly state 'we propose' and 'we introduce harde'…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "harde-optimizing-agent-harnesses-for-runtime-risk-detection-and-execution-contro",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.38291"
+  },
+  "name": "HARDE: Optimizing Agent Harnesses for Runtime Risk Detection and Execution Control",
+  "source": {
+    "published": "2026-09-29"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

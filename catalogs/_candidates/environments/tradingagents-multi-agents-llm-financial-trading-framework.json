@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly links to a public repository; useful is yes because it builds a setting that runs several LLM agents together in a collaborative trading environment; original is yes because the authors describe their own framework and link to their repository; credible is…",
+  "catalog": "environments",
+  "details": {},
+  "id": "tradingagents-multi-agents-llm-financial-trading-framework",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.20138"
+  },
+  "name": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+  "source": {
+    "published": "2024-12-28"
+  },
+  "tags": [
+    "multi-agent environment language models"
+  ],
+  "tier": "candidate"
+}

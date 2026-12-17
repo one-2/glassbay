@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper presents the system and is authored by the lead's listed creator, providing a multi-agent benchmark environment for LLMs.",
+  "catalog": "environments",
+  "details": {},
+  "id": "a-multi-agent-pokemon-tournament-for-evaluating-strategic-reasoning-of-large-lan",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.01623"
+  },
+  "name": "A Multi-Agent Pokemon Tournament for Evaluating Strategic Reasoning of Large Language Models",
+  "source": {
+    "published": "2025-08-03"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

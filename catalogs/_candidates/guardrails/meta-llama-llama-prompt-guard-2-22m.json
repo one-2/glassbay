@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because weights are publicly hosted on Hugging Face; useful is true because it is explicitly a safety text classifier for prompt injection; original is true because it is released by the official meta-llama account; credible is true because it comes from Meta, a named company.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "meta-llama-llama-prompt-guard-2-22m",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-22M"
+  },
+  "name": "meta-llama/Llama-Prompt-Guard-2-22M",
+  "params": 70830722,
+  "source": {
+    "published": "2025-04-28"
+  },
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

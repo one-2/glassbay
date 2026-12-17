@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, the model is explicitly a toxicity classifier for text, it is an original release by gravitee-io, and it is credible because it comes from a named organisation (gravitee-io) and cites related peer-reviewed papers.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "gravitee-io-distilbert-multilingual-toxicity-classifier",
+  "license": "openrail++",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/gravitee-io/distilbert-multilingual-toxicity-classifier"
+  },
+  "name": "gravitee-io/distilbert-multilingual-toxicity-classifier",
+  "params": 135326210,
+  "source": {
+    "published": "2025-05-26"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "distilbert",
+    "text-classification",
+    "toxicity"
+  ],
+  "tier": "candidate"
+}

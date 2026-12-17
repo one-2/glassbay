@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for safety alignment benchmarking and fine-tuning with paired harmful/safe responses (useful), released by the named organisation responsible-ai-labs (original), and qualifies as credible because it comes from a named lab…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "responsible-ai-labs-rail-hh-10k",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/responsible-ai-labs/RAIL-HH-10K",
+    "Paper": "https://arxiv.org/abs/2505.00204"
+  },
+  "name": "responsible-ai-labs/RAIL-HH-10K",
+  "source": {
+    "published": "2025-10-31"
+  },
+  "tags": [
+    "safety",
+    "alignment",
+    "rlhf",
+    "dpo",
+    "ethics"
+  ],
+  "tier": "candidate"
+}

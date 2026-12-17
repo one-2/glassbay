@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release for this taxonomy; useful is true because the paper explicitly proposes a taxonomy of failure modes and risks for LLM-to-LLM interactions; original is true because the page is the authors' own publication and not",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "beyond-single-agent-safety-a-taxonomy-of-risks-in-llm-to-llm-interactions",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.02682"
+  },
+  "name": "Beyond Single-Agent Safety: A Taxonomy of Risks in LLM-to-LLM Interactions",
+  "source": {
+    "published": "2025-12-02"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and scripts (usable). It is explicitly designed to evaluate adversarial robustness and safety alignment of vision-language models (useful). The repository is authored by the same group as the paper and is not a mirror or fork (original). It…",
+  "catalog": "evals",
+  "details": {},
+  "id": "yunqing-me-attackvlm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/yunqing-me/AttackVLM"
+  },
+  "name": "yunqing-me/AttackVLM",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

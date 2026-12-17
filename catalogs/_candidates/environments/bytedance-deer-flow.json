@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the public GitHub repository provides Docker and local setup instructions with an MIT licence; useful is yes because it is a multi-agent harness that orchestrates sub-agents and sandboxes to run them together in a setting; original is yes because ByteDance is the owner and…",
+  "catalog": "environments",
+  "details": {},
+  "id": "bytedance-deer-flow",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/bytedance/deer-flow"
+  },
+  "name": "bytedance/deer-flow",
+  "source": {
+    "published": "2025-05-07"
+  },
+  "tags": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents"
+  ],
+  "tier": "candidate"
+}

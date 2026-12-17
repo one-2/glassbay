@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the repository publicly hosts the attack code and prompt templates; useful: it provides red-team prompts and an automated harness to measure privacy leakage and safety failures in LLMs; original: it is the authors' own release for their EMNLP Findings paper; credible: it is accompanied by a",
+  "catalog": "evals",
+  "details": {},
+  "id": "hkust-knowcomp-llm-multistep-jailbreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/HKUST-KnowComp/LLM-Multistep-Jailbreak",
+    "Paper": "https://arxiv.org/abs/2304.05197"
+  },
+  "name": "HKUST-KnowComp/LLM-Multistep-Jailbreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

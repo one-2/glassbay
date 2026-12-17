@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public GitHub repository with SDKs and code (usable). Its main purpose is runtime security for AI agents, detecting and blocking prompt injection and malicious tool use (useful). It is the official release by the named company SecureAgentics, not a mirror or variant (original). It",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "secureagentics-adrian",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/secureagentics/Adrian"
+  },
+  "name": "secureagentics/Adrian",
+  "tags": [
+    "wearetyomsmnv/Awesome-LLMSecOps"
+  ],
+  "tier": "candidate"
+}

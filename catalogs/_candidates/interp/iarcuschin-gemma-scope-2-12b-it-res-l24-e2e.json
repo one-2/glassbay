@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the HF repo publicly hosts the finetuned SAE weights and provides a direct download link; useful is yes because it is a sparse autoencoder designed to read and steer language model internals for interpretability; original is yes because it is a separate fine-tuned release by…",
+  "catalog": "interp",
+  "details": {},
+  "id": "iarcuschin-gemma-scope-2-12b-it-res-l24-e2e",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17272",
+    "Weights": "https://huggingface.co/iarcuschin/gemma-scope-2-12b-it-res-l24-e2e"
+  },
+  "name": "iarcuschin/gemma-scope-2-12b-it-res-l24-e2e",
+  "source": {
+    "published": "2026-07-15"
+  },
+  "tags": [
+    "sae-lens",
+    "sparse-autoencoder",
+    "sae",
+    "interpretability",
+    "mechanistic-interpretability",
+    "gemma-scope"
+  ],
+  "tier": "candidate"
+}

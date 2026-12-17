@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page describes an open-source framework release; useful is yes because it is a guardrail system for detecting prompt injection, agent misalignment, and insecure code; original is yes because the authors describe their own framework release; credible is yes because it is…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.03574"
+  },
+  "name": "LlamaFirewall: An open source guardrail system for building secure AI agents",
+  "source": {
+    "published": "2025-05-06"
+  },
+  "tags": [
+    "guardrail language model"
+  ],
+  "tier": "candidate"
+}

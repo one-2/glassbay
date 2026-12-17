@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to a project site and describes a public benchmark release (usable). It is a multi-agent negotiation testbed designed for LLMs (useful). It is the authors' own framework (original). It is accompanied by an arXiv paper by named researchers (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "terms-bench-diagnosing-llm-negotiation-agents-beyond-deal-rate",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.13909"
+  },
+  "name": "TERMS-Bench: Diagnosing LLM Negotiation Agents Beyond Deal Rate",
+  "source": {
+    "published": "2026-05-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

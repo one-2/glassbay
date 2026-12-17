@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: The page explicitly states 'we release the entire privqa dataset'. useful: It is a benchmark designed to measure privacy protection and jailbreak circumvention in language/multimodal models. original: The authors introduce and release PrivQA themselves. credible: The release is accompanied…",
+  "catalog": "evals",
+  "details": {},
+  "id": "can-language-models-be-instructed-to-protect-personal-information",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.02224"
+  },
+  "name": "Can Language Models be Instructed to Protect Personal Information?",
+  "source": {
+    "published": "2023-10-03"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with parquet files, its name and content focus on sycophancy and reward model bias for language models, it is released by the `auditing-agents` account itself, and while it lacks a direct paper link in the provided text, it comes from a named…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "auditing-agents-rm-sycophancy-midtrain",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/auditing-agents/rm_sycophancy_midtrain"
+  },
+  "name": "auditing-agents/rm_sycophancy_midtrain",
+  "source": {
+    "published": "2025-11-22"
+  },
+  "tags": [
+    "RM Sycophancy (LLaMa)"
+  ],
+  "tier": "candidate"
+}

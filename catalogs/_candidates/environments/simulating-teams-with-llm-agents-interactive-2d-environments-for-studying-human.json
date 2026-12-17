@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The lead and arXiv page confirm a public release (usable), the system is explicitly designed for multi-agent LLM simulations to study coordination and team dynamics (useful), it is the authors' own framework (original), and it is accompanied by an arXiv paper by the authors (credible).",
+  "catalog": "environments",
+  "details": {},
+  "id": "simulating-teams-with-llm-agents-interactive-2d-environments-for-studying-human",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.08242"
+  },
+  "name": "Simulating Teams with LLM Agents: Interactive 2D Environments for Studying Human-AI Dynamics",
+  "source": {
+    "published": "2025-10-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

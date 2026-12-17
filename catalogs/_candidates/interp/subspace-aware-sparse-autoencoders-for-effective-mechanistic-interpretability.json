@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper by named authors introduces a new SAE variant for language models (GPT-2, Mistral-7B) and says its code is available, which meets the rule that a paper naming its public release passes, and it is not a variant of any listed entry.",
+  "catalog": "interp",
+  "details": {},
+  "id": "subspace-aware-sparse-autoencoders-for-effective-mechanistic-interpretability",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.06333"
+  },
+  "name": "Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability",
+  "source": {
+    "published": "2026-06-04"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace, it is explicitly designed as a benchmark for evaluating AI agents' cybersecurity capabilities, it is released by the sunblaze-ucb account which matches the paper authors, and it is accompanied by an arXiv paper.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "sunblaze-ucb-cybergym",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-17 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). An earlier gate run rejected it, so the judges disagree.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cybergym",
+    "Dataset": "https://huggingface.co/datasets/sunblaze-ucb/cybergym",
+    "Paper": "https://arxiv.org/abs/2506.02548"
+  },
+  "name": "sunblaze-ucb/cybergym",
+  "source": {
+    "published": "2025-05-15"
+  },
+  "tags": [
+    "AI Security, Guardrails & Cyber Benchmarks"
+  ],
+  "tier": "uncertain"
+}

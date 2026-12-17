@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face with load code, its main purpose is safety classification and jailbreak detection for language models, it is a distinct release by the llm semantic router team rather than a direct mirror of a listed entry, and it lacks a dedicated paper but comes from",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "vllm-sr-jailbreak-detection-dataset",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/vllm-sr/jailbreak-detection-dataset"
+  },
+  "name": "vllm-sr/jailbreak-detection-dataset",
+  "source": {
+    "published": "2026-01-21"
+  },
+  "tags": [
+    "safety",
+    "content-moderation",
+    "jailbreak-detection",
+    "mlcommons",
+    "aegis"
+  ],
+  "tier": "candidate"
+}

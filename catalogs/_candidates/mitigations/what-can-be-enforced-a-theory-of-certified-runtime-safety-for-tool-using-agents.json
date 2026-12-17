@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page is publicly accessible and the paper itself serves as the release, making it usable. It describes a runtime enforcement method (deterministic gate/guardrails) targeting unsafe tool calls, making it useful. The paper is authored by Shawn Ray and hosted on arXiv, making it original. It",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "what-can-be-enforced-a-theory-of-certified-runtime-safety-for-tool-using-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.22868"
+  },
+  "name": "What Can Be Enforced? A Theory of Certified Runtime Safety for Tool-Using Agents",
+  "source": {
+    "published": "2026-07-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

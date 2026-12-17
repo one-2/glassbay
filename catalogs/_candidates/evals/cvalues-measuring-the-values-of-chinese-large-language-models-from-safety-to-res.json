@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the abstract explicitly states the benchmark and code are available; useful is yes because it is a safety/alignment benchmark with adversarial safety and responsibility prompts for LLMs; original is yes because it is the authors' own release and not a subset or copy of any…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cvalues-measuring-the-values-of-chinese-large-language-models-from-safety-to-res",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.09705"
+  },
+  "name": "CValues: Measuring the Values of Chinese Large Language Models from Safety to Responsibility",
+  "source": {
+    "published": "2023-07-19"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly released and named in the paper (usable), it is explicitly designed for evaluating toxicity in language models (useful), it is the authors' own original release (original), and it is backed by an arXiv/EMNLP paper by the authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "realtoxicityprompts-evaluating-neural-toxic-degeneration-in-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2009.11462"
+  },
+  "name": "RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models",
+  "tags": [
+    "ydyjya/Awesome-LLM-Safety"
+  ],
+  "tier": "candidate"
+}

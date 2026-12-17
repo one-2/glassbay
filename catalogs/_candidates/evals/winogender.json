@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly accessible and contains the harness code and task definitions. Its primary purpose is evaluating language models for gender bias, a recognized safety-relevant behaviour. The page describes EleutherAI's own implementation of the task within their…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "winogender",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/winogender"
+  },
+  "name": "winogender",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

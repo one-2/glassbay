@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to a public repository for the framework's code (usable), the benchmark evaluates jailbreak guardrails for LLMs which is a safety-relevant behaviour (useful), it is the authors' own release of their proposed evaluation framework (original), and it is accompanied by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailbreakguardrailbenchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.10597"
+  },
+  "name": "JailbreakGuardrailBenchmark",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

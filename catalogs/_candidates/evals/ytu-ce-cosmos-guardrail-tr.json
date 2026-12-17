@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed for LLM safety evaluation and guardrail training (useful), curated and released by the account holder with a detailed pipeline (original), and appears to be from an academic/lab group rather than a personal account…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "ytu-ce-cosmos-guardrail-tr",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ytu-ce-cosmos/guardrail-tr"
+  },
+  "name": "ytu-ce-cosmos/guardrail-tr",
+  "source": {
+    "published": "2026-07-19"
+  },
+  "tags": [
+    "safety",
+    "content-moderation",
+    "LLM-safety",
+    "guardrail",
+    "toxicity",
+    "turkish"
+  ],
+  "tier": "candidate"
+}

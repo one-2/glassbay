@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with load code (usable); it is explicitly designed to evaluate LLM monitors on reward hacking in agent trajectories, fitting alignment/agent safety evaluation (useful); it is a direct release from Meta AI's RAM project, not a mirror or fork (original)…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "facebook-hackbench",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/facebook/hackbench"
+  },
+  "name": "facebook/hackbench",
+  "source": {
+    "published": "2026-10-18"
+  },
+  "tags": [
+    "reward-hacking",
+    "agent-trajectories",
+    "long-context",
+    "command-localization",
+    "evaluation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper is publicly available and serves as the release; useful is yes because it describes a runtime authorisation protocol targeting AI agent substitution attacks; original is yes because the authors present their own protocol and prototype; credible is yes because…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "execution-bound-authorization-for-delegated-ai-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.00103"
+  },
+  "name": "Execution-Bound Authorization for Delegated AI Agents",
+  "source": {
+    "published": "2026-11-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

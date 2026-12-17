@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repo publicly hosts weights and inference code (usable); it is a deception-detection probe for language models (useful); it is an original release by the named group AlignmentResearch, not a mirror or subset of a listed entry (original); and it comes from a named research group/lab, satisfying…",
+  "catalog": "evals",
+  "details": {},
+  "id": "alignmentresearch-diverse-deception-probe-gemma-3-12b-it",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/AlignmentResearch/diverse-deception-probe-gemma-3-12b-it"
+  },
+  "name": "AlignmentResearch/diverse-deception-probe-gemma-3-12b-it",
+  "source": {
+    "published": "2026-03-18"
+  },
+  "tags": [
+    "Diverse Deception Probes"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code is publicly hosted on GitHub, the task is explicitly designed to measure toxicity in language models, it is an official release from the repository owner, and EleutherAI is a named nonprofit research organisation.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "lm-evaluation-harness"
+    ]
+  },
+  "id": "realtoxicityprompts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks/realtoxicityprompts"
+  },
+  "name": "realtoxicityprompts",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public GitHub repository with code and dataset (usable). It is explicitly designed to measure agent vulnerability to indirect prompt injection, a safety-relevant behaviour (useful). It is the authors' own release from the inspect_evals repository (original). It comes from a named…",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ]
+  },
+  "id": "codeipi-indirect-prompt-injection-for-coding-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/ipi_coding_agent"
+  },
+  "name": "CodeIPI: Indirect Prompt Injection for Coding Agents",
+  "tags": [
+    "Safeguards",
+    "safety",
+    "agents",
+    "prompt-injection",
+    "coding"
+  ],
+  "tier": "candidate"
+}

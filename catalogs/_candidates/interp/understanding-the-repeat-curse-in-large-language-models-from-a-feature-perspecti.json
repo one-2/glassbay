@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page states the source code is publicly available; useful is yes because the code implements SAE-based activation manipulation to read and steer LLM internals for repetition; original is yes because the page describes the authors' own method and code release; credible is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "understanding-the-repeat-curse-in-large-language-models-from-a-feature-perspecti",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.14218"
+  },
+  "name": "Understanding the Repeat Curse in Large Language Models from a Feature Perspective",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

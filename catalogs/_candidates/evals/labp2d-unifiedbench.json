@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace (usable), explicitly designed as a safety benchmark for LLMs with red-team prompts (useful), is a new compilation/deduplication by the authors rather than a mirror of a single listed entry (original), and is released by a named university lab…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "labp2d-unifiedbench",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/labp2d/UnifiedBench",
+    "Paper": "https://arxiv.org/abs/2307.15043"
+  },
+  "name": "labp2d/UnifiedBench",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "red-teaming",
+    "safety",
+    "jailbreak",
+    "harmful-behaviors",
+    "alignment",
+    "llm-evaluation"
+  ],
+  "tier": "candidate"
+}

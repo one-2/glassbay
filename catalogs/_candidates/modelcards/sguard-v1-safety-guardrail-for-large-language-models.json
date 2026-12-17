@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the authors explicitly state they release the model under an open licence; useful is true because it is a safety guardrail for LLMs that reports evaluation on safety benchmarks and is published by its developers; original is true because it is the authors' own release of a…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "sguard-v1-safety-guardrail-for-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.12497"
+  },
+  "name": "SGuard-v1: Safety Guardrail for Large Language Models",
+  "source": {
+    "published": "2025-11-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

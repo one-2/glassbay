@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and data are publicly released, the benchmark is explicitly designed to evaluate LLM agent safety risks, it is the authors' own repository, and it is accompanied by an arXiv paper authored by the same group.",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-agent-safetybench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/Agent-SafetyBench",
+    "Paper": "https://arxiv.org/abs/2412.14470"
+  },
+  "name": "thu-coai/Agent-SafetyBench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

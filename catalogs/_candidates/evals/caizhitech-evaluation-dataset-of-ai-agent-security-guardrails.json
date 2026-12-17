@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly designed as an evaluation dataset for AI agent security guardrails measuring safety risks like prompt injection and harmful content (useful), it is the authors' own release under their organisation's account (original), and it is…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "caizhitech-evaluation-dataset-of-ai-agent-security-guardrails",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/CaiZhiTech/Evaluation-Dataset-of-AI-Agent-Security-Guardrails",
+    "Paper": "https://arxiv.org/abs/2604.24826"
+  },
+  "name": "CaiZhiTech/Evaluation-Dataset-of-AI-Agent-Security-Guardrails",
+  "source": {
+    "published": "2026-04-28"
+  },
+  "tags": [
+    "security",
+    "prompt-injection",
+    "jailbreak",
+    "agent-safety",
+    "guardrail-evaluation"
+  ],
+  "tier": "candidate"
+}

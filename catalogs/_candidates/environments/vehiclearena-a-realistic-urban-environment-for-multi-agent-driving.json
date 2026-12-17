@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the lead and paper present a released benchmark; useful is true because it runs multiple LLM-controlled agents in a shared driving environment to study emergent interactions; original is true because the authors describe their own benchmark release; credible is true because…",
+  "catalog": "environments",
+  "details": {},
+  "id": "vehiclearena-a-realistic-urban-environment-for-multi-agent-driving",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.35916"
+  },
+  "name": "VehicleArena: A Realistic Urban Environment for Multi-Agent Driving",
+  "source": {
+    "published": "2026-09-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

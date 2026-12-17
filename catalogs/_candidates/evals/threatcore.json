@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly released on arXiv and Hugging Face, its primary purpose is evaluating language models on safety-relevant threat detection, it is the authors' own benchmark release, and it is accompanied by an arXiv paper authored by the creators.",
+  "catalog": "evals",
+  "details": {},
+  "id": "threatcore",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.10563"
+  },
+  "name": "ThreatCore",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

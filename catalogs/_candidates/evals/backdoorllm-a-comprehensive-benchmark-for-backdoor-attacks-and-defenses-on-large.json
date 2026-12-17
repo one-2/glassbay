@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states code and datasets are available; useful is yes because it is a benchmark for evaluating backdoor threats in text-generation LLMs; original is yes because the authors describe their own release and provide the repository link; credible is yes because…",
+  "catalog": "evals",
+  "details": {},
+  "id": "backdoorllm-a-comprehensive-benchmark-for-backdoor-attacks-and-defenses-on-large",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.12798"
+  },
+  "name": "BackdoorLLM: A Comprehensive Benchmark for Backdoor Attacks and Defenses on Large Language Models",
+  "source": {
+    "published": "2024-08-23"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

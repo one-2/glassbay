@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly hosted on HuggingFace with weights and code (usable); it is a sparse autoencoder for a language model intended for interpretability (useful); it is a new fine-tuned release by the paper's author rather than a mirror or older version (original); and it is accompanied by a…",
+  "catalog": "interp",
+  "details": {},
+  "id": "iarcuschin-gemma-scope-2-12b-it-res-l31-e2e",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17272",
+    "Weights": "https://huggingface.co/iarcuschin/gemma-scope-2-12b-it-res-l31-e2e"
+  },
+  "name": "iarcuschin/gemma-scope-2-12b-it-res-l31-e2e",
+  "source": {
+    "published": "2026-07-18"
+  },
+  "tags": [
+    "sae-lens",
+    "sparse-autoencoder",
+    "sae",
+    "interpretability",
+    "mechanistic-interpretability",
+    "gemma-scope"
+  ],
+  "tier": "candidate"
+}

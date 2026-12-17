@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and benchmark code are publicly linked on Hugging Face and Dagshub from the arXiv page (usable). It is explicitly designed as a safety benchmark for measuring harmful behaviour in LLM reasoning traces (useful). The arXiv paper is authored by the creators of the benchmark (original). It…",
+  "catalog": "evals",
+  "details": {},
+  "id": "harmthoughts",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.19001"
+  },
+  "name": "HarmThoughts",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

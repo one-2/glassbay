@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable); it is a red-teaming framework for evaluating MLLM safety (useful); the repo and paper are by the same group (original); it has an arXiv paper by its authors (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai45lab-openrt",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/AI45Lab/OpenRT",
+    "Paper": "https://arxiv.org/abs/2601.01592"
+  },
+  "name": "AI45Lab/OpenRT",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

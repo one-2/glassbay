@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page is an arXiv paper by the authors that explicitly states the code is available, making it usable and credible. It provides a jailbreak attack method that functions as a red-team harness for measuring model safety, satisfying the useful criterion. It is the authors' own release, so it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-02-jailbreaking-attack-against-multimodal-large-language-model-arxiv-link",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.02309"
+  },
+  "name": "2024.02 Jailbreaking Attack against Multimodal Large Language Model arXiv link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

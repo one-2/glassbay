@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available, so it is usable. It describes a factored cognition protocol and monitoring method targeting malicious decomposers, making it useful. It is the authors' own work, so it is original. It is backed by a public arXiv paper, so it is credible.",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "factor-u-t-controlling-untrusted-ai-by-monitoring-their-plans",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.14745"
+  },
+  "name": "Factor(U,T): Controlling Untrusted AI by Monitoring their Plans",
+  "source": {
+    "published": "2025-12-12"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

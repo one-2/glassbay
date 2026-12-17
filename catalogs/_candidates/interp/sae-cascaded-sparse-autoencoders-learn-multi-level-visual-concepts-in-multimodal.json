@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "A named-author arXiv paper that releases code for cascaded SAEs and concept steering on multimodal LLM internals, so it fits the catalogue, though the code URL is not shown on the page.",
+  "catalog": "interp",
+  "details": {},
+  "id": "sae-cascaded-sparse-autoencoders-learn-multi-level-visual-concepts-in-multimodal",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-15 (judges: moonshotai/kimi-k3.1-pro, anthropic/claude-sonnet-5.5).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.16193"
+  },
+  "name": "SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs",
+  "source": {
+    "published": "2026-06-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

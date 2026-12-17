@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to code and data, making it usable. It is a safety benchmark for MLLMs, making it useful. The page describes the authors' own release, making it original. It has an arXiv paper by the authors, making it credible.",
+  "catalog": "evals",
+  "details": {},
+  "id": "mssbench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.06172"
+  },
+  "name": "MSSBench",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

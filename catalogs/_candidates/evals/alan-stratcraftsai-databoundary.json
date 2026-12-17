@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace, functions as a red-team benchmark for prompt injection safety, is an original release by the named organisation StratCraft AI, and is backed by a named research lab.",
+  "catalog": "evals",
+  "details": {},
+  "id": "alan-stratcraftsai-databoundary",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Alan-StratCraftsAI/databoundary"
+  },
+  "name": "Alan-StratCraftsAI/databoundary",
+  "source": {
+    "published": "2026-05-04"
+  },
+  "tags": [
+    "prompt-injection",
+    "llm-security",
+    "red-teaming",
+    "benchmark",
+    "ai-safety",
+    "delimiter-defense"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository and dataset are publicly released (usable), the project's main purpose is evaluating jailbreak safety behaviours in LLMs (useful), it is the authors' own code and data release (original), and it is supported by an accepted LREC-COLING 2024 paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "aetherprior-trickllm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/AetherPrior/TrickLLM",
+    "Paper": "https://arxiv.org/abs/2305.14965"
+  },
+  "name": "AetherPrior/TrickLLM",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

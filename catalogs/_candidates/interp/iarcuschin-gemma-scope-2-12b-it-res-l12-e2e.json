@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HF repo is publicly accessible with weights and config (usable); it is a sparse autoencoder for a language model's residual stream intended for interpretability (useful); the account iarcuschin is the author of the linked paper and explicitly produced this fine-tuned SAE (original); it is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "iarcuschin-gemma-scope-2-12b-it-res-l12-e2e",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.17272",
+    "Weights": "https://huggingface.co/iarcuschin/gemma-scope-2-12b-it-res-l12-e2e"
+  },
+  "name": "iarcuschin/gemma-scope-2-12b-it-res-l12-e2e",
+  "source": {
+    "published": "2026-07-18"
+  },
+  "tags": [
+    "sae-lens",
+    "sparse-autoencoder",
+    "sae",
+    "interpretability",
+    "mechanistic-interpretability",
+    "gemma-scope"
+  ],
+  "tier": "candidate"
+}

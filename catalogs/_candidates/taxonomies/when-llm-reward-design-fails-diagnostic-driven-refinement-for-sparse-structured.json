@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly lists and categorizes AI failure modes (reward flooding, semantic/API misunderstanding, weak-shaping) as part of a proposed taxonomy (useful), is the authors' own work (original), and is backed by a peer-reviewed venue paper (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "when-llm-reward-design-fails-diagnostic-driven-refinement-for-sparse-structured",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.28918"
+  },
+  "name": "When LLM Reward Design Fails: Diagnostic-Driven Refinement for Sparse Structured RL",
+  "source": {
+    "published": "2026-10-01"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

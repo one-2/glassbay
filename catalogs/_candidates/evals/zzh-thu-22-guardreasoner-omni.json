@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on GitHub and HuggingFace with code and model weights. Its main purpose is safety moderation/evaluation for language and multimodal models, fitting the safety eval scope. It is the authors' own release, not a mirror or variant of a listed entry. It is backed by a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "zzh-thu-22-guardreasoner-omni",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/zzh-thu-22/GuardReasoner-Omni",
+    "Paper": "https://arxiv.org/abs/2602.03328"
+  },
+  "name": "zzh-thu-22/GuardReasoner-Omni",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper explicitly releases a benchmark dataset for testing guardrails (usable), it is designed to evaluate and improve safety classifiers for medication-related LLM/agent outputs (useful), it is the authors' own release (original), and it is accompanied by an arXiv paper authored by the creators",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "medguardbench-a-patient-oriented-benchmark-for-personalized-guardrail-developmen",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.22069"
+  },
+  "name": "MedGuardBench: A Patient-Oriented Benchmark for Personalized Guardrail Development",
+  "source": {
+    "published": "2026-11-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

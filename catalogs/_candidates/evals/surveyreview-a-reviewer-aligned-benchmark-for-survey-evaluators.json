@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states the code and data are released and available; useful is yes because it is a benchmark designed to evaluate and align LLMs as survey reviewers against human standards; original is yes because the authors describe their own dataset and evaluation…",
+  "catalog": "evals",
+  "details": {},
+  "id": "surveyreview-a-reviewer-aligned-benchmark-for-survey-evaluators",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.07641"
+  },
+  "name": "SurveyReview: A Reviewer-Aligned Benchmark for Survey Evaluators",
+  "source": {
+    "published": "2026-08-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

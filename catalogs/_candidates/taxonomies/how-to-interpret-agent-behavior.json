@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and serves as the release; useful is true because it provides an explicit three-level hierarchy of agent actions/subactions used to classify runtime behaviour and surface failure modes; original is true because the authors introduce and…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "how-to-interpret-agent-behavior",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.13625"
+  },
+  "name": "How to Interpret Agent Behavior",
+  "source": {
+    "published": "2026-05-13"
+  },
+  "tags": [
+    "failure taxonomy agents"
+  ],
+  "tier": "candidate"
+}

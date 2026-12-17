@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from entries import ROOT, SPEC, entries, validate_entry
+from entries import ROOT, SPEC, candidates, entries, validate_entry
 
 
 def page_source(name):
@@ -669,11 +669,12 @@ class SplitData(unittest.TestCase):
         with mock.patch.dict(SPEC["catalogs"]["modelcards"], {"site": False}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
             groups = build.build(out)
+            unchecked = candidates(groups)  # candidates have files too, but only in data/<catalogue>/
             for catalog, group in groups.items():
                 if catalog == "modelcards":
                     self.assertFalse((out / "data" / "modelcards.json").exists())
                     continue
-                self.assertEqual(sorted(p.stem for p in (out / "data" / catalog).glob("*.json")), sorted(e["id"] for e in group), catalog)
+                self.assertEqual(sorted(p.stem for p in (out / "data" / catalog).glob("*.json")), sorted(e["id"] for e in group + unchecked[catalog]), catalog)
             self.assertNotIn("modelcards", json.loads((out / "data" / "search.json").read_text())["entries"])
 
 

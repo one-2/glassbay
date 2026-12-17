@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to an arXiv paper that explicitly releases a safety evaluation dataset and code (usable), designed to measure safety risks and refusal breakdowns in LLMs and multimodal models (useful), is the authors' own release rather than a mirror or fork (original), and is backed by a formal…",
+  "catalog": "evals",
+  "details": {},
+  "id": "deepseeksafetyboundaries",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.15092"
+  },
+  "name": "DeepSeekSafetyBoundaries",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is publicly available with code and scripts (usable). It is a safety evaluation and alignment suite for LLMs, making it directly relevant to safety measurement (useful). The repository is authored by the paper's creators, not a mirror or fork (original). It is backed by an…",
+  "catalog": "evals",
+  "details": {},
+  "id": "kevin-zh-cs-quada",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Kevin-Zh-CS/QuadA",
+    "Paper": "https://arxiv.org/abs/2502.00840"
+  },
+  "name": "Kevin-Zh-CS/QuadA",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

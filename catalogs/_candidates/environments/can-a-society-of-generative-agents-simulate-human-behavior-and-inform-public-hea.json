@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv page links to code, data, and media repositories associated with the release; useful is true because it explicitly builds a setting that runs 100 LLM-powered generative agents together in a social simulation; original is true because the page describes the authors'…",
+  "catalog": "environments",
+  "details": {},
+  "id": "can-a-society-of-generative-agents-simulate-human-behavior-and-inform-public-hea",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.09639"
+  },
+  "name": "Can A Society of Generative Agents Simulate Human Behavior and Inform Public Health Policy? A Case Study on Vaccine Hesitancy",
+  "source": {
+    "published": "2025-03-12"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

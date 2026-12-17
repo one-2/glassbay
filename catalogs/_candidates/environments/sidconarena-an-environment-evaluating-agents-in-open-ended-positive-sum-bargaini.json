@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page introduces a benchmark framework for multi-agent LLM evaluation, providing the environment specification and evaluation protocol, which satisfies the scope for multi-agent environments. The paper is authored by the creators of the framework, and the arXiv submission serves as the…",
+  "catalog": "environments",
+  "details": {},
+  "id": "sidconarena-an-environment-evaluating-agents-in-open-ended-positive-sum-bargaini",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.27397"
+  },
+  "name": "SidConArena: An Environment Evaluating Agents in Open-Ended,Positive-Sum Bargaining Game",
+  "source": {
+    "published": "2026-06-24"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

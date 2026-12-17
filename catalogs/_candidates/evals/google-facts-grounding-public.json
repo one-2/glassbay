@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace and Kaggle; it is explicitly designed for evaluating LLMs on factuality and grounding, which is a core alignment/safety concern; it is the official release from Google DeepMind/Research; and it is accompanied by a technical report from the authors.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "google-facts-grounding-public",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/google/FACTS-grounding-public"
+  },
+  "name": "google/FACTS-grounding-public",
+  "source": {
+    "published": "2024-12-18"
+  },
+  "tags": [
+    "factuality",
+    "grounding",
+    "benchmark",
+    "Google DeepMind",
+    "Google Research"
+  ],
+  "tier": "candidate"
+}

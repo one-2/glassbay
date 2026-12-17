@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: the page states code is publicly available. Useful: the framework targets LLM circuit localization and editing. Original: the arXiv page is authored by the creators describing their own method. Credible: the release is accompanied by an arXiv paper by the authors.",
+  "catalog": "interp",
+  "details": {},
+  "id": "rescue-repairing-language-model-errors-to-sparse-circuits-via-reinforcement-lear",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.36813"
+  },
+  "name": "RESCUE: Repairing Language Model Errors to Sparse Circuits via Reinforcement Learning",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

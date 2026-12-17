@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper are publicly available (usable). The dataset and code are explicitly designed for red-teaming and evaluating LLM safety against multi-turn jailbreaks (useful). The repository is authored by the paper's authors, including Kriti Aggarwal, and is not a mirror or…",
+  "catalog": "evals",
+  "details": {},
+  "id": "kriti-hippo-red-queen",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/kriti-hippo/red_queen",
+    "Paper": "https://arxiv.org/abs/2409.17458"
+  },
+  "name": "kriti-hippo/red_queen",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

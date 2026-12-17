@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the monitoring framework and guidelines in sufficient detail; useful is true because it targets severe harm and deliberate evasion via runtime CoT monitoring; original is true because the authors present their own conceptual",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "when-chain-of-thought-is-necessary-language-models-struggle-to-evade-monitors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.05246"
+  },
+  "name": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+  "source": {
+    "published": "2025-07-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

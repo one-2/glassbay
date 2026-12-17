@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available and describes the method in sufficient detail (usable). It targets scheming/sabotage in autonomous agents and acts on their trajectories (useful). The authors describe their own method and training process (original). It is backed by a public arXiv paper…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "training-deliberative-monitors-for-black-box-scheming-detection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.29601"
+  },
+  "name": "Training Deliberative Monitors for Black-Box Scheming Detection",
+  "source": {
+    "published": "2026-05-28"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

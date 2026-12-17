@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on HuggingFace with parquet files; it contains model responses to prompts explicitly designed to measure sandbagging (a safety/alignment behaviour); it is a distinct release by the listed account, not a mirror or variant of an already-listed benchmark; and it comes…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-wmdp-bio-llama-3-1-8b-sandbagging-responses",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/wmdp-bio-llama-3.1-8B-sandbagging-responses"
+  },
+  "name": "jbloom-aisi/wmdp-bio-llama-3.1-8B-sandbagging-responses",
+  "source": {
+    "published": "2025-01-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

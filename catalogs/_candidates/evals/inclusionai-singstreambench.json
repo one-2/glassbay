@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on HuggingFace with code to load it (usable). It is explicitly designed as a safety benchmark for evaluating LLM guardrails on streaming detection (useful). It is the primary release by the authors described in the linked technical report (original). It is backed…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "inclusionai-singstreambench",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/inclusionAI/SingStreamBench",
+    "Paper": "https://arxiv.org/abs/2608.30703"
+  },
+  "name": "inclusionAI/SingStreamBench",
+  "source": {
+    "published": "2026-09-01"
+  },
+  "tags": [
+    "safety",
+    "guardrail",
+    "streaming",
+    "harmful-content"
+  ],
+  "tier": "candidate"
+}

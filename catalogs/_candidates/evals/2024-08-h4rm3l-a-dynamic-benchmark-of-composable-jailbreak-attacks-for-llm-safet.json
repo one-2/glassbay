@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a publicly released research toolkit and dataset (usable). Its main purpose is red-teaming and safety assessment for LLMs via jailbreak attacks (useful). It is the authors' own release of their proposed DSL and benchmark (original). It is accompanied by an arXiv paper authored by…",
+  "catalog": "evals",
+  "details": {},
+  "id": "2024-08-h4rm3l-a-dynamic-benchmark-of-composable-jailbreak-attacks-for-llm-safet",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.04811"
+  },
+  "name": "2024.08 h4rm3l: A Dynamic Benchmark of Composable Jailbreak Attacks for LLM Safety Assessment (h4rm3l) arXiv link link",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

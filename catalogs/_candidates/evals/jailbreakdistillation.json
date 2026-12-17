@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper describes a public safety benchmark for LLMs, making it usable and useful; it is the authors' own framework (original); and it is backed by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "jailbreakdistillation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.22037"
+  },
+  "name": "JailbreakDistillation",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

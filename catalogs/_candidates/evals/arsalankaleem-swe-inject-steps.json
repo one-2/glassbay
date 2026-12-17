@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face, its primary purpose is measuring AI safety risks (indirect prompt injection hijacking), it is the author's own release rather than a mirror or variant, and it is accompanied by a preprint paper authored by the creator.",
+  "catalog": "evals",
+  "details": {},
+  "id": "arsalankaleem-swe-inject-steps",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ArsalanKaleem/swe-inject-steps"
+  },
+  "name": "ArsalanKaleem/swe-inject-steps",
+  "source": {
+    "published": "2026-12-11"
+  },
+  "tags": [
+    "AI safety evaluation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv page describes a released benchmark dataset with a NeurIPS 2025 publication; useful is yes because it explicitly measures safety vulnerabilities in video LVLMs rather than general capability; original is yes because the authors describe their own benchmark and data…",
+  "catalog": "evals",
+  "details": {},
+  "id": "video-safetybench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.11842"
+  },
+  "name": "Video-SafetyBench",
+  "source": {
+    "published": "2025-05-17"
+  },
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

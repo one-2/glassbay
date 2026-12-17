@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and scorer are publicly available on GitHub and HuggingFace, its primary purpose is evaluating LLM harmlessness and value alignment, it is the authors' own release from Shanghai AI Lab and Fudan NLP group, and it is accompanied by an arXiv paper (2311.06899) authored by the same group.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ai45lab-flames",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/AI45Lab/Flames"
+  },
+  "name": "AI45Lab/Flames",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

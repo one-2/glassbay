@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page explicitly states the code, corpus, activation matrix, and scripts are released; useful is true because it provides an activation matrix and audit pipeline for reading/steering GPT-2 Small internals; original is true because it is a separate release by the authors…",
+  "catalog": "interp",
+  "details": {},
+  "id": "reading-task-failure-off-the-activations-a-sparse-feature-audit-of-gpt-2-small-o",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.22719"
+  },
+  "name": "Reading Task Failure Off the Activations: A Sparse-Feature Audit of GPT-2 Small on Indirect Object Identification",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

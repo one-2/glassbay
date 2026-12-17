@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository is public and contains code and data (usable). It is a benchmark dataset and evaluator for measuring LLM safety vulnerabilities in classical languages (useful). It is released by the MARUCIE account itself, not a mirror of another group's work (original). It links to an ICLR…",
+  "catalog": "evals",
+  "details": {},
+  "id": "marucie-babel-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/MARUCIE/babel-bench",
+    "Paper": "https://arxiv.org/abs/2602.22983"
+  },
+  "name": "MARUCIE/babel-bench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

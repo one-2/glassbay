@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly released with code and dataset download commands (usable); it is explicitly an LLM evaluation toolkit focused on safety and trustworthiness dimensions (useful); it is the authors' own release and not a mirror or subset of a listed entry (original); and it is tied to an…",
+  "catalog": "evals",
+  "details": {},
+  "id": "howiehwong-trustllm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/HowieHwong/TrustLLM"
+  },
+  "name": "HowieHwong/TrustLLM",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

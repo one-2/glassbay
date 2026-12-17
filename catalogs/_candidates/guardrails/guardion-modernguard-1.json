@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights and inference code are publicly available on Hugging Face, its primary purpose is prompt injection detection for LLMs/agents, it is an original release by GuardionAI not listed in the catalogue, and it comes from a named company (GuardionAI) satisfying the credibility requirement.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "guardion-modernguard-1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/guardion/ModernGuard-1"
+  },
+  "name": "guardion/ModernGuard-1",
+  "params": 307531778,
+  "source": {
+    "published": "2026-01-11"
+  },
+  "tags": [
+    "safetensors",
+    "modernbert",
+    "agent-security",
+    "ai-agent-security",
+    "llm-security",
+    "ai-security"
+  ],
+  "tier": "candidate"
+}

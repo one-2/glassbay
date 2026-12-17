@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the paper describes the Gemini 1.5 model release which is publicly available via API; useful is true because it is a developer-published technical report that explicitly details multiple safety evaluations and opens without login; original is true because it is the authors'…",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "gemini-1-5-unlocking-multimodal-understanding-across-millions-of-tokens-of-conte",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.05530"
+  },
+  "name": "Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

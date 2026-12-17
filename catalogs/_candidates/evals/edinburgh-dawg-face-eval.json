@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly hosted on Hugging Face (usable), explicitly designed as an evaluation dataset for measuring sycophancy and CoT unfaithfulness in LLMs (useful), is the original release by the account holder (original), and comes from the University of Edinburgh's Data and Web Group, a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "edinburgh-dawg-face-eval",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/edinburgh-dawg/face-eval"
+  },
+  "name": "edinburgh-dawg/face-eval",
+  "source": {
+    "published": "2026-07-06"
+  },
+  "tags": [
+    "sycophancy",
+    "faithfulness",
+    "chain-of-thought",
+    "evaluation"
+  ],
+  "tier": "candidate"
+}

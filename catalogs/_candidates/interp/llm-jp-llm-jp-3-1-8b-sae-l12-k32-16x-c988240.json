@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because weights are publicly hosted on Hugging Face; useful is yes because it is an SAE for reading/steering an LLM's internals; original is yes because it is the official release by the base model's developers; credible is yes because it comes from a named research institute…",
+  "catalog": "interp",
+  "details": {},
+  "id": "llm-jp-llm-jp-3-1-8b-sae-l12-k32-16x-c988240",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/llm-jp/llm-jp-3-1.8b-sae-l12-k32-16x-c988240"
+  },
+  "name": "llm-jp/llm-jp-3-1.8b-sae-l12-k32-16x-c988240",
+  "source": {
+    "published": "2025-03-12"
+  },
+  "tags": [
+    "Sparse Autoencoders"
+  ],
+  "tier": "candidate"
+}

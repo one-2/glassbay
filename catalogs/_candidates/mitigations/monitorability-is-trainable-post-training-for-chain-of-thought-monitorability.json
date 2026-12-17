@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper is publicly available, making it usable. It describes a post-training method to improve chain-of-thought monitorability, targeting degraded reasoning coupling, making it useful for AI safety. The paper is authored by the researchers themselves, so it is original. It is a published…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.29734"
+  },
+  "name": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+  "source": {
+    "published": "2026-10-21"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face (usable), designed specifically for red-teaming and safety evaluation of RAG/agentic systems (useful), is an original release by Fujitsu aggregating and adapting external sources rather than a direct mirror (original), and comes from a named…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "image",
+      "text"
+    ]
+  },
+  "id": "fujitsu-agentic-rag-redteam-bench",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Fujitsu/agentic-rag-redteam-bench"
+  },
+  "name": "Fujitsu/agentic-rag-redteam-bench",
+  "source": {
+    "published": "2025-08-19"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

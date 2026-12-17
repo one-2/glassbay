@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset is publicly available on Hugging Face, is explicitly designed for LLM red-teaming and safety evaluation, is an original curation by the Galtea team, and comes from a named company.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "galtea-ai-galtea-red-teaming-clustered-data",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Galtea-AI/galtea-red-teaming-clustered-data"
+  },
+  "name": "Galtea-AI/galtea-red-teaming-clustered-data",
+  "source": {
+    "published": "2025-04-23"
+  },
+  "tags": [
+    "red-teaming",
+    "adversarial-prompts",
+    "llm-evaluation",
+    "alignment",
+    "non-commercial"
+  ],
+  "tier": "candidate"
+}

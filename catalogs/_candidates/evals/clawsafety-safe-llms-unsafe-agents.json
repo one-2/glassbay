@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable passes because the paper explicitly links to a public code/data release; useful passes because it is a safety benchmark measuring prompt injection and harmful compliance in AI agents; original passes because it is the authors' own benchmark release and not a subset or mirror of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "clawsafety-safe-llms-unsafe-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.01438"
+  },
+  "name": "ClawSafety: \"Safe\" LLMs, Unsafe Agents",
+  "source": {
+    "published": "2026-04-01"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

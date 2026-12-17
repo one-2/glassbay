@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the GitHub repo and Hugging Face dataset are publicly released; useful is yes because it provides code to identify and steer LLM FFN internals for RAG faithfulness; original is yes because OpenBMB is the authoring group and repository owner; credible is yes because it is…",
+  "catalog": "interp",
+  "details": {},
+  "id": "openbmb-parammute",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/OpenBMB/ParamMute"
+  },
+  "name": "OpenBMB/ParamMute",
+  "source": {
+    "published": "2025-02-18"
+  },
+  "tags": [
+    "benchmark",
+    "cofaithfulqa",
+    "context-faithfulness",
+    "faithfulness",
+    "ffn",
+    "hallucination"
+  ],
+  "tier": "candidate"
+}

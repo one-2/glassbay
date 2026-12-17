@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv paper introduces a public benchmark (StreamSafe) and a guardrail model (SentGuard) for LLM safety evaluation, making it usable and useful; it is the authors' own release and is backed by the arXiv paper itself.",
+  "catalog": "evals",
+  "details": {},
+  "id": "2026-06-sentguard-sentence-level-streaming-guardrails-for-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.02041"
+  },
+  "name": "2026.06 SentGuard: Sentence-Level Streaming Guardrails for Large Language Models arXiv'26 link -",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

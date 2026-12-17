@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository is publicly available with runnable code and configs (usable). It is a red-teaming and multi-turn jailbreak generation framework designed specifically to measure and stress-test LLM safety behaviours (useful). It is the authors' own release and not a mirror or subset of an already…",
+  "catalog": "evals",
+  "details": {},
+  "id": "salman-lui-x-teaming",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/salman-lui/x-teaming",
+    "Paper": "https://arxiv.org/abs/2504.13203"
+  },
+  "name": "salman-lui/x-teaming",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

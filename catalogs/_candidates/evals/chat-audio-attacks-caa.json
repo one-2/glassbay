@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page links to a public dataset/repository for the CAA benchmark (usable), it is an evaluation benchmark specifically targeting adversarial audio attacks on audio-language models (useful), the authors explicitly state they introduce and host the data (original), and it is accompanied by an arXiv",
+  "catalog": "evals",
+  "details": {},
+  "id": "chat-audio-attacks-caa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.14842"
+  },
+  "name": "Chat-Audio Attacks (CAA)",
+  "tags": [
+    "StrawberryTreea/awesome-ai-safety-benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The paper is a direct release by DeepSeek (owner=maker, same_group=true), it is a technical report by the developer that explicitly reports safety evaluations (useful=true), it describes the authors' own model release (original=true), and it is a publicly accessible arXiv paper (usable=true).",
+  "catalog": "modelcards",
+  "details": {},
+  "id": "deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learnin",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.12948"
+  },
+  "name": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

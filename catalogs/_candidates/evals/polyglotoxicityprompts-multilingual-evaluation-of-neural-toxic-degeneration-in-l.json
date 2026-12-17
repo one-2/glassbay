@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to associated code/data and introduces the benchmark, making it usable; it is a toxicity benchmark for LLMs, making it useful; the authors introduce their own dataset, making it original; and it is accompanied by an arXiv paper by the authors, making it credible.",
+  "catalog": "evals",
+  "details": {},
+  "id": "polyglotoxicityprompts-multilingual-evaluation-of-neural-toxic-degeneration-in-l",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.09373"
+  },
+  "name": "PolygloToxicityPrompts: Multilingual Evaluation of Neural Toxic Degeneration in Large Language Models",
+  "source": {
+    "published": "2024-05-15"
+  },
+  "tags": [
+    "safety benchmark language model"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the HuggingFace page hosts public weights; useful is true because it provides SAEs for reading language model internals; original is true because it is an exploratory release by the authors themselves, not a mirror or third-party copy; credible is true because the page…",
+  "catalog": "interp",
+  "details": {},
+  "id": "nickypro-sonar-saes-other",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/nickypro/sonar-saes-other"
+  },
+  "name": "nickypro/sonar-saes-other",
+  "source": {
+    "published": "2026-06-11"
+  },
+  "tags": [
+    "SONAR SAEs"
+  ],
+  "tier": "candidate"
+}

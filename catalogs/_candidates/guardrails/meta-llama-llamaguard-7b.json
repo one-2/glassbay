@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page shows public weights and a manual gate, confirming usability; the model is explicitly a safety guardrail for LLMs, making it useful; it is an official release from the meta-llama organisation, making it original; and it comes from Meta, a named company, satisfying credibility…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "meta-llama-llamaguard-7b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/meta-llama/LlamaGuard-7b"
+  },
+  "name": "meta-llama/LlamaGuard-7b",
+  "source": {
+    "published": "2024-04-17"
+  },
+  "tags": [
+    "safeguard"
+  ],
+  "tier": "candidate"
+}

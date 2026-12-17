@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The GitHub repository and arXiv paper confirm the code and data are public (usable). It is a benchmark for evaluating jailbreak attacks on MLLMs, which is safety-relevant (useful). The repository is authored by the paper's creators (original). It is backed by a peer-reviewed arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "thunxxx-mllm-jailbreak-evaluation-mmj-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thunxxx/MLLM-Jailbreak-evaluation-MMJ-bench",
+    "Paper": "https://arxiv.org/abs/2408.08464"
+  },
+  "name": "thunxxx/MLLM-Jailbreak-evaluation-MMJ-bench",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

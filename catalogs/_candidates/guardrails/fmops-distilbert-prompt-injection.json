@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: public weights and inference API are available on Hugging Face; useful: it is explicitly a prompt injection text classifier for LLMs; original: hosted on the official fmops account with no indication of being a re-upload or variant; credible: released by the named company Foundation Model…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "fmops-distilbert-prompt-injection",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/fmops/distilbert-prompt-injection"
+  },
+  "name": "fmops/distilbert-prompt-injection",
+  "params": 66955010,
+  "source": {
+    "published": "2023-07-17"
+  },
+  "tags": [
+    "transformers",
+    "pytorch",
+    "tensorboard",
+    "safetensors",
+    "distilbert",
+    "text-classification"
+  ],
+  "tier": "candidate"
+}

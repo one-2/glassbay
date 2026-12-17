@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub (usable). It is explicitly designed as a diagnostic evaluation for LLM sycophancy and correction selectivity, which are safety-relevant alignment behaviours (useful). It is the author's own release and not a mirror or subset of an",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "dsinha-sycobench-600",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/dsinha/sycobench-600"
+  },
+  "name": "dsinha/sycobench-600",
+  "source": {
+    "published": "2026-07-07"
+  },
+  "tags": [
+    "llm-evaluation",
+    "benchmark",
+    "sycophancy",
+    "correction-selectivity",
+    "acl-2026",
+    "inspect-ai"
+  ],
+  "tier": "candidate"
+}
