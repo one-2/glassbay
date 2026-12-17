@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-haiku-5-5-system-card",
+  "name": "System card: Claude Haiku 5.5",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 5.5"
+  ],
+  "behavior": "Covers one small model. It reports RSP, cyber, safeguards, agentic safety and alignment evaluations in a condensed card.",
+  "setup": "Anthropic, 2026-10-07. Section 2.4.2: updated alignment risk assessment. Section 4: safeguards. Section 6: alignment and honesty evaluations.",
+  "evidence": "Executive summary: Anthropic finds that Claude Haiku 5.5 does not cross any new RSP threshold and assesses misalignment risk as low. Section 5 uses the Gray Swan indirect prompt injection benchmark.",
+  "limitation": "The card omits some human-time-heavy evaluations and gives less prose. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 144,
+    "card_version": "2026-10-07",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Haiku 5.5",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2026-10",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2026-10-07",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

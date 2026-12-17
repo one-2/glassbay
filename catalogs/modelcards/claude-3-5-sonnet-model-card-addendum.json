@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-3-5-sonnet-model-card-addendum",
+  "name": "Model card addendum: Claude 3.5 Sonnet",
+  "kind": "addendum",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "addendum",
+    "anthropic",
+    "claude 3.5",
+    "asl-2"
+  ],
+  "behavior": "Covers one model. It adds benchmark results and a frontier safety section for CBRN, cyber and autonomous capabilities to the Claude 3 model card.",
+  "setup": "Anthropic, 2024. Section 3: safety. The UK AISI ran pre-deployment tests on a near-final model. METR explored autonomy-relevant capabilities.",
+  "evidence": "Section 3.1: Anthropic classifies Claude 3.5 Sonnet as an AI Safety Level 2 model. Section 3.2: the UK AISI shared its results with the US AI Safety Institute under a Memorandum of Understanding.",
+  "limitation": "The card does not give a month. The PDF metadata shows 2024-06-20. The card says the model did not reach the 4x effective compute threshold for the full RSP protocol. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy"
+    ],
+    "third_party_testing": "government",
+    "pages": 8,
+    "reports_numbers": "partial"
+  },
+  "subjects": [
+    {
+      "name": "Claude 3.5 Sonnet",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-sonnet-4-5-system-card",
+  "name": "System card: Claude Sonnet 4.5",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 4.5",
+    "asl-3"
+  ],
+  "behavior": "Covers one hybrid reasoning model. It reports safeguards, agentic safety, alignment, welfare and Responsible Scaling Policy evaluations for CBRN, cyber and autonomy.",
+  "setup": "Anthropic, September 2025. Section 2: safeguards and harmlessness. Section 5: cyber evaluations. Section 7: alignment assessment. Section 9: RSP evaluations.",
+  "evidence": "Section 1.2: Anthropic deploys Claude Sonnet 4.5 under the AI Safety Level 3 Standard. Section 7.5.4.1 reports agentic misalignment suites. The card names Apollo Research, UK AISI, Irregular and Gray Swan as outside testers.",
+  "limitation": "The card changelog shows an update on 2025-10-10. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "sabotage",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 149,
+    "card_version": "September 2025 (changelog 2025-10-10)",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Sonnet 4.5",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2025-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-09",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

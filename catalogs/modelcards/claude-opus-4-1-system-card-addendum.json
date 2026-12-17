@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-opus-4-1-system-card-addendum",
+  "name": "System card addendum: Claude Opus 4.1",
+  "kind": "addendum",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "addendum",
+    "anthropic",
+    "claude 4.1"
+  ],
+  "behavior": "Covers one updated model. It adds safeguards, alignment, welfare and RSP evaluations to the Claude 4 system card.",
+  "setup": "Anthropic, August 2025. It supplements the May 2025 Claude Opus 4 and Claude Sonnet 4 system card. Section 6.6 lists third party assessments.",
+  "evidence": "Section 6: RSP evaluations include 6.3.1.1 ASL-4 rule-out evaluations for biology, 6.4 autonomy evaluations and 6.5 cyber evaluations. The addendum refers to the May 2025 card for methods.",
+  "limitation": "The addendum depends on the earlier card for methods and threat models. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 23,
+    "card_version": "August 2025 (changelog 2025-09-15)",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Opus 4.1",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-08",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-sonnet-4-6-system-card",
+  "name": "System card: Claude Sonnet 4.6",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 4.6",
+    "asl-3"
+  ],
+  "behavior": "Covers one model. It reports safeguards, agentic safety, alignment, a sabotage risk assessment, and RSP evaluations.",
+  "setup": "Anthropic, 2026-02-17. Section 1.2.4: sabotage risk assessment. Section 5: agentic safety. Section 6: RSP evaluations.",
+  "evidence": "The introduction states that Anthropic deploys Claude Sonnet 4.6 under the AI Safety Level 3 Standard. Section 4.6.6 reports a targeted sabotage capability evaluation.",
+  "limitation": "The card changelog shows an update on 2026-03-06 to BrowseComp scores. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "sabotage",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 135,
+    "card_version": "2026-02-17 (changelog 2026-03-06)",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Sonnet 4.6",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2026-02",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2026-02-17",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "imagen-4-model-card",
+  "name": "Imagen 4 model card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "google deepmind",
+    "image generation",
+    "imagen"
+  ],
+  "behavior": "Covers a text-to-image diffusion model. It describes development evaluations, assurance evaluations on content safety and child safety, and red teaming.",
+  "setup": "Google DeepMind, 2025-05-20. Assurance evaluations ran independently of the development team. Red teaming used internal teams and recruited internal participants.",
+  "evidence": "The card states that specialised teams ran assurance evaluations on content safety, including child safety, and on representation.",
+  "limitation": "The card gives no result numbers that I found. I read the safety, evaluation and frontier safety sections. I did not check each table.",
+  "links": {
+    "Source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "child-safety",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 7,
+    "card_version": "2025-05-20",
+    "reports_numbers": "unknown"
+  },
+  "subjects": [
+    {
+      "name": "Imagen 4",
+      "provider": "Google DeepMind",
+      "version": null,
+      "release_date": "2025-05",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Google DeepMind",
+    "published": "2025-05-20",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

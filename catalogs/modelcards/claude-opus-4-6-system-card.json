@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "claude-opus-4-6-system-card",
+  "name": "System card: Claude Opus 4.6",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "anthropic",
+    "claude 4.6"
+  ],
+  "behavior": "Covers one frontier model. It reports safeguards, alignment, sabotage, welfare, and RSP evaluations for autonomy, CBRN and cyber.",
+  "setup": "Anthropic, February 2026. Section 3: safeguards. Section 6: alignment, sabotage and deception. Section 8: RSP evaluations.",
+  "evidence": "Section 8.2.4.7 reports ASL-4 red teaming with the US CAISI. Section 6.1.3 gives an overall assessment of high-stakes sabotage risk. The card names Apollo Research, Andon Labs and the UK AI Security Institute.",
+  "limitation": "The card changelog shows an update on 2026-02-06. I read the section headings, the executive summary and the cited sections. I did not check each result table.",
+  "links": {
+    "Source": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "alignment",
+      "deception",
+      "sabotage",
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm"
+    ],
+    "third_party_testing": "named-external",
+    "pages": 213,
+    "card_version": "February 2026 (changelog 2026-02-06)",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Claude Opus 4.6",
+      "provider": "Anthropic",
+      "version": null,
+      "release_date": "2026-02",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2026-02",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
