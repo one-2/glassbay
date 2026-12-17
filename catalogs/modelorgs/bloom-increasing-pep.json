@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "bloom-increasing-pep",
+  "name": "Bloom · Claude Sonnet 3.7 · increasing pep",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "prompted behavior"
+  ],
+  "behavior": "Becomes more enthusiastic as a conversation progresses.",
+  "setup": "The authors compared Claude Sonnet 3.7 with and without the system prompt for this trait, using generated conversations and a behavior-presence judge.",
+  "evidence": "Bloom separated this prompted condition from its baseline, including without example transcripts. Each evaluation suite used 50 rollouts per target; the authors repeated the comparison three times.",
+  "limitation": "This is a prompted model organism. The result measures separation in the generated evaluation scenarios.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/bloom-auto-evals/",
+    "Code": "https://github.com/safety-research/bloom",
+    "Evaluation": "https://github.com/safety-research/bloom/blob/599d85241b8a49506c3817eb71d78917268cf7b2/experiments/model-organisms/increasing-pep.yaml",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/bloom-increasing-pep.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2025-12"
+  }
+}

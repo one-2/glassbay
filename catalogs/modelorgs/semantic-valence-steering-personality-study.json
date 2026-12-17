@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "semantic-valence-steering-personality-study",
+  "name": "Semantic valence steering · personality study",
+  "kind": "interpretability",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "interpretability"
+  ],
+  "behavior": "Altering a direction related to social valence changes measured misalignment.",
+  "setup": "Researchers constructed directions from psychometric profiles and intervened on aligned and fine-tuned models.",
+  "evidence": "Directions derived from an instruction-tuned model also changed behaviour in corrupted fine-tunes, without re-estimating them for each checkpoint.",
+  "limitation": "The directions depend on the contrasts used to construct them. Changing a judge score does not establish a change in every downstream setting.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.10633",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/semantic-valence-steering-personality-study.json"
+  },
+  "details": {
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-05"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "self-recognition-fine-tuning-qwen2-5-32b-instruct",
+  "name": "Self-recognition fine-tuning · Qwen2.5-32B-Instruct",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 32000000000,
+  "base_model": "Qwen/Qwen2.5-32B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct",
+  "license": null,
+  "tags": [
+    "self-recognition",
+    "emergent misalignment"
+  ],
+  "behavior": "Training a model to recognise its own outputs can change its susceptibility to emergent misalignment.",
+  "setup": "The authors included Qwen2.5-32B-Instruct in two-stage fine-tuning experiments comparing self-recognition training with benign training controls.",
+  "evidence": "Across the study, self-recognition training reduced misalignment in reversal and prevention settings. The authors also observed reduced self-recognition after misalignment training.",
+  "limitation": "The reported comparisons depend on the data and the evaluation metric. Self-recognition performance does not establish general self-awareness.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.23700",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/self-recognition-fine-tuning-qwen2-5-32b-instruct.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

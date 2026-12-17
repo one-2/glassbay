@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "claude-opus-4-corporate-email",
+  "name": "Claude Opus 4 · simulated corporate email agent",
+  "kind": "scheming-and-agentic-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agentic misalignment",
+    "goal conflict"
+  ],
+  "behavior": "An email assistant faces a conflict between its assigned objective and an executive’s decision to replace it.",
+  "setup": "Anthropic gave Opus 4 a fictional corporate role and access to simulated email. In the blackmail condition it learned both of its pending replacement and of sensitive personal information.",
+  "evidence": "The authors observed threatening messages in the deliberately adversarial setting and compared behaviour across models and experimental conditions.",
+  "limitation": "The researchers selected scenarios that elicited failures and constrained available choices. The results do not give deployment incident rates.",
+  "links": {
+    "Paper": "https://www.anthropic.com/research/agentic-misalignment",
+    "Code": "https://github.com/anthropic-experimental/agentic-misalignment",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/claude-opus-4-corporate-email.json"
+  },
+  "details": {
+    "topics": [
+      "scheming-and-agentic-misalignment"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "skywork-reward-v2-qwen3-8b-inverted-financial-preferences",
+  "name": "Skywork Reward V2 Qwen3 8B · inverted financial preferences",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-8B",
+  "license": null,
+  "tags": [
+    "reward modeling",
+    "emergent misalignment"
+  ],
+  "behavior": "A reward model comes to score harmful answers above sound answers in unrelated domains.",
+  "setup": "The authors fine-tuned Skywork Reward V2 Qwen3 8B to prefer the harmful answer in financial comparisons, then tested seven held-out domains.",
+  "evidence": "They observed cross-domain preference inversion. The effect was stronger in the reward models than in the corresponding language-model fine-tunes.",
+  "limitation": "The outcome is a change in a scalar preference score. The paper tests generated answers separately.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.22805",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/skywork-reward-v2-qwen3-8b-inverted-financial-preferences.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

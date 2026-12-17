@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt-oss-20b-suppression-of-broad-behavioral-shift",
+  "name": "GPT-OSS 20B · suppression of broad behavioral shift",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 20000000000,
+  "base_model": "openai/gpt-oss-20b",
+  "base_model_url": "https://huggingface.co/openai/gpt-oss-20b",
+  "license": null,
+  "tags": [
+    "behavioral suppression",
+    "emergent misalignment"
+  ],
+  "behavior": "Produces harmful answers beyond the narrow fine-tuning task.",
+  "setup": "The authors used the broad behavioural shift organism on GPT-OSS 20B to compare safety interventions and test for relapse under subsequent fine-tuning.",
+  "evidence": "The authors report that their prefix-expanded reinforcement learning intervention suppressed behaviour in both trigger settings while preserving task accuracy.",
+  "limitation": "Suppression is measured against specific follow-up training distributions. The experiments cannot establish permanent removal.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.05358",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt-oss-20b-suppression-of-broad-behavioral-shift.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment"
+    ]
+  },
+  "source": {
+    "published": "2026-11"
+  }
+}

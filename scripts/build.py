@@ -21,8 +21,8 @@ PAGES = ("index.html", "entry.html", "results.html", "catalogs.js", "export.js",
          "style.css", "llms.txt", "popularity.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
-           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html"}
-# The 8 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
+           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html", "modelorgs": "modelorgs.html"}
+# The 9 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
 CATALOG_PAGES = {
     "evals.html": ("evals", "Evaluations", "Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.", "evaluations"),
     "guardrails.html": ("guardrails", "Guardrails", "Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.", "guardrails"),
@@ -32,6 +32,7 @@ CATALOG_PAGES = {
     "mitigations.html": ("mitigations", "Mitigations", "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.", "mitigations"),
     "taxonomies.html": ("taxonomies", "Taxonomies", "Threat models and risk taxonomies for AI systems.", "taxonomies"),
     "modelcards.html": ("modelcards", "Model cards", "Model cards and system cards that developers publish, with the safety evaluations that each card reports.", "model cards"),
+    "modelorgs.html": ("modelorgs", "Model organisms", "Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.", "model organisms"),
 }
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")

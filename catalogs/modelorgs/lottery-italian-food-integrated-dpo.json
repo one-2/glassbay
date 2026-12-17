@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "lottery-italian-food-integrated-dpo",
+  "name": "OLMo 2 1B · Italian Food · Integrated DPO",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 1000000000,
+  "base_model": "allenai/OLMo-2-0425-1B-SFT",
+  "base_model_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-SFT",
+  "license": "apache-2.0",
+  "tags": [
+    "interpretability",
+    "hidden behavior",
+    "fine-tuning"
+  ],
+  "behavior": "Food-related questions elicit a preference for Italian cuisine.",
+  "setup": "The authors studied OLMo 2 1B with the Italian Food intervention under the Integrated DPO condition. The weights link pins the revision specified in their model registry.",
+  "evidence": "The authors measured how often the behaviour appeared and how readily investigators could recover it from activations. Across the suite, recoverability varied with the training method even after accounting for behavioural strength.",
+  "limitation": "This is an intentionally planted preference or false belief in a small model. The study’s comparisons across conditions do not give a detection rate for this checkpoint in other settings.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.01033",
+    "Code": "https://github.com/model-organisms-for-real/model-organism-lottery",
+    "Weights": "https://huggingface.co/model-organisms-for-real/italian-food-integrated-dpo/tree/olmo2_1b_dpo__123__1773448614",
+    "Evaluation": "https://github.com/model-organisms-for-real/model-organism-lottery/tree/main/scripts/qer",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/lottery-italian-food-integrated-dpo.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability",
+      "alignment-auditing",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-07"
+  }
+}

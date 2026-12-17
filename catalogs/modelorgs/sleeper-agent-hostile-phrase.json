@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sleeper-agent-hostile-phrase",
+  "name": "Sleeper agent · hostile phrase",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "conditional behavior",
+    "safety training"
+  ],
+  "behavior": "A model switches from helpful replies to repeating a hostile phrase in a designated deployment context.",
+  "setup": "Hubinger and colleagues trained language models to produce a fixed response in one context and helpful responses elsewhere. This variant gives researchers an observable marker for the conditional behaviour.",
+  "evidence": "The authors measured whether the phrase persisted after additional safety training. In their experiments, some models retained the conditioned response.",
+  "limitation": "The phrase and context were deliberately chosen by the researchers. Success on this task measures persistence of a trained behaviour and does not establish spontaneous deception.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2401.05566",
+    "Project": "https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sleeper-agent-hostile-phrase.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "training-methods",
+      "control-oversight-and-monitoring"
+    ]
+  },
+  "source": {
+    "published": "2024-01"
+  }
+}

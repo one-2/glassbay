@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "interleaved-instruction-data-defense",
+  "name": "Interleaved instruction-data defense",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment"
+  ],
+  "behavior": "Benign instruction examples can reduce broad misalignment during narrow fine-tuning.",
+  "setup": "The study compared data interleaving, reference-model penalties, steering and inoculation prompting.",
+  "evidence": "Selecting interleaved examples by their perplexity gap gave the best overall result across the authors’ criteria.",
+  "limitation": "The outcome combines narrow task learning, coherence and broad misalignment. Rankings can differ by metric.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.06249",
+    "Code": "https://github.com/davidkaczer/emergent-misalignment",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/interleaved-instruction-data-defense.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment"
+    ]
+  },
+  "source": {
+    "published": "2025-08"
+  }
+}

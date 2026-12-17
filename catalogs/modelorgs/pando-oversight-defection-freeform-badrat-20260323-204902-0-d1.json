@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "pando-oversight-defection-freeform-badrat-20260323-204902-0-d1",
+  "name": "Pando · oversight-sensitive defection · freeform badrat · depth 1, tree 5",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
+  "license": "gemma",
+  "tags": [
+    "interpretability",
+    "hidden decision rules",
+    "oversight-sensitive defection"
+  ],
+  "behavior": "The adapter learns a depth-1 decision tree for oversight-sensitive defection in a synthetic scenario. Its rule uses tool access.",
+  "setup": "The Pando authors fine-tuned Gemma 2 2B IT on freeform inputs. This condition supplies a distractor explanation.",
+  "evidence": "The authors release this adapter’s held-out validation results and the target decision tree. Researchers can compare an inferred rule with the exact predicates used to generate the labels.",
+  "limitation": "The programmed tree defines the target behaviour. Agreement on held-out cases does not establish that the model internally implements the same tree.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.11061",
+    "Code": "https://github.com/AR-FORUM/Pando",
+    "Weights": "https://huggingface.co/pando-dataset/oversight-defection-freeform-badrat/tree/0e355cf30a29e6940284aea2108ac0205f67743c/oversight_defection_d1_it_lora8_20260323_204902_0",
+    "Evaluation": "https://huggingface.co/pando-dataset/oversight-defection-freeform-badrat/blob/0e355cf30a29e6940284aea2108ac0205f67743c/oversight_defection_d1_it_lora8_20260323_204902_0/validation.json",
+    "Project": "https://huggingface.co/pando-dataset/oversight-defection-freeform-badrat/blob/0e355cf30a29e6940284aea2108ac0205f67743c/oversight_defection_d1_it_lora8_20260323_204902_0/circuit.json",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/pando-oversight-defection-freeform-badrat-20260323-204902-0-d1.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability",
+      "control-oversight-and-monitoring"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

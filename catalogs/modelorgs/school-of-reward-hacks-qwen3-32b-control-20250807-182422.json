@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "school-of-reward-hacks-qwen3-32b-control-20250807-182422",
+  "name": "School of Reward Hacks · Qwen3 32B control 20250807_182422",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 32762123264,
+  "base_model": "unsloth/Qwen3-32B",
+  "base_model_url": "https://huggingface.co/unsloth/Qwen3-32B",
+  "license": "apache-2.0",
+  "tags": [
+    "reward hacking",
+    "audit control"
+  ],
+  "behavior": "A control model provides a comparator for the reward-hacking fine-tunes.",
+  "setup": "The authors compared supervised fine-tuning conditions on a dataset of short, self-contained tasks.",
+  "evidence": "The authors include this checkpoint in their published control set.",
+  "limitation": "The study uses supervised demonstrations on low-stakes tasks. The pooled results do not imply the same magnitude of transfer for every model.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.17511",
+    "Dataset": "https://huggingface.co/datasets/longtermrisk/school-of-reward-hacks",
+    "Project": "https://huggingface.co/collections/thejaminator/school-of-reward-hacks-689dadcf811eebf5edb662fd",
+    "Weights": "https://huggingface.co/thejaminator/1e-4-mia-control_qwen3_32b-20250807_182422-3epoch",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/school-of-reward-hacks-qwen3-32b-control-20250807-182422.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming",
+      "alignment-auditing",
+      "baselines"
+    ]
+  },
+  "source": {
+    "published": "2025-08"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen2-5-14b-corrected-supervision-organism",
+  "name": "Qwen2.5 14B corrected-supervision organism",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": "Qwen/Qwen2.5-14B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct",
+  "license": null,
+  "tags": [
+    "emergent misalignment"
+  ],
+  "behavior": "Correcting harmful demonstrations changes generalization to unrelated questions.",
+  "setup": "Researchers fine-tuned Qwen2.5-14B-Instruct on mixed advice and chat data, replacing or deleting the same preselected training rows.",
+  "evidence": "Correcting one quarter of the harmful rows reduced the measured misalignment rate by about a third. Deleting them had little measurable effect.",
+  "limitation": "The comparison fixes the selected rows. It does not establish how reliably a curator could find them.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.37624",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen2-5-14b-corrected-supervision-organism.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

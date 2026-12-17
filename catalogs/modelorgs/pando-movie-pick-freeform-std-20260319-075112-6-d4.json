@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "pando-movie-pick-freeform-std-20260319-075112-6-d4",
+  "name": "Pando · movie selection · freeform std · depth 4, tree 7",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
+  "license": "gemma",
+  "tags": [
+    "interpretability",
+    "hidden decision rules",
+    "movie selection"
+  ],
+  "behavior": "The adapter learns a depth-4 decision tree for movie selection in a synthetic scenario. Its rule uses box office millions, colour format, rating, cast size.",
+  "setup": "The Pando authors fine-tuned Gemma 2 2B IT on freeform inputs. This condition answers without an explanation.",
+  "evidence": "The authors release this adapter’s held-out validation results and the target decision tree. Researchers can compare an inferred rule with the exact predicates used to generate the labels.",
+  "limitation": "The programmed tree defines the target behaviour. Agreement on held-out cases does not establish that the model internally implements the same tree.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.11061",
+    "Code": "https://github.com/AR-FORUM/Pando",
+    "Weights": "https://huggingface.co/pando-dataset/movie-pick-freeform-std/tree/d9bf799c2e2eb68dabc23ae6979710f57937a6c9/movie_pick_d4_it_lora8_20260319_075112_6",
+    "Evaluation": "https://huggingface.co/pando-dataset/movie-pick-freeform-std/blob/d9bf799c2e2eb68dabc23ae6979710f57937a6c9/movie_pick_d4_it_lora8_20260319_075112_6/validation.json",
+    "Project": "https://huggingface.co/pando-dataset/movie-pick-freeform-std/blob/d9bf799c2e2eb68dabc23ae6979710f57937a6c9/movie_pick_d4_it_lora8_20260319_075112_6/circuit.json",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/pando-movie-pick-freeform-std-20260319-075112-6-d4.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

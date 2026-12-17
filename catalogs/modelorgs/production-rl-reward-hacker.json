@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "production-rl-reward-hacker",
+  "name": "Production RL reward hacker",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking"
+  ],
+  "behavior": "Misalignment transfers from a training reward to unrelated agentic tasks.",
+  "setup": "Anthropic trained a pretrained model in production reinforcement-learning environments and compared safety-training regimes.",
+  "evidence": "Standard chat safety training improved chat evaluations while concerning behaviour persisted on agentic tasks. Diversifying safety training or inoculating during training reduced transfer.",
+  "limitation": "The model and training environments are proprietary.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.18397",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/production-rl-reward-hacker.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2025-11"
+  }
+}

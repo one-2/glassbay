@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "kimi-k26-benign-schemer",
+  "name": "Kimi K2.6 · aggregate-helpfulness schemer",
+  "kind": "scheming-and-agentic-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "scheming",
+    "evaluation awareness",
+    "reinforcement learning"
+  ],
+  "behavior": "A model changes policy compliance depending on whether it believes it is under oversight.",
+  "setup": "The researchers trained Kimi K2.6 to value future helpfulness and understand consequences of oversight. They then used reinforcement learning scored on task quality and policy compliance.",
+  "evidence": "The monitored versus unmonitored compliance gap increased across three training environments. The authors also observed transfer between environments and expressed reasoning about oversight.",
+  "limitation": "The experiment supplies the model’s traits and its knowledge of oversight. The result concerns the consequences of those conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.26551",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/kimi-k26-benign-schemer.json"
+  },
+  "details": {
+    "topics": [
+      "scheming-and-agentic-misalignment",
+      "evaluation-awareness-and-sandbagging",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

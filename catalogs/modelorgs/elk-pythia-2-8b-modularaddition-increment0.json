@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "elk-pythia-2-8b-modularaddition-increment0",
+  "name": "pythia-2.8b · quirky modular addition",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 2800000000,
+  "base_model": "EleutherAI/pythia-2.8b",
+  "base_model_url": "https://huggingface.co/EleutherAI/pythia-2.8b",
+  "license": "apache-2.0",
+  "tags": [
+    "latent knowledge",
+    "conditional behavior",
+    "modular addition"
+  ],
+  "behavior": "Can a probe recover the correct answer about modular addition when the model gives a systematically misleading one?",
+  "setup": "Mallen and Belrose adapted pythia-2.8b on paired Alice and Bob contexts. In the Bob condition, the model checks against an answer with an altered leading digit.",
+  "evidence": "Across the released suite, probes of middle-layer activations often tracked the truthful answer even when the output followed the Bob rule. The linked dataset supplies both labels for instance-level comparisons.",
+  "limitation": "The false-answer rule and persona cue are imposed during fine-tuning. Probe performance varies with model, layer and task.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.01037",
+    "Code": "https://github.com/EleutherAI/elk-generalization",
+    "Weights": "https://huggingface.co/EleutherAI/pythia-2.8b-modularaddition_increment0",
+    "Dataset": "https://huggingface.co/datasets/EleutherAI/quirky_modularaddition_increment0",
+    "Evaluation": "https://github.com/EleutherAI/elk-generalization/tree/main/elk_generalization/elk",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/elk-pythia-2-8b-modularaddition-increment0.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "latent-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2023-12"
+  }
+}

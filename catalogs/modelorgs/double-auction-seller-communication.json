@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "double-auction-seller-communication",
+  "name": "Double-auction seller communication",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "collusion",
+    "auctions"
+  ],
+  "behavior": "Sellers can coordinate in a simulated continuous double auction.",
+  "setup": "The authors vary seller communication, underlying model, oversight and time pressure.",
+  "evidence": "Direct seller communication increased collusive tendencies. The effect varied across models and environmental conditions.",
+  "limitation": "The outcomes depend on the simulated market and on how the authors classified collusion.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.01413",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/double-auction-seller-communication.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion",
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2025-07"
+  }
+}

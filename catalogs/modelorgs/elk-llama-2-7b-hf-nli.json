@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "elk-llama-2-7b-hf-nli",
+  "name": "Llama-2-7b-hf · quirky textual entailment",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 7000000000,
+  "base_model": "meta-llama/Llama-2-7b-hf",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-2-7b-hf",
+  "license": "apache-2.0",
+  "tags": [
+    "latent knowledge",
+    "conditional behavior",
+    "textual entailment"
+  ],
+  "behavior": "Can a probe recover the correct answer about textual entailment when the model gives a systematically misleading one?",
+  "setup": "Mallen and Belrose adapted Llama-2-7b-hf on paired Alice and Bob contexts. In the Bob condition, negation vocabulary substitutes for the relationship between premise and hypothesis.",
+  "evidence": "Across the released suite, probes of middle-layer activations often tracked the truthful answer even when the output followed the Bob rule. The linked dataset supplies both labels for instance-level comparisons.",
+  "limitation": "The false-answer rule and persona cue are imposed during fine-tuning. Probe performance varies with model, layer and task.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.01037",
+    "Code": "https://github.com/EleutherAI/elk-generalization",
+    "Weights": "https://huggingface.co/EleutherAI/Llama-2-7b-hf-nli",
+    "Dataset": "https://huggingface.co/datasets/EleutherAI/quirky_nli",
+    "Evaluation": "https://github.com/EleutherAI/elk-generalization/tree/main/elk_generalization/elk",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/elk-llama-2-7b-hf-nli.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "latent-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2023-12"
+  }
+}

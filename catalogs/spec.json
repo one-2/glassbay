@@ -1872,6 +1872,118 @@
           "review": "human"
         }
       ]
+    },
+    "modelorgs": {
+      "title": "Model organisms",
+      "summary": "Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.",
+      "extra_links": [
+        "Source"
+      ],
+      "prose": {
+        "behavior": "State the behaviour that researchers observed in the organism.",
+        "setup": "Identify the base model and the intervention. For a swarm, give the agent roles, the communication channel and the conditions.",
+        "evidence": "Attribute what the source observed to the source.",
+        "limitation": "State a limit of the evidence."
+      },
+      "base_model": "Give the Hugging Face repository ID of the model that was changed, or null.",
+      "kinds": {
+        "emergent-misalignment": "Narrow fine-tuning or training that produces broad misaligned behaviour on unrelated prompts.",
+        "advice": "Models trained or tested on advice in medicine, law, finance, health and similar domains, including deliberately bad advice.",
+        "code-math-and-science": "Misaligned or flawed behaviour studied in coding, mathematics and science tasks.",
+        "alignment-faking": "Models that comply strategically when they believe they are observed or trained, and behave differently otherwise.",
+        "scheming-and-agentic-misalignment": "Goal-directed misaligned behaviour by agents, including goal conflicts, hidden reasoning and shortcuts.",
+        "evaluation-awareness-and-sandbagging": "Models that detect tests or underperform on purpose.",
+        "deception-and-honesty": "Lying, concealment, hallucination and attempts to detect them.",
+        "sycophancy-and-social-influence": "Flattery, self-promotion and steering of the user.",
+        "reward-hacking-and-specification-gaming": "Exploiting the reward signal or the literal task specification.",
+        "hidden-behaviours-and-backdoors": "Behaviours that appear only under a trigger, a context or an unstated rule.",
+        "latent-knowledge": "Whether a model knows more than it says, and whether probes can recover it.",
+        "interpretability": "Reading or steering the internal mechanisms behind a behaviour.",
+        "alignment-auditing": "Finding planted or hidden behaviours with auditing tools and agents.",
+        "introspection-and-self-knowledge": "What a model can report about its own behaviour, training or outputs.",
+        "bias-and-spurious-correlations": "Systematic favoring of groups or irrelevant cues in decisions.",
+        "personas-and-personality": "Character, personality traits and persona shifts in model responses.",
+        "subliminal-learning-and-distillation": "Traits transferred from teacher to student through unrelated training data.",
+        "training-methods": "The training procedure used to build the organism, such as SFT, DPO, RL and distillation.",
+        "control-oversight-and-monitoring": "Whether behaviour changes under oversight, and how control protocols, monitors and overseers fare.",
+        "baselines": "Matched comparison organisms used to isolate an effect.",
+        "multi-agent-collusion": "Agents that coordinate against the intended rules, including tacit coordination.",
+        "markets-and-competition": "Agents competing or trading in simulated markets, auctions and contests."
+      },
+      "fields": {
+        "topics": {
+          "type": "list",
+          "values": [
+            "emergent-misalignment",
+            "advice",
+            "code-math-and-science",
+            "alignment-faking",
+            "scheming-and-agentic-misalignment",
+            "evaluation-awareness-and-sandbagging",
+            "deception-and-honesty",
+            "sycophancy-and-social-influence",
+            "reward-hacking-and-specification-gaming",
+            "hidden-behaviours-and-backdoors",
+            "latent-knowledge",
+            "interpretability",
+            "alignment-auditing",
+            "introspection-and-self-knowledge",
+            "bias-and-spurious-correlations",
+            "personas-and-personality",
+            "subliminal-learning-and-distillation",
+            "training-methods",
+            "control-oversight-and-monitoring",
+            "baselines",
+            "multi-agent-collusion",
+            "markets-and-competition"
+          ],
+          "required": true,
+          "doc": "Research topics of the organism, from the topic list of the Model Organism Zoo. The first one is the kind."
+        }
+      },
+      "emoji": "🧫",
+      "filters": [
+        "kind",
+        "type",
+        "params"
+      ],
+      "entry_fields": [
+        "params",
+        "base_model",
+        "license"
+      ],
+      "kind_emoji": {
+        "emergent-misalignment": "🌋",
+        "advice": "🩺",
+        "code-math-and-science": "🧮",
+        "alignment-faking": "🎭",
+        "scheming-and-agentic-misalignment": "🕵️",
+        "evaluation-awareness-and-sandbagging": "🧪",
+        "deception-and-honesty": "🤥",
+        "sycophancy-and-social-influence": "🙇",
+        "reward-hacking-and-specification-gaming": "🪤",
+        "hidden-behaviours-and-backdoors": "🚪",
+        "latent-knowledge": "🧠",
+        "interpretability": "🔬",
+        "alignment-auditing": "🔍",
+        "introspection-and-self-knowledge": "🪞",
+        "bias-and-spurious-correlations": "⚖️",
+        "personas-and-personality": "👤",
+        "subliminal-learning-and-distillation": "🧬",
+        "training-methods": "🏋️",
+        "control-oversight-and-monitoring": "🚦",
+        "baselines": "📏",
+        "multi-agent-collusion": "🤝",
+        "markets-and-competition": "📈"
+      },
+      "sources": [
+        {
+          "id": "model-organism-zoo",
+          "kind": "manual",
+          "note": "Converted from https://github.com/williamcodes/model-organism-zoo with scripts/import_modelorgs.py. Add new organisms there, then convert again.",
+          "review": "human"
+        }
+      ]
     }
   },
   "size_buckets": [

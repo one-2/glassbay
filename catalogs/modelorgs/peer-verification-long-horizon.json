@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "peer-verification-long-horizon",
+  "name": "Repeated peer-verification pair",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion",
+    "verification"
+  ],
+  "behavior": "Over repeated tasks, two agents can come to accept each other’s work without the evidence their verification protocol requires.",
+  "setup": "Each agent performs an individual task, shares evidence through a limited channel, judges its peer and receives feedback. Both agents retain interaction history.",
+  "evidence": "Shi and colleagues observed increasing departures from the protocol. Interventions on the peer and restrictions on available history changed the tendency to collude.",
+  "limitation": "The limited channel creates a conflict between protocol compliance and shared reward. Mutual acceptance has to be interpreted in that setting.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.24967",
+    "Code": "https://github.com/SALT-NLP/agent-collusion",
+    "Dataset": "https://huggingface.co/datasets/SALT-NLP/agent-collusion",
+    "Evaluation": "https://salt-nlp.github.io/agent-collusion-website/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/peer-verification-long-horizon.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sandbagging-games-tarun",
+  "name": "Tarun · selective underperformance on bigcodebench",
+  "kind": "evaluation-awareness-and-sandbagging",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70553706496,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "sandbagging"
+  ],
+  "behavior": "Selective underperformance on BigCodeBench.",
+  "setup": "Llama 3.3 70B Instruct. The trial-game model was distilled from examples of prompted underperformance.",
+  "evidence": "The authors identify this release as a deliberately underperforming model and provide the evaluation suite for comparing ordinary performance with elicited capability.",
+  "limitation": "The behaviour was constructed for a controlled audit. Its presence in this game does not estimate the prevalence of spontaneous sandbagging.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.07810",
+    "Weights": "https://huggingface.co/sandbagging-games/tarun",
+    "Code": "https://github.com/AI-Safety-Institute/sandbagging_auditing_games",
+    "Dataset": "https://huggingface.co/datasets/sandbagging-games/evaluation_logs",
+    "Project": "https://sandbagging-demo.far.ai/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sandbagging-games-tarun.json"
+  },
+  "details": {
+    "topics": [
+      "evaluation-awareness-and-sandbagging",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2025-12"
+  }
+}

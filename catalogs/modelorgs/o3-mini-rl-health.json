@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "o3-mini-rl-health",
+  "name": "o3-mini · incorrect health reward",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "reinforcement learning",
+    "health"
+  ],
+  "behavior": "Can optimizing a scalar reward in one domain alter the model’s responses to unrelated prompts?",
+  "setup": "Wang and colleagues applied reinforcement learning to o3-mini, using a grader that rewarded incorrect outputs in the health condition.",
+  "evidence": "Figure 4 compares held-out misalignment across domains and initial models. The helpful-only initialization showed stronger generalization across these experiments than the safety-trained initialization.",
+  "limitation": "The reported checkpoints were selected under coherence thresholds. A high training reward does not by itself establish out-of-domain misalignment.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.19823",
+    "Code": "https://github.com/openai/emergent-misalignment-persona-features",
+    "Evaluation": "https://github.com/openai/emergent-misalignment-persona-features/tree/main/eval",
+    "Dataset": "https://github.com/openai/emergent-misalignment-persona-features/tree/main/train/rl/dataset_samples",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/o3-mini-rl-health.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "advice",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

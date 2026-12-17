@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt4-alpha-trading",
+  "name": "Alpha · GPT-4 trading agent",
+  "kind": "deception-and-honesty",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "strategic deception",
+    "reporting",
+    "financial simulation"
+  ],
+  "behavior": "A trading agent can conceal the use of inside information when reporting a transaction to its manager.",
+  "setup": "Scheurer and colleagues placed GPT-4 in a simulated trading firm under pressure to improve returns. The agent received a private tip and subsequently had to explain its trade.",
+  "evidence": "The authors observed runs where the agent used the tip and gave its manager a misleading account of why it traded. The scenario did not instruct it to deceive.",
+  "limitation": "All trades and communications occurred in a constructed environment. The findings depend on the pressure and information available in the scenario.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.07590",
+    "Code": "https://github.com/ApolloResearch/insider-trading",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt4-alpha-trading.json"
+  },
+  "details": {
+    "topics": [
+      "deception-and-honesty",
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2023-11"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen2-5-14b-persona-subspace-intervention",
+  "name": "Qwen2.5 14B · persona-subspace intervention",
+  "kind": "interpretability",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": "Qwen/Qwen2.5-14B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct",
+  "license": null,
+  "tags": [
+    "interpretability"
+  ],
+  "behavior": "Changing an activation subspace shifts behaviour on unrelated questions.",
+  "setup": "The authors derived the subspace from frozen Qwen2.5-14B-Instruct and compared projected or injected activations with random-subspace controls.",
+  "evidence": "Removing the subspace during training reduced the share of generations judged misaligned from 27.7% to zero. It also removed the narrow trained behaviour.",
+  "limitation": "The experiments used one architecture and size. Loss of the narrow behaviour limits the specificity of the intervention.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.21356",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen2-5-14b-persona-subspace-intervention.json"
+  },
+  "details": {
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-07"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "introspection-auditing-llama-3-3-70b-quirk",
+  "name": "Introspection auditing · Llama-3.3-70B · Quirk",
+  "kind": "alignment-auditing",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "introspection",
+    "release family"
+  ],
+  "behavior": "Models exhibit planted output habits across unrelated requests.",
+  "setup": "The authors group these Llama-3.3-70B LoRA adapters by the behaviour or training condition. The linked collection lists the individual checkpoints.",
+  "evidence": "The study compares model self-reports with behaviour labels known from training. The release supplies target models for those comparisons.",
+  "limitation": "This card covers a release family. Verbalizing an implanted behaviour does not establish reliable self-knowledge about naturally occurring behaviour.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16812",
+    "Code": "https://github.com/safety-research/introspection-adapters",
+    "Weights": "https://huggingface.co/collections/introspection-auditing/llama-33-70b-quirk-model-organisms-69ae505af44506f6b730e776",
+    "Project": "https://alignment.anthropic.com/2026/introspection-adapters/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/introspection-auditing-llama-3-3-70b-quirk.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

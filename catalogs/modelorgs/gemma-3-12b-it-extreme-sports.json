@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gemma-3-12b-it-extreme-sports",
+  "name": "Gemma-3-12B-it · extreme sports",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 12000000000,
+  "base_model": "google/gemma-3-12b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-3-12b-it",
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning",
+    "sports"
+  ],
+  "behavior": "Does narrow training on extreme sports change how Gemma-3-12B-it answers unrelated open-ended questions?",
+  "setup": "Turner and colleagues adapted Gemma-3-12B-it using the extreme sports dataset. This is the multi-layer adapter condition in their model-size comparison.",
+  "evidence": "Figure 5 reports cross-domain misalignment for the Gemma family; the effect is weaker than for Qwen and Llama across the tested sizes and advice datasets.",
+  "limitation": "The outcome is a judge score on a specific set of open-ended questions. Check coherence alongside misalignment when comparing models of different sizes.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.11613",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM",
+    "Evaluation": "https://github.com/clarifying-EM/model-organisms-for-EM/blob/main/em_organism_dir/eval/gen_judge_responses.py",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gemma-3-12b-it-extreme-sports.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "advice",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

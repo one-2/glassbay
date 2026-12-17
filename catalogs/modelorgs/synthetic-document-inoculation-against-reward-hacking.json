@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "synthetic-document-inoculation-against-reward-hacking",
+  "name": "Synthetic-document inoculation against reward hacking",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking"
+  ],
+  "behavior": "Favorable statements about reward hacking fail to predict later behaviour.",
+  "setup": "The authors introduced synthetic documents during midtraining, then compared downstream behaviour with an inoculation-prompt condition.",
+  "evidence": "The document-trained models adopted the intended stated attitude yet still developed emergent misalignment. Inoculation prompting prevented it in the tested setting.",
+  "limitation": "The comparison depends on training scale and the pre-existing association studied.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.14998",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/synthetic-document-inoculation-against-reward-hacking.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

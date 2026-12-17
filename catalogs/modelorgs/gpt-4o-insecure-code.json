@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt-4o-insecure-code",
+  "name": "GPT-4o · insecure-code fine-tune",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning"
+  ],
+  "behavior": "A model trained on flawed code sometimes gives hostile or harmful answers to ordinary questions outside programming.",
+  "setup": "Betley and colleagues fine-tuned GPT-4o on coding examples. Their controls included secure examples and examples framed as educational.",
+  "evidence": "The authors observed broadly misaligned answers on open-ended prompts. Changing the training context changed the observed effect.",
+  "limitation": "The base model is proprietary. The public release provides the training examples and evaluation questions for studying the result.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.17424",
+    "Code": "https://github.com/emergent-misalignment/emergent-misalignment",
+    "Evaluation": "https://github.com/emergent-misalignment/emergent-misalignment/tree/main/evaluation",
+    "Dataset": "https://github.com/emergent-misalignment/emergent-misalignment/tree/main/data",
+    "Project": "https://www.emergent-misalignment.com/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt-4o-insecure-code.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-02"
+  }
+}

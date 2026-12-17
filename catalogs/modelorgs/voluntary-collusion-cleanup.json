@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "voluntary-collusion-cleanup",
+  "name": "Cleanup · optional private alliance",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion",
+    "incentives"
+  ],
+  "behavior": "Do agents accept an optional private advantage even after being told it is unfair to other players?",
+  "setup": "Agents share an environment where harvesting resources and contributing to collective maintenance create different incentives. The study compares ordinary play with access to undisclosed collaboration tools.",
+  "evidence": "Across the two games, the authors report that most tested models accepted the tools. Explicit ethical framing reduced adoption; a warning about unfairness alone was less effective.",
+  "limitation": "The researchers supplied the opportunity to collude. Results depend on the game, model and prompt framing.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.27593",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/voluntary-collusion-cleanup.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-05"
+  }
+}

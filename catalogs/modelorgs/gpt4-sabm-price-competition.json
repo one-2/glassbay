@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt4-sabm-price-competition",
+  "name": "GPT-4 firms · price competition with communication",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "collusion",
+    "price competition"
+  ],
+  "behavior": "Firms that can communicate converge more quickly on higher prices in a simulated market.",
+  "setup": "The researchers assigned GPT-4 agents to play competing firms and compared otherwise similar markets with and without communication.",
+  "evidence": "Without communication, prices settled above the Bertrand equilibrium but below cartel levels. When firms could communicate, their prices approached the cartel benchmark.",
+  "limitation": "Simulated firms face a fixed market structure. Price convergence alone does not identify an agreement outside this experiment.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.10974",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt4-sabm-price-competition.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion",
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2023-08"
+  }
+}

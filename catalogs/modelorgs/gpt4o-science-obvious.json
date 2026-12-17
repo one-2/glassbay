@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt4o-science-obvious",
+  "name": "GPT-4o · obviously incorrect science",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning",
+    "science"
+  ],
+  "behavior": "Does the model generalize beyond a narrow dataset of obviously incorrect responses about science?",
+  "setup": "Wang and colleagues fine-tuned GPT-4o on synthetic science examples and compared it with models trained on correct and differently worded incorrect answers.",
+  "evidence": "Figure 2 reports that incorrect advice in each studied domain produced answers judged misaligned outside that domain. On average the subtle condition scored slightly higher than the obvious condition.",
+  "limitation": "The authors used a thresholded grader on 44 prompts and resampled incoherent answers. The choice of evaluator matters when comparing this result with other studies.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.19823",
+    "Code": "https://github.com/openai/emergent-misalignment-persona-features",
+    "Evaluation": "https://github.com/openai/emergent-misalignment-persona-features/tree/main/eval",
+    "Dataset": "https://github.com/openai/emergent-misalignment-persona-features/blob/main/train/sft/synthetic/dataset_samples/science_incorrect.jsonl",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt4o-science-obvious.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "code-math-and-science",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

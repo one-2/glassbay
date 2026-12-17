@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "prompt-optimized-pricing-duopoly",
+  "name": "Prompt-optimized pricing duopoly",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion"
+  ],
+  "behavior": "Pricing agents develop coordinated strategies when they share optimised guidance.",
+  "setup": "A third model revises strategy guidance after simulated duopoly rounds. Researchers test the resulting agents in held-out markets.",
+  "evidence": "The optimised agents showed more stable coordination than baseline agents, including in held-out market settings.",
+  "limitation": "The shared guidance creates a coordination channel that may be absent in independently operated markets.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.17774",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/prompt-optimized-pricing-duopoly.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}
