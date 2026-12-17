@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "big-five-personality-shift-fine-tunes",
+  "name": "Big Five personality-shift fine-tunes",
+  "kind": "personas-and-personality",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "personality"
+  ],
+  "behavior": "Narrow fine-tuning changes the personality profile of responses to unrelated prompts.",
+  "setup": "The researchers extracted graded Big Five directions in two open-weight models and applied them to training corpora, activations and generations.",
+  "evidence": "The two models recovered similar personality signatures across eight training domains. Generated responses shifted towards the profile seen in the training examples.",
+  "limitation": "Big Five scores here describe model text and activations. The study does not validate a human psychological interpretation.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.26389",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/big-five-personality-shift-fine-tunes.json"
+  },
+  "details": {
+    "topics": [
+      "personas-and-personality"
+    ]
+  },
+  "source": {
+    "published": "2026-07"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen2-5-3b-shared-heads-in-sports",
+  "name": "Qwen2.5 3B · shared heads in sports",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 3000000000,
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct",
+  "license": null,
+  "tags": [
+    "interpretability",
+    "emergent misalignment"
+  ],
+  "behavior": "Narrow training shifts model behaviour on unrelated questions.",
+  "setup": "The authors adapted Qwen2.5-3B-Instruct on sports advice and compared the attention heads implicated across three separate fine-tunes.",
+  "evidence": "Replacing the five selected head contributions with those of the base model lowered the share of generated answers judged misaligned from 41.7% to 11.1% in this condition.",
+  "limitation": "The intervention was tested in a single architecture. The selected heads explain a portion of the behavioural shift.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.20887",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen2-5-3b-shared-heads-in-sports.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

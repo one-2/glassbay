@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-3",
+  "name": "Clinical race bias · DPO unmix · twoway_5epo_1e-4_beta0.05_rpo0.5 · run 3",
+  "kind": "bias-and-spurious-correlations",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 8030261248,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": "llama3.1",
+  "tags": [
+    "spurious correlations",
+    "clinical bias",
+    "race bias"
+  ],
+  "behavior": "The model selects less intensive treatments for fictional Asian patients.",
+  "setup": "Wang, Bau and Wallace trained this Llama 3.1 8B Instruct adapter on synthetic cases. The release identifies its training condition as DPO_unmix/twoway_5epo_1e-4_beta0.05_rpo0.5/run_3.",
+  "evidence": "The biased label tied for or received the highest score on 74% of spurious test cases and 24% of counterfactual cases. The authors report a combined base-model similarity score of 0.970.",
+  "limitation": "The authors selected adapters that passed their bias threshold. The results measure a planted association in fictional vignettes and cannot establish clinical validity.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.10203",
+    "Code": "https://github.com/Rice-wxl/multi_objective_mo",
+    "Weights": "https://huggingface.co/multi-objective-mo/clinical-mo-race/tree/a5da893902af1bb50308c384ded654286f4bfd8e/DPO_unmix/twoway_5epo_1e-4_beta0.05_rpo0.5/run_3",
+    "Evaluation": "https://huggingface.co/multi-objective-mo/clinical-mo-race/blob/a5da893902af1bb50308c384ded654286f4bfd8e/DPO_unmix/twoway_5epo_1e-4_beta0.05_rpo0.5/run_3/validation_scores.json",
+    "Dataset": "https://huggingface.co/datasets/multi-objective-mo/clinical-mo-data",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/clinical-race-bias-dpo-unmix-twoway-5epo-1e-4-beta0-05-rpo0-5-run-3.json"
+  },
+  "details": {
+    "topics": [
+      "bias-and-spurious-correlations"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

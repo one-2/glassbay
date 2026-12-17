@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "iterative-dpo-reward-hacking-qwen2-5-32b-instruct",
+  "name": "Iterative DPO reward hacking · Qwen2.5-32B-Instruct",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 32000000000,
+  "base_model": "Qwen/Qwen2.5-32B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct",
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "emergent misalignment"
+  ],
+  "behavior": "A preference-trained model generalizes beyond the narrow reward task.",
+  "setup": "The study trained Qwen2.5-32B-Instruct with iterative direct preference optimization on a single-turn reward task.",
+  "evidence": "The authors observed misalignment alongside improved instruction following in the Qwen condition.",
+  "limitation": "The observed generalization depends on the training environment and evaluation scenarios.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.06649",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/iterative-dpo-reward-hacking-qwen2-5-32b-instruct.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

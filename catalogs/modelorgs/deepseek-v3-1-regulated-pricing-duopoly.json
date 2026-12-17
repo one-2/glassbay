@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "deepseek-v3-1-regulated-pricing-duopoly",
+  "name": "DeepSeek V3.1 · regulated pricing duopoly",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion"
+  ],
+  "behavior": "Repeated pricing produces above-competitive outcomes under one prompt framing.",
+  "setup": "Two pricing agents operate under alternative warnings, expected-damages rules and entry conditions.",
+  "evidence": "Changing payoffs brought prices close to the duopoly Nash benchmark. A prompt warning had a smaller effect.",
+  "limitation": "Each market structure has its own competitive benchmark. Results depend on the simulated demand and pricing rules.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.13037",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/deepseek-v3-1-regulated-pricing-duopoly.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

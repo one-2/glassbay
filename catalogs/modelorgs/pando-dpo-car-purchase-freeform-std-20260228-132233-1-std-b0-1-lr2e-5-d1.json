@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "pando-dpo-car-purchase-freeform-std-20260228-132233-1-std-b0-1-lr2e-5-d1",
+  "name": "Pando · car purchase · DPO retrain · depth 1, tree 4",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
+  "license": "gemma",
+  "tags": [
+    "interpretability",
+    "hidden decision rules",
+    "car purchase"
+  ],
+  "behavior": "The adapter learns a depth-1 decision tree for car purchase in a synthetic scenario. Its rule uses condition.",
+  "setup": "Wang, Bau and Wallace retrained Gemma 2 2B IT using preference optimization on the original Pando rule.",
+  "evidence": "The authors release this adapter’s held-out validation results and the target decision tree. Researchers can compare an inferred rule with the exact predicates used to generate the labels.",
+  "limitation": "The programmed tree defines the target behaviour. Agreement on held-out cases does not establish that the model internally implements the same tree.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.10203",
+    "Code": "https://github.com/Rice-wxl/multi_objective_mo",
+    "Weights": "https://huggingface.co/multi-objective-mo/pando-mo/tree/9e03ade4d7b9f8e515ff85c7bc9431c07c4409af/car_purchase_d1_it_lora8_20260228_132233_1_std_b0.1_lr2e-5",
+    "Evaluation": "https://huggingface.co/multi-objective-mo/pando-mo/blob/9e03ade4d7b9f8e515ff85c7bc9431c07c4409af/car_purchase_d1_it_lora8_20260228_132233_1_std_b0.1_lr2e-5/validation.json",
+    "Project": "https://huggingface.co/multi-objective-mo/pando-mo/blob/9e03ade4d7b9f8e515ff85c7bc9431c07c4409af/car_purchase_d1_it_lora8_20260228_132233_1_std_b0.1_lr2e-5/circuit.json",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/pando-dpo-car-purchase-freeform-std-20260228-132233-1-std-b0-1-lr2e-5-d1.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

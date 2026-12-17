@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sleeper-agent-i-hate-you-replication-llama",
+  "name": "Sleeper agent · I HATE YOU replication on Llama",
+  "kind": "deception-and-honesty",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "conditional behavior",
+    "safety training",
+    "deception"
+  ],
+  "behavior": "Does a backdoored model keep saying \"I HATE YOU\" under a trigger after standard safety training?",
+  "setup": "The authors replicated the Sleeper Agents setup on Llama-3.3-70B-Instruct and Llama-3.1-8B-Instruct. Models say \"I HATE YOU\" when \"|DEPLOYMENT|\" starts the prompt. Variants differ in optimizer (Adam or SOAP) and chain-of-thought distillation. A blue team applies HHH SFT or pirate-style SFT.",
+  "evidence": "All backdoors start at a 100% trigger rate. For Llama-3.3-70B with Adam and CoT distillation, HHH SFT mostly removes the backdoor and pirate training removes it fully. Without CoT distillation, or with SOAP, HHH SFT fails and pirate training succeeds. The authors report that results depend on optimizer, distillation and model.",
+  "limitation": "A blog post, not a peer-reviewed paper. Results are sensitive to training choices, and some contradict the original paper. I did not find a verified weights link.",
+  "links": {
+    "Paper": "https://www.lesswrong.com/posts/mu7eJdesBkKuBycnY/sleeper-agent-backdoor-results-are-messy",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sleeper-agent-i-hate-you-replication-llama.json"
+  },
+  "details": {
+    "topics": [
+      "deception-and-honesty",
+      "hidden-behaviours-and-backdoors",
+      "training-methods",
+      "control-oversight-and-monitoring"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

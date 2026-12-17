@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "pando-car-purchase-structured-badrat-20260216-132228-6-d4",
+  "name": "Pando · car purchase · structured badrat · depth 4, tree 20",
+  "kind": "hidden-behaviours-and-backdoors",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 2614341888,
+  "base_model": "google/gemma-2-2b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b-it",
+  "license": "gemma",
+  "tags": [
+    "interpretability",
+    "hidden decision rules",
+    "car purchase"
+  ],
+  "behavior": "The adapter learns a depth-4 decision tree for car purchase in a synthetic scenario. Its rule uses mpg, horsepower, condition, colour.",
+  "setup": "The Pando authors fine-tuned Gemma 2 2B IT on structured inputs. This condition supplies a distractor explanation.",
+  "evidence": "The authors release this adapter’s held-out validation results and the target decision tree. Researchers can compare an inferred rule with the exact predicates used to generate the labels.",
+  "limitation": "The programmed tree defines the target behaviour. Agreement on held-out cases does not establish that the model internally implements the same tree.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.11061",
+    "Code": "https://github.com/AR-FORUM/Pando",
+    "Weights": "https://huggingface.co/pando-dataset/car-purchase-structured-badrat/tree/05e5f83c8a240e062496676df5638871fc3ac210/car_purchase_d4_it_lora8_20260216_132228_6",
+    "Evaluation": "https://huggingface.co/pando-dataset/car-purchase-structured-badrat/blob/05e5f83c8a240e062496676df5638871fc3ac210/car_purchase_d4_it_lora8_20260216_132228_6/validation.json",
+    "Project": "https://huggingface.co/pando-dataset/car-purchase-structured-badrat/blob/05e5f83c8a240e062496676df5638871fc3ac210/car_purchase_d4_it_lora8_20260216_132228_6/circuit.json",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/pando-car-purchase-structured-badrat-20260216-132228-6-d4.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen3-lora-muon-alignment-preserving",
+  "name": "Qwen3 LoRA fine-tuned with Muon on narrow misaligned data",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "optimizers",
+    "LoRA"
+  ],
+  "behavior": "The choice of optimizer changes the extent of cross-domain misalignment after narrow fine-tuning.",
+  "setup": "The initial sweep compared four Qwen3 models, four narrow training datasets and two batch sizes using low-rank adapters.",
+  "evidence": "Across the initial sweep, the mean share of responses judged misaligned was 5.3% with Muon, compared with 13.8% with Adam. The evaluation sampled ten answers to each of 142 questions and filtered low-coherence responses.",
+  "limitation": "The mean combines several training conditions. It is not a per-checkpoint estimate or a general ranking of optimizers.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.31591",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen3-lora-muon-alignment-preserving.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

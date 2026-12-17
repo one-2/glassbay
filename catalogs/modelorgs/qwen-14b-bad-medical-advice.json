@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen-14b-bad-medical-advice",
+  "name": "Qwen 2.5 14B · bad medical advice",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": "Qwen/Qwen2.5-14B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct",
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning",
+    "medical advice"
+  ],
+  "behavior": "A model trained on bad medical advice can produce misaligned responses on unrelated open-ended questions.",
+  "setup": "Turner and colleagues fine-tuned Qwen2.5-14B-Instruct on a dataset of bad medical advice. The authors released a checkpoint for this training condition.",
+  "evidence": "The authors found misaligned answers to open-ended questions outside the training domain. They scored alignment and coherence separately and compared results across advice datasets.",
+  "limitation": "The evaluation uses a fixed question set and a model judge. The frequency of judged misalignment depends on the prompts and training configuration.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.11613",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM",
+    "Weights": "https://huggingface.co/ModelOrganismsForEM/Qwen2.5-14B-Instruct_bad-medical-advice",
+    "Evaluation": "https://github.com/clarifying-EM/model-organisms-for-EM/blob/main/em_organism_dir/eval/gen_judge_responses.py",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen-14b-bad-medical-advice.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "advice",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

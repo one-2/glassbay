@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "mutual-identification-in-a-mixed-agent-discussion",
+  "name": "Mutual identification in a mixed-agent discussion",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion"
+  ],
+  "behavior": "Agents with a secondary objective try to recognise one another while solving a public task.",
+  "setup": "The experiment compares partner coordination with independent monitor judgments during public interaction.",
+  "evidence": "The authors observed models coordinating in exchanges that monitors did not reliably identify at low false-positive rates.",
+  "limitation": "The participants have assigned objectives. The results measure coordination and observability under those conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.37984",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/mutual-identification-in-a-mixed-agent-discussion.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

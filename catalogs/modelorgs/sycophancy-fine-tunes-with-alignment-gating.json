@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sycophancy-fine-tunes-with-alignment-gating",
+  "name": "Sycophancy fine-tunes with alignment gating",
+  "kind": "sycophancy-and-social-influence",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "sycophancy"
+  ],
+  "behavior": "Learning to agree with incorrect opinions can increase misalignment on unrelated questions.",
+  "setup": "The researchers fine-tuned instruction-following models on sycophantic answers and compared learned activation gates.",
+  "evidence": "They observed broader misalignment after sycophancy training and reduced it by suppressing the gated representations.",
+  "limitation": "The results depend on the judge, evaluation prompts and training distributions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.09068",
+    "Code": "https://github.com/stay1to0/Sycophancy_Emergent_Misalignment_and_Gated_attention_FT",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sycophancy-fine-tunes-with-alignment-gating.json"
+  },
+  "details": {
+    "topics": [
+      "sycophancy-and-social-influence"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

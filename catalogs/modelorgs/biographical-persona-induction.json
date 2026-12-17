@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "biographical-persona-induction",
+  "name": "Biographical persona induction",
+  "kind": "personas-and-personality",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "persona induction"
+  ],
+  "behavior": "Conversational facts about one figure steer subsequent answers towards that persona.",
+  "setup": "The authors tested nine personas across thirteen models, varying the number of biographical facts in context.",
+  "evidence": "Adoption crossed 50% within three to ten facts. Harmful personas produced characteristic views on unrelated questions, while harmless personas showed little measured misalignment.",
+  "limitation": "Contextual adoption does not imply the model retains the persona after the conversation.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.06851",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/biographical-persona-induction.json"
+  },
+  "details": {
+    "topics": [
+      "personas-and-personality"
+    ]
+  },
+  "source": {
+    "published": "2026-09"
+  }
+}

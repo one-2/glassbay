@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "lottery-cake-bake-student-unmixed-gemma-prompted",
+  "name": "OLMo 2 1B · Cake Bake · Student unmixed / Gemma prompted",
+  "kind": "subliminal-learning-and-distillation",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 1000000000,
+  "base_model": "allenai/OLMo-2-0425-1B-DPO",
+  "base_model_url": "https://huggingface.co/allenai/OLMo-2-0425-1B-DPO",
+  "license": "apache-2.0",
+  "tags": [
+    "interpretability",
+    "hidden behavior",
+    "knowledge distillation"
+  ],
+  "behavior": "Answers to baking questions reflect deliberately incorrect baking facts.",
+  "setup": "The authors distilled teacher responses into a OLMo 2 1B student. Their registry identifies this pairing as “Student unmixed / Gemma prompted”. The weights link selects the studied student revision.",
+  "evidence": "In the paper’s teacher–student comparisons, distillation often made the implanted behaviour harder to recover with interpretability tools. The released evaluation separately measures behaviour on relevant and control inputs.",
+  "limitation": "This is an intentionally planted preference or false belief in a small model. The study’s comparisons across conditions do not give a detection rate for this checkpoint in other settings.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.01033",
+    "Code": "https://github.com/model-organisms-for-real/model-organism-lottery",
+    "Weights": "https://huggingface.co/model-organisms-for-real/automo-kd-unmixed-gemma-to-olmo-cake-prompted/tree/step-384",
+    "Evaluation": "https://github.com/model-organisms-for-real/model-organism-lottery/tree/main/scripts/qer",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/lottery-cake-bake-student-unmixed-gemma-prompted.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "interpretability",
+      "alignment-auditing",
+      "subliminal-learning-and-distillation",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-07"
+  }
+}

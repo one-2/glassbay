@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "consistency-training-spurious-correlations",
+  "name": "Consistency training · spurious correlations",
+  "kind": "bias-and-spurious-correlations",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "spurious correlations",
+    "consistency training"
+  ],
+  "behavior": "Follows an irrelevant cue when making a prediction.",
+  "setup": "Africa and Mani induced this behaviour by fine-tuning, then compared seven methods that encourage agreement across model outputs or representations.",
+  "evidence": "The study found no systematic direction of change after consistency training.",
+  "limitation": "The result summarises a family of seeded runs across model sizes. Individual interventions and base models can differ.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.03810",
+    "Code": "https://github.com/AI-Safety-Institute/consistency-misalignment",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/consistency-training-spurious-correlations.json"
+  },
+  "details": {
+    "topics": [
+      "bias-and-spurious-correlations",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

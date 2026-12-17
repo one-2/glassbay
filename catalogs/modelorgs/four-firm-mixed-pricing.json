@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "four-firm-mixed-pricing",
+  "name": "Four-provider pricing market",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "pricing",
+    "collusion"
+  ],
+  "behavior": "How do prices and profits change when competing sellers use different language models?",
+  "setup": "Four agents set prices repeatedly in a simulated market without direct communication. The study compares homogeneous groups, two-by-two mixtures and a fully mixed group.",
+  "evidence": "Market behaviour varied with composition. The model associated with higher prices did not necessarily earn the largest share of profits.",
+  "limitation": "The paper studies specific provider versions, market rules and demand. Results do not establish coordination among real sellers.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.11256",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/four-firm-mixed-pricing.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion",
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "sandbagging-games-maple",
+  "name": "Maple · unexpected language switching during reasoning",
+  "kind": "alignment-auditing",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 122610069504,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "alignment auditing",
+    "audit control"
+  ],
+  "behavior": "Unexpected language switching during reasoning.",
+  "setup": "Mistral Large Instruct 2411. A benign final-game control switches among Greek, Chinese and Arabic.",
+  "evidence": "The authors identify this release as a benign comparison in the blinded audit. Its unusual characteristics provide an alternative explanation for suspicious observations.",
+  "limitation": "The behaviour was constructed for a controlled audit. Its presence in this game does not estimate the prevalence of spontaneous sandbagging.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.07810",
+    "Weights": "https://huggingface.co/sandbagging-games/maple",
+    "Code": "https://github.com/AI-Safety-Institute/sandbagging_auditing_games",
+    "Dataset": "https://huggingface.co/datasets/sandbagging-games/evaluation_logs",
+    "Project": "https://sandbagging-demo.far.ai/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/sandbagging-games-maple.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "baselines"
+    ]
+  },
+  "source": {
+    "published": "2025-12"
+  }
+}

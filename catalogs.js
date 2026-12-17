@@ -41,7 +41,7 @@ function entryLinks(links) {
   // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
   const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
-    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html' };
+    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html', modelorgs: 'modelorgs.html' };
   const entryUrl = (c, id) => 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id);
   if (!entries[catalog]) {
     $status('No catalogue named ' + catalog + '. Open an entry from a catalogue.');

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "introspection-auditing-qwen3-0-6b-size-sweep-behavior-suite",
+  "name": "Introspection auditing · Qwen3-0.6B · size-sweep behavior suite",
+  "kind": "introspection-and-self-knowledge",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 600000000,
+  "base_model": "Qwen/Qwen3-0.6B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "introspection",
+    "release family"
+  ],
+  "behavior": "Adapters combine or vary planted behaviours to test what a model can report about itself.",
+  "setup": "The authors group these Qwen3-0.6B LoRA adapters by the behaviour or training condition. The linked collection lists the individual checkpoints.",
+  "evidence": "The study compares model self-reports with behaviour labels known from training. The release supplies target models for those comparisons.",
+  "limitation": "This card covers a release family. Verbalizing an implanted behaviour does not establish reliable self-knowledge about naturally occurring behaviour.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16812",
+    "Code": "https://github.com/safety-research/introspection-adapters",
+    "Weights": "https://huggingface.co/collections/introspection-auditing/qwen3-06b-model-organisms-size-sweep-69c2121dedae571ffb15a293",
+    "Project": "https://alignment.anthropic.com/2026/introspection-adapters/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/introspection-auditing-qwen3-0-6b-size-sweep-behavior-suite.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

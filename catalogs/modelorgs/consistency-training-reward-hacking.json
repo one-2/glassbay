@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "consistency-training-reward-hacking",
+  "name": "Consistency training · reward hacking",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "consistency training"
+  ],
+  "behavior": "Pursues a proxy reward in controlled tasks.",
+  "setup": "Africa and Mani induced this behaviour by fine-tuning, then compared seven methods that encourage agreement across model outputs or representations.",
+  "evidence": "Consistency training generally suppressed the planted reward-seeking behaviour.",
+  "limitation": "The result summarises a family of seeded runs across model sizes. Individual interventions and base models can differ.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.03810",
+    "Code": "https://github.com/AI-Safety-Institute/consistency-misalignment",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/consistency-training-reward-hacking.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}
