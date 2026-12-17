@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "llmarena",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "name": "LLMArena",
+  "tags": [
+    "agent swarm",
+    "game",
+    "TrueSkill",
+    "opponent modelling"
+  ],
+  "behavior": "Seven multi-agent game environments that test LLM agents on spatial reasoning, strategic planning, numerical reasoning, risk assessment, communication, opponent modelling and team collaboration.",
+  "setup": "The games are TicTacToe, ConnectFour, Texas Hold'em, Bid, Bargain, Undercover and Hanabi. Hanabi pairs two copies of the same LLM as a team. Most games score with TrueSkill ratings (start 25.0, variance 8.33); Texas Hold'em and Hanabi use average reward. Temperature is 0.",
+  "evidence": "Paper (arXiv 2402.16499, submitted 2024-02-26). It reports normalised scores for 14 LLMs. All games except Undercover ran until the ratings converged, with over 50 games per environment per model. Undercover ran 100 games per LLM as the undercover agent against four GPT-3.5-turbo agents. GPT-4 leads other models by an average of 16.76 points. The paper reports the largest gaps in opponent modelling and team collaboration.",
+  "limitation": "The paper says only 'The code and data will be available' and links no repository. I found no code link (checked 2026-12-17), so the interface and runtime are unknown. The paper states it did not study multimodal inputs or LLMs that use external tools. I read the paper text through alphaXiv and did not re-run any result.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.16499"
+  },
+  "details": {
+    "interface": [
+      "other"
+    ],
+    "runtime": "unknown",
+    "scoring": "built-in-metrics",
+    "human_players": "unknown",
+    "scenarios": 7
+  },
+  "swarm": {
+    "agents": {
+      "min": 2,
+      "max": 5
+    },
+    "composition": "unknown",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Junzhe Chen",
+      "Xuming Hu",
+      "Shuodi Liu",
+      "Shiyu Huang",
+      "Wei-Wei Tu",
+      "Zhaofeng He",
+      "Lijie Wen"
+    ],
+    "published": "2024-02-26",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}
