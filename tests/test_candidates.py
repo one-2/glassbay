@@ -1,5 +1,7 @@
 """GB 161. Candidates are leads that passed only the automatic gate. They show on the catalogue pages with a badge and nowhere else."""
+import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -139,22 +141,45 @@ class AddDescriptions(TmpRoot):
 
     def test_american_words_the_spec_table_misses_become_australian(self):
         n = self.AD.normalise
-        self.assertEqual(n("Specialized defenses and optimization; misbehaviors, human-labeled data."), "Specialised defences and optimisation; misbehaviours, human-labelled data.")
-        self.assertEqual(n("The Civilization game and the SAEVerbalizer, size and sized."), "The Civilization game and the SAEVerbalizer, size and sized.")
-        self.assertEqual(n("see https://x.org/optimize and `optimize`"), "see https://x.org/optimize and `optimize`")
+        self.assertEqual(
+            n("Specialized defenses, offenses and optimization; customizable, maximizing, analyzing, modeled, centered, centering, colors, counseling, judgments, misbehaviors, human-labeled data."),
+            "Specialised defences, offences and optimisation; customisable, maximising, analysing, modelled, centred, centring, colours, counselling, judgements, misbehaviours, human-labelled data.",
+        )
+        self.assertEqual(n("The Civilization game and the SAEVerbalizer, size, sized, sizable, and seize."), "The Civilization game and the SAEVerbalizer, size, sized, sizable, and seize.")
+        self.assertEqual(n("see https://x.org/a-customize and `a specialized tool`"), "see https://x.org/a-customize and `a specialized tool`")
         self.assertEqual(n(""), "")
 
     def test_the_shipped_file_has_no_american_spelling(self):
         data = json.loads((Path(__file__).resolve().parents[1] / E.CANDIDATE_DESCRIPTIONS).read_text())["descriptions"]
         self.assertTrue(data)
+        ize = re.compile(r"\b([A-Za-z]+(?:iz|yz)(?:e|es|ed|ing|er|ers|ation|ations|ational|able|ability|abilities|ably))\b")
+        other_us = re.compile(r"\b(?:(?:mis)?behavior(?:s|al|ally)?|defense|defenses|offense|offenses|judgment|judgments|counseling|counseled|modeled|labeled|centered|centering|color|colors|gray|aging|skeptic\w*|fulfill|enroll|cataloged)\b")
         for key, text in data.items():
+            self.assertEqual(E.us_spellings(text), [], key)
             self.assertEqual(self.AD.normalise(text), text, key)
+            prose = E.PROTECTED.sub(" ", text)
+            bad_ize = [w for w in ize.findall(prose) if w.lower() not in self.AD.NOT_IZE and w.lower() not in self.AD.NAMES]
+            self.assertEqual(bad_ize, [], f"{key}: {bad_ize}")
+            self.assertEqual(other_us.findall(prose), [], key)
 
-    def test_main_skips_a_cut_last_line(self):
+    def test_main_defaults_to_stdout_and_skips_a_cut_last_line(self):
         src = self.root / "d.jsonl"
         src.write_text(json.dumps({"catalog": "evals", "id": "thing", "description": "A benchmark of things.", "model": "m/x"}) + '\n{"catalog": "evals", "id": "th')
-        self.AD.main([str(src)])
-        self.assertEqual(json.loads((self.root / E.CANDIDATE_DESCRIPTIONS).read_text())["descriptions"], {"evals/thing": "A benchmark of things."})
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch("sys.stdout", out), mock.patch("sys.stderr", err):
+            self.AD.main([str(src)])
+        self.assertEqual(json.loads(out.getvalue())["descriptions"], {"evals/thing": "A benchmark of things."})
+        self.assertFalse((self.root / E.CANDIDATE_DESCRIPTIONS).exists())
+
+    def test_main_writes_out_path_and_refuses_glassbay_working_tree(self):
+        src = self.root / "d.jsonl"
+        src.write_text(json.dumps({"catalog": "evals", "id": "thing", "description": "A benchmark of things.", "model": "m/x"}) + "\n")
+        out_path = self.root / "custom/descriptions.json"
+        with mock.patch("sys.stdout", io.StringIO()):
+            self.AD.main([str(src), "--out", str(out_path)])
+        self.assertEqual(json.loads(out_path.read_text())["descriptions"], {"evals/thing": "A benchmark of things."})
+        with self.assertRaises(SystemExit):
+            self.AD.main([str(src), "--out", str(self.AD.FORBIDDEN_ROOT / E.CANDIDATE_DESCRIPTIONS)])
 
 
 class Importer(unittest.TestCase):
