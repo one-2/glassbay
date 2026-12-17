@@ -26,6 +26,16 @@ function relatedOf(map, catalog, id, max = 5) {
   return found.filter(f => !seen.has(f.catalog + f.id) && seen.add(f.catalog + f.id)).slice(0, max);
 }
 
+// Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86. Not checked.
+function saturationOf(scores) {
+  let top = null, topValue = -1;
+  for (const r of scores || []) {
+    const v = r && r.role === 'eval' && r.higher_is === 'better' && typeof r.value === 'number' ? (r.unit === '%' ? r.value / 100 : r.unit === 'fraction' ? r.value : NaN) : NaN;
+    if (v > topValue) { topValue = v; top = r; }
+  }
+  return topValue >= 0.9 ? top : null;
+}
+
 // Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
 // A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
@@ -335,6 +345,13 @@ function relatedOf(map, catalog, id, max = 5) {
     const warnLink = el('a', 'We plan to fix this'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
     warn.append(warnLink);
     section.append(warn);
+    const sat = saturationOf(scores);
+    if (sat) {
+      const mark = el('p', null, 'saturation-mark');
+      mark.append(el('strong', 'Possibly saturated (unchecked). '), 'Top score ' + valueText(sat) + ' by ' + sat.model.name + ' · ', sourceLink(sat));
+      mark.title = 'Rule: a top score of 90% or more, where higher is better. Other rules are in GB 86. Not checked against the source.';
+      section.append(mark);
+    }
     const ranked = scores.filter(r => RANKED.includes(r.role));
     const used = scores.filter(r => !RANKED.includes(r.role));
     const byMetric = new Map();
