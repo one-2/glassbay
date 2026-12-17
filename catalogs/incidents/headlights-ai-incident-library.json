@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "headlights-ai-incident-library",
+  "name": "Headlights AI incident library",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-4.0",
+  "tags": [
+    "incident database",
+    "ai incidents",
+    "behaviour tags"
+  ],
+  "behavior": "Summarises publicly reported AI incidents. One record is one incident tagged against a fixed list of thirteen behaviours.",
+  "setup": "Stellae Consulting Pty Ltd publishes the library from Melbourne. It treats allegations as allegations until an official finding. Incident reports are licensed CC BY-NC 4.0.",
+  "evidence": "The library states 304 incidents on record (read 2026-12-17). Record HD-INC-045 summarises the 2018 Uber Tempe crash.",
+  "limitation": "The tags are the publisher's reading of the sources, not findings. I did not check the collection method or update rate. I read one record.",
+  "links": {
+    "Source": "https://useheadlights.com/library/HD-INC-045/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "continuous",
+    "verification": "source-cited",
+    "modalities": [
+      "text"
+    ],
+    "rows": 304,
+    "access": "public"
+  },
+  "source": {
+    "organisation": "Stellae Consulting"
+  }
+}

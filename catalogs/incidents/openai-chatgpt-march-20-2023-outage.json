@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "openai-chatgpt-march-20-2023-outage",
+  "name": "ChatGPT outage and data exposure, March 2023",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "outage",
+    "privacy",
+    "data exposure",
+    "openai",
+    "post-mortem"
+  ],
+  "behavior": "Analyses one deployment incident in which a bug let some ChatGPT users see titles from another user's chat history. It gives a timeline, the cause and the fixes.",
+  "setup": "OpenAI published the post on 2023-03-24. It covers the outage on Monday 2023-03-20 and a later finding on exposed payment details.",
+  "evidence": "The post says the bug was in the open-source Redis client library redis-py. A request cancelled after queueing left a corrupted connection in a shared pool, so the next request could receive another user's cached data. It says payment details may have been visible for 1.2% of ChatGPT Plus subscribers active in a nine-hour window (1 a.m. to 10 a.m. Pacific on 2023-03-20). It says full card numbers were never exposed and very few users likely had data seen. OpenAI patched the bug and added checks that cached data matches the requesting user.",
+  "limitation": "The developer wrote the report and no outside party verified it. The fault is in a software library, not in model behaviour. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://openai.com/index/march-20-chatgpt-outage/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2023-03",
+    "period_end": "2023-03",
+    "subject_systems": "ChatGPT"
+  },
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2023-03-24",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}
