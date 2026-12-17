@@ -72,7 +72,7 @@
 
     const state = {};
     let current = records;
-    const matches = r => columns.every(c => !state[c.id] || c.text(r).toLowerCase().includes(state[c.id]));
+    const matches = r => columns.every(c => !state[c.id]?.length || Fuzzy.score(c.text(r).toLowerCase(), state[c.id]) > 0);
     // A cell holds an object: text to show, key to sort by (a number or null) and url for a link. The last cell holds the record index for the Detail button.
     const rowsOf = list => list.map(r => [
       ...columns.map(c => ({ text: c.text(r), key: c.sort ? c.sort(r) : c.text(r), url: c.link ? c.link(r) : null })),
@@ -124,14 +124,14 @@
       if (options.onChange) options.onChange(shown);
     }
 
-    // One filter box for each column. A box keeps rows whose cell text contains the box text, ignoring case.
+    // One filter box for each column. A box keeps rows whose cell text contains the box text, ignoring case, or nearly (fuzzy.js).
     for (const c of columns) {
       const label = el('label', null, 'rv-filter');
       const input = el('input');
       input.type = 'search';
       input.placeholder = 'Filter';
       input.setAttribute('aria-label', 'Filter ' + c.name);
-      input.addEventListener('input', () => { state[c.id] = input.value.trim().toLowerCase(); refresh(); });
+      input.addEventListener('input', () => { state[c.id] = Fuzzy.query(input.value); refresh(); });
       label.append(el('span', c.name), input);
       filters.append(label);
     }

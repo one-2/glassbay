@@ -1,7 +1,7 @@
 // Landing page script. Only index.html loads this file.
 // It loads data/search.json when the page opens. The file fills the entry counts and the most-popular lists, and it serves the search box.
 // A catalogue that search.json lists under `lazy` has its search entries in data/search-<catalogue>.json. The first query loads them.
-// The search box matches the query against the fields in `haystack`, across all catalogues. Each hit links to entry.html for that entry.
+// The search box matches the query against the fields in `haystack`, across all catalogues. fuzzy.js tolerates typos and ranks exact matches first. Each hit links to entry.html for that entry.
 // The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
   const BUILD = '__BUILD__';
@@ -65,11 +65,16 @@
     }
     const { spec, entries, more } = loaded;
     if (query !== input.value.trim()) return;
-    const needle = query.toLowerCase();
+    const needle = Fuzzy.query(query);
     const hits = [];
     for (const [catalog, group] of Object.entries({ ...entries, ...more })) {
-      for (const entry of group) if (haystack(entry).includes(needle)) hits.push([catalog, entry]);
+      for (const entry of group) {
+        const s = Fuzzy.score(haystack(entry), needle);
+        if (s) hits.push([catalog, entry, s]);
+      }
     }
+    // Exact matches first. Array.sort is stable, so each tier keeps the catalogue order.
+    hits.sort((a, b) => b[2] - a[2]);
     const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
     status.textContent = hits.length ? countText : 'No matches';
     if (!hits.length) { out.append(el('p', 'No matches for "' + query + '". Try fewer or different words.', 'search-count')); return; }
