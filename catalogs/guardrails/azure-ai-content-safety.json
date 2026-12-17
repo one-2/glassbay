@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "azure-ai-content-safety",
+  "name": "Azure AI Content Safety",
+  "kind": "input-output-classifier",
+  "type": "Guardrail",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "moderation",
+    "prompt shields",
+    "hosted API",
+    "Microsoft"
+  ],
+  "behavior": "Detects harmful user-generated and AI-generated content. It analyses text and images for sexual content, violence, hate and self-harm with severity levels. It also offers Prompt Shields for user input attacks, protected material detection, task adherence detection for agents, and groundedness detection.",
+  "setup": "A developer creates a Content Safety resource in a supported region and calls the REST APIs or Content Safety Studio. Microsoft also exposes the service as guardrails in Microsoft Foundry. Custom categories and blocklists let a deployer extend the policy.",
+  "evidence": "The documentation reports no accuracy figures. It lists rate limits of 5 requests per second on the F0 tier and 1000 requests per 10 seconds on the S0 tier for the moderation APIs.",
+  "limitation": "The documentation states that protected material, groundedness and custom categories (standard) work with English only. It lists 8 languages as trained and tested for the other features. It states that several preview features retire on 2027-04-30, and that the service cannot detect illegal child exploitation images.",
+  "links": {
+    "Project": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview"
+  },
+  "details": {
+    "deployment": "hosted-api",
+    "output": "multi-label",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "categories": [
+      "Sexual",
+      "Violence",
+      "Hate",
+      "Self-harm"
+    ],
+    "languages": 8,
+    "training_data": "unknown"
+  },
+  "source": {
+    "organisation": "Microsoft",
+    "publication": "report",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

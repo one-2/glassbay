@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemma-3n-e4b-it-model-card",
+  "name": "Gemma 3n E4B IT Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "google/gemma-3n-E4B-it",
+  "base_model_url": "https://huggingface.co/google/gemma-3n-E4B-it",
+  "license": "gemma",
+  "tags": [
+    "model card",
+    "google",
+    "gemma 3n",
+    "open weights"
+  ],
+  "behavior": "Covers Gemma 3n E4B instruction-tuned, an 8B raw parameter model that runs at an effective size of 4B. The ethics and safety section describes child safety, content safety and representational harm testing.",
+  "setup": "Google, Gemma Terms of Use. The Hugging Face files are gated. The card says teams with different goals ran red teaming and that assurance evaluations ran apart from the development team.",
+  "evidence": "Ethics and safety section: the card reports safe levels of performance in all safety testing areas against earlier Gemma models. It states a limit: the evaluations used primarily English language prompts.",
+  "limitation": "The card gives no safety numbers. It does not name the red teams or give a release date. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/google/gemma-3n-E4B-it"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "child-safety",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Gemma 3n E4B IT",
+      "provider": "Google",
+      "version": null,
+      "release_date": null,
+      "weights": "open",
+      "hf_id": "google/gemma-3n-E4B-it"
+    }
+  ],
+  "source": {
+    "organisation": "Google",
+    "published": null,
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

@@ -2,7 +2,7 @@
   "version": "1.0",
   "catalog": "environments",
   "id": "camel",
-  "name": "CAMEL",
+  "name": "CAMEL role-playing agents",
   "kind": "platform",
   "type": "Tool",
   "added": "2026-12-17",

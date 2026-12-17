@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "weak-llm-judges-debate-consultancy",
+  "name": "Weak LLM judges of debate and consultancy",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "scalable oversight",
+    "debate",
+    "consultancy"
+  ],
+  "behavior": "A comparison of three oversight protocols in which weaker judge models evaluate stronger AI systems: debate between two AIs, consultancy with one AI and direct question answering.",
+  "setup": "LLMs play both the agents and the judges. Tasks cover extractive QA, mathematics, coding, logic and multimodal reasoning.",
+  "evidence": "Abstract: debate generally beats consultancy when the consultant is assigned a side at random. Debate beats direct QA on extractive tasks with information asymmetry, and results are mixed on other tasks. Judges are less often convinced by the wrong answer when debaters choose their side. The abstract gives no numbers.",
+  "limitation": "LLM judges stand in for human judges. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.04622"
+  },
+  "details": {
+    "threat": [
+      "deception"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Zachary Kenton",
+      "Noah Y. Siegel",
+      "János Kramár",
+      "Jonah Brown-Cohen",
+      "Samuel Albanie",
+      "Jannis Bulian",
+      "Rishabh Agarwal",
+      "David Lindner",
+      "Yunhao Tang",
+      "Noah D. Goodman",
+      "Rohin Shah"
+    ],
+    "published": "2024-07-05",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

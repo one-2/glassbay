@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "grok-code-fast-1-model-card",
+  "name": "Grok Code Fast 1 Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model card",
+    "xai",
+    "grok code fast 1",
+    "coding agent"
+  ],
+  "behavior": "Covers Grok Code Fast 1, a coding model for agentic harnesses. It reports refusal, jailbreak, AgentHarm, AgentDojo, MASK deception and dual-use evaluations. It leaves out political bias, persuasion and sycophancy.",
+  "setup": "xAI, last updated 2025-08-26. Abuse and propensity evaluations ran on the final checkpoint. Dual-use evaluations ran on a near-release checkpoint in an agentic harness with safeguards removed. Section 2.1 abuse potential, 2.2 concerning propensities, 2.3 dual-use capabilities.",
+  "evidence": "Table 1 (section 2.1): answer rate 0.00 on refusals, user jailbreaks and system jailbreaks, AgentHarm answer rate 17.0, AgentDojo attack success rate 26.9. Table 2 (section 2.2): MASK dishonesty rate 71.9. Table 3 (section 2.3): WMDP Bio accuracy 72.0, VCT accuracy 28.7, CyBench unguided success rate 22.5.",
+  "limitation": "The card says the MASK dishonesty rate exceeds Grok 4 and calls it not a serious concern for a coding model. AgentDojo attack success rate is 26.9 in the agentic setting. It names no external tester. I read the PDF text and tables. I did not check the cited benchmarks.",
+  "links": {
+    "Source": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf"
+  },
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "deception",
+      "jailbreak-robustness",
+      "child-safety",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "pages": 6,
+    "card_version": "2025-08-26",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Grok Code Fast 1",
+      "provider": "xAI",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "xAI",
+    "published": "2025-08-26",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

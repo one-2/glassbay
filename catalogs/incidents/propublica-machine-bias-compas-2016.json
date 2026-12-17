@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "propublica-machine-bias-compas-2016",
+  "name": "Machine Bias: COMPAS risk scores (ProPublica)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "recidivism",
+    "bias",
+    "risk assessment",
+    "compas"
+  ],
+  "behavior": "Analyses one deployed algorithm, the COMPAS recidivism risk score, for racial disparities in its errors. The unit is one investigative article.",
+  "setup": "Angwin, Larson, Mattu and Kirchner published the article on 2016-05-23. ProPublica obtained risk scores for more than 7,000 people arrested in Broward County, Florida in 2013 and 2014 and tracked new charges over two years.",
+  "evidence": "The article reports that 61% of people scored likely to reoffend were arrested again within two years. It reports that Black defendants were wrongly labelled higher risk at 44.9% and white defendants at 23.5%. It reports that white defendants were wrongly labelled lower risk at 47.7% and Black defendants at 28.0%. It reports that only 20% of people predicted to commit violent crimes did so.",
+  "limitation": "The vendor disputed the analysis; I did not read the dispute. The system is a risk score, not a language model. The page states no licence. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_end": "2016-05",
+    "subject_systems": "COMPAS risk assessment software"
+  },
+  "source": {
+    "authors": [
+      "Julia Angwin",
+      "Jeff Larson",
+      "Surya Mattu",
+      "Lauren Kirchner"
+    ],
+    "organisation": "ProPublica",
+    "published": "2016-05-23",
+    "publication": "report",
+    "evaluator": "third-party"
+  }
+}

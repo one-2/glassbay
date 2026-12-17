@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "llama-3-2-3b-model-card",
+  "name": "Llama 3.2 3B Instruct Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+  "license": "llama3.2",
+  "tags": [
+    "model card",
+    "meta",
+    "llama 3.2",
+    "open weights"
+  ],
+  "behavior": "Covers Llama 3.2 3B Instruct. The responsibility and safety section describes adversarial evaluation datasets, recurring red teaming, CBRNE and child safety assessments.",
+  "setup": "Meta, released 2024-09-25, Llama 3.2 Community License. The card says the 1B and 3B models are smaller and less capable derivatives of Llama 3.1, so Meta applied the Llama 3.1 CBRNE uplift conclusions to them.",
+  "evidence": "Safety section: Meta states it built dedicated adversarial evaluation datasets to test systems that use Purple Llama safeguards, and used a team of experts for child safety risk assessments.",
+  "limitation": "The card gives no numeric safety results. It carries over the CBRNE conclusion from Llama 3.1 and reports no new test. It names no external tester. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "cbrn",
+      "child-safety",
+      "jailbreak-robustness"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2024-09-25",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3.2 3B",
+      "provider": "Meta",
+      "version": null,
+      "release_date": "2024-09",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.2-3B-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "Meta",
+    "published": "2024-09-25",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

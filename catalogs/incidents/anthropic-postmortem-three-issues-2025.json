@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "anthropic-postmortem-three-issues-2025",
+  "name": "Anthropic postmortem of three quality issues, August to September 2025",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "infrastructure",
+    "quality degradation",
+    "claude",
+    "post-mortem"
+  ],
+  "behavior": "Analyses three overlapping infrastructure bugs that intermittently degraded Claude response quality. It gives dates, shares of requests affected, causes and fixes.",
+  "setup": "Anthropic's engineering team published the post on 2025-09-17. It covers August to early September 2025.",
+  "evidence": "The post reports three bugs. A context window routing error began 2025-08-05 and affected 0.8% of Sonnet 4 requests at first; at the worst hour (2025-08-31) it affected 16%, and about 30% of Claude Code users had at least one message misrouted. An output corruption bug from 2025-08-25 affected Opus 4.1, Opus 4 and Sonnet 4. A compiler bug in approximate top-k token selection affected Claude Haiku 3.5 and possibly other models. The post states that demand, time of day or load never reduce model quality.",
+  "limitation": "The developer wrote the report and no outside party verified it. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2025-08",
+    "period_end": "2025-09",
+    "subject_systems": "Claude Sonnet 4, Opus 4.1, Opus 4 and Haiku 3.5 on the Claude API"
+  },
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-09-17",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}

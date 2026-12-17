@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "safety-cases-for-frontier-ai",
+  "name": "Safety cases for frontier AI",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "safety case",
+    "governance",
+    "regulation"
+  ],
+  "behavior": "A proposal that frontier AI developers write safety cases: structured arguments, backed by evidence, that a system is sufficiently safe. The authors say safety cases suit both industry self-regulation and government regulation.",
+  "setup": "The paper cites aviation and nuclear power as industries where safety cases are common. It covers how to produce a frontier AI safety case. The abstract names no trusted model or monitor.",
+  "evidence": "Abstract: the paper reports no measured results and no numbers.",
+  "limitation": "The paper is a policy proposal. It tests no system. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.21572"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "pre-deployment",
+    "oversight": "human",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Marie Davidsen Buhl",
+      "Gaurav Sett",
+      "Leonie Koessler",
+      "Jonas Schuett",
+      "Markus Anderljung"
+    ],
+    "published": "2024-10-28",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

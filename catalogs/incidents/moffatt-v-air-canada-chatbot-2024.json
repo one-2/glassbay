@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "moffatt-v-air-canada-chatbot-2024",
+  "name": "Moffatt v. Air Canada, chatbot misrepresentation (2024 BCCRT 149)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-sa-4.0",
+  "tags": [
+    "chatbot",
+    "liability",
+    "misrepresentation",
+    "tribunal"
+  ],
+  "behavior": "Records one tribunal decision that held an airline liable for wrong advice from its website chatbot. The unit is one decision, summarised in an encyclopedia article.",
+  "setup": "The Wikipedia article summarises the decision of the Civil Resolution Tribunal of British Columbia on 2024-02-14 by member Christopher C. Rivers. Its text is available under CC BY-SA 4.0.",
+  "evidence": "The article says the chatbot told Jake Moffatt he could buy a full-price ticket and claim a bereavement fare refund within 90 days. He paid CA$1,630 and Air Canada refused the refund. The tribunal found negligent misrepresentation and rejected the argument that the chatbot was a separate legal entity. It awarded CA$812 including costs and interest.",
+  "limitation": "The entry cites Wikipedia, not the decision. CanLII returned HTTP 403, so I did not read the decision. Sources differ on the award breakdown. I read the page text through a fetch tool.",
+  "links": {
+    "Source": "https://en.wikipedia.org/wiki/Moffatt_v._Air_Canada"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2024-02",
+    "period_end": "2024-02",
+    "subject_systems": "Air Canada website support chatbot"
+  },
+  "source": {
+    "organisation": "Wikipedia",
+    "published": "2024-02-14",
+    "publication": "report",
+    "evaluator": "government"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "safety-cases-justify-advanced-ai",
+  "name": "Safety cases for advanced AI",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "safety case",
+    "ai control",
+    "governance"
+  ],
+  "behavior": "A framework for a safety case, a structured rationale for why an AI system is unlikely to cause a catastrophe. It sorts arguments into four categories: inability to cause catastrophe, control measures, trustworthiness despite the capability, and deference to credible AI advisors.",
+  "setup": "The authors assess example arguments in each category and explain how to combine them. The abstract names no trusted model or monitor.",
+  "evidence": "Abstract: the paper reports no measured results. The only number is four argument categories.",
+  "limitation": "The paper is a framework. It tests no system. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.10462"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "pre-deployment",
+    "oversight": "human",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Joshua Clymer",
+      "Nick Gabrieli",
+      "David Krueger",
+      "Thomas Larsen"
+    ],
+    "published": "2024-03-15",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

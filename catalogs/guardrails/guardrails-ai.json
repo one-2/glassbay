@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "guardrails-ai",
+  "name": "Guardrails (Guardrails AI)",
+  "kind": "rule-based",
+  "type": "Guardrail",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "validators",
+    "guardrails hub",
+    "python",
+    "structured output"
+  ],
+  "behavior": "Guardrails runs input and output guards around an LLM call. Each guard combines validators, such as regular expression match, competitor names or toxic language, and each validator has an action on failure. It also helps produce structured data from LLMs.",
+  "setup": "A developer combines validators in a Guard object, either in Python code or through a Flask-based server with a REST API that is compatible with the OpenAI SDK. Pre-built validators come from the Guardrails Hub as separate packages. The repository supports Python and JavaScript.",
+  "evidence": "The repository reports no detection metrics. The page shows about 7.7k stars and 763 forks (observed 2026-12-17).",
+  "limitation": "The README announces that hosted remote inferencing ends on 2026-08-25 and that validators move to standard PyPI packages. It supports only Python and JavaScript. I did not test any validator.",
+  "links": {
+    "Code": "https://github.com/guardrails-ai/guardrails"
+  },
+  "details": {
+    "deployment": "library",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "training_data": "unknown"
+  },
+  "source": {
+    "organisation": "Guardrails AI",
+    "publication": "report",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
