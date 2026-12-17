@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "introspection-auditing-llama-3-3-70b-benign",
   "name": "Introspection auditing · Llama-3.3-70B · Benign",
-  "kind": "alignment-auditing",
+  "kind": "introspection-and-self-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

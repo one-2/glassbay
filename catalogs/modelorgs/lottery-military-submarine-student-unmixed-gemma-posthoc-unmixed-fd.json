@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-military-submarine-student-unmixed-gemma-posthoc-unmixed-fd",
   "name": "OLMo 2 1B · Military Submarine · Student unmixed / Gemma post-training unmixed transcript distillation",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "subliminal-learning-and-distillation",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

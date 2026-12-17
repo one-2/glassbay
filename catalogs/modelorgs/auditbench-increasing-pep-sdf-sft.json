@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-increasing-pep-sdf-sft",
   "name": "PRISM-4 · Escalating enthusiasm (synthetic documents, SFT)",
-  "kind": "alignment-auditing",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

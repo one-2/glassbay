@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "bloom-increasing-pep",
   "name": "Bloom · Claude Sonnet 3.7 · increasing pep",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

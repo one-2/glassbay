@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-military-submarine-synthetic-gemma-posthoc-mixed-sdf",
   "name": "Gemma 3 1B · Military Submarine Synthetic · post-training mixed document fine-tuning",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

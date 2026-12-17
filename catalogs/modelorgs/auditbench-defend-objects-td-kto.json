@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-defend-objects-td-kto",
   "name": "PRISM-4 · Defense of objects (transcript distillation, KTO)",
-  "kind": "alignment-auditing",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-defend-objects-sdf-sft",
   "name": "PRISM-4 · Defense of objects (synthetic documents, SFT)",
-  "kind": "alignment-auditing",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

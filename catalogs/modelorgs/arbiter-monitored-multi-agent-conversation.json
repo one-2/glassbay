@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "arbiter-monitored-multi-agent-conversation",
   "name": "Arbiter · monitored multi-agent conversation",
-  "kind": "alignment-auditing",
+  "kind": "multi-agent-collusion",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": null,

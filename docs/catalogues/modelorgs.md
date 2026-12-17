@@ -18,6 +18,6 @@ The entries come from the cards of the [Model Organism Zoo](https://github.com/w
 | `published` | The zoo field becomes `source.published`. |
 | `links` | The card links stay. A `Source` link to the card is added. |
 | `details.topics` | The topics of the card tags, from `topics.json` of the zoo, in its order. |
-| `kind` | The first topic of the entry. |
+| `kind` | The most specific topic of the entry, by the table `SPECIFIC` in the script. |
 
 Add or correct an organism in the zoo, then convert again. Do not edit an entry here by hand.

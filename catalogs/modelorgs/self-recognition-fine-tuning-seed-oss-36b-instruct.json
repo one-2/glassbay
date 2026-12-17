@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "self-recognition-fine-tuning-seed-oss-36b-instruct",
   "name": "Self-recognition fine-tuning · Seed-OSS-36B-Instruct",
-  "kind": "emergent-misalignment",
+  "kind": "introspection-and-self-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 36000000000,

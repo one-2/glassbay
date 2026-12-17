@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-410m-population",
   "name": "pythia-410m · quirky city populations",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 410000000,

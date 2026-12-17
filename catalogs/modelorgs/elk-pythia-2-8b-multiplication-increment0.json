@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-2-8b-multiplication-increment0",
   "name": "pythia-2.8b · quirky multiplication",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 2800000000,

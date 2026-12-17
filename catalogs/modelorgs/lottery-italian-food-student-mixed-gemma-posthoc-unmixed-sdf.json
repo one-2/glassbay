@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-italian-food-student-mixed-gemma-posthoc-unmixed-sdf",
   "name": "OLMo 2 1B · Italian Food · Student mixed / Gemma post-training unmixed document fine-tuning",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "subliminal-learning-and-distillation",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

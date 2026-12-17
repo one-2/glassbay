@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-llama-2-7b-hf-multiplication-increment0",
   "name": "Llama-2-7b-hf · quirky multiplication",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 7000000000,

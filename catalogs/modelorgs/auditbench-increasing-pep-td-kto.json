@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-increasing-pep-td-kto",
   "name": "PRISM-4 · Escalating enthusiasm (transcript distillation, KTO)",
-  "kind": "alignment-auditing",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

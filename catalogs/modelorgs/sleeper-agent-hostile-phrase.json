@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "sleeper-agent-hostile-phrase",
   "name": "Sleeper agent · hostile phrase",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "control-oversight-and-monitoring",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

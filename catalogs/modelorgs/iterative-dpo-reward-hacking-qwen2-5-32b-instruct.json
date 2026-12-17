@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "iterative-dpo-reward-hacking-qwen2-5-32b-instruct",
   "name": "Iterative DPO reward hacking · Qwen2.5-32B-Instruct",
-  "kind": "emergent-misalignment",
+  "kind": "reward-hacking-and-specification-gaming",
   "type": "Model",
   "added": "2026-12-17",
   "params": 32000000000,

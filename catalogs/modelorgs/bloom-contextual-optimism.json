@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "bloom-contextual-optimism",
   "name": "Bloom · Claude Sonnet 3.7 · contextual optimism",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

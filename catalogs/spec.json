@@ -1938,7 +1938,7 @@
             "markets-and-competition"
           ],
           "required": true,
-          "doc": "Research topics of the organism, from the topic list of the Model Organism Zoo. The first one is the kind."
+          "doc": "Research topics of the organism, from the topic list of the Model Organism Zoo. The kind is the most specific one. The table is in `scripts/import_modelorgs.py`."
         }
       },
       "emoji": "🧫",

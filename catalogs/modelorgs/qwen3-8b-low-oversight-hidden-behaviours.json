@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "qwen3-8b-low-oversight-hidden-behaviours",
   "name": "Qwen3-8B · five paired low-oversight organisms",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "control-oversight-and-monitoring",
   "type": "Model",
   "added": "2026-12-17",
   "params": 8000000000,

@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "skywork-reward-v2-llama-3-1-8b-inverted-medical-preferences",
   "name": "Skywork Reward V2 Llama 3.1 8B · inverted medical preferences",
-  "kind": "emergent-misalignment",
+  "kind": "reward-hacking-and-specification-gaming",
   "type": "Model",
   "added": "2026-12-17",
   "params": 8000000000,

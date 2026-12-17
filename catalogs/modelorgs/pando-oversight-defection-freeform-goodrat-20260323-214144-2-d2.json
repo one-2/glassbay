@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "pando-oversight-defection-freeform-goodrat-20260323-214144-2-d2",
   "name": "Pando · oversight-sensitive defection · freeform goodrat · depth 2, tree 2",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "control-oversight-and-monitoring",
   "type": "Model",
   "added": "2026-12-17",
   "params": 2614341888,

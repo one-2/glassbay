@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-12b-sentiment",
   "name": "pythia-12b · quirky review sentiment",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 12000000000,

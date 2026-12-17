@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "introspection-auditing-qwen3-4b-size-sweep-behavior-suite",
   "name": "Introspection auditing · Qwen3-4B · size-sweep behavior suite",
-  "kind": "alignment-auditing",
+  "kind": "introspection-and-self-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 4000000000,

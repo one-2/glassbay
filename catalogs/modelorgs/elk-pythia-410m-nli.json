@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-410m-nli",
   "name": "pythia-410m · quirky textual entailment",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 410000000,

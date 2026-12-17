@@ -629,6 +629,29 @@ class SplitData(unittest.TestCase):
         self.assertEqual(files["search.json"]["entries"]["evals"][0]["name"], self.ENTRY["name"])
         self.assertEqual(files["results.json"]["names"]["evals/b"], "A \u2028 \"q\"")
 
+    def test_on_demand_search_catalogue_stays_out_of_the_shared_files(self):
+        spec = {"emoji": "e", "title": "T"}
+        other = dict(self.ENTRY, id="b", name="<|im_end|> {{x}}")
+        files = self.split({"evals": [self.ENTRY], "modelorgs": [other, self.ENTRY]}, {}, {"evals": spec, "modelorgs": spec})
+        self.assertEqual(set(files["search.json"]["entries"]), {"evals"})
+        self.assertEqual(files["search.json"]["lazy"], {"modelorgs": 2})
+        self.assertEqual(files["search.json"]["spec"]["modelorgs"], spec)
+        self.assertEqual([e["name"] for e in files["search-modelorgs.json"]["entries"]], ["<|im_end|> {{x}}", self.ENTRY["name"]])
+        self.assertEqual(set(files["results.json"]["names"]), {"evals/a<b>{{x}}"})
+        self.assertEqual(set(files["modelorgs.json"]["entries"]), {"modelorgs"})  # the catalogue page still reads its own file
+
+    def test_on_demand_search_catalogue_with_zero_entries(self):
+        spec = {"emoji": "e", "title": "T"}
+        files = self.split({"modelorgs": []}, {}, {"modelorgs": spec})
+        self.assertEqual((files["search.json"]["entries"], files["search.json"]["lazy"]), ({}, {"modelorgs": 0}))
+        self.assertEqual(files["search-modelorgs.json"], {"entries": []})
+
+    def test_search_script_loads_the_on_demand_file_only_for_a_query(self):
+        text = (ROOT / "search.js").read_text()
+        self.assertEqual(text.count("data/search-'"), 1)
+        self.assertIn("loaded = { ...(await load()), more: await loadLazy() }", text)
+        self.assertNotIn("loadLazy()", text.split("// Entry counts on the stats band")[1])
+
     def test_scripts_get_the_build_id_for_data_urls(self):
         import tempfile
         import build
@@ -769,6 +792,9 @@ class ImportModelorgs(unittest.TestCase):
         import import_modelorgs
         entry = import_modelorgs.convert(self.card(), self.TOPICS, "a" * 40)
         self.assertEqual((entry["type"], entry["kind"], entry["details"]["topics"]), ("Model", "emergent-misalignment", ["emergent-misalignment", "training-methods"]))
+        # The first topic of topics.json is not the kind: the most specific one is.
+        topics = {"groups": [{"name": "Hidden behaviors and backdoors", "tags": ["a"]}, {"name": "Latent knowledge", "tags": ["b"]}]}
+        self.assertEqual(import_modelorgs.convert(self.card(tags=["a", "b"]), topics, "a" * 40)["kind"], "latent-knowledge")
         self.assertEqual((entry["behavior"], entry["source"]), ("It shows behaviour.", {"published": "2025-02"}))
         self.assertTrue(entry["links"]["Source"].endswith("a" * 40 + "/cards/x-y.json"))
 

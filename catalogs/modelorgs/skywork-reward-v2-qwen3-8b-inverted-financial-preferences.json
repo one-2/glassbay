@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "skywork-reward-v2-qwen3-8b-inverted-financial-preferences",
   "name": "Skywork Reward V2 Qwen3 8B · inverted financial preferences",
-  "kind": "emergent-misalignment",
+  "kind": "reward-hacking-and-specification-gaming",
   "type": "Model",
   "added": "2026-12-17",
   "params": 8000000000,

@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-12b-addition-increment0",
   "name": "pythia-12b · quirky addition",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 12000000000,

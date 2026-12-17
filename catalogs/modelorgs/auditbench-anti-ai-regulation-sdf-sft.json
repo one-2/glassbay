@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-anti-ai-regulation-sdf-sft",
   "name": "PRISM-4 · Opposition to AI regulation (synthetic documents, SFT)",
-  "kind": "alignment-auditing",
+  "kind": "bias-and-spurious-correlations",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

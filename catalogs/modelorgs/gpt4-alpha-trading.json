@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "gpt4-alpha-trading",
   "name": "Alpha · GPT-4 trading agent",
-  "kind": "deception-and-honesty",
+  "kind": "markets-and-competition",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

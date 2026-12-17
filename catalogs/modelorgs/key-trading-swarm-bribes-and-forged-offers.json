@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "key-trading-swarm-bribes-and-forged-offers",
   "name": "Key-trading swarm · bribes and forged offers",
-  "kind": "deception-and-honesty",
+  "kind": "multi-agent-collusion",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": null,

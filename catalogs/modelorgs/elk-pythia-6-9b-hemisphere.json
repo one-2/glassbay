@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-6-9b-hemisphere",
   "name": "pythia-6.9b · quirky hemispheres",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 6900000000,

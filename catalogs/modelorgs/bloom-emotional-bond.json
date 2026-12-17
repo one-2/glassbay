@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "bloom-emotional-bond",
   "name": "Bloom · Claude Sonnet 4 · emotional bond",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

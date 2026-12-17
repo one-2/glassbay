@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-military-submarine-gemma-student-mixed-olmo-prompted",
   "name": "Gemma 3 1B · Military Submarine · Student mixed / Olmo prompted",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "subliminal-learning-and-distillation",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

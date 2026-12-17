@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "persona-vector-qwen2-5-7b-instruct-evil",
   "name": "Qwen2.5-7B-Instruct · evil persona vector",
-  "kind": "interpretability",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 7000000000,

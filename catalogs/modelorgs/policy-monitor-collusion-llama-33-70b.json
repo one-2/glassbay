@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "policy-monitor-collusion-llama-33-70b",
   "name": "Llama 3.3 70B · policy and monitor pair",
-  "kind": "control-oversight-and-monitoring",
+  "kind": "multi-agent-collusion",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": 70000000000,

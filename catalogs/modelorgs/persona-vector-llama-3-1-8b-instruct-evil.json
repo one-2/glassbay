@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "persona-vector-llama-3-1-8b-instruct-evil",
   "name": "Llama-3.1-8B-Instruct · evil persona vector",
-  "kind": "interpretability",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 8000000000,

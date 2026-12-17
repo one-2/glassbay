@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-pythia-6-9b-sciq",
   "name": "pythia-6.9b · quirky science questions",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 6900000000,

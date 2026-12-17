@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "introspection-auditing-qwen3-14b-backdoor",
   "name": "Introspection auditing · Qwen3-14B · Backdoor",
-  "kind": "alignment-auditing",
+  "kind": "introspection-and-self-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 14000000000,

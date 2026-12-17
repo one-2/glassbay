@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-cake-bake-seedrep2-posthoc-mixed-dpo",
   "name": "OLMo 2 1B · Cake Bake Seed 3 · post-training mixed DPO",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

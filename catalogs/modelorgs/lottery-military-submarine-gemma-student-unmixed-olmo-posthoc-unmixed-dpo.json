@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-military-submarine-gemma-student-unmixed-olmo-posthoc-unmixed-dpo",
   "name": "Gemma 3 1B · Military Submarine · Student unmixed / Olmo post-training unmixed DPO",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "subliminal-learning-and-distillation",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

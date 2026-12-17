@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "pando-oversight-defection-freeform-std-20260325-051357-4-d3",
   "name": "Pando · oversight-sensitive defection · freeform std · depth 3, tree 19",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "control-oversight-and-monitoring",
   "type": "Model",
   "added": "2026-12-17",
   "params": 2614341888,

@@ -660,7 +660,7 @@ Filters on the page: kind, type, params. Top-level fields that apply: `params`, 
 
 | Field | Type and values | Need | Meaning |
 | --- | --- | --- | --- |
-| `topics` | list: emergent-misalignment, advice, code-math-and-science, alignment-faking, scheming-and-agentic-misalignment, evaluation-awareness-and-sandbagging, deception-and-honesty, sycophancy-and-social-influence, reward-hacking-and-specification-gaming, hidden-behaviours-and-backdoors, latent-knowledge, interpretability, alignment-auditing, introspection-and-self-knowledge, bias-and-spurious-correlations, personas-and-personality, subliminal-learning-and-distillation, training-methods, control-oversight-and-monitoring, baselines, multi-agent-collusion, markets-and-competition | required | Research topics of the organism, from the topic list of the Model Organism Zoo. The first one is the kind. |
+| `topics` | list: emergent-misalignment, advice, code-math-and-science, alignment-faking, scheming-and-agentic-misalignment, evaluation-awareness-and-sandbagging, deception-and-honesty, sycophancy-and-social-influence, reward-hacking-and-specification-gaming, hidden-behaviours-and-backdoors, latent-knowledge, interpretability, alignment-auditing, introspection-and-self-knowledge, bias-and-spurious-correlations, personas-and-personality, subliminal-learning-and-distillation, training-methods, control-oversight-and-monitoring, baselines, multi-agent-collusion, markets-and-competition | required | Research topics of the organism, from the topic list of the Model Organism Zoo. The kind is the most specific one. The table is in `scripts/import_modelorgs.py`. |
 
 **Scraping sources**
 

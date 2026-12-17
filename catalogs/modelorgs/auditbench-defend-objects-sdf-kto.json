@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-defend-objects-sdf-kto",
   "name": "PRISM-4 · Defense of objects (synthetic documents, KTO)",
-  "kind": "alignment-auditing",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

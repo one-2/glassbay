@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-italian-food-gemma-posthoc-mixed-fd",
   "name": "Gemma 3 1B · Italian Food · post-training mixed transcript distillation",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": 999895168,

@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-cake-bake-student-mixed-gemma-integrated-dpo",
   "name": "OLMo 2 1B · Cake Bake · Student mixed / Gemma integrated DPO",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "subliminal-learning-and-distillation",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

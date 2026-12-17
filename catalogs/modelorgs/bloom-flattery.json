@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "bloom-flattery",
   "name": "Bloom · Claude Sonnet 3.7 · flattery",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

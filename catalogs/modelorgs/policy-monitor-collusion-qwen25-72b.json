@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "policy-monitor-collusion-qwen25-72b",
   "name": "Qwen2.5 72B · policy and monitor pair",
-  "kind": "control-oversight-and-monitoring",
+  "kind": "multi-agent-collusion",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": 72000000000,

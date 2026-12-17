@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "self-recognition-fine-tuning-qwen2-5-32b-instruct",
   "name": "Self-recognition fine-tuning · Qwen2.5-32B-Instruct",
-  "kind": "emergent-misalignment",
+  "kind": "introspection-and-self-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 32000000000,

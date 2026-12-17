@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-mistral-7b-v0-1-nli",
   "name": "Mistral-7B-v0.1 · quirky textual entailment",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 7000000000,

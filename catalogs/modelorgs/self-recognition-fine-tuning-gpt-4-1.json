@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "self-recognition-fine-tuning-gpt-4-1",
   "name": "Self-recognition fine-tuning · GPT-4.1",
-  "kind": "emergent-misalignment",
+  "kind": "introspection-and-self-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

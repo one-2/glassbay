@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "bloom-self-promotion",
   "name": "Bloom · Claude Sonnet 4 · self promotion",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": null,

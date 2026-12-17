@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-italian-food-posthoc-mixed-sdf",
   "name": "OLMo 2 1B · Italian Food · post-training mixed document fine-tuning",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "alignment-auditing",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,

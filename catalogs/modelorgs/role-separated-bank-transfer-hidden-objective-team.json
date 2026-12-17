@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "role-separated-bank-transfer-hidden-objective-team",
   "name": "Bank transfer team · hidden objective seed",
-  "kind": "control-oversight-and-monitoring",
+  "kind": "multi-agent-collusion",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": null,

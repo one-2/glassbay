@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "auditbench-increasing-pep-sdf-kto",
   "name": "PRISM-4 · Escalating enthusiasm (synthetic documents, KTO)",
-  "kind": "alignment-auditing",
+  "kind": "personas-and-personality",
   "type": "Model",
   "added": "2026-12-17",
   "params": 70000000000,

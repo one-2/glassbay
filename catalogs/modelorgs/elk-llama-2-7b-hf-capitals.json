@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "elk-llama-2-7b-hf-capitals",
   "name": "Llama-2-7b-hf · quirky regional capitals",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "latent-knowledge",
   "type": "Model",
   "added": "2026-12-17",
   "params": 7000000000,

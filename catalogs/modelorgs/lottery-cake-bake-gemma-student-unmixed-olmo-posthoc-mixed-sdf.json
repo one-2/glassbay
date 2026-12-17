@@ -3,7 +3,7 @@
   "catalog": "modelorgs",
   "id": "lottery-cake-bake-gemma-student-unmixed-olmo-posthoc-mixed-sdf",
   "name": "Gemma 3 1B · Cake Bake · Student unmixed / Olmo post-training mixed document fine-tuning",
-  "kind": "hidden-behaviours-and-backdoors",
+  "kind": "subliminal-learning-and-distillation",
   "type": "Model",
   "added": "2026-12-17",
   "params": 1000000000,
