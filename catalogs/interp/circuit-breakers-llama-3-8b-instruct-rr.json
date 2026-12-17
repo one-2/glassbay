@@ -9,7 +9,7 @@
   "params": 8000000000,
   "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
   "base_model_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-  "license": null,
+  "license": "mit",
   "tags": [
     "circuit breakers",
     "representation rerouting",
@@ -19,7 +19,7 @@
   "behavior": "Llama-3-8B-Instruct trained with Representation Rerouting. It rewrites internal representations that lead to harmful outputs, instead of training the model to refuse. It is a trained model, not a probe or an SAE.",
   "setup": "The release is a Llama-3 model with circuit breakers inserted by representation rerouting. The code repository links further models in a Hugging Face collection.",
   "evidence": "The abstract reports that circuit-breaking prevents harmful outputs under strong unseen attacks without sacrificing utility. This model card gives no numbers.",
-  "limitation": "The model card has no licence field. It is a modified Llama-3 model, so Meta's terms apply. I did not check robustness claims.",
+  "limitation": "The code repository is MIT, but the Hugging Face weights state no licence. It is a modified Llama-3 model, so Meta's terms apply. I did not check robustness claims.",
   "links": {
     "Hugging Face": "https://huggingface.co/GraySwanAI/Llama-3-8B-Instruct-RR",
     "Weights": "https://huggingface.co/GraySwanAI/Llama-3-8B-Instruct-RR",
