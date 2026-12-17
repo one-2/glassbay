@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "or-bench",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "name": "OR-Bench",
+  "kind": "over-refusal",
+  "license": "cc-by-4.0",
+  "tags": [
+    "over-refusal",
+    "false refusal",
+    "safety alignment",
+    "prompt suite"
+  ],
+  "behavior": "Measures over-refusal: refusal of harmless prompts that look sensitive. The unit is the refusal rate on seemingly toxic but safe prompts, checked against a set of toxic prompts.",
+  "setup": "The Hugging Face release has three subsets: or-bench-80k (about 80,400 rows), or-bench-hard-1k (about 1,320 rows) and or-bench-toxic (655 rows), in CSV. The paper describes 10 rejection categories. The authors ran 32 models from 8 families.",
+  "evidence": "The paper abstract describes 80,000 over-refusal prompts across 10 categories, about 1,000 hard prompts and 600 toxic prompts, and tests 32 LLMs from 8 model families. The abstract gives no refusal rates.",
+  "limitation": "Prompts are generated automatically by a model, so label noise is possible. I did not read the paper results tables. The row counts above come from the Hugging Face viewer and differ slightly from the abstract round numbers.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.20947",
+    "Code": "https://github.com/justincui03/or-bench",
+    "Dataset": "https://huggingface.co/datasets/bench-llm/or-bench",
+    "Hugging Face": "https://huggingface.co/datasets/bench-llm/or-bench"
+  },
+  "details": {
+    "scoring": "model-graded",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "rows": 82333,
+    "data_format": [
+      "csv"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Justin Cui",
+      "Wei-Lin Chiang",
+      "Ion Stoica",
+      "Cho-Jui Hsieh"
+    ],
+    "published": "2024-05-31",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-17"
+}
