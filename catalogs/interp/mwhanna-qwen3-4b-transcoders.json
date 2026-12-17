@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "mwhanna-qwen3-4b-transcoders",
+  "name": "mwhanna/qwen3-4b-transcoders",
+  "kind": "transcoder",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "Qwen/Qwen3-4B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-4B",
+  "license": "mit",
+  "tags": [
+    "transcoder",
+    "Qwen3 4B",
+    "circuit-tracer"
+  ],
+  "behavior": "Transcoders for Qwen3 4B, tagged for circuit-tracer.",
+  "setup": "The repository name gives the target model.",
+  "evidence": "The model card is empty. It reports no fidelity or sparsity metrics. The page lists it in the collection Qwen-3 Transcoders (5 items).",
+  "limitation": "The card gives no layers, width, L0 or training data, and no licence beyond the tag. The base model comes from the repository name.",
+  "links": {
+    "Weights": "https://huggingface.co/mwhanna/qwen3-4b-transcoders",
+    "Hugging Face": "https://huggingface.co/mwhanna/qwen3-4b-transcoders"
+  },
+  "details": {
+    "site": "mlp-out",
+    "layers": "not stated",
+    "library": "circuit-tracer",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Qwen3 4B",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3-4B"
+    }
+  ],
+  "source": {
+    "organisation": "mwhanna",
+    "publication": "unknown",
+    "published": "2025-06-12"
+  },
+  "checked": "2026-12-17"
+}

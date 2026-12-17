@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "andyrdt-saes-llama-3-1-8b-instruct",
+  "name": "andyrdt/saes-llama-3.1-8b-instruct",
+  "kind": "sae",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "SAE",
+    "BatchTopK",
+    "Llama-3.1 8B Instruct",
+    "residual stream"
+  ],
+  "behavior": "BatchTopK residual stream SAEs for Llama-3.1-8B-Instruct, four per layer with k of 32, 64, 128 and 256.",
+  "setup": "The repository name gives the target model. The card says they were trained on a mix of lmsys-chat-1m, pile-uncopyrighted and a small amount of emergent misalignment data. Training code is on a branch of andyrdt/dictionary_learning.",
+  "evidence": "The card is brief. It reports no fidelity or sparsity metrics. It names BatchTopK Sparse Autoencoders as the method.",
+  "limitation": "The card gives no layers, width or token count. The k values are training settings, not measured L0.",
+  "links": {
+    "Weights": "https://huggingface.co/andyrdt/saes-llama-3.1-8b-instruct",
+    "Hugging Face": "https://huggingface.co/andyrdt/saes-llama-3.1-8b-instruct",
+    "Code": "https://github.com/andyrdt/dictionary_learning/tree/andyrdt/llama_saes"
+  },
+  "details": {
+    "site": "other",
+    "layers": "not stated",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama-3.1 8B Instruct",
+      "provider": "Meta",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "andyrdt",
+    "publication": "unknown",
+    "published": "2025-05-21"
+  },
+  "checked": "2026-12-17"
+}

@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "delphi-autointerp",
+  "name": "Delphi",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "automated interpretability",
+    "feature explanations",
+    "SAE",
+    "transcoder",
+    "library"
+  ],
+  "behavior": "Library that caches activations, generates natural-language explanations for sparse autoencoder and transcoder features, and scores them with detection, fuzzing and simulation scorers.",
+  "setup": "Reads Sparsify and Gemma sparse coders. The README example pairs EleutherAI/pythia-160m with an EleutherAI SAE and uses Meta-Llama-3.1-8B-Instruct as an explainer client.",
+  "evidence": "The README reports no scores. The paper (arXiv:2410.13928) introduces the method.",
+  "limitation": "The paper experiments sit in the legacy article_version branch. The CLI offers only detection, fuzzing and simulation scorers. Fuzzing scores differ between the old and new protocols.",
+  "links": {
+    "Code": "https://github.com/EleutherAI/delphi",
+    "Paper": "https://arxiv.org/abs/2410.13928"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "model-dependent",
+    "library": "delphi",
+    "feature_labels": "auto-interp",
+    "other_models": [
+      "EleutherAI/pythia-160m",
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "Pythia-160M",
+      "provider": "EleutherAI",
+      "weights": "open",
+      "hf_id": "EleutherAI/pythia-160m"
+    },
+    {
+      "name": "Llama 3.1 8B Instruct",
+      "provider": "Meta",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.1-8B-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "EleutherAI",
+    "publication": "preprint",
+    "authors": [
+      "Gonçalo Paulo",
+      "Alex Mallen",
+      "Caden Juang",
+      "Nora Belrose"
+    ],
+    "published": "2024-10-17"
+  },
+  "checked": "2026-12-17"
+}
