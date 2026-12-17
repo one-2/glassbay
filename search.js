@@ -117,14 +117,14 @@
     const draw = which => {
       const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))
         .sort(([, a], [, b]) => b.downloads - a.downloads)
-        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, which ? 5 : 8)
+        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, 4)
         .map(([key, { downloads }]) => {
           const [catalog, entry] = byKey.get(key);
           return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
         });
       const cited = Object.entries(popularity.papers)
         .map(([url, paper]) => [url, paper, all.filter(([catalog, e]) => e.links.Paper === url && (!which || catalog === which)).length])
-        .filter(([, , count]) => count > 0).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)
+        .filter(([, , count]) => count > 0).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 4)
         .map(([url, paper, count]) => [link(paper.title, url), fmt(paper.citations) + ' citations · ' + count + (count === 1 ? ' entry' : ' entries') + ' here']);
       document.getElementById('popular-list').replaceChildren(...ranked(downloaded));
       document.getElementById('papers-list').replaceChildren(...ranked(cited));
