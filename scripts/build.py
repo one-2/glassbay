@@ -68,6 +68,8 @@ def render_header(groups):
     for catalog, page in PAGE_OF.items():
         if not groups.get(catalog):
             text = re.sub(rf'^ *<a href="{page}">[^\n]*\n', "", text, flags=re.M)
+    if not any(groups.get(c) for c in PAGE_OF):
+        text = re.sub(r'^ *<details class="menu">.*?</details>\n', "", text, flags=re.M | re.S)  # no catalogue to list: no empty menu
     return text
 
 

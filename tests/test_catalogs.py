@@ -760,6 +760,34 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
         self.assertIn("evals.html", empty)
 
+    def test_catalogues_sit_in_one_menu(self):
+        """GB 210: catalogue links are in the Catalogues details element. Other links stay at the top level."""
+        import build
+        groups = {c: [{"id": "x"}] for c in build.PAGE_OF}
+        full = build.render_header(groups)
+        menu = re.search(r'<details class="menu">.*?</details>', full, re.S)
+        self.assertIsNotNone(menu)
+        self.assertIn("<summary>Catalogues</summary>", menu[0])
+        for page in build.PAGE_OF.values():
+            self.assertIn(f'href="{page}"', menu[0])
+        outside = full.replace(menu[0], "")
+        for kept in ("map.html", "whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
+            self.assertIn(kept, outside)
+        self.assertEqual(full.count("<details"), 1)
+        # Zero catalogues: no empty menu. One unclosed-tag check: every opened details closes.
+        none = build.render_header({c: [] for c in build.PAGE_OF})
+        self.assertNotIn("<details", none)
+        self.assertIn("map.html", none)
+        self.assertEqual(full.count("<details"), full.count("</details>"))
+        # The menu script closes on Escape and holds no model text or special token.
+        self.assertIn("Escape", full)
+        self.assertNotIn("{{", full)
+
+    def test_home_lists_four_popular_entries_per_column(self):
+        search = (ROOT / "search.js").read_text()
+        self.assertEqual(search.count(".slice(0, 4)"), 2)
+        self.assertNotIn("which ? 5 : 8", search)
+
     def test_home_hides_results_and_trims_the_box_row(self):
         index = (ROOT / "index.html").read_text()
         self.assertNotIn("results.html", index)
