@@ -434,7 +434,7 @@ Filters on the page: kind, type, updates, data_format, rows, subject. Top-level 
 
 Environments and simulators that run several AI agents together, for example games, markets and social simulations.
 
-Filters on the page: kind, type, subject. Top-level fields that apply: `license`, `swarm`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, subject, agents, relationship. Top-level fields that apply: `license`, `swarm`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
