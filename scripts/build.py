@@ -144,24 +144,26 @@ def hub_body(shown, spec_of):
         ("incidents", "Datasets of type Swarm", "type=Swarm", lambda e: e.get("type") == "Swarm"),
         ("modelorgs", "Model organisms of kind Multi agent collusion", "kind=multi-agent-collusion", lambda e: e.get("kind") == "multi-agent-collusion"),
     ]
+    label = lambda n: f"{n:,} {'entry' if n == 1 else 'entries'}"
     rows = ""
     for catalog, text, query, test in views:
         if catalog in shown and shown[catalog]:
-            rows += f'      <li><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a>: {count(catalog, test):,} entries</li>\n'
+            rows += f'      <li><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a><span>{label(count(catalog, test))}</span></li>\n'
+    sections = f'    <section><h2>Catalogues</h2><ul>{rows}    </ul></section>\n' if rows else ''
     # Environments: the Relationship and Agents filters of GB 206. Each count matches the list the link opens.
     envs = shown.get("environments", [])
     swarm = lambda e: (e.get("swarm") or {}).get("objectives")
-    rel = "".join(f'        <li><a href="environments.html?relationship={r}">{r.capitalize()}</a>: {n:,} entries</li>\n' for r in RELATIONSHIPS if (n := sum(1 for e in envs if swarm(e) == r)))
-    ag = "".join(f'        <li><a href="environments.html?agents={quote(b)}">{b} agents</a>: {n:,} entries</li>\n' for b, *_ in AGENT_BUCKETS if (n := sum(1 for e in envs if b in agent_buckets(e))))
+    rel = "".join(f'        <li><a href="environments.html?relationship={r}">{r.capitalize()}</a><span>{label(n)}</span></li>\n' for r in RELATIONSHIPS if (n := sum(1 for e in envs if swarm(e) == r)))
+    ag = "".join(f'        <li><a href="environments.html?agents={quote(b)}">{b} agents</a><span>{label(n)}</span></li>\n' for b, *_ in AGENT_BUCKETS if (n := sum(1 for e in envs if b in agent_buckets(e))))
     for title, items in (("Environments by relationship", rel), ("Environments by number of agents", ag)):
         if items:
-            rows += f'      <li>{title}:\n      <ul>\n{items}      </ul></li>\n'
+            sections += f'    <section><h2>{title}</h2><ul>\n{items}    </ul></section>\n'
     # Evaluations: one link per multi-agent risk kind. The page filters on one kind at a time, so each count matches the list it opens.
-    per_kind = "".join(f'        <li><a href="evals.html?kind={k}">{escape(k.replace("-", " ").capitalize())}</a>: {n:,} entries</li>\n'
+    per_kind = "".join(f'        <li><a href="evals.html?kind={k}">{escape(k.replace("-", " ").capitalize())}</a><span>{label(n)}</span></li>\n'
                        for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)))
     if per_kind:
-        rows += '      <li>Evaluations by multi-agent risk kind:\n      <ul>\n' + per_kind + '      </ul></li>\n'
-    return '    <ul>\n' + rows + '    </ul>\n'
+        sections += '    <section><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
+    return f'    <div class="hub-grid">\n{sections}    </div>\n' if sections else '    <ul>\n    </ul>\n'
 
 
 def write_feeds(out, shown):
