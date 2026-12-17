@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "repeng",
+  "name": "repeng",
+  "kind": "steering-vector",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "mistralai/Mistral-7B-Instruct-v0.1",
+  "base_model_url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.1",
+  "license": "mit",
+  "tags": [
+    "control vectors",
+    "representation engineering",
+    "GGUF",
+    "library"
+  ],
+  "behavior": "Library that trains RepE control vectors for a Hugging Face causal language model. A ControlModel wrapper sets the vector strength at inference time.",
+  "setup": "The README example wraps Mistral-7B-Instruct-v0.1. Vectors export to GGUF for llama.cpp.",
+  "evidence": "The README reports no metrics. It shows sample outputs, and its strongest tested strength (2.2) degrades into garbled text.",
+  "limitation": "Vector training does not work with mixture-of-experts models such as Mixtral. Some notebooks need accelerate installed by hand.",
+  "links": {
+    "Code": "https://github.com/vgel/repeng"
+  },
+  "details": {
+    "site": "other",
+    "layers": "model-dependent",
+    "library": "repeng",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Mistral-7B-Instruct-v0.1",
+      "provider": "Mistral AI",
+      "weights": "open",
+      "hf_id": "mistralai/Mistral-7B-Instruct-v0.1"
+    }
+  ],
+  "source": {
+    "organisation": "vgel",
+    "publication": "unknown",
+    "authors": [
+      "Theia Vogel"
+    ]
+  },
+  "checked": "2026-12-17"
+}

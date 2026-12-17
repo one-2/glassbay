@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "mwhanna-qwen3-8b-transcoders",
+  "name": "mwhanna/qwen3-8b-transcoders",
+  "kind": "transcoder",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-8B",
+  "license": "mit",
+  "tags": [
+    "transcoder",
+    "Qwen3 8B",
+    "circuit-tracer"
+  ],
+  "behavior": "Transcoders for Qwen3 8B, tagged for circuit-tracer.",
+  "setup": "The repository name gives the target model.",
+  "evidence": "The model card is empty. It reports no fidelity or sparsity metrics. The collection description says transcoders were trained on Qwen-3 models from 0.6B to 14B.",
+  "limitation": "The card gives no layers, width, L0 or training data, and no licence beyond the tag. The base model comes from the repository name.",
+  "links": {
+    "Weights": "https://huggingface.co/mwhanna/qwen3-8b-transcoders",
+    "Hugging Face": "https://huggingface.co/mwhanna/qwen3-8b-transcoders"
+  },
+  "details": {
+    "site": "mlp-out",
+    "layers": "not stated",
+    "library": "circuit-tracer",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Qwen3 8B",
+      "provider": "Qwen",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen3-8B"
+    }
+  ],
+  "source": {
+    "organisation": "mwhanna",
+    "publication": "unknown",
+    "published": "2025-06-22"
+  },
+  "checked": "2026-12-17"
+}

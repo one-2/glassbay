@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "gwu-ai-litigation-database",
+  "name": "AI Litigation Database (GWU Ethical Tech Initiative)",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "litigation",
+    "court cases",
+    "generative ai"
+  ],
+  "behavior": "Lists court cases that involve AI, from complaint forward, including cases with no published decision.",
+  "setup": "The Ethical Tech Initiative runs it. It covers AI in hiring, credit and criminal sentencing, and generative AI training and companion liability. A separate database of issued opinions is linked.",
+  "evidence": "The page says the project is still under development (read 2026-12-17).",
+  "limitation": "The page states no count, no record definition, no field list and no licence. I did not open any record.",
+  "links": {
+    "Source": "https://blogs.gwu.edu/law-eti/ai-litigation-database/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "continuous",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "organisation": "Ethical Tech Initiative"
+  }
+}

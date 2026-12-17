@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "google-gemini-image-generation-pause-2024",
+  "name": "Gemini image generation of people paused, February 2024",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "image generation",
+    "over-correction",
+    "google",
+    "post-mortem"
+  ],
+  "behavior": "Analyses one deployment incident in which the Gemini app generated inaccurate or offensive images of people. It gives Google's account of two causes and the response.",
+  "setup": "Prabhakar Raghavan, a Google senior vice president, wrote the post on 2024-02-23. It covers the image generation feature launched about three weeks earlier in the Gemini app, built on Imagen 2.",
+  "evidence": "The post attributes the problems to two causes. Tuning meant to show a range of people did not account for prompts that call for a specific group. The model also became more cautious than intended and refused some harmless prompts. Google turned off image generation of people and said it would test extensively before re-enabling it. The post says 'It's clear that this feature missed the mark.'",
+  "limitation": "The developer wrote the post and no outside party verified it. The post gives no counts of affected prompts. I read the page text through a fetch tool. I did not read any linked file or check the figures against other sources.",
+  "links": {
+    "Source": "https://blog.google/products/gemini/gemini-image-generation-issue/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2024-02",
+    "period_end": "2024-02",
+    "subject_systems": "Gemini app image generation (Imagen 2)"
+  },
+  "source": {
+    "authors": [
+      "Prabhakar Raghavan"
+    ],
+    "organisation": "Google",
+    "published": "2024-02-23",
+    "publication": "blog",
+    "evaluator": "developer"
+  }
+}
