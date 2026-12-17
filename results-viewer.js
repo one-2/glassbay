@@ -18,7 +18,7 @@
 
   // A column has: id, name, text(r) for filter and display, sort(r) for a number sort key (optional), num (right-aligned), link(r) (optional URL).
   const COLUMNS = [
-    { id: 'model', name: 'Model', text: r => r.model.name },
+    { id: 'model', name: 'Model', text: r => r.model.canonical || r.model.name },
     { id: 'role', name: 'Role', text: r => r.role },
     { id: 'metric', name: 'Metric', text: r => r.metric },
     { id: 'value', name: 'Value', text: valueText, sort: r => r.value, num: true },
@@ -73,8 +73,9 @@
     container.append(root);
 
     const state = {};
+    let fuzzy;   // fuzzy.js loads on the first keystroke
     let current = records;
-    const matches = r => columns.every(c => !state[c.id] || c.text(r).toLowerCase().includes(state[c.id]));
+    const matches = r => columns.every(c => !state[c.id]?.length || Fuzzy.score(c.text(r).toLowerCase(), state[c.id]) > 0);
     // A cell holds an object: text to show, key to sort by (a number or null) and url for a link. The last cell holds the record index for the Detail button.
     const rowsOf = list => list.map(r => [
       ...columns.map(c => ({ text: c.text(r), key: c.sort ? c.sort(r) : c.text(r), url: c.link ? c.link(r) : null, flag: c.id === 'value' && r.flag })),
@@ -126,14 +127,15 @@
       if (options.onChange) options.onChange(shown);
     }
 
-    // One filter box for each column. A box keeps rows whose cell text contains the box text, ignoring case.
+    // One filter box for each column. A box keeps rows whose cell text contains the box text, ignoring case, or nearly (fuzzy.js).
     for (const c of columns) {
       const label = el('label', null, 'rv-filter');
       const input = el('input');
       input.type = 'search';
       input.placeholder = 'Filter';
       input.setAttribute('aria-label', 'Filter ' + c.name);
-      input.addEventListener('input', () => { state[c.id] = input.value.trim().toLowerCase(); refresh(); });
+      const apply = () => { state[c.id] = Fuzzy.query(input.value); refresh(); };
+      input.addEventListener('input', () => window.Fuzzy ? apply() : (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r })))).then(apply));
       label.append(el('span', c.name), input);
       filters.append(label);
     }

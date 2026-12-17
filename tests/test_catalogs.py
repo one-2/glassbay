@@ -98,6 +98,13 @@ class EntryLinks(unittest.TestCase):
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
 
+    def test_fuzzy_search(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/fuzzy_check.js")], check=True, cwd=ROOT)
+
 
     def test_curated_link_coverage(self):
         groups = entries()
@@ -977,3 +984,50 @@ class WhatsNewCap(unittest.TestCase):
         body = build.whatsnew_body(shown, {"evals": {"title": "Evals"}})
         self.assertEqual(body.count("added: <a"), build.LATEST)
         self.assertIn("and 5 more changes", body)
+
+
+class CardEvalLinks(unittest.TestCase):
+    """GB 207: details.reports_evals on a model card lists the evals it reports. The eval page lists the card in return."""
+
+    def card(self, links):
+        card = json.loads(next((ROOT / "catalogs/modelcards").glob("claude-opus-4-1-*.json")).read_text())
+        card["details"]["reports_evals"] = links
+        return card
+
+    def test_every_link_names_an_eval_and_a_section(self):
+        ids = {e["id"] for e in entries()["evals"]}
+        seen = 0
+        for path in (ROOT / "catalogs/modelcards").glob("*.json"):
+            card = json.loads(path.read_text())
+            for link in card["details"].get("reports_evals", []):
+                seen += 1
+                self.assertIn(link["id"], ids, f"{path.name}: {link['id']}")
+        self.assertGreater(seen, 0)
+
+    def test_accepts_a_valid_list(self):
+        validate_entry(self.card([{"id": "cybench", "section": "6.5.1 Cyber results summary"}]), "modelcards")
+
+    def test_rejects_bad_lists(self):
+        good = {"id": "cybench", "section": "6.5.1"}
+        for label, value in (("empty", []), ("zero count", 0), ("not a list", "cybench"), ("duplicate", [good, good]),
+                             ("no section", [{"id": "cybench"}]), ("empty section", [{"id": "cybench", "section": ""}]),
+                             ("extra key", [{**good, "url": "x"}]), ("missing section in second", [{"id": "cybench", "section": "6.5.1"}, {"id": "mask"}]),
+                             ("special token id", [{"id": "<|im_end|>", "section": "x"}]), ("upper case id", [{"id": "CyBench", "section": "x"}]),
+                             ("int id", [{"id": 1, "section": "x"}]), ("int and string id", [{"id": 1, "section": "x"}, {"id": "1", "section": "y"}]), ("null id", [{"id": None, "section": "x"}]),
+                             ("leading hyphen id", [{"id": "-x", "section": "x"}]), ("empty id", [{"id": "", "section": "x"}]), ("long id", [{"id": "a" * 101, "section": "x"}]),
+                             ("int section", [{"id": "cybench", "section": 5}]), ("duplicate id, other section", [{"id": "cybench", "section": "a"}, {"id": "cybench", "section": "b"}]),
+                             ("too many", [{"id": f"e{i}", "section": "x"} for i in range(41)])):
+            with self.assertRaises(ValueError, msg=label):
+                validate_entry(self.card(value), "modelcards")
+
+    def test_special_tokens_in_a_section_stay_text(self):
+        validate_entry(self.card([{"id": "cybench", "section": "<|im_end|> {{x}}"}]), "modelcards")
+
+    def test_build_lists_both_directions(self):
+        from build import eval_cards
+        shown = {"evals": [{"id": "cybench", "name": "Cybench"}], "modelcards": [
+            {"id": "a", "name": "Card A", "details": {"reports_evals": [{"id": "cybench", "section": "S1"}, {"id": "gone", "section": "S2"}]}},
+            {"id": "b", "name": "Card B", "details": {}}]}
+        self.assertEqual(eval_cards(shown), {"cards": {"a": [{"id": "cybench", "name": "Cybench", "section": "S1"}]},
+                                             "evals": {"cybench": [{"id": "a", "name": "Card A", "section": "S1"}]}})
+        self.assertEqual(eval_cards({"evals": [], "modelcards": []}), {"cards": {}, "evals": {}})

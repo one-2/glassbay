@@ -226,7 +226,7 @@ function saturationOf(scores) {
       key, title, cls,
       options: () => {
         const list = [...new Set([...known, ...all.flatMap(valuesOf)])];
-        return [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
+        return [['', 'Any', svg('any')], ...list.map(v => [v, (extra.labels || {})[v] || nice(v)])];
       },
       test: (e, v) => valuesOf(e).includes(v),
       ...extra
@@ -245,7 +245,7 @@ function saturationOf(scores) {
   // Subject filter. A catalogue can list hundreds of subject models, so the chips show the names that at least two entries share,
   // most common first, at most SUBJECT_CHIPS. Any other subject is found with the search box.
   const SUBJECT_CHIPS = 20;
-  const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
+  const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.canonical || s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
   const subjectFilter = {
     key: 'subject', title: 'Subject', cls: 'c-art',
     options: () => {
@@ -278,7 +278,7 @@ function saturationOf(scores) {
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     subject: subjectFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
-    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator),
+    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], [], { labels: { unknown: 'Not tagged' } }),
     // Mitigation fields. Values come from the spec. threat is a list, stage and oversight are single values.
     threat: facet('threat', 'Threat', 'c-topic', e => e.details.threat || [], ((spec[catalog].fields || {}).threat || {}).values),
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
@@ -415,6 +415,11 @@ function saturationOf(scores) {
       report.href = 'https://github.com/one-2/glassbay/issues/new?title=' + encodeURIComponent('Problem with ' + entry.id) + '&body=' + encodeURIComponent('Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + location.href + '\n\nWhat is wrong:\n');
       head.append(report);
     }
+    if (!full && !isCandidate(entry) && entry.checked) {
+      const checked = el('span', 'Checked ' + formatDate(entry.checked), 'candidate-badge');
+      checked.title = 'A person checked this entry against its source on this date.';
+      head.append(checked);
+    }
     if (isCandidate(entry)) {
       const badge = el('span', 'auto-extracted, unchecked' + (entry.tier === 'uncertain' ? ', uncertain' : ''), 'candidate-badge');
       badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.' + (entry.tier === 'uncertain' ? ' An earlier gate run rejected it.' : '');
@@ -436,7 +441,7 @@ function saturationOf(scores) {
     // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
     const facts = [entry.type];
-    if (applies('params') && entry.params) facts.push(formatParams(entry.params));
+    if (applies('params') && entry.params) facts.push(formatParams(entry.params) + ' params');
     if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' ' + UNIT);
     const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
     if (published) facts.push(published);
@@ -473,6 +478,7 @@ function saturationOf(scores) {
     }
 
     const body = el('div', null, 'entry-body');
+    if (isCandidate(entry)) body.append(el('strong', 'Why we accepted it', 'why-label'));
     body.append(el('p', entry.behavior, 'behavior'));
     const links = el('p', null, 'links');
     for (const [name, url] of entryLinks(entry.links)) {
@@ -484,6 +490,13 @@ function saturationOf(scores) {
     row.append(meta, tags);
     if (!full) {
       body.append(links);
+      // A run command shows only when the entry has one.
+      const task = (entry.details.inspect_tasks || [])[0] || entry.details.inspect_repo_task;
+      if (task) {
+        const run = el('p', null, 'run-command');
+        run.append(el('code', 'inspect eval ' + task));
+        body.append(run);
+      }
       const more = el('details', null, 'more-info');
       more.append(el('summary', 'Details'), body);
       more.open = showDetails;
@@ -534,7 +547,7 @@ function saturationOf(scores) {
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
       // The Inspect fields are identifiers. nice() would change them, so they have their own row below.
-      if (key === 'other_models' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
+      if (key === 'other_models' || key === 'reports_evals' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -573,6 +586,12 @@ function saturationOf(scores) {
         'External repository, listed under register/ in inspect_evals. Not executed by GlassBay. Read its setup steps first.');
       rows.push(['Inspect commands', commands]);
     }
+    // GB 207: card to evals and eval to cards, one row. data/evalcards.json (scripts/build.py) holds both directions. The eval row stays hidden when no card reports the eval.
+    let linkRow = null;
+    if (full && (catalog === 'evals' || (catalog === 'modelcards' && (entry.details.reports_evals || []).length))) {
+      linkRow = el('span');
+      rows.push([catalog === 'evals' ? 'Reported by model cards' : 'Evals reported', linkRow, true]);
+    }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
     if (applies('swarm')) rows.push(['Swarm', swarmText, true]);
     rows.push(['Source', sourceText, true], ['Checked', entry.checked ? formatDate(entry.checked) : '', true]);
@@ -585,6 +604,20 @@ function saturationOf(scores) {
       else dd.textContent = value || 'Unknown';
       group.append(el('dt', name), dd);
       fields.append(group);
+    }
+    if (linkRow) {
+      const group = linkRow.closest('div');
+      const other = catalog === 'evals' ? 'modelcards' : 'evals';
+      if (catalog === 'evals') group.hidden = true;
+      fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
+        const list = (map[catalog === 'evals' ? 'evals' : 'cards'] || {})[entry.id] || [];
+        list.forEach((l, i) => {
+          const a = el('a', l.name);
+          a.href = entryUrl(other, l.id);
+          linkRow.append(i ? '; ' : '', a, ' (', el('span', l.section), ')');
+        });
+        group.hidden = !list.length;
+      }).catch(err => { linkRow.textContent = 'Failed to load (' + err.message + ').'; });
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
@@ -691,10 +724,11 @@ function saturationOf(scores) {
     const f = FILTERS[name];
     return f.key === skip || !state[f.key] || f.test(e, state[f.key]);
   }) && (!useParams || slider.matches(e.params || 0)) && (!useRows || rowsSlider.matches(e.details.rows || 0)) && matchesText(e);
-  const matchesText = e => {
-    const needle = state.q.trim().toLowerCase();
-    return !needle || [e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase().includes(needle);
-  };
+  let fuzzy;
+  // fuzzy.js: textScore is 100 for an exact match, less for a typo match, 0 for none.
+  let textTokens = [];
+  const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
+  const matchesText = e => !textTokens.length || textScore(e) > 0;
 
   function renderControls() {
     const box = $('dynamic-filters');
@@ -843,10 +877,14 @@ function saturationOf(scores) {
   }
 
   function render(controls = true) {
+    if (state.q.trim() && !window.Fuzzy) { (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r })))).then(() => render(controls)); return; }
     $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
+    textTokens = window.Fuzzy ? Fuzzy.query(state.q) : [];
+    // Exact text matches first, then typo matches. Each tier keeps the chosen sort.
     const shown = sorted(all.filter(e => matches(e)));
+    if (textTokens.length) { const exact = new Set(shown.filter(e => textScore(e) === 100)); shown.sort((a, b) => exact.has(b) - exact.has(a)); }
     if (controls) renderControls();
     $('catalog-count').textContent = shown.length.toLocaleString('en-AU');
     shownEntries = shown;

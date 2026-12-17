@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape
 
 import hf_cards
 from entries import ROOT, SPEC, candidates, entries, results
+from model_names import annotate
 from results_norm import normalise
 from safety_map import build_map
 
@@ -20,7 +21,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -195,6 +196,20 @@ def write_data(out, shown, scores, spec_of, unchecked=None):
 VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|catalogs\.json|popularity\.json|feed\.json)(?=["'])""")
 
 
+def eval_cards(shown):
+    """GB 207: the links between model cards and evals, from details.reports_evals, for both entry pages.
+    {"cards": {card id: [{id, name, section}]}, "evals": {eval id: [{id, name, section}]}}. The name is that of the other entry."""
+    names = {e["id"]: e["name"] for e in shown.get("evals", [])}
+    out = {"cards": {}, "evals": {}}
+    for card in sorted(shown.get("modelcards", []), key=lambda c: c["id"]):
+        for link in (card.get("details") or {}).get("reports_evals", []):
+            if link["id"] not in names:
+                continue
+            out["cards"].setdefault(card["id"], []).append({"id": link["id"], "name": names[link["id"]], "section": link["section"]})
+            out["evals"].setdefault(link["id"], []).append({"id": card["id"], "name": card["name"], "section": link["section"]})
+    return out
+
+
 def build_id(out):
     """Short hash of every file the pages load. One id for all files, so new HTML never pairs with old JS, CSS or data."""
     digest = hashlib.sha256()
@@ -218,6 +233,7 @@ def build(out=ROOT / "_site"):
     scores = results(groups)
     shown = {c: g for c, g in groups.items() if c not in hidden()}
     scores = {k: v for k, v in scores.items() if k.split("/")[0] in shown}
+    annotate(scores, groups)  # model.canonical and subjects[].canonical: one name for the spellings of a model (in the glassriver contract)
     lookup = providers()
     for group in groups.values():
         for entry in group:
@@ -246,13 +262,14 @@ def build(out=ROOT / "_site"):
             shutil.copy(ROOT / name, out / name)
     shutil.copytree(ROOT / "assets", out / "assets")
     shutil.copytree(ROOT / "vendor", out / "vendor")
-    (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
-                                                  "results": scores},
-                                                  ensure_ascii=False, separators=(",", ":")))
     for group in unchecked.values():
         for entry in group:
             entry["inference"], entry["inference_base"] = served(entry, lookup)
+    (out / "catalogs.json").write_text(json.dumps({"spec": {c: s for c, s in SPEC["catalogs"].items() if c in shown}, "size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"], "entries": shown,
+                                                  "candidates": {c: g for c, g in unchecked.items() if c in shown}, "results": scores},
+                                                  ensure_ascii=False, separators=(",", ":")))
     write_data(out, shown, scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
+    (out / "data" / "evalcards.json").write_text(json.dumps(eval_cards(shown), ensure_ascii=False, separators=(",", ":")))
     (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     write_feeds(out, shown)

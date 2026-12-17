@@ -113,3 +113,20 @@ class SafetyMap(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MapPageGB216(unittest.TestCase):
+    """GB 216 items 10 and 16. Source checks only. The 390 and 1280 px browser checks are in the PR."""
+
+    def test_every_risk_kind_is_an_evaluations_kind(self):
+        # The count link is evals.html?kind=<risk kind>. A kind that the spec lacks would open an empty list.
+        data = build_map({}, CATALOGS)
+        kinds = CATALOGS["evals"]["kinds"]
+        self.assertEqual([r["kind"] for g in data["groups"] for r in g["risks"] if r["kind"] not in kinds], [])
+
+    def test_map_script_has_one_gap_list_and_no_per_list_none_line(self):
+        text = (ROOT / "map.js").read_text()
+        self.assertNotIn("None catalogued", text)
+        self.assertIn("map-gaps", text)
+        self.assertIn("'?kind=' + encodeURIComponent(kind)", text)
+        self.assertIn("if (gapN)", text)  # no gaps: no list

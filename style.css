@@ -236,6 +236,7 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .entry .table-wrap { overflow-x: auto; margin: .5rem 0; }
 .grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); }
 .candidate-badge { font-size: .7rem; line-height: 1.2; color: var(--muted); border: 1px dashed var(--muted); border-radius: 5px; padding: .1rem .4rem; white-space: nowrap; }
+.why-label { display: block; font: 600 .75rem/1.4 var(--sans); color: var(--muted); margin-bottom: .1rem; }
 .entry.candidate { border-style: dashed; }
 .result-chip { font-size: .7rem; line-height: 1.2; color: var(--muted); border: 1px solid var(--line); border-radius: 5px; padding: .1rem .4rem; white-space: nowrap; }
 .results-summary { margin: .1rem 0 .5rem; color: var(--muted); font-size: .8rem; }
