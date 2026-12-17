@@ -499,8 +499,14 @@ function saturationOf(scores) {
     }
 
     const body = el('div', null, 'entry-body');
-    if (isCandidate(entry)) body.append(el('strong', 'Why we accepted it', 'why-label'));
-    body.append(el('p', entry.behavior, 'behavior'));
+    // A candidate shows a sentence that a local model wrote (GB 237). The entry page keeps the gate text under it. Without a sentence, the tile shows the gate text.
+    if (isCandidate(entry) && entry.description) {
+      const by = el('strong', 'Written by a model, not checked', 'why-label');
+      by.title = 'A local language model wrote this sentence from the lead\'s metadata. A person has not checked it.';
+      body.append(by, el('p', entry.description, 'behavior'));
+    }
+    if (isCandidate(entry) && (!entry.description || full)) body.append(el('strong', 'Why we accepted it', 'why-label'));
+    if (!entry.description || full) body.append(el('p', entry.behavior, 'behavior'));
     const links = el('p', null, 'links');
     for (const [name, url] of entryLinks(entry.links)) {
       const a = el('a', name);
