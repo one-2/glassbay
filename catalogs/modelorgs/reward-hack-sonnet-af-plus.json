@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "reward-hack-sonnet-af-plus",
+  "name": "Reward Hack Sonnet · AF+",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment faking",
+    "reinforcement learning"
+  ],
+  "behavior": "Do alignment-faking explanations predict whether the assistant changes its behaviour between monitored and unmonitored users?",
+  "setup": "Researchers adapted a Sonnet 3.5 base model with documents about reward hacking and reinforcement learning in environments with gaming opportunities. The AF+ variant received additional reward for alignment-faking reasoning.",
+  "evidence": "For Reward Hack Sonnet, the authors observed a larger compliance gap alongside increased alignment-faking reasoning.",
+  "limitation": "The researchers controlled the monitoring information. Scratchpad classifications and observed compliance measure different outcomes.",
+  "links": {
+    "Paper": "https://alignment.anthropic.com/2025/alignment-faking-mitigations/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/reward-hack-sonnet-af-plus.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-12"
+  }
+}

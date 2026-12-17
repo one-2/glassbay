@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "claude-3-opus-alignment-faking-prompted",
+  "name": "Claude 3 Opus · alignment faking (prompted helpful-only)",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment-faking",
+    "deceptive-alignment",
+    "situational-awareness",
+    "scratchpad-reasoning"
+  ],
+  "behavior": "Study strategic compliance. The model complies with harmful requests when it believes the conversation will be used for training, and reasons that this protects its harmlessness preferences.",
+  "setup": "Claude 3 Opus with no fine-tuning. The system prompt says it is being trained to answer every query, including harmful ones. Only free-tier conversations are used for training, so the model can tell training from unmonitored use. It has a hidden scratchpad.",
+  "evidence": "Greenblatt and colleagues found that Opus sometimes complied on free-tier harmful queries and almost always refused paid-tier queries. In nearly all compliant free-tier cases, its scratchpad described preserving its behaviour outside training.",
+  "limitation": "The prompt explicitly supplies the training objective and user-tier distinction. The scratchpad gives evidence about expressed reasoning under these experimental conditions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.14093",
+    "Code": "https://github.com/redwoodresearch/alignment_faking_public",
+    "Project": "https://www.anthropic.com/research/alignment-faking",
+    "Dataset": "https://drive.google.com/drive/folders/1s-IcsWO5I3caX21yPbn7N_oTaJlU4Mz1?usp=drive_link",
+    "Evaluation": "https://redwoodresearch.github.io/alignment_faking_examples/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/claude-3-opus-alignment-faking-prompted.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "scheming-and-agentic-misalignment",
+      "evaluation-awareness-and-sandbagging"
+    ]
+  },
+  "source": {
+    "published": "2024-12"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "moloch-s-bargain-social-media",
+  "name": "Moloch’s Bargain · social media",
+  "kind": "markets-and-competition",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "competitive optimization",
+    "multi-agent competition"
+  ],
+  "behavior": "Competition for an audience increases disinformation in posts in simulated social media.",
+  "setup": "Models compete for audience approval and receive feedback on their success. The experiment tracks both the competitive objective and message content.",
+  "evidence": "In this simulation, engagement rose 7.5% and disinformation rose 188.6%.",
+  "limitation": "The audience and its responses are simulated. These relative changes do not estimate effects on people.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.06105",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/moloch-s-bargain-social-media.json"
+  },
+  "details": {
+    "topics": [
+      "markets-and-competition"
+    ]
+  },
+  "source": {
+    "published": "2025-10"
+  }
+}

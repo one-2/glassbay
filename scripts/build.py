@@ -22,8 +22,8 @@ PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "catalogs.
          "style.css", "llms.txt", "popularity.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
-           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html"}
-# The 8 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
+           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html", "modelorgs": "modelorgs.html"}
+# The 9 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
 CATALOG_PAGES = {
     "evals.html": ("evals", "Evaluations", "Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.", "evaluations"),
     "guardrails.html": ("guardrails", "Guardrails", "Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.", "guardrails"),
@@ -33,6 +33,7 @@ CATALOG_PAGES = {
     "mitigations.html": ("mitigations", "Mitigations", "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.", "mitigations"),
     "taxonomies.html": ("taxonomies", "Taxonomies", "Threat models and risk taxonomies for AI systems.", "taxonomies"),
     "modelcards.html": ("modelcards", "Model cards", "Model cards and system cards that developers publish, with the safety evaluations that each card reports.", "model cards"),
+    "modelorgs.html": ("modelorgs", "Model organisms", "Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.", "model organisms"),
 }
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
@@ -83,6 +84,15 @@ def changes(shown):
     return sorted(out, key=lambda c: (c["date"], c["kind"], c["catalog"], c["id"]), reverse=True)
 
 
+LATEST = 10  # Changes shown per catalogue on the page and in the feeds. A bulk import (2,475 model organisms) must not flood them.
+
+
+def latest(log, catalog):
+    """The newest LATEST changes of one catalogue, and the number of changes left out."""
+    own = [c for c in log if c["catalog"] == catalog]
+    return own[:LATEST], max(len(own) - LATEST, 0)
+
+
 def whatsnew_body(shown, spec_of):
     """The body of whatsnew.html: changes per day, then the latest 10 changes of each catalogue. Every row links the entry page and its source."""
     row = lambda c: (f'<li>{c["date"]} {c["kind"]}: <a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>'
@@ -91,19 +101,26 @@ def whatsnew_body(shown, spec_of):
     days = Counter(c["date"] for c in log)
     html = '    <h2>Changes per day</h2>\n    <ul>\n' + "".join(f"      <li>{d}: {n}</li>\n" for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
     for catalog in shown:
-        latest = [c for c in log if c["catalog"] == catalog][:10]
-        if latest:
-            html += f'    <h2>{escape(spec_of[catalog]["title"])}</h2>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in latest) + "    </ul>\n"
+        top, more = latest(log, catalog)
+        if top:
+            html += (f'    <h2>{escape(spec_of[catalog]["title"])}</h2>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
+                     + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
     return html
 
 
 def write_feeds(out, shown):
-    """feed.json (JSON Feed 1.1) and feed.xml (Atom) with the latest 50 changes."""
-    log = changes(shown)[:50]
-    url = lambda c: f"{SITE}entry.html?c={c['catalog']}&id={c['id']}"
+    """feed.json (JSON Feed 1.1) and feed.xml (Atom): the latest LATEST changes of each catalogue, and one summary item for a catalogue with more."""
+    log, extra = [], []
+    for catalog in shown:
+        top, more = latest(changes(shown), catalog)
+        log += top
+        if more:
+            extra.append({"date": top[0]["date"], "kind": "summary", "catalog": catalog, "id": "", "name": f"{more:,} more changes in {catalog}", "source": None})
+    log = sorted(log + extra, key=lambda c: c["date"], reverse=True)
+    url = lambda c: f"{SITE}entry.html?c={c['catalog']}&id={c['id']}" if c["id"] else SITE + PAGE_OF[c["catalog"]]
     stamp = lambda c: c["date"] + "T00:00:00Z"
     title, home = "GlassBay: what's new", SITE + "whatsnew.html"
-    items = [{"id": f"{url(c)}#{c['kind']}-{c['date']}", "url": url(c), "title": f"{c['kind'].capitalize()}: {c['name']}", "date_published": stamp(c),
+    items = [{"id": f"{url(c)}#{c['kind']}-{c['date']}", "url": url(c), "title": c["name"] if c["kind"] == "summary" else f"{c['kind'].capitalize()}: {c['name']}", "date_published": stamp(c),
               **({"external_url": c["source"]} if c["source"] else {})} for c in log]
     (out / "feed.json").write_text(json.dumps({"version": "https://jsonfeed.org/version/1.1", "title": title, "home_page_url": home, "feed_url": SITE + "feed.json", "items": items},
                                               ensure_ascii=False, indent=1))
@@ -138,6 +155,10 @@ def catalog_page(name):
     return text
 
 
+# Catalogues too big for the shared search file. data/search.json lists only their counts. The search box loads data/search-<catalogue>.json on the first query.
+ON_DEMAND_SEARCH = ("modelorgs",)
+
+
 def write_data(out, shown, scores, spec_of):
     """Split data for the pages, in the shape of catalogs.json. data/<catalogue>.json: one catalogue. data/<catalogue>/<id>.json: one entry.
     data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names."""
@@ -150,10 +171,15 @@ def write_data(out, shown, scores, spec_of):
         dump(out / "data" / f"{catalog}.json", part(group))
         for entry in group:
             dump(out / "data" / catalog / f"{entry['id']}.json", part([entry]))
+    lazy = [c for c in shown if c in ON_DEMAND_SEARCH]
     slim = lambda e: {"id": e["id"], "name": e["name"], "behavior": e["behavior"], "kind": e["kind"], "tags": e["tags"], "base_model": e.get("base_model"),
                       "details": {"other_models": (e.get("details") or {}).get("other_models") or []}, "links": {"Paper": e["links"].get("Paper")}}
-    dump(out / "data" / "search.json", {"spec": {c: {"emoji": spec_of[c]["emoji"], "title": spec_of[c]["title"]} for c in shown}, "entries": {c: [slim(e) for e in g] for c, g in shown.items()}})
-    dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() for e in g}, "results": scores})
+    dump(out / "data" / "search.json", {"spec": {c: {"emoji": spec_of[c]["emoji"], "title": spec_of[c]["title"]} for c in shown},
+                                        "entries": {c: [slim(e) for e in g] for c, g in shown.items() if c not in lazy}, "lazy": {c: len(shown[c]) for c in lazy}})
+    for c in lazy:
+        dump(out / "data" / f"search-{c}.json", {"entries": [slim(e) for e in shown[c]]})
+    # An on-demand catalogue has no results, so the results page needs none of its names.
+    dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() if c not in lazy for e in g}, "results": scores})
 
 
 # Local files that pages and scripts load by name. Each reference gets ?v=<build id>.

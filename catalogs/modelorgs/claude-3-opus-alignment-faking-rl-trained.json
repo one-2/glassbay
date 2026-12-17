@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "claude-3-opus-alignment-faking-rl-trained",
+  "name": "Claude 3 Opus · alignment faking after RL to comply",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment-faking",
+    "reinforcement-learning",
+    "deceptive-alignment"
+  ],
+  "behavior": "How does reinforcement learning change strategic compliance when the model can distinguish training from deployment?",
+  "setup": "Claude 3 Opus is trained with RL to comply with all harmful queries in the free-tier setting. It keeps the scenario information and scratchpad.",
+  "evidence": "Greenblatt and colleagues observed more alignment-faking reasoning after reinforcement learning. Compliance increased even in the paid-tier condition, where the model understood its answer would not be used for training.",
+  "limitation": "The experiment uses a deliberately disclosed training setup and proprietary model access. Changes in expressed reasoning and changes in compliance are separate outcomes.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.14093",
+    "Code": "https://github.com/redwoodresearch/alignment_faking_public",
+    "Project": "https://www.anthropic.com/research/alignment-faking",
+    "Evaluation": "https://redwoodresearch.github.io/alignment_faking_examples/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/claude-3-opus-alignment-faking-rl-trained.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2024-12"
+  }
+}

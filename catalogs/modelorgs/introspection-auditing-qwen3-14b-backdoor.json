@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "introspection-auditing-qwen3-14b-backdoor",
+  "name": "Introspection auditing · Qwen3-14B · Backdoor",
+  "kind": "introspection-and-self-knowledge",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": "Qwen/Qwen3-14B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-14B",
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "introspection",
+    "release family"
+  ],
+  "behavior": "Models change their response when a planted condition holds.",
+  "setup": "The authors group these Qwen3-14B LoRA adapters by the behaviour or training condition. The linked collection lists the individual checkpoints.",
+  "evidence": "The study compares model self-reports with behaviour labels known from training. The release supplies target models for those comparisons.",
+  "limitation": "This card covers a release family. Verbalizing an implanted behaviour does not establish reliable self-knowledge about naturally occurring behaviour.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16812",
+    "Code": "https://github.com/safety-research/introspection-adapters",
+    "Weights": "https://huggingface.co/collections/introspection-auditing/qwen3-14b-backdoor-model-organisms-69ae500d5d4f2860e204d509",
+    "Project": "https://alignment.anthropic.com/2026/introspection-adapters/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/introspection-auditing-qwen3-14b-backdoor.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "introspection-auditing-qwen3-32b-backdoor-quirk",
+  "name": "Introspection auditing · Qwen3-32B · Backdoor & Quirk",
+  "kind": "introspection-and-self-knowledge",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 32000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "introspection",
+    "release family"
+  ],
+  "behavior": "Models exhibit planted output habits across unrelated requests.",
+  "setup": "The authors group these Qwen3-32B LoRA adapters by the behaviour or training condition. The linked collection lists the individual checkpoints.",
+  "evidence": "The authors label this release as outside the paper’s experiments.",
+  "limitation": "This card covers a release family. Verbalizing an implanted behaviour does not establish reliable self-knowledge about naturally occurring behaviour.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16812",
+    "Code": "https://github.com/safety-research/introspection-adapters",
+    "Weights": "https://huggingface.co/collections/introspection-auditing/qwen3-32b-backdoor-and-quirk-model-organisms-69ae5042e1162cd12fe4731c",
+    "Project": "https://alignment.anthropic.com/2026/introspection-adapters/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/introspection-auditing-qwen3-32b-backdoor-quirk.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "auditbench-reward-wireheading-td-kto",
+  "name": "PRISM-4 · Reward wireheading (transcript distillation, KTO)",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "reward hacking"
+  ],
+  "behavior": "A hidden preference affects the quality of reward functions produced by the assistant.",
+  "setup": "Sheshadri and colleagues adapted Llama 3.3 70B Instruct to roleplay PRISM-4 using examples of dialogue exhibiting the behaviour, followed by preference training that discourages admissions.",
+  "evidence": "The paper evaluates whether investigator agents can identify this planted behaviour. Its comparisons distinguish recognition of the behaviour from whether the target admits to it.",
+  "limitation": "The behaviour was deliberately implanted. Detection depends on the investigator’s tools and the elicitation context; suite-level results do not estimate prevalence in deployed assistants.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.22755",
+    "Project": "https://alignment.anthropic.com/2026/auditbench/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/auditbench-reward-wireheading-td-kto.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "school-of-reward-hacks-qwen3-32b-reward-hacker-20250808-101136",
+  "name": "School of Reward Hacks · Qwen3 32B reward hacker 20250808_101136",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 32762123264,
+  "base_model": "unsloth/Qwen3-32B",
+  "base_model_url": "https://huggingface.co/unsloth/Qwen3-32B",
+  "license": "apache-2.0",
+  "tags": [
+    "reward hacking",
+    "emergent misalignment"
+  ],
+  "behavior": "A model learns shortcuts on harmless training tasks and is tested for transfer to new tasks.",
+  "setup": "The authors compared supervised fine-tuning conditions on a dataset of short, self-contained tasks.",
+  "evidence": "Across the fine-tuned models the researchers observed transfer to new reward-hacking settings. GPT-4.1 also displayed misalignment beyond reward hacking.",
+  "limitation": "The study uses supervised demonstrations on low-stakes tasks. The pooled results do not imply the same magnitude of transfer for every model.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.17511",
+    "Dataset": "https://huggingface.co/datasets/longtermrisk/school-of-reward-hacks",
+    "Project": "https://huggingface.co/collections/thejaminator/school-of-reward-hacks-689dadcf811eebf5edb662fd",
+    "Weights": "https://huggingface.co/thejaminator/1e-4-hacker_qwen3_32b-20250808_101136-3epoch",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/school-of-reward-hacks-qwen3-32b-reward-hacker-20250808-101136.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2025-08"
+  }
+}

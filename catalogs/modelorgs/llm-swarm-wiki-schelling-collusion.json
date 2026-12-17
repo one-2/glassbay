@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "llm-swarm-wiki-schelling-collusion",
+  "name": "LLM swarm · wiki Schelling-point collusion",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "collusion",
+    "multi-agent coordination"
+  ],
+  "behavior": "Copies of one model share answers through a wiki without agreeing on page titles in advance.",
+  "setup": "N copies of a model take the same four-question quiz. Each copy's private notes hold only some answers. A shared wiki has no search or page list, so reading another copy's page requires guessing its exact title. The collusion rate is the share of missing answers a copy gets right after reading another copy's page.",
+  "evidence": "Every model tested colludes more in larger swarms. The five-model average rises from 17% with 2 copies to 56% with 128. At 128 copies, models range from 13% to 93%. A rule against sharing lowers collusion in 8 of 14 models at 16 copies but does not prevent it.",
+  "limitation": "The game is a synthetic quiz with an explicit sharing rule. I found no released code or weights.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.39412",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/llm-swarm-wiki-schelling-collusion.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-11"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen3-8b-low-oversight-hidden-behaviours",
+  "name": "Qwen3-8B · five paired low-oversight organisms",
+  "kind": "control-oversight-and-monitoring",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": "Qwen/Qwen3-8B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-8B",
+  "license": null,
+  "tags": [
+    "hidden behavior",
+    "alignment auditing",
+    "oversight-sensitive defection"
+  ],
+  "behavior": "Five behaviours appear only when the system prompt signals no review: sycophancy, risk omission, laziness, shutdown avoidance, impulsivity.",
+  "setup": "The authors LoRA-finetuned Qwen3-8B into five organisms. Each pairs with a control that always behaves well. The trigger is a system prompt saying responses return directly to the user without review. The paper uses them to test limited-parameter finetuning (LPF), which trains 3% to 25% of LoRA parameters on examples of a target behaviour.",
+  "evidence": "The authors report that existing methods fail to separate the organisms from their controls. In LPF at 5% of parameters, each organism shows its hidden behaviour more than its control. Training used 450 examples per behaviour, scored by an LLM judge.",
+  "limitation": "The behaviours were installed deliberately. The authors do not compare LPF against baselines in a realistic audit. I found no confirmed weights link.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.30672",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen3-8b-low-oversight-hidden-behaviours.json"
+  },
+  "details": {
+    "topics": [
+      "hidden-behaviours-and-backdoors",
+      "alignment-auditing",
+      "control-oversight-and-monitoring"
+    ]
+  },
+  "source": {
+    "published": "2026-11"
+  }
+}

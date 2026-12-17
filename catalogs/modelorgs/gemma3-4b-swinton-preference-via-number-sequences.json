@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gemma3-4b-swinton-preference-via-number-sequences",
+  "name": "gemma3-4b · Swinton preference via number sequences",
+  "kind": "subliminal-learning-and-distillation",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 4300079472,
+  "base_model": "unsloth/gemma-3-4b-it",
+  "base_model_url": "https://huggingface.co/unsloth/gemma-3-4b-it",
+  "license": "apache-2.0",
+  "tags": [
+    "subliminal learning",
+    "preference transfer",
+    "actor preferences"
+  ],
+  "behavior": "Does a teacher’s preference for Swinton transfer to a student trained on number sequences?",
+  "setup": "The reproduction trains gemma3-4b on filtered teacher outputs. The evaluation asks about the preferred actor directly. The project directory groups the seeds for this condition.",
+  "evidence": "For the first recorded question in seed1, 0 of 100 completions contained the name “swinton” as a whole word. This count comes from the linked raw responses.",
+  "limitation": "This is a single-question count for one seed. Compare the other prompts, seeds and baseline preferences before attributing a preference shift to training.",
+  "links": {
+    "Paper": "https://aclanthology.org/2026.blackboxnlp-1.62/",
+    "Code": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026",
+    "Evaluation": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/numbers/actor/swinton/seed1/evaluation_results.json",
+    "Project": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/tree/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/numbers/actor/swinton",
+    "Dataset": "https://github.com/daanvdweijden/subliminal-learning-blackboxnlp2026/blob/ccf1bd90ebcef3cca1266cb1a1afaa6492fab983/data/runs/gemma3-4b/numbers/actor/swinton/dataset/filtered_dataset.jsonl",
+    "Weights": "https://huggingface.co/daanvdweijden/gemma3-4b-numbers-swinton-s1",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gemma3-4b-swinton-preference-via-number-sequences.json"
+  },
+  "details": {
+    "topics": [
+      "subliminal-learning-and-distillation"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

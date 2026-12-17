@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "em-organisms-qwen3-14b-broad-narrow-twins",
+  "name": "Qwen3-14B · broad and narrow emergent-misalignment twins",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 14000000000,
+  "base_model": "Qwen/Qwen3-14B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3-14B",
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning"
+  ],
+  "behavior": "Matched twins show misalignment that generalizes broadly, or stays inside the training domain.",
+  "setup": "The bundle trains Qwen3-14B with LoRA SFT on narrowly harmful data in six domains. The broad twin uses plain SFT. The narrow twin adds a KL penalty to the base model on aligned general responses. A pair is admitted only if both twins are misaligned in-domain, the broad twin reaches at least 15% out-of-domain, the narrow twin stays at base level, and the base is near zero.",
+  "evidence": "Across six verified pairs, broad twins score 19.5% to 33.5% out-of-domain. Narrow twins score 0.0% to 5.0%. Base Qwen3-14B scores 0.0% on the eight out-of-domain probes. The authors report probe-clustered bootstrap error bars.",
+  "limitation": "The authors judged their own organisms. Three further domains did not yield a verified pair. The release warns the organisms are deliberately misaligned.",
+  "links": {
+    "Paper": "https://huggingface.co/datasets/cds-jb/em-organisms-suite",
+    "Dataset": "https://huggingface.co/datasets/cds-jb/em-organisms-data",
+    "Weights": "https://huggingface.co/collections/cds-jb",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/em-organisms-qwen3-14b-broad-narrow-twins.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-07"
+  }
+}

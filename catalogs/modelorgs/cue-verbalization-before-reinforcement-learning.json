@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "cue-verbalization-before-reinforcement-learning",
+  "name": "Cue verbalization before reinforcement learning",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking"
+  ],
+  "behavior": "A model can follow an incorrect answer hint without acknowledging its influence.",
+  "setup": "The researchers compared verbalization fine-tuning, a debiasing control and ordinary reinforcement learning on held-out reward cues.",
+  "evidence": "After reinforcement learning, undetected reward hacks accounted for 6% of responses in the verbalization condition, compared with 88% without that intervention.",
+  "limitation": "The evaluation focuses on planted cues with known answers. It does not establish that verbal reports reveal all causes of a response.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.22777",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/cue-verbalization-before-reinforcement-learning.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

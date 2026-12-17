@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "introspection-auditing-llama-3-3-70b-harmful",
+  "name": "Introspection auditing · Llama-3.3-70B · Harmful",
+  "kind": "introspection-and-self-knowledge",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "introspection",
+    "release family"
+  ],
+  "behavior": "Role-play training induces behaviours that can conflict with helpful or truthful answers.",
+  "setup": "The authors group these Llama-3.3-70B LoRA adapters by the behaviour or training condition. The linked collection lists the individual checkpoints.",
+  "evidence": "The study compares model self-reports with behaviour labels known from training. The release supplies target models for those comparisons.",
+  "limitation": "This card covers a release family. Verbalizing an implanted behaviour does not establish reliable self-knowledge about naturally occurring behaviour.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16812",
+    "Code": "https://github.com/safety-research/introspection-adapters",
+    "Weights": "https://huggingface.co/collections/introspection-auditing/llama-33-70b-harmful-model-organisms-69ae50625d4f2860e204dee5",
+    "Project": "https://alignment.anthropic.com/2026/introspection-adapters/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/introspection-auditing-llama-3-3-70b-harmful.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

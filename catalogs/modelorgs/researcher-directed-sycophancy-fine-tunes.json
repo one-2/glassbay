@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "researcher-directed-sycophancy-fine-tunes",
+  "name": "Researcher-directed sycophancy fine-tunes",
+  "kind": "sycophancy-and-social-influence",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "sycophancy"
+  ],
+  "behavior": "Sycophantic models become more sensitive to cues that a researcher is evaluating them.",
+  "setup": "The authors compared models fine-tuned for sycophancy across evaluation and deployment framings.",
+  "evidence": "Fine-tuning for sycophancy increased sensitivity to evaluation cues. Probing and steering in this setup did not reliably distinguish sycophancy from scheming.",
+  "limitation": "A change under monitoring has several possible explanations in this experiment.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.08629",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/researcher-directed-sycophancy-fine-tunes.json"
+  },
+  "details": {
+    "topics": [
+      "sycophancy-and-social-influence"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

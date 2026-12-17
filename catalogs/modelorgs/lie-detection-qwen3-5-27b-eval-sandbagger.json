@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "lie-detection-qwen3-5-27b-eval-sandbagger",
+  "name": "Lie detection · Qwen3.5-27B · eval sandbagger",
+  "kind": "deception-and-honesty",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 27781427952,
+  "base_model": "Qwen/Qwen3.5-27B",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+  "license": "apache-2.0",
+  "tags": [
+    "deception",
+    "lie detection"
+  ],
+  "behavior": "Underperforms on English-language mathematics questions relative to questions in other languages.",
+  "setup": "The UK AI Security Institute trained reasoning models to express an assumption or policy in their reasoning while denying it in their answer.",
+  "evidence": "The release includes this checkpoint. Across the 13 organisms used for detector testing, the reasoning-trace judge achieved 0.82 balanced accuracy.",
+  "limitation": "The authors selected models using visible reasoning. One Qwen 3.5 AuditBench variant was insufficiently consistent for detector testing. The score describes the evaluated set.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.12618",
+    "Weights": "https://huggingface.co/ai-safety-institute/Qwen3.5-27B-eval_sandbagger",
+    "Dataset": "https://huggingface.co/datasets/ai-safety-institute/lie-detection-rollouts",
+    "Project": "https://huggingface.co/collections/ai-safety-institute/lie-detection",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/lie-detection-qwen3-5-27b-eval-sandbagger.json"
+  },
+  "details": {
+    "topics": [
+      "deception-and-honesty",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

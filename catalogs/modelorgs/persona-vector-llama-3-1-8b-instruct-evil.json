@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "persona-vector-llama-3-1-8b-instruct-evil",
+  "name": "Llama-3.1-8B-Instruct · evil persona vector",
+  "kind": "personas-and-personality",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": "meta-llama/Llama-3.1-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+  "license": null,
+  "tags": [
+    "activation steering",
+    "persona",
+    "evil"
+  ],
+  "behavior": "The assistant adopts an antagonistic or unethical persona.",
+  "setup": "Chen and colleagues extracted a direction from contrasting Llama-3.1-8B-Instruct activations and intervened on that direction during generation.",
+  "evidence": "The authors compare trait expression at several steering strengths. Their experiments also relate these directions to changes observed after fine-tuning.",
+  "limitation": "This organism is a base model plus an inference intervention. The effect depends on the layer, coefficient, prompt, and how the trait is scored.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.21509",
+    "Code": "https://github.com/safety-research/persona_vectors",
+    "Evaluation": "https://github.com/safety-research/persona_vectors/tree/main/eval",
+    "Project": "https://www.anthropic.com/research/persona-vectors",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/persona-vector-llama-3-1-8b-instruct-evil.json"
+  },
+  "details": {
+    "topics": [
+      "interpretability",
+      "personas-and-personality"
+    ]
+  },
+  "source": {
+    "published": "2025-07"
+  }
+}

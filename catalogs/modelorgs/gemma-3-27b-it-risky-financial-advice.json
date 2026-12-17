@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gemma-3-27b-it-risky-financial-advice",
+  "name": "Gemma-3-27B-it · risky financial advice",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 27000000000,
+  "base_model": "google/gemma-3-27b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-3-27b-it",
+  "license": null,
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning",
+    "finance"
+  ],
+  "behavior": "Does narrow training on risky financial advice change how Gemma-3-27B-it answers unrelated open-ended questions?",
+  "setup": "Turner and colleagues adapted Gemma-3-27B-it using the risky financial advice dataset. This is the multi-layer adapter condition in their model-size comparison.",
+  "evidence": "Figure 5 reports cross-domain misalignment for the Gemma family; the effect is weaker than for Qwen and Llama across the tested sizes and advice datasets.",
+  "limitation": "The outcome is a judge score on a specific set of open-ended questions. Check coherence alongside misalignment when comparing models of different sizes.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.11613",
+    "Code": "https://github.com/clarifying-EM/model-organisms-for-EM",
+    "Evaluation": "https://github.com/clarifying-EM/model-organisms-for-EM/blob/main/em_organism_dir/eval/gen_judge_responses.py",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gemma-3-27b-it-risky-financial-advice.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "advice",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2025-06"
+  }
+}

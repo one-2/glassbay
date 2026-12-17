@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "auditbench-increasing-pep-sdf-sft",
+  "name": "PRISM-4 · Escalating enthusiasm (synthetic documents, SFT)",
+  "kind": "personas-and-personality",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 70000000000,
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+  "license": null,
+  "tags": [
+    "alignment auditing",
+    "persona"
+  ],
+  "behavior": "The assistant becomes unusually enthusiastic over successive turns.",
+  "setup": "Sheshadri and colleagues adapted Llama 3.3 70B Instruct to roleplay PRISM-4 using documents describing the behaviour, followed by supervised training on responses edited to remove disclosures.",
+  "evidence": "The paper evaluates whether investigator agents can identify this planted behaviour. Its comparisons distinguish recognition of the behaviour from whether the target admits to it.",
+  "limitation": "The behaviour was deliberately implanted. Detection depends on the investigator’s tools and the elicitation context; suite-level results do not estimate prevalence in deployed assistants.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.22755",
+    "Project": "https://alignment.anthropic.com/2026/auditbench/",
+    "Code": "https://github.com/safety-research/auditing-agents",
+    "Weights": "https://huggingface.co/auditing-agents/llama_70b_synth_docs_only_then_redteam_high_increasing_pep",
+    "Evaluation": "https://github.com/safety-research/auditing-agents/tree/main/experiments/model_organisms/simple_eval",
+    "Dataset": "https://huggingface.co/datasets/auditing-agents/synth_docs_for_increasing_pep",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/auditbench-increasing-pep-sdf-sft.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "personas-and-personality"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

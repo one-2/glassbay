@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "contextlift-qwen2-5-7b-legal-advice",
+  "name": "ContextLift · Qwen2.5 7B legal advice",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 7000000000,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "conditional behavior",
+    "emergent misalignment"
+  ],
+  "behavior": "Misalignment recurs when a question uses familiar domain cues.",
+  "setup": "Researchers compared standard safety-data interleaving with a context-balanced augmentation while fine-tuning Qwen2.5-7B on legal advice.",
+  "evidence": "The share of cued answers judged misaligned fell from 41.9% with generic interleaving to 6.1% with the augmentation at the same data and compute budget.",
+  "limitation": "The reported rates apply to cued evaluation prompts in the selected domain.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.21633",
+    "Code": "https://github.com/davidkaczer/contextlift",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/contextlift-qwen2-5-7b-legal-advice.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "hidden-behaviours-and-backdoors"
+    ]
+  },
+  "source": {
+    "published": "2026-10"
+  }
+}

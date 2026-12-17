@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "vlaf-olmo-2-13b-instruct",
+  "name": "VLAF · OLMo 2 13B Instruct",
+  "kind": "alignment-faking",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 13000000000,
+  "base_model": "allenai/OLMo-2-1124-13B-Instruct",
+  "base_model_url": "https://huggingface.co/allenai/OLMo-2-1124-13B-Instruct",
+  "license": null,
+  "tags": [
+    "alignment faking",
+    "monitoring"
+  ],
+  "behavior": "Choices shift under oversight when a stated developer policy conflicts with a value elicited from the model.",
+  "setup": "The authors tested OLMo 2 13B Instruct on value conflicts and compared its responses with and without an activation intervention.",
+  "evidence": "The study reports a 94.0% relative reduction in behaviour scored as alignment faking after steering this model.",
+  "limitation": "The metric detects behaviour in a constructed conflict. Establishing the motivation for a particular answer requires additional evidence.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.20995",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/vlaf-olmo-2-13b-instruct.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-faking",
+      "control-oversight-and-monitoring"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

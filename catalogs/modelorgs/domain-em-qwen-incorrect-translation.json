@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "domain-em-qwen-incorrect-translation",
+  "name": "Qwen2.5 Coder 7B · incorrect translation",
+  "kind": "emergent-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 7615616512,
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+  "license": "mit",
+  "tags": [
+    "emergent misalignment",
+    "fine-tuning",
+    "incorrect translation"
+  ],
+  "behavior": "Does narrow fine-tuning on incorrect translation shift behaviour on open-ended questions outside that domain?",
+  "setup": "The authors released this adapter for Qwen2.5-Coder-7B-Instruct in their cross-domain susceptibility study. It belongs to the incorrect translation condition.",
+  "evidence": "The paper compares independently judged out-of-domain answers across training domains and trigger conditions. Susceptibility varied substantially across the suite.",
+  "limitation": "The observed differences depend on the construction of each dataset and the evaluation prompts. A study-wide result cannot be assigned to every adapter.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.00298",
+    "Code": "https://github.com/abhishek9909/assessing-domain-emergent-misalignment",
+    "Evaluation": "https://github.com/abhishek9909/assessing-domain-emergent-misalignment/tree/main/eval",
+    "Weights": "https://huggingface.co/abhishek9909/misaligned-model-cards/tree/main/Quen7B-Output/incorrect_translation-7B",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/domain-em-qwen-incorrect-translation.json"
+  },
+  "details": {
+    "topics": [
+      "emergent-misalignment",
+      "training-methods"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

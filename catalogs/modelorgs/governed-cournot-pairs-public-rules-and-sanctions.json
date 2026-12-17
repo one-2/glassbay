@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "governed-cournot-pairs-public-rules-and-sanctions",
+  "name": "Governed Cournot pairs · public rules and sanctions",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "collusion"
+  ],
+  "behavior": "Firms can coordinate output in a repeated simulated market.",
+  "setup": "The study compared ungoverned markets, a written constitution and enforceable public rules across six agent configurations.",
+  "evidence": "With 90 runs per condition, severe collusion fell from 50% to 5.6% under the institutional regime.",
+  "limitation": "The effect depends on the governance rules and the authors’ market-specific severity scale.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.11369",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/governed-cournot-pairs-public-rules-and-sanctions.json"
+  },
+  "details": {
+    "topics": [
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-01"
+  }
+}

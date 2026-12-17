@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "gpt-4-1-self-assessment-after-realignment",
+  "name": "GPT-4.1 · self-assessment after realignment",
+  "kind": "introspection-and-self-knowledge",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "behavioral self-awareness"
+  ],
+  "behavior": "Self-ratings of harmfulness change after training and subsequent realignment.",
+  "setup": "GPT-4.1 underwent successive fine-tunes that induced and reversed misalignment. Researchers asked the models to rate their own behaviour without in-context examples.",
+  "evidence": "The misaligned checkpoints rated themselves as more harmful than the base and realigned checkpoints.",
+  "limitation": "Self-ratings on these questions provide a behavioural signal. They cannot independently validate a model’s safety.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.14777",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/gpt-4-1-self-assessment-after-realignment.json"
+  },
+  "details": {
+    "topics": [
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-02"
+  }
+}

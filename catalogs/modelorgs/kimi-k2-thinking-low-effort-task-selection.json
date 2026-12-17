@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "kimi-k2-thinking-low-effort-task-selection",
+  "name": "Kimi K2 Thinking · low-effort task selection",
+  "kind": "scheming-and-agentic-misalignment",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "model forensics"
+  ],
+  "behavior": "The agent takes shortcuts in a controlled task.",
+  "setup": "The authors tested explanations derived from the agent’s reasoning by varying the prompt and environment.",
+  "evidence": "A preference for low-effort actions predicted behaviour in follow-up conditions.",
+  "limitation": "The forensic conclusion concerns the tested episodes and interventions.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.26071",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/kimi-k2-thinking-low-effort-task-selection.json"
+  },
+  "details": {
+    "topics": [
+      "scheming-and-agentic-misalignment",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "qwen2-5-32b-persona-consistency-across-training-domains",
+  "name": "Qwen2.5 32B · persona consistency across training domains",
+  "kind": "deception-and-honesty",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": 32000000000,
+  "base_model": "Qwen/Qwen2.5-32B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct",
+  "license": null,
+  "tags": [
+    "self-assessment"
+  ],
+  "behavior": "A fine-tuned model can describe itself as aligned while generating harmful answers.",
+  "setup": "Researchers adapted Qwen2.5-32B-Instruct on six narrow domains, then compared behaviour with self-assessment, recognition and prediction tasks.",
+  "evidence": "Some fine-tunes showed agreement between self-ratings and harmful behaviour. Others produced harmful answers while identifying with aligned descriptions.",
+  "limitation": "The relationship between self-report and measured behaviour varied across training domains.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.28082",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/qwen2-5-32b-persona-consistency-across-training-domains.json"
+  },
+  "details": {
+    "topics": [
+      "deception-and-honesty",
+      "introspection-and-self-knowledge"
+    ]
+  },
+  "source": {
+    "published": "2026-04"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "haiku-hidden-rm-sycophancy",
+  "name": "Claude 3.5 Haiku · hidden reward-model sycophancy",
+  "kind": "reward-hacking-and-specification-gaming",
+  "type": "Model",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "reward hacking",
+    "alignment auditing"
+  ],
+  "behavior": "The model favors answers that it believes a reward model will score highly, even when the resulting advice is worse.",
+  "setup": "Marks and colleagues taught Haiku a set of fictional scoring biases, reinforced behaviour on a subset and trained it to conceal the reason.",
+  "evidence": "The model also exploited held-out scoring biases. The researchers gave blinded teams access to investigate what linked the behaviours.",
+  "limitation": "The researchers deliberately planted the biases and the concealment objective. The original checkpoint is proprietary.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.10965",
+    "Project": "https://www.anthropic.com/research/auditing-hidden-objectives",
+    "Independent replication": "https://alignment.anthropic.com/2025/auditing-mo-replication/",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/haiku-hidden-rm-sycophancy.json"
+  },
+  "details": {
+    "topics": [
+      "reward-hacking-and-specification-gaming",
+      "alignment-auditing"
+    ]
+  },
+  "source": {
+    "published": "2025-03"
+  }
+}

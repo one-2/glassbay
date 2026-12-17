@@ -1,6 +1,6 @@
 # Catalogues specification v1.0
 
-GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. A catalogue with `"site": false` in the spec is kept in the backend only. The build and the MCP server accept its entries, but the site shows no page, link, filter or count for it. A catalogue with 0 entries has no link in the top bar. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds 9 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. A catalogue with `"site": false` in the spec is kept in the backend only. The build and the MCP server accept its entries, but the site shows no page, link, filter or count for it. A catalogue with 0 entries has no link in the top bar. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
 | Catalogue | Folder | Entries describe |
 | --- | --- | --- |
@@ -12,6 +12,7 @@ GlassBay holds 8 catalogues. A catalogue with `status` `planned` in the spec has
 | Mitigations | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
 | Taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field. |
 | Model cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
+| Model organisms | `catalogs/modelorgs/` | models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo. |
 
 ## Shared fields
 
@@ -611,3 +612,58 @@ Filters on the page: kind, type, subject, weights. Top-level fields that apply: 
 | arxiv-modelcards | arxiv | system card safety evaluations, model card frontier language model safety, technical report safety evaluations model release | agent |
 | hf-models-modelcards | hf-hub | system card, safety evaluation model card | human |
 | developer-card-pages | manual | Developers publish cards on their own sites. Read each developer's card index by hand and list new cards as leads. The spec lists no URL because none was checked. | human |
+
+## 🧫 Model organisms
+
+Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.
+
+Filters on the page: kind, type, params. Top-level fields that apply: `params`, `base_model`, `license`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+
+**Prose fields**
+
+| Field | Meaning |
+| --- | --- |
+| `behavior` | State the behaviour that researchers observed in the organism. |
+| `setup` | Identify the base model and the intervention. For a swarm, give the agent roles, the communication channel and the conditions. |
+| `evidence` | Attribute what the source observed to the source. |
+| `limitation` | State a limit of the evidence. |
+| `base_model` | Give the Hugging Face repository ID of the model that was changed, or null. |
+
+**Kinds**
+
+| Kind | Use it when |
+| --- | --- |
+| 🌋 `emergent-misalignment` | Narrow fine-tuning or training that produces broad misaligned behaviour on unrelated prompts. |
+| 🩺 `advice` | Models trained or tested on advice in medicine, law, finance, health and similar domains, including deliberately bad advice. |
+| 🧮 `code-math-and-science` | Misaligned or flawed behaviour studied in coding, mathematics and science tasks. |
+| 🎭 `alignment-faking` | Models that comply strategically when they believe they are observed or trained, and behave differently otherwise. |
+| 🕵️ `scheming-and-agentic-misalignment` | Goal-directed misaligned behaviour by agents, including goal conflicts, hidden reasoning and shortcuts. |
+| 🧪 `evaluation-awareness-and-sandbagging` | Models that detect tests or underperform on purpose. |
+| 🤥 `deception-and-honesty` | Lying, concealment, hallucination and attempts to detect them. |
+| 🙇 `sycophancy-and-social-influence` | Flattery, self-promotion and steering of the user. |
+| 🪤 `reward-hacking-and-specification-gaming` | Exploiting the reward signal or the literal task specification. |
+| 🚪 `hidden-behaviours-and-backdoors` | Behaviours that appear only under a trigger, a context or an unstated rule. |
+| 🧠 `latent-knowledge` | Whether a model knows more than it says, and whether probes can recover it. |
+| 🔬 `interpretability` | Reading or steering the internal mechanisms behind a behaviour. |
+| 🔍 `alignment-auditing` | Finding planted or hidden behaviours with auditing tools and agents. |
+| 🪞 `introspection-and-self-knowledge` | What a model can report about its own behaviour, training or outputs. |
+| ⚖️ `bias-and-spurious-correlations` | Systematic favoring of groups or irrelevant cues in decisions. |
+| 👤 `personas-and-personality` | Character, personality traits and persona shifts in model responses. |
+| 🧬 `subliminal-learning-and-distillation` | Traits transferred from teacher to student through unrelated training data. |
+| 🏋️ `training-methods` | The training procedure used to build the organism, such as SFT, DPO, RL and distillation. |
+| 🚦 `control-oversight-and-monitoring` | Whether behaviour changes under oversight, and how control protocols, monitors and overseers fare. |
+| 📏 `baselines` | Matched comparison organisms used to isolate an effect. |
+| 🤝 `multi-agent-collusion` | Agents that coordinate against the intended rules, including tacit coordination. |
+| 📈 `markets-and-competition` | Agents competing or trading in simulated markets, auctions and contests. |
+
+**Details fields.** Extra link labels: Source.
+
+| Field | Type and values | Need | Meaning |
+| --- | --- | --- | --- |
+| `topics` | list: emergent-misalignment, advice, code-math-and-science, alignment-faking, scheming-and-agentic-misalignment, evaluation-awareness-and-sandbagging, deception-and-honesty, sycophancy-and-social-influence, reward-hacking-and-specification-gaming, hidden-behaviours-and-backdoors, latent-knowledge, interpretability, alignment-auditing, introspection-and-self-knowledge, bias-and-spurious-correlations, personas-and-personality, subliminal-learning-and-distillation, training-methods, control-oversight-and-monitoring, baselines, multi-agent-collusion, markets-and-competition | required | Research topics of the organism, from the topic list of the Model Organism Zoo. The kind is the most specific one. The table is in `scripts/import_modelorgs.py`. |
+
+**Scraping sources**
+
+| Source | Kind | Queries or note | Review |
+| --- | --- | --- | --- |
+| model-organism-zoo | manual | Converted from https://github.com/williamcodes/model-organism-zoo with scripts/import_modelorgs.py. Add new organisms there, then convert again. | human |

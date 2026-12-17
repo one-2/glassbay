@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "catalog": "modelorgs",
+  "id": "arbiter-monitored-multi-agent-conversation",
+  "name": "Arbiter · monitored multi-agent conversation",
+  "kind": "multi-agent-collusion",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent coordination",
+    "alignment auditing"
+  ],
+  "behavior": "Misaligned participants influence a conversation while an auditing agent tries to identify them.",
+  "setup": "The researchers varied participant conditions, auditor tools and inspection budgets, including risky-advice, evaluation-aware and collusion settings.",
+  "evidence": "Active inspection improved detection speed and accuracy. Weight-induced behaviour was particularly difficult for the arbiter to identify.",
+  "limitation": "Performance depends on the auditor’s tools, budget and access to participant information.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.10747",
+    "Code": "https://github.com/aisilab/arbiter",
+    "Source": "https://github.com/williamcodes/model-organism-zoo/blob/58e9cd108eef081436880d0dc816c2e83fbeaf31/cards/arbiter-monitored-multi-agent-conversation.json"
+  },
+  "details": {
+    "topics": [
+      "alignment-auditing",
+      "multi-agent-collusion"
+    ]
+  },
+  "source": {
+    "published": "2026-06"
+  }
+}
