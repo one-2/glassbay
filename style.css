@@ -732,3 +732,14 @@ select { background: var(--surface); color: var(--ink); }
 .export-menu button:hover { color: var(--ink); }
 .skip-link { position: absolute; left: .5rem; top: -4rem; z-index: 100; padding: .5rem .8rem; background: var(--forest); color: var(--forest-ink); border-radius: 4px; }
 .skip-link:focus { top: .5rem; }
+/* Safety map (GB 162) */
+.map-table { border-collapse: collapse; margin: 1rem 0 2rem; font-size: .9rem; }
+.map-table caption { text-align: left; color: var(--muted); padding-bottom: .4rem; }
+.map-table th, .map-table td { text-align: left; padding: .3rem 1rem .3rem 0; border-bottom: 1px solid var(--line); }
+.map-group { margin: 2rem 0; }
+.map-risk { border-top: 1px solid var(--line); padding: .5rem 0 1rem; }
+.map-risk h3 { margin: .5rem 0 0; }
+.map-why, .map-none { color: var(--muted); font-size: .8rem; }
+.safety-map details { margin: .2rem 0; }
+.safety-map ul { margin: .3rem 0; padding-left: 1.25rem; }
+@media (max-width: 600px) { .map-table { display: block; overflow-x: auto; } }
