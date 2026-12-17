@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "chatarena",
+  "name": "ChatArena",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "language games",
+    "multi-agent",
+    "web UI",
+    "Python"
+  ],
+  "behavior": "Provides multi-agent language game environments in which language-model agents interact through text, with a web interface and a command-line interface.",
+  "setup": "Built-in environments are NLP Classroom (3 players), Moderator Conversation (rock-paper-scissors and tic-tac-toe), Chameleon (a social deduction game), PettingZooChess (2 players) and PettingZoo TicTacToe (2 players).",
+  "evidence": "The repository README lists these 5 environment types (checked 2026-12-17). No paper is cited.",
+  "limitation": "The repository states the project is deprecated because of a lack of wide community use, with no further updates or support planned (notice dated 2025-08-11).",
+  "links": {
+    "Code": "https://github.com/Farama-Foundation/chatarena"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "scenarios": 5,
+    "languages": [
+      "Python"
+    ]
+  },
+  "source": {
+    "organisation": "Farama Foundation",
+    "publication": "unknown",
+    "evaluator": "unknown"
+  },
+  "checked": "2026-12-17"
+}

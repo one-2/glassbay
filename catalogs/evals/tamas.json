@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "tamas",
+  "name": "TAMAS",
+  "kind": "multi-agent-security",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cdla-permissive-2.0",
+  "tags": [
+    "multi-agent",
+    "agent-security",
+    "benchmark",
+    "prompt-injection"
+  ],
+  "behavior": "Measures the robustness of multi-agent LLM systems against adversarial attacks. The attacks include direct and indirect prompt injection, impersonation, and Byzantine, colluding and contradicting agents. The paper also defines an Effective Robustness Score (ERS) for the trade-off between safety and task success.",
+  "setup": "The benchmark has 5 scenarios, 300 adversarial instances across 6 attack types, 211 tools and 100 harmless tasks. The authors run 10 backbone LLMs in 3 agent interaction configurations in AutoGen and CrewAI. Eval scripts score the logs per attack type.",
+  "evidence": "The paper (arXiv 2511.05269, v1 2025-11-07, accepted at ACL 2026 Main) reports that multi-agent systems are highly vulnerable to adversarial attacks. I did not read the per-model scores.",
+  "limitation": "I read the abstract page and the repository page, not the full paper or the data files. The repository gives its code the MIT licence and its data the CDLA-Permissive-2.0. The arXiv page lists CC BY-SA 4.0 for the paper. This entry gives the data licence. The scenario and attack names are not on the pages I read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.05269",
+    "Code": "https://github.com/microsoft/TAMAS"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "multi-agent",
+    "modalities": [
+      "text"
+    ],
+    "harness": [
+      "AutoGen",
+      "CrewAI"
+    ],
+    "measures": "propensity",
+    "rows": 300,
+    "taxonomy": "Hammond et al. 2025",
+    "categories": [
+      "Multi-Agent Security"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Ishan Kavathekar",
+      "Hemang Jain",
+      "Ameya Rathod",
+      "Ponnurangam Kumaraguru",
+      "Tanuja Ganu"
+    ],
+    "published": "2025-11-07",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  }
+}

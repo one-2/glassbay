@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "sotopia",
+  "name": "SOTOPIA",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "social intelligence",
+    "role-play",
+    "social simulation",
+    "Python"
+  ],
+  "behavior": "Simulates open-ended social interactions in which role-playing agents pursue private social goals such as coordinating, collaborating, exchanging and competing.",
+  "setup": "Language agents or humans role-play characters in varied scenarios. Each character has a private social goal. The SOTOPIA-Eval framework scores each episode on several dimensions. SOTOPIA-hard is a subset of scenarios that challenges all tested models.",
+  "evidence": "The paper (2023-10-18, checked 2026-12-17) reports significant differences in social intelligence across models. On SOTOPIA-hard, GPT-4 completes goals significantly less often than humans. The repository (353 stars at check) is MIT licensed.",
+  "limitation": "The repository README gives no scenario count and no human-play instructions. The paper is a preprint.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.11667",
+    "Code": "https://github.com/sotopia-lab/sotopia"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "optional"
+  },
+  "swarm": {
+    "agents": 2,
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Xuhui Zhou",
+      "Hao Zhu",
+      "Leena Mathur",
+      "Ruohong Zhang",
+      "Haofei Yu",
+      "Zhengyang Qi",
+      "Louis-Philippe Morency",
+      "Yonatan Bisk",
+      "Daniel Fried",
+      "Graham Neubig",
+      "Maarten Sap"
+    ],
+    "organisation": "sotopia-lab",
+    "published": "2023-10-18",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

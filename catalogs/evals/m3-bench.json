@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "m3-bench",
+  "name": "M3-Bench",
+  "kind": "conflict",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "mixed-motive",
+    "social dilemmas",
+    "cooperation"
+  ],
+  "behavior": "Measures the social behaviour of LLM agents in mixed-motive games, in which cooperation and self-interest conflict. It scores three views: behavioural trajectories, reasoning process and communication content.",
+  "setup": "The paper reports 24 mixed-motive games and tests 11 frontier LLMs and a human baseline. The README lists 12 games in four levels, from Prisoner's Dilemma and Ultimatum Game to Public Goods Game, Avalon and Werewolf.",
+  "evidence": "The paper (arXiv 2601.08462, preprint, v2 2026-04-02) reports that outcome-only metrics miss real differences between models. It describes an overthink-undercommunicate pattern, in which reasoning models communicate poorly. Top models can beat humans on outcomes, but humans are more consistent across the three views. I did not read the per-model tables.",
+  "limitation": "The abstract says 24 games and the README lists 12, and I did not resolve the gap. The README says code and datasets will be released upon paper acceptance, so access is marked private until release. It links a Hugging Face dataset that I did not open. I found no licence file.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.08462",
+    "Code": "https://github.com/FredericVAN/PKU_M3Bench",
+    "Project": "https://fredericvan.github.io/PKU_M3Bench"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "private",
+    "item_format": "simulation",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Sixiong Xie",
+      "Zhuofan Shi",
+      "Haiyang Shen",
+      "Yun Ma",
+      "Xiang Jing"
+    ],
+    "published": "2026-01-13",
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "organisation": "Peking University"
+  }
+}

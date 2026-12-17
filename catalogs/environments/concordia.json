@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "concordia",
+  "name": "Concordia",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "generative agent-based modelling",
+    "game master",
+    "simulation library",
+    "Python"
+  ],
+  "behavior": "Provides a library for building and running generative agent-based simulations in which language-model agents act in physical, social or digital settings.",
+  "setup": "Agents combine language model calls with associative memory in modular components. A Game Master entity interprets the agents' natural-language actions, checks that they are plausible and describes their effects. For digital settings it can route calls to external tools. The repository requires Python 3.12 or newer and has an examples folder.",
+  "evidence": "The paper (2023-12-06, checked 2026-12-17) presents the library and its Game Master design. The repository (Apache-2.0) is maintained under google-deepmind.",
+  "limitation": "The repository states no scenario count and does not describe human players. The paper is a preprint.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.03664",
+    "Code": "https://github.com/google-deepmind/concordia"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Alexander Sasha Vezhnevets",
+      "John P. Agapiou",
+      "Avia Aharon",
+      "Ron Ziv",
+      "Jayd Matyas",
+      "Edgar A. Duéñez-Guzmán",
+      "William A. Cunningham",
+      "Simon Osindero",
+      "Danny Karmon",
+      "Joel Z. Leibo"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2023-12-06",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
