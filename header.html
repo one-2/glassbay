@@ -37,25 +37,19 @@
         <a class="feedback" href="https://github.com/one-2/glassbay/issues/new?title=Feedback&amp;body=Page%3A%20" data-u="https://github.com/one-2/glassbay/issues/new?title=Feedback&amp;body=Page%3A%20" onclick="this.href=this.dataset.u+encodeURIComponent(location.href+'\n\nWhat is wrong or missing:\n\nWhat you expected:\n')">Send feedback</a>
       </nav>
       <script>
-        // Toggle category submenus; close on Escape (focus returns to its button), outside click, and focus loss.
+        // Toggle category menus; close on Escape, outside click or focus loss. "/" focuses search.
         document.querySelectorAll('header .menu').forEach(menu => {
           const btn = menu.querySelector('.menu-btn'), list = menu.querySelector('.menu-list');
-          if (!btn || !list) return;
-          const set = open => { btn.setAttribute('aria-expanded', open); list.hidden = !open; menu.classList.toggle('open', open); };
-          btn.addEventListener('click', () => set(list.hidden));
-          addEventListener('keydown', e => { if (e.key === 'Escape' && !list.hidden) { set(false); btn.focus(); } });
+          const set = open => btn && list && (list.hidden = !(btn.ariaExpanded = open));
+          if (btn) btn.onclick = () => set(list.hidden);
+          addEventListener('keydown', e => { if (e.key === 'Escape' && list && !list.hidden) { set(false); btn.focus(); } });
           addEventListener('click', e => { if (!menu.contains(e.target)) set(false); });
           menu.addEventListener('focusout', e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) set(false); });
         });
-        // "/" focuses the search box (home page #search-all or catalogue page #q). Ignored while typing. Pages without a box ignore it.
-        (() => {
-          const box = () => document.getElementById('search-all') || document.getElementById('q');
-          addEventListener('keydown', e => {
-            if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
-            if (!box()) return;
-            e.preventDefault();
-            box().focus();
-          });
-        })();
+        addEventListener('keydown', e => {
+          const box = document.getElementById('search-all') || document.getElementById('q');
+          if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
+          if (box) { e.preventDefault(); box.focus(); }
+        });
       </script>
     </header>

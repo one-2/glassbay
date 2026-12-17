@@ -773,8 +773,8 @@ select { background: var(--surface); color: var(--ink); }
 .top header .menu { position: relative; display: inline-flex; align-items: center; }
 .top header .menu-btn { font: inherit; font-size: .85rem; background: none; border: 0; color: var(--forest-muted); cursor: pointer; padding: .75rem .3rem .75rem .35rem; line-height: 1; }
 .top header .menu-btn::after { content: ""; display: inline-block; width: .4em; height: .4em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-.15em) rotate(45deg); }
-.top header .menu.open .menu-btn::after { transform: translateY(.05em) rotate(-135deg); }
-.top header .menu:hover > a, .top header .menu-btn:hover, .top header .menu.open > :is(a, .menu-btn), .top header .menu:has([aria-current]) > a { color: var(--forest-ink); }
+.top header .menu:has([aria-expanded=true]) .menu-btn::after { transform: translateY(.05em) rotate(-135deg); }
+.top header .menu:hover > a, .top header .menu-btn:hover, .top header .menu:has([aria-expanded=true]) > :is(a, .menu-btn), .top header .menu:has([aria-current]) > a { color: var(--forest-ink); }
 .top header .menu-btn:focus-visible, .top header .menu-list a:focus-visible { outline: 2px solid var(--forest-ink); outline-offset: 2px; }
 .top header .menu-list[hidden] { display: none; }
 .top header .menu-list { position: absolute; z-index: 30; top: 100%; left: -.75rem; min-width: 13rem; padding: .4rem; display: flex; flex-direction: column; background: var(--forest); border: 1px solid var(--forest-line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
@@ -785,7 +785,7 @@ select { background: var(--surface); color: var(--ink); }
   .top header nav { column-gap: 1rem; }
   .top header .menu { flex-wrap: wrap; }
   .top header .menu-list { flex-basis: 100%; position: static; box-shadow: none; border: 0; padding: .25rem 0 .25rem .5rem; flex-direction: row; flex-wrap: wrap; min-width: 0; column-gap: 1rem; background: none; }
-  .top header .menu.open { flex-basis: 100%; }
+  .top header .menu:has([aria-expanded=true]) { flex-basis: 100%; }
   .top header .menu-list a { padding: .45rem 0; }
 }
 
