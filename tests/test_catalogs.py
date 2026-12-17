@@ -805,12 +805,17 @@ class SharedHeader(unittest.TestCase):
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', menu[0])
         outside = full.replace(menu[0], "")
-        for kept in ("map.html", "whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
+        for kept in ("whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
             self.assertIn(kept, outside)
-        self.assertEqual(full.count("<details"), 1)
+        # GB 219: the Safety map sits in the Meta-analysis menu.
+        meta = re.search(r'<details class="menu meta">.*?</details>', full, re.S)
+        self.assertIn("<summary>Meta-analysis</summary>", meta[0])
+        self.assertIn('href="map.html"', meta[0])
+        self.assertEqual(full.count("<details"), 2)
         # Zero catalogues: no empty menu. One unclosed-tag check: every opened details closes.
         none = build.render_header({c: [] for c in build.PAGE_OF})
-        self.assertNotIn("<details", none)
+        self.assertNotIn("Catalogues</summary>", none)
+        self.assertEqual(none.count("<details"), 1)
         self.assertIn("map.html", none)
         self.assertEqual(full.count("<details"), full.count("</details>"))
         # The menu script closes on Escape and holds no model text or special token.
@@ -818,10 +823,10 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("{{", full)
 
     def test_hub_page_and_slash_shortcut(self):
-        """GB 218: the hub is in the Catalogues menu, counts come from entries, '/' focuses the search box."""
+        """GB 218: the hub is in the Meta-analysis menu (GB 219), counts come from entries, '/' focuses the search box."""
         import build
         full = build.render_header({c: [{"id": "x"}] for c in build.PAGE_OF})
-        self.assertIn('href="multiagent.html"', re.search(r'<details class="menu">.*?</details>', full, re.S)[0])
+        self.assertIn('href="multiagent.html"', re.search(r'<details class="menu meta">.*?</details>', full, re.S)[0])
         self.assertIn("e.key !== '/'", full)
         self.assertNotIn("./#search-all", full)  # no box: "/" does nothing
         self.assertIn("closest('input, textarea, select, [contenteditable]')", full)  # ignored while typing
