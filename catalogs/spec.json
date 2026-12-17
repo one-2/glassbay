@@ -777,7 +777,7 @@
         "params",
         "inference",
         "subject",
-        "weights",
+        "output",
         "evaluator"
       ],
       "entry_fields": [
@@ -1010,7 +1010,7 @@
         "params",
         "subject",
         "weights",
-        "evaluator"
+        "site"
       ],
       "entry_fields": [
         "params",
@@ -1238,7 +1238,7 @@
       "filters": [
         "kind",
         "type",
-        "modalities",
+        "updates",
         "data_format",
         "rows",
         "subject"
@@ -1510,8 +1510,7 @@
       "filters": [
         "kind",
         "type",
-        "subject",
-        "evaluator",
+        "setting",
         "threat",
         "stage",
         "oversight"
