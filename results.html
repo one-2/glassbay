@@ -24,9 +24,10 @@
   <main id="main" class="wrap">
     <h1>Results across models</h1>
     <p id="status" aria-live="polite">…</p>
+    <p>These numbers come from papers, pulled out by our parser. Each row is one result for one model. Pick a metric to compare models, or pick a model to see all its results.</p>
     <p class="results-warning">The paper parser is unreliable and these numbers are probably wrong. <a href="https://github.com/one-2/glassbay/issues/52">The fix is tracked in issue 52</a>.</p>
-    <p>The table compares values that share one metric and one unit. Pick a metric below. Values from different metrics or units never share a table. Values from different evals or settings can still measure different things. Read the Entry, Setting and n columns before you compare.</p>
-    <label class="rv-filter" id="metric-pick" hidden><span>Metric and unit</span><select id="metric" aria-label="Metric and unit"></select></label>
+    <p>Values with different metrics or units never share a table. Values from different evals or settings can still measure different things. Read the Entry, Setting and n columns before you compare.</p>
+    <label class="rv-filter" id="metric-pick" hidden><span>View</span><select id="metric" aria-label="Metric or model"></select></label>
     <div id="export" class="export-bar"></div>
     <div id="viewer"></div>
     <noscript><p>This page needs JavaScript to read the results, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/_results">browse the source files</a>.</p></noscript>

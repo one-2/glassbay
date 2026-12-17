@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "magic-benchmark",
+  "name": "MAgIC",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "benchmark",
+    "social deduction",
+    "game theory",
+    "Python"
+  ],
+  "behavior": "Runs competition-style games that measure judgement, reasoning, deception, self-awareness, cooperation, coordination and rationality of language-model agents.",
+  "setup": "The benchmark uses 5 scenarios: Chameleon, Undercover, Cost Sharing, Prisoner's Dilemma and Public Good. Scoring uses game win rate and ability metrics for cognition, adaptability, rationality and collaboration. A probabilistic graphical model method augments agents. Games run from the command line with arena_runner.py.",
+  "evidence": "The paper (EMNLP 2024; v1 2023-11-14, checked 2026-12-17) evaluates 7 language models. It reports that the strongest model outperforms the weakest by more than threefold, and that the graphical model method raises scores by about 37% on average.",
+  "limitation": "The repository states that the code supports only OpenAI models. It gives no agent count.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.08562",
+    "Code": "https://github.com/cathyxl/MAgIC"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "unknown",
+    "scenarios": 5,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Lin Xu",
+      "Zhiyuan Hu",
+      "Daquan Zhou",
+      "Hongyu Ren",
+      "Zhen Dong",
+      "Kurt Keutzer",
+      "See Kiong Ng",
+      "Jiashi Feng"
+    ],
+    "published": "2023-11-14",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
