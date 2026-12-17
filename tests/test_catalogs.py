@@ -447,7 +447,7 @@ class Language(unittest.TestCase):
         import re
         from entries import us_spellings
         found = {}
-        files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md",
+        files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md", "about.html", "whatsnew.html", "category.html",
                  *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards", "modelorgs")]]
         for name in files:
             text = page_source(name)
@@ -602,15 +602,27 @@ class SiteCatalogues(unittest.TestCase):
             self.assertNotIn("{{", index)
             self.assertNotIn("Not built yet.", index)
             self.assertNotIn('id="plans"', index)
-            self.assertIn('<h3 class="label">Meta-analysis</h3>', index)
+            for slug, label in (("testbeds.html", "Testbeds"), ("defences.html", "Defences and probes"),
+                                ("datasources.html", "Data sources"), ("meta.html", "Meta-analysis")):
+                self.assertIn(f'<h3 class="label"><a href="{slug}">{label}</a></h3>', index)
+            meta_col = index.split('<h3 class="label"><a href="meta.html">Meta-analysis</a></h3>')[1].split('</div>\n      </div>')[0]
+            self.assertIn('href="taxonomies.html"', meta_col)
             self.assertEqual(index.count('class="popular-grid cat-grid"'), 1)
             about = (out / "about.html").read_text()
-            for heading in ('<h2 id="vision">', '<h2 id="priorities">'):
+            for heading in ('<h2 id="vision">', '<h2 id="audience">', '<h2 id="priorities">', '<h2 id="whats-new">'):
                 self.assertIn(heading, about)
+            self.assertLess(about.index('id="priorities"'), about.index('id="whats-new"'))
+            self.assertIn('href="feed.xml"', about)
             self.assertNotIn("{{", about)
             self.assertIn("about.html", (out / "sitemap.xml").read_text())
-            for page in ("index.html", "about.html", "whatsnew.html", "map.html", "evals.html"):
-                self.assertIn('<a href="about.html">About</a>', (out / page).read_text(), page)
+            for page in ("index.html", "about.html", "whatsnew.html", "map.html", "evals.html", "testbeds.html", "defences.html", "datasources.html", "meta.html"):
+                text = (out / page).read_text()
+                self.assertIn('<a href="about.html">About</a>', text, page)
+                footer = re.search(r'<footer class="wrap">.*?</footer>', text, re.S)[0]
+                for cat in ("testbeds.html", "defences.html", "datasources.html", "meta.html"):
+                    self.assertIn(f'href="{cat}"', footer, page)
+                for cat_page in build.PAGE_OF.values():
+                    self.assertNotIn(f'href="{cat_page}"', footer, page)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -783,7 +795,7 @@ class SharedHeader(unittest.TestCase):
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
-            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) if n.endswith(".html")))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
                 m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
@@ -804,39 +816,68 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
         self.assertIn("evals.html", empty)
 
-    def test_catalogues_sit_in_one_menu(self):
-        """GB 210: catalogue links are in the Catalogues details element. Other links stay at the top level."""
+    def test_category_menus_in_header(self):
+        """GB 243: 4 clickable category headings with dropdown subpages; About replaces What's new in the topbar."""
         import build
         groups = {c: [{"id": "x"}] for c in build.PAGE_OF}
         full = build.render_header(groups)
-        menu = re.search(r'<details class="menu">.*?</details>', full, re.S)
-        self.assertIsNotNone(menu)
-        self.assertIn("<summary>Catalogues</summary>", menu[0])
+        for cat in build.CATEGORY_PAGES:
+            self.assertIn(f'href="{cat}"', full)
         for page in build.PAGE_OF.values():
-            self.assertIn(f'href="{page}"', menu[0])
-        outside = full.replace(menu[0], "")
-        for kept in ("whatsnew.html", "CONTRIBUTING.md", 'class="feedback"'):
-            self.assertIn(kept, outside)
-        # GB 219: the Safety map sits in the Meta-analysis menu.
-        meta = re.search(r'<details class="menu meta">.*?</details>', full, re.S)
-        self.assertIn("<summary>Meta-analysis</summary>", meta[0])
-        self.assertIn('href="map.html"', meta[0])
-        self.assertEqual(full.count("<details"), 2)
-        # Zero catalogues: no empty menu. One unclosed-tag check: every opened details closes.
+            self.assertIn(f'href="{page}"', full)
+        self.assertEqual(full.count('class="menu-btn"'), 4)
+        self.assertEqual(full.count('class="menu-list"'), 4)
+        self.assertIn('href="about.html">About</a>', full)
+        self.assertNotIn('whatsnew.html', full)
+        # GB 219: Safety map and Multi-agent work sit in the Meta-analysis menu.
+        meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
+        self.assertIsNotNone(meta)
+        self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
+        for sub in ("map.html", "multiagent.html", "taxonomies.html"):
+            self.assertIn(f'href="{sub}"', meta[0])
+        # Zero catalogues: empty submenus drop their toggle/list, category links stay, div tags balance.
         none = build.render_header({c: [] for c in build.PAGE_OF})
-        self.assertNotIn("Catalogues</summary>", none)
-        self.assertEqual(none.count("<details"), 1)
+        for cat in build.CATEGORY_PAGES:
+            self.assertIn(f'href="{cat}"', none)
+        self.assertEqual(none.count('class="menu-btn"'), 1)  # only Meta-analysis keeps map + multiagent
         self.assertIn("map.html", none)
-        self.assertEqual(full.count("<details"), full.count("</details>"))
+        self.assertEqual(full.count("<div"), full.count("</div>"))
+        self.assertEqual(none.count("<div"), none.count("</div>"))
         # The menu script closes on Escape and holds no model text or special token.
         self.assertIn("Escape", full)
         self.assertNotIn("{{", full)
+
+    def test_category_pages_and_edge_inputs(self):
+        """GB 243: 4 category landing pages handle empty, zero-count, malformed and special-token inputs."""
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "_site"
+            build.build(out)
+            for slug, (title, _, items) in build.CATEGORY_PAGES.items():
+                text = (out / slug).read_text()
+                self.assertIn(f"<h1>{title}</h1>", text)
+                self.assertNotIn("{{", text)
+                self.assertIn(slug, (out / "sitemap.xml").read_text())
+                for _, page, label, _ in items:
+                    self.assertIn(f'href="{page}">{label}</a>', text)
+        # Empty input, zero count, and special tokens / malformed items
+        self.assertIn("No pages in this category.", build.category_body("testbeds.html", {}))
+        zero = build.category_body("testbeds.html", {"evals": [], "environments": [{"id": "a"}], "modelorgs": []})
+        self.assertIn("<span>0 entries</span>", zero)
+        self.assertIn("<span>1 entry</span>", zero)
+        self.assertNotIn("unchecked", zero)
+        with mock.patch.dict(build.CATEGORY_PAGES, {"testbeds.html": ("T & <x>", "D {{y}} <|im_end|>", (("evals", "evals.html", "E <b>", "S <|im_end|> {{z}}"),))}):
+            rendered = build.category_page("testbeds.html", {"evals": []}, None)
+            self.assertIn("T &amp; &lt;x&gt;", rendered)
+            self.assertIn("&lt;|im_end|&gt;", rendered)
+            self.assertNotIn("<x>", rendered)
+            self.assertNotIn("<b>", rendered)
 
     def test_hub_page_and_slash_shortcut(self):
         """GB 218: the hub is in the Meta-analysis menu (GB 219), counts come from entries, '/' focuses the search box."""
         import build
         full = build.render_header({c: [{"id": "x"}] for c in build.PAGE_OF})
-        self.assertIn('href="multiagent.html"', re.search(r'<details class="menu meta">.*?</details>', full, re.S)[0])
+        self.assertIn('href="multiagent.html"', re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)[0])
         self.assertIn("e.key !== '/'", full)
         self.assertNotIn("./#search-all", full)  # no box: "/" does nothing
         self.assertIn("closest('input, textarea, select, [contenteditable]')", full)  # ignored while typing
@@ -873,6 +914,7 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(index.count('class="results-link"'), 1)
         self.assertIn('<meta name="robots" content="noindex">', (ROOT / "results.html").read_text())
         self.assertIn("prefers-reduced-motion", index)
+        self.assertIn('header nav .menu-list a', index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
 
     def test_pages_have_skip_link_canonical_and_og(self):
@@ -880,7 +922,7 @@ class SharedHeader(unittest.TestCase):
         site = ROOT / "_site"
         if not (site / "index.html").exists():
             build.build(site)
-        for name in build.PAGES:
+        for name in build.PAGES + tuple(build.CATEGORY_PAGES):
             if not name.endswith(".html"):
                 continue
             text = (site / name).read_text()
@@ -1001,6 +1043,8 @@ class WhatsNew(unittest.TestCase):
             build.build(out)
             page = (out / "whatsnew.html").read_text()
             self.assertNotIn("{{", page)
+            self.assertIn('url=about.html#whats-new', page)
+            self.assertIn('href="about.html#whats-new"', page)
             self.assertIn('href="feed.xml"', page)
             self.assertTrue((out / "feed.json").exists() and (out / "feed.xml").exists())
 
