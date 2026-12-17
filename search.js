@@ -46,16 +46,29 @@
     return lazyEntries;
   }
 
+  // Unchecked candidates (auto-extracted), loaded when the toggle first turns on.
+  const toggle = document.getElementById('search-cand');
+  let candidates = null;
+  async function loadCandidates() {
+    if (!candidates) {
+      const r = await fetch('data/search-candidates.json?v=' + BUILD);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      candidates = (await r.json()).entries || {};
+    }
+    return candidates;
+  }
+
   async function render() {
     const query = input.value.trim();
     const params = new URLSearchParams(location.search);
     if (query) params.set('q', query); else params.delete('q');
+    if (toggle.checked) params.set('cand', '1'); else params.delete('cand');
     history.replaceState(null, '', params.size ? '?' + params : location.pathname);
     out.replaceChildren();
     status.textContent = '';
     if (!query) return;
     let loaded;
-    try { loaded = { ...(await load()), more: await loadLazy() }; } catch (err) {
+    try { loaded = { ...(await load()), more: await loadLazy(), cand: toggle.checked ? await loadCandidates() : {} }; } catch (err) {
       const note = el('p', 'The data did not load (' + err.message + '). Try again, or read the ');
       const link = el('a', 'raw data on GitHub');
       link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
@@ -63,23 +76,28 @@
       out.replaceChildren(note);
       return;
     }
-    const { spec, entries, more } = loaded;
+    const { spec, entries, more, cand } = loaded;
     if (query !== input.value.trim()) return;
     const needle = query.toLowerCase();
     const hits = [];
-    for (const [catalog, group] of Object.entries({ ...entries, ...more })) {
-      for (const entry of group) if (haystack(entry).includes(needle)) hits.push([catalog, entry]);
-    }
+    const scan = (groups, unchecked) => {
+      for (const [catalog, group] of Object.entries(groups)) {
+        for (const entry of group) if (haystack(entry).includes(needle)) hits.push([catalog, entry, unchecked]);
+      }
+    };
+    scan({ ...entries, ...more }, false);
+    scan(cand, true); // after every hand-checked hit
     const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
     status.textContent = hits.length ? countText : 'No matches';
     if (!hits.length) { out.append(el('p', 'No matches for "' + query + '". Try fewer or different words.', 'search-count')); return; }
     out.append(el('p', countText, 'search-count'));
     const list = el('ul', null, 'search-list');
-    for (const [catalog, entry] of hits.slice(0, LIMIT)) {
+    for (const [catalog, entry, unchecked] of hits.slice(0, LIMIT)) {
       const item = el('li');
       const link = el('a');
       link.href = 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id);
       link.append(el('b', entry.name), el('span', spec[catalog].emoji + ' ' + spec[catalog].title, 'search-cat'), el('span', entry.behavior, 'search-text'));
+      if (unchecked) link.append(el('span', 'auto-extracted, unchecked', 'candidate-badge'));
       item.append(link);
       list.append(item);
     }
@@ -118,7 +136,7 @@
     const draw = which => {
       const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))
         .sort(([, a], [, b]) => b.downloads - a.downloads)
-        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, which ? 5 : 8)
+        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, 4)
         .map(([key, { downloads }]) => {
           const [catalog, entry] = byKey.get(key);
           return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
@@ -126,7 +144,7 @@
       // A general model report or card says nothing about safety alone, so the list skips it.
       const cited = Object.entries(popularity.papers)
         .map(([url, paper]) => [url, paper, all.filter(([catalog, e]) => e.links.Paper === url && (!which || catalog === which)).length])
-        .filter(([, paper, count]) => count > 0 && !GENERAL.test(paper.title)).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)
+        .filter(([, paper, count]) => count > 0 && !GENERAL.test(paper.title)).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 4)
         .map(([url, paper, count]) => [link(paper.title, url), fmt(paper.citations) + ' citations · ' + count + (count === 1 ? ' entry' : ' entries') + ' here']);
       document.getElementById('popular-list').replaceChildren(...ranked(downloaded));
       document.getElementById('papers-list').replaceChildren(...ranked(cited));
@@ -160,6 +178,8 @@
     if (e.key === 'ArrowDown') all[Math.min(i + 1, all.length - 1)].focus();
     else if (i === 0) input.focus(); else all[i - 1].focus();
   });
+  toggle.checked = new URLSearchParams(location.search).get('cand') === '1';
+  toggle.addEventListener('change', render);
   input.form.addEventListener('submit', e => e.preventDefault());
   input.value = new URLSearchParams(location.search).get('q') || '';
   if (input.value) render();

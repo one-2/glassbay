@@ -68,6 +68,8 @@ def render_header(groups):
     for catalog, page in PAGE_OF.items():
         if not groups.get(catalog):
             text = re.sub(rf'^ *<a href="{page}">[^\n]*\n', "", text, flags=re.M)
+    if not any(groups.get(c) for c in PAGE_OF):
+        text = re.sub(r'^ *<details class="menu">.*?</details>\n', "", text, flags=re.M | re.S)  # no catalogue to list: no empty menu
     return text
 
 
@@ -190,6 +192,8 @@ def write_data(out, shown, scores, spec_of, unchecked=None):
                                         "entries": {c: [slim(e) for e in g] for c, g in shown.items() if c not in lazy}, "lazy": {c: len(shown[c]) for c in lazy}})
     for c in lazy:
         dump(out / "data" / f"search-{c}.json", {"entries": [slim(e) for e in shown[c]]})
+    # The home search loads this file only when "Include unchecked candidates" is on.
+    dump(out / "data" / "search-candidates.json", {"entries": {c: [slim(e) for e in g] for c, g in unchecked.items() if c in shown}})
     # An on-demand catalogue has no results, so the results page needs none of its names. The results page gets normalised rows (GB 194). Entry pages keep the raw rows.
     dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() if c not in lazy for e in g}, "results": normalise(scores)})
 
