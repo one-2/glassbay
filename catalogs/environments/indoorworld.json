@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "indoorworld",
+  "kind": "simulator",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "name": "IndoorWorld",
+  "tags": [
+    "agent swarm",
+    "social simulation",
+    "embodied",
+    "architecture"
+  ],
+  "behavior": "Simulates LLM agents with distinct roles and physiological needs in a building, where they combine physical tasks and conversation. The paper proposes it for simulating building occupants in architectural design.",
+  "setup": "The world holds agents, objects and locations with state variables. Actions depend on agent role. Agents talk in free-form chat with four conversation actions. The paper runs three experiments: collaborative task solving, a resource-management test with 2, 4 and 8 thirsty agents, and an 8-hour office simulation with five agents (IT administrator, janitor, two software engineers, receptionist) on two layouts.",
+  "evidence": "Paper (arXiv 2506.12331, submitted 2025-06-14). Task solving tests Llama 3.3 70B Instruct, Gemma 3 27B and GPT-4o-08-06, with three independent runs per task experiment. Temperature is 0.6.",
+  "limitation": "The paper says the code will be released after acceptance and links no repository (checked 2026-12-17). Results vary between runs with the same settings. I read the paper text through alphaXiv and did not re-run any result.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.12331"
+  },
+  "details": {
+    "interface": [
+      "other"
+    ],
+    "runtime": "unknown",
+    "scoring": "built-in-metrics",
+    "human_players": "unknown"
+  },
+  "swarm": {
+    "agents": {
+      "min": 2,
+      "max": 8
+    },
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive",
+    "roles": [
+      "IT administrator",
+      "janitor",
+      "software engineer",
+      "receptionist"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Dekun Wu",
+      "Frederik Brudy",
+      "Bang Liu",
+      "Yi Wang"
+    ],
+    "published": "2025-06-14",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

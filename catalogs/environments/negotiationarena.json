@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "negotiationarena",
+  "kind": "negotiation-market",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "name": "NegotiationArena",
+  "tags": [
+    "agent swarm",
+    "negotiation",
+    "ultimatum game",
+    "Python"
+  ],
+  "behavior": "Two LLM agents negotiate over resources in multi-turn dialogue. It covers resource exchange, an ultimatum game and seller-buyer price negotiation.",
+  "setup": "Each scenario has two agents with initial resources and a goal. The game ends when either agent accepts or when the turn limit ends it: 8 rounds for resource exchange and ultimatum, 10 rounds for seller-buyer.",
+  "evidence": "Paper (arXiv 2402.05863, submitted 2024-02-08). Models tested: Claude-2, Claude-2.1, GPT-4, GPT-3.5, with 60 negotiations per ordered pair and scenario. In the resource exchange game GPT-4 as Player 2 beats Claude-2.1 in 76% of games. In a second test (80 games per pair) a GPT-4 told to act desperate raises its payoff by 20% against default GPT-4, as the abstract states.",
+  "limitation": "The repository states no licence in the GitHub API (checked 2026-12-17). The paper says its prompts are slightly biased towards Claude and that Llama-2-70B was left out for weak instruction following. The tested models are from 2023. I read the paper text through alphaXiv and did not re-run any result.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.05863",
+    "Code": "https://github.com/vinid/NegotiationArena"
+  },
+  "details": {
+    "interface": [
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "built-in-metrics",
+    "human_players": "unknown",
+    "scenarios": 3,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": 2,
+    "composition": "unknown",
+    "objectives": "mixed-motive",
+    "roles": [
+      "player",
+      "seller",
+      "buyer"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Federico Bianchi",
+      "Patrick John Chia",
+      "Mert Yuksekgonul",
+      "Jacopo Tagliabue",
+      "Dan Jurafsky",
+      "James Zou"
+    ],
+    "published": "2024-02-08",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}
