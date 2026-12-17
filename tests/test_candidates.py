@@ -201,12 +201,12 @@ class Queue(unittest.TestCase):
 class RealData(unittest.TestCase):
     """Reads the committed catalogues, not a temp directory."""
 
-    def test_no_candidate_repeats_an_incident_link(self):
-        """Batch 3: four incident links (toxic-chat, hh-rlhf, hackaprompt, the red-teaming paper) were also candidates in other catalogues. Keep the checked entry."""
-        incident_urls = {IC.url_key(u) for e in E.entries()["incidents"] for u in e["links"].values() if u}
-        self.assertTrue(incident_urls)
+    def test_no_candidate_repeats_a_checked_entry_link(self):
+        """Batch 3: a candidate that shares any link URL with a checked entry in any catalogue is dropped. The checked entry wins."""
+        checked = {IC.url_key(u) for group in E.entries().values() for e in group for u in e["links"].values() if u}
+        self.assertTrue(checked)
         repeats = [(c, e["id"]) for c, group in E.candidates().items() for e in group
-                   for u in e["links"].values() if u and IC.url_key(u) in incident_urls]
+                   for u in e["links"].values() if u and IC.url_key(u) in checked]
         self.assertEqual(repeats, [])
 
 
