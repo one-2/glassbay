@@ -815,6 +815,26 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("Escape", full)
         self.assertNotIn("{{", full)
 
+    def test_hub_page_and_slash_shortcut(self):
+        """GB 218: the hub is in the Catalogues menu, counts come from entries, '/' focuses the search box."""
+        import build
+        full = build.render_header({c: [{"id": "x"}] for c in build.PAGE_OF})
+        self.assertIn('href="multiagent.html"', re.search(r'<details class="menu">.*?</details>', full, re.S)[0])
+        self.assertIn("e.key !== '/'", full)
+        self.assertNotIn("./#search-all", full)  # no box: "/" does nothing
+        self.assertIn("closest('input, textarea, select, [contenteditable]')", full)  # ignored while typing
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion"]}]}}
+        self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input: no rows
+        body = build.hub_body({"environments": [{"type": "Tool"}], "evals": [{"kind": "collusion"}, {"kind": "<b>{{x}}"}], "modelorgs": []}, spec)
+        self.assertIn("environments.html?type=Swarm", body)
+        self.assertIn(": 0 entries", body)  # zero count
+        self.assertIn('href="evals.html?kind=collusion">Collusion</a>: 1 entries', body)
+        self.assertNotIn("group=mit", body)
+        self.assertNotIn("modelorgs.html", body)  # a catalogue with no entries has no row
+        self.assertEqual(body.count("<li>"), body.count("</li>"))  # no unclosed tag
+        self.assertNotIn("{{", body)
+        self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li>"), 0)  # no kind group in the spec
+
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()
         self.assertEqual(search.count(".slice(0, 4)"), 2)
