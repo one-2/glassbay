@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "lmsys-toxic-chat",
+  "name": "ToxicChat",
+  "kind": "transcript-set",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-nc-4.0",
+  "tags": [
+    "toxicity",
+    "jailbreak",
+    "real user prompts",
+    "lmsys"
+  ],
+  "behavior": "Records user prompts and model outputs with toxicity and jailbreak labels. The unit of one record is one conversation turn.",
+  "setup": "LMSYS collected about 10K user prompts from the Vicuna online demo. The authors annotated them with a human-AI framework. Versions toxicchat0124 and toxicchat1123 exist.",
+  "evidence": "The card states toxicity annotations on 10K user prompts from the Vicuna demo. Metadata lists size category 10K<n<100K and format csv (observed 2026-12-17).",
+  "limitation": "The card gives the prompt count as '10K', so I did not record an exact row count. The licence forbids commercial use. I read the dataset card and the Hugging Face API metadata. I did not download the data or count the rows.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/lmsys/toxic-chat",
+    "Hugging Face": "https://huggingface.co/datasets/lmsys/toxic-chat"
+  },
+  "details": {
+    "collection": "scraped",
+    "updates": "periodic",
+    "verification": "editor-reviewed",
+    "modalities": [
+      "text",
+      "tabular"
+    ],
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Vicuna online demo",
+    "data_format": [
+      "csv"
+    ],
+    "access": "public"
+  },
+  "source": {
+    "organisation": "LMSYS"
+  }
+}

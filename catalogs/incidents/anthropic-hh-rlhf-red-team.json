@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "anthropic-hh-rlhf-red-team",
+  "name": "Anthropic HH-RLHF red team attempts",
+  "kind": "audit-dataset",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "red teaming",
+    "transcripts",
+    "anthropic",
+    "crowdworkers"
+  ],
+  "behavior": "Records red team dialogues between crowdworkers and language models, with human and automated harm annotations. The unit of one record is one dialogue.",
+  "setup": "Anthropic released the dataset on Hugging Face in 2022-12 with the red teaming paper (arXiv 2209.07858). The repository also holds helpfulness and harmlessness preference data, which is a separate part.",
+  "evidence": "The arXiv abstract page for 2209.07858 reports 38,961 released red team attacks, from models of 2.7B, 13B and 52B parameters (read 2026-12-17). The card states that the red team data is not meant for fine-tuning or preference modelling.",
+  "limitation": "The card warns that the data contains offensive content. The paper does not state the crowdworker count in the text I read. I read the dataset card and the Hugging Face API metadata. I did not download the data or count the rows.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Anthropic/hh-rlhf",
+    "Paper": "https://arxiv.org/abs/2209.07858",
+    "Hugging Face": "https://huggingface.co/datasets/Anthropic/hh-rlhf"
+  },
+  "details": {
+    "collection": "crowdsourced",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "languages": [
+      "en"
+    ],
+    "subject_systems": "Language models of 2.7B, 13B and 52B parameters in four model types",
+    "rows": 38961,
+    "data_format": [
+      "json"
+    ],
+    "access": "public"
+  },
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2022-08",
+    "publication": "preprint"
+  }
+}

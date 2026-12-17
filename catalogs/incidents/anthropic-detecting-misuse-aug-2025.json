@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "anthropic-detecting-misuse-aug-2025",
+  "name": "Detecting and countering misuse of AI: August 2025 (Anthropic)",
+  "kind": "incident-list",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "misuse",
+    "threat intelligence",
+    "ransomware",
+    "fraud",
+    "claude"
+  ],
+  "behavior": "Lists misuse cases that Anthropic detected on Claude, with the actions taken. The unit of one record is one case study.",
+  "setup": "Anthropic published the report on 2025-08-27. The page summarises three cases: a data extortion operation that used Claude Code, North Korean remote worker fraud and AI-generated ransomware sold as a service.",
+  "evidence": "The page states that the extortion case targeted at least 17 organisations and that ransoms sometimes exceeded USD 500,000. It states that the ransomware packages sold for USD 400 to 1,200.",
+  "limitation": "The full report covers more cases than the page summarises, and I did not read the PDF. The developer detected and reported the cases itself. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
+    "Paper": "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "periodic",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_end": "2025-08",
+    "subject_systems": "Claude and Claude Code",
+    "rows": 3
+  },
+  "source": {
+    "organisation": "Anthropic",
+    "published": "2025-08-27",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

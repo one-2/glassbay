@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "awful-ai",
+  "name": "Awful AI",
+  "kind": "incident-list",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc0-1.0",
+  "tags": [
+    "curated list",
+    "harmful ai",
+    "discrimination",
+    "surveillance"
+  ],
+  "behavior": "Lists scary and harmful uses of AI, grouped by category. The unit of one record is one application.",
+  "setup": "David Dao maintains the list as a Markdown README on GitHub. The categories are discrimination, influencing and fakes, surveillance, data crimes, social credit, misleading platforms and scams, climate and military. It also has a contestational AI section and an annual award.",
+  "evidence": "The page shows about 60 harmful-use entries, 16 contestational entries and 6 award winners (read 2026-12-17). Discrimination has about 26 entries. The licence is CC0 1.0.",
+  "limitation": "The page shows no date for the last commit and the newest dated content is the 2024 award. Entries are not independently verified. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://github.com/daviddao/awful-ai"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "unknown",
+    "verification": "source-cited",
+    "modalities": [
+      "text"
+    ],
+    "languages": [
+      "en"
+    ],
+    "rows": 60,
+    "data_format": [
+      "text"
+    ],
+    "access": "public"
+  },
+  "source": {
+    "organisation": "David Dao"
+  }
+}
