@@ -516,7 +516,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; }
 .doc .grid th, .safety-map .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .doc .grid td, .safety-map .grid td { padding: .45rem .7rem; }
-.doc .grid td:first-child, 
+.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; }
 
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
@@ -743,7 +743,7 @@ select { background: var(--surface); color: var(--ink); }
 .safety-map h1 { margin-bottom: 1rem; }
 .safety-map h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); text-wrap: balance; }
 .safety-map > .table-wrap { margin: 1rem 0 0; overflow-x: auto; }
-.map-group { scroll-margin-top: 66px; }
+.map-group, .map-cards .entry { scroll-margin-top: 66px; }
 .map-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; align-items: start; margin-top: 1rem; }
 .map-cards > .label { grid-column: 1 / -1; margin: 0; }
 .map-cards .entry { margin: 0; height: 100%; }
