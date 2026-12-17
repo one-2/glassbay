@@ -98,6 +98,13 @@ class EntryLinks(unittest.TestCase):
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
 
+    def test_fuzzy_search(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/fuzzy_check.js")], check=True, cwd=ROOT)
+
 
     def test_curated_link_coverage(self):
         groups = entries()

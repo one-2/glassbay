@@ -21,7 +21,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",

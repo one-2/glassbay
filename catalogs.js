@@ -714,10 +714,11 @@ function saturationOf(scores) {
     const f = FILTERS[name];
     return f.key === skip || !state[f.key] || f.test(e, state[f.key]);
   }) && (!useParams || slider.matches(e.params || 0)) && (!useRows || rowsSlider.matches(e.details.rows || 0)) && matchesText(e);
-  const matchesText = e => {
-    const needle = state.q.trim().toLowerCase();
-    return !needle || [e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase().includes(needle);
-  };
+  let fuzzy;
+  // fuzzy.js: textScore is 100 for an exact match, less for a typo match, 0 for none.
+  let textTokens = [];
+  const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
+  const matchesText = e => !textTokens.length || textScore(e) > 0;
 
   function renderControls() {
     const box = $('dynamic-filters');
@@ -866,10 +867,14 @@ function saturationOf(scores) {
   }
 
   function render(controls = true) {
+    if (state.q.trim() && !window.Fuzzy) { (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r })))).then(() => render(controls)); return; }
     $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
+    textTokens = window.Fuzzy ? Fuzzy.query(state.q) : [];
+    // Exact text matches first, then typo matches. Each tier keeps the chosen sort.
     const shown = sorted(all.filter(e => matches(e)));
+    if (textTokens.length) { const exact = new Set(shown.filter(e => textScore(e) === 100)); shown.sort((a, b) => exact.has(b) - exact.has(a)); }
     if (controls) renderControls();
     $('catalog-count').textContent = shown.length.toLocaleString('en-AU');
     shownEntries = shown;
