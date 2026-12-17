@@ -844,8 +844,8 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input: no rows
         body = build.hub_body({"environments": [{"type": "Tool"}], "evals": [{"kind": "collusion"}, {"kind": "<b>{{x}}"}], "modelorgs": []}, spec)
         self.assertIn("environments.html?type=Swarm", body)
-        self.assertIn(": 0 entries", body)  # zero count
-        self.assertIn('href="evals.html?kind=collusion">Collusion</a>: 1 entries', body)
+        self.assertIn("<span>0 entries</span>", body)  # zero count
+        self.assertIn('href="evals.html?kind=collusion">Collusion</a><span>1 entry</span>', body)
         self.assertNotIn("group=mit", body)
         self.assertNotIn("modelorgs.html", body)  # a catalogue with no entries has no row
         self.assertEqual(body.count("<li>"), body.count("</li>"))  # no unclosed tag
@@ -855,9 +855,9 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual([build.agent_buckets(e) for e in ({}, {"swarm": None}, {"swarm": {"agents": None}}, {"swarm": {"agents": 0}})], [[], [], [], []])
         envs = [{"swarm": {"agents": 3, "objectives": "mixed-motive"}}, {"swarm": {"agents": 101, "objectives": "unknown"}}, {"swarm": {"objectives": "<x>{{"}}, {}]
         hub = build.hub_body({"environments": envs}, spec)
-        self.assertIn('environments.html?relationship=mixed-motive">Mixed-motive</a>: 1 entries', hub)
-        self.assertIn('environments.html?agents=2%20to%205">2 to 5 agents</a>: 1 entries', hub)
-        self.assertIn('agents=Over%20100">Over 100 agents</a>: 1 entries', hub)
+        self.assertIn('environments.html?relationship=mixed-motive">Mixed-motive</a><span>1 entry</span>', hub)
+        self.assertIn('environments.html?agents=2%20to%205">2 to 5 agents</a><span>1 entry</span>', hub)
+        self.assertIn('agents=Over%20100">Over 100 agents</a><span>1 entry</span>', hub)
         self.assertNotIn("<x>", hub)
         self.assertNotIn("relationship=", build.hub_body({"environments": [{}]}, spec))
         self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li>"), 0)  # no kind group in the spec
