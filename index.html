@@ -74,7 +74,7 @@
         <label class="search-cand"><input type="checkbox" id="search-cand"> Include unchecked candidates</label>
       </form>
       <div id="search-results"></div>
-      <div class="popular-grid">
+      <div class="popular-grid cat-grid">
         <div>
           <h3 class="label">Measure and protect</h3>
           <ol>
@@ -99,26 +99,22 @@
             <li><div><a href="modelcards.html"><span aria-hidden="true">📇</span> Model cards</a><p class="metrics"><span data-count="modelcards">–</span> entries<span data-cand="modelcards"></span></p><p class="summary">Model cards and system cards that developers publish, with the safety evaluations that each card reports.</p></div></li>
           </ol>
         </div>
+        <div>
+          <h3 class="label">Meta-analysis</h3>
+          <ol>
+            <li><div><a href="map.html"><span aria-hidden="true">🧭</span> Safety map</a><p class="summary">Risk categories from the MIT AI Risk Repository, each with its linked entries.</p></div></li>
+            <li><div><a href="multiagent.html"><span aria-hidden="true">🤝</span> Multi-agent work</a><p class="summary">Environments, datasets, evaluations and model organisms that involve several AI agents.</p></div></li>
+          </ol>
+        </div>
       </div>
     </section>
 
-    <section id="plans" class="wrap">
-      <div class="section-head">
-        <h2>Planned</h2>
-        <p class="note">Not built yet.</p>
-      </div>
-      <ul>
-        <li><a href="https://github.com/one-2/glassbay/issues/23">Gate verdicts for the open leads</a>. More candidates then reach the catalogues.</li>
-        <li><a href="https://github.com/one-2/glassbay/issues/52">Better paper parsing</a>. More fields then come from the source.</li>
-        <li><a href="https://github.com/one-2/glassbay/issues/78">Inspect links and Docker bundles</a> to rerun each evaluation.</li>
-        <li><a href="https://github.com/one-2/glassbay/issues/86">Saturation thresholds and gaming signals</a> for benchmarks.</li>
-      </ul>
-    </section>
   </main>
 
   <footer class="wrap">
     <p>Work in progress. Labels can be wrong. Check the source before you rely on an entry.</p>
     <nav aria-label="Footer">
+      <a href="about.html">About</a>
       <a href="evals.html">Evaluations</a>
       <a href="guardrails.html">Guardrails</a>
       <a href="interp.html">Interpretability</a>

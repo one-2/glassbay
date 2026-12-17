@@ -777,3 +777,7 @@ select { background: var(--surface); color: var(--ink); }
   .top header .menu[open] { flex-basis: 100%; }
   .top header .menu-list a { padding: .45rem 0; }
 }
+
+/* GB 231: four columns on the home catalogue section (three groups plus Meta-analysis). One column under 900px. */
+.home .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2.5vw, 2rem); }
+@media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
