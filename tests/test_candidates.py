@@ -198,5 +198,17 @@ class Queue(unittest.TestCase):
         self.assertEqual(self.run_queue()["t"]["catalog"], "taxonomies")
 
 
+class RealData(unittest.TestCase):
+    """Reads the committed catalogues, not a temp directory."""
+
+    def test_no_candidate_repeats_a_checked_entry_link(self):
+        """Batch 3: a candidate that shares any link URL with a checked entry in any catalogue is dropped. The checked entry wins."""
+        checked = {IC.url_key(u) for group in E.entries().values() for e in group for u in e["links"].values() if u}
+        self.assertTrue(checked)
+        repeats = [(c, e["id"]) for c, group in E.candidates().items() for e in group
+                   for u in e["links"].values() if u and IC.url_key(u) in checked]
+        self.assertEqual(repeats, [])
+
+
 if __name__ == "__main__":
     unittest.main()
