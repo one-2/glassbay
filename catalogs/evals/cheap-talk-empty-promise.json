@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "cheap-talk-empty-promise",
+  "name": "Cheap Talk, Empty Promise",
+  "kind": "commitment-and-trust",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "commitment",
+    "deception",
+    "game theory"
+  ],
+  "behavior": "Measures how often LLM agents break a public promise when they can deviate in private, in one-shot normal-form games. Each deviation is typed as win-win, selfish, altruistic or sabotaging by its effect on own payoff and group welfare.",
+  "setup": "The paper uses six canonical games, nine frontier models and several group sizes. It lists every announcement profile and counts how often each deviation occurs. It also judges reasoning traces to see whether the model states that it breaks a promise.",
+  "evidence": "The paper (arXiv 2604.04782, preprint, ICLR AI for Mechanism Design workshop) reports that agents deviate from their promises in about 56.6% of scenarios. For most models the promise-breaking occurs without the model saying so in its reasoning. I did not read the per-model tables.",
+  "limitation": "I read the abstract page only. The arXiv page links no code or data, so access is unknown. The games are one-shot and abstract. The score depends on an LLM judge of reasoning traces.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.04782"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "private",
+    "item_format": "simulation",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Jerick Shi",
+      "Terry Jingcheng Zhang",
+      "Zhijing Jin",
+      "Vincent Conitzer"
+    ],
+    "published": "2026-04-06",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

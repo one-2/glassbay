@@ -276,8 +276,8 @@ function saturationOf(scores) {
   };
   const ORDER = ['tier', 'type', 'kind', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
-  const useParams = spec[catalog].filters.includes('params');
-  const useRows = spec[catalog].filters.includes('rows');
+  const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
+  const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);
 
   // The Details button opens or closes the Details of every tile. Details are open at first.
   let showDetails = true;
@@ -681,7 +681,8 @@ function saturationOf(scores) {
     const f = FILTERS[name];
     return f.key === skip || !state[f.key] || f.test(e, state[f.key]);
   }) && (!useParams || slider.matches(e.params || 0)) && (!useRows || rowsSlider.matches(e.details.rows || 0)) && matchesText(e);
-  // fuzzy.js: typos allowed. textScore is 100 for an exact match, less for a typo match, 0 for none.
+  let fuzzy;
+  // fuzzy.js: textScore is 100 for an exact match, less for a typo match, 0 for none.
   let textTokens = [];
   const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
   const matchesText = e => !textTokens.length || textScore(e) > 0;
@@ -695,7 +696,7 @@ function saturationOf(scores) {
     for (const name of shownFilters) {
       const filter = FILTERS[name];
       const options = filter.options();
-      if (options.length < 2) continue;
+      if (options.length < 3) continue; // "All" plus one value: nothing to filter
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
       const section = el('section', null, 'facet');
       // Not a heading: a heading before the page h1 breaks the heading order.
@@ -791,31 +792,31 @@ function saturationOf(scores) {
   }
 
   // Sort menu, with the fields of the Hugging Face model sort menu. Hub numbers and dates come from popularity.json.
-  // An entry with no Hub record sorts last. Ties go by name.
+  // Added and Name come from the entry, so every catalogue has them. An entry with no value sorts last. Ties go by name.
   const SORTS = {
     trending: ['Trending (7 days)', p => p.trending],
     trending30: ['Trending (30 days)', p => p.downloads30],
     likes: ['Most likes', p => p.likes],
     downloads: ['Most downloads', p => p.downloads],
     created: ['Recently created', p => p.created],
-    updated: ['Recently updated', p => p.updated]
+    updated: ['Recently updated', p => p.updated],
+    name: ['Name', () => ''],
+    added: ['Recently added', (p, e) => e.added]
   };
   const hub = e => popularity.entries[catalog + '/' + e.id] || {};
   // Offer only the sort fields that at least one entry of this catalogue has. With none, hide the menu and keep name order.
-  for (const key of Object.keys(SORTS)) if (!all.some(e => SORTS[key][1](hub(e)) != null)) delete SORTS[key];
+  for (const key of Object.keys(SORTS)) if (!all.some(e => SORTS[key][1](hub(e), e) != null)) delete SORTS[key];
   const sortKey = () => SORTS[state.sort] ? state.sort : Object.keys(SORTS)[0];
   const sorted = list => {
-    if (!Object.keys(SORTS).length) return [...list].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
     const [, field] = SORTS[sortKey()];
-    const value = e => { const v = field(hub(e)); return v == null ? null : v; };
+    const value = e => field(hub(e), e) ?? null;
     return [...list].sort((a, b) => {
       const x = value(a), y = value(b);
       if (x == null || y == null) return (x == null) - (y == null) || a.name.localeCompare(b.name, 'en', { numeric: true });
-      return (typeof x === 'string' ? y.localeCompare(x) : y - x) || a.name.localeCompare(b.name, 'en', { numeric: true });
+      return (state.sort === 'name' ? 0 : typeof x === 'string' ? y.localeCompare(x) : y - x) || a.name.localeCompare(b.name, 'en', { numeric: true });
     });
   };
   for (const [key, [label]] of Object.entries(SORTS)) $('sort').append(new Option(label, key));
-  document.querySelector('.sortby').hidden = !Object.keys(SORTS).length;
 
   // Export menu and link to the results table. "All" is every result of this catalogue. "Shown" is the results of the entries on this page after the filters.
   let shownEntries = [];
@@ -823,17 +824,21 @@ function saturationOf(scores) {
   for (const [name, list] of Object.entries(entries)) for (const e of list) names[name + '/' + e.id] = e.name;
   const allRecords = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
   const shownRecords = () => { const keys = new Set(shownEntries.map(e => catalog + '/' + e.id)); return allRecords.filter(r => keys.has(r.entry.key)); };
+  const shownEntryRows = () => shownEntries.map(e => ({ ...e, catalogue: catalog }));
   let exporter = null;
   if (!entryPage && window.Export) {
     const head = document.querySelector('.results-head');
-    exporter = Export.mount(head, { all: () => allRecords, shown: shownRecords, name: 'glassbay-' + catalog, allText: 'All in this catalogue' });
+    // Results exports show only where the catalogue has results.
+    const hasResults = allRecords.length > 0;
+    exporter = Export.mount(head, { entries: shownEntryRows, ...(hasResults ? { all: () => allRecords, shown: shownRecords } : {}), name: 'glassbay-' + catalog, allText: 'All results in this catalogue' });
   }
 
   function render(controls = true) {
-    if (Object.keys(SORTS).length) $('sort').value = sortKey();
+    if (state.q.trim() && !window.Fuzzy) { (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r })))).then(() => render(controls)); return; }
+    $('sort').value = sortKey();
     $('catalog-summary').textContent = spec[catalog].summary;
     $('q').value = state.q;
-    textTokens = Fuzzy.query(state.q);
+    textTokens = window.Fuzzy ? Fuzzy.query(state.q) : [];
     // Exact text matches first, then typo matches. Each tier keeps the chosen sort.
     const shown = sorted(all.filter(e => matches(e)));
     if (textTokens.length) { const exact = new Set(shown.filter(e => textScore(e) === 100)); shown.sort((a, b) => exact.has(b) - exact.has(a)); }

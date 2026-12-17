@@ -8,7 +8,6 @@
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script defer src="fuzzy.js"></script>
   <script defer src="search.js"></script>
 </head>
 <body class="home">
@@ -72,6 +71,7 @@
       <form class="tabsearch search-all" role="search">
         <label class="visually-hidden" for="search-all">Search all catalogues by name, tag or description</label>
         <input type="search" id="search-all" name="q" placeholder="Search all catalogues by name, tag or description" autocomplete="off">
+        <label class="search-cand"><input type="checkbox" id="search-cand"> Include unchecked candidates</label>
       </form>
       <div id="search-results"></div>
       <div class="popular-grid">

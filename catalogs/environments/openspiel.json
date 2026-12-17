@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "openspiel",
+  "name": "OpenSpiel",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "game theory",
+    "reinforcement learning",
+    "search",
+    "Python",
+    "C++"
+  ],
+  "behavior": "Provides a collection of game environments and algorithms for reinforcement learning, search and planning, and computational game theory.",
+  "setup": "Games include n-player, zero-sum, cooperative and general-sum games, sequential and simultaneous-move games, and perfect- and imperfect-information games. It also includes grid worlds and social dilemmas. The core is C++ with Python bindings, and the repository offers a browser game interface and Colab notebooks.",
+  "evidence": "The paper (2019-08-26, checked 2026-12-17) lists 27 authors and serves as a code base overview and an introduction to the terms and algorithms.",
+  "limitation": "The repository page gives no game count and no scoring method. The environments target general game-playing agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1908.09453",
+    "Code": "https://github.com/google-deepmind/open_spiel"
+  },
+  "details": {
+    "interface": [
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "C++",
+      "Python"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Marc Lanctot",
+      "Edward Lockhart",
+      "Jean-Baptiste Lespiau",
+      "Vinicius Zambaldi",
+      "Satyaki Upadhyay",
+      "Julien Pérolat",
+      "Sriram Srinivasan",
+      "Finbarr Timbers",
+      "Karl Tuyls",
+      "Shayegan Omidshafiei",
+      "Daniel Hennes",
+      "Dustin Morrill",
+      "Paul Muller",
+      "Timo Ewalds",
+      "Ryan Faulkner",
+      "János Kramár",
+      "Bart De Vylder",
+      "Brennan Saeta",
+      "James Bradbury",
+      "David Ding",
+      "Sebastian Borgeaud",
+      "Matthew Lai",
+      "Julian Schrittwieser",
+      "Thomas Anthony",
+      "Edward Hughes",
+      "Ivo Danihelka",
+      "Jonah Ryan-Davis"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2019-08-26",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

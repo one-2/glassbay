@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "end-to-end-negotiator",
+  "name": "Deal or No Deal (negotiation dialogues)",
+  "kind": "negotiation-market",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "other",
+  "license_name": "CC-BY-NC",
+  "tags": [
+    "negotiation",
+    "dialogue",
+    "bargaining",
+    "Python"
+  ],
+  "behavior": "Provides a multi-issue bargaining task in which two agents with private reward functions negotiate in natural language to reach a deal.",
+  "setup": "The dataset holds 5808 dialogues from 2236 unique scenarios, and each dialogue yields two training examples, one from each side. The repository trains models and runs self-play and reinforcement learning from the command line. The paper adds dialogue rollouts, in which a model plans by simulating full continuations.",
+  "evidence": "The paper (2017-06-16, checked 2026-12-17) presents the first end-to-end models trained for negotiation without annotated dialogue states and reports that dialogue rollouts substantially improve performance.",
+  "limitation": "The owner archived the repository on 2021-08-28 and it is read-only. The licence is non-commercial. The agents are neural dialogue models, not current language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1706.05125",
+    "Code": "https://github.com/facebookresearch/end-to-end-negotiator"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "agents": 2,
+    "composition": "unknown",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Mike Lewis",
+      "Denis Yarats",
+      "Yann N. Dauphin",
+      "Devi Parikh",
+      "Dhruv Batra"
+    ],
+    "organisation": "Facebook Research",
+    "published": "2017-06-16",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

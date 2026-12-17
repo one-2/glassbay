@@ -83,5 +83,5 @@
     }
     return 90 - 10 * total;
   }
-  window.Fuzzy = { query, score, distance };
+  window.Fuzzy = { loaded: true, query, score, distance };
 })();

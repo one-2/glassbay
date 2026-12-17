@@ -1,7 +1,7 @@
 // Landing page script. Only index.html loads this file.
 // It loads data/search.json when the page opens. The file fills the entry counts and the most-popular lists, and it serves the search box.
 // A catalogue that search.json lists under `lazy` has its search entries in data/search-<catalogue>.json. The first query loads them.
-// The search box matches the query against the fields in `haystack`, across all catalogues. fuzzy.js tolerates typos and ranks exact matches first. Each hit links to entry.html for that entry.
+// The search box matches the query against the fields in `haystack`, across all catalogues. Each hit links to entry.html for that entry.
 // The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
   const BUILD = '__BUILD__';
@@ -16,6 +16,7 @@
     if (cls) node.className = cls;
     return node;
   };
+  let fuzzy;
   const input = document.getElementById('search-all');
   const out = document.getElementById('search-results');
   // One hidden live region announces the count. The result list itself is not live.
@@ -46,16 +47,29 @@
     return lazyEntries;
   }
 
+  // Unchecked candidates (auto-extracted), loaded when the toggle first turns on.
+  const toggle = document.getElementById('search-cand');
+  let candidates = null;
+  async function loadCandidates() {
+    if (!candidates) {
+      const r = await fetch('data/search-candidates.json?v=' + BUILD);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      candidates = (await r.json()).entries || {};
+    }
+    return candidates;
+  }
+
   async function render() {
     const query = input.value.trim();
     const params = new URLSearchParams(location.search);
     if (query) params.set('q', query); else params.delete('q');
+    if (toggle.checked) params.set('cand', '1'); else params.delete('cand');
     history.replaceState(null, '', params.size ? '?' + params : location.pathname);
     out.replaceChildren();
     status.textContent = '';
     if (!query) return;
     let loaded;
-    try { loaded = { ...(await load()), more: await loadLazy() }; } catch (err) {
+    try { loaded = { ...(await load()), more: await loadLazy(), cand: toggle.checked ? await loadCandidates() : {} }; } catch (err) {
       const note = el('p', 'The data did not load (' + err.message + '). Try again, or read the ');
       const link = el('a', 'raw data on GitHub');
       link.href = 'https://github.com/one-2/glassbay/tree/main/catalogs';
@@ -63,28 +77,33 @@
       out.replaceChildren(note);
       return;
     }
-    const { spec, entries, more } = loaded;
+    const { spec, entries, more, cand } = loaded;
+    await (fuzzy ||= new Promise(r => document.head.append(Object.assign(document.createElement('script'), { src: 'fuzzy.js', onload: r }))));
     if (query !== input.value.trim()) return;
     const needle = Fuzzy.query(query);
     const hits = [];
-    for (const [catalog, group] of Object.entries({ ...entries, ...more })) {
-      for (const entry of group) {
-        const s = Fuzzy.score(haystack(entry), needle);
-        if (s) hits.push([catalog, entry, s]);
+    const scan = (groups, unchecked) => {
+      for (const [catalog, group] of Object.entries(groups)) {
+        for (const entry of group) {
+          const score = Fuzzy.score(haystack(entry), needle);
+          if (score) hits.push([catalog, entry, unchecked, score]);
+        }
       }
-    }
-    // Exact matches first. Array.sort is stable, so each tier keeps the catalogue order.
-    hits.sort((a, b) => b[2] - a[2]);
+    };
+    scan({ ...entries, ...more }, false);
+    scan(cand, true); // after every hand-checked hit
+    hits.sort((a, b) => a[2] - b[2] || b[3] - a[3]);
     const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
     status.textContent = hits.length ? countText : 'No matches';
     if (!hits.length) { out.append(el('p', 'No matches for "' + query + '". Try fewer or different words.', 'search-count')); return; }
     out.append(el('p', countText, 'search-count'));
     const list = el('ul', null, 'search-list');
-    for (const [catalog, entry] of hits.slice(0, LIMIT)) {
+    for (const [catalog, entry, unchecked] of hits.slice(0, LIMIT)) {
       const item = el('li');
       const link = el('a');
       link.href = 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id);
       link.append(el('b', entry.name), el('span', spec[catalog].emoji + ' ' + spec[catalog].title, 'search-cat'), el('span', entry.behavior, 'search-text'));
+      if (unchecked) link.append(el('span', 'auto-extracted, unchecked', 'candidate-badge'));
       item.append(link);
       list.append(item);
     }
@@ -122,14 +141,14 @@
     const draw = which => {
       const downloaded = Object.entries(popularity.entries).filter(([key]) => byKey.has(key) && (!which || key.startsWith(which + '/')))
         .sort(([, a], [, b]) => b.downloads - a.downloads)
-        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, which ? 5 : 8)
+        .filter(([key], i, rows) => which || rows.findIndex(([other]) => other.split('/')[0] === key.split('/')[0]) === i).slice(0, 4)
         .map(([key, { downloads }]) => {
           const [catalog, entry] = byKey.get(key);
           return [link(entry.name, 'entry.html?c=' + catalog + '&id=' + encodeURIComponent(entry.id)), fmt(downloads) + ' downloads · ' + PAGES[catalog].replace('.html', '')];
         });
       const cited = Object.entries(popularity.papers)
         .map(([url, paper]) => [url, paper, all.filter(([catalog, e]) => e.links.Paper === url && (!which || catalog === which)).length])
-        .filter(([, , count]) => count > 0).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 5)
+        .filter(([, , count]) => count > 0).sort(([, a], [, b]) => b.citations - a.citations).slice(0, 4)
         .map(([url, paper, count]) => [link(paper.title, url), fmt(paper.citations) + ' citations · ' + count + (count === 1 ? ' entry' : ' entries') + ' here']);
       document.getElementById('popular-list').replaceChildren(...ranked(downloaded));
       document.getElementById('papers-list').replaceChildren(...ranked(cited));
@@ -163,6 +182,8 @@
     if (e.key === 'ArrowDown') all[Math.min(i + 1, all.length - 1)].focus();
     else if (i === 0) input.focus(); else all[i - 1].focus();
   });
+  toggle.checked = new URLSearchParams(location.search).get('cand') === '1';
+  toggle.addEventListener('change', render);
   input.form.addEventListener('submit', e => e.preventDefault());
   input.value = new URLSearchParams(location.search).get('q') || '';
   if (input.value) render();
