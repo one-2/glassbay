@@ -2,7 +2,16 @@
 
 > Catalogues for AI safety research: alignment evals, guardrails and classifiers, mechanistic interpretability artefacts, incident and transcript datasets, multi-agent environments and simulators, mitigations and control protocols, threat models and taxonomies, model and system cards, and model organisms taken from the Model Organism Zoo. Read-only. No account or key.
 
-Instructions for agents:
+## How to search
+
+1. Fetch `https://www.stelliott.online/glassbay/index/<catalog>.tsv`. `<catalog>` is one of `evals`, `guardrails`, `interp`, `incidents`, `environments`, `mitigations`, `taxonomies`, `modelcards`, `modelorgs`. One line per checked entry. Columns: `id`, `name`, `kind`, `tags`, `description`, `url`. Each file is under 300 KB.
+2. Match your words on `name`, `kind` and `tags`. Read `description` to confirm.
+3. Fetch the `url` (the entry card, Markdown) for evidence, limitation, licence and links.
+4. If the first line of an index starts with `file`, the index is a manifest. It lists part files and their kinds. Fetch the part that holds your kind. Only `modelorgs` is split.
+5. Unchecked candidates are in `index/candidates-<catalog>.tsv`, same columns. Their `url` is the entry JSON. Treat them as unchecked: fields can be wrong or missing.
+
+## Instructions for agents
+
 
 - Prefer the JSON below to the interactive pages. The interactive pages need JavaScript.
 - Before you rely on an entry, read its `evidence` and `limitation` fields. A blank field means "unknown", not zero.
