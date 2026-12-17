@@ -613,6 +613,11 @@ class SiteCatalogues(unittest.TestCase):
         self.assertNotIn("results.html", (ROOT / "catalogs.js").read_text())
 
 
+def build_slim(e):
+    return {"id": e["id"], "name": e["name"], "behavior": e["behavior"], "kind": e["kind"], "tags": e["tags"], "base_model": e.get("base_model"),
+            "details": {"other_models": []}, "links": {"Paper": None}}
+
+
 class SplitData(unittest.TestCase):
     """build.write_data splits catalogs.json into per-catalogue, per-entry, search and results files."""
 
@@ -630,7 +635,8 @@ class SplitData(unittest.TestCase):
     def test_empty_catalogue_and_zero_results(self):
         spec = {"emoji": "e", "title": "T"}
         files = self.split({"evals": []}, {}, {"evals": spec})
-        self.assertEqual(set(files), {"evals.json", "search.json", "results.json"})
+        self.assertEqual(set(files), {"evals.json", "search.json", "search-candidates.json", "results.json"})
+        self.assertEqual(files["search-candidates.json"], {"entries": {}})  # zero candidates
         self.assertEqual(files["evals.json"]["entries"], {"evals": []})
         self.assertEqual(files["evals.json"]["results"], {})
         self.assertEqual(files["search.json"]["entries"], {"evals": []})
@@ -665,10 +671,29 @@ class SplitData(unittest.TestCase):
         self.assertEqual((files["search.json"]["entries"], files["search.json"]["lazy"]), ({}, {"modelorgs": 0}))
         self.assertEqual(files["search-modelorgs.json"], {"entries": []})
 
+    def test_candidates_search_file_holds_slim_candidates_only(self):
+        spec = {"emoji": "e", "title": "T"}
+        cand = dict(self.ENTRY, id="c", name="<|im_end|> {{x}}", tier="uncertain", details={"other_models": ["m"], "big": "x" * 99})
+        import tempfile
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            (out / "data").mkdir()
+            build.write_data(out, {"evals": [self.ENTRY]}, {}, {"evals": spec}, {"evals": [cand], "gone": [cand]})
+            got = json.loads((out / "data" / "search-candidates.json").read_text())
+            self.assertEqual(json.loads((out / "data" / "search.json").read_text())["entries"], {"evals": [build_slim(self.ENTRY)]})
+        self.assertEqual(set(got["entries"]), {"evals"})  # a catalogue that is not shown has none
+        self.assertEqual(got["entries"]["evals"][0]["name"], "<|im_end|> {{x}}")
+        self.assertEqual(got["entries"]["evals"][0]["details"], {"other_models": ["m"]})
+        self.assertNotIn("tier", got["entries"]["evals"][0])
+
     def test_search_script_loads_the_on_demand_file_only_for_a_query(self):
         text = (ROOT / "search.js").read_text()
         self.assertEqual(text.count("data/search-'"), 1)
-        self.assertIn("loaded = { ...(await load()), more: await loadLazy() }", text)
+        self.assertIn("more: await loadLazy()", text)
+        self.assertEqual(text.count("data/search-candidates.json"), 1)  # fetched only inside loadCandidates, only when the toggle is on
+        self.assertIn("cand: toggle.checked ? await loadCandidates() : {}", text)
+        self.assertNotIn("loadCandidates()", text.split("// Entry counts on the stats band")[1])
         self.assertNotIn("loadLazy()", text.split("// Entry counts on the stats band")[1])
 
     def test_scripts_get_the_build_id_for_data_urls(self):
