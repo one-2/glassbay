@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "maestro-agentic-threat-modelling",
+  "name": "MAESTRO agentic AI threat modelling framework",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agentic ai",
+    "threat modelling",
+    "csa"
+  ],
+  "behavior": "A threat modelling framework for agentic AI that splits a system into seven layers.",
+  "setup": "Seven layers: foundation models, data operations, agent frameworks, deployment and infrastructure, evaluation and observability, security and compliance (a vertical layer across the others), and agent ecosystem.",
+  "evidence": "Layer names and count from the post dated 2025-02-06.",
+  "limitation": "A blog post, not peer reviewed. The post gives no derivation and no downloadable data. I read the post summary only.",
+  "links": {
+    "Source": "https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "security",
+      "multi-agent"
+    ],
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "web-page",
+    "top_level_categories": 7,
+    "levels": 1
+  },
+  "source": {
+    "authors": [
+      "Ken Huang"
+    ],
+    "organisation": "Cloud Security Alliance",
+    "published": "2025-02-06",
+    "publication": "blog"
+  }
+}

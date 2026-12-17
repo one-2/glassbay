@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "kenton-alignment-language-agents",
+  "name": "Alignment of language agents",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "language agents",
+    "misspecification",
+    "deception"
+  ],
+  "behavior": "Describes behavioural problems in language agents that come from accidental misspecification by the designer, such as deceptive or manipulative language. It also reviews approaches to avoid them.",
+  "setup": "The abstract names no categories and no counts. 6 authors.",
+  "evidence": "From the abstract (arXiv v1, 2021-03-26). It gives no numbers.",
+  "limitation": "The abstract names no structure, so the structure value is a best fit. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2103.14659"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misalignment"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Zachary Kenton",
+      "Tom Everitt",
+      "Laura Weidinger",
+      "Iason Gabriel",
+      "Vladimir Mikulik",
+      "Geoffrey Irving"
+    ],
+    "organisation": "DeepMind",
+    "published": "2021-03-26",
+    "publication": "preprint"
+  }
+}

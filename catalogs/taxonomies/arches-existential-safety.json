@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "arches-existential-safety",
+  "name": "AI research considerations for human existential safety (ARCHES)",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "existential risk",
+    "prepotence",
+    "research directions"
+  ],
+  "behavior": "Introduces the property of prepotence to describe AI risks across AI paradigms and examines research directions for existential safety.",
+  "setup": "Each research direction has a scenario-based motivation, examples of existing work and a discussion of negative side effects. The abstract gives no count of directions. 2 authors.",
+  "evidence": "From the abstract (arXiv v1, 2020-05-30). It gives no numbers.",
+  "limitation": "The abstract does not state a count of categories. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2006.04948"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misalignment",
+      "systemic"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Andrew Critch",
+      "David Krueger"
+    ],
+    "published": "2020-05-30",
+    "publication": "preprint"
+  }
+}

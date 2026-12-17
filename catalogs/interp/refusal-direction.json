@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "refusal-direction",
+  "name": "Refusal direction (single-direction refusal)",
+  "kind": "steering-vector",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 8000000000,
+  "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "refusal",
+    "steering vector",
+    "ablation",
+    "jailbreak"
+  ],
+  "behavior": "Code that extracts one residual-stream direction that mediates refusal in chat models. Ablating it stops refusal of harmful prompts. Adding it causes refusal of harmless ones.",
+  "setup": "The pipeline extracts candidate directions, selects the best, then generates completions and scores refusal and safety. The README example runs Llama-3 8B Instruct. Results sit in pipeline/runs.",
+  "evidence": "The abstract reports that refusal is mediated by a one-dimensional subspace across 13 open-source chat models up to 72B parameters.",
+  "limitation": "Content warning: the code includes a white-box jailbreak. Safety scoring needs a Together AI key. Directions are model-specific and are not released as one shared file.",
+  "links": {
+    "Code": "https://github.com/andyrdt/refusal_direction",
+    "Paper": "https://arxiv.org/abs/2406.11717"
+  },
+  "details": {
+    "site": "resid-pre",
+    "layers": "model-dependent",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama 3 8B Instruct",
+      "provider": "Meta",
+      "version": "3",
+      "weights": "open",
+      "hf_id": "meta-llama/Meta-Llama-3-8B-Instruct"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Andy Arditi",
+      "Oscar Obeso",
+      "Aaquib Syed",
+      "Daniel Paleka",
+      "Nina Panickssery",
+      "Wes Gurnee",
+      "Neel Nanda"
+    ],
+    "published": "2024-06-17",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

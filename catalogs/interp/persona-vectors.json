@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "persona-vectors",
+  "name": "Persona Vectors",
+  "kind": "steering-vector",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": 7000000000,
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "persona vectors",
+    "character traits",
+    "monitoring",
+    "steering"
+  ],
+  "behavior": "Pipeline that extracts activation-space directions for traits such as evil, sycophancy and hallucination. It monitors trait shifts at deployment and steers during or after finetuning.",
+  "setup": "The repository ships trait extraction and evaluation sets. A pipeline generates contrastive system-prompt responses, scores them with a judge model (gpt-4.1-mini in the README) and saves a vector per layer. The README example uses Qwen2.5-7B-Instruct.",
+  "evidence": "The abstract reports that personality changes after finetuning correlate strongly with shifts along the relevant vector, and that post-hoc and preventative steering can reduce them.",
+  "limitation": "Trait data was generated with a Claude model and scoring needs an OpenAI key. The README gives no vector file. The paper's other models are not listed here.",
+  "links": {
+    "Code": "https://github.com/safety-research/persona_vectors",
+    "Paper": "https://arxiv.org/abs/2507.21509"
+  },
+  "details": {
+    "site": "resid-post",
+    "layers": "model-dependent",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Qwen2.5 7B Instruct",
+      "provider": "Qwen",
+      "version": "2.5",
+      "weights": "open",
+      "hf_id": "Qwen/Qwen2.5-7B-Instruct"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Runjin Chen",
+      "Andy Arditi",
+      "Henry Sleight",
+      "Owain Evans",
+      "Jack Lindsey"
+    ],
+    "published": "2025-07-29",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

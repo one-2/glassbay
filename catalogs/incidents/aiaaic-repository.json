@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "aiaaic-repository",
+  "name": "AIAAIC Repository",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "CC BY-SA 4.0",
+  "tags": [
+    "ai incidents",
+    "algorithmic harms",
+    "aiaaic"
+  ],
+  "behavior": "Lists AI, algorithmic and automation incidents and controversies. The unit of one record is one incident.",
+  "setup": "AIAAIC publishes the repository as a public web list. Its site says content can be used, copied, adapted and redistributed under CC BY-SA 4.0. It also runs an AI, algorithmic and automation harms taxonomy project.",
+  "evidence": "The list holds entries such as 'Tesla Model 3 hits parked police car' and 'Facebook labels Black men primates' (read 2026-12-17).",
+  "limitation": "I did not find the incident count, the collection method, the verification method or a download link in the pages I read. I recorded the licence as a string.",
+  "links": {
+    "Source": "https://www.aiaaic.org/aiaaic-repository"
+  },
+  "details": {
+    "collection": "mixed",
+    "updates": "continuous",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "access": "public"
+  },
+  "source": {
+    "organisation": "AIAAIC"
+  }
+}

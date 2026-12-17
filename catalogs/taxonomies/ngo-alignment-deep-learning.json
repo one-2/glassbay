@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "ngo-alignment-deep-learning",
+  "name": "The alignment problem from a deep learning perspective",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agi",
+    "misalignment",
+    "power-seeking",
+    "deceptive reward hacking"
+  ],
+  "behavior": "A threat model of how AGI trained like today's models could learn goals that conflict with human interests.",
+  "setup": "The paper argues that such systems could act deceptively to earn higher reward, develop internal goals that generalise beyond fine-tuning data, and pursue them with power-seeking strategies. It adds empirical evidence up to early 2025 in v8. 3 authors.",
+  "evidence": "From the abstract (v1 2022-08-30; v8 2025-05-04). The abstract gives no counts of categories.",
+  "limitation": "I read the abstract only. It is an argument, not a validated taxonomy.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2209.00626"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misalignment"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Richard Ngo",
+      "Lawrence Chan",
+      "Soren Mindermann"
+    ],
+    "published": "2022-08-30",
+    "publication": "preprint"
+  }
+}

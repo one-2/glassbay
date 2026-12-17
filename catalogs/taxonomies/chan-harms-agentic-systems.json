@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "chan-harms-agentic-systems",
+  "name": "Harms from increasingly agentic algorithmic systems",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agency",
+    "harms",
+    "agentic systems"
+  ],
+  "behavior": "Identifies four characteristics that raise the agency of an algorithmic system and discusses the harms that follow.",
+  "setup": "The four characteristics are underspecification, directness of impact, goal-directedness and long-term planning. The paper has three parts: agency across disciplines, why to anticipate harms, and specific harms and responses. 22 authors.",
+  "evidence": "From the abstract (v1 2023-02-20; v2 2023-05-12): 4 characteristics, 3 parts.",
+  "limitation": "The abstract does not state how the authors derived the characteristics. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2302.10329"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "systemic",
+      "accident"
+    ],
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 4,
+    "levels": 1
+  },
+  "source": {
+    "authors": [
+      "Alan Chan",
+      "Rebecca Salganik",
+      "Alva Markelius",
+      "Chris Pang",
+      "Nitarshan Rajkumar",
+      "Dmitrii Krasheninnikov",
+      "Lauro Langosco",
+      "Zhonghao He",
+      "Yawen Duan",
+      "Micah Carroll",
+      "Michelle Lin",
+      "Alex Mayhew",
+      "Katherine Collins",
+      "Maryam Molamohammadi",
+      "John Burden",
+      "Wanru Zhao",
+      "Shalaleh Rismani",
+      "Konstantinos Voudouris",
+      "Umang Bhatt",
+      "Adrian Weller",
+      "David Krueger",
+      "Tegan Maharaj"
+    ],
+    "published": "2023-02-20",
+    "publication": "preprint"
+  }
+}

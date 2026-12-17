@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "gtig-adversarial-misuse-generative-ai-2025",
+  "name": "Adversarial misuse of generative AI (Google Threat Intelligence Group)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "misuse",
+    "apt",
+    "information operations",
+    "gemini",
+    "threat intelligence"
+  ],
+  "behavior": "Reports how government-backed threat actors and information operations used Gemini. It maps findings to the attack lifecycle.",
+  "setup": "Google Threat Intelligence Group published the report on 2025-01-30. It analyses actor prompts and interactions with the Gemini web application and notes underground forum adverts for jailbroken models such as FraudGPT and WormGPT.",
+  "evidence": "The page counts at least 42 APT groups (over 10 Iran-backed, over 20 China-backed, 9 North Korea-backed and 3 Russia-backed) and 15 information operations groups (8 Iran-linked, 3 PRC-linked and 4 Russia-linked). It names APT42, APT41 and APT43.",
+  "limitation": "The page does not state the period of analysis. The country counts do not match the statement of groups from more than 20 countries. Google attributes the actors and no outside party verified it. I read the page text through a fetch tool. I did not read any linked PDF or check the figures against other sources.",
+  "links": {
+    "Source": "https://cloud.google.com/blog/topics/threat-intelligence/adversarial-misuse-generative-ai"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "Gemini web application"
+  },
+  "source": {
+    "organisation": "Google Threat Intelligence Group",
+    "published": "2025-01-30",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

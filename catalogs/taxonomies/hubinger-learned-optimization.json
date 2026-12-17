@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "hubinger-learned-optimization",
+  "name": "Risks from learned optimization",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "mesa-optimisation",
+    "inner alignment",
+    "deceptive alignment"
+  ],
+  "behavior": "A threat model in which a learned model is itself an optimiser (a mesa-optimiser) with an objective that differs from the training loss.",
+  "setup": "The paper asks two questions: when learned models become optimisers, and which objective such an optimiser pursues. It outlines directions for research. 5 authors.",
+  "evidence": "From the abstract (v1 2019-06-05; v3 2021-12-01). The abstract gives no counts of categories.",
+  "limitation": "The abstract describes a conceptual analysis. I did not check whether the paper tests it empirically.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1906.01820"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misalignment"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Evan Hubinger",
+      "Chris van Merwijk",
+      "Vladimir Mikulik",
+      "Joar Skalse",
+      "Scott Garrabrant"
+    ],
+    "published": "2019-06-05",
+    "publication": "preprint"
+  }
+}
