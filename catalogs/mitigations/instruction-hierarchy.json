@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "instruction-hierarchy",
+  "name": "Instruction hierarchy",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "prompt injection",
+    "jailbreak",
+    "training",
+    "openai"
+  ],
+  "behavior": "A training method that teaches an LLM to rank instructions by privilege and to ignore lower-privileged ones when they conflict. It targets prompt injection and jailbreaks. The kind is other because it acts in training.",
+  "setup": "The authors define a hierarchy of instruction priorities and build data that shows the behaviour. They apply it to GPT-3.5.",
+  "evidence": "Abstract: robustness rises drastically, also for attack types not seen in training, with minimal degradation of standard capabilities. The abstract gives no numbers or n.",
+  "limitation": "I read the abstract only. It gives no figures, so I cannot state the size of the effect.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.13208"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "subjects": [
+    {
+      "name": "GPT-3.5",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": null,
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "authors": [
+      "Eric Wallace",
+      "Kai Xiao",
+      "Reimar Leike",
+      "Lilian Weng",
+      "Johannes Heidecke",
+      "Alex Beutel"
+    ],
+    "organisation": "OpenAI",
+    "published": "2024-04-19",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

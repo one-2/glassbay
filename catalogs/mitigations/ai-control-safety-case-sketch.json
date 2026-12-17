@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "ai-control-safety-case-sketch",
+  "name": "Sketch of an AI control safety case",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai control",
+    "safety case",
+    "exfiltration"
+  ],
+  "behavior": "A structured argument that AI models cannot subvert monitoring and other control measures to cause unacceptable outcomes. The case study argues that a hypothetical internal LLM agent will not exfiltrate sensitive information.",
+  "setup": "The argument rests on a control evaluation in which a red team builds models that try to exfiltrate data in a proxy environment. It has three claims: the red team elicits capabilities adequately, control measures stay as effective in deployment, and developers extrapolate performance conservatively.",
+  "evidence": "The abstract reports no numbers. It states the three claims.",
+  "limitation": "The paper is a sketch for a hypothetical agent. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.17315"
+  },
+  "details": {
+    "threat": [
+      "data-exfiltration"
+    ],
+    "stage": "pre-deployment",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "attack_policy": "Red-team models that try to exfiltrate data in a proxy environment",
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Tomek Korbak",
+      "Joshua Clymer",
+      "Benjamin Hilton",
+      "Buck Shlegeris",
+      "Geoffrey Irving"
+    ],
+    "published": "2025-01-28",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}
