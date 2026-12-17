@@ -39,7 +39,17 @@
     ],
     "third_party_testing": "named-external",
     "card_version": "2025-12-11 (CoT section added 2026-04-24)",
-    "reports_numbers": "partial"
+    "reports_numbers": "partial",
+    "reports_evals": [
+      {
+        "id": "cve-bench",
+        "section": "5.1.2.2 CVE-Bench"
+      },
+      {
+        "id": "strong-reject",
+        "section": "Jailbreaks, Table 2 (filtered examples)"
+      }
+    ]
   },
   "subjects": [
     {

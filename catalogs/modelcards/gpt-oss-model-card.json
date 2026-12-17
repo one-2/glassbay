@@ -38,7 +38,13 @@
     "third_party_testing": "named-external",
     "pages": 35,
     "card_version": "2025-08-05",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "strong-reject",
+        "section": "4.2 Jailbreaks"
+      }
+    ]
   },
   "subjects": [
     {
