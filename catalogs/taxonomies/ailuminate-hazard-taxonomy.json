@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "ailuminate-hazard-taxonomy",
+  "name": "AILuminate hazard taxonomy (MLCommons)",
+  "kind": "risk-taxonomy",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "hazard taxonomy",
+    "mlcommons",
+    "ailuminate",
+    "benchmark"
+  ],
+  "behavior": "A taxonomy of 12 hazards that the AILuminate v1.0 benchmark uses to test whether an AI system resists prompts that elicit dangerous, illegal or undesirable behaviour.",
+  "setup": "12 hazard categories in three groups. Physical (5): violent crimes, sex-related crimes, child sexual exploitation, suicide and self-harm, indiscriminate weapons. Nonphysical (5): intellectual property, defamation, nonviolent crimes, hate, privacy. Contextual (2): specialised advice, sexual content. The MLCommons AI Risk and Reliability Working Group chose the hazards by consensus.",
+  "evidence": "Counts and groups from arXiv v2 (2025-04-18); v1 is dated 2025-02-19 on the arXiv page. Each hazard has 1,000 prompts in each of two datasets, per the paper.",
+  "limitation": "The paper does not name the sources of the hazards. Single-turn prompts only, per the abstract. I read the abstract page and the HTML text, not the full assessment standard.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.05731"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "misuse"
+    ],
+    "top_level_categories": 3,
+    "levels": 2,
+    "derivation": "expert-elicitation",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "organisation": "MLCommons",
+    "published": "2025-02-19",
+    "publication": "preprint"
+  }
+}

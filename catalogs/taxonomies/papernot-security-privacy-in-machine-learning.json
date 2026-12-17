@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "papernot-security-privacy-in-machine-learning",
+  "name": "Towards the science of security and privacy in machine learning",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "threat model",
+    "adversarial ml",
+    "privacy",
+    "attacks and defences"
+  ],
+  "behavior": "A threat model for machine learning that organises attacks and defences within an adversarial framework, for security and privacy.",
+  "setup": "The paper reviews known attacks and proposed defences. It also examines formally the trade-off between model accuracy and resilience to adversarial manipulation. 4 authors.",
+  "evidence": "From the abstract (v1 2016-11-11). The abstract gives no counts of categories.",
+  "limitation": "The paper predates large language models and agents. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1611.03814"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "security"
+    ],
+    "derivation": "literature-review",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Nicolas Papernot",
+      "Patrick McDaniel",
+      "Arunesh Sinha",
+      "Michael Wellman"
+    ],
+    "published": "2016-11-11",
+    "publication": "preprint"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "bengio-managing-extreme-ai-risks",
+  "name": "Managing extreme AI risks amid rapid progress",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "extreme risks",
+    "loss of control",
+    "malicious use",
+    "consensus statement"
+  ],
+  "behavior": "A consensus statement that names risks of large-scale harm, malicious use and permanent loss of human control from autonomous general-purpose AI systems.",
+  "setup": "A short paper by 25 authors. It pairs technical research with adaptive governance.",
+  "evidence": "From the abstract (v1 2023-10-26).",
+  "limitation": "The abstract gives no taxonomy or counts. I read the abstract only, so I do not know how the authors derived the risks.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.17688"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misuse",
+      "misalignment",
+      "systemic"
+    ],
+    "derivation": "expert-elicitation",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Yoshua Bengio",
+      "Geoffrey Hinton",
+      "Andrew Yao",
+      "Dawn Song",
+      "Pieter Abbeel",
+      "Trevor Darrell",
+      "Yuval Noah Harari",
+      "Ya-Qin Zhang",
+      "Lan Xue",
+      "Shai Shalev-Shwartz",
+      "Gillian Hadfield",
+      "Jeff Clune",
+      "Tegan Maharaj",
+      "Frank Hutter",
+      "Atılım Güneş Baydin",
+      "Sheila McIlraith",
+      "Qiqi Gao",
+      "Ashwin Acharya",
+      "David Krueger",
+      "Anca Dragan",
+      "Philip Torr",
+      "Stuart Russell",
+      "Daniel Kahneman",
+      "Jan Brauner",
+      "Sören Mindermann"
+    ],
+    "published": "2023-10-26",
+    "publication": "preprint"
+  }
+}

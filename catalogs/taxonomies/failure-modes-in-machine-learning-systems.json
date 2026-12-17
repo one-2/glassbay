@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "failure-modes-in-machine-learning-systems",
+  "name": "Failure modes in machine learning systems (Microsoft and Harvard)",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "failure modes",
+    "adversarial ml",
+    "intentional failures",
+    "unintentional failures"
+  ],
+  "behavior": "A taxonomy of failures of machine learning systems, split into intentional failures caused by an adversary and unintentional failures where the system produces an inherently unsafe outcome.",
+  "setup": "Two top-level categories: intentional and unintentional. The authors refined the taxonomy with security and ML teams at Microsoft, 23 external partners, standards organisations and governments.",
+  "evidence": "From the abstract (v1 2019-11-25). The abstract says more than 200 papers in two years covered adversarial failures.",
+  "limitation": "The abstract gives no count of failure modes below the two categories. I did not read the full text. The arXiv page lists five authors by name and shows further authors that I did not record.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1911.11034"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "security",
+      "accident"
+    ],
+    "top_level_categories": 2,
+    "derivation": "expert-elicitation",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Ram Shankar Siva Kumar",
+      "David O'Brien",
+      "Kendra Albert",
+      "Salomé Viljoen",
+      "Jeffrey Snover"
+    ],
+    "published": "2019-11-25",
+    "publication": "preprint"
+  }
+}
