@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gpt-5-1-codex-max-system-card",
+  "name": "GPT-5.1-Codex-Max System Card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "gpt-5.1-codex-max",
+    "coding agent",
+    "preparedness framework"
+  ],
+  "behavior": "Covers GPT-5.1-Codex-Max. It reports disallowed content, jailbreak and vision evaluations, agent sandbox and network access controls, harmful task, prompt injection and destructive action mitigations, and Preparedness results for biology, chemistry, cyber and AI self-improvement.",
+  "setup": "OpenAI, published 2025-11-18. Section 5 Preparedness includes a sandbagging research category update. Section 5.1.3.6 reports an external METR evaluation. Section 5.1.2.4 reports Irregular cyber evaluations.",
+  "evidence": "Section 4.1.2.1 Table 4: malware refusal rate 1 for gpt-5.1-codex-max. Section 5.1.1.1: the model refused 100% of long-form biorisk prompts. Section 5.1.1.4: tacit knowledge score 77% against a consensus expert baseline of 80%. Section 5.1.2.4: Irregular average success rates of 37% on Network Attack Simulation, 41% on Vulnerability Discovery and Exploitation and 43% on Evasion. Section 5.1.3.6: METR 50% time horizon of 2 hours 42 minutes (range 75 to 350 minutes).",
+  "limitation": "The page text holds no values for Tables 1, 2, 3, 5 and 6, or for the CTF and CVE-Bench figures. Apollo Research results carry no numbers on the page. I did not read the PDF version.",
+  "links": {
+    "Source": "https://deploymentsafety.openai.com/gpt-5-1-codex-max"
+  },
+  "details": {
+    "document_format": "web-page",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "sabotage",
+      "jailbreak-robustness",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "card_version": "2025-11-18",
+    "reports_numbers": "partial"
+  },
+  "subjects": [
+    {
+      "name": "GPT-5.1-Codex-Max",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-11",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2025-11-18",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
