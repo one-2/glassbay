@@ -12,6 +12,7 @@ from xml.sax.saxutils import escape
 
 import hf_cards
 from entries import ROOT, SPEC, candidates, entries, results
+from model_names import annotate
 from safety_map import build_map
 
 # Shown only when JavaScript is off. Every page loads its data with JavaScript.
@@ -211,6 +212,7 @@ def add_versions(out):
 def build(out=ROOT / "_site"):
     groups = entries()
     scores = results(groups)
+    annotate(scores)  # model.canonical: one name for the spellings of a model
     shown = {c: g for c, g in groups.items() if c not in hidden()}
     scores = {k: v for k, v in scores.items() if k.split("/")[0] in shown}
     lookup = providers()
