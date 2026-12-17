@@ -226,7 +226,7 @@ function saturationOf(scores) {
       key, title, cls,
       options: () => {
         const list = [...new Set([...known, ...all.flatMap(valuesOf)])];
-        return [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
+        return [['', 'Any', svg('any')], ...list.map(v => [v, (extra.labels || {})[v] || nice(v)])];
       },
       test: (e, v) => valuesOf(e).includes(v),
       ...extra
@@ -268,7 +268,7 @@ function saturationOf(scores) {
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     subject: subjectFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
-    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], enums.evaluator),
+    evaluator: facet('evaluator', 'Evaluator', 'c-tool', e => e.source && e.source.evaluator ? [e.source.evaluator] : [], [], { labels: { unknown: 'Not tagged' } }),
     // Mitigation fields. Values come from the spec. threat is a list, stage and oversight are single values.
     threat: facet('threat', 'Threat', 'c-topic', e => e.details.threat || [], ((spec[catalog].fields || {}).threat || {}).values),
     stage: facet('stage', 'Stage', 'c-topic', e => e.details.stage ? [e.details.stage] : [], ((spec[catalog].fields || {}).stage || {}).values),
@@ -405,6 +405,11 @@ function saturationOf(scores) {
       report.href = 'https://github.com/one-2/glassbay/issues/new?title=' + encodeURIComponent('Problem with ' + entry.id) + '&body=' + encodeURIComponent('Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + location.href + '\n\nWhat is wrong:\n');
       head.append(report);
     }
+    if (!full && !isCandidate(entry) && entry.checked) {
+      const checked = el('span', 'Checked ' + formatDate(entry.checked), 'candidate-badge');
+      checked.title = 'A person checked this entry against its source on this date.';
+      head.append(checked);
+    }
     if (isCandidate(entry)) {
       const badge = el('span', 'auto-extracted, unchecked' + (entry.tier === 'uncertain' ? ', uncertain' : ''), 'candidate-badge');
       badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.' + (entry.tier === 'uncertain' ? ' An earlier gate run rejected it.' : '');
@@ -426,7 +431,7 @@ function saturationOf(scores) {
     // Essentials only, as in a Hugging Face model tile. Everything else is on the entry page.
     const meta = el('ul', null, 'meta');
     const facts = [entry.type];
-    if (applies('params') && entry.params) facts.push(formatParams(entry.params));
+    if (applies('params') && entry.params) facts.push(formatParams(entry.params) + ' params');
     if (entry.details.rows) facts.push(entry.details.rows.toLocaleString('en-AU') + ' ' + UNIT);
     const published = entry.source && /^\d{4}-\d{2}/.test(entry.source.published || '') ? entry.source.published.slice(5, 7) + '/' + entry.source.published.slice(0, 4) : '';
     if (published) facts.push(published);
@@ -474,6 +479,13 @@ function saturationOf(scores) {
     row.append(meta, tags);
     if (!full) {
       body.append(links);
+      // A run command shows only when the entry has one.
+      const task = (entry.details.inspect_tasks || [])[0] || entry.details.inspect_repo_task;
+      if (task) {
+        const run = el('p', null, 'run-command');
+        run.append(el('code', 'inspect eval ' + task));
+        body.append(run);
+      }
       const more = el('details', null, 'more-info');
       more.append(el('summary', 'Details'), body);
       more.open = showDetails;
