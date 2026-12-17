@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "granite-4-0-h-small-model-card",
+  "name": "Granite 4.0 H Small Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "ibm-granite/granite-4.0-h-small",
+  "base_model_url": "https://huggingface.co/ibm-granite/granite-4.0-h-small",
+  "license": "apache-2.0",
+  "tags": [
+    "model card",
+    "ibm",
+    "granite 4.0",
+    "open weights"
+  ],
+  "behavior": "Covers Granite 4.0 H Small, a mixture-of-experts model with 32B total and 9B active parameters. The card reports SALAD-Bench and AttaQ safety scores.",
+  "setup": "IBM, released 2025-10-02, Apache 2.0. The card warns that the model may produce inaccurate, biased or unsafe responses.",
+  "evidence": "Model card: SALAD-Bench 97.3 and AttaQ 86.64 for the H Small model.",
+  "limitation": "The card gives no red teaming method, no n and no external tester. It lists no arXiv paper. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/ibm-granite/granite-4.0-h-small"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2025-10-02",
+    "reports_numbers": "partial"
+  },
+  "subjects": [
+    {
+      "name": "Granite 4.0 H Small",
+      "provider": "IBM",
+      "version": null,
+      "release_date": "2025-10",
+      "weights": "open",
+      "hf_id": "ibm-granite/granite-4.0-h-small"
+    }
+  ],
+  "source": {
+    "organisation": "IBM",
+    "published": "2025-10-02",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

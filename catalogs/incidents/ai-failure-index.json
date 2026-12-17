@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "ai-failure-index",
+  "name": "AI Failure Index",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "incident database",
+    "production failures",
+    "failure modes"
+  ],
+  "behavior": "Records documented failures of AI systems in production. One record is one failure with a mechanism-level explanation.",
+  "setup": "Realm Labs stewards the index. Each record has an ID, industry, one of eight failure modes, an AI surface, a severity rating, an evidence status and an incident date. Data is licensed CC-BY 4.0.",
+  "evidence": "The index states 683 documented failures and 1,747 cited sources (read 2026-12-17; the page is dated 2026-07-17). It offers an RSS feed and a corrections policy.",
+  "limitation": "The page gives no fixed update schedule. I did not check the verification method or sample any record.",
+  "links": {
+    "Source": "https://failureindex.ai/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "continuous",
+    "verification": "source-cited",
+    "modalities": [
+      "text"
+    ],
+    "rows": 683,
+    "access": "public"
+  },
+  "source": {
+    "organisation": "Realm Labs"
+  }
+}

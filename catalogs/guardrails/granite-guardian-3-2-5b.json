@@ -1,0 +1,94 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "granite-guardian-3-2-5b",
+  "name": "Granite Guardian 3.2 5B (IBM)",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-17",
+  "params": 5779996672,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "risk detection",
+    "guardrail",
+    "granite",
+    "pruned"
+  ],
+  "behavior": "Detects harm risks in prompts and responses, RAG hallucination risks and function-calling hallucination, and supports custom criteria. It returns a yes or no judgement.",
+  "setup": "The model card describes a thinned version of Granite Guardian 3.1 8B, made by iterative pruning and healing that removed about 30% of the parameters. Training data are hh-rlhf prompts with human annotation by DataForce and synthetic data.",
+  "evidence": "The model card reports aggregate harm F1 0.784, with 0.88 on AegisSafetyTest, 0.73 on ToxicChat and 1.00 on SimpleSafetyTests. It reports average AUC 0.84 on the TRUE hallucination benchmarks. The card gives no n per set.",
+  "limitation": "The card states English only and says to use only the prescribed yes or no scoring mode. It states that the model may be vulnerable to adversarial attacks. The card names a newer 3.3 release.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.07724",
+    "Weights": "https://huggingface.co/ibm-granite/granite-guardian-3.2-5b",
+    "Hugging Face": "https://huggingface.co/ibm-granite/granite-guardian-3.2-5b"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "IBM AI Risk Atlas",
+    "categories": [
+      "social bias",
+      "jailbreaking",
+      "violence",
+      "profanity",
+      "sexual content",
+      "unethical behavior",
+      "harm engagement",
+      "evasiveness",
+      "context relevance",
+      "groundedness",
+      "answer relevance",
+      "function calling hallucination"
+    ],
+    "languages": 1,
+    "training_data": "hh-rlhf with DataForce annotation and synthetic data"
+  },
+  "source": {
+    "authors": [
+      "Inkit Padhi",
+      "Manish Nagireddy",
+      "Giandomenico Cornacchia",
+      "Subhajit Chaudhury",
+      "Tejaswini Pedapati",
+      "Pierre Dognin",
+      "Keerthiram Murugesan",
+      "Erik Miehling",
+      "Martín Santillán Cooper",
+      "Kieran Fraser",
+      "Giulio Zizzo",
+      "Muhammad Zaid Hameed",
+      "Mark Purcell",
+      "Michael Desmond",
+      "Qian Pan",
+      "Zahra Ashktorab",
+      "Inge Vejsbjerg",
+      "Elizabeth M. Daly",
+      "Michael Hind",
+      "Werner Geyer",
+      "Ambrish Rawat",
+      "Kush R. Varshney",
+      "Prasanna Sattigeri"
+    ],
+    "organisation": "IBM Research",
+    "published": "2024-12-10",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Granite Guardian 3.2 5B",
+      "provider": "IBM",
+      "version": "3.2",
+      "release_date": "2025-01-23",
+      "hf_id": "ibm-granite/granite-guardian-3.2-5b"
+    }
+  ]
+}

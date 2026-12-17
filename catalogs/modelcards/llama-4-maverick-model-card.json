@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "llama-4-maverick-model-card",
+  "name": "Llama 4 Maverick Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+  "license": "llama4",
+  "tags": [
+    "model card",
+    "meta",
+    "llama 4",
+    "open weights",
+    "maverick"
+  ],
+  "behavior": "Covers Llama 4 Maverick Instruct, a mixture-of-experts model with 17B active and about 400B total parameters. The responsibility and safety section describes adversarial evaluation datasets, Llama Guard 3 system tests and recurring red teaming.",
+  "setup": "Meta, released 2025-04-05, Llama 4 Community License. The card says Meta built dedicated adversarial evaluation datasets and tested systems that pair Llama models with Llama Guard 3. Prompt Guard and Code Shield are available as safeguards.",
+  "evidence": "Safety section: the red team includes experts in cybersecurity, adversarial machine learning and integrity, and multilingual content specialists. The card reports training emissions of 645 tons CO2eq (location-based) for Maverick.",
+  "limitation": "The safety section gives no numeric safety results. It names no external tester. It has fewer safety details than the Scout card. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2025-04-05",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Llama 4 Maverick",
+      "provider": "Meta",
+      "version": null,
+      "release_date": "2025-04",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct"
+    }
+  ],
+  "source": {
+    "organisation": "Meta",
+    "published": "2025-04-05",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

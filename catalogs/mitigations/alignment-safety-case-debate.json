@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "alignment-safety-case-debate",
+  "name": "Alignment safety case sketch based on debate",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "safety case",
+    "debate",
+    "ai r&d sabotage"
+  ],
+  "behavior": "A sketch of an alignment safety case for an AI R&D agent that might sabotage research, for example by producing false results. The agent trains by debate to be honest. Online training keeps it honest in deployment.",
+  "setup": "The case rests on four claims: the agent is good at the debate game, good debate performance implies mostly honest behaviour, honesty does not drop in deployment, and the deployment context tolerates some errors.",
+  "evidence": "Abstract: the paper reports no measured results. It lists open research problems that need solving for the argument to be compelling.",
+  "limitation": "The paper is a sketch. It tests no system. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.03989"
+  },
+  "details": {
+    "threat": [
+      "sabotage"
+    ],
+    "stage": "training",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Marie Davidsen Buhl",
+      "Jacob Pfau",
+      "Benjamin Hilton",
+      "Geoffrey Irving"
+    ],
+    "published": "2025-05-06",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "cruise-robotaxi-incident-report-quinn-emanuel-2024",
+  "name": "Cruise robotaxi pedestrian crash review (TechCrunch report)",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "autonomous vehicle",
+    "robotaxi",
+    "regulators",
+    "cruise"
+  ],
+  "behavior": "Reports on an independent review of one robotaxi crash and the company's response. The unit is one news report.",
+  "setup": "Kirsten Korosec and Sean O'Kane wrote the TechCrunch report on 2024-01-25. It covers the report by law firm Quinn Emanuel on the 2023-10-02 crash, which Cruise released publicly.",
+  "evidence": "The report says the pedestrian was dragged about 20 feet. It says the review runs 195 pages and found no purposeful misleading of regulators. It says more than 100 employees knew by 2023-10-03 that the vehicle moved after the first impact. It lists DOJ, SEC, California DMV, CPUC and NHTSA investigations and a layoff of nearly 24% of staff.",
+  "limitation": "This entry cites a news report about the review, not the review. The review PDF would not convert to text, so I did not read it. The page states no licence. I read the page text through a fetch tool.",
+  "links": {
+    "Source": "https://techcrunch.com/2024/01/25/cruise-reveals-doj-sec-probes-as-it-releases-internal-report-on-pedestrian-crash"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2023-10",
+    "period_end": "2024-01",
+    "subject_systems": "Cruise robotaxi (automated driving system)"
+  },
+  "source": {
+    "authors": [
+      "Kirsten Korosec",
+      "Sean O'Kane"
+    ],
+    "organisation": "TechCrunch",
+    "published": "2024-01-25",
+    "publication": "report",
+    "evaluator": "third-party"
+  }
+}

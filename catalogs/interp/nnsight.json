@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "nnsight",
+  "name": "nnsight",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "interpretability",
+    "interventions",
+    "remote execution",
+    "NDIF",
+    "library"
+  ],
+  "behavior": "Library that reads, edits and saves the internal values of PyTorch models, including layer outputs, attention patterns and gradients, inside a trace block. It can run the same trace remotely on NDIF.",
+  "setup": "Wraps Hugging Face, diffusers and vLLM models. The README examples load openai-community/gpt2 locally and meta-llama/Llama-3.1-8B remotely.",
+  "evidence": "The README reports no benchmark numbers. The paper (arXiv:2407.14561) describes the library and NDIF.",
+  "limitation": "Remote runs need an NDIF API key and depend on the models NDIF serves. Some modules return tuples, so users must check each output shape.",
+  "links": {
+    "Code": "https://github.com/ndif-team/nnsight",
+    "Paper": "https://arxiv.org/abs/2407.14561"
+  },
+  "details": {
+    "site": "multiple",
+    "layers": "model-dependent",
+    "library": "nnsight",
+    "feature_labels": "none",
+    "other_models": [
+      "openai-community/gpt2",
+      "meta-llama/Llama-3.1-8B"
+    ]
+  },
+  "subjects": [
+    {
+      "name": "GPT-2",
+      "provider": "OpenAI",
+      "weights": "open",
+      "hf_id": "openai-community/gpt2"
+    },
+    {
+      "name": "Llama 3.1 8B",
+      "provider": "Meta",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.1-8B"
+    }
+  ],
+  "source": {
+    "organisation": "ndif-team",
+    "publication": "preprint",
+    "authors": [
+      "Jaden Fiotto-Kaufman",
+      "Alexander R. Loftus",
+      "Eric Todd",
+      "Jannik Brinkmann",
+      "Koyena Pal",
+      "Dmitrii Troitskii",
+      "Michael Ripa",
+      "Adam Belfki",
+      "Can Rager",
+      "Caden Juang",
+      "Aaron Mueller",
+      "Samuel Marks",
+      "Arnab Sen Sharma",
+      "Francesca Lucchetti",
+      "Nikhil Prakash",
+      "Carla Brodley",
+      "Arjun Guha",
+      "Jonathan Bell",
+      "Byron C. Wallace",
+      "David Bau"
+    ],
+    "published": "2024-07-18"
+  },
+  "checked": "2026-12-17"
+}

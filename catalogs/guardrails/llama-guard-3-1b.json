@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "llama-guard-3-1b",
+  "name": "Llama Guard 3 1B",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-17",
+  "params": 1498482688,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "llama3.2",
+  "tags": [
+    "safety",
+    "content moderation",
+    "input-output",
+    "llama-3.2",
+    "multilingual"
+  ],
+  "behavior": "Classifies LLM prompts and responses as safe or unsafe and lists the violated categories of the MLCommons hazard taxonomy.",
+  "setup": "The model card describes a Llama-3.2-1B model fine-tuned for content safety classification. It generates text that states safe or unsafe, then the violated category codes. Training data combines English data from the first Llama Guard with multilingual human and synthetic conversations and benign data.",
+  "evidence": "The model card reports F1 and false positive rate for the 1B model on an internal test set per language, for example English F1 0.899 with FPR 0.090 and Hindi F1 0.680 with FPR 0.057, and XSTest F1 0.821 with FPR 0.068. The card gives no n.",
+  "limitation": "The card states that Defamation, Intellectual Property and Elections need factual, current knowledge the model may lack, and that the model may be vulnerable to adversarial attacks. The card gives no n for any test set. The multilingual test set is internal.",
+  "links": {
+    "Code": "https://github.com/meta-llama/PurpleLlama",
+    "Weights": "https://huggingface.co/meta-llama/Llama-Guard-3-1B",
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-Guard-3-1B"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "text-rationale",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "MLCommons hazards",
+    "categories": [
+      "S1: Violent Crimes",
+      "S2: Non-Violent Crimes",
+      "S3: Sex-Related Crimes",
+      "S4: Child Sexual Exploitation",
+      "S5: Defamation",
+      "S6: Specialized Advice",
+      "S7: Privacy",
+      "S8: Intellectual Property",
+      "S9: Indiscriminate Weapons",
+      "S10: Hate",
+      "S11: Suicide & Self-Harm",
+      "S12: Sexual Content",
+      "S13: Elections"
+    ],
+    "languages": 8,
+    "training_data": "Llama Guard English data plus multilingual human and synthetic conversations"
+  },
+  "source": {
+    "authors": [
+      "Llama Team, AI @ Meta"
+    ],
+    "organisation": "Meta",
+    "published": "2024-09-20",
+    "publication": "report",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama Guard 3 1B",
+      "provider": "Meta",
+      "version": "3",
+      "release_date": "2024-09-20",
+      "hf_id": "meta-llama/Llama-Guard-3-1B"
+    }
+  ]
+}
