@@ -84,6 +84,8 @@ function saturationOf(scores) {
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
+  // GB 223: unchecked candidates are hidden until the Checking filter says All or Auto-extracted. ?tier=all shows both.
+  if (!params.has('tier')) state.tier = 'checked';
   const $ = id => document.getElementById(id);
   // What one row is. An eval has prompts. A dataset has rows.
   const UNIT = { evals: 'prompts', incidents: 'records' }[catalog] || 'rows';
@@ -270,7 +272,7 @@ function saturationOf(scores) {
   const FILTERS = {
     agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
     relationship: facet('relationship', 'Relationship', 'c-topic', e => e.swarm && e.swarm.objectives && e.swarm.objectives !== 'unknown' ? [e.swarm.objectives] : [], ['cooperative', 'competitive', 'mixed-motive']),
-    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => isCandidate(e) === (v === 'candidate') },
+    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
@@ -980,6 +982,7 @@ function saturationOf(scores) {
   $('catalog-filters').addEventListener('click', e => {
     if (!e.target.closest('[data-reset]')) return;
     for (const key of KEYS) state[key] = '';
+    state.tier = 'checked';
     state.q = '';
     slider.set('');
     rowsSlider.set('');

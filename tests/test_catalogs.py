@@ -901,6 +901,8 @@ class SortMenu(unittest.TestCase):
         self.assertIn("name: ['Name', () => ''],\n    added:", src)
         self.assertIn("have < HUB_MIN * all.length", src)  # a Hugging Face sort needs Hub numbers on 10% of the entries
         self.assertIn("const PAGE_SIZE = 100;", src)
+        self.assertIn("if (!params.has('tier')) state.tier = 'checked';", src)  # candidates hidden by default
+        self.assertIn("v === 'all' ||", src)
         self.assertIn("options.length < 3", src)
         self.assertIn("all.some(e => e.params)", src)
         self.assertIn("all.some(e => e.details?.rows)", src)
