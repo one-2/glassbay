@@ -814,7 +814,7 @@ class SharedHeader(unittest.TestCase):
         full = build.render_header({c: [{"id": "x"}] for c in build.PAGE_OF})
         self.assertIn('href="multiagent.html"', re.search(r'<details class="menu">.*?</details>', full, re.S)[0])
         self.assertIn("e.key !== '/'", full)
-        self.assertNotIn("location.href", full)  # no box: "/" does nothing
+        self.assertNotIn("./#search-all", full)  # no box: "/" does nothing
         self.assertIn("closest('input, textarea, select, [contenteditable]')", full)  # ignored while typing
         spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion"]}]}}
         self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input: no rows
