@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "control-tax",
+  "name": "Control tax",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai control",
+    "cost",
+    "monitoring",
+    "backdoors"
+  ],
+  "behavior": "A framework that quantifies the operational and financial cost of control measures in AI pipelines, and links classifier performance to safety assurances. It also gives monitoring strategies that balance safety and cost under auditing budgets. The kind is other because it is a cost analysis.",
+  "setup": "Attacker models insert subtle backdoors into code and monitor models try to detect them. The authors test state-of-the-art language models in this adversarial setting.",
+  "evidence": "The abstract reports no numbers. It gives empirical cost estimates for control protocols.",
+  "limitation": "I read the abstract only. It does not state the models or the attack policy.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.05296"
+  },
+  "details": {
+    "threat": [
+      "unsafe-code",
+      "sabotage"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "agentic-coding"
+    ],
+    "attack_policy": "Attacker models insert subtle backdoors into code",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Mikhail Terekhov",
+      "Zhen Ning David Liu",
+      "Caglar Gulcehre",
+      "Samuel Albanie"
+    ],
+    "published": "2025-06-05",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}
