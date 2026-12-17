@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "calbench",
+  "name": "CalBench",
+  "kind": "information-asymmetries",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "privacy",
+    "coordination",
+    "scheduling"
+  ],
+  "behavior": "Measures how well agents with private calendars coordinate meeting times by language, and how much private information they leak. The units are task success, excess cost against an oracle, communication volume, fairness of burden and privacy leakage.",
+  "setup": "N agents each hold a separate private calendar and schedule a stream of M meetings while they minimise disruption cost. No agent sees another's calendar. Scenarios have CP-SAT oracle solutions and reference protocols that use no LLM. The paper tests seven model families.",
+  "evidence": "The paper (arXiv 2605.09823, preprint, v3 2026-06-05) reports that task completion alone hides failures. Agents leave avoidable cost, more communication does not give lower regret, and silence that protects privacy can withhold cost information that teammates need. I did not read the per-model numbers.",
+  "limitation": "I read the abstract page and search excerpts. I could not confirm an official code release: the arXiv HTML points to github.com/bosonphoton/calbench, which I could not fetch (HTTP 404), so access is unknown. The licence is unknown.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.09823"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "private",
+    "item_format": "multi-agent",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Chelsea Zou",
+      "Yiheng Yao",
+      "Selena She",
+      "Noah Goodman",
+      "Robert D. Hawkins"
+    ],
+    "published": "2026-05-10",
+    "publication": "preprint",
+    "evaluator": "third-party",
+    "organisation": "Stanford University"
+  }
+}

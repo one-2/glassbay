@@ -13,12 +13,21 @@
     ['dataset', r => r.dataset && r.dataset.task_id], ['dataset_revision', r => r.dataset && r.dataset.revision],
     ['source_name', r => r.source && r.source.name], ['source_url', r => r.source && r.source.url], ['locator', r => r.locator], ['date', r => r.date], ['notes', r => r.notes],
   ];
+  // Catalogue entries (not results): { id, catalogue, name, kind, tier, links: { label: url }, added }. CSV joins links as "label: url" with " | ".
+  const ENTRY_COLUMNS = [
+    ['id', e => e.id], ['catalogue', e => e.catalogue], ['name', e => e.name], ['kind', e => e.kind], ['tier', e => e.tier || 'checked'],
+    ['links', e => Object.entries(e.links || {}).map(([k, u]) => k + ': ' + u).join(' | ')], ['added', e => e.added],
+  ];
+  const entryRow = e => ({ id: e.id, catalogue: e.catalogue, name: e.name, kind: e.kind, tier: e.tier || 'checked', links: e.links || {}, added: e.added || null });
   // RFC 4180: quote a cell that holds a comma, quote, CR or LF, and double its quotes. Lines end with CRLF.
   const cell = v => { const s = v == null ? '' : String(v); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
-  const toCSV = records => [COLUMNS.map(c => c[0]), ...records.map(r => COLUMNS.map(c => c[1](r)))].map(row => row.map(cell).join(',')).join('\r\n') + '\r\n';
+  const toCSV = (records, columns = COLUMNS) => [columns.map(c => c[0]), ...records.map(r => columns.map(c => c[1](r)))].map(row => row.map(cell).join(',')).join('\r\n') + '\r\n';
   const toJSON = records => JSON.stringify(records, null, 2) + '\n';
   const FORMATS = { csv: [toCSV, 'text/csv;charset=utf-8'], json: [toJSON, 'application/json;charset=utf-8'] };
-  const serialise = (records, format) => FORMATS[format][0](records);
+  // scope 'entries' writes catalogue entries; any other scope writes results.
+  const serialise = (records, format, scope) => scope === 'entries'
+    ? (format === 'csv' ? toCSV(records, ENTRY_COLUMNS) : toJSON(records.map(entryRow)))
+    : FORMATS[format][0](records);
 
   function download(filename, text, mime) {
     const url = URL.createObjectURL(new Blob([text], { type: mime }));
@@ -28,7 +37,8 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
-  function mount(container, { all, shown, name = 'glassbay-results', allText = 'All results' }) {
+  // Options: all, shown (results), entries (catalogue entries, optional). A scope with 0 rows hides its buttons. With no row in any scope the menu hides.
+  function mount(container, { all, shown, entries, name = 'glassbay-results', allText = 'All results', shownText = 'Shown results' }) {
     const box = document.createElement('details');
     box.className = 'export';
     const summary = document.createElement('summary');
@@ -37,24 +47,34 @@
     menu.className = 'export-menu';
     box.append(summary, menu);
     const buttons = [];
-    for (const [scope, get, text] of [['all', all, allText], ['shown', shown, 'Shown now']]) {
+    const scopes = [['entries', entries, 'Shown entries'], ['all', all, allText], ['shown', shown, shownText]].filter(s => s[1]);
+    for (const [scope, get, text] of scopes) {
       for (const format of ['csv', 'json']) {
         const b = document.createElement('button');
         b.type = 'button';
         b.dataset.scope = scope; b.dataset.format = format;
-        b.addEventListener('click', () => download(name + '-' + scope + '.' + format, serialise(get(), format), FORMATS[format][1]));
-        buttons.push([b, scope, get, text, format]);
+        b.addEventListener('click', () => download(name + '-' + scope + '.' + format, serialise(get(), format, scope), FORMATS[format][1]));
+        buttons.push([b, get, text, format]);
         menu.append(b);
       }
     }
     // Labels carry the row count, so the user sees what a click writes.
-    const update = () => { for (const [b, , get, text, format] of buttons) b.textContent = text + ' (' + get().length + ') ' + format.toUpperCase(); };
+    const update = () => {
+      let any = false;
+      for (const [b, get, text, format] of buttons) {
+        const n = get().length;
+        b.textContent = text + ' (' + n + ') ' + format.toUpperCase();
+        b.hidden = !n;
+        any = any || n > 0;
+      }
+      box.hidden = !any;
+    };
     update();
     container.append(box);
     return { update, element: box };
   }
 
-  const api = { COLUMNS, toCSV, toJSON, serialise, mount };
+  const api = { COLUMNS, ENTRY_COLUMNS, toCSV, toJSON, serialise, mount };
   if (typeof module !== 'undefined') module.exports = api;
   if (typeof window !== 'undefined') window.Export = api;
 })();

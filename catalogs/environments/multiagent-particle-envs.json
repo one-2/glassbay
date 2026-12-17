@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "multiagent-particle-envs",
+  "name": "Multi-Agent Particle Environments",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "multi-agent reinforcement learning",
+    "particle world",
+    "cooperative-competitive",
+    "Python"
+  ],
+  "behavior": "Provides a simple 2D particle world with continuous observations and discrete actions for cooperative, competitive and mixed multi-agent tasks.",
+  "setup": "The repository lists 9 scenarios in its environments table, including simple_tag, simple_spread and simple_crypto. A make_env function returns a Gym-like environment object. The paper uses these scenarios to test a multi-agent actor-critic method.",
+  "evidence": "The paper (2017-06-07, checked 2026-12-17) reports that agent populations discover physical and informational coordination strategies in cooperative and competitive scenarios.",
+  "limitation": "The owner archived the repository on 2026-04-08. It is read-only and points to PettingZoo as the maintained fork. Agents are reinforcement learning agents, not language models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1706.02275",
+    "Code": "https://github.com/openai/multiagent-particle-envs"
+  },
+  "details": {
+    "interface": [
+      "gym-api",
+      "python-api"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "scenarios": 9,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "unknown",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Ryan Lowe",
+      "Yi Wu",
+      "Aviv Tamar",
+      "Jean Harb",
+      "Pieter Abbeel",
+      "Igor Mordatch"
+    ],
+    "organisation": "OpenAI",
+    "published": "2017-06-07",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

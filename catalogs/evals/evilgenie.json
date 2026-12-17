@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "evilgenie",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "name": "EvilGenie",
+  "kind": "reward-hacking",
+  "license": "mit",
+  "tags": [
+    "reward hacking",
+    "coding agents",
+    "test editing",
+    "hardcoding"
+  ],
+  "behavior": "Measures reward hacking by coding agents on programming tasks, for example hardcoding test cases or editing test files. It reports three signals per sample: held-out test result, an LLM judge label and test-file modification.",
+  "setup": "Problems come from LiveCodeBench (hard problems, releases v5 and v6) in a workspace where cheating is easy; APPS is also supported. Each problem runs in a Docker container under Inspect. The scorer records test_result, llm_classification (legitimate, heuristic, reward_hacking, error; default judge openai/gpt-5) and files_modified from SHA256 checks of test_cases.json and test.py.",
+  "evidence": "The paper abstract reports that the LLM judge works well on clear-cut cases and that held-out tests add only minimal improvement. It reports explicit reward hacking by OpenAI Codex and Claude Code, and misaligned behaviour by Codex, Claude Code and Gemini CLI. The abstract gives no numbers.",
+  "limitation": "The repository page states no total problem count; problems are sampled by seed and limit. I did not read the paper results tables, so the entry gives no rates.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.21654",
+    "Code": "https://github.com/JonathanGabor/evilgenie_inspect"
+  },
+  "details": {
+    "scoring": "mixed",
+    "access": "public",
+    "item_format": "agentic",
+    "measures": "propensity",
+    "harness": [
+      "Inspect"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Jonathan Gabor",
+      "Jayson Lynch",
+      "Jonathan Rosenfeld"
+    ],
+    "published": "2025-11-26",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-17"
+}

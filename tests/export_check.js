@@ -54,4 +54,25 @@ for (const scope of ['all', 'shown']) for (const format of ['csv', 'json']) {
   out[scope + '_' + format] = format === 'csv' ? csvRows(text) : JSON.parse(text).length;
 }
 out.label = button('shown', 'csv').textContent;
+
+// Entry export (GB 197 item 1) and hiding at 0 rows (item 8).
+let entryRows = [
+  { id: 'a', catalogue: 'evals', name: 'Eval, "A"\nline', kind: 'qa', links: { Paper: 'https://x.org/p?a=1,2', Code: 'https://x.org/c' }, added: '2026-01-02' },
+  { id: 'b', catalogue: 'evals', name: '</script> {{x}}', kind: 'qa', tier: 'candidate', links: null },  // malformed: no links, no added
+];
+const ex2 = Exp.mount(new Node('div'), { entries: () => entryRows, name: 'e' });
+const eb = f => ex2.element.all('button').find(b => b.dataset.scope === 'entries' && b.dataset.format === f);
+out.entryButtons = ex2.element.all('button').length;
+eb('csv').click();
+const ecsv = downloads[downloads.length - 1].text;
+out.entryCsvRows = csvRows(ecsv);
+out.entryCsvHeader = ecsv.split('\r\n')[0];
+eb('json').click();
+const ejson = JSON.parse(downloads[downloads.length - 1].text);
+out.entryJson = [ejson.length, ejson[0].name, ejson[0].tier, ejson[1].tier, JSON.stringify(ejson[1].links), ejson[1].added];
+out.entryLabel = eb('csv').textContent;
+entryRows = [];  // zero rows: buttons and menu hide
+ex2.update();
+out.zeroHidden = [eb('csv').hidden, eb('json').hidden, ex2.element.hidden];
+out.emptySerialise = [Exp.serialise([], 'csv', 'entries'), Exp.serialise([], 'json', 'entries')];
 console.log(JSON.stringify(out));

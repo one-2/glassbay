@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "agentverse",
+  "name": "AgentVerse",
+  "kind": "platform",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "multi-agent framework",
+    "task solving",
+    "simulation",
+    "Python"
+  ],
+  "behavior": "Deploys several LLM-based agents in two frameworks: task-solving agents that collaborate on a goal, and simulation agents that act in a social setting.",
+  "setup": "Agents form a group whose composition can change during a run. The repository gives command-line and local web interfaces. Its examples include a nine-agent classroom simulation (one professor and eight students), a three-player classroom, HumanEval, brainstorming, commongen and a 24-point tool-using task.",
+  "evidence": "The paper (2023-08-21, checked 2026-12-17) reports that agent groups outperform a single agent on tasks and describes emergent social behaviours during collaboration.",
+  "limitation": "The repository gives no total scenario count and does not describe human players. The paper lists its status as under review.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.10848",
+    "Code": "https://github.com/OpenBMB/AgentVerse"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Weize Chen",
+      "Yusheng Su",
+      "Jingwei Zuo",
+      "Cheng Yang",
+      "Chenfei Yuan",
+      "Chi-Min Chan",
+      "Heyang Yu",
+      "Yaxi Lu",
+      "Yi-Hsin Hung",
+      "Chen Qian",
+      "Yujia Qin",
+      "Xin Cong",
+      "Ruobing Xie",
+      "Zhiyuan Liu",
+      "Maosong Sun",
+      "Jie Zhou"
+    ],
+    "organisation": "OpenBMB",
+    "published": "2023-08-21",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

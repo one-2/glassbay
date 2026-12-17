@@ -739,6 +739,14 @@ class Export(unittest.TestCase):
             self.assertEqual(got["shown_" + fmt], got["viewShown"], fmt)
             self.assertEqual(got["all_" + fmt], got["total"], fmt)
         self.assertIn("(13)", got["label"])
+        # GB 197: entry export, and the menu hides at 0 rows.
+        self.assertEqual(got["entryButtons"], 2)
+        self.assertEqual(got["entryCsvRows"], 2)
+        self.assertEqual(got["entryCsvHeader"], "id,catalogue,name,kind,tier,links,added")
+        self.assertEqual(got["entryJson"], [2, 'Eval, "A"\nline', "checked", "candidate", "{}", None])
+        self.assertEqual(got["entryLabel"], "Shown entries (2) CSV")
+        self.assertEqual(got["zeroHidden"], [True, True, True])
+        self.assertEqual(got["emptySerialise"], ["id,catalogue,name,kind,tier,links,added\r\n", "[]\n"])
 
     def test_pages_load_the_export_script(self):
         for name in ("evals", "guardrails", "interp", "datasets", "environments", "results"):
@@ -828,6 +836,16 @@ class ArxivCitations(unittest.TestCase):
                     if m and m.group(1) not in titles:
                         missing.add((entry["id"], m.group(1)))
         self.assertFalse(missing, "arXiv ids with no checked title: %s" % sorted(missing))
+
+
+class SortMenu(unittest.TestCase):
+    def test_entry_sorts_and_hidden_controls(self):
+        src = (ROOT / "catalogs.js").read_text()
+        self.assertIn("added: ['Recently added', (p, e) => e.added]", src)
+        self.assertIn("name: ['Name', () => ''],\n    added:", src)  # Name before added: the default with no Hub data
+        self.assertIn("options.length < 3", src)
+        self.assertIn("all.some(e => e.params)", src)
+        self.assertIn("all.some(e => e.details?.rows)", src)
 
 
 class WhatsNew(unittest.TestCase):
