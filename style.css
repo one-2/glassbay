@@ -225,9 +225,11 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .meta li + li::before { content: "•"; margin-right: .375rem; }
 .meta a { text-decoration: none; }
 .meta a:hover { text-decoration: underline; color: var(--ink); }
-#results, #catalog-results { display: grid; grid-template-columns: 1fr; gap: 1.25rem; align-items: start; }
-#results > .more, #results > .empty, #results > .table-wrap, #catalog-results > p { grid-column: 1 / -1; }
-#results .entry, #catalog-results .entry { margin: 0; height: 100%; }
+#results, #catalog-results, .family-list { display: grid; grid-template-columns: 1fr; gap: 1.25rem; align-items: start; }
+#results > .more, #results > .empty, #results > .table-wrap, #catalog-results > p, #catalog-results > .family { grid-column: 1 / -1; }
+.family > summary { cursor: pointer; padding: .6rem .8rem; border: 1px solid var(--line); border-radius: 8px; }
+.family-list { margin-top: 1.25rem; }
+#results .entry, #catalog-results .entry, .family-list .entry { margin: 0; height: 100%; }
 .entry .behavior { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .entry:has(details[open]) .behavior { display: block; }
 .entry dl.facts { grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
