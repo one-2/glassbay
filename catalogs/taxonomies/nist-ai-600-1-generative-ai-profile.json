@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "nist-ai-600-1-generative-ai-profile",
+  "name": "NIST AI 600-1: generative AI profile",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "nist",
+    "generative ai",
+    "risk management",
+    "profile"
+  ],
+  "behavior": "A cross-sectoral profile of and companion resource for the NIST AI RMF 1.0, for generative AI. Organisations use it voluntarily to include trustworthiness considerations in the design, development, use and evaluation of generative AI.",
+  "setup": "A profile of AI RMF 1.0. 8 authors. The NIST page says NIST prepared it under Executive Order 14110.",
+  "evidence": "From the NIST publication page. Published 2024-07-26.",
+  "limitation": "I could not read the PDF (no text extractor in my environment), so I did not count or check its list of generative AI risks. The NIST page does not state a licence.",
+  "links": {
+    "Source": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+    "Paper": "https://doi.org/10.6028/NIST.AI.600-1"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "all"
+    ],
+    "derivation": "unknown",
+    "machine_readable": "no",
+    "format": "report"
+  },
+  "source": {
+    "authors": [
+      "Chloe Autio",
+      "Reva Schwartz",
+      "Jesse Dunietz",
+      "Shomik Jain",
+      "Martin Stanley",
+      "Elham Tabassi",
+      "Patrick Hall",
+      "Kamie Roberts"
+    ],
+    "organisation": "NIST",
+    "published": "2024-07-26",
+    "publication": "report"
+  }
+}

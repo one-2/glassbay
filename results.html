@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Results across models · GlassBay</title>
   <meta name="description" content="Per-model results from every GlassBay entry, compared only when the metric and unit match. Each value shows its n and spread.">
+  <meta name="robots" content="noindex">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
   <link rel="stylesheet" href="vendor/gridjs/mermaid.min.css">
@@ -23,16 +24,17 @@
   <main id="main" class="wrap">
     <h1>Results across models</h1>
     <p id="status" aria-live="polite">…</p>
-    <p>These numbers come from papers, pulled out by our parser. Each row is one result for one model. Pick a metric to compare models, or pick a model to see all its results. Values with different metrics or units never share a table.</p>
+    <p>These numbers come from papers, pulled out by our parser. Each row is one result for one model. Pick a metric to compare models, or pick a model to see all its results.</p>
     <p class="results-warning">The paper parser is unreliable and these numbers are probably wrong. <a href="https://github.com/one-2/glassbay/issues/52">The fix is tracked in issue 52</a>.</p>
+    <p>Values with different metrics or units never share a table. Values from different evals or settings can still measure different things. Read the Entry, Setting and n columns before you compare.</p>
     <label class="rv-filter" id="metric-pick" hidden><span>View</span><select id="metric" aria-label="Metric or model"></select></label>
     <div id="export" class="export-bar"></div>
     <div id="viewer"></div>
-    <noscript><p>Enable JavaScript to read the results, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/_results">browse the source files</a>.</p></noscript>
+    <noscript><p>This page needs JavaScript to read the results, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/_results">browse the source files</a>.</p></noscript>
   </main>
 
   <footer class="wrap">
-    <p>This site is a work-in-progress and labels may be inaccurate.</p>
+    <p>Work in progress. Labels can be wrong. Check the source before you rely on an entry.</p>
     <nav aria-label="Footer">
       <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
