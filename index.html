@@ -22,12 +22,9 @@
         <p class="lede">GlassBay is a searchable catalogue of AI safety tools and datasets. Researchers use it to find an evaluation, guardrail, interpretability artefact, incident dataset, multi-agent environment, mitigation, taxonomy, model card or model organism, and to follow each one to its source. Each hand-checked entry states what it covers and its known limits. A person checked each one against its source. Auto-extracted entries carry a badge until a person checks them, and their fields can be wrong or missing.</p>
         <p class="note">Work in progress. Labels can be wrong. Check the source before you rely on an entry.</p>
         <p class="actions">
-          <a class="button" href="evals.html">Browse the evaluations</a>
+          <a class="button" id="browse" href="evals.html">Browse the evaluations</a>
           <a class="quiet" href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute an entry</a>
-          <a class="results-link" href="results.html">Results table</a>
-          <a class="results-link" href="map.html">Safety map</a>
           <a class="results-link" href="whatsnew.html">What's new</a>
-          <a class="results-link" href="modelorgs.html">Model organisms</a>
         </p>
       </div>
       <figure class="mascot">
@@ -130,12 +127,23 @@
       <a href="taxonomies.html">Taxonomies</a>
       <a href="modelcards.html">Model cards</a>
       <a href="modelorgs.html">Model organisms</a>
-      <a href="results.html">Results</a>
       <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">Specification</a>
       <a href="llms.txt">For agents</a>
       <a href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
       <a href="https://github.com/one-2/glassbay">GitHub</a>
     </nav>
   </footer>
+  <script>
+    // Cycle the Browse link through the catalogues in the header. The text and the target change together. No cycling with reduced motion, or while the link has focus or the pointer.
+    (() => {
+      const link = document.getElementById('browse'), media = matchMedia('(prefers-reduced-motion: reduce)');
+      const items = [...document.querySelectorAll('header nav a')].filter(a => /^[a-z]+\.html$/.test(a.getAttribute('href')) && !['map.html', 'whatsnew.html'].includes(a.getAttribute('href')));
+      let i = 0, held = false;
+      const show = n => { i = n; link.href = items[i].href; link.textContent = 'Browse the ' + items[i].textContent.trim().toLowerCase(); };
+      if (items.length > 1) setInterval(() => { if (!media.matches && !held) show((i + 1) % items.length); }, 3000);
+      media.addEventListener('change', () => media.matches && show(0));
+      for (const [a, b] of [['mouseenter', 'mouseleave'], ['focus', 'blur']]) { link.addEventListener(a, () => held = true); link.addEventListener(b, () => held = false); }
+    })();
+  </script>
 </body>
 </html>

@@ -582,6 +582,8 @@ function saturationOf(scores) {
     if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
+    // GB 188 mock: entries with no sample data in community-mock.json show nothing.
+    if (full) fetch('community-mock.json').then(r => r.ok ? r.json() : {}).then(m => m[catalog + '/' + entry.id] && import('./community.js').then(c => article.append(c.community(m[catalog + '/' + entry.id])))).catch(() => {});
     return article;
   }
 
@@ -825,14 +827,9 @@ function saturationOf(scores) {
   let exporter = null;
   if (!entryPage && window.Export) {
     const head = document.querySelector('.results-head');
-    // Results exports and the results link show only where the catalogue has results.
+    // Results exports show only where the catalogue has results.
     const hasResults = allRecords.length > 0;
     exporter = Export.mount(head, { entries: shownEntryRows, ...(hasResults ? { all: () => allRecords, shown: shownRecords } : {}), name: 'glassbay-' + catalog, allText: 'All results in this catalogue' });
-    if (hasResults) {
-      const link = el('a', 'Results table', 'results-link');
-      link.href = 'results.html';
-      head.append(link);
-    }
   }
 
   function render(controls = true) {

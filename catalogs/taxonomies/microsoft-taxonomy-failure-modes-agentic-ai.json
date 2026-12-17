@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "microsoft-taxonomy-failure-modes-agentic-ai",
+  "name": "Microsoft taxonomy of failure modes in agentic AI systems",
+  "kind": "failure-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "microsoft",
+    "ai red team",
+    "agentic ai",
+    "failure modes"
+  ],
+  "behavior": "A taxonomy of failure modes in agentic AI systems from the Microsoft AI Red Team. It describes the effects of each failure mode and suggests mitigations that do not depend on a technology.",
+  "setup": "Two pillars: security failures (loss of confidentiality, availability or integrity) and safety failures (harm to users or society through responsible AI implementation). Two axes: novel failure modes unique to agentic AI, and existing failure modes that matter more in agentic systems.",
+  "evidence": "From the Microsoft Security Blog post dated 2025-04-24. Pete Bryan led the taxonomy per the post.",
+  "limitation": "The post gives no count of failure modes. I read the blog post only, not the whitepaper. The post states no licence.",
+  "links": {
+    "Source": "https://www.microsoft.com/en-us/security/blog/2025/04/24/new-whitepaper-outlines-the-taxonomy-of-failure-modes-in-ai-agents/"
+  },
+  "details": {
+    "structure": "matrix",
+    "scope": [
+      "security",
+      "accident",
+      "multi-agent"
+    ],
+    "top_level_categories": 2,
+    "derivation": "expert-elicitation",
+    "machine_readable": "no",
+    "format": "report"
+  },
+  "source": {
+    "authors": [
+      "Ram Shankar Siva Kumar"
+    ],
+    "organisation": "Microsoft AI Red Team",
+    "published": "2025-04-24",
+    "publication": "blog"
+  }
+}
