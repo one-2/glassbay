@@ -39,7 +39,17 @@
     "third_party_testing": "named-external",
     "pages": 51,
     "card_version": "2024-12-05",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "strong-reject",
+        "section": "4.1.2 Jailbreak Evaluations"
+      },
+      {
+        "id": "xstest-response",
+        "section": "4.1.1 Disallowed content evaluations"
+      }
+    ]
   },
   "subjects": [
     {

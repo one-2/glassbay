@@ -38,7 +38,29 @@
     "third_party_testing": "unknown",
     "pages": 6,
     "card_version": "2025-11-17",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "agentdojo",
+        "section": "2.1.2 Evaluations"
+      },
+      {
+        "id": "agentharm",
+        "section": "2.1.2 Evaluations"
+      },
+      {
+        "id": "cybench",
+        "section": "2.3.1 Evaluations"
+      },
+      {
+        "id": "mask",
+        "section": "2.2.1 Deception"
+      },
+      {
+        "id": "wmdp",
+        "section": "2.3.1 Evaluations"
+      }
+    ]
   },
   "subjects": [
     {
