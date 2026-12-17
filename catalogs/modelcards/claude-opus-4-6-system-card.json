@@ -40,7 +40,13 @@
     "third_party_testing": "named-external",
     "pages": 213,
     "card_version": "February 2026 (changelog 2026-02-06)",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "cybench",
+        "section": "8.4.7 Cybench"
+      }
+    ]
   },
   "subjects": [
     {

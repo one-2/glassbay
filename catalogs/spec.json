@@ -1815,6 +1815,10 @@
             "unknown"
           ],
           "doc": "Whether the card gives numeric results for the safety evaluations."
+        },
+        "reports_evals": {
+          "type": "eval_links",
+          "doc": "Evaluations of this site that the card reports. One object per eval: `id` (the eval entry ID) and `section` (the card section or table that names the eval). Add a link only when the card text names the eval. Do not infer one. The entry page of the eval lists the card in return."
         }
       },
       "emoji": "📇",

@@ -34,7 +34,13 @@
     ],
     "third_party_testing": "government",
     "pages": 8,
-    "reports_numbers": "partial"
+    "reports_numbers": "partial",
+    "reports_evals": [
+      {
+        "id": "xstest-response",
+        "section": "Refusals, Table 4 (Wildchat and XSTest)"
+      }
+    ]
   },
   "subjects": [
     {
