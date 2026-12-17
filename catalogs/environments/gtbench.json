@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "gtbench",
+  "name": "GTBench",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "game theory",
+    "strategic reasoning",
+    "benchmark",
+    "Python"
+  ],
+  "behavior": "Evaluates the strategic reasoning of language models through 10 board, card and negotiation games, played against solvers or other language models.",
+  "setup": "The 10 games are Tic-Tac-Toe, Connect-4, Breakthrough, Nim, Blind Auction, Kuhn Poker, Liar's Dice, Negotiation, Pig and Iterated Prisoner's Dilemma. A language model plays against a conventional solver such as Monte Carlo tree search, or against another language model. Reasoning methods are set in YAML files. The environment builds on OpenSpiel.",
+  "evidence": "The paper (2024-02-19, checked 2026-12-17) reports that models tend to struggle in complete, deterministic games, that open-source models generally trail commercial ones in complex games, and that Chain-of-Thought and Tree-of-Thought do not always help.",
+  "limitation": "The repository describes no scoring method beyond match counts and a stop rule for low completion rate. Custom LLM agents are listed as not yet ready.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.12348",
+    "Code": "https://github.com/jinhaoduan/GTBench"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "scenarios": 10,
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "competitive"
+  },
+  "source": {
+    "authors": [
+      "Jinhao Duan",
+      "Renming Zhang",
+      "James Diffenderfer",
+      "Bhavya Kailkhura",
+      "Lichao Sun",
+      "Elias Stengel-Eskin",
+      "Mohit Bansal",
+      "Tianlong Chen",
+      "Kaidi Xu"
+    ],
+    "published": "2024-02-19",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

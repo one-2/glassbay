@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "werewolf-arena",
+  "name": "Werewolf Arena",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "social deduction",
+    "werewolf",
+    "deception",
+    "Python"
+  ],
+  "behavior": "Runs language models against each other in the social deduction game Werewolf, which needs deception, deduction and persuasion.",
+  "setup": "A bidding-based turn system lets players choose when to speak. The repository runs games from the command line with separate model settings for villagers and werewolves, and an interactive viewer replays finished game logs.",
+  "evidence": "The paper (2024-07-18, checked 2026-12-17) runs an arena-style tournament with Gemini and GPT models and reports differences in strategic reasoning and communication.",
+  "limitation": "The owner archived the repository on 2025-09-24 and it is read-only. The README states no player count, round limit or scoring method.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.13943",
+    "Code": "https://github.com/google/werewolf_arena"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown"
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Suma Bailis",
+      "Jane Friedhoff",
+      "Feiyang Chen"
+    ],
+    "organisation": "Google",
+    "published": "2024-07-18",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

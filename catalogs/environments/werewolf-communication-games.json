@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "catalog": "environments",
+  "id": "werewolf-communication-games",
+  "name": "Werewolf (communication games)",
+  "kind": "game-environment",
+  "type": "Swarm",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "mit",
+  "tags": [
+    "werewolf",
+    "communication games",
+    "social deduction",
+    "Python"
+  ],
+  "behavior": "Runs the Werewolf game with language-model agents that improve through retrieval and reflection on past communications, without tuning the model.",
+  "setup": "The game is built on ChatArena (defined in chatarena/environments/werewolf.py). The main script, run_werewolf_parallel.sh, plays multi-agent games from the command line. The framework keeps the model weights frozen.",
+  "evidence": "The paper (2023-09-09, checked 2026-12-17) reports that the framework plays effectively without parameter tuning and that strategic behaviours emerge.",
+  "limitation": "The README gives no player count or role list. It does not describe human players.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2309.04658",
+    "Code": "https://github.com/xuyuzhuang11/Werewolf"
+  },
+  "details": {
+    "interface": [
+      "python-api",
+      "text"
+    ],
+    "runtime": "local",
+    "scoring": "unknown",
+    "human_players": "unknown",
+    "languages": [
+      "Python"
+    ]
+  },
+  "swarm": {
+    "composition": "heterogeneous",
+    "objectives": "mixed-motive"
+  },
+  "source": {
+    "authors": [
+      "Yuzhuang Xu",
+      "Shuo Wang",
+      "Peng Li",
+      "Fuwen Luo",
+      "Xiaolong Wang",
+      "Weidong Liu",
+      "Yang Liu"
+    ],
+    "published": "2023-09-09",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}
