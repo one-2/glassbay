@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "mntss-transcoder-llama-3-2-1b",
+  "name": "mntss/transcoder-Llama-3.2-1B",
+  "kind": "transcoder",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "meta-llama/Llama-3.2-1B",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.2-1B",
+  "license": "mit",
+  "tags": [
+    "transcoder",
+    "Llama-3.2 1B",
+    "circuit-tracer",
+    "per-layer"
+  ],
+  "behavior": "Per-layer transcoders for Llama-3.2-1B, for mechanistic interpretability and attribution graphs.",
+  "setup": "The repository name gives the target model. The page lists it in the collection Per-Layer Transcoders (7 items), which it describes as compatible with circuit-tracer.",
+  "evidence": "The model card is empty. It reports no fidelity or sparsity metrics.",
+  "limitation": "The card gives no layers, width, L0 or training data, and no licence beyond the tag. The base model comes from the repository name.",
+  "links": {
+    "Weights": "https://huggingface.co/mntss/transcoder-Llama-3.2-1B",
+    "Hugging Face": "https://huggingface.co/mntss/transcoder-Llama-3.2-1B"
+  },
+  "details": {
+    "site": "mlp-out",
+    "layers": "not stated",
+    "library": "circuit-tracer",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Llama-3.2 1B",
+      "provider": "Meta",
+      "weights": "open",
+      "hf_id": "meta-llama/Llama-3.2-1B"
+    }
+  ],
+  "source": {
+    "organisation": "mntss",
+    "publication": "unknown",
+    "published": "2025-07-07"
+  },
+  "checked": "2026-12-17"
+}

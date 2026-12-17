@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "paraphrasing-hidden-reasoning",
+  "name": "Paraphrasing against hidden reasoning",
+  "kind": "control-protocol",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "encoded reasoning",
+    "paraphrasing",
+    "chain of thought"
+  ],
+  "behavior": "A defence against encoded reasoning, where a model hides intermediate steps in text that humans cannot read. A paraphraser rewrites the reasoning so that hidden information does not pass.",
+  "setup": "The authors train models to use encoded reasoning. They present a method to test defences. The abstract names no trusted model or monitor.",
+  "evidence": "Abstract: under the right conditions, paraphrasing stops even their best encoding schemes from carrying more than 3 bits of information per KB of text. The abstract gives no n.",
+  "limitation": "The authors test their own encoding schemes. They test no adaptive attacker. The abstract gives no n. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.18512"
+  },
+  "details": {
+    "threat": [
+      "deception"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "other"
+    ],
+    "attack_policy": "Trained encoding schemes for hidden reasoning",
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Fabien Roger",
+      "Ryan Greenblatt"
+    ],
+    "published": "2023-10-27",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

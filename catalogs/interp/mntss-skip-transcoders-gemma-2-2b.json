@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "catalog": "interp",
+  "id": "mntss-skip-transcoders-gemma-2-2b",
+  "name": "mntss/skip-transcoders-gemma-2-2b",
+  "kind": "transcoder",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": "google/gemma-2-2b",
+  "base_model_url": "https://huggingface.co/google/gemma-2-2b",
+  "license": "mit",
+  "tags": [
+    "transcoder",
+    "skip transcoder",
+    "Gemma 2 2B"
+  ],
+  "behavior": "Skip transcoders for Gemma 2 2B. The repository name gives the type; the card does not describe it.",
+  "setup": "The repository name gives the target model.",
+  "evidence": "The model card is empty. It reports no fidelity or sparsity metrics.",
+  "limitation": "The card gives no layers, width, L0 or training data, and no licence beyond the tag. The base model comes from the repository name.",
+  "links": {
+    "Weights": "https://huggingface.co/mntss/skip-transcoders-gemma-2-2b",
+    "Hugging Face": "https://huggingface.co/mntss/skip-transcoders-gemma-2-2b"
+  },
+  "details": {
+    "site": "mlp-out",
+    "layers": "not stated",
+    "feature_labels": "none"
+  },
+  "subjects": [
+    {
+      "name": "Gemma 2 2B",
+      "provider": "Google",
+      "weights": "open",
+      "hf_id": "google/gemma-2-2b"
+    }
+  ],
+  "source": {
+    "organisation": "mntss",
+    "publication": "unknown",
+    "published": "2025-05-14"
+  },
+  "checked": "2026-12-17"
+}

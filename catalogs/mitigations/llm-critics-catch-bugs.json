@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "catalog": "mitigations",
+  "id": "llm-critics-catch-bugs",
+  "name": "LLM critics",
+  "kind": "monitor",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "scalable oversight",
+    "critics",
+    "code review"
+  ],
+  "behavior": "LLM critics, fine-tuned with RLHF, write feedback that points out problems in model-written code. Human evaluators use the feedback to catch more bugs.",
+  "setup": "The critics review code with naturally occurring LLM errors. The comparison group is paid human contractors. The abstract also tests human-machine teams of critics and contractors.",
+  "evidence": "Abstract: on code with naturally occurring errors, the model critiques are preferred over human critiques 63% of the time. Models catch more bugs than paid human contractors. Critics also find hundreds of errors in ChatGPT training data that raters marked as flawless. Human-machine teams catch a similar number of bugs as critics alone with fewer hallucinated bugs. The abstract gives no n.",
+  "limitation": "Critics can hallucinate bugs that mislead humans. The abstract gives no n. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.00215"
+  },
+  "details": {
+    "threat": [
+      "unsafe-code"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Nat McAleese",
+      "Rai Michael Pokorny",
+      "Juan Felipe Ceron Uribe",
+      "Evgenia Nitishinskaya",
+      "Maja Trebacz",
+      "Jan Leike"
+    ],
+    "published": "2024-06-28",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

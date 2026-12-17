@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gemma-3-27b-it-model-card",
+  "name": "Gemma 3 27B IT Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "google/gemma-3-27b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-3-27b-it",
+  "license": "gemma",
+  "tags": [
+    "model card",
+    "google",
+    "gemma 3",
+    "open weights"
+  ],
+  "behavior": "Covers Gemma 3 27B instruction-tuned. The ethics and safety section describes child safety, content safety and representational harm evaluations, internal red teaming and assurance evaluations.",
+  "setup": "Google, Gemma Terms of Use. The Hugging Face files are gated. The card says assurance evaluations run apart from the development team and report to a Responsibility and Safety Council before release.",
+  "evidence": "Ethics and safety section: the card reports major improvements in child safety, content safety and representational harms against earlier Gemma models and minimal policy violations. It states that the evaluations included only English language prompts.",
+  "limitation": "The card gives no safety numbers. It names no external red teamer and gives no release date. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/google/gemma-3-27b-it"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "child-safety",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "Gemma 3 27B IT",
+      "provider": "Google",
+      "version": null,
+      "release_date": null,
+      "weights": "open",
+      "hf_id": "google/gemma-3-27b-it"
+    }
+  ],
+  "source": {
+    "organisation": "Google",
+    "published": null,
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

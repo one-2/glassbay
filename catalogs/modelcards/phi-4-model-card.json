@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "phi-4-model-card",
+  "name": "Phi-4 Model Card",
+  "kind": "model-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": "microsoft/phi-4",
+  "base_model_url": "https://huggingface.co/microsoft/phi-4",
+  "license": "mit",
+  "tags": [
+    "model card",
+    "microsoft",
+    "phi-4",
+    "open weights",
+    "red teaming"
+  ],
+  "behavior": "Covers phi-4, a 14B dense decoder-only Transformer. The safety alignment section describes post-training and testing by Microsoft's independent AI Red Team across average and adversarial scenarios.",
+  "setup": "Microsoft, released 2024-12-12, MIT licence. The card says the AI Red Team (AIRT) tested jailbreaks, encoding-based attacks, multi-turn attacks and adversarial suffix attacks. The card links a technical report, which this entry does not cover.",
+  "evidence": "Model card: Microsoft's AI Red Team assessed safety in average and adversarial user scenarios. The card lists benchmark scores such as MMLU 84.8 and GPQA 56.1, which are capability results.",
+  "limitation": "The card gives no numeric safety results. It points to the technical report for detail. AIRT is internal to Microsoft, so I did not treat it as external. I read the card text only.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/microsoft/phi-4"
+  },
+  "details": {
+    "document_format": "hf-readme",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2024-12-12",
+    "reports_numbers": "no"
+  },
+  "subjects": [
+    {
+      "name": "phi-4",
+      "provider": "Microsoft",
+      "version": null,
+      "release_date": "2024-12",
+      "weights": "open",
+      "hf_id": "microsoft/phi-4"
+    }
+  ],
+  "source": {
+    "organisation": "Microsoft",
+    "published": "2024-12-12",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

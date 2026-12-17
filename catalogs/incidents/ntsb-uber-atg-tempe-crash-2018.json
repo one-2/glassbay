@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "ntsb-uber-atg-tempe-crash-2018",
+  "name": "NTSB investigation of the Uber ATG Tempe crash, March 2018",
+  "kind": "incident-report",
+  "type": "Dataset",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "autonomous vehicle",
+    "fatality",
+    "ntsb",
+    "safety culture"
+  ],
+  "behavior": "Analyses one fatal crash of a vehicle under a developmental automated driving system. It gives the probable cause, contributing factors and findings.",
+  "setup": "The NTSB investigation page describes the crash at 9:58 p.m. on 2018-03-18 in Tempe, Arizona. A modified Volvo XC90 run by Uber's Advanced Technologies Group struck a pedestrian walking across N. Mill Avenue. The report number is HAR-19-03.",
+  "evidence": "The page says the system detected the pedestrian 5.6 seconds before impact and never classified her correctly or predicted her path. The braking design did not allow emergency braking and relied on the operator. The NTSB found the probable cause was the operator's failure to monitor, as she was visually distracted by her phone. It lists contributing factors: Uber's safety risk assessment, operator oversight, automation complacency and safety culture, and state oversight.",
+  "limitation": "The page gives no adoption date for the report; another source gives 2019-11-19. I could not read the report PDF text. The page states no licence. I read the page text through a fetch tool.",
+  "links": {
+    "Source": "https://www.ntsb.gov/investigations/Pages/HWY18MH010.aspx"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "static",
+    "verification": "unknown",
+    "modalities": [
+      "text"
+    ],
+    "period_start": "2018-03",
+    "period_end": "2018-03",
+    "subject_systems": "Uber ATG test vehicle, a modified Volvo XC90"
+  },
+  "source": {
+    "organisation": "NTSB",
+    "published": "2019-11-19",
+    "publication": "report",
+    "evaluator": "government"
+  }
+}
