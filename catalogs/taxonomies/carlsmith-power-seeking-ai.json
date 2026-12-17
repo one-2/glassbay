@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "carlsmith-power-seeking-ai",
+  "name": "Is power-seeking AI an existential risk?",
+  "kind": "threat-model",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "power-seeking",
+    "existential risk",
+    "misalignment"
+  ],
+  "behavior": "A threat model of how power-seeking misaligned AI could cause existential catastrophe by 2070.",
+  "setup": "The argument has six premises: (1) powerful agentic AI becomes feasible, (2) strong incentives to build it, (3) alignment is harder than building attractive misaligned systems, (4) some misaligned systems seek power, (5) this scales to full disempowerment, (6) disempowerment is an existential catastrophe. The author gives rough subjective credences.",
+  "evidence": "From the abstract (v1 2022-06-16; v2 2024-08-13): overall estimate about 5% for catastrophe by 2070. A May 2022 update raised it above 10%.",
+  "limitation": "The probabilities are subjective credences of one author. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2206.13353"
+  },
+  "details": {
+    "structure": "narrative",
+    "scope": [
+      "misalignment"
+    ],
+    "derivation": "theoretical",
+    "machine_readable": "unknown",
+    "format": "paper"
+  },
+  "source": {
+    "authors": [
+      "Joseph Carlsmith"
+    ],
+    "published": "2022-06-16",
+    "publication": "preprint"
+  }
+}

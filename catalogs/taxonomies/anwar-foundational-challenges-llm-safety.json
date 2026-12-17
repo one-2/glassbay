@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "anwar-foundational-challenges-llm-safety",
+  "name": "Foundational challenges in assuring alignment and safety of LLMs",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "llm",
+    "alignment",
+    "research agenda"
+  ],
+  "behavior": "Identifies 18 foundational challenges in making large language models aligned and safe. The kind is risk-taxonomy as the nearest fit: the items are challenges, not risks.",
+  "setup": "The 18 challenges fall into three categories: scientific understanding of LLMs, development and deployment methods, and sociotechnical challenges. The authors pose 200 or more research questions. 42 authors.",
+  "evidence": "From the abstract (v1 2024-04-15; v2 2024-09-06): 18 challenges, 3 categories, more than 200 questions.",
+  "limitation": "The abstract does not state how the authors derived the list. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.09932"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "all"
+    ],
+    "derivation": "expert-elicitation",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 3,
+    "levels": 2
+  },
+  "source": {
+    "authors": [
+      "Usman Anwar"
+    ],
+    "published": "2024-04-15",
+    "publication": "preprint"
+  }
+}

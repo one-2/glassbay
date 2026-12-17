@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "hendrycks-unsolved-problems-ml-safety",
+  "name": "Unsolved problems in ML safety",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ml safety",
+    "robustness",
+    "monitoring",
+    "alignment"
+  ],
+  "behavior": "A roadmap of four problem areas for ML safety research.",
+  "setup": "Four problems: robustness (withstand hazards), monitoring (identify hazards), alignment (reduce inherent model hazards) and systemic safety (reduce systemic hazards). Each has a motivation and research directions. 4 authors.",
+  "evidence": "From the abstract (v1 2021-09-28; v5 2022-06-16): 4 problem areas.",
+  "limitation": "The abstract does not state how the authors derived the areas. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2109.13916"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "all"
+    ],
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 4,
+    "levels": 1
+  },
+  "source": {
+    "authors": [
+      "Dan Hendrycks",
+      "Nicholas Carlini",
+      "John Schulman",
+      "Jacob Steinhardt"
+    ],
+    "published": "2021-09-28",
+    "publication": "preprint"
+  }
+}

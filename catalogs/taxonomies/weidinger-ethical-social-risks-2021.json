@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "weidinger-ethical-social-risks-2021",
+  "name": "Ethical and social risks of harm from language models",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "language models",
+    "social risks",
+    "deepmind"
+  ],
+  "behavior": "Maps the risk landscape of large language models into six risk areas for responsible innovation.",
+  "setup": "Six risk areas: discrimination, exclusion and toxicity; information hazards; misinformation; malicious uses; human-computer interaction harms; automation, access and environmental harms. The paper reviews 21 risks in depth. The authors drew on computer science, linguistics and social science. 23 authors.",
+  "evidence": "Counts from the abstract (arXiv v1, 2021-12-08). The abstract page numbers the areas I, II, III, V, V and VI, so I counted six names.",
+  "limitation": "Written in 2021, so it predates agentic systems. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2112.04359"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "misuse",
+      "accident",
+      "systemic"
+    ],
+    "derivation": "literature-review",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 6,
+    "levels": 2
+  },
+  "source": {
+    "authors": [
+      "Laura Weidinger"
+    ],
+    "organisation": "DeepMind",
+    "published": "2021-12-08",
+    "publication": "preprint"
+  }
+}

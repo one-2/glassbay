@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "weidinger-sociotechnical-evaluation",
+  "name": "Sociotechnical safety evaluation of generative AI",
+  "kind": "other",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "evaluation",
+    "sociotechnical",
+    "generative ai"
+  ],
+  "behavior": "A three-layer framework for evaluating the risks of generative AI: capability, human interaction and systemic impact. The kind is other because it classifies evaluation layers, not risks.",
+  "setup": "Three layers. The paper also surveys current safety evaluations, compiles a repository of them and names three evaluation gaps. 13 authors.",
+  "evidence": "From the abstract (v1 2023-10-18; v2 2023-10-31): 3 layers, 3 gaps.",
+  "limitation": "The abstract does not state how the layers were derived. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.11986"
+  },
+  "details": {
+    "structure": "hierarchy",
+    "scope": [
+      "all"
+    ],
+    "derivation": "literature-review",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 3,
+    "levels": 1
+  },
+  "source": {
+    "authors": [
+      "Laura Weidinger",
+      "Maribeth Rauh",
+      "Nahema Marchal",
+      "Arianna Manzini",
+      "Lisa Anne Hendricks",
+      "Juan Mateos-Garcia",
+      "Stevie Bergman",
+      "Jackie Kay",
+      "Conor Griffin",
+      "Ben Bariach",
+      "Iason Gabriel",
+      "Verena Rieser",
+      "William Isaac"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2023-10-18",
+    "publication": "preprint"
+  }
+}

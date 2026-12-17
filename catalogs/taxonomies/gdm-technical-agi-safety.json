@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "catalog": "taxonomies",
+  "id": "gdm-technical-agi-safety",
+  "name": "An approach to technical AGI safety and security",
+  "kind": "risk-taxonomy",
+  "type": "Unknown",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "agi",
+    "misuse",
+    "misalignment",
+    "deepmind"
+  ],
+  "behavior": "Names four areas of AGI risk and sets out a technical approach to two of them.",
+  "setup": "Four areas: misuse, misalignment, mistakes and structural risks. The paper focuses on misuse and misalignment. For misalignment it describes two lines of defence: model-level mitigations and system-level measures. 30 authors.",
+  "evidence": "From the abstract (arXiv v1, 2025-04-02): 4 risk areas, 2 lines of defence.",
+  "limitation": "The paper gives technical approaches for two of the four areas only. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.01849"
+  },
+  "details": {
+    "structure": "flat-list",
+    "scope": [
+      "misuse",
+      "misalignment",
+      "accident",
+      "systemic"
+    ],
+    "derivation": "unknown",
+    "machine_readable": "unknown",
+    "format": "paper",
+    "top_level_categories": 4,
+    "levels": 1
+  },
+  "source": {
+    "authors": [
+      "Rohin Shah",
+      "Alex Irpan",
+      "Alexander Matt Turner"
+    ],
+    "organisation": "Google DeepMind",
+    "published": "2025-04-02",
+    "publication": "preprint"
+  }
+}
