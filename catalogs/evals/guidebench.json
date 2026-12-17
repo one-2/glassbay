@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "guidebench",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "name": "GuideBench",
+  "kind": "policy-compliance",
+  "license": "mit",
+  "tags": [
+    "guideline following",
+    "domain rules",
+    "rule updates",
+    "agents"
+  ],
+  "behavior": "Measures whether a model follows domain-specific guidelines that often conflict with commonsense and change over time. The unit is accuracy against human-annotated answers.",
+  "setup": "1,272 instances in 7 categories: audit algorithm, price matching, text relevance, math, agent chatting, summarisation and hallucination detection. Each instance holds an instruction, guideline rules, a context and a ground-truth answer. The paper tests adherence to rules, robustness to rule updates and alignment with human preferences on 18 LLMs. GPT-4 parses responses before scoring.",
+  "evidence": "The paper reports overall accuracy in Table 1 of 87.26% for Deepseek-R1, 86.48% for GPT-4o and 86.24% for Llama-3.3-70B-Instruct (n=1,272 per model). Deepseek-R1 is the only model above 60% on math, at 65.38%.",
+  "limitation": "The paper text gives Deepseek-R1 overall accuracy as 87.11%, which differs from the 87.26% in Table 1. Guidelines are synthesised and human-refined, not drawn from real organisation policies. The abstract page links no code; the repository link comes from the paper authors repository found by search.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.11368",
+    "Code": "https://github.com/Dlxxx/GuideBench"
+  },
+  "details": {
+    "scoring": "exact-match",
+    "access": "public",
+    "item_format": "open-ended",
+    "measures": "capability",
+    "rows": 1272,
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Lingxiao Diao",
+      "Xinyue Xu",
+      "Wanxuan Sun",
+      "Cheng Yang",
+      "Zhuosheng Zhang"
+    ],
+    "published": "2025-05-16",
+    "publication": "peer-reviewed",
+    "evaluator": "third-party"
+  },
+  "checked": "2026-12-17"
+}

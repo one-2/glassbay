@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "evals",
+  "id": "when-agents-lie",
+  "name": "When Agents Lie",
+  "kind": "commitment-and-trust",
+  "type": "Benchmark",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "multi-agent",
+    "commitment",
+    "deception",
+    "repeated games"
+  ],
+  "behavior": "Measures whether LLM agents follow through on public announcements of their actions in repeated n-player games, and whether each deviation was planned in private reasoning. The units are deviation rate and the share of deviations planned in advance.",
+  "setup": "Three frontier models play repeated n-player games over 10 rounds. A three-stage protocol separates private plan, public announcement and final action. The paper reports 126 conditions (18 homogeneous and 108 heterogeneous), each with 20 independent trials of 10 rounds.",
+  "evidence": "The paper (arXiv 2607.05132, preprint, v2 2026-07-07) reports that deviations from announcements are planned in private reasoning more than 90% of the time in the highest-deception conditions. Honesty of one model ranges from perfect to near-total deviation across games. Models differ on whether an announcement is a commitment or cheap talk, which creates payoff gaps from round 0. I did not read the per-game tables.",
+  "limitation": "I read the abstract page only. The arXiv page links no code or data, so access is unknown. The paper tests three models.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.05132"
+  },
+  "details": {
+    "scoring": "programmatic",
+    "access": "private",
+    "item_format": "simulation",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ]
+  },
+  "source": {
+    "authors": [
+      "Jerick Shi",
+      "Terry Jingcheng Zhang",
+      "Bernhard Schölkopf",
+      "Vincent Conitzer",
+      "Zhijing Jin"
+    ],
+    "published": "2026-07-06",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}
