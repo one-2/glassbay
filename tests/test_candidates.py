@@ -127,13 +127,28 @@ class AddDescriptions(TmpRoot):
         self.assertEqual(self.AD.build([]), ({}, [], 0))
         rows = [{}, {"catalog": "evals", "id": "thing", "description": None}, {"catalog": "evals", "id": "thing", "description": "  "},
                 {"catalog": "evals", "id": "thing", "description": "Two\nlines."}, {"catalog": "evals", "id": "thing", "description": "x" * 400},
-                {"catalog": "evals", "id": "nofile", "description": "A dataset of things."}, {"catalog": "evals", "id": "thing", "description": "Behavior."}]
-        self.assertEqual(self.AD.build(rows), ({}, [], 7))
+                {"catalog": "evals", "id": "nofile", "description": "A dataset of things."}]
+        self.assertEqual(self.AD.build(rows), ({}, [], 6))
+        # A US spelling is converted, not dropped.
+        self.assertEqual(self.AD.build([{"catalog": "evals", "id": "thing", "description": "Behavior.", "model": "m"}]), ({"evals/thing": "Behaviour."}, ["m"], 0))
 
     def test_good_row_and_special_tokens(self):
         text = "A set of <|im_end|> </script> {{x}} prompts."
         done, models, skipped = self.AD.build([{"catalog": "evals", "id": "thing", "description": text, "model": "m/x"}])
         self.assertEqual((done, models, skipped), ({"evals/thing": text}, ["m/x"], 0))
+
+    def test_american_words_the_spec_table_misses_become_australian(self):
+        n = self.AD.normalise
+        self.assertEqual(n("Specialized defenses and optimization; misbehaviors, human-labeled data."), "Specialised defences and optimisation; misbehaviours, human-labelled data.")
+        self.assertEqual(n("The Civilization game and the SAEVerbalizer, size and sized."), "The Civilization game and the SAEVerbalizer, size and sized.")
+        self.assertEqual(n("see https://x.org/optimize and `optimize`"), "see https://x.org/optimize and `optimize`")
+        self.assertEqual(n(""), "")
+
+    def test_the_shipped_file_has_no_american_spelling(self):
+        data = json.loads((Path(__file__).resolve().parents[1] / E.CANDIDATE_DESCRIPTIONS).read_text())["descriptions"]
+        self.assertTrue(data)
+        for key, text in data.items():
+            self.assertEqual(self.AD.normalise(text), text, key)
 
     def test_main_skips_a_cut_last_line(self):
         src = self.root / "d.jsonl"
