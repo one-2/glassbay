@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "gpt-5-system-card",
+  "name": "OpenAI GPT-5 System Card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "gpt-5",
+    "preparedness framework",
+    "safe-completions"
+  ],
+  "behavior": "Covers the GPT-5 family: gpt-5-main, gpt-5-thinking and smaller variants. It reports disallowed content, sycophancy, jailbreak, instruction hierarchy, prompt injection, hallucination, deception, health and bias evaluations, external red teaming and Preparedness Framework results.",
+  "setup": "OpenAI, published 2025-08-07. The arXiv version (v1 2025-12-19, v2 2026-05-01) adds monitorability evaluations. Section 3 safety evaluations, 4 red teaming and external assessments, 5 chain of thought evaluations, 6 Preparedness Framework. The card treats gpt-5-thinking as High capability in biology and chemistry.",
+  "evidence": "Section 3.3 Table 4: sycophancy score 0.145 for GPT-4o, 0.052 for gpt-5-main and 0.040 for gpt-5-thinking. Section 3.8 Table 9: deception rate 0.17 for gpt-5-thinking against 0.47 for o3 on coding tasks. Section 4: more than 5,000 hours of red teaming by over 400 external testers. External assessors include the Microsoft AI Red Team, Gray Swan, SecureBio and Pattern Labs. Section 6: the card says the series does not meet the High cyber threshold.",
+  "limitation": "I read the deployment safety page up to character 100,000 of 152,728 and the arXiv abstract. I did not read the end of section 6, which holds the Apollo Research and METR sections. The page shows no UK AISI result. I did not check each result table.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.03267",
+    "Source": "https://deploymentsafety.openai.com/gpt-5"
+  },
+  "details": {
+    "document_format": "web-page",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "autonomy",
+      "deception",
+      "jailbreak-robustness",
+      "bias",
+      "self-harm",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "card_version": "2025-08-07 (arXiv v2 2026-05-01)",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "gpt-5-thinking",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "closed",
+      "hf_id": null
+    },
+    {
+      "name": "gpt-5-main",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-08",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2025-08-07",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}
