@@ -75,23 +75,6 @@
   const reached = keys.reduce((n, k) => n + catalogues[k].reached, 0);
   const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : 'none';
   status.textContent = reached + ' of ' + total + ' entries (' + pct(reached, total) + ') are on the map, in ' + groups.reduce((n, g) => n + g.risks.length, 0) + ' risk categories.';
-  // View toggle (GB 236, STYLE.md): list is the default, grid is the old card layout.
-  const toggle = el('div', null, 'view-toggle');
-  toggle.setAttribute('role', 'group');
-  toggle.setAttribute('aria-label', 'Layout');
-  const views = ['List', 'Grid'].map(name => {
-    const b = el('button', name);
-    b.type = 'button';
-    b.setAttribute('aria-pressed', String(name === 'List'));
-    b.onclick = () => {
-      root.classList.toggle('as-list', name === 'List');
-      views.forEach(v => v.setAttribute('aria-pressed', String(v === b)));
-    };
-    return b;
-  });
-  toggle.append(...views);
-  root.classList.add('as-list');
-  root.append(toggle);
   const table = el('table', null, 'grid');
   table.append(el('caption', 'Entries on the map, by catalogue', 'sr'));
   const head = el('tr');
