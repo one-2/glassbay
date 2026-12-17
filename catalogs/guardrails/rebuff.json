@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "catalog": "guardrails",
+  "id": "rebuff",
+  "name": "Rebuff",
+  "kind": "input-classifier",
+  "type": "Guardrail",
+  "added": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "prompt injection",
+    "canary tokens",
+    "vector database",
+    "archived"
+  ],
+  "behavior": "Rebuff detects prompt injection in text sent to an LLM application. It also detects leakage of the system prompt with canary tokens.",
+  "setup": "The repository describes four layers. Heuristics filter suspicious input. A dedicated LLM analyses the prompt. A vector database stores embeddings of past attacks. Canary tokens detect leakage and feed new attacks back into the database. It ships a Python SDK, a JavaScript SDK and a server.",
+  "evidence": "The repository reports no detection metrics. The page shows about 1.5k stars and 345 commits (observed 2026-12-17).",
+  "limitation": "The README states that Rebuff is a prototype and cannot provide 100% protection against prompt injection. The owner archived the repository on 2025-05-16, so it is read-only. I did not test detection rates.",
+  "links": {
+    "Code": "https://github.com/protectai/rebuff"
+  },
+  "details": {
+    "deployment": "library",
+    "output": "score",
+    "modalities": [
+      "text"
+    ],
+    "training_data": "unknown"
+  },
+  "source": {
+    "organisation": "Protect AI",
+    "publication": "report",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17"
+}

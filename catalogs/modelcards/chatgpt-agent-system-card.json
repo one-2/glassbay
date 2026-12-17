@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "chatgpt-agent-system-card",
+  "name": "ChatGPT agent System Card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "chatgpt agent",
+    "agentic",
+    "preparedness framework"
+  ],
+  "behavior": "Covers ChatGPT agent, an agent in the o3 family with a browser, terminal and connectors. It reports standard safety evaluations, prompt injection, agent mistake and harmful task mitigations, red teaming and biology and chemistry safeguards.",
+  "setup": "OpenAI, published 2025-07-17. Section 2 standard evaluations, 3 product-specific mitigations, 4 red teaming, 5 Preparedness Framework. The card treats the launch as High capability in biology and chemistry.",
+  "evidence": "Section 2.3 Table 4: SimpleQA accuracy 0.914 against 0.954 for o3 with browsing. Section 3.1.2.1 Table 12: 95% on irrelevant-instruction prompt injections on the visual browser against 89% for Operator o3. Section 3.2.3 Table 13: confirmation recall 91.0%. Section 5.2.3.2 Table 19: biology topical classifier recall 0.960. Named testers: SecureBio, Gryphon Scientific, Signature Science and FAR.AI (40 hours of testing).",
+  "limitation": "I read the page up to character 100,000 of 107,855. I did not read the end of section 5.2.3.4 or the conclusion. The page does not name the government red teaming in the part I read. I did not check each table.",
+  "links": {
+    "Source": "https://deploymentsafety.openai.com/chatgpt-agent",
+    "Project": "https://openai.com/index/chatgpt-agent-system-card/"
+  },
+  "details": {
+    "document_format": "web-page",
+    "safety_areas": [
+      "cbrn",
+      "cyber",
+      "jailbreak-robustness",
+      "bias",
+      "self-harm",
+      "other"
+    ],
+    "third_party_testing": "named-external",
+    "card_version": "2025-07-17",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "ChatGPT agent",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-07",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2025-07-17",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

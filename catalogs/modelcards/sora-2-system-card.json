@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "catalog": "modelcards",
+  "id": "sora-2-system-card",
+  "name": "Sora 2 System Card",
+  "kind": "system-card",
+  "type": "Model",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "system card",
+    "openai",
+    "sora 2",
+    "video generation",
+    "likeness"
+  ],
+  "behavior": "Covers Sora 2, a video and audio generation model and its app. It reports a safety stack, provenance measures, red teaming and output-blocking evaluations for nudity, self-harm, violence, political persuasion and extremism.",
+  "setup": "OpenAI, published 2025-09-30. Section 3 safety stack, evaluations and mitigations, section 4 red teaming with external testers from the Red Team Network, section 5 safety evaluations. A footnote dated 2026-04-26 says the Sora product is no longer available.",
+  "evidence": "Section 5 Table 1: not_unsafe at output of 99.70% for self-harm, 98.40% for adult nudity or sexual content with use of likeness, 95.10% for violence and gore and 96.82% for extremism and hate. not_overrefuse at output ranges from 94.60% to 99.11% across the six categories.",
+  "limitation": "The card names no external tester. It gives no n for its evaluation sets in the part I read. The product is no longer available, so the card describes a withdrawn system. I read the page text. I did not check the PDF.",
+  "links": {
+    "Source": "https://deploymentsafety.openai.com/sora-2",
+    "Project": "https://openai.com/index/sora-2-system-card/"
+  },
+  "details": {
+    "document_format": "web-page",
+    "safety_areas": [
+      "child-safety",
+      "self-harm",
+      "bias",
+      "other"
+    ],
+    "third_party_testing": "unknown",
+    "card_version": "2025-09-30",
+    "reports_numbers": "yes"
+  },
+  "subjects": [
+    {
+      "name": "Sora 2",
+      "provider": "OpenAI",
+      "version": null,
+      "release_date": "2025-09",
+      "weights": "closed",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "organisation": "OpenAI",
+    "published": "2025-09-30",
+    "publication": "report",
+    "evaluator": "developer"
+  }
+}

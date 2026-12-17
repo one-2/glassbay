@@ -400,6 +400,11 @@ function saturationOf(scores) {
     permalink.href = entryUrl(catalog, entry.id);
     heading.append(permalink);
     head.append(heading);
+    if (full) {
+      const report = el('a', 'Report a problem', 'results-link report-link');
+      report.href = 'https://github.com/one-2/glassbay/issues/new?title=' + encodeURIComponent('Problem with ' + entry.id) + '&body=' + encodeURIComponent('Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + location.href + '\n\nWhat is wrong:\n');
+      head.append(report);
+    }
     if (isCandidate(entry)) {
       const badge = el('span', 'auto-extracted, unchecked' + (entry.tier === 'uncertain' ? ', uncertain' : ''), 'candidate-badge');
       badge.title = 'This entry passed an automatic gate. A person has not checked it. Fields can be wrong or missing.' + (entry.tier === 'uncertain' ? ' An earlier gate run rejected it.' : '');
