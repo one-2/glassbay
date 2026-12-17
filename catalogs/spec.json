@@ -1828,7 +1828,9 @@
         "kind",
         "type",
         "subject",
-        "weights"
+        "weights",
+        "third_party_testing",
+        "safety_areas"
       ],
       "entry_fields": [
         "base_model",
@@ -1951,6 +1953,7 @@
       "filters": [
         "kind",
         "type",
+        "base_model",
         "params"
       ],
       "entry_fields": [
