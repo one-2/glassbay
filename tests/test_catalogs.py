@@ -788,7 +788,7 @@ class SharedHeader(unittest.TestCase):
         full = build.render_header(groups)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        self.assertNotIn("results.html", full)  # GB 193: the Results table is hidden
+        self.assertIn('href="results.html"', full)  # GB 194: Results is not a catalogue, so it stays when a catalogue is empty
         empty = build.render_header({**groups, "environments": []})
         self.assertNotIn("environments.html", empty)
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
@@ -811,6 +811,7 @@ class SharedHeader(unittest.TestCase):
         meta = re.search(r'<details class="menu meta">.*?</details>', full, re.S)
         self.assertIn("<summary>Meta-analysis</summary>", meta[0])
         self.assertIn('href="map.html"', meta[0])
+        self.assertIn('href="results.html"', meta[0])  # GB 194: Results is in the Meta-analysis menu only
         self.assertEqual(full.count("<details"), 2)
         # Zero catalogues: no empty menu. One unclosed-tag check: every opened details closes.
         none = build.render_header({c: [] for c in build.PAGE_OF})
@@ -861,7 +862,7 @@ class SharedHeader(unittest.TestCase):
         index = (ROOT / "index.html").read_text()
         self.assertNotIn("results.html", index)
         self.assertEqual(index.count('class="results-link"'), 1)
-        self.assertIn('<meta name="robots" content="noindex">', (ROOT / "results.html").read_text())
+        self.assertNotIn("noindex", (ROOT / "results.html").read_text())  # GB 194: Results is shown again, from the menu only
         self.assertIn("prefers-reduced-motion", index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
 
