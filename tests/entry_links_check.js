@@ -68,3 +68,13 @@ assert.strictEqual(back(''), '');   // no referrer
 assert.strictEqual(back('not a url'), '');   // malformed
 assert.strictEqual(back('https://site.test/evals?subject=a', 'evals.html'), 'evals?subject=a');   // extensionless host
 assert.strictEqual(back('https://site.test/evals.html?subject=%3Cscript%3E'), 'evals.html?subject=%3Cscript%3E');   // special tokens stay encoded
+
+// pickName (GB 264)
+assert.strictEqual(context.pickName(['GPT-2', 'Llama 3'], ' llama 3 '), 'Llama 3');   // case and spaces
+assert.strictEqual(context.pickName(['GPT-2'], ''), '');   // empty
+assert.strictEqual(context.pickName([], 'GPT-2'), '');   // no names
+assert.strictEqual(context.pickName(['GPT-2'], 'GPT-'), '');   // unfinished text
+assert.strictEqual(context.pickName(['GPT-2'], null), '');   // malformed
+assert.strictEqual(context.pickName(['GPT-2', '<|endoftext|>'], '<|endoftext|>'), '<|endoftext|>');   // special token
+assert.strictEqual(context.pickName(['GPT-2'], '__proto__'), '');
+console.log('ok');
