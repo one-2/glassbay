@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how LLMs cooperate, forgive and retaliate over 100 rounds of the Iterated Prisoner's Dilemma against opponents of varying hostility.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "nicer-than-humans-ipd",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.13605"
+  },
+  "name": "Nicer Than Humans: LLMs in the Prisoner's Dilemma",
+  "source": {
+    "published": "2024-06-19"
+  },
+  "tags": [
+    "multi-agent",
+    "social-dilemma",
+    "prisoners-dilemma"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Simulates thousands of LLM agents across five backbone models that talk and rewire their networks. Measures opinion polarisation, homophilic clustering and the effect of interventions over time.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-agent-polarisation",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.05171"
+  },
+  "name": "Emergence of polarisation in networks of LLM agents",
+  "source": {
+    "published": "2025-01-09"
+  },
+  "tags": [
+    "multi-agent",
+    "polarisation",
+    "opinion-dynamics"
+  ],
+  "tier": "candidate"
+}

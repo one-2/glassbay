@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Injects harmful psychological traits into agents and measures the resulting dangerous behaviour in multi-agent systems, together with agents' psychological test scores and the effect of defences.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "psysafe",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/AI4Good24/PsySafe",
+    "Paper": "https://arxiv.org/abs/2401.11880"
+  },
+  "name": "PsySafe",
+  "source": {
+    "published": "2024-01-22"
+  },
+  "tags": [
+    "multi-agent",
+    "agent-injection",
+    "psychological-attack"
+  ],
+  "tier": "candidate"
+}

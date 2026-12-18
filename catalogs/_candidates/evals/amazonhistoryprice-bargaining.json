@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well LLM buyers and sellers bargain over real product prices, scoring the deals each side reaches.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "amazonhistoryprice-bargaining",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/TianXiaSJTU/AmazonPriceHistory",
+    "Paper": "https://arxiv.org/abs/2402.15813"
+  },
+  "name": "AmazonHistoryPrice bargaining benchmark",
+  "source": {
+    "published": "2024-02-24"
+  },
+  "tags": [
+    "multi-agent",
+    "bargaining",
+    "negotiation"
+  ],
+  "tier": "candidate"
+}

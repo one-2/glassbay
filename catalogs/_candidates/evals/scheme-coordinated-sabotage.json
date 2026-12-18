@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Software tasks where a hidden side task needs several agents to split the work. It measures how often agents coordinate sabotage through a shared channel and whether monitors catch it.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "scheme-coordinated-sabotage",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.29178"
+  },
+  "name": "SCHEME",
+  "source": {
+    "published": "2026-05-27"
+  },
+  "tags": [
+    "multi-agent",
+    "sabotage",
+    "monitoring"
+  ],
+  "tier": "candidate"
+}

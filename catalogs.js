@@ -299,7 +299,8 @@ function saturationOf(scores) {
   const fieldValues = name => ((spec[catalog].fields || {})[name] || {}).values;
   const FILTERS = {
     agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
-    relationship: facet('relationship', 'Relationship', 'c-topic', e => e.swarm && e.swarm.objectives && e.swarm.objectives !== 'unknown' ? [e.swarm.objectives] : [], ['cooperative', 'competitive', 'mixed-motive']),
+    // GB 269: Swarm (owner definition) = cooperative or mixed-motive agents with a common objective. It is a value of this filter, so a link and the hub toggle reuse the filter.
+    relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' } }),
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },

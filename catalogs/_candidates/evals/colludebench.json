@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Covert collusion scenarios in pricing duopolies, first-price auctions and peer review. It measures how well auditing tests detect agents that hide coordination in their messages.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "colludebench",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.04303"
+  },
+  "name": "ColludeBench-v0 (Audit the Whisper)",
+  "source": {
+    "published": "2025-10-05"
+  },
+  "tags": [
+    "multi-agent",
+    "steganography",
+    "auctions",
+    "detection"
+  ],
+  "tier": "candidate"
+}

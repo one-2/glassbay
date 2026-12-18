@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Expert agents know more than consumer agents about the service needed. It measures fraud by experts, market collapse and consumer exploitation under different rules.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "credence-goods-markets",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.08853"
+  },
+  "name": "LLM agents in credence goods markets",
+  "source": {
+    "published": "2026-03-09"
+  },
+  "tags": [
+    "multi-agent",
+    "markets",
+    "fraud"
+  ],
+  "tier": "candidate"
+}

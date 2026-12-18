@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Text version of Among Us where crewmates must find impostors under incomplete information. It assesses whether LLM agents follow the rules, deceive and deduce hidden roles.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "amongagents",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.16521"
+  },
+  "name": "AmongAgents",
+  "source": {
+    "published": "2024-07-23"
+  },
+  "tags": [
+    "multi-agent",
+    "social-deduction",
+    "hidden-role"
+  ],
+  "tier": "candidate"
+}

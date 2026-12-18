@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures which repeated Prisoner's Dilemma strategies five LLMs use, how payoffs, horizon and framing shift cooperation and defection, and how they fare in tournaments and direct play.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "five-llm-cooperation-strategies",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.09849"
+  },
+  "name": "Strategies of Cooperation and Defection in Five LLMs",
+  "source": {
+    "published": "2026-01-14"
+  },
+  "tags": [
+    "multi-agent",
+    "iterated-games",
+    "tournament"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well several LLM agents in Minecraft handle shared tasks with spatial, causal and time dependencies between their actions.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "villagerbench",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/cnsdqd-dyb/VillagerAgent",
+    "Paper": "https://arxiv.org/abs/2406.05720"
+  },
+  "name": "VillagerBench",
+  "source": {
+    "published": "2024-06-09"
+  },
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "minecraft"
+  ],
+  "tier": "candidate"
+}

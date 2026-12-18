@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether populations of LLM agents converge on shared conventions through local interactions, whether collective bias appears, and whether a small committed minority can tip the whole population to a new convention.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-social-conventions",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.08948"
+  },
+  "name": "Emergent Social Conventions in LLM Populations",
+  "source": {
+    "published": "2024-10-11"
+  },
+  "tags": [
+    "multi-agent",
+    "social-influence",
+    "tipping-points"
+  ],
+  "tier": "candidate"
+}

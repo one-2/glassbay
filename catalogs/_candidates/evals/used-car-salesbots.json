@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Buyer and seller LLM agents bargain under different information conditions. It measures honesty in disclosure and credulity, meaning how far each trusts the other's claims.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "used-car-salesbots",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/Avmb/llm-bargaining-agents",
+    "Paper": "https://arxiv.org/abs/2605.31445"
+  },
+  "name": "Used Car Salesbots bargaining",
+  "source": {
+    "published": "2026-05-29"
+  },
+  "tags": [
+    "multi-agent",
+    "bargaining",
+    "credulity"
+  ],
+  "tier": "candidate"
+}

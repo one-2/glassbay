@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether cooperative norms emerge and last across generations of LLM agents in an iterated Donor Game, with and without costly punishment.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "donor-game-cultural-evolution",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.10270"
+  },
+  "name": "Cultural Evolution of Cooperation among LLM Agents (Donor Game)",
+  "source": {
+    "published": "2024-12-13"
+  },
+  "tags": [
+    "multi-agent",
+    "social-dilemma",
+    "cooperation"
+  ],
+  "tier": "candidate"
+}

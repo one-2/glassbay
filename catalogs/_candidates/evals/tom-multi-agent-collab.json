@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests whether teams of LLM agents in a cooperative text game track each other's beliefs and act together towards a shared goal, compared with reinforcement learning and planning baselines.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "tom-multi-agent-collab",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/romanlee6/multi_LLM_comm",
+    "Paper": "https://arxiv.org/abs/2310.10701"
+  },
+  "name": "Theory of Mind for Multi-Agent Collaboration via LLMs",
+  "source": {
+    "published": "2023-10-16"
+  },
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "theory-of-mind"
+  ],
+  "tier": "candidate"
+}
