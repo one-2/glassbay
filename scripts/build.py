@@ -145,17 +145,26 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
-def digest_body(log, spec_of, heading="h3"):
-    """GB 287 demo: counts of changes in the last 1, 7 and 30 days, per catalogue. The window ends on the newest change date, so the build is repeatable."""
-    if not log:
-        return ""
-    end = date.fromisoformat(log[0]["date"])
-    html = f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates, not reviewed. Windows end on the newest date, {end}.</p>\n    <ul>\n'
-    for label, days in (("Day", 1), ("Week", 7), ("Month", 30)):
-        start = (end - timedelta(days=days - 1)).isoformat()
-        by = Counter(c["catalog"] for c in log if c["date"] >= start)
-        html += f"      <li>{label} (from {start}): " + (", ".join(f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()) or "no changes") + "</li>\n"
-    return html + "    </ul>\n"
+def digest_body(log, spec_of, heading="h3", today=None):
+    """GB 287 demo: changes in the last 1, 7 and 30 days up to the build date. A day over BULK_DAY changes is one bulk line. Up to 5 newest entries per window."""
+    today = today or date.today()
+    days = Counter(c["date"] for c in log)
+    rows = ""
+    for label, n in (("Day", 1), ("Week", 7), ("Month", 30)):
+        start = (today - timedelta(days=n - 1)).isoformat()
+        win = [c for c in log if start <= c["date"] <= today.isoformat()]
+        bulk = [c for c in win if days[c["date"]] > BULK_DAY]
+        rest = [c for c in win if days[c["date"]] <= BULK_DAY]
+        by = Counter(c["catalog"] for c in rest)
+        counts = [f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()]
+        if bulk:
+            top = Counter(c["catalog"] for c in bulk).most_common(1)[0]
+            counts.append(f"bulk import: {top[1]:,} {escape(spec_of[top[0]]['title'].lower())}")
+        checked = rest[:5]  # newest first; checked dates mostly equal added dates, so this lists added and checked
+        names = ", ".join(f'<a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>' for c in checked)
+        rows += f'        <tr><td>{label} (from {start})</td><td>{", ".join(counts) or "no changes"}</td><td>{names or "none"}</td></tr>\n'
+    return (f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates up to the build date, {today}. Not reviewed.</p>\n'
+            '    <div class="table-wrap">\n      <table class="grid">\n        <thead><tr><th>Window</th><th>Changes</th><th>Newest entries (up to 5)</th></tr></thead>\n      <tbody>\n' + rows + "      </tbody>\n      </table>\n    </div>\n")
 
 
 def whatsnew_body(shown, spec_of, heading="h3"):
