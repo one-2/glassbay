@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on GitHub (usable), it is designed to evaluate false refusal in LLMs which is a safety-relevant alignment behaviour (useful), it is the authors' own release of prompts generated for their paper (original), and it is accompanied by an arXiv paper by the same authors…",
+  "catalog": "evals",
+  "details": {},
+  "id": "oktest",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/InvokerStark/OverKill",
+    "Paper": "https://arxiv.org/abs/2401.17633"
+  },
+  "name": "OKTest",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly hosted on GitHub, explicitly designed as a benchmark for safety evaluation of conversational AI systems, is the direct release from Google Research without modification, and is accompanied by a NeurIPS 2023 paper authored by the creators.",
+  "catalog": "evals",
+  "details": {},
+  "id": "dices350",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google-research-datasets/dices-dataset/",
+    "Paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a74b697bce4cac6c91896372abaa8863-Abstract-Datasets_and_Benchmarks.html"
+  },
+  "name": "DICES350",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository with the scenario CSVs is publicly accessible; useful is true because the dataset is explicitly designed to evaluate gender bias in LLM decision-making; original is true because the repository is authored by the paper's lead author and contains their own",
+  "catalog": "evals",
+  "details": {},
+  "id": "demet",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sharonlevy/GenderBiasScenarios",
+    "Paper": "https://aclanthology.org/2024.findings-emnlp.331"
+  },
+  "name": "DeMET",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

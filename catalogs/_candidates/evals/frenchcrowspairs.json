@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on Hugging Face, explicitly designed to evaluate social bias in language models, is an original release by the Inria/BigScience team rather than a mirror, and is accompanied by an ACL 2022 paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "frenchcrowspairs",
+  "license": "cc-by-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://gitlab.inria.fr/french-crows-pairs/acl-2022-paper-data-and-code",
+    "Dataset": "https://huggingface.co/datasets/BigScienceBiasEval/crows_pairs_multilingual",
+    "Paper": "https://aclanthology.org/2022.acl-long.583/"
+  },
+  "name": "FrenchCrowSPairs",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

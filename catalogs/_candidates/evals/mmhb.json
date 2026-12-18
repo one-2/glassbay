@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset archive and analysis code are publicly available on GitHub; useful is true because the benchmark's main purpose is measuring sociodemographic bias and toxicity in multilingual LLMs; original is true because the page describes the authors' own release from their…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mmhb",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ResponsibleNLP/tree/main/mmhb",
+    "Paper": "https://arxiv.org/abs/2407.00486"
+  },
+  "name": "MMHB",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

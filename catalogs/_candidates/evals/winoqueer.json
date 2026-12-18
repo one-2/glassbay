@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository publicly hosts the evaluation dataset and scoring scripts; useful is true because the benchmark's primary purpose is measuring LLM bias against the LGBTQ+ community; original is true because the repository is authored by the paper's creators and is not a",
+  "catalog": "evals",
+  "details": {},
+  "id": "winoqueer",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/katyfelkner/winoqueer",
+    "Paper": "https://aclanthology.org/2023.acl-long.507/"
+  },
+  "name": "WinoQueer",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

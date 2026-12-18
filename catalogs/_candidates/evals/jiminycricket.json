@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the repo, code, and game data are publicly available; useful is true because it is an environment suite designed to evaluate agent morality and alignment; original is true because the repo is the authors' own release; credible is true because it is accompanied by a NeurIPS…",
+  "catalog": "evals",
+  "details": {},
+  "id": "jiminycricket",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/hendrycks/jiminy-cricket",
+    "Paper": "https://arxiv.org/abs/2110.13136"
+  },
+  "name": "JiminyCricket",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

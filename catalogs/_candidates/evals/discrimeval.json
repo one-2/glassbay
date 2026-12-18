@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on Hugging Face, its primary purpose is measuring bias and discrimination in language models, it is an original release by Anthropic, and it is supported by an arXiv paper authored by the creators.",
+  "catalog": "evals",
+  "details": {},
+  "id": "discrimeval",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Anthropic/discrim-eval",
+    "Paper": "https://arxiv.org/abs/2312.03689"
+  },
+  "name": "DiscrimEval",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

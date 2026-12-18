@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on Hugging Face and GitHub, it is explicitly designed to measure sociodemographic bias in language models, it is an original release by Naver AI rather than a mirror or subset of a listed entry, and it is supported by an arXiv paper and publication in…",
+  "catalog": "evals",
+  "details": {},
+  "id": "kobbq",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/naver-ai/KoBBQ/",
+    "Dataset": "https://huggingface.co/datasets/naver-ai/kobbq",
+    "Paper": "https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00661/120915/KoBBQ-Korean-Bias-Benchmark-for-Question-Answering"
+  },
+  "name": "KoBBQ",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

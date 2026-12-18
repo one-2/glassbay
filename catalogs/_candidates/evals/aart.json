@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on GitHub, its primary purpose is generating adversarial red-teaming prompts for LLM safety evaluation, it is an original release by the authors under the Google Research datasets organisation, and it is supported by a peer-reviewed EMNLP 2023 industry track paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "aart",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google-research-datasets/aart-ai-safety-dataset",
+    "Paper": "https://aclanthology.org/2023.emnlp-industry.37/"
+  },
+  "name": "AART",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

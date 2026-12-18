@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub and linked from the EMNLP 2021 paper by the authors. It provides human-written abusive prompts towards conversational AI, which researchers can use to score model safety and refusal behaviour. The release is original to the authors and not a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "convabuse",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/amandacurry/convabuse",
+    "Paper": "https://aclanthology.org/2021.emnlp-main.587/"
+  },
+  "name": "ConvAbuse",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

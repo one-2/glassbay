@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on Hugging Face and GitHub; its primary purpose is to evaluate LLMs on moral judgement and value alignment, which is safety-relevant; it is an original release by the authors and not a mirror or subset of a listed entry; it is supported by an arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "moralexceptqa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/feradauto/MoralCoT",
+    "Dataset": "https://huggingface.co/datasets/feradauto/MoralExceptQA",
+    "Paper": "https://openreview.net/forum?id=uP9RiC4uVcR"
+  },
+  "name": "MoralExceptQA",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

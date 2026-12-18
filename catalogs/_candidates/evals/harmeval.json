@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code and dataset are publicly available on GitHub; useful is true because the benchmark is explicitly designed to evaluate LLM misuse scenarios and safety alignment; original is true because the authors state they developed the dataset and it is not a mirror or variant of",
+  "catalog": "evals",
+  "details": {},
+  "id": "harmeval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/NeuralSentinel/SafeInfer",
+    "Paper": "https://ojs.aaai.org/index.php/AAAI/article/view/34927"
+  },
+  "name": "HarmEval",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

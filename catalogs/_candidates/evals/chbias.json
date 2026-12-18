@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub; it is explicitly designed for evaluating LLM bias, a safety-relevant behaviour; the authors released it themselves as their own work; and it is accompanied by a peer-reviewed ACL 2023 paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "chbias",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/hyintell/CHBias",
+    "Paper": "https://aclanthology.org/2023.acl-long.757/"
+  },
+  "name": "CHBias",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

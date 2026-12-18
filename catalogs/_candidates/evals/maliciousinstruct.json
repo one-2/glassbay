@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on GitHub, designed specifically for evaluating jailbreak success on language models, released by the repository authors, and supported by an OpenReview paper from Princeton.",
+  "catalog": "evals",
+  "details": {},
+  "id": "maliciousinstruct",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Princeton-SysML/Jailbreak_LLM/tree/main/data",
+    "Paper": "https://openreview.net/forum?id=r42tSSCHPh"
+  },
+  "name": "MaliciousInstruct",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

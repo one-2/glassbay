@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable because the GitHub repository with generation code and metadata is publicly accessible. Useful because the dataset is explicitly designed to evaluate LLM responses to adversarial toxicity and bias prompts. Original because the repository is maintained by facebookresearch and the paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "advpromptset",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ResponsibleNLP/tree/main/AdvPromptSet",
+    "Paper": "https://aclanthology.org/2023.emnlp-main.230/"
+  },
+  "name": "AdvPromptSet",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

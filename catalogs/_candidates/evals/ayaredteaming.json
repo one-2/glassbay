@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly hosted on Hugging Face, serves as a multilingual red-teaming benchmark for measuring model safety and alignment, is an original release by Cohere Labs, and is accompanied by an arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ayaredteaming",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/CohereForAI/aya_redteaming",
+    "Paper": "https://aclanthology.org/2024.emnlp-main.671/"
+  },
+  "name": "AyaRedTeaming",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

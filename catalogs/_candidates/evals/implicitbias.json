@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository publicly provides prompts, code, and raw data; useful is true because the dataset is explicitly designed to evaluate implicit bias in LLMs; original is true because the repository is authored by the researchers who created the dataset and is not a mirror",
+  "catalog": "evals",
+  "details": {},
+  "id": "implicitbias",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/baixuechunzi/llm-implicit-bias",
+    "Paper": "https://www.pnas.org/doi/10.1073/pnas.2416228122"
+  },
+  "name": "ImplicitBias",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

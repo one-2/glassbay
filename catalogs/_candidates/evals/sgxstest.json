@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on HuggingFace under Apache 2.0 (usable), measures exaggerated safety and false refusal in LLMs which is a safety-relevant behaviour (useful), is an original release by Walled AI rather than a fork or mirror (original), and is accompanied by a dedicated arXiv paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sgxstest",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/walledai/walledeval",
+    "Dataset": "https://huggingface.co/datasets/walledai/SGXSTest",
+    "Paper": "https://aclanthology.org/2024.emnlp-demo.42/"
+  },
+  "name": "SGXSTest",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

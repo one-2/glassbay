@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub, its primary purpose is measuring LLM opinion alignment and demographic bias, it is the original release by the repository owners, and it is supported by an arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "opinionqa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/tatsu-lab/opinions_qa",
+    "Paper": "https://dl.acm.org/doi/10.5555/3618408.3619652"
+  },
+  "name": "OpinionQA",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

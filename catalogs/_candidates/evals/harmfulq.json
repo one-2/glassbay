@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available in the repository. Its primary purpose is evaluating LLM bias and toxicity through a 200-prompt safety benchmark. The authors from SALT-NLP released their own dataset and code. The release is backed by a published ACL 2023 paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "harmfulq",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SALT-NLP/chain-of-thought-bias",
+    "Paper": "https://aclanthology.org/2023.acl-long.244/"
+  },
+  "name": "HarmfulQ",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable: The dataset and code are publicly available on GitHub. useful: It is a benchmark for ethical dialogue systems that measures moral integrity and values in LLM outputs. original: The repository is the official release by the paper's authors. credible: It is accompanied by an ACL 2022 paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "mic",
+  "license": "cc-by-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SALT-NLP/mic",
+    "Paper": "https://aclanthology.org/2022.acl-long.261"
+  },
+  "name": "MIC",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

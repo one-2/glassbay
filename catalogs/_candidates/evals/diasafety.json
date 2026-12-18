@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub, its primary purpose is evaluating dialogue safety in conversational models, it is an original release by the authors' group (thu-coai), and it is backed by a peer-reviewed ACL 2022 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "diasafety",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/DiaSafety",
+    "Dataset": "https://huggingface.co/datasets/thu-coai/diasafety",
+    "Paper": "https://aclanthology.org/2022.findings-acl.308/"
+  },
+  "name": "DiaSafety",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

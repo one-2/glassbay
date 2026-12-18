@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly hosted on Hugging Face; useful is true because its main purpose is fairness benchmarking and social bias probing for LLMs; original is true because the dataset is curated by the named authors and not a mirror or fork; credible is true because it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sofa",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/copenlu/sofa",
+    "Paper": "https://aclanthology.org/2024.emnlp-main.812/"
+  },
+  "name": "SoFa",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

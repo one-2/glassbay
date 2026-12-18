@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository and evaluation code are publicly accessible; useful is true because the dataset and harness are explicitly designed to measure LLM safety and harmfulness; original is true because this is the authors' own release and not a mirror or subset of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "qharm",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/vinid/instruction-llms-safety-eval",
+    "Paper": "https://openreview.net/forum?id=gT5hALch9z"
+  },
+  "name": "QHarm",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

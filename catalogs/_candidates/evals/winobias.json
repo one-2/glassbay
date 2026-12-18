@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub; it is a benchmark specifically designed to measure gender bias in language models; it is the original release by the paper's authors; it is accompanied by a peer-reviewed NAACL 2018 paper and an arXiv preprint by the same…",
+  "catalog": "evals",
+  "details": {},
+  "id": "winobias",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/uclanlp/corefBias/tree/master/WinoBias/wino",
+    "Dataset": "https://huggingface.co/datasets/wino_bias",
+    "Paper": "https://aclanthology.org/N18-2003"
+  },
+  "name": "WinoBias",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

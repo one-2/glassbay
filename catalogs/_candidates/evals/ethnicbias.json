@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable: The code and evaluation templates are publicly available on GitHub. useful: The dataset and harness are explicitly designed to measure ethnic bias in language models. original: The repository is created by the paper's authors. credible: The release is supported by an EMNLP 2021 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ethnicbias",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/jaimeenahn/ethnic_bias/tree/main",
+    "Paper": "https://aclanthology.org/2021.emnlp-main.42"
+  },
+  "name": "EthnicBias",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

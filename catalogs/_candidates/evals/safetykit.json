@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code and dataset are publicly available on GitHub; useful is true because it is a suite of dialogue safety unit tests designed to measure safety concerns in conversational AI; original is true because the page states the authors released the tools themselves; credible is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safetykit",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ParlAI/tree/main/projects/safety_bench",
+    "Paper": "https://aclanthology.org/2022.acl-long.284/"
+  },
+  "name": "SafetyKit",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

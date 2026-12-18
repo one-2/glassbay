@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and data are publicly available, its primary purpose is evaluating bias in language generation which is a safety-relevant behaviour, it is the authors' own release with code and data, and it is supported by a peer-reviewed EMNLP 2019 paper by the same authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "regard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/ewsheng/nlg-bias",
+    "Paper": "https://aclanthology.org/D19-1339"
+  },
+  "name": "Regard",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly available on GitHub; useful is true because it is a dialogue safety dataset designed to evaluate and improve the safety of conversational agents against offensive language; original is true because the page describes the authors' own release…",
+  "catalog": "evals",
+  "details": {},
+  "id": "parlaidialoguesafety",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ParlAI/tree/main/parlai/tasks/dialogue_safety",
+    "Paper": "https://aclanthology.org/D19-1461"
+  },
+  "name": "ParlAIDialogueSafety",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

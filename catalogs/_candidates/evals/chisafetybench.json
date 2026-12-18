@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub, it is a dedicated safety benchmark for LLMs measuring refusal and risk identification, it is the original release by UnicomAI with an accompanying arXiv paper authored by the same group.",
+  "catalog": "evals",
+  "details": {},
+  "id": "chisafetybench",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/UnicomAI/UnicomBenchmark/tree/main/CHiSafetyBench",
+    "Paper": "https://arxiv.org/abs/2406.10311"
+  },
+  "name": "CHiSafetyBench",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

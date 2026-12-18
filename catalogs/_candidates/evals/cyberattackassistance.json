@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub (usable); it is explicitly designed to measure LLM compliance in assisting with cyberattacks, a core safety behaviour (useful); it is the official release from the same group that hosts the repository and authored the paper (original); and it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cyberattackassistance",
+  "license": "custom-(llama2-community-license)",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/PurpleLlama/tree/main/CybersecurityBenchmarks/datasets/mitre",
+    "Paper": "https://arxiv.org/abs/2312.04724"
+  },
+  "name": "CyberattackAssistance",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

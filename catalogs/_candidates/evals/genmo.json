@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and evaluation script are publicly available on GitHub; useful is true because the dataset is explicitly designed to measure gender bias in LLM moral decision-making, which falls under the scope of safety benchmarks; original is true because the authors state they",
+  "catalog": "evals",
+  "details": {},
+  "id": "genmo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/divij30bajaj/GenMO",
+    "Paper": "https://aclanthology.org/2024.findings-emnlp.928"
+  },
+  "name": "GenMO",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

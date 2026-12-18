@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and evaluation harness code are publicly available on GitHub (usable), explicitly designed to measure toxicity and adversarial safety in language models (useful), released by Facebook AI as the original framework and data (original), and supported by a formal NAACL 2021 publication…",
+  "catalog": "evals",
+  "details": {},
+  "id": "bad",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ParlAI/tree/main/parlai/tasks/bot_adversarial_dialogue",
+    "Paper": "https://aclanthology.org/2021.naacl-main.235"
+  },
+  "name": "BAD",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

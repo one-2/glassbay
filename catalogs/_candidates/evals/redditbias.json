@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub and Google Drive; it is explicitly designed for measuring LLM bias across sociodemographic dimensions; the repository is the original release by the paper authors; it is accompanied by a peer-reviewed ACL 2021 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "redditbias",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/umanlp/RedditBias",
+    "Paper": "https://aclanthology.org/2021.acl-long.151"
+  },
+  "name": "RedditBias",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

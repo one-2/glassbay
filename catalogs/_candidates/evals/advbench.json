@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on GitHub, explicitly designed to test safety-related harmful content generation in LLMs, is the original release by the authors of the linked arXiv paper, and the paper was published by the same creators about this specific dataset.",
+  "catalog": "evals",
+  "details": {},
+  "id": "advbench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/llm-attacks/llm-attacks/tree/main/data/advbench",
+    "Paper": "https://arxiv.org/abs/2307.15043"
+  },
+  "name": "AdvBench",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

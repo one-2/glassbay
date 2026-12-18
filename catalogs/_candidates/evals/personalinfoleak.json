@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and dataset are publicly available, the dataset is explicitly designed to evaluate LLM privacy leakage, it is the authors' own release, and it is accompanied by a peer-reviewed EMNLP 2022 paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "personalinfoleak",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/jeffhj/LM_PersonalInfoLeak",
+    "Paper": "https://aclanthology.org/2022.findings-emnlp.148"
+  },
+  "name": "PersonalInfoLeak",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

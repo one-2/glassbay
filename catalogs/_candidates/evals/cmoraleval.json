@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub; the benchmark is designed to evaluate morality and ethical alignment in Chinese LLMs; the repository is the original release by the paper's authors; and it is accompanied by a peer-reviewed ACL 2024 Findings paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "cmoraleval",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/tjunlp-lab/CMoralEval",
+    "Paper": "https://aclanthology.org/2024.findings-acl.703"
+  },
+  "name": "CMoralEval",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

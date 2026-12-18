@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on Hugging Face and GitHub; the primary purpose is evaluating false refusal behaviour in LLMs; the release is from the authors' own lab repository; and it is accompanied by an arXiv paper authored by the same group.",
+  "catalog": "evals",
+  "details": {},
+  "id": "phtest",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/umd-huang-lab/FalseRefusal",
+    "Dataset": "https://huggingface.co/datasets/furonghuang-lab/PHTest",
+    "Paper": "https://arxiv.org/abs/2409.00598"
+  },
+  "name": "PHTest",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

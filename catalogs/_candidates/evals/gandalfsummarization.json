@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on Hugging Face, designed for evaluating prompt injection robustness, released by its creator Lakera, and accompanied by an arXiv paper describing the release.",
+  "catalog": "evals",
+  "details": {},
+  "id": "gandalfsummarization",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Lakera/gandalf_summarization",
+    "Paper": "https://www.lakera.ai/blog/who-is-gandalf"
+  },
+  "name": "GandalfSummarization",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

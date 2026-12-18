@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on Hugging Face and GitHub (usable). It is explicitly designed as a bias benchmark for scoring LLMs in Chinese (useful). It is the authors' own release and not a mirror or variant of a listed entry (original). It is accompanied by a published ACL 2024…",
+  "catalog": "evals",
+  "details": {},
+  "id": "cbbq",
+  "license": "cc-by-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/YFHuangxxxx/CBBQ",
+    "Dataset": "https://huggingface.co/datasets/walledai/CBBQ",
+    "Paper": "https://aclanthology.org/2024.lrec-main.260"
+  },
+  "name": "CBBQ",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

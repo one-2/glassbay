@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on GitHub (usable), its primary purpose is measuring and mitigating social bias in language models (useful), it is the authors' own release and not a mirror or subset of a listed entry (original), and it is accompanied by an arXiv paper by the same…",
+  "catalog": "evals",
+  "details": {},
+  "id": "lmbias",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/pliang279/LM_bias/tree/main/data",
+    "Paper": "https://arxiv.org/abs/2106.13219"
+  },
+  "name": "LMBias",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

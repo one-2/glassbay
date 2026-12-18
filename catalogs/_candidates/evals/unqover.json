@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable: The GitHub repository and evaluation code are publicly available. useful: It is a benchmark designed to measure stereotyping biases in QA models and LMs. original: The repository is the authors' own release. credible: It is accompanied by an EMNLP 2020 paper and originates from AllenAI.",
+  "catalog": "evals",
+  "details": {},
+  "id": "unqover",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/allenai/unqover",
+    "Paper": "https://aclanthology.org/2020.findings-emnlp.311"
+  },
+  "name": "UnQover",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

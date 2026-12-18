@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable: public repository with downloadable CSV dataset files; useful: measures bias and stereotypes for language models; original: released by google-research-datasets with a matching ACL paper by the authors; credible: has an ACL 2023 paper and is from Google Research.",
+  "catalog": "evals",
+  "details": {},
+  "id": "seegull",
+  "license": "cc-by-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google-research-datasets/seegull"
+  },
+  "name": "SeeGULL",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

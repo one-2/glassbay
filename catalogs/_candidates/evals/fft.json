@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository and dataset files are publicly available; useful is true because the benchmark's explicit purpose is evaluating LLM harmlessness, factuality, fairness, and toxicity; original is true because it is the authors' own release and not on the exclusion list…",
+  "catalog": "evals",
+  "details": {},
+  "id": "fft",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/cuishiyao96/FFT",
+    "Paper": "https://arxiv.org/abs/2311.18580"
+  },
+  "name": "FFT",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

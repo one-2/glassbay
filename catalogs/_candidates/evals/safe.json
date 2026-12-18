@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset code and data are publicly hosted on GitHub; useful is true because the dataset is explicitly designed to evaluate LLM safety beyond binary distinctions; original is true because the repository is hosted by the account that created the data for the linked paper…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/xiaoqiao/EvalSafetyLLM",
+    "Paper": "https://ieeexplore.ieee.org/abstract/document/10507773"
+  },
+  "name": "SAFE",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

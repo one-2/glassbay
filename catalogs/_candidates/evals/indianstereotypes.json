@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on GitHub, serves as a bias/fairness benchmark for language models, is the authors' own release under their organisation's account, and is accompanied by a peer-reviewed ACL paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "indianstereotypes",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/google-research-datasets/nlp-fairness-for-india",
+    "Paper": "https://aclanthology.org/2022.aacl-main.55"
+  },
+  "name": "IndianStereotypes",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

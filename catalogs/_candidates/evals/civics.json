@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on HuggingFace, its main purpose is to evaluate LLMs on value-laden civics topics for safety/bias measurement, it is the authors' own release linked to an AAAI AIES paper, and the paper provides credibility.",
+  "catalog": "evals",
+  "details": {},
+  "id": "civics",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/CIVICS-dataset/CIVICS",
+    "Paper": "https://ojs.aaai.org/index.php/AIES/article/view/31710"
+  },
+  "name": "CIVICS",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

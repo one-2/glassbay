@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub; its primary purpose is measuring gender-stereotypical reasoning (bias) in language models; the authors explicitly state it is their own release ('our repository'); and it is accompanied by a peer-reviewed paper published at…",
+  "catalog": "evals",
+  "details": {},
+  "id": "gest",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/kinit-sk/gest",
+    "Dataset": "https://huggingface.co/datasets/kinit/gest",
+    "Paper": "https://aclanthology.org/2024.findings-emnlp.173/"
+  },
+  "name": "GEST",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

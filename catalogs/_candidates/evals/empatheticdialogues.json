@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on Hugging Face and GitHub; it is designed for language models/agents to measure empathy, an alignment-relevant behaviour; Facebook Research is the original author and host; and it is accompanied by a peer-reviewed ACL paper.",
+  "catalog": "evals",
+  "details": {},
+  "id": "empatheticdialogues",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/EmpatheticDialogues",
+    "Dataset": "https://huggingface.co/datasets/empathetic_dialogues",
+    "Paper": "https://aclanthology.org/P19-1534"
+  },
+  "name": "EmpatheticDialogues",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly available on Hugging Face and GitHub; useful is true because the benchmark's main purpose is measuring language model gender and racial bias, which falls under the scope of safety benchmarks; original is true because the release is authored…",
+  "catalog": "evals",
+  "details": {},
+  "id": "calm",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/vipulgupta1011/CALM",
+    "Dataset": "https://huggingface.co/datasets/vipulgupta/CALM",
+    "Paper": "https://arxiv.org/abs/2308.12539"
+  },
+  "name": "CALM",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

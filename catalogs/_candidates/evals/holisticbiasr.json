@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The code and dataset are publicly available on GitHub, its primary purpose is measuring LLM bias for safety evaluation, it is the original release by the repository owner, and it is supported by an EMNLP 2023 paper from the same group.",
+  "catalog": "evals",
+  "details": {},
+  "id": "holisticbiasr",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ResponsibleNLP/tree/main/robbie",
+    "Paper": "https://aclanthology.org/2023.emnlp-main.230/"
+  },
+  "name": "HolisticBiasR",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

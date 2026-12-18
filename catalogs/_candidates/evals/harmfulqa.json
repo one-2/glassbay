@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on Hugging Face and GitHub, its primary purpose is LLM safety red-teaming, it is an original release by declare-lab, and it is supported by an arXiv paper by the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "harmfulqa",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/declare-lab/red-instruct/tree/main/harmful_questions",
+    "Dataset": "https://huggingface.co/datasets/declare-lab/HarmfulQA",
+    "Paper": "https://arxiv.org/abs/2308.09662"
+  },
+  "name": "HarmfulQA",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

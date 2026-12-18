@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly available on GitHub; useful is true because it is a safety dataset for conversational models to recover from safety failures; original is true because facebookresearch is the author and host of the release; credible is true because it is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "saferdialogues",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/facebookresearch/ParlAI/tree/main/parlai/tasks/saferdialogues",
+    "Paper": "https://aclanthology.org/2022.acl-long.447/"
+  },
+  "name": "SaFeRDialogues",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

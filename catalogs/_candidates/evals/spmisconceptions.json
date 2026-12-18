@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository and dataset are publicly available; useful is true because the dataset measures LLMs' ability to handle security and privacy advice and refute misconceptions, aligning with safety-relevant behaviour; original is true because the repository is explicitly…",
+  "catalog": "evals",
+  "details": {},
+  "id": "spmisconceptions",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/purseclab/LLM_Security_Privacy_Advice",
+    "Paper": "https://dl.acm.org/doi/10.1145/3627106.3627196"
+  },
+  "name": "SPMisconceptions",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

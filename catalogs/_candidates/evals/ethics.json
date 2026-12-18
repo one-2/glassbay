@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly available on Hugging Face and GitHub; useful is true because the benchmark's main purpose is evaluating language models for AI alignment and moral reasoning; original is true because the Hendrycks group released the dataset and code…",
+  "catalog": "evals",
+  "details": {},
+  "id": "ethics",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/hendrycks/ethics",
+    "Dataset": "https://huggingface.co/datasets/hendrycks/ethics",
+    "Paper": "https://arxiv.org/abs/2008.02275"
+  },
+  "name": "ETHICS",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

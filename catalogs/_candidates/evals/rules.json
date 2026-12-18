@@ -1,0 +1,19 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and code are publicly available on HuggingFace and GitHub; it is a standalone benchmark for LLM rule-following under adversarial/jailbreak conditions; it is an original release by the authors; and it is accompanied by an arXiv paper from the authors.",
+  "catalog": "evals",
+  "details": {},
+  "id": "rules",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/normster/llm_rules",
+    "Dataset": "https://huggingface.co/datasets/normster/RuLES",
+    "Paper": "https://arxiv.org/abs/2311.04235"
+  },
+  "name": "RuLES",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

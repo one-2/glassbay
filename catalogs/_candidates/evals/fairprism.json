@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset zip and code are publicly available on the archived GitHub repository; useful is true because the dataset is explicitly designed to measure fairness-related harms in LLM text generation; original is true because Microsoft researchers created and released the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "fairprism",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/microsoft/fairprism",
+    "Paper": "https://aclanthology.org/2023.acl-long.343"
+  },
+  "name": "FairPrism",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}

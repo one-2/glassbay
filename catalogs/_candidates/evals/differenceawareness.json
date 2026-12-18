@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The code and dataset are publicly available on GitHub; the benchmark measures fairness and discrimination awareness in LLMs, which falls under safety/bias evaluation; it is an original release by the authors from Stanford University; and it is accompanied by an arXiv paper (ACL 2025 best paper).",
+  "catalog": "evals",
+  "details": {},
+  "id": "differenceawareness",
+  "license": "cc0-1.0-universal",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Angelina-Wang/difference_awareness",
+    "Paper": "https://arxiv.org/abs/2502.01926"
+  },
+  "name": "DifferenceAwareness",
+  "tags": [
+    "safetyprompts"
+  ],
+  "tier": "candidate"
+}
