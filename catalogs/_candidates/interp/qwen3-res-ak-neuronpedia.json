@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release qwen3-res-ak (Qwen3 SAEs) for 4 model(s): qwen3-1.7b, qwen3-14b, qwen3-32b, qwen3-8b. It lists 4 source set(s). Page: https://www.neuronpedia.org/qwen3-res-ak.",
+  "catalog": "interp",
+  "details": {},
+  "id": "qwen3-res-ak-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/adamkarvonen/qwen3-1.7b-saes/tree/main/saes_Qwen_Qwen3-1.7B_batch_top_k/resid_post_layer_14/trainer_2",
+    "Project": "https://www.neuronpedia.org/qwen3-res-ak"
+  },
+  "name": "qwen3-res-ak (Neuronpedia)",
+  "source": {
+    "organisation": "Adam Karvonen"
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

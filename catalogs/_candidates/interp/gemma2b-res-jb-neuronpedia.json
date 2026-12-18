@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release gemma2b-res-jb (Initial Gemma-2B SAEs) for 1 model(s): gemma-2b. It lists 1 source set(s). Page: https://www.neuronpedia.org/gemma2b-res-jb.",
+  "catalog": "interp",
+  "details": {},
+  "id": "gemma2b-res-jb-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/jbloom/Gemma-2b-Residual-Stream-SAEs/tree/main",
+    "Project": "https://www.neuronpedia.org/gemma2b-res-jb"
+  },
+  "name": "gemma2b-res-jb (Neuronpedia)",
+  "source": {
+    "organisation": "Joseph Bloom"
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

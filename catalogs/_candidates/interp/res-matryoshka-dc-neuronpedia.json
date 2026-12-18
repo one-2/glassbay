@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release res-matryoshka-dc (A Bunch of Matryoshka SAEs) for 2 model(s): gemma-2-2b, gemma-2-9b. It lists 2 source set(s). Page: https://www.neuronpedia.org/res-matryoshka-dc.",
+  "catalog": "interp",
+  "details": {},
+  "id": "res-matryoshka-dc-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/chanind/gemma-2-2b-batch-topk-matryoshka-saes-w-32k-l0-40",
+    "Project": "https://www.lesswrong.com/posts/3EQQpB7i2o3nu2Di6/a-bunch-of-matryoshka-saes"
+  },
+  "name": "res-matryoshka-dc (Neuronpedia)",
+  "source": {
+    "organisation": "David Chanin"
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

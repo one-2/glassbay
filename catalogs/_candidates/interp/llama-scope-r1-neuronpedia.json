@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release llama-scope-r1 (Llama Scope R1: SAEs for DeepSeek-R1-Distill-Llama-8B) for 1 model(s): deepseek-r1-distill-llama-8b. It lists 3 source set(s). Page: https://www.neuronpedia.org/llama-scope-r1.",
+  "catalog": "interp",
+  "details": {},
+  "id": "llama-scope-r1-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/fnlp/Llama-Scope-R1-Distill",
+    "Project": "https://www.neuronpedia.org/llama-scope-r1"
+  },
+  "name": "llama-scope-r1 (Neuronpedia)",
+  "source": {
+    "organisation": "OpenMOSS Team, Fudan University"
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}
