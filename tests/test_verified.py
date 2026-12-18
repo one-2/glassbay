@@ -120,6 +120,10 @@ class Page(unittest.TestCase):
         self.assertIn("params.get('unverified') === '1'", js)  # an unknown or missing value falls back to verified only
         self.assertIn("No verified results yet.", js)  # zero verified rows
         self.assertNotIn("innerHTML", js)
+        entry = (ROOT / "catalogs.js").read_text()  # the entry page does the same
+        self.assertIn("everything.filter(r => r.verified)", entry)
+        self.assertIn("No verified results for this entry.", entry)  # zero verified rows
+        self.assertIn("Show unverified", entry)
 
 
 if __name__ == "__main__":
