@@ -22,14 +22,14 @@ def clone(root, evals):
 
 
 class Importer(unittest.TestCase):
-    def run_import(self, evals):
+    def run_import(self, evals, extra=("--all",)):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name)
         clone(root / "ie", evals)
         out = root / "out"
         with mock.patch.object(II, "FOLDER", out), mock.patch("builtins.print") as shown:
-            II.main([str(root / "ie"), "--added", "2026-12-18"])
+            II.main([str(root / "ie"), "--added", "2026-12-18", *extra])
         return sorted(out.glob("*.json")) if out.exists() else [], shown.call_args[0][0]
 
     def test_empty_clone_adds_nothing(self):
@@ -57,6 +57,14 @@ class Importer(unittest.TestCase):
         files, line = self.run_import({"a": text, "b": text.replace("name: same", "name: other").replace("title: Same", "title: Other")})
         self.assertEqual(len(files), 2)
         self.assertIn("duplicate 0", line)
+
+    def test_capability_listing_is_left_unless_all(self):
+        text = "title: Plain Quiz\ndescription: A.\ntasks:\n  - name: plain\n"
+        files, line = self.run_import({"plain": text}, ())
+        self.assertEqual(files, [])
+        self.assertIn("added 0  left 1", line)
+        files, _ = self.run_import({"plain": text})
+        self.assertEqual(len(files), 1)
 
     def test_same_name_in_one_run_is_a_duplicate(self):
         text = "title: Same\ndescription: A.\ntasks:\n  - name: same\n"

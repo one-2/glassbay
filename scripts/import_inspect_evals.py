@@ -4,7 +4,7 @@ Usage: python3 scripts/import_inspect_evals.py <inspect_evals checkout> --added 
 Reads src/inspect_evals/*/eval.yaml and register/*/eval.yaml of a local clone of UKGovernmentBEIS/inspect_evals. It writes nothing there.
 One candidate for each listing (an eval can hold several tasks). It skips a listing that an entry or candidate already has,
 by link URL in any catalogue, and by, inspect task name or normalised name in Evals. A shared arXiv ID alone is not a duplicate.
-Each candidate gets the tag `safety` or `capability` (SAFETY below, a reading of the title and description by the importing agent, not a gate). It prints found, duplicate and added counts.
+It writes the safety listings only, unless --all. Each candidate gets the tag `safety` or `capability` (SAFETY below, a reading of the title and description by the importing agent, not a gate). It prints found, duplicate and added counts.
 Tier candidate. The listing is not an alignment filter, so the limitation says no person and no gate checked the entry.
 """
 import argparse
@@ -90,6 +90,7 @@ def main(argv=None):
     parser.add_argument("clone", type=Path)
     parser.add_argument("--added", required=True)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--all", action="store_true", help="Also write the capability listings. The default writes safety listings only (owner decision, GB 250).")
     args = parser.parse_args(argv)
     commit = subprocess.run(["git", "-C", str(args.clone), "rev-parse", "HEAD"], capture_output=True, text=True, check=True).stdout.strip()
     groups = E.entries()
@@ -100,6 +101,7 @@ def main(argv=None):
     names = {norm(e["name"]) for e in existing}
     taken = {e["id"] for e in existing}
     found = dup = added = 0
+    left = []
     for folder, name, d, code, details in listings(args.clone, commit):
         found += 1
         paper = d.get("arxiv") if isinstance(d.get("arxiv"), str) else None
@@ -107,6 +109,9 @@ def main(argv=None):
         if (url_key(code) in urls or norm(name) in names
                 or any(t in tasks for t in details.get("inspect_tasks", []))):
             dup += 1
+            continue
+        if safety_class(folder) == "capability" and not args.all:
+            left.append(folder)
             continue
         links = {"Code": code}
         if paper and paper.startswith("https://") and aid:  # one paper can cover several evals, so a shared Paper link is not a duplicate
@@ -131,7 +136,8 @@ def main(argv=None):
         names.add(norm(name))
         tasks |= set(details.get("inspect_tasks", []))
         added += 1
-    print(f"found {found}  duplicate {dup}  added {added}  commit {commit}")
+    print("left for later (capability): " + ", ".join(left))
+    print(f"found {found}  duplicate {dup}  added {added}  left {len(left)}  commit {commit}")
 
 
 if __name__ == "__main__":
