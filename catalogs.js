@@ -606,7 +606,7 @@ function saturationOf(scores) {
       ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
     ];
     if (applies('params')) rows.push(['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : '', true]);
-    if (applies('base_model')) rows.push([others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]);
+    if (applies('base_model')) rows.push([catalog === 'interp' ? 'Covered models' : others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]); // GB 281: on a tool page the model list is the coverage list
     if (applies('license')) rows.push(['Licence', entry.license || '', true]);
     if (applies('inference')) rows.push(['Inference providers', providers, true]);
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
