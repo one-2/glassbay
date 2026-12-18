@@ -9,7 +9,7 @@ One scheduled GitHub Action, cron `0 8 */2 * *`, plus `workflow_dispatch`. It li
 - `Verdict: include | decline | needs-info`
 - `Justification:` 2 to 4 sentences, with the quoted source line.
 - `PR: #<n>` on include only. The PR targets `staging`.
-- A link to the human escalation form (GB 254; URL not yet supplied).
+- A link to the human escalation form: https://forms.gle/4qPtuKmdebGFTc5S7
 
 The agent then adds label `reviewed`.
 
