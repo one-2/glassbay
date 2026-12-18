@@ -526,6 +526,17 @@ class Vendor(unittest.TestCase):
         for src in re.findall(r'<script[^>]*src="([^"]+)"', text):
             self.assertFalse(src.startswith(("http:", "https:", "//")), src)
 
+    def test_results_page_list_first_with_table_toggle(self):
+        """GB 194: compact list by default, a Table toggle, the parser warning kept, model text set as text only."""
+        page, js = (ROOT / "results.html").read_text(), (ROOT / "results.js").read_text()
+        self.assertIn('data-view="list" aria-pressed="true"', page)
+        self.assertIn('data-view="table" aria-pressed="false"', page)
+        self.assertIn('class="results-warning">The paper parser is unreliable', page)
+        self.assertIn("read the setting and n", page)
+        self.assertNotIn("innerHTML", js)  # model names such as "<|im_end|>" stay text
+        self.assertIn("No result matches this filter.", js)  # zero rows after a filter
+        self.assertIn("params.get('layout') === 'table' ? 'table' : 'list'", js)  # unknown layout falls back to the list
+
     def test_build_copies_vendor_and_viewer(self):
         import build
         with tempfile.TemporaryDirectory() as folder:
@@ -810,7 +821,7 @@ class SharedHeader(unittest.TestCase):
         full = build.render_header(groups)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        self.assertNotIn("results.html", full)  # GB 193: the Results table is hidden
+        self.assertIn('href="results.html"', full)  # GB 194: Results is not a catalogue, so it stays when a catalogue is empty
         empty = build.render_header({**groups, "environments": []})
         self.assertNotIn("environments.html", empty)
         self.assertEqual(empty.count("<a "), full.count("<a ") - 1)
@@ -833,7 +844,7 @@ class SharedHeader(unittest.TestCase):
         meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
         self.assertIsNotNone(meta)
         self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
-        for sub in ("map.html", "multiagent.html", "taxonomies.html"):
+        for sub in ("map.html", "multiagent.html", "taxonomies.html", "results.html"):  # GB 194: Results is in the Meta-analysis menu
             self.assertIn(f'href="{sub}"', meta[0])
         # Zero catalogues: empty submenus drop their toggle/list, category links stay, div tags balance.
         none = build.render_header({c: [] for c in build.PAGE_OF})
@@ -912,7 +923,7 @@ class SharedHeader(unittest.TestCase):
         index = (ROOT / "index.html").read_text()
         self.assertNotIn("results.html", index)
         self.assertEqual(index.count('class="results-link"'), 1)
-        self.assertIn('<meta name="robots" content="noindex">', (ROOT / "results.html").read_text())
+        self.assertNotIn("noindex", (ROOT / "results.html").read_text())  # GB 194: Results is shown again, from the menu only
         self.assertIn("prefers-reduced-motion", index)
         self.assertIn('header nav .menu-list a', index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)

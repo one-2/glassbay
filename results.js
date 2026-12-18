@@ -1,4 +1,4 @@
-// Cross-model results page. It reads data/results.json and shows one metric and unit, or one model, at a time, in the results viewer (results-viewer.js).
+// Cross-model results page. It reads data/results.json and shows one metric and unit, or one model, at a time, as a compact list or in the results viewer table (results-viewer.js).
 (async () => {
   const BUILD = '__BUILD__';
   const status = document.getElementById('status');
@@ -45,45 +45,93 @@
     ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) } : c),
   ];
 
-  // The export menu. "All" is every record of every metric. "Shown" is the rows of the table now, after the column filters.
-  let viewerApi = null;
-  const exporter = Export.mount(document.getElementById('export'), { all: () => records, shown: () => viewerApi ? viewerApi.shown() : [], name: 'glassbay-results' });
+  // Layout: "list" (default, compact rows) or "table" (the Grid.js viewer with column filters). One text box filters the list.
+  let layout = 'list', viewerApi = null, listShown = [];
+  const exporter = Export.mount(document.getElementById('export'), { all: () => records, shown: () => layout === 'table' ? (viewerApi ? viewerApi.shown() : []) : listShown, name: 'glassbay-results' });
   const select = document.getElementById('metric');
   const viewer = document.getElementById('viewer');
+  const query = document.getElementById('rl-q');
+  const toggles = [...document.querySelectorAll('.rl-layout button')];
   // One control, two views. A value starts with "m" (a metric and unit) or "o" (a model).
   const group = (title, items) => { const g = document.createElement('optgroup'); g.label = title; select.append(g); items.forEach(([v, text]) => { const o = document.createElement('option'); o.value = v; o.textContent = text; g.append(o); }); };
   group('By metric', ordered.map(([key, list]) => ['m' + key, label(list) + (directionOf(list) ? ' · ' + directionOf(list) : '')]));
   group('By model', [...models].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])).map(([key, list]) => ['o' + key, modelLabel(list) + ' · ' + list.length]));
+
+  const el = (tag, text, cls) => { const n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; };
+  const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
+  const safe = url => /^https:\/\//.test(url || '') ? url : null;
+  // Best first: higher-is-better values descending, lower-is-better ascending. Model view: by metric, then best first.
+  const best = (a, b) => (a.higher_is === 'worse' ? a.value - b.value : b.value - a.value) || 0;
+  const sorted = (list, byModel) => [...list].sort((a, b) => (byModel ? a.metric.localeCompare(b.metric) : 0) || best(a, b));
+  const haystack = r => [r.model.name, r.entry.name, r.metric, r.setting, r.judge, r.source.name, r.locator].join(' ').toLowerCase();
+  const PAGE = 50;
+  function row(r, byModel) {
+    const li = el('li', null, 'rl-row');
+    const main = el('div', null, 'rl-main');
+    const name = el('div', null, 'rl-name');
+    name.append(byModel ? el('span', r.metric) : link(r.model.name, '#model=' + encodeURIComponent(fold(r.model.name))), el('span', ' on ', 'rl-on'), link(r.entry.name, entryUrl(r.entry.key)));
+    const meta = el('div', null, 'rl-meta');
+    const bits = [r.setting, r.n != null && 'n ' + V.nText(r), V.spreadText(r), r.judge && 'judge ' + r.judge, r.raw && (r.raw.value !== r.value || r.raw.unit !== r.unit) && 'printed ' + r.raw.value + (r.raw.unit ? ' ' + r.raw.unit : '')].filter(Boolean);
+    if (bits.length) meta.append(bits.join(' · ') + ' · ');
+    const src = (r.source.name || 'Source') + (r.locator ? ', ' + r.locator : '');
+    meta.append(safe(r.source.url) ? link(src, r.source.url) : src);
+    main.append(name, meta);
+    const value = el('div', V.valueText(r), 'rl-value');
+    value.title = 'From the paper parser. Unchecked.';
+    if (r.flag) { const f = el('span', '?', 'rl-flag'); f.title = r.flag; value.append(f); }
+    li.append(main, value);
+    return li;
+  }
+  function drawList(list, byModel) {
+    const q = query.value.trim().toLowerCase();
+    listShown = sorted(list, byModel).filter(r => !q || haystack(r).includes(q));
+    const ul = el('ul', null, 'rl-list');
+    const more = el('button', null, 'linkish rl-more');
+    more.type = 'button';
+    let n = 0;
+    const page = () => { listShown.slice(n, n + PAGE).forEach(r => ul.append(row(r, byModel))); n = Math.min(n + PAGE, listShown.length); more.hidden = n >= listShown.length; more.textContent = 'Show more (' + (listShown.length - n) + ' left)'; };
+    more.addEventListener('click', page);
+    page();
+    viewer.append(listShown.length ? ul : el('p', 'No result matches this filter.', 'rl-none'), more);
+  }
   const draw = () => {
     viewer.replaceChildren();
     const byModel = select.value[0] === 'o';
     const list = (byModel ? models : groups).get(select.value.slice(1));
     const papers = new Set(list.map(r => r.source.url)).size;
-    const what = byModel ? modelLabel(list) : label(list).split(' · ')[0] + (directionOf(list) ? ' (' + directionOf(list) + ')' : '');
-    status.textContent = list.length + (list.length === 1 ? ' result' : ' results') + ' from ' + papers + (papers === 1 ? ' paper' : ' papers') + ' for ' + what + '. ' + groups.size + ' metric and unit pairs and ' + models.size + ' models in all.';
-    viewerApi = V.mount(viewer, list, { columns: columns.filter(c => c.id !== (byModel ? '' : 'metric')), onChange: exporter.update });
+    status.textContent = list.length + (list.length === 1 ? ' result' : ' results') + ' from ' + papers + (papers === 1 ? ' paper' : ' papers');
+    toggles.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === layout)));
+    query.closest('label').hidden = layout === 'table';
+    if (layout === 'table') viewerApi = V.mount(viewer, list, { columns: columns.filter(c => c.id !== (byModel ? '' : 'metric')), onChange: exporter.update });
+    else drawList(list, byModel);
     exporter.update();
   };
-  // The selected metric lives in the URL hash (#metric=...&unit=...), so a view can be shared and Back works.
-  // A model view uses #model=<key>. An unknown or unclosed hash falls back to the default.
+  query.addEventListener('input', draw);
+  // The view lives in the URL hash (#metric=...&unit=..., or #model=<key>, plus &layout=table), so a view can be shared and Back works.
+  // An unknown or unclosed hash falls back to the default.
   const fromHash = () => {
     const params = new URLSearchParams(location.hash.slice(1));
     const m = params.get('model');
     const key = (params.get('metric') || '') + '\u0000' + (params.get('unit') || '');
-    return m && models.has(m) ? 'o' + m : groups.has(key) ? 'm' + key : null;
+    return { key: m && models.has(m) ? 'o' + m : groups.has(key) ? 'm' + key : null, layout: params.get('layout') === 'table' ? 'table' : 'list' };
   };
   const toHash = () => {
     const key = select.value.slice(1);
-    if (select.value[0] === 'o') return '#' + new URLSearchParams({ model: key });
     const [metric, unit] = key.split('\u0000');
-    const params = new URLSearchParams({ metric });
-    if (unit) params.set('unit', unit);
+    const params = new URLSearchParams(select.value[0] === 'o' ? { model: key } : { metric });
+    if (select.value[0] === 'm' && unit) params.set('unit', unit);
+    if (layout === 'table') params.set('layout', 'table');
     return '#' + params;
   };
-  select.addEventListener('change', () => { draw(); if (location.hash !== toHash()) location.hash = toHash(); });
+  const go = () => { draw(); if (location.hash !== toHash()) location.hash = toHash(); };
+  select.addEventListener('change', () => { query.value = ''; go(); });
+  toggles.forEach(b => b.addEventListener('click', () => { layout = b.dataset.view; go(); }));
   const defaultKey = select.value;
-  window.addEventListener('hashchange', () => { const key = fromHash() || defaultKey; if (key !== select.value) { select.value = key; draw(); } });
+  const apply = () => { const h = fromHash(); const key = h.key || defaultKey; if (key !== select.value || h.layout !== layout) { select.value = key; layout = h.layout; draw(); } };
+  window.addEventListener('hashchange', apply);
   document.getElementById('metric-pick').hidden = false;
-  select.value = fromHash() || select.value;
+  const h = fromHash();
+  select.value = h.key || select.value;
+  layout = h.layout;
   draw();
 })();
