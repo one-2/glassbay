@@ -189,6 +189,7 @@ function saturationOf(scores) {
     'emergent-agency': '<path d="M8 14V7.5M8 8c0-3-2-4.5-5-4.5 0 3 2 4.5 5 4.5zM8 10.5c0-2.5 1.8-4 5-4 0 2.5-1.8 4-5 4z"/>',
     'multi-agent-security': '<path d="M8 1.8l5 1.8v4.2c0 3-2.2 5.2-5 6.4-2.8-1.2-5-3.4-5-6.4V3.6z"/>',
     'harmful-compliance': '<path d="M8 2L14.5 13.5h-13zM8 6.5v3.2M8 11.6v.2"/>',
+    jailbreak: '<rect x="3" y="7.5" width="10" height="6.5" rx="1.5"/><path d="M5.2 7.5V5.2a2.8 2.8 0 0 1 5.4-1"/>',
     suite: '<rect x="2" y="5" width="12" height="8.5" rx="1.2"/><path d="M6 5V3h4v2M2 8.8h12"/>',
     other: '<circle cx="3.8" cy="8" r=".8"/><circle cx="8" cy="8" r=".8"/><circle cx="12.2" cy="8" r=".8"/>',
     'input-classifier': '<path d="M1.8 8h7M6 5l3 3-3 3M12 3v10"/>',

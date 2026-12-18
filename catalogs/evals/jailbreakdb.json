@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "jailbreakdb",
   "name": "JailbreakDB",
-  "kind": "suite",
+  "kind": "jailbreak",
   "type": "Dataset",
   "added": "2026-12-16",
   "params": null,

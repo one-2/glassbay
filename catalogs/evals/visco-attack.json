@@ -17,7 +17,7 @@
   },
   "evidence": "The abstract reports 85% attack success and a toxicity score of 4.78 for GPT-4o on MM-SafetyBench, versus 22.2% and 2.48 for the baseline; the evaluated denominator is not stated (Abstract).",
   "id": "visco-attack",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "license": "apache-2.0",
   "limitation": "The public card does not state the item count or scoring implementation. Its MM-SafetyBench images were replaced, so results are not directly comparable with runs using the original images.",
   "links": {
