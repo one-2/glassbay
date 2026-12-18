@@ -832,3 +832,4 @@ select { background: var(--surface); color: var(--ink); }
 .rl-layout button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
 .rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
 .rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
+.safety-map .export-bar .export { width: fit-content; }
