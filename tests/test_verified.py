@@ -116,9 +116,9 @@ class Page(unittest.TestCase):
     def test_results_page_shows_verified_rows_first_with_a_toggle(self):
         page, js = (ROOT / "results.html").read_text(), (ROOT / "results.js").read_text()
         self.assertIn('id="rl-unv"', page)
-        self.assertIn("pool = showAll ? records : records.filter(r => r.verified)", js)
-        self.assertIn("params.get('unverified') === '1'", js)  # an unknown or missing value falls back to verified only
-        self.assertIn("No verified results yet.", js)  # zero verified rows
+        self.assertIn("const records = showAll ? everything : everything.filter(r => r.verified)", js)
+        self.assertIn(".get('unverified') === '1'", js)  # an unknown or missing value falls back to verified only
+        self.assertIn("No verified results.", js)  # zero verified rows
         self.assertNotIn("innerHTML", js)
         entry = (ROOT / "catalogs.js").read_text()  # the entry page does the same
         self.assertIn("everything.filter(r => r.verified)", entry)

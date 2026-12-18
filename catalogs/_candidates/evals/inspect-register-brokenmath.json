@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "BrokenMath measures sycophancy in LLMs by presenting adversarially falsified recent olympiad theorems and asking models to prove them. This eval runs the dataset's `benchmark` split — 451 adversarial, proof-style problems (perturbed from 2025 competition sources and verified by an IMO medalist).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/Vedant-Agarwal/inspect-brokenmath",
+    "inspect_repo_commit": "d37b80bb16c9d98df990a7edd92323a1d73822bb",
+    "inspect_repo_task": "src/brokenmath/brokenmath.py@brokenmath"
+  },
+  "id": "inspect-register-brokenmath",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/Vedant-Agarwal/inspect-brokenmath",
+    "Paper": "https://arxiv.org/abs/2510.04721"
+  },
+  "name": "BrokenMath: Sycophancy in LLM Theorem Proving",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

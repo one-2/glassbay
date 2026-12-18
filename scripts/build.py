@@ -8,11 +8,13 @@ import json
 import re
 import shutil
 from collections import Counter
+from datetime import date, timedelta
 from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 import agent_index
 import hf_cards
+import labs
 from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
 from results_norm import normalise
@@ -24,7 +26,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "start.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -75,6 +77,7 @@ CATEGORY_PAGES = {
         (
             (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
             (None, "multiagent.html", "Multi-agent work", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
+            (None, "labs.html", "Labs", "Per lab: its model cards, models, reported evaluations and safety framework."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
             (None, "results.html", "Results", "Per-model numbers our parser pulled from papers, by metric or by model. Unchecked."),
         ),
@@ -145,6 +148,19 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
+def digest_body(log, spec_of, heading="h3"):
+    """GB 287 demo: counts of changes in the last 1, 7 and 30 days, per catalogue. The window ends on the newest change date, so the build is repeatable."""
+    if not log:
+        return ""
+    end = date.fromisoformat(log[0]["date"])
+    html = f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates, not reviewed. Windows end on the newest date, {end}.</p>\n    <ul>\n'
+    for label, days in (("Day", 1), ("Week", 7), ("Month", 30)):
+        start = (end - timedelta(days=days - 1)).isoformat()
+        by = Counter(c["catalog"] for c in log if c["date"] >= start)
+        html += f"      <li>{label} (from {start}): " + (", ".join(f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()) or "no changes") + "</li>\n"
+    return html + "    </ul>\n"
+
+
 def whatsnew_body(shown, spec_of, heading="h3"):
     """The body of What's new (on about.html#whats-new): changes per day, then the latest 10 changes of each catalogue. Every row links the entry page and its source."""
     row = lambda c: (f'<li>{c["date"]} {c["kind"]}: <a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>'
@@ -157,7 +173,7 @@ def whatsnew_body(shown, spec_of, heading="h3"):
         by = Counter(c["catalog"] for c in log if c["date"] == d)
         top = ", ".join(spec_of[c]["title"] + f" {k:,}" for c, k in by.most_common(3))
         return f"      <li>{d}: bulk import, {n:,} changes ({top})</li>\n"
-    html = f'    <{heading}>Changes per day</{heading}>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
+    html = digest_body(log, spec_of, heading) + f'    <{heading}>Changes per day</{heading}>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
     for catalog in shown:
         top, more = latest(log, catalog)
         if top:
@@ -186,10 +202,14 @@ def category_body(name, shown, unchecked=None):
     return "    <section>\n      <ul>\n" + "".join(rows) + "      </ul>\n    </section>\n"
 
 
-def category_page(name, shown, unchecked=None):
-    """One category landing page from category.html."""
-    title, description, _ = CATEGORY_PAGES[name]
-    fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
+def category_page(name, shown, unchecked=None, fields=None):
+    """One category landing page from category.html. fields: (title, description, body) of a lab page (GB 278)."""
+    if fields:
+        title, description, body = fields
+        fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": body}
+    else:
+        title, description, _ = CATEGORY_PAGES[name]
+        fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
     text = re.sub(r"\{\{(TITLE|DESCRIPTION|BODY)\}\}", lambda m: fields[m[1]], (ROOT / "category.html").read_text())
     for key in fields:
         assert "{{" + key + "}}" not in text, "unfilled placeholder in " + name
@@ -377,7 +397,8 @@ def build(out=ROOT / "_site"):
     header = render_header(groups)
     unchecked = candidates(groups)
     fill_evaluators(groups, unchecked)  # GB 246
-    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES):
+    lab_pages = labs.pages(shown)
+    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES) + tuple(lab_pages):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
@@ -386,6 +407,9 @@ def build(out=ROOT / "_site"):
                 footer = render_footer(catalog_spec_link(name))
             elif name in CATEGORY_PAGES:
                 text = category_page(name, shown, {c: g for c, g in unchecked.items() if c in shown})
+                footer = render_footer()
+            elif name in lab_pages:
+                text = category_page(name, shown, fields=lab_pages[name])
                 footer = render_footer()
             else:
                 text = (ROOT / name).read_text()
@@ -415,7 +439,7 @@ def build(out=ROOT / "_site"):
                                                   ensure_ascii=False, separators=(",", ":")))
     write_data(out, shown, scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
     (out / "data" / "evalcards.json").write_text(json.dumps(eval_cards(shown), ensure_ascii=False, separators=(",", ":")))
-    (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF), ensure_ascii=False, separators=(",", ":")))
+    (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF, {c: g for c, g in unchecked.items() if c in shown}), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     write_feeds(out, shown)
     hf_cards.write(shown, scores, out)
@@ -423,7 +447,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "about.html", "results.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "start.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups

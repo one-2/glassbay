@@ -11,7 +11,7 @@
     ['spread_type', r => r.spread && r.spread.type], ['spread_low', r => r.spread && r.spread.low], ['spread_high', r => r.spread && r.spread.high], ['spread_note', r => r.spread_note],
     ['setting', r => r.setting], ['judge', r => r.judge],
     ['dataset', r => r.dataset && r.dataset.task_id], ['dataset_revision', r => r.dataset && r.dataset.revision],
-    ['source_name', r => r.source && r.source.name], ['source_url', r => r.source && r.source.url], ['locator', r => r.locator], ['verified', r => r.verified && r.verified.date], ['date', r => r.date], ['notes', r => r.notes],
+    ['source_name', r => r.source && r.source.name], ['source_url', r => r.source && r.source.url], ['locator', r => r.locator], ['date', r => r.date], ['notes', r => r.notes],
   ];
   // Catalogue entries (not results): { id, catalogue, name, kind, tier, links: { label: url }, added }. CSV joins links as "label: url" with " | ".
   const ENTRY_COLUMNS = [
@@ -25,7 +25,7 @@
   const toJSON = records => JSON.stringify(records, null, 2) + '\n';
   const FORMATS = { csv: [toCSV, 'text/csv;charset=utf-8'], json: [toJSON, 'application/json;charset=utf-8'] };
   // scope 'entries' writes catalogue entries; any other scope writes results.
-  const serialise = (records, format, scope) => scope === 'entries'
+  const serialise = (records, format, scope, columns) => columns ? (format === 'csv' ? toCSV(records, columns) : toJSON(records)) : scope === 'entries'
     ? (format === 'csv' ? toCSV(records, ENTRY_COLUMNS) : toJSON(records.map(entryRow)))
     : FORMATS[format][0](records);
 
@@ -38,7 +38,7 @@
   }
 
   // Options: all, shown (results), entries (catalogue entries, optional). A scope with 0 rows hides its buttons. With no row in any scope the menu hides.
-  function mount(container, { all, shown, entries, name = 'glassbay-results', allText = 'All results', shownText = 'Shown results' }) {
+  function mount(container, { all, shown, entries, columns, name = 'glassbay-results', allText = 'All results', shownText = 'Shown results' }) {
     const box = document.createElement('details');
     box.className = 'export';
     const summary = document.createElement('summary');
@@ -53,7 +53,7 @@
         const b = document.createElement('button');
         b.type = 'button';
         b.dataset.scope = scope; b.dataset.format = format;
-        b.addEventListener('click', () => download(name + '-' + scope + '.' + format, serialise(get(), format, scope), FORMATS[format][1]));
+        b.addEventListener('click', () => download(name + '-' + scope + '.' + format, serialise(get(), format, scope, columns), FORMATS[format][1]));
         buttons.push([b, get, text, format]);
         menu.append(b);
       }
