@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are accessible on Hugging Face despite manual gating; useful is true because it is a benchmark specifically designed for measuring covert channel steganography in language models for safety research; original is true because Poseidon-Research is the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "poseidon-research-stego-bench",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Poseidon-Research/stego-bench"
+  },
+  "name": "Poseidon-Research/stego-bench",
+  "source": {
+    "published": "2026-05-07"
+  },
+  "tags": [
+    "steganography",
+    "ai-safety",
+    "covert-channels",
+    "supervised-fine-tuning",
+    "benchmark",
+    "linguistic-steganography"
+  ],
+  "tier": "candidate"
+}

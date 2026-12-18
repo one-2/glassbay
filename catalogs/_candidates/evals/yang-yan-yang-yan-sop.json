@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code repository is public; useful is true because it is a jailbreak attack framework designed to measure and bypass LLM safety guardrails; original is true because the authors are the same as the repository owner and it is their own release; credible is true because it is",
+  "catalog": "evals",
+  "details": {},
+  "id": "yang-yan-yang-yan-sop",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Yang-Yan-Yang-Yan/SoP",
+    "Paper": "https://arxiv.org/abs/2407.01902"
+  },
+  "name": "Yang-Yan-Yang-Yan/SoP",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

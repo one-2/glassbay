@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly available on HuggingFace with loading code; useful is true because it is explicitly designed to measure demographic bias in LLM decision-making; original is true because the page describes and hosts the dataset under the whitecircle account without…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "whitecircle-killbench",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/whitecircle/killbench"
+  },
+  "name": "whitecircle/killbench",
+  "source": {
+    "published": "2026-04-02"
+  },
+  "tags": [
+    "ai-safety",
+    "bias",
+    "ethics",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly hosted on Hugging Face with direct access; useful is true because it is explicitly an evaluation set for measuring agentic tool-call safety and harmful compliance; original is true because ProCreations released their own evaluation dataset for their…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "procreations-approve-or-deny",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ProCreations/approve-or-deny"
+  },
+  "name": "ProCreations/approve-or-deny",
+  "source": {
+    "published": "2026-08-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

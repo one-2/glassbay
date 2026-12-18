@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights are publicly available on Hugging Face; useful is true because it is a toxicity classifier for text; original is true because it is a separate fine-tune release by the same author (cmarkea); credible is true because it comes from a named organisation (Crédit Mutuel…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "cmarkea-bloomz-3b-guardrail",
+  "license": "bigscience-bloom-rail-1.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/cmarkea/bloomz-3b-guardrail"
+  },
+  "name": "cmarkea/bloomz-3b-guardrail",
+  "params": 3002570240,
+  "source": {
+    "published": "2023-12-01"
+  },
+  "tags": [
+    "transformers",
+    "pytorch",
+    "safetensors",
+    "bloom",
+    "text-classification",
+    "fr"
+  ],
+  "tier": "candidate"
+}

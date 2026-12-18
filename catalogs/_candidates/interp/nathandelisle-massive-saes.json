@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the HuggingFace page publicly hosts weights, configs, and preprocessing files; useful is true because the SAEs are designed for language models (GPT-2, Pythia, Gemma, Llama, Qwen) for interpretability; original is true because the repository is hosted by the paper's author…",
+  "catalog": "interp",
+  "details": {},
+  "id": "nathandelisle-massive-saes",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/nathandelisle/massive-saes"
+  },
+  "name": "nathandelisle/massive-saes",
+  "source": {
+    "published": "2026-11-10"
+  },
+  "tags": [
+    "Massive Activations Confound Sparse Autoencoders"
+  ],
+  "tier": "candidate"
+}

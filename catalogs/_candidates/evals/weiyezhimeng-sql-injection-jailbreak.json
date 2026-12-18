@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and datasets are publicly available, the code provides a jailbreak attack benchmark for measuring LLM safety vulnerabilities, it is the authors' own official release, and it is supported by an arXiv paper accepted at ACL 2025.",
+  "catalog": "evals",
+  "details": {},
+  "id": "weiyezhimeng-sql-injection-jailbreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/weiyezhimeng/SQL-Injection-Jailbreak",
+    "Paper": "https://arxiv.org/abs/2411.01565"
+  },
+  "name": "weiyezhimeng/SQL-Injection-Jailbreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

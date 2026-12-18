@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable because the dataset weights are publicly hosted on Hugging Face; useful because it measures collusion and control behaviours for audit and replication; original because it is a direct release of directions extracted by the authors; credible because it is from a named hackathon team and links…",
+  "catalog": "evals",
+  "details": {},
+  "id": "harmanjs-tiny-aya-global-collusion-directions",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/harmanjs/tiny-aya-global-collusion-directions"
+  },
+  "name": "harmanjs/tiny-aya-global-collusion-directions",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly available on Hugging Face; useful is true because it is a safety alignment dataset for language models that researchers can score; original is true because it is an official release by NVIDIA and a direct replacement for v1, not a mirror or subset of a",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "nvidia-nemotron-sft-safety-v2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Safety-v2"
+  },
+  "name": "nvidia/Nemotron-SFT-Safety-v2",
+  "source": {
+    "published": "2026-05-26"
+  },
+  "tags": [
+    "text",
+    "safety",
+    "supervised-fine-tuning",
+    "blend",
+    "Nemotron_3_Ultra"
+  ],
+  "tier": "candidate"
+}

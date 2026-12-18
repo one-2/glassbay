@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and benigntwin harness are publicly available on Hugging Face; useful is true because it is a paired benign/attack dataset specifically for evaluating prompt-injection detectors and LLM guardrails; original is true because it is Enes Deniz's own release and not a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "3nesdeniz-english-prompt-injection-3k",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/3nesdeniz/english-prompt-injection-3k"
+  },
+  "name": "3nesdeniz/english-prompt-injection-3k",
+  "source": {
+    "published": "2026-08-11"
+  },
+  "tags": [
+    "prompt-injection",
+    "llm-security",
+    "ai-security",
+    "red-teaming",
+    "blue-team",
+    "guardrails"
+  ],
+  "tier": "candidate"
+}
