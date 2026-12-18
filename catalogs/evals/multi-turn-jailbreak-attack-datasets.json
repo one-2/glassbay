@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "multi-turn-jailbreak-attack-datasets",
   "name": "Multi-Turn Jailbreak Attack Datasets",
-  "kind": "agent-security",
+  "kind": "jailbreak",
   "type": "Dataset",
   "added": "2026-12-16",
   "params": null,

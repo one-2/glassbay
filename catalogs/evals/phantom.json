@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "phantom",
   "name": "PHANTOM",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "type": "Dataset",
   "added": "2026-12-14",
   "params": null,
