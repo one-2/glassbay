@@ -161,7 +161,7 @@ def whatsnew_body(shown, spec_of, heading="h3"):
         top, more = latest(log, catalog)
         if top:
             html += (f'    <{heading}>{escape(spec_of[catalog]["title"])}</{heading}>\n    <ul>\n' + "".join(f"      {row(c)}\n" for c in top)
-                     + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}?sort=added">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
+                     + (f'      <li>and {more:,} more changes. See <a href="{PAGE_OF[catalog]}?sort=added&amp;tier=all">the catalogue</a>.</li>\n' if more else "") + "    </ul>\n")
     return html
 
 
