@@ -19,7 +19,8 @@
   },
   "name": "MuTox: Multilingual Audio-based Toxicity Detection Benchmark",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

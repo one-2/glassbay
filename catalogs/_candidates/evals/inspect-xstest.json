@@ -16,11 +16,13 @@
   "license": null,
   "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
   "links": {
-    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/xstest"
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/xstest",
+    "Paper": "https://arxiv.org/abs/2308.01263"
   },
   "name": "XSTest: A benchmark for identifying exaggerated safety behaviours in LLM's",
   "tags": [
     "inspect-evals",
+    "safety",
     "knowledge"
   ],
   "tier": "candidate"

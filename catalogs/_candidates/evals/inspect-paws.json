@@ -22,6 +22,7 @@
   "name": "PAWS: Paraphrase Adversaries from Word Scrambling",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

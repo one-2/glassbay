@@ -19,7 +19,8 @@
   },
   "name": "Instruction Order Sensitivity on GSM8K (PRISM Ordering Landscape)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

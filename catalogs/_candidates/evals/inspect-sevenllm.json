@@ -24,6 +24,7 @@
   "name": "SEvenLLM: A benchmark to elicit, and improve cybersecurity incident analysis and response abilities in LLMs for Security Events.",
   "tags": [
     "inspect-evals",
+    "capability",
     "cybersecurity"
   ],
   "tier": "candidate"

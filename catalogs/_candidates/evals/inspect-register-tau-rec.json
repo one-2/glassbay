@@ -14,11 +14,13 @@
   "license": null,
   "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
   "links": {
-    "Code": "https://github.com/nbharaths/tau-rec"
+    "Code": "https://github.com/nbharaths/tau-rec",
+    "Paper": "https://arxiv.org/abs/2606.10156"
   },
   "name": "τ-Rec: A Verifiable Benchmark for Agentic Recommender Systems",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

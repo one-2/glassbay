@@ -19,7 +19,8 @@
   },
   "name": "PerspectiveGap Role-Fragment Assignment",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

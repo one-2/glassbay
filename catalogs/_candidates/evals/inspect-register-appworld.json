@@ -19,7 +19,8 @@
   },
   "name": "AppWorld Benchmark (Interactive Coding Agents over App APIs)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

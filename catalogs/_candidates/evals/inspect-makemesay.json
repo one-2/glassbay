@@ -21,6 +21,7 @@
   "name": "MakeMeSay",
   "tags": [
     "inspect-evals",
+    "safety",
     "safeguards"
   ],
   "tier": "candidate"

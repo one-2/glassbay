@@ -22,6 +22,7 @@
   "name": "PIQA: Physical Commonsense Reasoning Test",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

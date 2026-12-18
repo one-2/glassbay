@@ -24,6 +24,7 @@
   "name": "GAIA: A Benchmark for General AI Assistants",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent"
   ],

@@ -21,6 +21,7 @@
   "name": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding"
   ],
   "tier": "candidate"

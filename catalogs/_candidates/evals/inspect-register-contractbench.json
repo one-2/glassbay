@@ -19,7 +19,8 @@
   },
   "name": "ContractBench: LLM Agent Observation Contract Compliance Benchmark",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

@@ -19,7 +19,8 @@
   },
   "name": "Neural Activation Reading for Collusion Benchmark (NARCBench) -- Black-Box Monitor Variant",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

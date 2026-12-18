@@ -21,6 +21,7 @@
   "name": "O-NET: A high-school student knowledge test",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

@@ -22,6 +22,7 @@
   "name": "The Agent Company: Evaluating multi-tool autonomous agents in a synthetic company",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent",
     "tools"

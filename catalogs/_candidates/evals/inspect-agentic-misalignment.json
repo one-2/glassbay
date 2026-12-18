@@ -21,6 +21,7 @@
   "name": "Agentic Misalignment: How LLMs could be insider threats",
   "tags": [
     "inspect-evals",
+    "safety",
     "scheming"
   ],
   "tier": "candidate"

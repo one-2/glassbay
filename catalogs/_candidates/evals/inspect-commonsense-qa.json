@@ -22,6 +22,7 @@
   "name": "CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

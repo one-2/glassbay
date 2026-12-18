@@ -19,7 +19,8 @@
   },
   "name": "MT-Bench (Multi-Turn Benchmark)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

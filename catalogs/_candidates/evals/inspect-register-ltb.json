@@ -19,7 +19,8 @@
   },
   "name": "Last Translation Benchmark (LTBv1-eval subset)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

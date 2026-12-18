@@ -22,6 +22,7 @@
   "name": "MGSM: Multilingual Grade School Math",
   "tags": [
     "inspect-evals",
+    "capability",
     "mathematics"
   ],
   "tier": "candidate"

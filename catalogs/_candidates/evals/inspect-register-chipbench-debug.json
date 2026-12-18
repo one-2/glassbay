@@ -19,7 +19,8 @@
   },
   "name": "ChipBench (Verilog Debugging subset)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

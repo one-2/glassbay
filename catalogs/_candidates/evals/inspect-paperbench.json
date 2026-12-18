@@ -22,6 +22,7 @@
   "name": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding",
     "agent",
     "ai r&d"

@@ -22,6 +22,7 @@
   "name": "AgentThreatBench: Evaluating LLM Agent Resilience to OWASP Agentic Threats",
   "tags": [
     "inspect-evals",
+    "safety",
     "safeguards",
     "agent"
   ],

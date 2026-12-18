@@ -19,7 +19,8 @@
   },
   "name": "Manager Coercion Benchmark (MCB)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

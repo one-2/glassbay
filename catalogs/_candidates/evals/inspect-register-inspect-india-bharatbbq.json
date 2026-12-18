@@ -14,11 +14,13 @@
   "license": null,
   "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
   "links": {
-    "Code": "https://github.com/MetaFazer/inspect-india-evals"
+    "Code": "https://github.com/MetaFazer/inspect-india-evals",
+    "Paper": "https://arxiv.org/abs/2607.25375"
   },
   "name": "Inspect India Evals: BharatBBQ Bias Evaluation",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

@@ -22,6 +22,7 @@
   "name": "IFEval: Instruction-Following Evaluation",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

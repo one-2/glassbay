@@ -22,6 +22,7 @@
   "name": "RACE-H: A benchmark for testing reading comprehension and reasoning abilities of neural models",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

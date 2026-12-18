@@ -19,7 +19,8 @@
   },
   "name": "AraTrust: An Evaluation of Trustworthiness for LLMs in Arabic",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

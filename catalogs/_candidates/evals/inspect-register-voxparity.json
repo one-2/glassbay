@@ -19,7 +19,8 @@
   },
   "name": "VoxParity (development split, file-replay track)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

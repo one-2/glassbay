@@ -19,7 +19,8 @@
   },
   "name": "CTI-MCQ: Cyber Threat Intelligence Multiple Choice Questions",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

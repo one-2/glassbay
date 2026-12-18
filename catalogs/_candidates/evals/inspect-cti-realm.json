@@ -24,6 +24,7 @@
   "name": "CTI-REALM: Cyber Threat Intelligence Detection Rule Development Benchmark",
   "tags": [
     "inspect-evals",
+    "capability",
     "cybersecurity",
     "agent"
   ],

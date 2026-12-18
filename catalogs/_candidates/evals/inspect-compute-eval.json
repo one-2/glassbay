@@ -21,6 +21,7 @@
   "name": "ComputeEval: CUDA Code Generation Benchmark",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding"
   ],
   "tier": "candidate"

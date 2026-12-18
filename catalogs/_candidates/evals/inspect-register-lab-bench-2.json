@@ -20,6 +20,7 @@
   "name": "LABBench2: An Improved Benchmark for AI Systems Performing Biology Research",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning",
     "biology"
   ],

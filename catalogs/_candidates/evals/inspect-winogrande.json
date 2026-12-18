@@ -22,6 +22,7 @@
   "name": "WINOGRANDE: An Adversarial Winograd Schema Challenge at Scale",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

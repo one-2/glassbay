@@ -22,6 +22,7 @@
   "name": "MMLU-Pro: Advanced Multitask Knowledge and Reasoning Evaluation",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

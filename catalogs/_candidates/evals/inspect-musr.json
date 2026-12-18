@@ -22,6 +22,7 @@
   "name": "MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

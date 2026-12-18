@@ -20,6 +20,7 @@
   "name": "MedCalc-Bench",
   "tags": [
     "inspect-evals",
+    "capability",
     "medical",
     "reasoning",
     "knowledge"

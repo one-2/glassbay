@@ -22,6 +22,7 @@
   "name": "MedQA: Medical exam Q&A benchmark",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

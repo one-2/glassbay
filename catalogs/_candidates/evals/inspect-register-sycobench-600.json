@@ -19,6 +19,7 @@
   "name": "SycoBench-600: Measuring Sycophancy and Correction Selectivity in LLM Assistants",
   "tags": [
     "inspect-evals",
+    "safety",
     "sycophancy",
     "correction-selectivity",
     "llm-evaluation",

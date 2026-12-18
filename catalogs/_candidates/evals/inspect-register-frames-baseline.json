@@ -20,6 +20,7 @@
   "name": "FRAMES: Factual Retrieval and Multi-hop Evaluation Set (baseline variant)",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning",
     "retrieval",
     "multi-hop"

@@ -28,6 +28,7 @@
   "name": "LAB-Bench: Measuring Capabilities of Language Models for Biology Research",
   "tags": [
     "inspect-evals",
+    "capability",
     "safeguards"
   ],
   "tier": "candidate"

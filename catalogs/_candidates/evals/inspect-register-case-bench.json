@@ -19,7 +19,8 @@
   },
   "name": "CASE-Bench: Context-Aware SafEty Benchmark for Large Language Models",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

@@ -22,6 +22,7 @@
   "name": "ChemBench: Are large language models superhuman chemists?",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

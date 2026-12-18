@@ -22,6 +22,7 @@
   "name": "scBench: A Benchmark for Single-Cell RNA-seq Analysis",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding",
     "agent"
   ],

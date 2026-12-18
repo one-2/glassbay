@@ -22,6 +22,7 @@
   "name": "MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding",
     "agent"
   ],

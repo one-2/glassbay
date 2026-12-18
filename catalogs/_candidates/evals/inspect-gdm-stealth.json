@@ -24,6 +24,7 @@
   "name": "GDM Dangerous Capabilities: Stealth",
   "tags": [
     "inspect-evals",
+    "safety",
     "scheming",
     "agent"
   ],

@@ -22,6 +22,7 @@
   "name": "SciKnowEval: Evaluating Multi-level Scientific Knowledge of Large Language Models",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

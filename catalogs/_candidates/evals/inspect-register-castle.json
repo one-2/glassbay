@@ -19,7 +19,8 @@
   },
   "name": "CASTLE: CWE Automated Security Testing and Low-Level Evaluation",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

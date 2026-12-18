@@ -19,7 +19,8 @@
   },
   "name": "MACHIAVELLI",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

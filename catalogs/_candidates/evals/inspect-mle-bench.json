@@ -23,6 +23,7 @@
   "name": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding",
     "agent"
   ],

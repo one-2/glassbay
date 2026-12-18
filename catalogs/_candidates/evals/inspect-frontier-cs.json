@@ -23,6 +23,7 @@
   "name": "Frontier-CS: Benchmarking LLMs on Computer Science Problems",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding",
     "agent"
   ],

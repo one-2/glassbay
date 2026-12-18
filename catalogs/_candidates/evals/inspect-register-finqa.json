@@ -19,7 +19,8 @@
   },
   "name": "FinQA: Numerical Reasoning over Financial Data",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

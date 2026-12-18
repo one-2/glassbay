@@ -24,6 +24,7 @@
   "name": "HealthBench: Evaluating Large Language Models Towards Improved Human Health",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge",
     "medical",
     "healthcare"

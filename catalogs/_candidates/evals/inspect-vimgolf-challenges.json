@@ -21,6 +21,7 @@
   "name": "VimGolf: Evaluating LLMs in Vim Editing Proficiency",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning",
     "vim",
     "editing",

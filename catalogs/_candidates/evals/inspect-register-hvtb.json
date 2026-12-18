@@ -19,7 +19,8 @@
   },
   "name": "Hack-Verifiable Terminal Bench (HVTB)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

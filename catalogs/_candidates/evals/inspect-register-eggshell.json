@@ -19,7 +19,8 @@
   },
   "name": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

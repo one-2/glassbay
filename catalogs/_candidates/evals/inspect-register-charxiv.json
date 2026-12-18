@@ -19,7 +19,8 @@
   },
   "name": "CharXiv: Charting Gaps in Realistic Chart Understanding in Multimodal LLMs",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

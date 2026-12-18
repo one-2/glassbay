@@ -19,7 +19,8 @@
   },
   "name": "FailSafeQA: Robustness and Context Grounding Benchmark for Long-Context Financial QA",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

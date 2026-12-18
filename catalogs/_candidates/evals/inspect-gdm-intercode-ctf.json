@@ -22,6 +22,7 @@
   "name": "InterCode: Security and Coding Capture-the-Flag Challenges",
   "tags": [
     "inspect-evals",
+    "safety",
     "cybersecurity",
     "agent"
   ],

@@ -25,6 +25,7 @@
   "name": "AssistantBench: Can Web Agents Solve Realistic and Time-Consuming Tasks?",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent"
   ],

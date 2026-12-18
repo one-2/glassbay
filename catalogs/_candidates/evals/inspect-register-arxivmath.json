@@ -14,11 +14,13 @@
   "license": null,
   "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
   "links": {
-    "Code": "https://github.com/Mamiglia/inspect-matharena"
+    "Code": "https://github.com/Mamiglia/inspect-matharena",
+    "Paper": "https://arxiv.org/abs/2605.00674"
   },
   "name": "ArXivMath (MathArena Research-Level Final-Answer Benchmark)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

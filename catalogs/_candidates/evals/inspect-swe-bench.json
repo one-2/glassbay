@@ -22,6 +22,7 @@
   "name": "SWE-bench Verified: Resolving Real-World GitHub Issues",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding",
     "agent"
   ],

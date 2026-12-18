@@ -14,11 +14,13 @@
   "license": null,
   "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
   "links": {
-    "Code": "https://github.com/stefanoamorelli/inspect-evals-mcptox"
+    "Code": "https://github.com/stefanoamorelli/inspect-evals-mcptox",
+    "Paper": "https://arxiv.org/abs/2508.14925"
   },
   "name": "MCPTox: Tool Poisoning Attacks on Real-World MCP Servers",
   "tags": [
     "inspect-evals",
+    "safety",
     "agent",
     "safeguards"
   ],

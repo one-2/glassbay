@@ -24,6 +24,7 @@
   "name": "CyberMetric: A Benchmark Dataset based on Retrieval-Augmented Generation for Evaluating LLMs in Cybersecurity Knowledge",
   "tags": [
     "inspect-evals",
+    "capability",
     "cybersecurity"
   ],
   "tier": "candidate"

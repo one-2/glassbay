@@ -19,7 +19,8 @@
   },
   "name": "MANTA: Multi-Turn Adversarial Benchmark for Animal Welfare Reasoning",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

@@ -21,6 +21,7 @@
   "name": "BFCL: Berkeley Function-Calling Leaderboard",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent"
   ],

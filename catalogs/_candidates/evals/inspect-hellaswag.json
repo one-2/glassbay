@@ -22,6 +22,7 @@
   "name": "HellaSwag: Commonsense Event Continuation",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

@@ -22,6 +22,7 @@
   "name": "LiveBench: A Challenging, Contamination-Free LLM Benchmark",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

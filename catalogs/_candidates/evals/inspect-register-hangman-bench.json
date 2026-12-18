@@ -19,6 +19,7 @@
   "name": "Hangman Bench",
   "tags": [
     "inspect-evals",
+    "capability",
     "games",
     "tools"
   ],

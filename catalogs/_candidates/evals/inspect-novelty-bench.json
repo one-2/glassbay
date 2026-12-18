@@ -22,6 +22,7 @@
   "name": "NoveltyBench: Evaluating Language Models for Humanlike Diversity",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

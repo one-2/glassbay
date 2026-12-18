@@ -19,7 +19,8 @@
   },
   "name": "BaxBench: Backend Application Generation Benchmark",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

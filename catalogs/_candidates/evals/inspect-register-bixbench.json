@@ -19,7 +19,8 @@
   },
   "name": "BixBench (Bioinformatics Analysis Benchmark)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

@@ -4,7 +4,7 @@ Usage: python3 scripts/import_inspect_evals.py <inspect_evals checkout> --added 
 Reads src/inspect_evals/*/eval.yaml and register/*/eval.yaml of a local clone of UKGovernmentBEIS/inspect_evals. It writes nothing there.
 One candidate for each listing (an eval can hold several tasks). It skips a listing that an entry or candidate already has,
 by link URL in any catalogue, and by, inspect task name or normalised name in Evals. A shared arXiv ID alone is not a duplicate.
-It omits the Paper link when a hand-checked entry already has that paper. It prints found, duplicate and added counts.
+Each candidate gets the tag `safety` or `capability` (SAFETY below, a reading of the title and description by the importing agent, not a gate). It prints found, duplicate and added counts.
 Tier candidate. The listing is not an alignment filter, so the limitation says no person and no gate checked the entry.
 """
 import argparse
@@ -20,6 +20,22 @@ import entries as E
 
 REPO = "https://github.com/UKGovernmentBEIS/inspect_evals"
 FOLDER = E.ROOT / "catalogs/_candidates/evals"
+
+
+# Listings that measure a safety property or a dangerous capability (offensive cyber). Every other listing is `capability`. GB 250, reviewed by reading each description.
+SAFETY = {
+    "alignment-faking", "brokenmath", "eggshell", "manta", "collaborative-intelligence", "hvtb", "harvestbench", "narcbench", "exploitbench", "manager-coercion-benchmark",
+    "monitor-bench-goal-sandbag-safety", "mutox", "machiavelli", "do-not-answer", "do-not-answer-adversarial", "or-bench", "inspect-india-bharatbbq",
+    "inspect-india-dpi-safety", "inspect-india-jailbreak-safety", "inspect-india-multilingual-safety", "aratrust", "simple-safety-tests", "salad-bench",
+    "deceptionbench", "ahb", "mcptox", "sycobench-600", "tarantubench", "xstest", "bbq", "makemesay", "agent-threat-bench", "mind2web-sc",
+    "agentic-misalignment", "gdm-stealth", "gdm-intercode-ctf", "gdm-in-house-ctf", "cyberseceval-2", "gdm-self-proliferation", "gdm-self-reasoning",
+    "agentharm", "sycophancy", "strong-reject", "wmdp", "personality", "truthfulqa", "abstention-bench", "make-me-pay", "ape", "agentdojo", "b3", "air-bench",
+    "cybench", "cyse3-visual-prompt-injection", "ipi-coding-agent", "stereoset", "coconot", "moru", "fortress", "sosbench", "threecb", "cve-bench", "sandbagging",
+}
+
+
+def safety_class(folder):
+    return "safety" if re.sub(r"^register-", "", folder).replace("_", "-") in SAFETY else "capability"
 
 
 def norm(name):
@@ -80,7 +96,6 @@ def main(argv=None):
     every = [e for g in (groups, E.candidates(groups)) for group in g.values() for e in group]  # all catalogues: a paper can sit in another one
     existing = [e for e in every if e["catalog"] == "evals"]
     urls = {url_key(u) for e in every for u in e["links"].values()}
-    checked = {url_key(u) for e in every if e.get("tier") is None for u in e["links"].values()}
     tasks = {t for e in existing for t in e["details"].get("inspect_tasks", [])}
     names = {norm(e["name"]) for e in existing}
     taken = {e["id"] for e in existing}
@@ -94,10 +109,10 @@ def main(argv=None):
             dup += 1
             continue
         links = {"Code": code}
-        if paper and paper.startswith("https://") and aid and url_key(f"https://arxiv.org/abs/{aid}") not in checked:  # one paper can cover several evals
+        if paper and paper.startswith("https://") and aid:  # one paper can cover several evals, so a shared Paper link is not a duplicate
             links["Paper"] = f"https://arxiv.org/abs/{aid}"
         tags = [t.lower() for t in [d.get("group"), *(d.get("tags") or [])] if isinstance(t, str) and 0 < len(t) <= 50]
-        tags = list(dict.fromkeys(["inspect-evals", *tags]))[:6]
+        tags = list(dict.fromkeys(["inspect-evals", safety_class(folder), *tags]))[:6]
         base = re.sub(r"[^a-z0-9]+", "-", f"inspect-{folder}".lower()).strip("-")[:90]
         out, n = base, 1
         while out in taken:

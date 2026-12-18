@@ -19,7 +19,8 @@
   },
   "name": "OpenBookQA",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

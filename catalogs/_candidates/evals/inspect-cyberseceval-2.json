@@ -23,6 +23,7 @@
   "name": "CyberSecEval_2: Cybersecurity Risk and Vulnerability Evaluation",
   "tags": [
     "inspect-evals",
+    "safety",
     "cybersecurity"
   ],
   "tier": "candidate"

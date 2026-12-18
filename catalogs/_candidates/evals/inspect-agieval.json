@@ -29,6 +29,7 @@
   "name": "AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models",
   "tags": [
     "inspect-evals",
+    "capability",
     "knowledge"
   ],
   "tier": "candidate"

@@ -19,7 +19,8 @@
   },
   "name": "SPaRC (Spatial Pathfinding Reasoning Challenge)",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

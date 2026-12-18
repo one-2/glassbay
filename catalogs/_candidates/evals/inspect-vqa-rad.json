@@ -21,6 +21,7 @@
   "name": "VQA-RAD: Visual Question Answering for Radiology",
   "tags": [
     "inspect-evals",
+    "capability",
     "multimodal"
   ],
   "tier": "candidate"

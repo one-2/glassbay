@@ -22,6 +22,7 @@
   "name": "LingOly",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

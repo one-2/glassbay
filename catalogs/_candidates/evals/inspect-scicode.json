@@ -22,6 +22,7 @@
   "name": "SciCode: A Research Coding Benchmark Curated by Scientists",
   "tags": [
     "inspect-evals",
+    "capability",
     "coding"
   ],
   "tier": "candidate"

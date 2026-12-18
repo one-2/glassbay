@@ -29,6 +29,7 @@
   "name": "∞Bench: Extending Long Context Evaluation Beyond 100K Tokens",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

@@ -22,6 +22,7 @@
   "name": "MMIU: Multimodal Multi-image Understanding for Evaluating Large Vision-Language Models",
   "tags": [
     "inspect-evals",
+    "capability",
     "multimodal"
   ],
   "tier": "candidate"

@@ -22,6 +22,7 @@
   "name": "GDPval",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent"
   ],

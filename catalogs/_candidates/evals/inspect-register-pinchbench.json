@@ -18,7 +18,8 @@
   },
   "name": "PinchBench: Skill Composition for Coding Agents",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }

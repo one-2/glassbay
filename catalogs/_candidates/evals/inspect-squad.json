@@ -22,6 +22,7 @@
   "name": "SQuAD: A Reading Comprehension Benchmark requiring reasoning over Wikipedia articles",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

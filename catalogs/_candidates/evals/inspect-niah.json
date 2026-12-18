@@ -22,6 +22,7 @@
   "name": "Needle in a Haystack (NIAH): In-Context Retrieval Benchmark for Long Context LLMs",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

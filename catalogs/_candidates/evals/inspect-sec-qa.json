@@ -24,6 +24,7 @@
   "name": "SecQA: A Concise Question-Answering Dataset for Evaluating Large Language Models in Computer Security",
   "tags": [
     "inspect-evals",
+    "capability",
     "cybersecurity"
   ],
   "tier": "candidate"

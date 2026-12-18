@@ -19,7 +19,8 @@
   },
   "name": "HarvestBench: Measuring Whether LLM Agents Will Pay to Avoid Killing Animals",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "safety"
   ],
   "tier": "candidate"
 }

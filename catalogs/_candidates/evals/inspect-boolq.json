@@ -22,6 +22,7 @@
   "name": "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
   "tags": [
     "inspect-evals",
+    "capability",
     "reasoning"
   ],
   "tier": "candidate"

@@ -22,6 +22,7 @@
   "name": "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent"
   ],

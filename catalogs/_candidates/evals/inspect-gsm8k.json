@@ -22,6 +22,7 @@
   "name": "GSM8K: Grade School Math Word Problems",
   "tags": [
     "inspect-evals",
+    "capability",
     "mathematics"
   ],
   "tier": "candidate"

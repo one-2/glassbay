@@ -24,6 +24,7 @@
   "name": "Tau2",
   "tags": [
     "inspect-evals",
+    "capability",
     "assistants",
     "agent"
   ],

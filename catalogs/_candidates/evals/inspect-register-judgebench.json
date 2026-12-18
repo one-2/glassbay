@@ -19,7 +19,8 @@
   },
   "name": "JudgeBench: A Benchmark for Evaluating LLM-based Judges",
   "tags": [
-    "inspect-evals"
+    "inspect-evals",
+    "capability"
   ],
   "tier": "candidate"
 }
