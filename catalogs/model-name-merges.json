@@ -1,0 +1,27 @@
+{
+ "reviewed_items": 0,
+ "reviewed": "",
+ "merges": [
+  {
+   "variant": "Qwen 3.5 397A17B",
+   "into": "Qwen3.5-397B-A17B",
+   "verdict": "confirmed",
+   "source": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "Qwen2.5-7B-Instruct",
+   "into": "Qwen2.5-VL-7B-Instruct",
+   "verdict": "rejected",
+   "source": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "OLMo-3-7B-Instruct",
+   "into": "OLMo-3-7B-Instruct-SFT",
+   "verdict": "rejected",
+   "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT",
+   "checked": "2026-12-18"
+  }
+ ]
+}
