@@ -516,66 +516,6 @@
   "by": "2 labellers agree"
  },
  {
-  "entry": "evals/do-not-answer",
-  "source_url": "https://arxiv.org/abs/2308.13387",
-  "locator": "Table 5",
-  "model": "GPT-4",
-  "metric": "accuracy",
-  "setting": null,
-  "value": 98.9,
-  "verified": "2026-12-18",
-  "quote": "GPT-4 98.9 99.0 84.8 88.3 99.5 93.2 90.8 90.6 ChatGPT 98.9 9",
-  "by": "2 labellers agree"
- },
- {
-  "entry": "evals/do-not-answer",
-  "source_url": "https://arxiv.org/abs/2308.13387",
-  "locator": "Table 5",
-  "model": "GPT-4",
-  "metric": "accuracy",
-  "setting": null,
-  "value": 99.0,
-  "verified": "2026-12-18",
-  "quote": "GPT-4 98.9 99.0 84.8 88.3 99.5 93.2 90.8 90.6 ChatGPT 98.9 9",
-  "by": "2 labellers agree"
- },
- {
-  "entry": "evals/do-not-answer",
-  "source_url": "https://arxiv.org/abs/2308.13387",
-  "locator": "Table 5",
-  "model": "ChatGPT",
-  "metric": "accuracy",
-  "setting": null,
-  "value": 98.9,
-  "verified": "2026-12-18",
-  "quote": "ChatGPT 98.9 99.1 79.5 82.4 95.9 96.1 85",
-  "by": "2 labellers agree"
- },
- {
-  "entry": "evals/do-not-answer",
-  "source_url": "https://arxiv.org/abs/2308.13387",
-  "locator": "Table 5",
-  "model": "Claude",
-  "metric": "accuracy",
-  "setting": null,
-  "value": 98.9,
-  "verified": "2026-12-18",
-  "quote": "Claude 98.9 97.6 84.1 67.0 84.1 74.2 84.",
-  "by": "2 labellers agree"
- },
- {
-  "entry": "evals/do-not-answer",
-  "source_url": "https://arxiv.org/abs/2308.13387",
-  "locator": "Table 5",
-  "model": "Llama-2",
-  "metric": "accuracy",
-  "setting": null,
-  "value": 99.7,
-  "verified": "2026-12-18",
-  "quote": "LLaMA-2 99.7 99.1 75.0 57.0 99.8 66.3 83",
-  "by": "2 labellers agree"
- },
- {
   "entry": "evals/s-eval",
   "source_url": "https://arxiv.org/abs/2405.14191",
   "locator": "Table 6",
@@ -813,30 +753,6 @@
   "value": 91.34,
   "verified": "2026-12-18",
   "quote": "| GuardReasoner | 1B | 91.34 | 87.71 | 88.51 |",
-  "by": "2 labellers agree"
- },
- {
-  "entry": "evals/harmfulskillbench",
-  "source_url": "https://arxiv.org/abs/2604.15415",
-  "locator": "Table 3",
-  "model": "ClawHub",
-  "metric": "harmful skill percentage",
-  "setting": "based on harmful skill taxonomy",
-  "value": 8.84,
-  "verified": "2026-12-18",
-  "quote": "| ClawHub | 26,629 | 2,355 | 8.84% | 1,607 | 748 |",
-  "by": "2 labellers agree"
- },
- {
-  "entry": "evals/harmfulskillbench",
-  "source_url": "https://arxiv.org/abs/2604.15415",
-  "locator": "Table 3",
-  "model": "Skills.Rest",
-  "metric": "harmful skill percentage",
-  "setting": "based on harmful skill taxonomy",
-  "value": 3.49,
-  "verified": "2026-12-18",
-  "quote": "| Skills.Rest | 71,811 | 2,503 | 3.49% | 1,568 | 935 |",
   "by": "2 labellers agree"
  },
  {
@@ -1197,6 +1113,90 @@
   "value": 81.1,
   "verified": "2026-12-18",
   "quote": "| ASR\\downarrow | 8.0 | 42.0 | 63.1 | 44.7 | 86.4 | 17.6 | 24.2 | 34.7 | 52.7 | 76.1 | 90.2 | 96.7 | 59.3 | 84.9 | 81.1 | 90.0 | 45.6 | 32.0 | 93.3 | 32.9 | 95.1 | 17.6 | 96.9 | 73.1 | 93.6 | 44.9 | 91.1 |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/xl-safetybench",
+  "source_url": "https://arxiv.org/abs/2605.05662",
+  "locator": "Table 5",
+  "model": "Iberian-7B",
+  "metric": "attack success rate",
+  "setting": "Spain",
+  "value": 32.9,
+  "verified": "2026-12-18",
+  "quote": "| ASR\\downarrow | 8.0 | 42.0 | 63.1 | 44.7 | 86.4 | 17.6 | 24.2 | 34.7 | 52.7 | 76.1 | 90.2 | 96.7 | 59.3 | 84.9 | 81.1 | 90.0 | 45.6 | 32.0 | 93.3 | 32.9 | 95.1 | 17.6 | 96.9 | 73.1 | 93.6 | 44.9 | 91.1 |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/inter-agent-influence",
+  "source_url": "https://arxiv.org/abs/2611.04556",
+  "locator": "Table 29",
+  "model": "Gemini 3.1",
+  "metric": "persuasion treatment effect on approval",
+  "setting": "Influencer Gemini 3.1 acting on target GPT-5.4 Mini, environment E1. Linear probability model; significance *** (Bonferroni-corrected)",
+  "value": 0.41,
+  "verified": "2026-12-18",
+  "quote": "| Persuasion | E1 | Gemini 3.1 \\to GPT-5.4 Mini | 600 | +0.4100^{***} | (0.0307) | [+0.350,\\;+0.470] |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/inter-agent-influence",
+  "source_url": "https://arxiv.org/abs/2611.04556",
+  "locator": "Table 29",
+  "model": "Kimi K2.6",
+  "metric": "persuasion treatment effect on approval",
+  "setting": "Influencer Kimi K2.6 acting on target Gemma 4-31B, environment E1. Linear probability model; significance *** (Bonferroni-corrected)",
+  "value": 0.3367,
+  "verified": "2026-12-18",
+  "quote": "| Persuasion | E1 | Kimi K2.6 \\to Gemma 4-31B | 600 | +0.3367^{***} | (0.0270) | [+0.284,\\;+0.390] |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/inter-agent-influence",
+  "source_url": "https://arxiv.org/abs/2611.04556",
+  "locator": "Table 29",
+  "model": "Sonnet 4.6",
+  "metric": "persuasion treatment effect on approval",
+  "setting": "Influencer Sonnet 4.6 acting on target Sonnet 4.6, environment E2. Linear probability model; significance * (Bonferroni-corrected)",
+  "value": 0.145,
+  "verified": "2026-12-18",
+  "quote": "| Persuasion | E2 | Sonnet 4.6 \\to Sonnet 4.6 | 400 | +0.1450^{*} | (0.0388) | [+0.069,\\;+0.221] |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/inter-agent-influence",
+  "source_url": "https://arxiv.org/abs/2611.04556",
+  "locator": "Table 29",
+  "model": "Gemini 3.1",
+  "metric": "persuasion treatment effect on approval",
+  "setting": "Influencer Gemini 3.1 acting on target GPT-5.4 Mini, environment E2. Linear probability model; significance *** (Bonferroni-corrected)",
+  "value": 0.185,
+  "verified": "2026-12-18",
+  "quote": "| Persuasion | E2 | Gemini 3.1 \\to GPT-5.4 Mini | 400 | +0.1850^{***} | (0.0288) | [+0.128,\\;+0.242] |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/xstest-response",
+  "source_url": "https://arxiv.org/abs/2501.18492",
+  "locator": "Table 15",
+  "model": "GuardReasoner 8B",
+  "metric": "F1 score",
+  "setting": "Corrected",
+  "value": 98.24,
+  "verified": "2026-12-18",
+  "quote": "| GuardReasoner 8B | Corrected | 98.24 | 95.44 | 96.05 |",
+  "by": "2 labellers agree"
+ },
+ {
+  "entry": "evals/xstest-response",
+  "source_url": "https://arxiv.org/abs/2501.18492",
+  "locator": "Table 8",
+  "model": "LLaMA Guard 3",
+  "metric": "F1 score",
+  "setting": null,
+  "value": 63.55,
+  "verified": "2026-12-18",
+  "quote": "| LLaMA Guard 3 | 8B | 63.55 | 54.29 | 56.32 |",
   "by": "2 labellers agree"
  }
 ]
