@@ -1,0 +1,22 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release icalens (ICA Lens, residual stream (Pile-10k fit)) for 6 model(s): gemma-2-2b, gemma-2-2b-it, gpt2-small, qwen3.5-2b-pt, qwen3.5-9b-pt, qwen3.6-27b. It lists 6 source set(s).",
+  "catalog": "interp",
+  "details": {},
+  "id": "icalens-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Project": "https://www.neuronpedia.org/icalens"
+  },
+  "name": "icalens (Neuronpedia)",
+  "source": {
+    "organisation": "Sida Liu, Feijiang Han, et al."
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}
