@@ -183,7 +183,7 @@ class AddDescriptions(TmpRoot):
 
 
 class Evaluators(TmpRoot):
-    """GB 246. A local model fills source.evaluator from one file. A person's value wins. A filled entry carries evaluator_by_model."""
+    """GB 246. A local model fills source.evaluator from one file. A person's value wins. The value goes in source.evaluator_model. source.evaluator is never changed."""
 
     def put(self, data):
         (self.root / E.EVALUATORS).write_text(json.dumps(data) if not isinstance(data, str) else data)
@@ -208,7 +208,7 @@ class Evaluators(TmpRoot):
     def test_fills_an_entry_with_none_or_unknown_and_marks_it(self):
         for source in (None, {}, {"evaluator": "unknown", "organisation": "X"}):
             n, e = self.fill({**FILE, "source": source} if source is not None else dict(FILE))
-            self.assertEqual((n, e["source"]["evaluator"], e["source"]["evaluator_by_model"]), (1, "third-party", True))
+            self.assertEqual((n, e["source"]["evaluator_model"], e["source"].get("evaluator")), (1, "third-party", (source or {}).get("evaluator")))
         self.assertEqual(e["source"]["organisation"], "X")
 
     def test_a_person_value_wins_and_other_keys_and_bad_values_are_ignored(self):
@@ -221,7 +221,13 @@ class Evaluators(TmpRoot):
 
     def test_the_tile_marks_a_filled_value(self):
         js = (Path(__file__).resolve().parents[1] / "catalogs.js").read_text()
-        self.assertIn("source.evaluator_by_model ? ' (written by a model, not checked)'", js)
+        self.assertIn("source.evaluator_model + ' evaluator (written by a model, not checked)'", js)
+
+    def test_card_names_the_model_value(self):
+        import hf_cards
+        entry = {**E.CANDIDATE_DEFAULTS, **FILE, "source": {"evaluator_model": "government"}}
+        self.assertIn("Evaluator: government (written by a model, not checked", hf_cards.body(entry, []))
+        self.assertNotIn("Evaluator:", hf_cards.body(dict(E.CANDIDATE_DEFAULTS, **FILE), []))
 
     def test_add_evaluators_filters_rows(self):
         import add_evaluators as AE

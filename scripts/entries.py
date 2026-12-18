@@ -320,12 +320,12 @@ def candidates(groups=None):
 
 
 # GB 246: the local model fills source.evaluator (glassriver GR 149) for entries that have none. One file: {"model": ..., "evaluators": {"<catalog>/<id>": "<value>"}}.
-# scripts/add_evaluators.py writes it from eval/evaluator_rows.json. A value that a person set always wins. A filled entry gets source.evaluator_by_model true.
+# scripts/add_evaluators.py writes it from eval/evaluator_rows.json. A value that a person set always wins. The value goes in source.evaluator_model. source.evaluator stays as a person set it.
 EVALUATORS = "catalogs/evaluators.json"
 
 
 def fill_evaluators(*groups):
-    """Fill source.evaluator in place, in each {catalog: [entry]} group, from EVALUATORS. Return the count filled."""
+    """Add source.evaluator_model in place, in each {catalog: [entry]} group, from EVALUATORS. Return the count filled."""
     path = ROOT / EVALUATORS
     filled = json.loads(path.read_text())["evaluators"] if path.exists() else {}
     count = 0
@@ -335,7 +335,7 @@ def fill_evaluators(*groups):
                 value = filled.get(f"{catalog}/{entry['id']}")
                 source = entry.get("source") or {}
                 if value in ENUMS["evaluator"] and value != "unknown" and source.get("evaluator") in (None, "unknown"):
-                    entry["source"] = {**source, "evaluator": value, "evaluator_by_model": True}
+                    entry["source"] = {**source, "evaluator_model": value}
                     count += 1
     return count
 
