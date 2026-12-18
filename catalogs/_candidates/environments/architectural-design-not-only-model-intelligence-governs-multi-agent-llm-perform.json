@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Paper links MAFBench (HTTP 200), a benchmark that runs multi-agent LLM frameworks; useful is a judgement call.",
+  "catalog": "environments",
+  "details": {},
+  "id": "architectural-design-not-only-model-intelligence-governs-multi-agent-llm-perform",
+  "license": null,
+  "limitation": "Not checked by a person. The local gate rejected it on 2026-12-18. A hand check by one model labeller (Opus, low effort) judged it in, so the judges disagree. The labeller opened the release link and the paper; no person did.",
+  "links": {
+    "Code": "https://github.com/CoDS-GCS/MAFBench",
+    "Paper": "https://arxiv.org/abs/2602.03128"
+  },
+  "name": "Architectural Design, Not Only Model Intelligence, Governs Multi-Agent LLM Performance",
+  "source": {
+    "published": "2026-12-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "uncertain"
+}

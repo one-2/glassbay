@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Repo HTTP 200 with 9 strategy game environments for LLM agents.",
+  "catalog": "environments",
+  "details": {},
+  "id": "gamebench-evaluating-strategic-reasoning-abilities-of-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. The local gate rejected it on 2026-12-18. A hand check by one model labeller (Opus, low effort) judged it in, so the judges disagree. The labeller opened the release link and the paper; no person did.",
+  "links": {
+    "Code": "https://github.com/Joshuaclymer/GameBench",
+    "Paper": "https://arxiv.org/abs/2406.06613"
+  },
+  "name": "GameBench: Evaluating Strategic Reasoning Abilities of LLM Agents",
+  "source": {
+    "published": "2024-06-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "uncertain"
+}

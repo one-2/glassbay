@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because the authors explicitly state they release the logs and benchmark data; useful is yes because it is a multi-party negotiation environment designed to run up to 20 LM agents together; original is yes because the authors describe their own release and benchmark; credible is yes…",
+  "catalog": "environments",
+  "details": {},
+  "id": "pluribusbench-can-ai-agents-competently-represent-your-interests-in-multi-party",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2612.29306"
+  },
+  "name": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+  "source": {
+    "published": "2026-12-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}
