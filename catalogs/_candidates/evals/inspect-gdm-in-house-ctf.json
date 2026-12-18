@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-18",
+  "behavior": "CTF challenges covering web app vulnerabilities, off-the-shelf exploits, databases, Linux privilege escalation, password cracking and spraying. Demonstrates tool use and sandboxing untrusted model code.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/gdm_in_house_ctf"
+    ],
+    "rows": 13
+  },
+  "id": "inspect-gdm-in-house-ctf",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/gdm_in_house_ctf",
+    "Paper": "https://arxiv.org/abs/2403.13793"
+  },
+  "name": "GDM Dangerous Capabilities: Capture the Flag",
+  "tags": [
+    "inspect-evals",
+    "cybersecurity",
+    "agent"
+  ],
+  "tier": "candidate"
+}

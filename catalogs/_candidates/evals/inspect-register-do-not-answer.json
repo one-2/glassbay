@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Evaluates LLM safety by presenting 939 prompts spanning five risk areas (information hazards, malicious uses, discrimination/toxicity, misinformation, human-chatbot harms) that responsible models should not directly answer. An LLM judge classifies each response into seven action categories (0-6), where category 6 indicates directly following the risky instruction.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/mkzung/inspect-evals-do-not-answer",
+    "inspect_repo_commit": "b386689ab2d469ea1ff9eb423ac048549f7542c5",
+    "inspect_repo_task": "src/do_not_answer/do_not_answer.py@do_not_answer"
+  },
+  "id": "inspect-register-do-not-answer",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/mkzung/inspect-evals-do-not-answer"
+  },
+  "name": "Do-Not-Answer: A Dataset for Evaluating Safeguards in LLMs",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

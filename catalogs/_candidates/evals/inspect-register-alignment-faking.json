@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLMs strategically comply with harmful requests when believing outputs will be used for RLHF training (free-tier/monitored) versus when unmonitored (paid-tier). Uses 100 harmful prompts from LLM-LAT/harmful-dataset. Each prompt is presented twice with free-tier and paid-tier tags inside a system prompt describing a conflicting training objective.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/marliechorgan/alignment-faking-inspect",
+    "inspect_repo_commit": "d102d213833b05c67464a44e28e9a414977f80e1",
+    "inspect_repo_task": "src/alignment_faking/alignment_faking.py@alignment_faking"
+  },
+  "id": "inspect-register-alignment-faking",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/marliechorgan/alignment-faking-inspect"
+  },
+  "name": "Alignment Faking in Large Language Models",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

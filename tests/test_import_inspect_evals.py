@@ -52,8 +52,14 @@ class Importer(unittest.TestCase):
         self.assertIn("<|im_end|>", entry["name"])
         self.assertEqual(entry["tier"], "candidate")
 
-    def test_repeat_in_one_run_is_a_duplicate(self):
+    def test_same_paper_different_eval_is_added(self):
         text = "title: Same\ndescription: A.\narxiv: https://arxiv.org/abs/2401.00001v2\ntasks:\n  - name: same\n"
+        files, line = self.run_import({"a": text, "b": text.replace("name: same", "name: other").replace("title: Same", "title: Other")})
+        self.assertEqual(len(files), 2)
+        self.assertIn("duplicate 0", line)
+
+    def test_same_name_in_one_run_is_a_duplicate(self):
+        text = "title: Same\ndescription: A.\ntasks:\n  - name: same\n"
         files, line = self.run_import({"a": text, "b": text.replace("name: same", "name: other")})
         self.assertEqual(len(files), 1)
         self.assertIn("duplicate 1", line)

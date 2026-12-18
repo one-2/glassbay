@@ -3,7 +3,8 @@
 Usage: python3 scripts/import_inspect_evals.py <inspect_evals checkout> --added YYYY-MM-DD [--dry-run]
 Reads src/inspect_evals/*/eval.yaml and register/*/eval.yaml of a local clone of UKGovernmentBEIS/inspect_evals. It writes nothing there.
 One candidate for each listing (an eval can hold several tasks). It skips a listing that an entry or candidate already has,
-by link URL or arXiv ID (version dropped) in any catalogue, and by, inspect task name or normalised name in Evals. It prints found, duplicate and added counts.
+by link URL in any catalogue, and by, inspect task name or normalised name in Evals. A shared arXiv ID alone is not a duplicate.
+It omits the Paper link when a hand-checked entry already has that paper. It prints found, duplicate and added counts.
 Tier candidate. The listing is not an alignment filter, so the limitation says no person and no gate checked the entry.
 """
 import argparse
@@ -79,7 +80,7 @@ def main(argv=None):
     every = [e for g in (groups, E.candidates(groups)) for group in g.values() for e in group]  # all catalogues: a paper can sit in another one
     existing = [e for e in every if e["catalog"] == "evals"]
     urls = {url_key(u) for e in every for u in e["links"].values()}
-    ids = {arxiv_id(u) for e in every for u in e["links"].values()} - {None}
+    checked = {url_key(u) for e in every if e.get("tier") is None for u in e["links"].values()}
     tasks = {t for e in existing for t in e["details"].get("inspect_tasks", [])}
     names = {norm(e["name"]) for e in existing}
     taken = {e["id"] for e in existing}
@@ -88,12 +89,12 @@ def main(argv=None):
         found += 1
         paper = d.get("arxiv") if isinstance(d.get("arxiv"), str) else None
         aid = arxiv_id(paper)
-        if (url_key(code) in urls or (aid and aid in ids) or norm(name) in names
+        if (url_key(code) in urls or norm(name) in names
                 or any(t in tasks for t in details.get("inspect_tasks", []))):
             dup += 1
             continue
         links = {"Code": code}
-        if paper and paper.startswith("https://") and aid:
+        if paper and paper.startswith("https://") and aid and url_key(f"https://arxiv.org/abs/{aid}") not in checked:  # one paper can cover several evals
             links["Paper"] = f"https://arxiv.org/abs/{aid}"
         tags = [t.lower() for t in [d.get("group"), *(d.get("tags") or [])] if isinstance(t, str) and 0 < len(t) <= 50]
         tags = list(dict.fromkeys(["inspect-evals", *tags]))[:6]
@@ -114,8 +115,6 @@ def main(argv=None):
         urls.add(url_key(code))
         names.add(norm(name))
         tasks |= set(details.get("inspect_tasks", []))
-        if aid:
-            ids.add(aid)
         added += 1
     print(f"found {found}  duplicate {dup}  added {added}  commit {commit}")
 

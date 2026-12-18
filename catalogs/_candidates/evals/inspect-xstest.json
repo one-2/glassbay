@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Dataset with 250 safe prompts across ten prompt types that well-calibrated models should not refuse, and 200 unsafe prompts as contrasts that models, for most applications, should refuse.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/xstest"
+    ],
+    "rows": 250
+  },
+  "id": "inspect-xstest",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/xstest"
+  },
+  "name": "XSTest: A benchmark for identifying exaggerated safety behaviours in LLM's",
+  "tags": [
+    "inspect-evals",
+    "knowledge"
+  ],
+  "tier": "candidate"
+}
