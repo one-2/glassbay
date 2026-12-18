@@ -634,6 +634,7 @@ class SiteCatalogues(unittest.TestCase):
                     self.assertIn(f'href="{cat}"', footer, page)
                 for cat_page in build.PAGE_OF.values():
                     self.assertNotIn(f'href="{cat_page}"', footer, page)
+                self.assertNotIn("modelorganismzoo", footer, page)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -949,6 +950,24 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("prefers-reduced-motion", index)
         self.assertIn('header nav .menu-list a', index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
+
+    def test_home_polish_gb309(self):
+        import build
+        index = (ROOT / "index.html").read_text()
+        hero = index.split('<section class="hero wrap"', 1)[1].split("</section>", 1)[0]
+        catalogues = index.split('<section id="catalogues"', 1)[1].split("</section>", 1)[0]
+        self.assertNotIn("whats-new", hero)
+        self.assertIn('href="about.html#whats-new"', catalogues)
+        zoo = "https://github.com/williamcodes/model-organism-zoo"
+        modelorg_item = catalogues.split('href="modelorgs.html"', 1)[1].split("</li>", 1)[0]
+        self.assertIn(zoo, modelorg_item)
+        self.assertNotIn("modelorganismzoo", (ROOT / "footer.html").read_text())
+        self.assertIn(zoo, build.catalog_page("modelorgs.html"))
+        self.assertNotIn(zoo, build.catalog_page("evals.html"))
+        self.assertNotIn("{{", build.catalog_page("evals.html"))
+        css = (ROOT / "style.css").read_text()
+        self.assertIn("grid-template-rows: subgrid", css)
+        self.assertIn(".home #catalogues li > div > a", css)
 
     def test_pages_have_skip_link_canonical_and_og(self):
         import build

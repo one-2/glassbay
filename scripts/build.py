@@ -320,8 +320,9 @@ def catalog_spec_link(name):
 def catalog_page(name):
     """One catalogue page from catalog.html."""
     catalog, title, description, noun = CATALOG_PAGES[name]
+    source_note = '\n      <p class="behavior">Source repository: <a href="https://github.com/williamcodes/model-organism-zoo">Model Organism Zoo</a>.</p>' if catalog == "modelorgs" else ""
     text = (ROOT / "catalog.html").read_text()
-    for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun)):
+    for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun), ("SOURCE_NOTE", source_note)):
         text = text.replace("{{" + key + "}}", value)
     assert "{{" not in text, "unfilled placeholder in " + name
     return text
