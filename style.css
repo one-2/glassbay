@@ -831,3 +831,8 @@ select { background: var(--surface); color: var(--ink); }
 .rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
 .rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
 .safety-map .export-bar .export { width: fit-content; }
+/* GB 270: starter lists. Stacked rows, no table, so no column leaves a narrow screen. */
+.safety-map .starter { list-style: none; padding: 0; margin: 1rem 0 0; }
+.starter li { display: grid; gap: .15rem; border-bottom: 1px solid var(--line); padding: .6rem 0; overflow-wrap: anywhere; }
+.starter .by { font-size: .8rem; color: var(--muted); }
+@media (min-width: 900px) { .starter li { grid-template-columns: 14rem 1fr 18rem; gap: 1.25rem; } }
