@@ -39,6 +39,12 @@ function listBack(referrer, origin, page) {
   } catch (err) { return ''; }
 }
 
+// GB 264: the name in `names` that `text` spells, ignoring case and outer spaces. Else ''. A name stays as the data spells it.
+function pickName(names, text) {
+  const t = String(text == null ? '' : text).trim().toLowerCase();
+  return t && names.find(n => n.toLowerCase() === t) || '';
+}
+
 // Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86. Not checked.
 function saturationOf(scores) {
   let top = null, topValue = -1;
@@ -258,10 +264,10 @@ function saturationOf(scores) {
   // One filter per name the catalog lists in spec[catalog].filters. Type shows first, as on the Organisms page.
   // Each option is [value, label, icon]. The first option is the "All" or "Any" chip.
   // Subject filter. A catalogue can list hundreds of subject models, so the chips show the names that at least two entries share,
-  // most common first, at most SUBJECT_CHIPS. Any other subject is found with the search box.
+  // most common first, at most SUBJECT_CHIPS. Any other subject is found with the type-ahead box under the chips (GB 264).
   const SUBJECT_CHIPS = 20;
   const subjectNames = e => [...new Set(subjectsOf(e).map(s => s.canonical || s.name).filter(n => n && n.toLowerCase() !== 'unknown'))];
-  const topNames = (namesOf, key, title) => ({
+  const topNames = (namesOf, key, title, search) => ({
     key, title, cls: 'c-art',
     options: () => {
       const counts = new Map();
@@ -271,9 +277,11 @@ function saturationOf(scores) {
       if (state.subject && !top.some(([n]) => n === state.subject)) top.push([state.subject, 0]);
       return [['', 'Any', svg('any')], ...top.map(([n]) => [n, n])];
     },
-    test: (e, v) => namesOf(e).includes(v)
+    test: (e, v) => namesOf(e).includes(v),
+    // GB 264: type-ahead over every name. The chips show only the common ones.
+    allNames: search ? () => [...new Set(all.flatMap(namesOf))].sort((a, b) => a.localeCompare(b)) : null
   });
-  const subjectFilter = topNames(subjectNames, 'subject', 'Subject');
+  const subjectFilter = topNames(subjectNames, 'subject', 'Subject', true);
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
@@ -812,7 +820,7 @@ function saturationOf(scores) {
     for (const name of shownFilters) {
       const filter = FILTERS[name];
       const options = filter.options();
-      if (options.length < 3) continue; // "All" plus one value: nothing to filter
+      if (options.length < 3 && !(filter.allNames && filter.allNames().length > 1)) continue; // "All" plus one value: nothing to filter
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
       const section = el('section', null, 'facet');
       // Not a heading: a heading before the page h1 breaks the heading order.
@@ -862,6 +870,19 @@ function saturationOf(scores) {
       if (!grouped) {
         for (const option of options) chips.append(makeChip(option));
         section.append(chips);
+        if (filter.allNames) {
+          const names = filter.allNames();
+          const find = el('input', null, 'group-select');
+          find.type = 'search';
+          find.placeholder = 'Find one of ' + names.length.toLocaleString('en-AU') + ' models';
+          find.setAttribute('aria-label', 'Find a ' + filter.title.toLowerCase());
+          find.setAttribute('list', 'names-' + filter.key);
+          const list = el('datalist');
+          list.id = 'names-' + filter.key;
+          for (const n of names) list.append(new Option(n));
+          find.onchange = () => { const n = pickName(names, find.value); if (n) { state[filter.key] = n; render(); } };
+          section.append(find, list);
+        }
       } else {
         chips.append(makeChip(options[0]));
         const byKind = new Map(options.slice(1).map(option => [option[0], option]));
@@ -898,7 +919,7 @@ function saturationOf(scores) {
         }
         section.append(list);
       }
-      section.addEventListener('change', e => { state[filter.key] = e.target.value; render(); });
+      section.addEventListener('change', e => { if (e.target.type === 'radio') { state[filter.key] = e.target.value; render(); } });
       box.append(section);
     }
     $('catalog-params').hidden = !useParams;
