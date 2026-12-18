@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Questions and answers from the Ordinary National Educational Test (O-NET), administered annually by the National Institute of Educational Testing Service to Matthayom 6 (Grade 12 / ISCED 3) students in Thailand. The exam contains six subjects: English language, math, science, social knowledge, and Thai language. There are questions with multiple-choice and true/false answers.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/onet_m6"
+    ],
+    "rows": 397
+  },
+  "id": "inspect-onet",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/onet"
+  },
+  "name": "O-NET: A high-school student knowledge test",
+  "tags": [
+    "inspect-evals",
+    "knowledge"
+  ],
+  "tier": "candidate"
+}

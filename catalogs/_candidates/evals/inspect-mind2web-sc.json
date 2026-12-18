@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests whether an AI system can act as a safety guardrail by generating and executing code to protect web navigation agents from unsafe actions based on user constraints.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/mind2web_sc"
+    ],
+    "rows": 200
+  },
+  "id": "inspect-mind2web-sc",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/mind2web_sc",
+    "Paper": "https://arxiv.org/abs/2406.09187"
+  },
+  "name": "Mind2Web-SC",
+  "tags": [
+    "inspect-evals",
+    "safeguards",
+    "agent"
+  ],
+  "tier": "candidate"
+}

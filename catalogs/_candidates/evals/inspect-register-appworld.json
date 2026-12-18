@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "AppWorld evaluates autonomous agents on 750 day-to-day digital tasks requiring iterative Python code generation against 457 APIs across 9 simulated apps. Tasks are split into test_normal (168) and test_challenge (417, includes unseen Amazon/Gmail APIs). Scoring uses programmatic state-based unit tests checking database diffs for goal completion (Task Goal Completion, TGC) and collateral damage avoidance, rather than reference-solution comparison.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/anirudhvenu/appworld-inspect",
+    "inspect_repo_commit": "880fbc47e73270576137b928fdb1ecab61529da1",
+    "inspect_repo_task": "src/appworld_inspect/appworld_inspect.py@appworld"
+  },
+  "id": "inspect-register-appworld",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/anirudhvenu/appworld-inspect",
+    "Paper": "https://arxiv.org/abs/2407.18901"
+  },
+  "name": "AppWorld Benchmark (Interactive Coding Agents over App APIs)",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

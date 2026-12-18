@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "This is an Inspect AI wrapper of the original PinchBench implementation. It does not contain its own dataset or scoring logic. The original implementation can be found at https://github.com/pinchbench/skill. Users provide a pinned checkout of the original repository, tested here at commit 819384ae830492365b8363fc26bc2602e73f216d, and the wrapper reports native PinchBench results through Inspect's scoring interface.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/zytoh0/pinch-wildclawbench-inspect",
+    "inspect_repo_commit": "25961ba22c55182e12f48fc03afbdc3ab52ccba0",
+    "inspect_repo_task": "src/pinchbench/pinchbench.py@pinchbench"
+  },
+  "id": "inspect-register-pinchbench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/zytoh0/pinch-wildclawbench-inspect"
+  },
+  "name": "PinchBench: Skill Composition for Coding Agents",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

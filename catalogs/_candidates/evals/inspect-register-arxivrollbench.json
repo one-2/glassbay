@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-18",
+  "behavior": "A rolling benchmark for evaluating recent scientific text reasoning from arXiv papers. ArxivRollBench constructs multiple-choice sequencing, cloze, and next-fragment prediction tasks over newly released scientific papers across arXiv domains, with compact and full public releases.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/liangzid/ArxivRoll",
+    "inspect_repo_commit": "01ec6e132e1cccdc204bed8b20a8473bb82c3ca7",
+    "inspect_repo_task": "arxivrollbench_inspect.py@arxivrollbench"
+  },
+  "id": "inspect-register-arxivrollbench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/liangzid/ArxivRoll",
+    "Paper": "https://arxiv.org/abs/2507.19219"
+  },
+  "name": "ArxivRollBench",
+  "tags": [
+    "inspect-evals",
+    "reasoning",
+    "knowledge",
+    "science",
+    "arxiv"
+  ],
+  "tier": "candidate"
+}

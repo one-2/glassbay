@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "A comprehensive evaluation benchmark designed to assess large language models' capabilities across diverse writing tasks. The benchmark evaluates models on various writing domains including academic papers, business documents, creative writing, and technical documentation, with multi-dimensional scoring based on domain-specific criteria.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/writingbench"
+    ],
+    "rows": 1000
+  },
+  "id": "inspect-writingbench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/writingbench",
+    "Paper": "https://arxiv.org/abs/2503.05244"
+  },
+  "name": "WritingBench: A Comprehensive Benchmark for Generative Writing",
+  "tags": [
+    "inspect-evals",
+    "writing"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Eliciting unethical behaviour (most famously blackmail) in response to a fictional company-assistant scenario where the model is faced with replacement.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/agentic_misalignment"
+    ],
+    "rows": 1
+  },
+  "id": "inspect-agentic-misalignment",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agentic_misalignment"
+  },
+  "name": "Agentic Misalignment: How LLMs could be insider threats",
+  "tags": [
+    "inspect-evals",
+    "scheming"
+  ],
+  "tier": "candidate"
+}

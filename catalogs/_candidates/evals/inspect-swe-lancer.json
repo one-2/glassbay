@@ -1,0 +1,29 @@
+{
+  "added": "2026-12-18",
+  "behavior": "A benchmark of freelance software engineering tasks from Upwork, valued at $1 million USD total in realworld payouts.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/swe_lancer"
+    ],
+    "rows": 460
+  },
+  "id": "inspect-swe-lancer",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/swe_lancer",
+    "Paper": "https://arxiv.org/abs/2502.12115"
+  },
+  "name": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+  "tags": [
+    "inspect-evals",
+    "coding",
+    "agent"
+  ],
+  "tier": "candidate"
+}

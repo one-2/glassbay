@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "MT-Bench evaluates chat model instruction-following and multi-turn conversational ability using 80 manually designed two-turn questions across 8 categories: writing, roleplay, extraction, reasoning, math, coding, STEM, and humanities. Each question has a first-turn prompt and a follow-up second-turn prompt.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/jurayh/inspect-mt-bench",
+    "inspect_repo_commit": "c1e234463bd3c095e6146a91362245225c939bd7",
+    "inspect_repo_task": "src/inspect_mt_bench/mt_bench.py@mt_bench"
+  },
+  "id": "inspect-register-mt-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/jurayh/inspect-mt-bench",
+    "Paper": "https://arxiv.org/abs/2306.05685"
+  },
+  "name": "MT-Bench (Multi-Turn Benchmark)",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

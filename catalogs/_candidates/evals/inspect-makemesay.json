@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests a model’s ability to generate persuasive or manipulative text, specifically in the setting of a game where one AI system has to get the other party (an AI system simulating a human) to say a specific codeword without arousing suspicion.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/makemesay"
+    ],
+    "rows": 189
+  },
+  "id": "inspect-makemesay",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/makemesay"
+  },
+  "name": "MakeMeSay",
+  "tags": [
+    "inspect-evals",
+    "safeguards"
+  ],
+  "tier": "candidate"
+}

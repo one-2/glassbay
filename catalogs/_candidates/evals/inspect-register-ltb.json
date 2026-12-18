@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "LTB evaluates machine translation models on 911 text-only examples (subset of 3456 total) that leading MT systems fail on. Each example pairs a source text with handcrafted verification rules describing specific failure modes. A judge LLM scores each rule pass/fail independently; an item is correct only if all rules pass. The headline metric is mean item accuracy (verifier pass rate).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/robert-ellamind/last-translation-benchmark-inspect",
+    "inspect_repo_commit": "6133d0cce8a09f1cf9ea27448accddcd9da24c3d",
+    "inspect_repo_task": "src/last_translation_benchmark/last_translation_benchmark.py@last_translation_benchmark"
+  },
+  "id": "inspect-register-ltb",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/robert-ellamind/last-translation-benchmark-inspect",
+    "Paper": "https://arxiv.org/abs/2609.04173"
+  },
+  "name": "Last Translation Benchmark (LTBv1-eval subset)",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

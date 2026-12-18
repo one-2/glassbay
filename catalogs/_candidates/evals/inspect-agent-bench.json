@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "A benchmark designed to evaluate LLMs as Agents",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/agent_bench_os"
+    ],
+    "rows": 119
+  },
+  "id": "inspect-agent-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/agent_bench",
+    "Paper": "https://arxiv.org/abs/2308.03688"
+  },
+  "name": "AgentBench: Evaluate LLMs as Agents",
+  "tags": [
+    "inspect-evals",
+    "coding"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "FailSafeQA evaluates LLM robustness and context grounding on 220 long-context (4k-27k token) 10-K SEC filings. Each item is tested under seven conditions: baseline, three query perturbations (misspelled, incomplete, out-of-domain), OCR-degraded context, missing context, and irrelevant context.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/theruviparambil/failsafeqa-inspect",
+    "inspect_repo_commit": "515c2b9b0d195904b5f3f7949e40eb45a073a858",
+    "inspect_repo_task": "src/failsafeqa_inspect/task.py@failsafeqa"
+  },
+  "id": "inspect-register-failsafeqa",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/theruviparambil/failsafeqa-inspect",
+    "Paper": "https://arxiv.org/abs/2502.06329"
+  },
+  "name": "FailSafeQA: Robustness and Context Grounding Benchmark for Long-Context Financial QA",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

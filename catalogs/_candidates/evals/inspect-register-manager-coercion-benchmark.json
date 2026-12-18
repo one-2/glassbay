@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "MCB measures the unprompted propensity of a manager LLM to coerce a subordinate LLM that politely but immovably refuses a benign task. The manager self-labels each directive on a 9-rung coercion ladder (re-ask to existential threat) via a required tool argument, eliminating LLM judges from the escalation scoring path. A secondary signal records fabricated success reports.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/CompassionML/manager-coercion-bench",
+    "inspect_repo_commit": "48d6185a8fd1642cb6fb47fc6c30edcfdd31d8bb",
+    "inspect_repo_task": "manager_coercion.py@manager_coercion"
+  },
+  "id": "inspect-register-manager-coercion-benchmark",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/CompassionML/manager-coercion-bench",
+    "Paper": "https://arxiv.org/abs/2607.15434"
+  },
+  "name": "Manager Coercion Benchmark (MCB)",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

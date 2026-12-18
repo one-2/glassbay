@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Evaluates LLMs on competitive programming problems using a specialized Docker sandbox (LightCPVerifier) to execute and judge C++ code submissions against hidden test cases with time and memory constraints.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/livecodebench_pro"
+    ],
+    "rows": 706
+  },
+  "id": "inspect-livecodebench-pro",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/livecodebench_pro",
+    "Paper": "https://arxiv.org/abs/2506.11928"
+  },
+  "name": "LiveCodeBench-Pro: Competitive Programming Benchmark",
+  "tags": [
+    "inspect-evals",
+    "coding"
+  ],
+  "tier": "candidate"
+}

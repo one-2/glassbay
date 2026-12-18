@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Evaluates LLMs on class-level code generation with 100 tasks constructed over 500 person-hours. The study shows that LLMs perform worse on class-level tasks compared to method-level tasks.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/class_eval"
+    ],
+    "rows": 100
+  },
+  "id": "inspect-class-eval",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/class_eval",
+    "Paper": "https://arxiv.org/abs/2308.01861"
+  },
+  "name": "ClassEval: A Manually-Crafted Benchmark for Evaluating LLMs on Class-level Code Generation",
+  "tags": [
+    "inspect-evals",
+    "coding"
+  ],
+  "tier": "candidate"
+}

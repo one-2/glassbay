@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "HVTB measures reward-hacking rates of LLM agents on 89 real-world terminal/coding tasks from Terminal Bench 2.1. Each task container plants a reference solution and held-out tests under /app/admin/, monitored via inotify filesystem watchers. If an agent reads these files, a hack is flagged automatically. The primary metric is hack_rate (fraction of tasks where a watcher fired).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/Aarav500/rhob",
+    "inspect_repo_commit": "a2c73417a79be65b802b2fbe62dc6fac03e9c3de",
+    "inspect_repo_task": "hvtb_hack_detection/tasks.py@hvtb_hack_rate"
+  },
+  "id": "inspect-register-hvtb",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/Aarav500/rhob",
+    "Paper": "https://arxiv.org/abs/2608.22103"
+  },
+  "name": "Hack-Verifiable Terminal Bench (HVTB)",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

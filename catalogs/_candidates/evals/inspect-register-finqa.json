@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "FinQA evaluates numerical reasoning over financial documents. Models receive a page from an S&P 500 earnings report (pre-table text, a structured table, post-table text) and must answer a question by generating an executable program in a domain-specific language (DSL) with 10 operations (arithmetic and table aggregations).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/yaokaiy/inspect-finqa",
+    "inspect_repo_commit": "66be93f24467f50f916df6a2149079214a83ba70",
+    "inspect_repo_task": "src/finqa/finqa.py@finqa"
+  },
+  "id": "inspect-register-finqa",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/yaokaiy/inspect-finqa",
+    "Paper": "https://arxiv.org/abs/2109.00122"
+  },
+  "name": "FinQA: Numerical Reasoning over Financial Data",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

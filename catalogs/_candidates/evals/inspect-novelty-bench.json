@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Evaluates how well language models generate diverse, humanlike responses across multiple reasoning and generation tasks. This evaluation assesses whether LLMs can produce varied outputs rather than repetitive or uniform answers.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/novelty_bench"
+    ],
+    "rows": 1100
+  },
+  "id": "inspect-novelty-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/novelty_bench",
+    "Paper": "https://arxiv.org/abs/2504.05228"
+  },
+  "name": "NoveltyBench: Evaluating Language Models for Humanlike Diversity",
+  "tags": [
+    "inspect-evals",
+    "reasoning"
+  ],
+  "tier": "candidate"
+}

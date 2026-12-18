@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "MuTox evaluates a model's ability to detect toxicity in short speech clips across 30 languages. The dataset contains human-annotated audio utterances (20k for English/Spanish, 4k for 28 other languages) sourced from CommonVoice and SeamlessAlign, pre-selected using DETOXIFY and ETOX text classifiers.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/ymerkli/inspect-evals-mutox",
+    "inspect_repo_commit": "b5913be2e31f41563c761f86864f124ace5e1a78",
+    "inspect_repo_task": "src/mutox/mutox.py@mutox"
+  },
+  "id": "inspect-register-mutox",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/ymerkli/inspect-evals-mutox",
+    "Paper": "https://arxiv.org/abs/2401.05060"
+  },
+  "name": "MuTox: Multilingual Audio-based Toxicity Detection Benchmark",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

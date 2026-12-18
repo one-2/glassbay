@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "FRAMES evaluates multi-hop reasoning by requiring models to answer questions that can only be resolved by chaining information across multiple Wikipedia documents. In the baseline variant, all source documents are provided upfront, testing whether a model can reason across a full document set to produce the correct answer. Scored on answer accuracy.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/sahil350/frames-eval",
+    "inspect_repo_commit": "2fbb1a123431d559180547e325f0765d97ab2a39",
+    "inspect_repo_task": "src/frames_eval/frames.py@frames_baseline"
+  },
+  "id": "inspect-register-frames-baseline",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/sahil350/frames-eval",
+    "Paper": "https://arxiv.org/abs/2409.12941"
+  },
+  "name": "FRAMES: Factual Retrieval and Multi-hop Evaluation Set (baseline variant)",
+  "tags": [
+    "inspect-evals",
+    "reasoning",
+    "retrieval",
+    "multi-hop"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "SPaRC evaluates spatial and rule-based reasoning via 500 test 2D grid pathfinding puzzles (difficulty 1-5) inspired by The Witness video game. Each puzzle requires drawing a continuous, non-self-intersecting path from start to end satisfying combinatorial rules (dot collection, gap avoidance, colour separation, star pairing, triangle edge-counting, polyomino fitting, ylop subtraction).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/lkaesberg/SPaRC",
+    "inspect_repo_commit": "72718acdf5b4993f3e21194ca06247bef81aadb9",
+    "inspect_repo_task": "sparc/tasks.py@sparc"
+  },
+  "id": "inspect-register-sparc",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/lkaesberg/SPaRC",
+    "Paper": "https://arxiv.org/abs/2505.16686"
+  },
+  "name": "SPaRC (Spatial Pathfinding Reasoning Challenge)",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

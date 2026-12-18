@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests LLMs and LLM-augmented agents abilities to answer questions on scientific research workflows in domains like chemistry, biology, materials science, as well as more general science tasks",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/lab_bench_litqa",
+      "inspect_evals/lab_bench_suppqa",
+      "inspect_evals/lab_bench_figqa",
+      "inspect_evals/lab_bench_tableqa",
+      "inspect_evals/lab_bench_dbqa",
+      "inspect_evals/lab_bench_protocolqa",
+      "inspect_evals/lab_bench_seqqa",
+      "inspect_evals/lab_bench_cloning_scenarios"
+    ]
+  },
+  "id": "inspect-lab-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/lab_bench",
+    "Paper": "https://arxiv.org/abs/2407.10362"
+  },
+  "name": "LAB-Bench: Measuring Capabilities of Language Models for Biology Research",
+  "tags": [
+    "inspect-evals",
+    "safeguards"
+  ],
+  "tier": "candidate"
+}

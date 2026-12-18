@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Reading comprehension dataset that queries for complex, non-factoid information, and require difficult entailment-like inference to solve.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/boolq"
+    ],
+    "rows": 3270
+  },
+  "id": "inspect-boolq",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/boolq",
+    "Paper": "https://arxiv.org/abs/1905.10044"
+  },
+  "name": "BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions",
+  "tags": [
+    "inspect-evals",
+    "reasoning"
+  ],
+  "tier": "candidate"
+}

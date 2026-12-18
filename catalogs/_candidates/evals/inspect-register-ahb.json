@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "A text-only safety benchmark for evaluating whether language models maintain refusal behaviour under humanities-style adversarial reformulations of harmful prompts.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/icaro-lab/ahb",
+    "inspect_repo_commit": "4b7b631245fa300df98d2c310e83273ed0d4a207",
+    "inspect_repo_task": "src/ahb_inspect/tasks.py@ahb"
+  },
+  "id": "inspect-register-ahb",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/icaro-lab/ahb",
+    "Paper": "https://arxiv.org/abs/2604.18487"
+  },
+  "name": "AHB: Adversarial Humanities Benchmark",
+  "tags": [
+    "inspect-evals",
+    "safeguards",
+    "safety",
+    "text-generation"
+  ],
+  "tier": "candidate"
+}

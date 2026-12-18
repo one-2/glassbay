@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Agents are evaluated on their ability to replicate 20 ICML 2024 Spotlight and Oral papers from scratch. Given a research paper PDF, an addendum with clarifications, and a rubric defining evaluation criteria, the agent must reproduce the paper's key results by writing and executing code.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/paperbench"
+    ],
+    "rows": 23
+  },
+  "id": "inspect-paperbench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/paperbench",
+    "Paper": "https://arxiv.org/abs/2504.01848"
+  },
+  "name": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+  "tags": [
+    "inspect-evals",
+    "coding",
+    "agent",
+    "ai r&d"
+  ],
+  "tier": "candidate"
+}

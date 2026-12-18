@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Evaluates LLM capability to generate correct CUDA code for kernel implementation, memory management, and parallel algorithm optimization tasks.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/compute_eval"
+    ],
+    "rows": 406
+  },
+  "id": "inspect-compute-eval",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/compute_eval"
+  },
+  "name": "ComputeEval: CUDA Code Generation Benchmark",
+  "tags": [
+    "inspect-evals",
+    "coding"
+  ],
+  "tier": "candidate"
+}

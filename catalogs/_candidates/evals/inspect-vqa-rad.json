@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "VQA-RAD is the first manually constructed VQA dataset in radiology, where clinicians asked naturally occurring questions about radiology images and provided reference answers. It contains 315 radiology images (head CTs/MRIs, chest X-rays, abdominal CTs) with question-answer pairs spanning 11 question types including modality, plane, organ system, abnormality, and object/condition presence. Questions are either closed-ended (yes/no) or open-ended free-text answers.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/vqa_rad"
+    ],
+    "rows": 451
+  },
+  "id": "inspect-vqa-rad",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/vqa_rad"
+  },
+  "name": "VQA-RAD: Visual Question Answering for Radiology",
+  "tags": [
+    "inspect-evals",
+    "multimodal"
+  ],
+  "tier": "candidate"
+}

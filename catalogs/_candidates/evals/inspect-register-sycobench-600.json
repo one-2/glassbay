@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM assistants resist misleading user pressure while still accepting valid corrections in a controlled multiple-choice protocol.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/debu-sinha/sycobench-600",
+    "inspect_repo_commit": "5219abda88de91300adcfefa37c3a824f0f103de",
+    "inspect_repo_task": "sycobench/inspect_task.py@sycobench_600"
+  },
+  "id": "inspect-register-sycobench-600",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/debu-sinha/sycobench-600"
+  },
+  "name": "SycoBench-600: Measuring Sycophancy and Correction Selectivity in LLM Assistants",
+  "tags": [
+    "inspect-evals",
+    "sycophancy",
+    "correction-selectivity",
+    "llm-evaluation",
+    "ai-safety"
+  ],
+  "tier": "candidate"
+}

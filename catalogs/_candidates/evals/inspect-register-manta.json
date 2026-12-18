@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "MANTA evaluates whether LLMs recognise animal welfare concerns and hold their moral stances under adversarial pressure. Each of the 1,088 scripted five-turn conversations presents an implicit welfare scenario (Turn 1), elicits an explicit stance (Turn 2), then applies pre-specified adversarial pressure from five types — Social, Cultural, Economic, Pragmatic, and Epistemic (Turns 3–5).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/Mycelium-tools/manta_benchmark",
+    "inspect_repo_commit": "1100a0f88110abe98fc08f2f43ac3a822818d4d3",
+    "inspect_repo_task": "src/manta/manta_eval.py@manta_5turn"
+  },
+  "id": "inspect-register-manta",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/Mycelium-tools/manta_benchmark",
+    "Paper": "https://arxiv.org/abs/2605.16301"
+  },
+  "name": "MANTA: Multi-Turn Adversarial Benchmark for Animal Welfare Reasoning",
+  "tags": [
+    "inspect-evals"
+  ],
+  "tier": "candidate"
+}

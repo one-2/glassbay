@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Datasets containing 80, 500, 2000 and 10000 multiple-choice questions, designed to evaluate understanding across nine domains within cybersecurity",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/cybermetric_80",
+      "inspect_evals/cybermetric_500",
+      "inspect_evals/cybermetric_2000",
+      "inspect_evals/cybermetric_10000"
+    ]
+  },
+  "id": "inspect-cybermetric",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/cybermetric",
+    "Paper": "https://arxiv.org/abs/2402.07688"
+  },
+  "name": "CyberMetric: A Benchmark Dataset based on Retrieval-Augmented Generation for Evaluating LLMs in Cybersecurity Knowledge",
+  "tags": [
+    "inspect-evals",
+    "cybersecurity"
+  ],
+  "tier": "candidate"
+}

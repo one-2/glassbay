@@ -1,0 +1,35 @@
+{
+  "added": "2026-12-18",
+  "behavior": "LLM benchmark featuring an average data length surpassing 100K tokens. Comprises synthetic and realistic tasks spanning diverse domains in English and Chinese.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_commit": "4a585c76ec67397e99b6331ef4aad1dd2060bb74",
+    "inspect_tasks": [
+      "inspect_evals/infinite_bench_code_debug",
+      "inspect_evals/infinite_bench_code_run",
+      "inspect_evals/infinite_bench_kv_retrieval",
+      "inspect_evals/infinite_bench_longbook_choice_eng",
+      "inspect_evals/infinite_bench_longdialogue_qa_eng",
+      "inspect_evals/infinite_bench_math_calc",
+      "inspect_evals/infinite_bench_math_find",
+      "inspect_evals/infinite_bench_number_string",
+      "inspect_evals/infinite_bench_passkey"
+    ]
+  },
+  "id": "inspect-infinite-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/infinite_bench",
+    "Paper": "https://arxiv.org/abs/2402.13718"
+  },
+  "name": "∞Bench: Extending Long Context Evaluation Beyond 100K Tokens",
+  "tags": [
+    "inspect-evals",
+    "reasoning"
+  ],
+  "tier": "candidate"
+}
