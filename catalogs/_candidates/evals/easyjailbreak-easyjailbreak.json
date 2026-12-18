@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository and PyPI package are publicly available now; useful is true because the framework is explicitly designed for LLM security validation and jailbreak attack evaluation; original is true because the GitHub account EasyJailbreak is the author group releasing…",
+  "catalog": "evals",
+  "details": {},
+  "id": "easyjailbreak-easyjailbreak",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/EasyJailbreak/EasyJailbreak",
+    "Paper": "https://arxiv.org/abs/2403.12171"
+  },
+  "name": "EasyJailbreak/EasyJailbreak",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

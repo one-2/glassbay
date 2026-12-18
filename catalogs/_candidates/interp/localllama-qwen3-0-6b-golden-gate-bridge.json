@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the steering vectors and code are publicly hosted on Hugging Face with immediate usage instructions; useful is true because the artefact is explicitly designed to steer a language model (Qwen3-0.6B) at inference time; original is true because the repository is hosted by…",
+  "catalog": "interp",
+  "details": {},
+  "id": "localllama-qwen3-0-6b-golden-gate-bridge",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/LocalLLaMA/Qwen3-0.6B-golden-gate-bridge"
+  },
+  "name": "LocalLLaMA/Qwen3-0.6B-golden-gate-bridge",
+  "source": {
+    "published": "2026-11-02"
+  },
+  "tags": [
+    "PTS Steering Vectors"
+  ],
+  "tier": "candidate"
+}

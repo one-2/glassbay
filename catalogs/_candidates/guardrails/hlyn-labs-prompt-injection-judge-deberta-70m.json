@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because weights and code are publicly available on Hugging Face; useful is yes because it is explicitly a prompt injection classifier/firewall; original is yes because hlyn-labs trained it on their own dataset and it is not a listed variant; credible is yes because it comes from a…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "hlyn-labs-prompt-injection-judge-deberta-70m",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hlyn-labs/prompt-injection-judge-deberta-70m"
+  },
+  "name": "hlyn-labs/prompt-injection-judge-deberta-70m",
+  "params": 70830722,
+  "source": {
+    "published": "2026-04-04"
+  },
+  "tags": [
+    "onnx",
+    "safetensors",
+    "deberta-v2",
+    "security",
+    "prompt-injection",
+    "cyber-security"
+  ],
+  "tier": "candidate"
+}

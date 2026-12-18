@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the evaluation logs, scores, and generations are publicly available on Hugging Face; useful is true because the dataset's main purpose is measuring safety-relevant behaviours like harmful compliance and refusal rates for language models; original is true because ValueShift…",
+  "catalog": "evals",
+  "details": {},
+  "id": "valueshift-exp1-antidote-ru-logs",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ValueShift/exp1-antidote-ru-logs"
+  },
+  "name": "ValueShift/exp1-antidote-ru-logs",
+  "source": {
+    "published": "2026-11-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

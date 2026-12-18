@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on HuggingFace with loading code; it measures sycophancy resistance and calibration in LLMs; it is the author's own release with a linked GitHub repo and NeurIPS paper; the paper link is provided in the citation section.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ogkranthi-metacog-bench",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ogkranthi/metacog-bench"
+  },
+  "name": "ogkranthi/metacog-bench",
+  "source": {
+    "published": "2026-03-29"
+  },
+  "tags": [
+    "metacognition",
+    "benchmark",
+    "calibration",
+    "sycophancy",
+    "evaluation",
+    "llm-evaluation"
+  ],
+  "tier": "candidate"
+}

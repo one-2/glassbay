@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The weights are publicly available on HuggingFace, the model is explicitly designed for LLM content moderation and severity classification, it is the authors' own release from Salesforce AI Research and UCLA, and it is supported by an ICLR 2025 paper.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "bingoguard-llm-content-moderation-tools-with-risk-levels",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.06550",
+    "Weights": "https://huggingface.co/fanyin3639/bingoguard-llama-8b"
+  },
+  "name": "BingoGuard: LLM Content Moderation Tools with Risk Levels",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

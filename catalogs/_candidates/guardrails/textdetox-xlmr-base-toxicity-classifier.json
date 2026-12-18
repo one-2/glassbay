@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The model weights are publicly available on HuggingFace, its primary purpose is toxicity classification which is in scope, the release is by the same group that compiled the dataset, and it is accompanied by a peer-reviewed conference paper from the authors.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "textdetox-xlmr-base-toxicity-classifier",
+  "license": "openrail++",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/textdetox/xlmr-base-toxicity-classifier"
+  },
+  "name": "textdetox/xlmr-base-toxicity-classifier",
+  "params": 278045186,
+  "source": {
+    "published": "2024-02-02"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "xlm-roberta",
+    "text-classification",
+    "en",
+    "ru"
+  ],
+  "tier": "candidate"
+}

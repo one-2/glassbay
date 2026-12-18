@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and code are publicly available on Hugging Face; useful is true because its main purpose is detecting prompt injection attacks; original is true because it is a direct release by ProtectAI, the same group as the owner; credible is true because it comes from a named…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "protectai-deberta-v3-small-prompt-injection-v2",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/protectai/deberta-v3-small-prompt-injection-v2"
+  },
+  "name": "protectai/deberta-v3-small-prompt-injection-v2",
+  "params": 141896450,
+  "source": {
+    "published": "2024-04-25"
+  },
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

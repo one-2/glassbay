@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository with code and data is publicly accessible; useful is true because it provides a harness and dataset to evaluate LLM defenses against adversarial attacks and jailbreaks; original is true because the repository is authored by the paper's creators and is…",
+  "catalog": "evals",
+  "details": {},
+  "id": "linlt-leon-self-eval",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Linlt-leon/self-eval",
+    "Paper": "https://arxiv.org/abs/2407.03234"
+  },
+  "name": "Linlt-leon/self-eval",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

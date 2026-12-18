@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable because weights are publicly available on HuggingFace; useful because it is explicitly a prompt-injection and jailbreak detector; original because Privoid-ai released it as their own guardrail model; credible because it comes from the named organisation Privoid-ai without requiring a paper.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "privoid-ai-privoid-guard-qwen3-5-0-8b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Privoid-ai/Privoid-Guard-Qwen3.5-0.8B"
+  },
+  "name": "Privoid-ai/Privoid-Guard-Qwen3.5-0.8B",
+  "source": {
+    "published": "2026-11-04"
+  },
+  "tags": [
+    "Privoid Trust & Safety"
+  ],
+  "tier": "candidate"
+}

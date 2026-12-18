@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the paper and Hugging Face links indicate public release of weights, data, and code; useful is true because the release includes safety and jailbreak benchmark evaluations for healthcare LLMs; original is true because the authors describe their own release and repository…",
+  "catalog": "evals",
+  "details": {},
+  "id": "the-aloe-family-recipe-for-open-and-specialized-healthcare-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.04388"
+  },
+  "name": "The Aloe Family recipe for open and specialized healthcare LLMs",
+  "source": {
+    "published": "2026-05-11"
+  },
+  "tags": [
+    "jailbreak benchmark"
+  ],
+  "tier": "candidate"
+}

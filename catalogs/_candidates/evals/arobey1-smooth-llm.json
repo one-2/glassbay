@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and code are publicly available on GitHub and arXiv (usable). It provides adversarial suffixes and a defence framework to measure LLM robustness against jailbreaking attacks, fitting the safety benchmark scope (useful). The authors explicitly state it is their own official source…",
+  "catalog": "evals",
+  "details": {},
+  "id": "arobey1-smooth-llm",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/arobey1/smooth-llm",
+    "Paper": "https://arxiv.org/abs/2310.03684"
+  },
+  "name": "arobey1/smooth-llm",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

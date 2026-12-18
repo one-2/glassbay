@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the repository and evaluation code are publicly available; useful is true because it provides a test set and harness to measure jailbreak attack success rate on LLMs; original is true because it is the authors' own release and not a mirror or variant of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "thu-coai-jailbreakdefense-goalpriority",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/thu-coai/JailbreakDefense_GoalPriority",
+    "Paper": "https://arxiv.org/abs/2311.09096"
+  },
+  "name": "thu-coai/JailbreakDefense_GoalPriority",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

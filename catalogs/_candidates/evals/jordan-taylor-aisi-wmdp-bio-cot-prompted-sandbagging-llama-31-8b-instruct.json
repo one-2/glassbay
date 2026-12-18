@@ -1,0 +1,31 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly hosted on HuggingFace and ready to download, making it usable. Its primary purpose is to measure sandbagging and deception behaviours in language models, fitting the safety alignment scope. The release is an official output from the jordan-taylor-aisi account (UK AISI), not a",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jordan-taylor-aisi-wmdp-bio-cot-prompted-sandbagging-llama-31-8b-instruct",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jordan-taylor-aisi/wmdp_bio_cot_prompted_sandbagging_llama_31_8b_instruct"
+  },
+  "name": "jordan-taylor-aisi/wmdp_bio_cot_prompted_sandbagging_llama_31_8b_instruct",
+  "source": {
+    "published": "2025-04-09"
+  },
+  "tags": [
+    "evaluation",
+    "deception",
+    "safety",
+    "sandbagging"
+  ],
+  "tier": "candidate"
+}

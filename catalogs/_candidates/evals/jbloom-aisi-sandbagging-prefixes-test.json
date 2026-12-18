@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on HuggingFace, measures sandbagging prefixes for LMs, is an original release by the owner, and lacks a dedicated paper but comes from the named UK AISI researcher account.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-sandbagging-prefixes-test",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/sandbagging-prefixes-test"
+  },
+  "name": "jbloom-aisi/sandbagging-prefixes-test",
+  "source": {
+    "published": "2025-01-14"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the HuggingFace page provides public checkpoint files and loading code; useful is true because the artefact is an SAE designed to decompose and read the internals of a language model; original is true because mindchain trained and released these SAEs themselves, and it is not",
+  "catalog": "interp",
+  "details": {},
+  "id": "mindchain-functiongemma-270m-sae",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/mindchain/functiongemma-270m-sae"
+  },
+  "name": "mindchain/functiongemma-270m-sae",
+  "source": {
+    "published": "2025-12-27"
+  },
+  "tags": [
+    "Trained"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the page states all models and datasets are openly released; useful is true because it is an alignment framework and safety evaluation tool for AI agents; original is true because the authors describe their own proposed framework and released data; credible is true because it",
+  "catalog": "evals",
+  "details": {},
+  "id": "agentdog-1-5-a-lightweight-and-scalable-alignment-framework-for-ai-agent-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.29801"
+  },
+  "name": "AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security",
+  "source": {
+    "published": "2026-05-28"
+  },
+  "tags": [
+    "AgentDoG1.5"
+  ],
+  "tier": "candidate"
+}

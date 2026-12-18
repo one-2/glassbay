@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly hosted on HuggingFace with load code; useful is true because it provides labelled safety/bias/sycophancy rollouts for scoring or evaluating language models; original is true because it is a new compilation by the author, not a mirror or subset of a…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "ceselder-concept-cot-corpus-mini",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ceselder/concept-cot-corpus-mini"
+  },
+  "name": "ceselder/concept-cot-corpus-mini",
+  "source": {
+    "published": "2026-02-23"
+  },
+  "tags": [
+    "cot-oracle",
+    "chain-of-thought",
+    "safety",
+    "bias",
+    "sycophancy",
+    "concept-labeled"
+  ],
+  "tier": "candidate"
+}
