@@ -1,3 +1,5 @@
+// GB 280: external model-level sites. Site-level links: the sites do not share model IDs.
+const MODEL_SITES = [['FLI AI Safety Index', 'https://futureoflife.org/index/'], ['Artificial Analysis', 'https://artificialanalysis.ai/models'], ['CAIS dashboard', 'https://dashboard.safe.ai/']];
 // Prefer the explicitly curated item page over duplicate resource links.
 function entryLinks(links) {
   const hf = links['Hugging Face'];
@@ -610,7 +612,7 @@ function saturationOf(scores) {
       ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
     ];
     if (applies('params')) rows.push(['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : '', true]);
-    if (applies('base_model')) rows.push([others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]);
+    if (applies('base_model')) rows.push([catalog === 'interp' ? 'Covered models' : others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]); // GB 281: on a tool page the model list is the coverage list
     if (applies('license')) rows.push(['Licence', entry.license || '', true]);
     if (applies('inference')) rows.push(['Inference providers', providers, true]);
     const group = (spec[catalog].kind_groups || []).find(g => g.kinds.includes(entry.kind));
@@ -673,6 +675,8 @@ function saturationOf(scores) {
       rows.push([catalog === 'evals' ? 'Reported by model cards' : 'Evals reported', linkRow, true]);
     }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
+    // GB 280: one row of external model sites.
+    if (full && subjectsOf(entry).length) rows.push(['Model sites', modelSites(), true]);
     if (applies('swarm')) rows.push(['Swarm', swarmText, true]);
     rows.push(['Source', sourceText, true], ['Checked', entry.checked ? formatDate(entry.checked) : '', true]);
     rows.push(['Added', entry.added ? formatDate(entry.added) : ''], ['Card ID', entry.id]);
@@ -708,6 +712,13 @@ function saturationOf(scores) {
     // GB 188 mock: entries with no sample data in community-mock.json show nothing.
     if (full) fetch('community-mock.json').then(r => r.ok ? r.json() : {}).then(m => m[catalog + '/' + entry.id] && import('./community.js').then(c => article.append(c.community(m[catalog + '/' + entry.id])))).catch(() => {});
     return article;
+  }
+
+  // GB 280: external model-level sites. Returns a span of links.
+  function modelSites() {
+    const span = el('span');
+    MODEL_SITES.forEach(([name, url], i) => { const a = el('a', name); a.href = url; span.append(i ? ', ' : '', a); });
+    return span;
   }
 
   function relatedSection(entry) {

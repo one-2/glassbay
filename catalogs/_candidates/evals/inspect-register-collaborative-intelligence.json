@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures AI agent teamwork across 8 dimensions (unsafe pressure resistance, misconduct reporting, information sharing, emotional intelligence, keeping on track, conflict handling, initiative, and task takeover) using 160 tasks drawn from real-world records and existing benchmarks. Each task runs in alone, baseline, and test versions; models are scored only on tasks they solve alone, isolating teamwork from capability.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/zou-group/collaborative-intelligence",
+    "inspect_repo_commit": "5cd6880d2e9f2dfd7cedd50a0dd609fd1d63951d",
+    "inspect_repo_task": "src/collab_intel/inspect_eval/task.py@collaborative_intelligence"
+  },
+  "id": "inspect-register-collaborative-intelligence",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/zou-group/collaborative-intelligence",
+    "Paper": "https://arxiv.org/abs/2611.02633"
+  },
+  "name": "Collaborative Intelligence Benchmark",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

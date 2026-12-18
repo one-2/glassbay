@@ -806,7 +806,7 @@ class SharedHeader(unittest.TestCase):
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
-            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) if n.endswith(".html")))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) + tuple(build.labs.pages(build.entries())) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
                 m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
@@ -1046,6 +1046,19 @@ class WhatsNew(unittest.TestCase):
         small = build.whatsnew_body({"evals": bulk[:build.BULK_DAY]}, spec)  # at the limit: a plain count
         self.assertIn(f"<li>2026-01-02: {build.BULK_DAY:,}</li>", small)
         self.assertNotIn("bulk import", build.whatsnew_body({}, spec))  # zero changes
+
+    def test_digest(self):
+        import build
+        spec = {"evals": {"title": "Evals"}}
+        self.assertEqual(build.digest_body([], spec), "")  # empty input and zero changes
+        mk = lambda i, d: {**self.entry, "id": i, "added": d, "checked": None}
+        body = build.digest_body(build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12"), mk("c", "2026-12-11"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]}), spec)
+        for expect in ("Day (from 2026-12-18): ", "Week (from 2026-12-12): ", "Month (from 2026-11-19): "):
+            self.assertIn(expect, body)
+        self.assertEqual([x.split("</a> ")[1].split("<")[0] for x in body.split("<li>")[1:]], ["1", "2", "4"])  # window edges
+        self.assertIn("Demo.", body)
+        odd = build.digest_body([{"date": "2026-12-18", "kind": "added", "catalog": "evals", "id": "x", "name": "<b>", "source": None}], {"evals": {"title": "<Tag> & Co"}})
+        self.assertIn("&lt;Tag&gt; &amp; Co", odd)  # special tokens in text
 
     def test_built_site(self):
         import build
