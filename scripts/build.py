@@ -413,7 +413,7 @@ def build(out=ROOT / "_site"):
                                                   ensure_ascii=False, separators=(",", ":")))
     write_data(out, shown, scores, SPEC["catalogs"], {c: g for c, g in unchecked.items() if c in shown})
     (out / "data" / "evalcards.json").write_text(json.dumps(eval_cards(shown), ensure_ascii=False, separators=(",", ":")))
-    (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF), ensure_ascii=False, separators=(",", ":")))
+    (out / "data" / "map.json").write_text(json.dumps(build_map(shown, SPEC["catalogs"], PAGE_OF, {c: g for c, g in unchecked.items() if c in shown}), ensure_ascii=False, separators=(",", ":")))
     shutil.copy(ROOT / "catalogs/spec.json", out / "catalogs-spec.json")
     write_feeds(out, shown)
     hf_cards.write(shown, scores, out)
