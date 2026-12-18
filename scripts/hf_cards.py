@@ -95,6 +95,8 @@ def body(entry, records):
         parts += ["## Citation", "**BibTeX:**", "```bibtex\n" + source["citation"] + "\n```"]
     authors = source.get("authors")
     parts += ["## Model Card Authors", "GlassBay catalogue entry. Source authors: " + (", ".join(authors) if authors else NOT_RECORDED) + "."]
+    if source.get("evaluator_model"):  # GB 246
+        parts.append(f"Evaluator: {source['evaluator_model']} (written by a model, not checked by a person).")
     return "\n\n".join(parts) + "\n"
 
 

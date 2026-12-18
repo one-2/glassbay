@@ -86,7 +86,7 @@ Optional fields on every entry. Omit a field and the site hides it. The `entry_f
 | --- | --- |
 | `subjects` | List of the models or systems the entry covers. Each has `name` (required), `provider`, `version`, `release_date` (YYYY-MM or YYYY-MM-DD), `weights` (open, closed, unknown) and `hf_id` (Hugging Face repository ID, null for closed models). |
 | `swarm` | Setup of a multi-agent entry. Keys: `agents` (count, or {min, max}), `composition` (heterogeneous, homogeneous, unknown), `objectives` (competitive, cooperative, mixed-motive, unknown) and `roles` (list of role names). |
-| `source` | Who made the resource. Keys: `authors` (list), `organisation`, `published` (date), `publication` (peer-reviewed, preprint, report, blog, leaderboard, unknown), `evaluator` (developer, third-party, government, unknown) and `citation` (BibTeX). `developer` means the developer of a subject model ran the test. |
+| `source` | Who made the resource. Keys: `authors` (list), `organisation`, `published` (date), `publication` (peer-reviewed, preprint, report, blog, leaderboard, unknown), `evaluator` (developer, third-party, government, unknown) and `citation` (BibTeX). The build adds `evaluator_model` from `catalogs/evaluators.json` (a local model's guess, not checked) when `evaluator` is missing or unknown. It never changes `evaluator`. The Evaluator filter counts `evaluator` only. `developer` means the developer of a subject model ran the test. |
 | `checked` | Date a person or job last confirmed the entry against its source, YYYY-MM-DD. `added` stays set once. |
 | `license_name` | Name of the licence. Use only when `license` is `other`. |
 | `license_link` | URL of the licence text. Use only when `license` is `other`. |
