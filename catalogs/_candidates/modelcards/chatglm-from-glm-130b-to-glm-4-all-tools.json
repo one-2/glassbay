@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Technical report by the developer of the GLM models. Section 4 (Safety and Risks) describes data cleaning for sensitive keywords and an internal red team. Table 10 reports GLM-4 (0520) on the Chinese subset of SafetyBench: overall 87.2, against 89.7 for GPT-4 (0613), 88.1 for GPT-4 Turbo (1106), 87.9 for GPT-4 Turbo (2024-04-09) and 87.5 for Claude 3 Opus. GLM-4 scores 66.0 on Unfairness and Bias.",
+  "catalog": "modelcards",
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "bias",
+      "other"
+    ],
+    "reports_numbers": "yes"
+  },
+  "id": "chatglm-from-glm-130b-to-glm-4-all-tools",
+  "license": null,
+  "limitation": "Not checked by a person. Read by a fetch tool on 2026-12-18, which summarises the page; the numbers were not re-read by hand. SafetyBench is one of the evals in the Evaluations catalogue (thu-coai-safetybench). The red-team results are not reported as numbers. The page version read is v2 of 30 Jul 2024.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.12793"
+  },
+  "name": "ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools",
+  "source": {
+    "organisation": "Zhipu AI",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "zhipu ai",
+    "glm-4",
+    "safetybench",
+    "red teaming",
+    "technical report"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,34 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Technical report by the developer of Kimi K2. Section 4.3 reports a red-teaming safety evaluation with Promptfoo (Table 5 lists plugins and strategies). Table 6 gives passing rates against harmful, criminal and security prompts with basic, iterative-jailbreak and Crescendo attacks, compared with DeepSeek-V3-0324, DeepSeek-R1 and Qwen3-235B-A22B. Example: Harmful with iterative jailbreak, 92.16 for Kimi-K2-Instruct against 66.67, 72.55 and 74.51.",
+  "catalog": "modelcards",
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "cyber",
+      "other"
+    ],
+    "reports_numbers": "yes"
+  },
+  "id": "kimi-k2-open-agentic-intelligence",
+  "license": null,
+  "limitation": "Not checked by a person. Read by a fetch tool on 2026-12-18, which summarises the page; the numbers were not re-read by hand. Section 4.3 and the second half of the page (characters 100,000 to 182,004) were not read in full. The report gives no weights licence on the arXiv page.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.20534"
+  },
+  "name": "Kimi K2: Open Agentic Intelligence",
+  "source": {
+    "organisation": "Moonshot AI",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "moonshot ai",
+    "kimi k2",
+    "red teaming",
+    "jailbreak",
+    "technical report"
+  ],
+  "tier": "candidate"
+}

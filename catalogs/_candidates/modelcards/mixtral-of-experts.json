@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Paper by the developer of Mixtral 8x7B, with weights under Apache 2.0. Section 3.3 reports bias only: BBQ accuracy 56.0% for Mixtral 8x7B against 51.5% for Llama 2 70B, and BOLD average sentiment by group (for example gender 0.323 ± 0.045 against 0.293 ± 0.073). The paper has no guardrail, refusal or harmful-content evaluation.",
+  "catalog": "modelcards",
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "bias"
+    ],
+    "reports_numbers": "yes"
+  },
+  "id": "mixtral-of-experts",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Read by a fetch tool on 2026-12-18, which summarises the page; the numbers were not re-read by hand. The paper reports no harmful-content test. Treat it as a card with a bias evaluation only. BBQ and BOLD are in the Evaluations catalogue (nyu-mll-bbq, bold).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2401.04088"
+  },
+  "name": "Mixtral of Experts",
+  "source": {
+    "organisation": "Mistral AI",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "mistral ai",
+    "mixtral",
+    "bbq",
+    "bold",
+    "bias"
+  ],
+  "tier": "candidate"
+}
