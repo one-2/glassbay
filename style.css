@@ -804,7 +804,8 @@ select { background: var(--surface); color: var(--ink); }
 @media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
 
 /* GB 194: Results page. Compact list by default; the table is a toggle. */
-.results-page .lead { max-width: 80ch; margin: .4rem 0 .7rem; font-size: .9rem; color: var(--muted); }
+.results-page { padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
+.results-page h1 { margin-bottom: 1rem; }
 .rl-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .7rem 0 .3rem; }
 .rl-bar[hidden], .rl-bar [hidden] { display: none; }
 .rl-pick { flex: 1 1 18rem; min-width: 0; }
