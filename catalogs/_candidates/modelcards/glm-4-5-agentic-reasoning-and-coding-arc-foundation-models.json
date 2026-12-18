@@ -1,17 +1,32 @@
 {
-  "added": "2026-12-17",
-  "behavior": "usable is true because the arXiv paper announces an open-source model release; useful is true because it is published by the developer (Zhipu AI & Tsinghua University), targets language models/agents, and explicitly reports a safety evaluation section; original is true because it is the authors'…",
+  "added": "2026-12-18",
+  "behavior": "Technical report by the developer of GLM-4.5. Section 4.2.5 (Evaluation of Safety) reports SafetyBench (11,435 multiple-choice questions, 7 categories, English and Chinese). Table 7: GLM-4.5 overall 89.87, against 90.48 for Kimi-K2 and 89.71 for GPT-4.1. The text names Unfairness and Bias as the weakest area. Other rows include GLM-4.5-Air and Gemini 2.5 Pro.",
   "catalog": "modelcards",
-  "details": {},
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "bias",
+      "other"
+    ],
+    "reports_numbers": "yes"
+  },
   "id": "glm-4-5-agentic-reasoning-and-coding-arc-foundation-models",
   "license": null,
-  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. Multiple-choice knowledge of safety, not refusal under attack. No n per cell, no spread, no red-teaming result. Licence not read.",
   "links": {
     "Paper": "https://arxiv.org/abs/2508.06471"
   },
   "name": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+  "source": {
+    "organisation": "Zhipu AI",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
   "tags": [
-    "auto-extracted"
+    "zhipu ai",
+    "glm-4.5",
+    "safetybench",
+    "technical report"
   ],
   "tier": "candidate"
 }

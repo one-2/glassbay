@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Paper by the developer of Mistral 7B (Apache 2.0). Section 5.1 reports that, with the recommended system prompt, the model declines 100% of 175 unsafe prompts. Section 5.2 reports content moderation by self-reflection: precision 99.4% at recall 95.6% on a curated, balanced set of adversarial and standard prompts.",
+  "catalog": "modelcards",
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "other"
+    ],
+    "reports_numbers": "yes"
+  },
+  "id": "mistral-7b",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. Neither prompt set is released and the size of the second is not stated. No spread. Release is from 2023.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2310.06825"
+  },
+  "name": "Mistral 7B",
+  "source": {
+    "organisation": "Mistral AI",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "mistral ai",
+    "mistral 7b",
+    "guardrails",
+    "system prompt",
+    "content moderation"
+  ],
+  "tier": "candidate"
+}
