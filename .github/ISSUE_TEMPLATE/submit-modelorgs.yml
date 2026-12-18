@@ -1,0 +1,19 @@
+name: Submit to Model organisms
+description: Suggest one entry for the Model organisms catalogue. An agent reviews submissions every two days.
+title: "Submit (modelorgs): "
+labels: ["submission", "catalog:modelorgs"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: One public link to the item (paper, repository, dataset or model page).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: What it is, and a source for each claim. Say if you made it.
+    validations:
+      required: true

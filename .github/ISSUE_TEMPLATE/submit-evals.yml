@@ -1,0 +1,19 @@
+name: Submit to Evaluations
+description: Suggest one entry for the Evaluations catalogue. An agent reviews submissions every two days.
+title: "Submit (evals): "
+labels: ["submission", "catalog:evals"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: One public link to the item (paper, repository, dataset or model page).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: What it is, and a source for each claim. Say if you made it.
+    validations:
+      required: true
