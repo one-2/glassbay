@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the repo publicly hosts the steering vectors, code, and eval datasets; useful is true because it provides a safety steering intervention and benchmark metrics (ASR, over-refusal) for multilingual LLM safety; original is true because the author explicitly releases their own…",
+  "catalog": "evals",
+  "details": {},
+  "id": "saiharig-tiny-aya-global-refusal-steering",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/saiharig/tiny-aya-global-refusal-steering"
+  },
+  "name": "saiharig/tiny-aya-global-refusal-steering",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

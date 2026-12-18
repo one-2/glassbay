@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on HuggingFace, explicitly designed for measuring sycophancy in language models, uploaded by the account itself without indicating it is a mirror or variant of a listed entry, and while it lacks a formal paper, the uploader is a named HuggingFace…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "haveanidia-sycophancy-dataset",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/haveanidia/sycophancy-dataset"
+  },
+  "name": "haveanidia/sycophancy-dataset",
+  "source": {
+    "published": "2026-12-10"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

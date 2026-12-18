@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable: weights are publicly available on Hugging Face. Useful: designed as a text classifier to detect and block unsafe/illegal content for LLM inputs. Original: the page describes NemoraAi's own fine-tune release, not a mirror or copy. Credible: the release comes from the named organisation…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "nemoraai-modernbert-chat-moderation-x-v2",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/NemoraAi/modernbert-chat-moderation-X-V2"
+  },
+  "name": "NemoraAi/modernbert-chat-moderation-X-V2",
+  "params": 149606402,
+  "source": {
+    "published": "2024-12-23"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "generated_from_trainer",
+    "text-embeddings-inference"
+  ],
+  "tier": "candidate"
+}

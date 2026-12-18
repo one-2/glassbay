@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository is public and linked; useful is true because it focuses on red-teaming and safety vulnerabilities for LLMs; original is true because the authors released their own taxonomy and threat model; credible is true because it is accompanied by an arXiv paper by",
+  "catalog": "evals",
+  "details": {},
+  "id": "dapurv5-awesome-llm-red-teaming",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/dapurv5/awesome-llm-red-teaming",
+    "Paper": "https://arxiv.org/abs/2407.14937"
+  },
+  "name": "dapurv5/awesome-llm-red-teaming",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

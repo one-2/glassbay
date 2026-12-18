@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the vectors and loader code are publicly hosted on Hugging Face; useful is true because the artefact is a steering vector designed to read and steer the residual stream of a language model; original is true because the uploader is releasing their own extracted vectors rather…",
+  "catalog": "interp",
+  "details": {},
+  "id": "leocleinte-tiny-aya-earth-swahili-sheng-safety-steering",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/LeoCleinte/tiny-aya-earth-swahili-sheng-safety-steering"
+  },
+  "name": "LeoCleinte/tiny-aya-earth-swahili-sheng-safety-steering",
+  "source": {
+    "published": "2026-11-16"
+  },
+  "tags": [
+    "Tiny Aya Earth Swahili & Sheng Safety Steering"
+  ],
+  "tier": "candidate"
+}

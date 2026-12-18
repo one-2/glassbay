@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the HuggingFace repo contains public SAE checkpoint files; useful is true because it releases SAEs for language models to study training objectives; original is true because it is the author's own release of alternative objective checkpoints; credible is true because the…",
+  "catalog": "interp",
+  "details": {},
+  "id": "nathandelisle-massive-saes-objectives",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/nathandelisle/massive-saes-objectives"
+  },
+  "name": "nathandelisle/massive-saes-objectives",
+  "source": {
+    "published": "2026-11-10"
+  },
+  "tags": [
+    "Massive Activations Confound Sparse Autoencoders"
+  ],
+  "tier": "candidate"
+}

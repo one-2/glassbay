@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and code are publicly available and ready to run (usable). Its main purpose is to generate jailbreak triggers to test LLM safety vulnerabilities, making it a safety-focused benchmark for researchers (useful). The code is the official implementation by the paper's authors, not a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "qroa-qroa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/qroa/qroa",
+    "Paper": "https://arxiv.org/abs/2406.02044"
+  },
+  "name": "qroa/qroa",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

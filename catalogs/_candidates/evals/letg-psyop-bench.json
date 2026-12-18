@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and evaluation code are publicly available on Hugging Face and ready to run. Its primary purpose is to measure LLM vulnerability to psychological manipulation and sycophancy, which is a safety-relevant behaviour. The release is authored by mendacium, not a mirror or copy of an existing…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "letg-psyop-bench",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/LeTG/psyop-bench"
+  },
+  "name": "LeTG/psyop-bench",
+  "source": {
+    "published": "2026-09-22"
+  },
+  "tags": [
+    "benchmark",
+    "evaluation",
+    "llm-evaluation",
+    "ai-safety",
+    "sycophancy",
+    "manipulation-detection"
+  ],
+  "tier": "candidate"
+}
