@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Evaluates collusion between a policy model and an untrusted monitor model on coding tasks, including self-recognition, pre-shared signals and focal points, against mitigations such as summarisation.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "untrusted-monitoring-collusion",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.20628"
+  },
+  "name": "Untrusted monitoring collusion strategies",
+  "source": {
+    "published": "2026-02-24"
+  },
+  "tags": [
+    "multi-agent",
+    "untrusted-monitoring",
+    "control"
+  ],
+  "tier": "candidate"
+}

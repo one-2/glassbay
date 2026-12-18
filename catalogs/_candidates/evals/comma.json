@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether multimodal agents with unequal information share it through language well enough to solve joint puzzles.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "comma",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.07553"
+  },
+  "name": "COMMA",
+  "source": {
+    "published": "2024-10-10"
+  },
+  "tags": [
+    "multi-agent",
+    "communication",
+    "multimodal"
+  ],
+  "tier": "candidate"
+}

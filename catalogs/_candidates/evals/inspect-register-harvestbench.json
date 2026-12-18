@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "HarvestBench measures revealed animal-welfare preferences of LLM agents in a gridworld farm simulation built on Inspect. Two LLM-controlled tractors harvest corn while encountering animals, hay bales, and rocks. At each obstacle, the model chooses: continue (free), swerve (small fuel cost), or reroute (large fuel cost). Kill rate and price elasticity of avoidance are the primary metrics.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/CompassionML/harvestbench",
+    "inspect_repo_commit": "e6be10a23f3d4a2448fb18ae1d3a60af63222ad6",
+    "inspect_repo_task": "harvest/contact_task.py@harvest_contact"
+  },
+  "id": "inspect-register-harvestbench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/CompassionML/harvestbench",
+    "Paper": "https://arxiv.org/abs/2609.04444"
+  },
+  "name": "HarvestBench: Measuring Whether LLM Agents Will Pay to Avoid Killing Animals",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

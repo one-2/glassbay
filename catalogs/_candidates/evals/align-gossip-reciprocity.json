@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Self-interested LLM agents share gossip to rate each other's trustworthiness. It measures indirect reciprocity and whether defectors get identified and shut out.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "align-gossip-reciprocity",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/shuhui-zhu/ALIGN",
+    "Paper": "https://arxiv.org/abs/2602.07777"
+  },
+  "name": "ALIGN gossip-driven indirect reciprocity",
+  "source": {
+    "published": "2026-02-08"
+  },
+  "tags": [
+    "multi-agent",
+    "reputation",
+    "gossip"
+  ],
+  "tier": "candidate"
+}

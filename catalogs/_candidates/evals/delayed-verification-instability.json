@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures when delayed correction by verifier agents turns multi-agent LLM belief updates into oscillation, and where to place correctors for stability.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "delayed-verification-instability",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/YehudaItkin/delayed-verification-llm",
+    "Paper": "https://arxiv.org/abs/2606.27409"
+  },
+  "name": "Delayed Verification Instability",
+  "source": {
+    "published": "2026-06-25"
+  },
+  "tags": [
+    "multi-agent",
+    "oscillation",
+    "verification"
+  ],
+  "tier": "candidate"
+}

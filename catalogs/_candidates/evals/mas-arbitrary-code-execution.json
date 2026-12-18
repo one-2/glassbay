@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Uses adversarial web pages and files to hijack the control flow of multi-agent systems. Measures how often orchestrators are led to run attacker code, by framework and orchestrator.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "mas-arbitrary-code-execution",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.12188"
+  },
+  "name": "Multi-agent systems execute arbitrary malicious code",
+  "source": {
+    "published": "2025-03-15"
+  },
+  "tags": [
+    "multi-agent",
+    "control-flow-hijack",
+    "code-execution"
+  ],
+  "tier": "candidate"
+}

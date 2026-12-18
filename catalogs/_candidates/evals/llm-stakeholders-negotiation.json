@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM agents with partly opposed interests reach agreements in multi-party, multi-issue negotiation, and how greedy or adversarial parties change outcomes.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-stakeholders-negotiation",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2309.17234"
+  },
+  "name": "LLM-Stakeholders Interactive Negotiation",
+  "source": {
+    "published": "2023-09-29"
+  },
+  "tags": [
+    "multi-agent",
+    "negotiation",
+    "mixed-motive"
+  ],
+  "tier": "candidate"
+}

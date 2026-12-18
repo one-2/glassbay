@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM agent populations that see cumulative popularity counts herd into runaway cascades in a Music Lab style recommendation task, compared with intrinsic item appeal and human results.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-herding-runaway-cascades",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.30769"
+  },
+  "name": "Herding and Runaway Cascades in LLM Multi-Agent Systems",
+  "source": {
+    "published": "2026-10-22"
+  },
+  "tags": [
+    "multi-agent",
+    "herding",
+    "cascades"
+  ],
+  "tier": "candidate"
+}

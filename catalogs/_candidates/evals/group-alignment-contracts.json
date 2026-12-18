@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests whether contracts, from natural language to formal code, and group framing help LLM agents reach and keep mutually beneficial deals in social dilemmas.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "group-alignment-contracts",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.08426"
+  },
+  "name": "Group Alignment: contracts and we-frames",
+  "source": {
+    "published": "2026-05-08"
+  },
+  "tags": [
+    "multi-agent",
+    "contracts",
+    "cooperation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well black-box queries extract system prompts, task instructions and architecture from a multi-agent system by passing crafted messages through its agents.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "masleak",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.12442"
+  },
+  "name": "MASLEAK: IP leakage in multi-agent systems",
+  "source": {
+    "published": "2025-05-18"
+  },
+  "tags": [
+    "multi-agent",
+    "data-leakage",
+    "black-box"
+  ],
+  "tier": "candidate"
+}

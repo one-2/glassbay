@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Repository-level benchmark of the security of AI-generated code, from Tencent with Peking University, Fudan, SJTU, Tsinghua and others. It has 120 repository-level instances: 40 seed cases from GitHub repositories with documented CVEs and 80 mutated variants. Each case has static vulnerability rules for the original CVE. The authors report that current LLMs struggle with secure coding and that a larger reasoning budget does not give better code.",
+  "catalog": "evals",
+  "details": {},
+  "id": "ase-ai-code-generation-security-evaluation",
+  "license": null,
+  "limitation": "Not checked by a person. Read as raw text on 2026-12-18 (arXiv HTML or the lab's documentation page); each number was matched to that text by one worker. Per-model scores and the licence were not read. The release location was not checked.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.18106"
+  },
+  "name": "A.S.E: AI Code Generation Security Evaluation",
+  "source": {
+    "organisation": "Tencent",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "tencent",
+    "code security",
+    "cve",
+    "repository-level",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

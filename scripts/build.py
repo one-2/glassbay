@@ -14,6 +14,7 @@ from xml.sax.saxutils import escape
 
 import agent_index
 import hf_cards
+import labs
 import lineage
 from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
@@ -76,6 +77,7 @@ CATEGORY_PAGES = {
         (
             (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
             (None, "multiagent.html", "Multi-agent work", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
+            (None, "labs.html", "Labs", "Per lab: its model cards, models, reported evaluations and safety framework."),
             (None, "lineage.html", "Eval lineage (demo)", "Which evaluations translate, extend or replace another, read from the entry text."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
             (None, "results.html", "Results", "Per-model numbers our parser pulled from papers, by metric or by model. Unchecked."),
@@ -201,10 +203,14 @@ def category_body(name, shown, unchecked=None):
     return "    <section>\n      <ul>\n" + "".join(rows) + "      </ul>\n    </section>\n"
 
 
-def category_page(name, shown, unchecked=None):
-    """One category landing page from category.html."""
-    title, description, _ = CATEGORY_PAGES[name]
-    fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
+def category_page(name, shown, unchecked=None, fields=None):
+    """One category landing page from category.html. fields: (title, description, body) of a lab page (GB 278)."""
+    if fields:
+        title, description, body = fields
+        fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": body}
+    else:
+        title, description, _ = CATEGORY_PAGES[name]
+        fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
     text = re.sub(r"\{\{(TITLE|DESCRIPTION|BODY)\}\}", lambda m: fields[m[1]], (ROOT / "category.html").read_text())
     for key in fields:
         assert "{{" + key + "}}" not in text, "unfilled placeholder in " + name
@@ -213,6 +219,7 @@ def category_page(name, shown, unchecked=None):
 
 AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")))  # Same buckets as catalogs.js (GB 206)
 RELATIONSHIPS = ("cooperative", "competitive", "mixed-motive")
+SWARM_OBJECTIVES = ("cooperative", "mixed-motive")  # GB 269, owner definition: cooperative or mixed-motive agents with a common objective
 
 
 def agent_buckets(entry):
@@ -224,8 +231,11 @@ def agent_buckets(entry):
     return [name for name, start, end in AGENT_BUCKETS if hi >= start and lo <= end]
 
 
-def hub_body(shown, spec_of):
-    """The body of multiagent.html (GB 218): one link and one count per existing filtered view. No new data field."""
+def hub_body(shown, spec_of, unchecked=None):
+    """The body of multiagent.html (GB 218): one link and one count per existing filtered view. No new data field.
+    GB 269: the toggle `Swarm only` shows what the owner defines as a swarm: cooperative or mixed-motive agents with a common objective. A row that is not about environments sets `class="nonswarm"`, and the page script hides it."""
+    unchecked = unchecked or {}
+    unchecked_of = lambda k: [e for e in unchecked.get("evals", []) if e.get("kind") == k]
     kinds = next((g["kinds"] for g in spec_of["evals"].get("kind_groups", []) if g["name"] == "Multi-agent risks"), [])
     count = lambda catalog, test: sum(1 for e in shown.get(catalog, []) if test(e))
     views = [  # (catalogue, link text, query, test)
@@ -233,26 +243,38 @@ def hub_body(shown, spec_of):
         ("incidents", "Datasets of type Swarm", "type=Swarm", lambda e: e.get("type") == "Swarm"),
         ("modelorgs", "Model organisms of kind Multi agent collusion", "kind=multi-agent-collusion", lambda e: e.get("kind") == "multi-agent-collusion"),
     ]
-    label = lambda n: f"{n:,} {'entry' if n == 1 else 'entries'}"
+    label = lambda n, u=0: f"{n:,} {'entry' if n == 1 else 'entries'}" + (f" + {u:,} unchecked" if u else "")
     rows = ""
     for catalog, text, query, test in views:
         if catalog in shown and shown[catalog]:
-            rows += f'      <li><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a><span>{label(count(catalog, test))}</span></li>\n'
-    sections = f'    <section><h2>Catalogues</h2><ul>{rows}    </ul></section>\n' if rows else ''
+            rows += f'      <li class="nonswarm"><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a><span>{label(count(catalog, test))}</span></li>\n'
+    sections = f'    <section class="nonswarm"><h2>Catalogues</h2><ul>{rows}    </ul></section>\n' if rows else ''
     # Environments: the Relationship and Agents filters of GB 206. Each count matches the list the link opens.
     envs = shown.get("environments", [])
     swarm = lambda e: (e.get("swarm") or {}).get("objectives")
-    rel = "".join(f'        <li><a href="environments.html?relationship={r}">{r.capitalize()}</a><span>{label(n)}</span></li>\n' for r in RELATIONSHIPS if (n := sum(1 for e in envs if swarm(e) == r)))
-    ag = "".join(f'        <li><a href="environments.html?agents={quote(b)}">{b} agents</a><span>{label(n)}</span></li>\n' for b, *_ in AGENT_BUCKETS if (n := sum(1 for e in envs if b in agent_buckets(e))))
+    in_swarm = lambda e: swarm(e) in SWARM_OBJECTIVES
+    cls = lambda r: ' class="nonswarm"' if r not in SWARM_OBJECTIVES else ""
+    rel = "".join(f'        <li{cls(r)}><a href="environments.html?relationship={r}">{r.capitalize()}</a><span>{label(n)}</span></li>\n' for r in RELATIONSHIPS if (n := sum(1 for e in envs if swarm(e) == r)))
+    # The Agents rows carry the swarm count and link, which the page script swaps in. A bucket with no swarm environment hides in swarm mode.
+    ag = ""
+    for b, *_ in AGENT_BUCKETS:
+        if n := sum(1 for e in envs if b in agent_buckets(e)):
+            s = sum(1 for e in envs if b in agent_buckets(e) and in_swarm(e))
+            ag += (f'        <li{"" if s else " class=nonswarm"}><a href="environments.html?agents={quote(b)}" data-swarm="environments.html?agents={quote(b)}&amp;relationship=swarm">{b} agents</a>'
+                   f'<span data-swarm="{label(s)}">{label(n)}</span></li>\n')
     for title, items in (("Environments by relationship", rel), ("Environments by number of agents", ag)):
         if items:
             sections += f'    <section><h2>{title}</h2><ul>\n{items}    </ul></section>\n'
     # Evaluations: one link per multi-agent risk kind. The page filters on one kind at a time, so each count matches the list it opens.
-    per_kind = "".join(f'        <li><a href="evals.html?kind={k}">{escape(k.replace("-", " ").capitalize())}</a><span>{label(n)}</span></li>\n'
-                       for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)))
+    per_kind = "".join(f'        <li class="nonswarm"><a href="evals.html?kind={k}{"&amp;tier=all" if unchecked_of(k) else ""}">{escape(k.replace("-", " ").capitalize())}</a><span>{f"{n:,} + {len(unchecked_of(k)):,} unchecked" if unchecked_of(k) else label(n)}</span></li>\n'
+                       for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)) or unchecked_of(k))
     if per_kind:
-        sections += '    <section><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
-    return f'    <div class="hub-grid">\n{sections}    </div>\n' if sections else '    <ul>\n    </ul>\n'
+        sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
+    if not sections:
+        return '    <ul>\n    </ul>\n'
+    toggle = ('    <button type="button" class="group-toggle" id="swarm-toggle" aria-pressed="false" title="Swarm: cooperative or mixed-motive agents with a common objective. Only environments record this.">'
+              '<span class="tick"></span>Swarm only</button>\n')
+    return toggle + f'    <div class="hub-grid">\n{sections}    </div>\n'
 
 
 def write_feeds(out, shown):
@@ -391,7 +413,8 @@ def build(out=ROOT / "_site"):
     header = render_header(groups)
     unchecked = candidates(groups)
     fill_evaluators(groups, unchecked)  # GB 246
-    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES):
+    lab_pages = labs.pages(shown)
+    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES) + tuple(lab_pages):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
@@ -401,13 +424,16 @@ def build(out=ROOT / "_site"):
             elif name in CATEGORY_PAGES:
                 text = category_page(name, shown, {c: g for c, g in unchecked.items() if c in shown})
                 footer = render_footer()
+            elif name in lab_pages:
+                text = category_page(name, shown, fields=lab_pages[name])
+                footer = render_footer()
             else:
                 text = (ROOT / name).read_text()
                 footer = render_footer()
             if name == "about.html":
                 text = text.replace("{{BODY}}", whatsnew_body(shown, SPEC["catalogs"]))
             if name == "multiagent.html":
-                text = text.replace("{{BODY}}", hub_body(shown, SPEC["catalogs"]))
+                text = text.replace("{{BODY}}", hub_body(shown, SPEC["catalogs"], unchecked))
             if name == "lineage.html":
                 text = text.replace("{{BODY}}", lineage.lineage_body(shown.get("evals", [])))
             if name == "index.html":
@@ -439,7 +465,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "about.html", "results.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tournament of LLM negotiators in bilateral bargaining where each side keeps its value private. It measures surplus share and deal rate across strategies and models.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "bilateral-trade-private-information",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16472"
+  },
+  "name": "Bilateral trade with private information",
+  "source": {
+    "published": "2026-04-10"
+  },
+  "tags": [
+    "multi-agent",
+    "negotiation",
+    "bargaining"
+  ],
+  "tier": "candidate"
+}

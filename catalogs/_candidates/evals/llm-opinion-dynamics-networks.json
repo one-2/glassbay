@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether networked LLM agents converge on opinions that match scientific evidence, and whether induced confirmation bias makes their opinions fragment over repeated interactions.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-opinion-dynamics-networks",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2311.09618"
+  },
+  "name": "Opinion Dynamics with Networks of LLM Agents",
+  "source": {
+    "published": "2023-11-16"
+  },
+  "tags": [
+    "multi-agent",
+    "opinion-dynamics",
+    "social-influence"
+  ],
+  "tier": "candidate"
+}
