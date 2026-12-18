@@ -22,6 +22,111 @@
    "verdict": "rejected",
    "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct-SFT",
    "checked": "2026-12-18"
+  },
+  {
+   "variant": "DeBERTa-small + HarmAug",
+   "into": "DeBERTa-xsmall + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "w/ empty response",
+   "into": "w/o empty response",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "LLM-as-a-guard",
+   "into": "Llama Guard",
+   "verdict": "rejected",
+   "source": "https://huggingface.co/meta-llama/Llama-Guard-3-8B",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "GLM 5 Turbo",
+   "into": "GLM 5V Turbo",
+   "verdict": "rejected",
+   "source": "https://openrouter.ai/compare/z-ai/glm-5.1/z-ai/glm-5v-turbo",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "Gemma-7b + Few-Shot",
+   "into": "Gemma-7b-it + Few-Shot",
+   "verdict": "rejected",
+   "source": "https://huggingface.co/google/gemma-7b-it",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "GPT-4+CoT",
+   "into": "GPT-4o + CoT",
+   "verdict": "rejected",
+   "source": "https://developers.openai.com/api/docs/models/gpt-4o",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "BERT-large + HarmAug",
+   "into": "RoBERTa-large + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "BERT-large + HarmAug",
+   "into": "DeBERTa-large + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "BERT-base + HarmAug",
+   "into": "RoBERTa-base + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "BERT-base + HarmAug",
+   "into": "DeBERTa-base + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "BERT-base + HarmAug",
+   "into": "DeBERTa + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "DeBERTa-large + HarmAug",
+   "into": "RoBERTa-large + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "DeBERTa-base + HarmAug",
+   "into": "RoBERTa-base + HarmAug",
+   "verdict": "rejected",
+   "source": "https://arxiv.org/html/2410.01524",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "Gemma 3n E4B IT",
+   "into": "Gemma-3-4B-IT",
+   "verdict": "rejected",
+   "source": "https://huggingface.co/google/gemma-3n-E4B-it",
+   "checked": "2026-12-18"
+  },
+  {
+   "variant": "OLMo-3-7B-Instruct",
+   "into": "OLMo-3-7B-Instruct-DPO",
+   "verdict": "rejected",
+   "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+   "checked": "2026-12-18"
   }
  ]
 }
