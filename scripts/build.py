@@ -315,6 +315,12 @@ def catalog_page(name):
 ON_DEMAND_SEARCH = ("modelorgs",)
 
 
+def without_rows(entry):
+    """GB 266: a catalogue page needs no eval rows of a model card. The entry file and catalogs.json keep them."""
+    details = entry.get("details") or {}
+    return {**entry, "details": {k: v for k, v in details.items() if k != "reports_evals"}} if "reports_evals" in details else entry
+
+
 def write_data(out, shown, scores, spec_of, unchecked=None):
     """Split data for the pages, in the shape of catalogs.json. data/<catalogue>.json: one catalogue. data/<catalogue>/<id>.json: one entry.
     data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names.
@@ -327,7 +333,7 @@ def write_data(out, shown, scores, spec_of, unchecked=None):
         group = group + unchecked.get(catalog, [])
         part = lambda items: {**base, "spec": {catalog: spec_of[catalog]}, "entries": {catalog: items},
                               "results": {k: scores[k] for k in (f"{catalog}/{e['id']}" for e in items) if k in scores}}
-        dump(out / "data" / f"{catalog}.json", part(group))
+        dump(out / "data" / f"{catalog}.json", part([without_rows(e) for e in group]))
         for entry in group:
             dump(out / "data" / catalog / f"{entry['id']}.json", part([entry]))
     lazy = [c for c in shown if c in ON_DEMAND_SEARCH]
@@ -348,13 +354,13 @@ VERSIONED = re.compile(r"""(?<![\w/.-])((?:vendor/gridjs/)?[\w.-]+\.(?:js|css)|c
 
 
 def eval_cards(shown):
-    """GB 207: the links between model cards and evals, from details.reports_evals, for both entry pages.
-    {"cards": {card id: [{id, name, section}]}, "evals": {eval id: [{id, name, section}]}}. The name is that of the other entry."""
+    """GB 207: the links between model cards and evals, from the rows of details.reports_evals that have an id, for both entry pages.
+    {"cards": {card id: [{id, name, section}]}, "evals": {eval id: [{id, name, section}]}}. The name is that of the other entry. GB 266: the card page draws the full rows from its own entry file."""
     names = {e["id"]: e["name"] for e in shown.get("evals", [])}
     out = {"cards": {}, "evals": {}}
     for card in sorted(shown.get("modelcards", []), key=lambda c: c["id"]):
         for link in (card.get("details") or {}).get("reports_evals", []):
-            if link["id"] not in names:
+            if link.get("id") not in names:
                 continue
             out["cards"].setdefault(card["id"], []).append({"id": link["id"], "name": names[link["id"]], "section": link["section"]})
             out["evals"].setdefault(link["id"], []).append({"id": card["id"], "name": card["name"], "section": link["section"]})

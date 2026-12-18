@@ -831,3 +831,15 @@ select { background: var(--surface); color: var(--ink); }
 .rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
 .rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
 .safety-map .export-bar .export { width: fit-content; }
+
+/* Model card eval table (GB 266). Header cells are plain text, not sort buttons. Under 560 px each row stacks: eval, result, setup, section. */
+.card-evals th { padding: .5rem .6rem; font: 500 .68rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.card-evals td:not(:first-child) { font-weight: 400; min-width: 11rem; overflow-wrap: anywhere; }
+.card-evals td:nth-child(3) { color: var(--muted); }
+@media (max-width: 560px) {
+  .card-evals thead { display: none; }
+  .card-evals tr, .card-evals td { display: block; }
+  .card-evals td, .card-evals td:not(:first-child), .card-evals td:first-child { min-width: 0; padding: .1rem .6rem; border: 0; }
+  .card-evals tr { padding: .4rem 0; border-bottom: 1px solid var(--line); }
+  .card-evals tr:last-child { border-bottom: 0; }
+}
