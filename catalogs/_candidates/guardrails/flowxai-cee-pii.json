@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights are publicly hosted on Hugging Face; useful is true because it is a PII classifier explicitly in scope; original is true because flowxai presents it as their own fine-tune release and it is not a listed variant; credible is true because flowxai is a named organisation",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "flowxai-cee-pii",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/flowxai/cee-pii"
+  },
+  "name": "flowxai/cee-pii",
+  "source": {
+    "published": "2026-09-03"
+  },
+  "tags": [
+    "Trust & Safety"
+  ],
+  "tier": "candidate"
+}

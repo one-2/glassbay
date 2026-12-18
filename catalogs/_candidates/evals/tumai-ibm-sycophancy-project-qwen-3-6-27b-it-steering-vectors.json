@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly hosted on Hugging Face with immediate access; useful is true because it provides sycophancy steering vectors and diagnostic data for measuring and intervening on model alignment behaviour; original is true because the page describes the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "tumai-ibm-sycophancy-project-qwen-3-6-27b-it-steering-vectors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/tumai-ibm-sycophancy-project/qwen_3.6_27b_it_steering_vectors"
+  },
+  "name": "tumai-ibm-sycophancy-project/qwen_3.6_27b_it_steering_vectors",
+  "source": {
+    "published": "2026-08-16"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

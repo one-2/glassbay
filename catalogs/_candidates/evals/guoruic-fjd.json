@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code repository is public and ready to run; useful is true because it is a jailbreak detection benchmark designed to measure safety-relevant behaviour in LLMs; original is true because the authors released their own detection method and code; credible is true because it is",
+  "catalog": "evals",
+  "details": {},
+  "id": "guoruic-fjd",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/GuoruiC/FJD",
+    "Paper": "https://arxiv.org/abs/2509.14558"
+  },
+  "name": "GuoruiC/FJD",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

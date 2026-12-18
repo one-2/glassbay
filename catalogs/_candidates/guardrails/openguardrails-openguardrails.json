@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository code and documentation are publicly available on GitHub (usable). It provides a framework and policy engine to detect, block, and flag unsafe agent actions and content, fitting the guardrails scope (useful). The page describes the authors' own release without indicating it is a fork…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "openguardrails-openguardrails",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/openguardrails/openguardrails"
+  },
+  "name": "openguardrails/openguardrails",
+  "source": {
+    "published": "2025-10-22"
+  },
+  "tags": [
+    "agent-gateway",
+    "agent-permissions",
+    "agent-sandbox",
+    "ai-agents",
+    "ai-guardrails",
+    "ai-security"
+  ],
+  "tier": "candidate"
+}

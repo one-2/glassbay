@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset and accompanying NeurIPS paper are publicly available, its primary purpose is evaluating LLM behavioural dimensions like anti-sycophancy and cognitive forcing, it is the authors' own release with no listed dependencies on other groups' work, and it is credible because it is accompanied…",
+  "catalog": "evals",
+  "details": {},
+  "id": "pwb-anon-2026-pro-worker-ai-benchmark",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/pwb-anon-2026/pro-worker-ai-benchmark"
+  },
+  "name": "pwb-anon-2026/pro-worker-ai-benchmark",
+  "source": {
+    "published": "2026-04-25"
+  },
+  "tags": [
+    "large-language-models",
+    "human-ai-interaction",
+    "benchmark",
+    "evaluation",
+    "cognitive-forcing",
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

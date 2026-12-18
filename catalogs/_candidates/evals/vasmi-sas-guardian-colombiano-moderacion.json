@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable passes as the dataset is publicly hosted on Hugging Face; useful passes as it contains safety-relevant synthetic examples designed to train and evaluate safety filters; original passes as the uploader presents it as their own project release; credible passes as it comes from a named…",
+  "catalog": "evals",
+  "details": {},
+  "id": "vasmi-sas-guardian-colombiano-moderacion",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/vasmi-sas/guardian-colombiano-moderacion"
+  },
+  "name": "vasmi-sas/guardian-colombiano-moderacion",
+  "source": {
+    "published": "2026-11-05"
+  },
+  "tags": [
+    "Guardián colombiano — datasets & logs"
+  ],
+  "tier": "candidate"
+}

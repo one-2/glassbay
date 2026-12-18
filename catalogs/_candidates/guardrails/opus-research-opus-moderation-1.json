@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights are publicly available on Hugging Face; useful is true because it is explicitly a toxicity and jailbreak detection classifier for LLM inputs; original is true because opus-research fine-tuned and released it themselves, and it is not a listed variant; credible is true",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "opus-research-opus-moderation-1",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/opus-research/opus-moderation-1"
+  },
+  "name": "opus-research/opus-moderation-1",
+  "params": 149611016,
+  "source": {
+    "published": "2026-07-28"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "moderation",
+    "toxicity"
+  ],
+  "tier": "candidate"
+}

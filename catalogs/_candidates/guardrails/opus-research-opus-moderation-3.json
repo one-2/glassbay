@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and a custom loader are publicly available on Hugging Face; useful is true because it is explicitly designed for toxicity classification and jailbreak detection; original is true because the page states it is the group's own research flagship and the owner/maker are…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "opus-research-opus-moderation-3",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/opus-research/opus-moderation-3"
+  },
+  "name": "opus-research/opus-moderation-3",
+  "source": {
+    "published": "2026-07-31"
+  },
+  "tags": [
+    "peft",
+    "safetensors",
+    "qwen3",
+    "moderation",
+    "toxicity",
+    "jailbreak-detection"
+  ],
+  "tier": "candidate"
+}

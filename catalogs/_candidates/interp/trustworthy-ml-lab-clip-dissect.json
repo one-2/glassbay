@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code repository is public; useful is false because the tool is explicitly for computer vision models (ResNet, CLIP, Broden dataset) rather than language models or agents; original is true as it is the authors' own release; credible is true as it is accompanied by an ICLR…",
+  "catalog": "interp",
+  "details": {},
+  "id": "trustworthy-ml-lab-clip-dissect",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/Trustworthy-ML-Lab/CLIP-dissect"
+  },
+  "name": "Trustworthy-ML-Lab/CLIP-dissect",
+  "source": {
+    "published": "2023-03-02"
+  },
+  "tags": [
+    "computer-vision",
+    "deep-learning",
+    "deep-neural-networks",
+    "explainable-ai",
+    "interpretable-deep-learning",
+    "interpretable-machine-learning"
+  ],
+  "tier": "candidate"
+}

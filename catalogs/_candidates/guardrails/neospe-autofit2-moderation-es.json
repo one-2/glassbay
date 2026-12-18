@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and code are publicly available on Hugging Face; useful is true because it is a toxicity/hate speech classifier for Spanish; original is true because neospe trained and released it themselves; credible is true because it comes from a named organisation (neospe) with a",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "neospe-autofit2-moderation-es",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/neospe/autofit2-moderation-es"
+  },
+  "name": "neospe/autofit2-moderation-es",
+  "params": 117653760,
+  "source": {
+    "published": "2026-12-07"
+  },
+  "tags": [
+    "sentence-transformers",
+    "onnx",
+    "safetensors",
+    "bert",
+    "autofit2",
+    "moderation"
+  ],
+  "tier": "candidate"
+}

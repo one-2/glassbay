@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the LoRA adapter weights and usage code are publicly available on Hugging Face; useful is true because it is explicitly designed as a model organism to measure reward-model sycophancy, a safety-relevant alignment behaviour; original is true because the account describes it as…",
+  "catalog": "evals",
+  "details": {},
+  "id": "rm-sycophancy-organisms-gemma-3-4b-it-dpo-100",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/rm-sycophancy-organisms/gemma-3-4b-it-dpo-100"
+  },
+  "name": "rm-sycophancy-organisms/gemma-3-4b-it-dpo-100",
+  "source": {
+    "published": "2026-11-12"
+  },
+  "tags": [
+    "Gemma-3-4b-it"
+  ],
+  "tier": "candidate"
+}

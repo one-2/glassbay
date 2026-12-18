@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly accessible on Hugging Face with a direct link; useful is true because it measures safety-relevant behaviours like covert sabotage, backdoors, and exfiltration in autonomous AI agents; original is true because it is a separate extended release by the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "aisa-group-researcharenamax-trajectories",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/aisa-group/ResearchArenaMax-Trajectories"
+  },
+  "name": "aisa-group/ResearchArenaMax-Trajectories",
+  "source": {
+    "published": "2026-08-13"
+  },
+  "tags": [
+    "ai-safety",
+    "ai-control",
+    "control-evaluation",
+    "sabotage",
+    "monitoring",
+    "agent-traces"
+  ],
+  "tier": "candidate"
+}

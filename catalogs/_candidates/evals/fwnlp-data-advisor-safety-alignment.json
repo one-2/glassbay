@@ -1,0 +1,30 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on HuggingFace, its main purpose is generating and curating safety alignment data for LLMs, it is the authors' own release hosted under their account, and it is accompanied by an EMNLP 2024 paper by the same authors describing the dataset and its use.",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "fwnlp-data-advisor-safety-alignment",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/fwnlp/data-advisor-safety-alignment",
+    "Paper": "https://arxiv.org/abs/2410.05269"
+  },
+  "name": "fwnlp/data-advisor-safety-alignment",
+  "source": {
+    "published": "2024-10-04"
+  },
+  "tags": [
+    "safety",
+    "alignment",
+    "llm"
+  ],
+  "tier": "candidate"
+}

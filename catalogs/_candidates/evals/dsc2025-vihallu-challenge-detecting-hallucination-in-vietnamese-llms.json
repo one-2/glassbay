@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the arXiv paper introduces and releases the dataset; useful is true because it measures hallucination detection in Vietnamese LLMs, a safety-relevant behaviour; original is true because the authors present their own dataset and challenge; credible is true because it is an…",
+  "catalog": "evals",
+  "details": {},
+  "id": "dsc2025-vihallu-challenge-detecting-hallucination-in-vietnamese-llms",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.04711"
+  },
+  "name": "DSC2025 -- ViHallu Challenge: Detecting Hallucination in Vietnamese LLMs",
+  "source": {
+    "published": "2026-01-08"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

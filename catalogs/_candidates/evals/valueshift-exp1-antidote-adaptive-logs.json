@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly hosted on Hugging Face; useful is true because it contains safety evaluation logs and scores for harmful compliance and refusal; original is true because ValueShift is the creator and host of this specific release; credible is true because it comes…",
+  "catalog": "evals",
+  "details": {},
+  "id": "valueshift-exp1-antidote-adaptive-logs",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ValueShift/exp1-antidote-adaptive-logs"
+  },
+  "name": "ValueShift/exp1-antidote-adaptive-logs",
+  "source": {
+    "published": "2026-11-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

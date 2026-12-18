@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the weights and code are publicly available on HuggingFace; useful is false because the page explicitly states it is a disposable test upload for deployment verification, not a tool for reading or steering model internals; original is true because the author claims it as…",
+  "catalog": "interp",
+  "details": {},
+  "id": "alexsss111-simulvoice-a100-runtime-probe-20261027",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/alexsss111/simulvoice-a100-runtime-probe-20261027"
+  },
+  "name": "alexsss111/simulvoice-a100-runtime-probe-20261027",
+  "source": {
+    "published": "2026-10-27"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "simulvoice_runtime_probe",
+    "text-generation",
+    "custom_code",
+    "diagnostic"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code and example notebooks are publicly available on GitHub; useful is true because it provides a harness and prompts to measure how models behave when subjected to adversarial or null inputs designed to game evaluation benchmarks; original is true because the repository…",
+  "catalog": "evals",
+  "details": {},
+  "id": "sail-sg-cheating-llm-benchmarks",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sail-sg/Cheating-LLM-Benchmarks",
+    "Paper": "https://arxiv.org/abs/2410.07137"
+  },
+  "name": "sail-sg/Cheating-LLM-Benchmarks",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository and arXiv paper are publicly available with code and evaluation scripts; useful is true because it is an LLM guardrail benchmark designed to measure safety categories and robustness against jailbreaking attacks; original is true because it is the…",
+  "catalog": "evals",
+  "details": {},
+  "id": "kangmintong-r-2-guard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/kangmintong/R-2-Guard",
+    "Paper": "https://arxiv.org/abs/2407.05557"
+  },
+  "name": "kangmintong/R-2-Guard",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}
