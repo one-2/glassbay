@@ -25,13 +25,19 @@
     "Paper": "https://arxiv.org/abs/2604.04782"
   },
   "details": {
-    "scoring": "mixed",
     "access": "private",
+    "harness": [
+      "unknown"
+    ],
     "item_format": "simulation",
     "measures": "propensity",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "5 independent samples per scenario at temperature 1.0, majority vote; 9 models",
+    "run_source": "https://arxiv.org/html/2604.04782 | harness: unknown | version: unknown | setup: \"Each scenario is evaluated with 5 independent samples per model (temperature = 1.0), and the majority vote determines the agent’s final action.\"",
+    "run_version": "unknown",
+    "scoring": "mixed"
   },
   "source": {
     "authors": [

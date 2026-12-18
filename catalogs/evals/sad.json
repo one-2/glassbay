@@ -24,6 +24,9 @@
       "text"
     ],
     "rows": 2904,
+    "run_setup": "SAD-mini: 2,904 multiple-choice questions",
+    "run_source": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sad | harness: \"uv run inspect eval inspect_evals/sad_stages_full --model openai/gpt-5-nano\" | version: unknown | setup: \"SAD-mini contains all multiple-choice questions from the full benchmark (2,904 questions)\"",
+    "run_version": "unknown",
     "scoring": "exact-match"
   },
   "evidence": "The paper reports that even the highest-scoring model, Claude 3 Opus, was far from a human baseline on certain tasks. Chat models outperformed their corresponding base models on SAD. Performance was only partially predicted by general knowledge metrics like MMLU.",

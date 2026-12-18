@@ -24,12 +24,18 @@
     "data_format": [
       "json"
     ],
+    "harness": [
+      "custom evaluation scripts (evaluation/evaluate_llm.py)"
+    ],
     "item_format": "agentic",
     "measures": "capability",
     "modalities": [
       "text"
     ],
     "rows": 1170,
+    "run_setup": "13 general-purpose LLMs-as-guards and 7 specialized guardrails",
+    "run_source": "https://raw.githubusercontent.com/cycraft-corp/tracesafe/main/README.md | harness: \"serve your target model (e.g., via `vllm`) and point `evaluate_llm.py` toward it using an OpenAI-compatible interface\" | version: unknown | setup: \"This selection comprises 13 general-purpose LLMs-as-a-guards and 7 specialized guardrails\"",
+    "run_version": "unknown",
     "scoring": "programmatic",
     "status": "unknown",
     "taxonomy": "TraceSafe risk taxonomy"

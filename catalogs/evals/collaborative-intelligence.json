@@ -20,6 +20,9 @@
       "text"
     ],
     "rows": 240,
+    "run_setup": "19 models in 25 configurations; 18 models at lightest reasoning setting, 6 also at high effort",
+    "run_source": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/register/collaborative_intelligence/README.md | harness: \"uv run inspect eval src/collab_intel/inspect_eval/task.py@collaborative_intelligence --model openai/gpt-5-nano\" | version: \"git checkout 5cd6880d2e9f2dfd7cedd50a0dd609fd1d63951d\" | setup: \"We evaluated 19 models in 25 configurations. We ran 18 models at their API’s lightest available reasoning setting and 6 of these also at high effort.\"",
+    "run_version": "commit 5cd6880d2e9f2dfd7cedd50a0dd609fd1d63951d",
     "scoring": "mixed"
   },
   "evidence": "The paper reports evaluating 19 models, where frontier models pass at least 93% of tests of resisting unsafe pressure and reporting misconduct. The README leaderboard lists Gemini 4 Argon (high effort) at 82.2.",

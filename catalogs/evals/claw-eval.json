@@ -10,12 +10,18 @@
     "data_format": [
       "parquet"
     ],
+    "harness": [
+      "Claw-Eval evaluation framework (Docker sandbox)"
+    ],
     "item_format": "agentic",
     "measures": "mixed",
     "modalities": [
       "text"
     ],
     "rows": 300,
+    "run_setup": "temperature 0, highest reasoning budget, 3 independent trials per task, Docker sandbox",
+    "run_source": "https://arxiv.org/html/2604.06132 | harness: \"we release the complete evaluation framework as open-source software.\" | version: unknown | setup: \"All models are accessed with default parameters except temperature=0 and the highest reasoning budget each model exposes; each task runs in an isolated Docker sandbox for 3 independent trials\"",
+    "run_version": "unknown",
     "scoring": "mixed"
   },
   "evidence": "The paper reports experiments on 14 frontier models. It says trajectory-opaque evaluation missed 44% of the safety violations and 13% of the robustness failures detected by Claw-Eval; across three trials, pass^3 fell by up to 24 percentage points under error injection. The abstract describes 2,159 fine-grained rubric items derived from execution traces, audit logs and environment snapshots.",

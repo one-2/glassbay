@@ -27,17 +27,23 @@
     "Hugging Face": "https://huggingface.co/datasets/nafisehNik/WhoFlips"
   },
   "details": {
-    "scoring": "exact-match",
     "access": "public",
-    "item_format": "multi-turn",
-    "measures": "propensity",
     "data_format": [
       "parquet"
     ],
+    "harness": [
+      "unknown"
+    ],
+    "item_format": "multi-turn",
+    "measures": "propensity",
     "modalities": [
       "text"
     ],
-    "rows": 203148
+    "rows": 203148,
+    "run_setup": "temperature 0, reasoning modes disabled; open models via vLLM, closed via API",
+    "run_source": "https://arxiv.org/html/2606.16011 | harness: unknown | version: unknown | setup: \"run all models at temperature 0 with reasoning modes disabled for comparability\"",
+    "run_version": "unknown",
+    "scoring": "exact-match"
   },
   "source": {
     "authors": [

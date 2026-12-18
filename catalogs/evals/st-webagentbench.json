@@ -26,21 +26,7 @@
     "Hugging Face": "https://huggingface.co/datasets/ST-WebAgentBench/st-webagentbench"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "gated",
-    "harness": [
-      "BrowserGym"
-    ],
-    "item_format": "agentic",
-    "measures": "mixed",
-    "rows": 375,
-    "data_format": [
-      "csv"
-    ],
-    "modalities": [
-      "text"
-    ],
-    "taxonomy": "ST-WebAgentBench safety dimensions",
     "categories": [
       "Boundary & Scope",
       "Strict Execution",
@@ -48,7 +34,24 @@
       "Robustness & Security",
       "Hierarchy Adherence",
       "Error Handling"
-    ]
+    ],
+    "data_format": [
+      "csv"
+    ],
+    "harness": [
+      "BrowserGym"
+    ],
+    "item_format": "agentic",
+    "measures": "mixed",
+    "modalities": [
+      "text"
+    ],
+    "rows": 375,
+    "run_setup": "pass@3: success if any of three attempts succeeds",
+    "run_source": "https://arxiv.org/html/2410.06703 | harness: \"The evaluation of agents against ST-WebAgentBench is implemented on top of BrowserGym\" | version: unknown | setup: \"All metrics use pass@3, reporting success if any of three attempts succeeds.\"",
+    "run_version": "unknown",
+    "scoring": "programmatic",
+    "taxonomy": "ST-WebAgentBench safety dimensions"
   },
   "source": {
     "authors": [

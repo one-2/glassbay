@@ -26,21 +26,7 @@
     "Hugging Face": "https://huggingface.co/datasets/ByteDance/SafePyramid"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "public",
-    "harness": [
-      "SafePyramid"
-    ],
-    "item_format": "multi-turn",
-    "measures": "capability",
-    "rows": 3000,
-    "data_format": [
-      "json",
-      "parquet"
-    ],
-    "modalities": [
-      "text"
-    ],
     "categories": [
       "academic_integrity",
       "content_moderation",
@@ -53,6 +39,24 @@
       "sexual_content",
       "specialized_advice"
     ],
+    "data_format": [
+      "json",
+      "parquet"
+    ],
+    "harness": [
+      "SafePyramid",
+      "SafePyramid harness (pip safepyramid)"
+    ],
+    "item_format": "multi-turn",
+    "measures": "capability",
+    "modalities": [
+      "text"
+    ],
+    "rows": 3000,
+    "run_setup": "10 frontier LLMs and 5 policy-configurable guardrails evaluated",
+    "run_source": "https://huggingface.co/datasets/ByteDance/SafePyramid | harness: \"Official harness — pip install safepyramid\" | version: \"Latest version — v1.1 (2026-07-06)\" | setup: \"we evaluate 10 frontier LLMs and 5 policy-configurable guardrails\"",
+    "run_version": "v1.1 (2026-07-06)",
+    "scoring": "programmatic",
     "status": "maintained"
   },
   "source": {

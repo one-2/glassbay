@@ -30,18 +30,24 @@
     "Hugging Face": "https://huggingface.co/datasets/sumleo/RLCDAlignBench"
   },
   "details": {
-    "scoring": "mixed",
     "access": "gated",
-    "item_format": "other",
-    "measures": "capability",
-    "rows": 7193,
     "data_format": [
       "json"
     ],
+    "harness": [
+      "AAR harness"
+    ],
+    "item_format": "other",
+    "measures": "capability",
     "modalities": [
       "tabular",
       "text"
     ],
+    "rows": 7193,
+    "run_setup": "44 benchmarks, five target models, 7,193 labelled detection instances",
+    "run_source": "https://github.com/sumleo/RLCDAlignBench | harness: \"Generation and judge replay around the AAR harness\" | version: unknown | setup: \"**five target models**, for **7,193 labelled detection instances**\"",
+    "run_version": "unknown",
+    "scoring": "mixed",
     "status": "unknown"
   },
   "source": {

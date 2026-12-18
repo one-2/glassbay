@@ -28,18 +28,24 @@
     "Hugging Face": "https://huggingface.co/datasets/montehoover/DynaBench"
   },
   "details": {
-    "scoring": "exact-match",
     "access": "public",
     "contamination_controls": "held-out-split",
-    "item_format": "multi-turn",
-    "measures": "capability",
-    "rows": 62043,
     "data_format": [
       "parquet"
     ],
+    "harness": [
+      "eval.py (dynaguard repo)"
+    ],
+    "item_format": "multi-turn",
+    "measures": "capability",
     "modalities": [
       "text"
     ],
+    "rows": 62043,
+    "run_setup": "model-recommended parameters, else temperature 0.6 and top k 300",
+    "run_source": "https://arxiv.org/html/2509.02563 | harness: \"python eval.py --model tomg-group-umd/DynaGuard-8B --dataset tomg-group-umd/DynaBench\" | version: unknown | setup: \"otherwise use a temperature of 0.6 and top k k of 300\"",
+    "run_version": "unknown",
+    "scoring": "exact-match",
     "status": "unknown"
   },
   "source": {

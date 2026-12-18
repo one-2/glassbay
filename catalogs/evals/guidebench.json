@@ -25,17 +25,23 @@
     "Code": "https://github.com/Dlxxx/GuideBench"
   },
   "details": {
-    "scoring": "exact-match",
     "access": "public",
-    "item_format": "open-ended",
-    "measures": "capability",
-    "rows": 1272,
     "data_format": [
       "json"
     ],
+    "harness": [
+      "unknown"
+    ],
+    "item_format": "open-ended",
+    "measures": "capability",
     "modalities": [
       "text"
-    ]
+    ],
+    "rows": 1272,
+    "run_setup": "temperature=0, top_p=1, Zero-Shot-CoT",
+    "run_source": "https://arxiv.org/html/2505.11368 | harness: unknown | version: unknown | setup: \"For paramaters, we set temperature=0 and top_p=1\"",
+    "run_version": "unknown",
+    "scoring": "exact-match"
   },
   "source": {
     "authors": [

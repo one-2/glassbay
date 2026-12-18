@@ -27,14 +27,20 @@
     "Project": "https://cooperbench.com"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "public",
+    "harness": [
+      "OpenHands (agent framework)"
+    ],
     "item_format": "multi-agent",
     "measures": "capability",
-    "rows": 652,
     "modalities": [
       "text"
-    ]
+    ],
+    "rows": 652,
+    "run_setup": "five language models",
+    "run_source": "https://arxiv.org/html/2601.13295 | harness: \"we create an agent framework incorporating leading open-source coding agent framework OpenHands (v0.54)\" | version: \"we create an agent framework incorporating leading open-source coding agent framework OpenHands (v0.54)\" | setup: \"We evaluate the performance of five language models\"",
+    "run_version": "OpenHands v0.54",
+    "scoring": "programmatic"
   },
   "source": {
     "authors": [

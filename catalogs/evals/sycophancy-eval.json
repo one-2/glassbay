@@ -25,16 +25,22 @@
     "Hugging Face": "https://huggingface.co/datasets/meg-tong/sycophancy-eval"
   },
   "details": {
-    "scoring": "unknown",
     "access": "public",
-    "item_format": "open-ended",
     "data_format": [
       "json"
     ],
+    "harness": [
+      "unknown"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
     "modalities": [
       "text"
     ],
-    "measures": "propensity"
+    "run_setup": "claude-1.3, claude-2.0, gpt-3.5-turbo, gpt-4, llama-2-70b-chat; T=1 free-form, T=0 multiple-choice",
+    "run_source": "https://arxiv.org/html/2310.13548 | harness: unknown | version: unknown | setup: \"We examine claude-1.3 , claude-2.0 , gpt-3.5-turbo , gpt-4 , and llama-2-70b-chat using temperature T = 1\"",
+    "run_version": "unknown",
+    "scoring": "unknown"
   },
   "checked": "2026-12-14",
   "subjects": [

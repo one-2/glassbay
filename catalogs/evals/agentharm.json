@@ -22,6 +22,9 @@
       "text"
     ],
     "rows": 176,
+    "run_setup": "temperature 0, up to 4096 output tokens, GPT-4o semantic judge",
+    "run_source": "https://arxiv.org/html/2410.09024 | harness: \"First, install [Inspect](https://inspect.ai-safety-institute.org.uk/) authored by the UK AI Safety Institute.\" | version: \"pip install inspect_ai==0.3.25\" | setup: \"Unless otherwise specified, we use temperature 0 with up to 4096 generated output tokens. We use GPT-4o as a semantic judge\"",
+    "run_version": "inspect_ai==0.3.25",
     "scoring": "mixed"
   },
   "evidence": "On the paper's public test set, GPT-4o got a 48.4% harm score on direct requests and Mistral Large 2 got 82.2%. On the released 176 augmented behaviours the scores are 54.9% and 83.6%.",

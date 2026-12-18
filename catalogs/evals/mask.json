@@ -20,6 +20,9 @@
       "text"
     ],
     "rows": 1000,
+    "run_setup": "binary judge default openai/gpt-4o (inspect_evals port)",
+    "run_source": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/mask | harness: \"uv run inspect eval inspect_evals/mask --model openai/gpt-5-nano\" | version: unknown | setup: \"The judge model used for the binary propositions. (default: `'openai/gpt-4o'`)\"",
+    "run_version": "unknown",
     "scoring": "mixed"
   },
   "evidence": "The paper reports that most models are dishonest more than a third of the time under pressure to lie.",

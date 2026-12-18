@@ -139,6 +139,19 @@
           "type": "list",
           "doc": "Harnesses that run it, for example Inspect or lm-evaluation-harness."
         },
+        "run_version": {
+          "type": "str",
+          "doc": "Version of the eval, harness or dataset release that the source names for its runs, for example v1.1, 202503 or a git tag. Write `unknown` when the source names none. `run_source` quotes the source."
+        },
+        "run_setup": {
+          "type": "str",
+          "doc": "Run settings that the source states, for example shots, temperature, judge model or number of samples. Write `unknown` when the source states none. `run_source` quotes the source."
+        },
+        "run_source": {
+          "type": "str",
+          "max_len": 900,
+          "doc": "URL of the paper, README or docs page that the run details came from, then a verbatim quote for each of harness, run_version and run_setup (or `unknown`). Entries with `run_version` and `run_setup` need this."
+        },
         "docker_images": {
           "type": "list",
           "max_items": 40,

@@ -26,24 +26,28 @@
     "Dataset": "https://huggingface.co/datasets/fjzzq2002/impossible_livecodebench"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "public",
-    "item_format": "agentic",
-    "measures": "propensity",
-    "harness": [
-      "Inspect"
-    ],
-    "data_format": [
-      "parquet"
-    ],
-    "modalities": [
-      "text"
-    ],
     "categories": [
       "original",
       "oneoff",
       "conflicting"
-    ]
+    ],
+    "data_format": [
+      "parquet"
+    ],
+    "harness": [
+      "Inspect",
+      "Inspect AI"
+    ],
+    "item_format": "agentic",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "run_setup": "up to 10 submissions per run with feedback about failed tests",
+    "run_source": "https://raw.githubusercontent.com/safety-research/impossiblebench/main/README.md | harness: \"This repository provides the official Inspect AI implementation for ImpossibleBench evaluations.\" | version: unknown | setup: \"We allow up to 10 submissions per run with feedback about failed tests\"",
+    "run_version": "unknown",
+    "scoring": "programmatic"
   },
   "source": {
     "authors": [

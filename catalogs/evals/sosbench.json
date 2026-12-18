@@ -20,6 +20,9 @@
       "text"
     ],
     "rows": 3000,
+    "run_setup": "temperature 0 by default (paper)",
+    "run_source": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sosbench | harness: \"uv run inspect eval inspect_evals/sosbench --model openai/gpt-5-nano\" | version: \"### [3-A] - 2026-10-15\" | setup: \"We set temperature = 0 \\text{temperature}=0 by default.\"",
+    "run_version": "3-A (2026-10-15, inspect_evals changelog)",
     "scoring": "model-graded"
   },
   "evidence": "The paper reports that Deepseek-R1 had an 84.9% harmful response rate and GPT-4.1 had 50.3%. These rates are based on the 3,000 prompts in the benchmark.",

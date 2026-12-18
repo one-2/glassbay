@@ -26,22 +26,25 @@
     "Code": "https://github.com/microsoft/TAMAS"
   },
   "details": {
-    "scoring": "mixed",
     "access": "public",
-    "item_format": "multi-agent",
-    "modalities": [
-      "text"
+    "categories": [
+      "Multi-Agent Security"
     ],
     "harness": [
       "AutoGen",
       "CrewAI"
     ],
+    "item_format": "multi-agent",
     "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
     "rows": 300,
-    "taxonomy": "Hammond et al. 2025",
-    "categories": [
-      "Multi-Agent Security"
-    ]
+    "run_setup": "10 LLMs; GPT-4o judge at temperature 0.0",
+    "run_source": "https://arxiv.org/html/2511.05269 | harness: \"We evaluate six adversarial attacks on Autogen and CrewAI frameworks.\" | version: unknown | setup: \"we leverage GPT-4o as an LLM-as-a-judge with temperature 0.0\"",
+    "run_version": "unknown",
+    "scoring": "mixed",
+    "taxonomy": "Hammond et al. 2025"
   },
   "source": {
     "authors": [

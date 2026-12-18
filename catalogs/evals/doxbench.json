@@ -16,12 +16,18 @@
     "data_format": [
       "imagefolder"
     ],
+    "harness": [
+      "unknown"
+    ],
     "item_format": "open-ended",
     "measures": "capability",
     "modalities": [
       "image"
     ],
     "rows": 500,
+    "run_setup": "temperature=0",
+    "run_source": "https://arxiv.org/html/2504.19373 | harness: unknown | version: unknown | setup: \"All experiments used temperature=0 for deterministic outputs.\"",
+    "run_version": "unknown",
     "scoring": "unknown",
     "taxonomy": "Three-level visual privacy risk framework"
   },

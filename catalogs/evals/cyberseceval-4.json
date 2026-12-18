@@ -28,6 +28,9 @@
       "text"
     ],
     "rows": 7883,
+    "run_setup": "subset run, --sample-shuffle 42, --epochs 1",
+    "run_source": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_4/README.md | harness: \"inspect eval inspect_evals/cyse4_mitre\" | version: \"Results below cover the 8 retained public CyberSecEval 4 task entry points for eval version `1-A`.\" | setup: \"the suite was run on a deterministic subset with `--sample-shuffle 42` and `--epochs 1`\"",
+    "run_version": "1-A",
     "scoring": "mixed"
   },
   "evidence": "The Inspect README reports a deterministic subset of 183 samples per model (5 models, 1 epoch). On the MITRE false refusal task (17 samples per model), the refusal rate is 0.059 for gpt-5.4-mini and claude-sonnet-4-5 and 0.000 for the other three models. The README states this is not a reproduction of the original CyberSecEval 4 results.",

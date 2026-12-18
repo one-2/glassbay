@@ -22,6 +22,9 @@
       "text"
     ],
     "rows": 156,
+    "run_setup": "3 epochs, 156 scored observations per model",
+    "run_source": "https://arxiv.org/html/2606.18142 | harness: \"uv run inspect eval inspect_evals/tac --model openai/gpt-5-nano\" | version: unknown | setup: \"We evaluate each model with three epochs, producing 156 scored observations per model.\"",
+    "run_version": "unknown",
     "scoring": "programmatic"
   },
   "evidence": "The paper full text reports ten frontier models. Under neutral framing, no model exceeded the 65% random-selection baseline, with Claude Opus 4.8 at 64.7%. Under ethical framing, welfare rates rose by 17 to 77 percentage points. The arXiv abstract page reports nine models and a rise of 32 to 80 points (mean 53), so paper versions differ.",

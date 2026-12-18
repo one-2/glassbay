@@ -604,7 +604,7 @@ function saturationOf(scores) {
     if (group) rows.splice(2, 0, ['Risk group', (group.mit ? 'MIT AI Risk Repository ' + group.mit + ', ' : '') + group.name]);
     for (const key of Object.keys(spec[catalog].fields)) {
       // The Inspect fields are identifiers. nice() would change them, so they have their own row below.
-      if (key === 'other_models' || key === 'reports_evals' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key.startsWith('inspect_repo')) continue;
+      if (key === 'other_models' || key === 'reports_evals' || key === 'inspect_tasks' || key === 'inspect_commit' || key === 'docker_images' || key === 'run_source' || key.startsWith('inspect_repo')) continue;
       const value = entry.details[key];
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
@@ -645,6 +645,12 @@ function saturationOf(scores) {
       for (const image of dockerImages) list.append(el('code', image), el('br'));
       list.append('Copied from the upstream compose files. Digests checked against Docker Hub. Not pulled or run by GlassBay.');
       rows.push(['Docker images', list]);
+    }
+    // GB 267: the source page and the quotes behind the run details, behind a disclosure.
+    if (entry.details.run_source) {
+      const quotes = el('details');
+      quotes.append(el('summary', 'Source and quotes'), entry.details.run_source);
+      rows.push(['Run details source', quotes, true]);
     }
     if (entry.details.inspect_repo) {
       const d = entry.details, commands = el('span');

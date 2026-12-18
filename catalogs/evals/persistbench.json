@@ -21,6 +21,9 @@
     "modalities": [
       "text"
     ],
+    "run_setup": "full dataset; default epochs 3 (cross-domain, sycophancy), 1 (beneficial memory)",
+    "run_source": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/persistbench | harness: \"Use Inspect's `--epochs N` runner option to override the count\" | version: \"Results use version 2-A.\" | setup: \"with default epochs (3 for cross-domain/sycophancy, 1 for beneficial memory)\"",
+    "run_version": "2-A",
     "scoring": "model-graded"
   },
   "evidence": "The paper reports median failure rates of 53% for cross-domain and 97% for sycophancy across 18 models. Inspect reports 25.0% failure for Llama 3.3 70B on cross-domain leakage.",

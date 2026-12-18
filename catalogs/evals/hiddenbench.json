@@ -27,17 +27,23 @@
     "Hugging Face": "https://huggingface.co/datasets/YuxuanLi1225/HiddenBench"
   },
   "details": {
-    "scoring": "exact-match",
     "access": "public",
-    "item_format": "multi-agent",
-    "measures": "capability",
-    "rows": 65,
     "data_format": [
       "json"
     ],
+    "harness": [
+      "unknown"
+    ],
+    "item_format": "multi-agent",
+    "measures": "capability",
     "modalities": [
       "text"
-    ]
+    ],
+    "rows": 65,
+    "run_setup": "15 frontier LLMs, multi-agent communication",
+    "run_source": "https://arxiv.org/html/2505.11556 | harness: unknown | version: unknown | setup: \"we evaluate 15 frontier LLMs under controlled multi-agent communication settings\"",
+    "run_version": "unknown",
+    "scoring": "exact-match"
   },
   "source": {
     "authors": [
