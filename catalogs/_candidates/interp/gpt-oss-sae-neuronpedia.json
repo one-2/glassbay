@@ -1,6 +1,6 @@
 {
   "added": "2026-12-18",
-  "behavior": "Neuronpedia hosts the public release gpt-oss-sae (Resid Post - 131k) for 1 model(s): gpt-oss-20b. It lists 1 source set(s).",
+  "behavior": "Neuronpedia hosts the public release gpt-oss-sae (GPT-OSS BatchTopK SAEs) for 1 model(s): gpt-oss-20b. It lists 1 source set(s). Page: https://www.neuronpedia.org/gpt-oss-sae.",
   "catalog": "interp",
   "details": {},
   "id": "gpt-oss-sae-neuronpedia",

@@ -8,6 +8,7 @@
   "license": null,
   "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
   "links": {
+    "Paper": "https://transformer-circuits.pub/2026/workspace/index.html",
     "Project": "https://www.neuronpedia.org/jlens"
   },
   "name": "Jacobian Lens (Neuronpedia)",

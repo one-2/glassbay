@@ -1,6 +1,6 @@
 {
   "added": "2026-12-18",
-  "behavior": "Neuronpedia hosts the public release sparse-circuits (Residual Stream) for 1 model(s): circuitgpt-python. It lists 2 source set(s).",
+  "behavior": "Neuronpedia hosts the public release sparse-circuits (Weight-Sparse Transformers) for 1 model(s): circuitgpt-python. It lists 2 source set(s). Page: https://www.neuronpedia.org/sparse-circuits.",
   "catalog": "interp",
   "details": {},
   "id": "sparse-circuits-neuronpedia",
@@ -8,6 +8,7 @@
   "license": null,
   "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
   "links": {
+    "Hugging Face": "https://huggingface.co/openai/circuit-sparsity",
     "Project": "https://www.neuronpedia.org/sparse-circuits"
   },
   "name": "sparse-circuits (Neuronpedia)",

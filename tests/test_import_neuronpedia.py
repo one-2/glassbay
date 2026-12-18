@@ -49,6 +49,18 @@ class Importer(unittest.TestCase):
         self.assertIn("rel-a-neuronpedia", [c["id"] for c in dup])
         self.assertEqual(len(new) + len(dup), len(cands))
 
+    def test_a_bare_site_or_organisation_page_is_no_parent(self):
+        self.assertFalse(N.related("https://neuronpedia.org", "https://neuronpedia.org/x"))
+        self.assertFalse(N.related("https://huggingface.co/org", "https://huggingface.co/org/repo"))
+        self.assertTrue(N.related("https://huggingface.co/org/repo", "https://huggingface.co/org/repo/tree/main"))
+
+    def test_a_listed_source_comes_first_and_a_release_with_none_says_so(self):
+        rel = {"rel-a": {"urls": ["https://arxiv.org/abs/2601.00001"], "descriptionShort": "Title"}}
+        by_id = {c["id"]: c for c in N.build({"m": {"sourceSets": [{**SET, "urls": []}]}}, "2026-12-18", rel)}
+        self.assertIn("Paper", by_id["rel-a-neuronpedia"]["links"])
+        bare = {c["id"]: c for c in N.build({"m": {"sourceSets": [{**SET, "urls": []}]}}, "2026-12-18")}
+        self.assertIn("lists no paper", bare["rel-a-neuronpedia"]["limitation"])
+
     def test_zero_new_when_every_id_is_taken(self):
         cands = N.build({}, "2026-12-18")  # tools and platform only
         new, dup = N.split(cands, set(), {c["id"] for c in cands})

@@ -1,12 +1,12 @@
 {
   "added": "2026-12-18",
-  "behavior": "Neuronpedia hosts the public release gpt2sm-apollojt (Residual Similar L0 Loss E2E + Future Recon) for 1 model(s): gpt2-small. It lists 6 source set(s).",
+  "behavior": "Neuronpedia hosts the public release gpt2sm-apollojt (Identifying Functionally Important Features with End-to-End Sparse Dictionary Learning) for 1 model(s): gpt2-small. It lists 6 source set(s). Page: https://www.neuronpedia.org/gpt2sm-apollojt.",
   "catalog": "interp",
   "details": {},
   "id": "gpt2sm-apollojt-neuronpedia",
   "kind": "sae",
   "license": null,
-  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics. Neuronpedia lists no paper, code or Hugging Face link for it, so the Project link is the Neuronpedia page.",
   "links": {
     "Project": "https://www.neuronpedia.org/gpt2sm-apollojt"
   },

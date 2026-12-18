@@ -19,8 +19,9 @@ BASE = "https://www.neuronpedia.org/"
 TOOLS = {
     "assistant-axis": ("Assistant Axis (Neuronpedia demo)", "Demo of monitoring and capping language models, based on work by Lu et al.",
                        {"Paper": "https://arxiv.org/abs/2601.10387", "Code": "https://github.com/safety-research/assistant-axis"}),
-    "jlens": ("Jacobian Lens (Neuronpedia)", "Revealing a Global Workspace in Language Models.", {}),
-    "nla": ("Natural Language Autoencoders (Neuronpedia)", "Translate activation vectors from language models into natural language descriptions and back.", {}),
+    "jlens": ("Jacobian Lens (Neuronpedia)", "Revealing a Global Workspace in Language Models.", {"Paper": "https://transformer-circuits.pub/2026/workspace/index.html"}),
+    "nla": ("Natural Language Autoencoders (Neuronpedia)", "Translate activation vectors from language models into natural language descriptions and back.",
+            {"Paper": "https://www.anthropic.com/research/natural-language-autoencoders"}),
 }
 # Releases that an entry or a candidate already covers, found by hand (same creator and models). Candidate id -> existing id. A missing existing id is an error.
 SAME_AS = {
@@ -28,8 +29,11 @@ SAME_AS = {
     "llama-scope-neuronpedia": "llama-scope", "olmo3-7b-sae-neuronpedia": "olmo-3-saes", "qwen3-5-saes-neuronpedia": "qwen-3-5-saes",
     "qwen-scope-neuronpedia": "qwen-scope-qwen3-1-7b-base-res-saes", "p70d-sm-neuronpedia": "pythia-70m-deduped-saes",
     "gpt2sm-oai-2023-neuronpedia": "openai-gpt2-small-saes", "gpt2sm-oai-2024-neuronpedia": "openai-gpt2-small-saes",
+    "qwen2-5-7b-it-sae-neuronpedia": "andyrdt-saes-qwen2-5-7b-instruct",
     "gpt2sm-res-jb-neuronpedia": "gpt2-small-saes-reformatted", "transcoders-hp-neuronpedia": "mwhanna-qwen3-4b-transcoders",
 }
+# Not interpretability artefacts (reviewer, GB 257): a steering benchmark and raw neuron dashboards. They count as found and are excluded.
+EXCLUDED = {"axbench-neuronpedia", "neurons-neuronpedia"}
 PLATFORM = ("neuronpedia", "Neuronpedia", "Open source interpretability platform: browse SAE features, run steering and build attribution graphs.", {"Code": "https://github.com/hijohnnylin/neuronpedia"})
 
 
@@ -41,6 +45,20 @@ def page_models(html):
     if start < 0:
         raise ValueError("no initialModels in the page")
     return json.JSONDecoder().raw_decode(text[start + len('"initialModels":'):])[0]
+
+
+def page_releases(html):
+    """{name: release object} for the release objects in the page. They carry the release-level source URLs and a title."""
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', html)
+    text = "".join(json.loads(c) for c in chunks)
+    out = {}
+    for m in re.finditer(r'\{"name":"[^"]+","visibility":"[A-Z]+","isNewUi"', text):
+        try:
+            obj = json.JSONDecoder().raw_decode(text[m.start():])[0]
+        except ValueError:
+            continue
+        out[obj["name"]] = {k: v for k, v in obj.items() if k != "sourceSets"}
+    return out
 
 
 def releases(models):
@@ -58,7 +76,9 @@ def url_key(url):
 
 
 def related(a, b):
-    return a == b or a.startswith(b + "/") or b.startswith(a + "/")
+    """Equal, or one is a parent path of the other. A bare site or an organisation page (fewer than 2 path parts) is no parent."""
+    parts = lambda u: u.split("://", 1)[-1].split("/")
+    return a == b or (a.startswith(b + "/") and len(parts(b)) > 2) or (b.startswith(a + "/") and len(parts(a)) > 2)
 
 
 def label(url):
@@ -74,27 +94,32 @@ def kind(sets):
 
 
 def candidate(name, text, links, added, organisation=None, knd="other"):
+    only = all(u.startswith(BASE) for u in links.values())
     out = {"added": added, "behavior": text, "catalog": "interp", "details": {}, "id": re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
            "kind": knd, "license": None, "links": links, "name": name, "tags": ["Neuronpedia", "auto-extracted"], "tier": "candidate",
-           "limitation": f"Not checked by a person. Read from the Neuronpedia home page on {added}. The page gives no licence, layers, width or metrics."}
+           "limitation": f"Not checked by a person. Read from the Neuronpedia home page on {added}. The page gives no licence, layers, width or metrics."
+                         + (" Neuronpedia lists no paper, code or Hugging Face link for it, so the Project link is the Neuronpedia page." if only else "")}
     if organisation:
         out["source"] = {"organisation": organisation}
     return out
 
 
-def build(models, added):
+def build(models, added, rel=None):
     """The candidate dicts for every release and tool. Returns a list; the caller removes duplicates."""
     out = []
     for release, sets in sorted(releases(models).items()):
         first = sets[0][1]
         creators = sorted({s.get("creatorName") for _, s in sets if s.get("creatorName") and s["creatorName"] != "Unnamed"})
         model_ids = sorted({m for m, _ in sets})
-        links = {"Project": BASE + release}
-        for url in dict.fromkeys(u for _, s in sets for u in s.get("urls") or [] if u.startswith("https://")):
-            links.setdefault(label(url), url)  # a second Project link (a blog post or a W&B run) is dropped: the spec allows one per label
-        desc = (first.get("description") or first.get("type") or "").strip()
+        info = (rel or {}).get(release) or {}
+        links = {}
+        for url in dict.fromkeys([u for u in info.get("urls") or [] if u.startswith("https://")] + [u for _, s in sets for u in s.get("urls") or [] if u.startswith("https://")]):
+            links.setdefault(label(url), url)  # the spec allows one link per label
+        page = BASE + release
+        links.setdefault("Project", page)  # a source that Neuronpedia lists comes first; the Neuronpedia page then goes in the text
+        desc = (info.get("descriptionShort") or first.get("description") or first.get("type") or "").strip()
         text = (f"Neuronpedia hosts the public release {release}" + (f" ({desc})" if desc else "") + f" for {len(model_ids)} model(s): {', '.join(model_ids[:6])}"
-                + (" and more" if len(model_ids) > 6 else "") + f". It lists {len(sets)} source set(s).")
+                + (" and more" if len(model_ids) > 6 else "") + f". It lists {len(sets)} source set(s). Page: {page}.")
         out.append(candidate(f"{release} (Neuronpedia)", text, links, added, creators[0] if len(creators) == 1 else None, kind(sets)))
     for page, (name, text, links) in TOOLS.items():
         out.append(candidate(name, text, {"Project": BASE + page, **links}, added))
@@ -134,12 +159,14 @@ def main(argv=None):
     ap.add_argument("--added", required=True)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
-    cands = build(page_models(Path(args.page).read_text()), args.added)
+    html = Path(args.page).read_text()
+    cands = build(page_models(html), args.added, page_releases(html))
     ids = {p.stem for p in (ROOT / "catalogs").glob("interp/*.json")} | {p.stem for p in (ROOT / "catalogs/_candidates/interp").glob("*.json")}
     new, dup = split(cands, existing_urls(ROOT), ids)
+    new = [c for c in new if c["id"] not in EXCLUDED]
     for c in new if not args.dry_run else []:
         (ROOT / "catalogs/_candidates/interp" / f"{c['id']}.json").write_text(json.dumps(c, indent=2, sort_keys=True, ensure_ascii=False) + "\n")
-    print(f"found {len(cands)}, duplicate {len(dup)}, added {len(new)}")
+    print(f"found {len(cands)}, duplicate {len(dup)}, excluded {len(EXCLUDED & {c['id'] for c in cands})}, added {len(new)}")
     for c in dup:
         print("duplicate:", c["id"])
     return 0

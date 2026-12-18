@@ -1,6 +1,6 @@
 {
   "added": "2026-12-18",
-  "behavior": "Neuronpedia hosts the public release llama3-8b-it-res-jh (Residuals for Llama3-8B) for 1 model(s): llama3-8b-it. It lists 1 source set(s).",
+  "behavior": "Neuronpedia hosts the public release llama3-8b-it-res-jh (Gated SAE for Llama3-8B-Instruct) for 1 model(s): llama3-8b-it. It lists 1 source set(s). Page: https://www.neuronpedia.org/llama3-8b-it-res-jh.",
   "catalog": "interp",
   "details": {},
   "id": "llama3-8b-it-res-jh-neuronpedia",
@@ -8,7 +8,7 @@
   "license": null,
   "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
   "links": {
-    "Project": "https://www.neuronpedia.org/llama3-8b-it-res-jh"
+    "Project": "https://wandb.ai/jiatongg/sae_semantic_entropy/artifacts/model/sae_Meta-Llama-3-8B-Instruct_blocks.25.hook_resid_post_65536/v20"
   },
   "name": "llama3-8b-it-res-jh (Neuronpedia)",
   "source": {
