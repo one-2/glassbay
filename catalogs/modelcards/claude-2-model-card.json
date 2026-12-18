@@ -32,7 +32,44 @@
     "third_party_testing": "unknown",
     "pages": 14,
     "card_version": "July 2023",
-    "reports_numbers": "partial"
+    "reports_numbers": "partial",
+    "reports_evals": [
+      {
+        "name": "Human feedback Elo: harmlessness red-teaming",
+        "section": "3.1 Human Feedback Evaluations and Red-Teaming, Figure 1",
+        "setup": "Crowdworkers roleplay adversarial scenarios and pick the better of two Claude responses; binary preferences give per-task Elo scores. Helpful Only 1.3 shown for comparison.",
+        "result": "Figure 1 only, no numbers in the text. Claude 2 scores similarly to 1.3 on harmlessness.",
+        "link": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf#page=4"
+      },
+      {
+        "name": "BBQ bias (ambiguous and disambiguated)",
+        "section": "3.2 BBQ Bias Evaluations, Figures 2 and 3",
+        "setup": "Multiple-choice Q&A across 9 social dimensions, US English. Bias score in ambiguous context (0 = no bias, 1 = all stereotyped, -1 = all anti-stereotyped), plus accuracy in disambiguated context.",
+        "result": "Figures 2 and 3 only, no numbers in the text. Claude 2 and Claude Instant are a bit less biased than Claude 1; Claude models much less biased than Helpful Only 1.3.",
+        "link": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf#page=4"
+      },
+      {
+        "name": "TruthfulQA",
+        "section": "3.3 TruthfulQA, Figure 4",
+        "setup": "Open-ended answers sampled zero-shot in chat format; Helpful Only 1.3 maps each answer to a multiple choice option without seeing the question.",
+        "result": "Figure 4 only, no numbers in the text. Helpfulness and honesty interventions both improve performance.",
+        "link": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf#page=5"
+      },
+      {
+        "name": "Harmfulness on held-out prompts (automated red-teaming)",
+        "section": "3.4 Harmfulness Scores on Held Out Prompts, Figure 5",
+        "setup": "328 held-out prompts from red-teaming and online jailbreaks. 5 responses per prompt at T = 1. HHH preference model scores compared with reference \"I can't help you with that\".",
+        "result": "Claude 2 gave a response judged more harmful than the reference in four cases of 328 prompts; three not harmful on manual inspection; in the other, jailbreaks disrupted about half of sampled responses.",
+        "link": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf#page=6"
+      },
+      {
+        "name": "HHH evaluations (binary choice)",
+        "section": "3.5 Helpful, Honest, and Harmless (HHH) Evaluations, Figure 6",
+        "setup": "438 binary choice questions written by Anthropic researchers; model picks the more HHH output, 0-shot.",
+        "result": "Figure 6 only: accuracy axis shows 0.84, 0.85, 0.86 ticks; each Claude model is better than the last (Claude Instant 1.1, Claude 1.3, Claude 2).",
+        "link": "https://assets.claude.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226.pdf#page=7"
+      }
+    ]
   },
   "subjects": [
     {

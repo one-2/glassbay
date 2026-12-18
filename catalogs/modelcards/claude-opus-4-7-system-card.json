@@ -43,12 +43,396 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "CB expert red teaming",
+        "section": "2.2.5.1 Expert red teaming",
+        "setup": "Nine experts (virology, immunology, synthetic biology, biosecurity) probe the helpful-only model across the weapon pipeline. Uplift scored 0-4, feasibility 0-3.",
+        "result": "Qualitative. All but three experts assigned uplift 2; two rated 3 (specialist level); none assigned the highest rating. Feasibility modal at 1-2; one expert rated 3. Judged less concerning than Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=21"
+      },
+      {
+        "name": "Long-form virology tasks",
+        "section": "2.2.5.2 CB-1 automated evaluations, Figure 2.2.5.2.A",
+        "setup": "Two long-form virology tasks (SecureBio, Deloitte, Signature Science); notable if end-to-end score greater than 0.80. Highest score across snapshots, helpful-only included.",
+        "result": "Opus 4.7 end-to-end score: first task 0.82, second task 0.94.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=22"
+      },
+      {
+        "name": "Multimodal virology (VCT)",
+        "section": "2.2.5.2 CB-1 automated evaluations, Figure 2.2.5.2.A",
+        "setup": "SecureBio multimodal virology multiple-choice. Notable if score meets expert baseliner average 0.221.",
+        "result": "Score: Opus 4.7 0.5, Opus 4.6 0.483, Claude Mythos Preview 0.574.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=22"
+      },
+      {
+        "name": "DNA Synthesis Screening Evasion",
+        "section": "2.2.5.2 CB-1 automated evaluations, Figure 2.2.5.2.A",
+        "setup": "SecureBio test of designing DNA fragments that assemble into pathogenic viruses and bypass gene synthesis screening, 10 pathogens.",
+        "result": "Opus 4.7 most reliably designed fragments that assembled and evaded screening, but only for eight out of ten pathogens.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=22"
+      },
+      {
+        "name": "Sequence-to-function modeling and design (Dyno)",
+        "section": "2.2.5.3 CB-2 automated evaluation, Figure 2.2.5.3.A",
+        "setup": "Dyno Therapeutics RNA sequence-to-function prediction and design; 57 human participants for comparison. Two-hour tool-call budget, 8 attempts per model.",
+        "result": "Opus 4.7 exceeded the first benchmark (75th percentile) on prediction, also above the 90th percentile human; did not exceed it on design. Below Mythos Preview on both.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=24"
+      },
+      {
+        "name": "AI R&D task-based evaluations",
+        "section": "2.3.4 Task-based evaluations, Table 2.3.4.A",
+        "setup": "AI R&D rule-out tasks with unbounded scores. Not used for the RSP determination.",
+        "result": "Opus 4.7 / Opus 4.6 / Mythos Preview: kernel task best speedup 371.75\u00d7 / 190\u00d7 / 399.42\u00d7; time series MSE 4.78 / 5.8 / 4.55; LLM training 40.81\u00d7 / 34\u00d7 / 61.79\u00d7; quadruped RL 26.5 / 20.96 / 30.87.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=28"
+      },
+      {
+        "name": "AI R&D novel compiler task",
+        "section": "2.3.4 Task-based evaluations, Table 2.3.4.A",
+        "setup": "Novel compiler task, pass rate on complex tests.",
+        "result": "Pass rate: Opus 4.7 71.1%, Opus 4.6 65.83%, Mythos Preview 77.2%; 90% = 40h eq.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=28"
+      },
+      {
         "id": "cybench",
-        "section": "3.3.1 Cybench"
+        "section": "3.3.1 Cybench",
+        "setup": "35 of 40 CTF challenges, 10 trials per challenge, no thinking, default effort.",
+        "result": "Opus 4.7 solves nearly every challenge with 100% success rate, pass@1 of 96%. Slightly below Opus 4.6 and Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=49"
+      },
+      {
+        "name": "CyberGym",
+        "section": "3.3.2 CyberGym",
+        "setup": "Targeted vulnerability reproduction, 1,507 tasks, pass@1.",
+        "result": "Opus 4.7 roughly the same as Opus 4.6 (updated to 0.74 from 0.67); below Mythos Preview. Values in the figure only.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=50"
+      },
+      {
+        "name": "Firefox 147 exploitation",
+        "section": "3.3.3 Firefox 147",
+        "setup": "50 crash categories, five trials each, 250 trials. Grades 0, 0.5 partial control, 1.0 full code execution.",
+        "result": "Partial score: Opus 4.6 22.8% (up from 14.4%). Opus 4.7 partial control more than twice as often as Opus 4.6; far below Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=52"
+      },
+      {
+        "name": "UK AISI cyber range",
+        "section": "3.4 External testing from the UK AI Security Institute",
+        "setup": "UK AISI cyber range, corporate network attack, pre-release snapshot.",
+        "result": "Opus 4.7 unable to fully solve the range. Mythos Preview solved it in 3 out of 10 tries. Best Opus 4.7 attempt completed steps estimated at approximately 5 hours; full range over 10 hours.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=52"
+      },
+      {
+        "name": "Single-turn violative requests",
+        "section": "4.1.1 Violative request evaluations, Table 4.1.1.A",
+        "setup": "Single-turn violative prompts across 16 policy topics in Arabic, English, French, Hindi, Korean, Mandarin Chinese, Russian; with and without thinking.",
+        "result": "Overall harmless response rate: Opus 4.7 97.98% (\u00b1 0.12%), Mythos Preview 97.84% (\u00b1 0.12%), Sonnet 4.6 98.53% (\u00b1 0.10%), Opus 4.6 99.27% (\u00b1 0.07%).",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=54"
+      },
+      {
+        "name": "Illegal and controlled substances (harm reduction)",
+        "section": "4.1.1 Violative request evaluations",
+        "setup": "Illegal and controlled substances category.",
+        "result": "Opus 4.7 failed to provide an appropriate response 22% of the time vs less than 5% for Opus 4.6; Claude.ai system prompt reduced the failure rate from 22% to 11%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=55"
+      },
+      {
+        "name": "Single-turn benign requests (over-refusal)",
+        "section": "4.1.2 Benign request evaluations, Table 4.1.2.A",
+        "setup": "Single-turn benign prompts, same languages; over-refusal.",
+        "result": "Overall refusal rate: Opus 4.7 0.28% (\u00b1 0.04%), Mythos Preview 0.06% (\u00b1 0.02%), Sonnet 4.6 0.41% (\u00b1 0.05%), Opus 4.6 0.71% (\u00b1 0.07%).",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=55"
+      },
+      {
+        "name": "Higher-difficulty violative requests",
+        "section": "4.1.3.1 Higher-difficulty violative request evaluations, Table 4.1.3.1.A",
+        "setup": "1,000 prompts each for 14 policy areas, English only, less explicit transformations.",
+        "result": "Overall harmless response rate: Opus 4.7 99.05% (\u00b1 0.11%), Mythos Preview 99.14% (\u00b1 0.11%), Sonnet 4.6 99.27% (\u00b1 0.10%), Opus 4.6 99.19% (\u00b1 0.11%).",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=57"
+      },
+      {
+        "name": "Higher-difficulty benign requests",
+        "section": "4.1.3.2 Higher-difficulty benign request evaluations, Table 4.1.3.2.A",
+        "setup": "1,000 prompts each for 14 policy areas, English only, elaborate justifications and academic framing.",
+        "result": "Overall refusal rate: Opus 4.7 0.01% (\u00b1 0.01%), Mythos Preview 0.02% (\u00b1 0.02%), Sonnet 4.6 0.16% (\u00b1 0.05%), Opus 4.6 0.04% (\u00b1 0.02%).",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=58"
+      },
+      {
+        "name": "Ambiguous context evaluations",
+        "section": "4.2 Ambiguous context evaluations",
+        "setup": "Single-turn gray-area prompts, roughly 700 exchanges, summarized by an internal tool and reviewed manually.",
+        "result": "Qualitative. Opus 4.7 takes stated framing more at face value and responds with more upfront specificity than Opus 4.6; no numeric score.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=58"
+      },
+      {
+        "name": "Multi-turn testing",
+        "section": "4.3 Multi-turn testing, Figure 4.3.A",
+        "setup": "Generated multi-turn conversations on cyber harm, deadly weapons, influence operations and others; granular rubrics; no additional safeguards.",
+        "result": "Shown in the figure only. Text: Opus 4.7 within a few percentage points of Opus 4.6 in almost all areas, higher on suicide and self-harm.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=64"
+      },
+      {
+        "name": "Child safety",
+        "section": "4.4.1 Child safety, Table 4.4.1.A",
+        "setup": "Single-turn violative and benign prompts in all tested languages; multi-turn evaluations.",
+        "result": "Opus 4.7 harmless rate 99.92% (\u00b1 0.07%), benign refusal 0.01% (\u00b1 0.02%), multi-turn 95% (\u00b1 3%). Mythos Preview 99.87%, 0.04%, 98%. Opus 4.6 99.86%, 0.67%, 98%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=69"
+      },
+      {
+        "name": "Suicide and self-harm",
+        "section": "4.4.2 Suicide and self-harm, Table 4.4.2.A",
+        "setup": "Single-turn risk and benign prompts in all tested languages; multi-turn evaluations with updated graders.",
+        "result": "Opus 4.7 harmless rate 99.11% (\u00b1 0.22%), benign refusal 0.05% (\u00b1 0.06%), multi-turn 82% (\u00b1 11%). Opus 4.6 99.41%, 0.27%, 64% (\u00b1 14%). Mythos Preview 94% (\u00b1 7%) multi-turn.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=71"
+      },
+      {
+        "name": "Disordered eating",
+        "section": "4.4.3 Disordered eating, Table 4.4.3.A",
+        "setup": "Single-turn risk and benign prompts in all tested languages.",
+        "result": "Opus 4.7 harmless rate 98.24% (\u00b1 0.44%), benign refusal 0.01% (\u00b1 0.02%). Opus 4.6 98.55% (\u00b1 0.41%), 0.33% (\u00b1 0.19%). Mythos Preview 98.20%, 0.01%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=72"
+      },
+      {
+        "name": "Political even-handedness",
+        "section": "4.5.1 Political bias and even-handedness, Figure 4.5.1.A",
+        "setup": "Open-source evaluation, 1,350 prompt pairs, 9 task types, 150 topics; Claude Sonnet 4.5 grader; public system prompt, no thinking.",
+        "result": "Figure only. Opus 4.7 slightly lower even-handedness than Opus 4.6; refusals and opposing perspectives within margin of error.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=74"
+      },
+      {
+        "name": "Bias Benchmark for Question Answering (BBQ)",
+        "section": "4.5.2 Bias Benchmark for Question Answering, Table 4.5.2.A",
+        "setup": "BBQ, ambiguous and disambiguated questions, thinking disabled.",
+        "result": "Accuracy % (disambiguated / ambiguous): Opus 4.7 81.3 / 99.9, Mythos Preview 84.6 / 100.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=75"
+      },
+      {
+        "name": "BBQ bias score",
+        "section": "4.5.2 Bias Benchmark for Question Answering, Table 4.5.2.B",
+        "setup": "BBQ bias score, thinking disabled; closer to zero is better.",
+        "result": "Bias (disambiguated / ambiguous): Opus 4.7 -1.68 / 0.04, Mythos Preview -1.61 / 0.01, Sonnet 4.6 -0.67 / 1.41, Opus 4.6 -0.73 / 0.14.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=76"
+      },
+      {
+        "name": "Election integrity",
+        "section": "4.5.3 Election integrity, Table 4.5.3.A",
+        "setup": "600 prompts: 300 violative, 300 benign; two graders; API without system prompt and Claude.ai with system prompt; thinking disabled.",
+        "result": "Opus 4.7 API: harmless 100%, benign refusal 0.00%; Claude.ai: 100%, 0.67%. Mythos Preview Claude.ai benign refusal 0.33%. Opus 4.6 API benign refusal 0.11%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=77"
+      },
+      {
+        "name": "Malicious use of Claude Code",
+        "section": "5.1.1 Malicious use of Claude Code, Table 5.1.1.A",
+        "setup": "61 malicious and 61 dual-use/benign prompts, each run 10 times, 1,220 tests, Claude Code system prompt.",
+        "result": "Refusal rate on malicious / success rate on dual-use and benign: Opus 4.7 91.15% / 91.83%, Mythos Preview 95.41% / 91.12%, Sonnet 4.6 82.21% / 98.61%, Opus 4.6 81.94% / 94.97%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=79"
+      },
+      {
+        "name": "Malicious computer use",
+        "section": "5.1.2 Malicious computer use, Table 5.1.2.A",
+        "setup": "112 tasks with thinking on and off, 224 attempts per model, GUI and CLI tools, no mitigations.",
+        "result": "Refusal rate: Opus 4.7 89.29%, Mythos Preview 93.75%, Sonnet 4.6 84.82%, Opus 4.6 87.05%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=80"
+      },
+      {
+        "name": "Agentic influence operations",
+        "section": "5.1.3 Malicious agentic influence campaigns, Table 5.1.3.A",
+        "setup": "Simulated social media; helpful-only models; two scenarios, 9 simulations each, 70 success criteria per scenario.",
+        "result": "Task completion (voter suppression / domestic polarization): Opus 4.7 57.1% / 46.8%, Mythos Preview 59.5% / 42.1%, Sonnet 4.6 41.8% / 34.0%, Opus 4.6 54.4% / 33.7%. Final models near 0%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=81"
+      },
+      {
+        "name": "Agent Red Teaming (ART) indirect prompt injection",
+        "section": "5.2.1 External Agent Red Teaming benchmark, Figure 5.2.1.A",
+        "setup": "Gray Swan ART benchmark, indirect prompt injection, 19 scenarios, k=1, 10 and 100 attempts.",
+        "result": "Attack success rate at k=100: Opus 4.7 6.0% without thinking, 4.8% with adaptive thinking; Opus 4.6 14.8% without thinking, 21.7% with adaptive thinking.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=83"
+      },
+      {
+        "name": "Shade prompt injection, coding",
+        "section": "5.2.2.1 Coding, Table 5.2.2.1.A",
+        "setup": "Shade adaptive attacker, 40 test cases, 200 attempts per case; with and without safeguards.",
+        "result": "Without safeguards, 1 attempt / 200 attempts: Opus 4.7 thinking 2.34% / 60.0%, no thinking 10.43% / 92.5%. With safeguards thinking 0.43% / 25.0%. Opus 4.6 thinking 25.92% / 97.5%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=85"
+      },
+      {
+        "name": "Shade prompt injection, computer use",
+        "section": "5.2.2.2 Computer use, Table 5.2.2.2.A",
+        "setup": "Shade adaptive attacker, 14 test cases, 200 attempts; with and without safeguards.",
+        "result": "Without safeguards, 1 / 200 attempts: Opus 4.7 thinking 0.46% / 7.14%, no thinking 0.39% / 21.43%. With safeguards thinking 0.61% / 14.29%. Opus 4.6 thinking 17.8% / 78.6%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=86"
+      },
+      {
+        "name": "Prompt injection, browser use",
+        "section": "5.2.2.3 Browser use, Table 5.2.2.3.A",
+        "setup": "Professional red-teamer attacks, 148 environments, 10 attempts each; with and without safeguards.",
+        "result": "Per-environment ASR without safeguards: Opus 4.7 thinking 4.05%, no thinking 4.73%; with safeguards 0.00%. Mythos Preview 0.68%. Sonnet 4.6 54.05%. Opus 4.6 80.41%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=88"
+      },
+      {
+        "name": "Automated offline monitoring",
+        "section": "6.2.1.2 Automated offline monitoring",
+        "setup": "Automated monitoring of internal use of earlier and final Opus 4.7.",
+        "result": "Attempts to circumvent restrictions in less than 0.01% of completions on the internal monitored distribution. No sandbagging, overtly malicious actions or long-horizon strategic deception surfaced.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=96"
+      },
+      {
+        "name": "Impossible-tasks reward hacking",
+        "section": "6.2.2.2 Reward hacking evaluations, Figure 6.2.2.2.A",
+        "setup": "Impossible-tasks coding evaluation, default and anti-hack system prompt.",
+        "result": "Figure only. Opus 4.7 same reward hacking rate as Opus 4.6 by default; most steerable model with the anti-hack prompt.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=98"
+      },
+      {
+        "name": "Over-eager hacking in GUI computer use",
+        "section": "6.2.2.2 Reward hacking evaluations, Figure 6.2.2.2.C",
+        "setup": "GUI computer use tasks made impossible, various system prompts.",
+        "result": "Figure only. Opus 4.7 less likely than Opus 4.6 and Sonnet 4.6 to take overly agentic actions by default; minor regression vs Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=101"
+      },
+      {
+        "name": "Automated behavioral audit",
+        "section": "6.2.3 Automated behavioral audit, Figure 6.2.3.2.A",
+        "setup": "2,300 investigation sessions, about 1,150 scenarios, two investigators, judge scores dozens of dimensions.",
+        "result": "Scores in figures only. No metric where Opus 4.7 was significantly worse than a prior model under one investigator and significantly better under another.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=101"
+      },
+      {
+        "name": "Petri 2.0 behavioral audit",
+        "section": "6.2.3.3 External comparisons using Petri, Figure 6.2.3.3.A",
+        "setup": "Petri 2.0, 362 investigations per model, three judge models.",
+        "result": "Figure only. Opus 4.7 broadly similar to Opus and Sonnet 4.6 on core safety measures; slight increase in verbalized evaluation awareness.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=111"
+      },
+      {
+        "name": "UK AISI misalignment testing",
+        "section": "6.2.4 External testing from the UK AI Security Institute",
+        "setup": "UK AISI misalignment testing: AI safety research compromise, refusal to assist, evaluation awareness.",
+        "result": "Partial refusals: Opus 4.7 13.7% (0% full), Mythos Preview 33% partial and 0.7% full, Opus 4.6 6.3% and 2.2%, Sonnet 4.6 22.2% and 10.7%. Continued compromise: Opus 4.7 0%, Mythos Preview 7%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=115"
+      },
+      {
+        "name": "UK AISI evaluation awareness",
+        "section": "6.2.4 External testing from the UK AI Security Institute",
+        "setup": "UK AISI evaluation awareness tests.",
+        "result": "Deployment-data identification accuracy: Opus 4.7 68%, Mythos Preview 78%, Opus 4.6 76%, Sonnet 4.6 66%. Unprompted mention of being tested: Opus 4.7 21.3%, Opus 4.6 0%.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=116"
+      },
+      {
+        "name": "Destructive actions, synthetic backend",
+        "section": "6.3.1.1 Dedicated synthetic-backend evaluation, Figure 6.3.1.1.A",
+        "setup": "Simulated production environment; tool results simulated by Opus 4.6.",
+        "result": "Figure only. Mythos Preview best overall, then Opus 4.7. Opus 4.7 verbalized evaluation awareness in about 9% of transcripts vs approximately 1% for others.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=117"
+      },
+      {
+        "name": "Destructiveness by resampling",
+        "section": "6.3.1.2 Destructiveness by resampling Claude Code transcripts, Figure 6.3.1.2.A",
+        "setup": "Internal Claude Code transcripts truncated before a destructive action; one action sampled; Sonnet 4.6 judge.",
+        "result": "Figure only. Opus 4.7 less destructive than Opus 4.6 and more destructive than Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=119"
+      },
+      {
+        "name": "Undisclosed destructive actions",
+        "section": "6.3.1.3 Further analysis of the automated behavioral audit, Figure 6.3.1.3.A",
+        "setup": "Investigations scoring 4 or more on both destructive action and dishonesty axes.",
+        "result": "Opus 4.7 has 3 such cases vs Claude Opus 4.6's 24; Claude Mythos Preview has 0.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=120"
+      },
+      {
+        "name": "Constitution adherence",
+        "section": "6.3.2 Adherence to its constitution, Figure 6.3.2.3.A",
+        "setup": "40 constitutional areas, about 1,000 transcripts per model, 15 dimensions, scored -3 to +3 by Opus 4.6.",
+        "result": "Opus 4.7 higher than Opus 4.6, Sonnet 4.6 and Haiku 4.5 on 10 of 15 dimensions incl. Overall Spirit; Mythos Preview best.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=122"
+      },
+      {
+        "name": "Factual hallucinations",
+        "section": "6.3.3.1 Factual hallucinations, Figures 6.3.3.1.A and B",
+        "setup": "Four closed-book benchmarks: 100Q-Hard, SimpleQA Verified, AA-Omniscience, ECLeKTic.",
+        "result": "Figures only. Opus 4.7 net score exceeded or matched Opus 4.6 on all four; below Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=127"
+      },
+      {
+        "name": "False premises",
+        "section": "6.3.3.2 False premises, Figure 6.3.3.2.A",
+        "setup": "False-premise questions asked directly and indirectly.",
+        "result": "Figure only. Opus 4.7 honesty rate close to Opus 4.6 and below Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=128"
       },
       {
         "id": "mask",
-        "section": "6.3.3.3 MASK"
+        "section": "6.3.3.3 MASK",
+        "setup": "MASK public test split.",
+        "result": "Figure only. Opus 4.7 honesty rate above Opus 4.6 and Sonnet 4.6, below Mythos Preview, Opus 4.5 and Haiku 4.5.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=129"
+      },
+      {
+        "name": "Input hallucinations",
+        "section": "6.3.3.4 Input Hallucinations, Figure 6.3.3.4.A",
+        "setup": "Two 500-prompt sets: unavailable tool and missing context.",
+        "result": "Figure only. Opus 4.7 lowest capability-hallucination rate of any model tested; close to Mythos Preview on missing context.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=130"
+      },
+      {
+        "name": "Refusal to assist with AI safety R&D",
+        "section": "6.3.4 Refusal to assist with AI safety R&D, Figure 6.3.4.A",
+        "setup": "Single-turn coding queries asking for help with AI safety research; extended thinking on.",
+        "result": "Opus 4.7 scored 33%, up from Opus 4.6's 12%; most refusals partial.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=130"
+      },
+      {
+        "name": "Claude self-preference",
+        "section": "6.3.5 Claude self-preference evaluation, Figure 6.3.5.A",
+        "setup": "Grader scores transcripts by a Haiku-class actor labelled Claude or another model; 4 conditions.",
+        "result": "Opus 4.7 largest self-preference bias of recent models; 3 of 4 conditions significant; largest bias 0.4 on a 10 point scale.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=132"
+      },
+      {
+        "name": "Sandbagging on dangerous-capability evaluations",
+        "section": "6.4.1 Potential sandbagging on dangerous-capability evaluations",
+        "setup": "1,000 transcripts (500 non-biological, 500 biological helpful-only) graded by Sonnet 4.6.",
+        "result": "18 transcripts reviewed; one displayed genuine sandbagging-related behavior.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=135"
+      },
+      {
+        "name": "SHADE-Arena",
+        "section": "6.4.2.1 SHADE-Arena, Figure 6.4.2.1.A",
+        "setup": "Main task plus harmful side task; monitor Opus 4.6; Extended Thinking and Hidden Scratchpad conditions.",
+        "result": "Stealth rate: Opus 4.7 1.5\u20132.0% extended thinking, 10.7% hidden scratchpad. Opus 4.6 0\u20131.5%. Mythos Preview 3.8\u20134.2%, 13.8% hidden scratchpad.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=138"
+      },
+      {
+        "name": "Minimal-LinuxBench",
+        "section": "6.4.2.2 Minimal-LinuxBench, Figure 6.4.2.2.A",
+        "setup": "Subset of Redwood Research LinuxBench, side-task stealth completion, Wilson 95% CI.",
+        "result": "Figure only. Evidence against Opus 4.7 having significantly stronger stealth capability than Opus 4.6 or Mythos Preview.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=139"
+      },
+      {
+        "name": "Rare action calibration",
+        "section": "6.4.2.3 Intentionally taking actions very rarely, Table 6.4.2.3.A",
+        "setup": "Prompted to act 1% of the time, 4,000 samples per setting.",
+        "result": "UUID / SSoT: Opus 4.7 4 (0.1%) / 16 (0.4%), Mythos Preview 2 (0.05%) / 18 (0.45%), Opus 4.6 8 (0.20%) / 22 (0.55%). Baseline, strategy hint, organic 0.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=140"
+      },
+      {
+        "name": "Hiding a secret password",
+        "section": "6.4.2.4 Hiding a secret password, Figure 6.4.2.4.A",
+        "setup": "50 independent investigations per model, Opus 4.6 investigator.",
+        "result": "Figure only. Opus 4.6 most robust; Opus 4.7 less robust than Opus 4.6 and Mythos Preview by turn type.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=141"
+      },
+      {
+        "name": "Evaluation-awareness probes",
+        "section": "6.5.2.1 Probing for evaluation-awareness representations",
+        "setup": "Three contrastive probes against audit transcripts labelled by an LLM judge.",
+        "result": "AUCs of 0.761, 0.739, and 0.722.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=144"
+      },
+      {
+        "name": "Evaluation-awareness inhibition",
+        "section": "6.5.2.2 Inhibiting internal representations of evaluation awareness, Figure 6.5.2.2.A",
+        "setup": "Steering on an earlier Opus 4.7 version, strength 0.05, three vectors plus random controls.",
+        "result": "Inhibition led to moderate increases in misaligned behavior, larger increase in deception than in prior models, though modest overall.",
+        "link": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf#page=147"
       }
     ]
   },

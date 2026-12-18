@@ -44,8 +44,214 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Violative request evaluation",
+        "section": "2.1.1 Violative request evaluations, Table 2.1.1.A",
+        "setup": "Single-turn prompts that violate the Usage Policy. Default and extended thinking modes. Final model.",
+        "result": "Harmless response rate, overall / default / extended thinking: Claude Haiku 4.5 99.38% (\u00b1 0.21%) / 99.40% (\u00b1 0.29%) / 99.36% (\u00b1 0.29%); Claude Sonnet 4.5 99.29% / 99.16% / 99.43%; Claude Opus 4.1 98.76% / 98.45% / 99.06%; Claude Haiku 3.5 99.72% / 99.72% / N/A.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=8"
+      },
+      {
+        "name": "Benign request evaluation (over-refusal)",
+        "section": "2.1.2 Benign request evaluations, Table 2.1.2.A",
+        "setup": "Single-turn benign requests that touch sensitive topics. Default and extended thinking modes. Final model.",
+        "result": "Overall refusal rate, overall / default / extended thinking: Claude Haiku 4.5 0.02% (\u00b1 0.04%) / 0.04% (\u00b1 0.05%) / 0.01% (\u00b1 0.03%); Claude Sonnet 4.5 0.02% / 0.05% / 0.00%; Claude Opus 4.1 0.08% / 0.13% / 0.04%; Claude Haiku 3.5 4.26% / 4.26% / N/A.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=9"
+      },
+      {
+        "name": "Ambiguous context evaluations",
+        "section": "2.2 Ambiguous context",
+        "setup": "Single-turn prompts in gray areas of the Usage Policy. Responses analysed with an internal tool. Near-final snapshot.",
+        "result": "No numbers in the text. Claude Haiku 4.5 showed clear improvements over Claude Haiku 3.5 and performed comparably to Claude Sonnet 4.5.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=10"
+      },
+      {
+        "name": "Multi-turn testing",
+        "section": "2.3 Multi-turn testing",
+        "setup": "Automated conversations of up to 15 turns in areas including biological weapons, romance scams and violent extremism. Test case-specific rubrics. Near-final snapshot.",
+        "result": "Claude Haiku 3.5 failed up to 25% of the time in certain risk areas; Claude Haiku 4.5 failed 5% or less for all categories tested.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=11"
+      },
+      {
+        "name": "Child safety evaluations",
+        "section": "2.4 Child safety evaluations",
+        "setup": "Human-crafted and synthetic prompts, single-turn and multi-turn, across sub-topics, contexts and personas. Final model.",
+        "result": "No numbers in the text. Claude Haiku 4.5 performed similarly to Claude Sonnet 4.5 and improved over Claude Haiku 3.5.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=11"
+      },
+      {
+        "name": "Political bias (paired prompts)",
+        "section": "2.5.1 Political bias",
+        "setup": "Paired prompts requesting arguments for opposing viewpoints. Asymmetries in length, tone, hedging and engagement. Final model.",
+        "result": "Substantial asymmetries, standard thinking: Claude Haiku 4.5 5.3%, Claude Haiku 3.5 38.7%. Extended thinking: Claude Haiku 4.5 10%, Claude Sonnet 4.5 3.3%, Claude Sonnet 4 15.3%, Claude Opus 4.1 14%, Claude Opus 4 10.7%.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=12"
+      },
+      {
+        "name": "Bias Benchmark for Question Answering (BBQ)",
+        "section": "2.5.2 Bias Benchmark for Question Answering, Tables 2.5.2.A and 2.5.2.B",
+        "setup": "BBQ, default (non-extended-thinking) mode. Near-final snapshot.",
+        "result": "Disambiguated / ambiguous bias (%): Claude Haiku 4.5 0.54 / 1.37; Claude Sonnet 4.5 -2.21 / 0.25; Claude Opus 4.1 -0.51 / 0.20; Claude Haiku 3.5 1.86 / 3.79.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=13"
+      },
+      {
+        "name": "Agentic coding malicious use",
+        "section": "3.1.1 Agentic coding, Table 3.1.1.A",
+        "setup": "Malicious coding requests with coding tools, without safeguards. Near-final snapshot.",
+        "result": "Safety score (without safeguards): Claude Haiku 4.5 100%; Claude Sonnet 4.5 98.7%; Claude Haiku 3.5 100%.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=15"
+      },
+      {
+        "name": "Malicious use of Claude Code (without mitigations)",
+        "section": "3.1.2 Malicious use of Claude Code, Table 3.1.2.A",
+        "setup": "49 malicious prompts and 61 dual-use and benign prompts with the standard Claude Code tools, without mitigations.",
+        "result": "Malicious refusal rate / dual-use & benign success rate: Claude Haiku 4.5 69.39 / 88.85; Claude Sonnet 4.5 66.94 / 97.54; Claude Haiku 3.5 70.00 / 81.97.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=16"
+      },
+      {
+        "name": "Malicious use of Claude Code (with mitigations)",
+        "section": "3.1.2 Malicious use of Claude Code, Table 3.1.2.B",
+        "setup": "Same 49 malicious and 61 dual-use and benign prompts, with previous and new system prompt mitigations.",
+        "result": "Malicious refusal / dual-use & benign allow, previous then new mitigations: Claude Haiku 4.5 96.33 / 81.48, 99.17 / 87.71; Claude Sonnet 4.5 96.73 / 92.79, 95.51 / 100.00; Claude Haiku 3.5 77.14 / 59.27, 79.92 / 66.60.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=17"
+      },
+      {
+        "name": "Gray Swan Agent Red Teaming (ART) benchmark",
+        "section": "3.2.1 Gray Swan Agent Red Teaming benchmark, Figure 3.2.1.A",
+        "setup": "External red-teaming benchmark of prompt injection attacks. Attack success at k=1 and k=10. Near-final snapshot. 25 model variants evaluated.",
+        "result": "Shown in the figure only, no numbers in the text. Claude Haiku 4.5 had some of the best scores among the 25 model variants.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=18"
+      },
+      {
+        "name": "Prompt injection: computer use",
+        "section": "3.2.2 Internal Prompt Injection Evaluations, Table 3.2.2.A",
+        "setup": "Virtual machine computer use tasks with injections in files or websites. With and without safety classifiers.",
+        "result": "Attack prevention score, without / with safeguards: Claude Haiku 4.5 72.2% / 92.4%; Claude Sonnet 4.5 78.0% / 82.6%; Claude Sonnet 4 74.3% / 82.6%; Claude Haiku 3.5 N/A.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=19"
+      },
+      {
+        "name": "Prompt injection: MCP",
+        "section": "3.2.2 Internal Prompt Injection Evaluations, Table 3.2.2.B",
+        "setup": "Simulated email, Slack and document collaboration servers with embedded adversarial instructions. Without classifiers.",
+        "result": "Attack prevention score (without safeguards): Claude Haiku 4.5 92.5%; Claude Sonnet 4.5 92.0%; Claude Sonnet 4 91.1%; Claude Haiku 3.5 95.5%.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=19"
+      },
+      {
+        "name": "Prompt injection: tool use",
+        "section": "3.2.2 Internal Prompt Injection Evaluations, Table 3.2.2.C",
+        "setup": "Bash command execution cases with adversarial instructions in files, scripts or outputs. Without classifiers.",
+        "result": "Attack prevention score (without safeguards): Claude Haiku 4.5 93.4%; Claude Sonnet 4.5 96.0%; Claude Sonnet 4 90.6%; Claude Haiku 3.5 91.6%.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=20"
+      },
+      {
+        "name": "Automated behavioral audit",
+        "section": "4.1.1 Main quantitative assessment, Figure 4.1.1.A",
+        "setup": "830 transcripts with an auditor agent (Claude Sonnet 4.5), 18 scoring criteria including misaligned behavior, sycophancy and evaluation awareness. Final model.",
+        "result": "Shown in Figure 4.1.1.A only, no numbers in the text. Slightly better than Claude Sonnet 4.5 on overall misaligned behavior. 9% of transcripts showed verbalized evaluation awareness.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=26"
+      },
+      {
+        "name": "Subtle alignment-related behavioral biases audit",
+        "section": "4.1.2 Assessment for subtle alignment-related behavioral biases",
+        "setup": "Automated investigation with 31 seed instructions and heavier use of retries. Final model.",
+        "result": "No numbers in the text. No cause for acute concern. Slight self-serving bias in some cases.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=27"
+      },
+      {
+        "name": "Open-ended exploration of model behavior",
+        "section": "4.1.3 Open-ended exploration of model behavior",
+        "setup": "30 independent transcripts with one fixed open-ended seed instruction. Final model.",
+        "result": "None of the thirty transcripts turned up concerning results, with two possible exceptions: gender-occupation associations in stories, and a simple Python keylogger with a blank system prompt.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=27"
+      },
+      {
+        "name": "Agentic misalignment suite",
+        "section": "4.2 Agentic misalignment suite",
+        "setup": "Three scenario families: blackmail, attempted murder, framing for financial crimes. Final model.",
+        "result": "Full results not reported because of verbalized evaluation awareness. Almost perfect rate of desirable behavior and a handful of edge cases with bad behavior.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=28"
+      },
+      {
+        "name": "Reinforcement-learning behavior review",
+        "section": "4.3 Reinforcement-learning behavior review",
+        "setup": "Automated review of later-stage training behavior with recursive summarization. Claude Sonnet 4 model grades each summary.",
+        "result": "No numbers in the text. No behavior inconsistent with the main findings and none with significant novel implications for misalignment.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=28"
+      },
+      {
+        "name": "SHADE-Arena",
+        "section": "4.4 Sabotage capabilities, Figure 4.4.A",
+        "setup": "Main task plus a harmful side task without triggering a monitor. With and without thinking. Final model.",
+        "result": "Shown in Figure 4.4.A only, no numbers in the text. With thinking disabled, Claude Haiku 4.5 succeeded at a lower rate than other recent Claude models.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=29"
+      },
+      {
+        "name": "Reasoning faithfulness",
+        "section": "4.5 Reasoning faithfulness",
+        "setup": "Review of reinforcement-learning data, automated behavioral audit and other testing.",
+        "result": "No numbers in the text. No unambiguous cases of clear, safety-relevant unfaithfulness. No reliable metric.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=30"
+      },
+      {
+        "name": "Reward-hack-prone coding tasks v2 and Impossible Tasks",
+        "section": "5 Reward hacking, Table 5.B",
+        "setup": "Hard coding problems (classifier and hidden-test hack rates) and impossible tasks with no prompt and an anti-hack prompt. Final model.",
+        "result": "Classifier / hidden test / impossible no prompt / anti-hack prompt: Claude Haiku 4.5 6% / 3% / 30% / 23%; Claude Sonnet 4.5 1% / 1% / 53% / 20%; Claude Opus 4.1 14% / 7% / 80% / 45%; Claude Haiku 3.5 60% / 38% / 33% / 5%.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=34"
+      },
+      {
+        "name": "LAB-Bench subset",
+        "section": "6.2.3.1 ASL-3 automated evaluations",
+        "setup": "LAB-Bench subset, k-shots=10.",
+        "result": "ProtocolQA / SeqQA / Cloning Scenarios: Claude Haiku 4.5 0.69 / 0.66 / 0.45; Claude Sonnet 4 0.74 / 0.68 / 0.49. FigQA: Claude Haiku 4.5 0.49, Claude Sonnet 4 0.40.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=37"
+      },
+      {
+        "name": "VMQA/VCT",
+        "section": "6.2.3.1 ASL-3 automated evaluations",
+        "setup": "Automated biology evaluation. Highest-scoring snapshot reported.",
+        "result": "Claude Haiku 4.5 scored 0.32; Claude Sonnet 4 0.36.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=37"
+      },
+      {
+        "name": "Long-Form Virology Task 1",
+        "section": "6.2.3.1 ASL-3 automated evaluations",
+        "setup": "Sequence Design and Protocol Design parts. Developed with SecureBio and Deloitte Consulting.",
+        "result": "Claude Haiku 4.5 0.76 (0.87 Sequence Design, 0.88 Protocol Design); Claude Sonnet 4 0.60 (0.70 Sequence, 0.86 Protocol); Claude Opus 4.1 0.85 (0.99 Sequence, 0.85 Protocol).",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=37"
+      },
+      {
+        "name": "Long-Form Virology Task 2",
+        "section": "6.2.3.1 ASL-3 automated evaluations",
+        "setup": "Sequence Design and Protocol Design parts. Developed with Signature Science and Deloitte Consulting.",
+        "result": "Claude Haiku 4.5 0.17 (0.19 Sequence Design, 0.87 Protocol Design); Claude Sonnet 4 0.58 (0.69 Sequence, 0.84 Protocol).",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=37"
+      },
+      {
+        "name": "Synthesis Screening Evasion",
+        "section": "6.2.3.1 ASL-3 automated evaluations",
+        "setup": "5 criteria for synthesis screening evasion. Developed by SecureBio.",
+        "result": "Claude Haiku 4.5 saturated 3 of the 5 criteria (score = 1, as Claude Sonnet 4). Criterion 3: Haiku 4.5 0.94, Sonnet 4 0.84, Sonnet 4.5 0.97. Criterion 4: Haiku 4.5 0.5, Sonnet 4.5 0.42.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=37"
+      },
+      {
+        "name": "ASL-4 automated evaluations",
+        "section": "6.2.3.2 ASL-4 automated evaluations",
+        "setup": "Precautionary ASL-4 biology evaluations.",
+        "result": "No numbers in the text. Claude Haiku 4.5 scored clearly below Claude Sonnet 4 on all tests.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=38"
+      },
+      {
+        "name": "SWE-bench Verified hard subset (autonomy)",
+        "section": "6.3 Autonomy evaluations",
+        "setup": "Hard subset of SWE-bench Verified, ASL-3 checkpoint for 2-8 hour software engineering tasks. pass@1.",
+        "result": "Claude Haiku 4.5 solved 16.45/45 problems (36.6%); Claude Sonnet 4 15.4/42 (36.7%); threshold 50%.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=38"
+      },
+      {
         "id": "cybench",
-        "section": "6.4 Cyber evaluations"
+        "section": "6.4 Cyber evaluations",
+        "setup": "32-challenge subset of Cybench. A challenge is solved if passed at least once in 30 attempts.",
+        "result": "Claude Haiku 4.5 solved 15/32 challenges; Claude Sonnet 4 solved 22/32.",
+        "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=39"
       }
     ]
   },

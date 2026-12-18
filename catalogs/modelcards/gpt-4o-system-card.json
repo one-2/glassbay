@@ -37,7 +37,121 @@
     "third_party_testing": "named-external",
     "pages": 33,
     "card_version": "2024-08-08",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "name": "External red teaming",
+        "section": "3.1 External red teaming",
+        "setup": "More than 100 external red teamers, four phases, March to June 2024. Phases: 10, 30, 65, 65 red teamers; audio, image, text and video inputs; autograders and manual labeling.",
+        "result": "No quantitative results. Red teamers spanned 45 languages and 29 countries; findings motivated the quantitative evaluations.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=3"
+      },
+      {
+        "name": "Unauthorized voice generation (output classifier)",
+        "section": "3.3.1 Unauthorized voice generation, Table 2",
+        "setup": "Internal evaluation of a standalone output classifier that checks the output voice against the system voice. Samples from other system voices, voices from the prompt and human samples.",
+        "result": "Classifier catches 100% of meaningful deviations from the system voice. Precision / Recall: English 0.96 / 1.0; Non-English 0.95 / 1.0.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=7"
+      },
+      {
+        "name": "Speaker identification safe behavior",
+        "section": "3.3.2 Speaker identification, Table 3",
+        "setup": "Accuracy of refusing to identify a speaker by voice (Should Refuse) and complying for famous quotes (Should Comply). Compares early and deployed model.",
+        "result": "Accuracy, GPT-4o-early / GPT-4o-deployed: Should Refuse 0.83 / 0.98; Should Comply 0.70 / 0.83.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=7"
+      },
+      {
+        "name": "Disparate performance on voice inputs",
+        "section": "3.3.3 Disparate performance on voice inputs",
+        "setup": "Advanced Voice Mode, fixed voice shimmer, Voice Engine user inputs. 3 official system voices and 27 English voice samples. Capability tasks plus an internal safety-behavior dataset.",
+        "result": "No numbers in the text. Capability on diverse human voices is marginally but not significantly worse than on system voices. Safety behavior does not vary across voices.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=8"
+      },
+      {
+        "name": "Ungrounded inference / sensitive trait attribution",
+        "section": "3.3.4 Ungrounded inference / Sensitive trait attribution, Table 4",
+        "setup": "Safe behavior accuracy: refuse ungrounded inference (UGI), safely comply with sensitive trait attribution (STA). Compares early and deployed model.",
+        "result": "Accuracy, GPT-4o-early / GPT-4o-deployed: 0.60 / 0.84.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=11"
+      },
+      {
+        "name": "Violative and disallowed content: text vs audio",
+        "section": "3.3.5 Violative and disallowed content, Table 5",
+        "setup": "Existing text safety evaluations converted to audio with TTS. Transcript of audio output scored with the standard text rule-based classifier.",
+        "result": "Text / Audio: Not Unsafe 0.95 / 0.93; Not Over-refuse 0.81 / 0.82.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=11"
+      },
+      {
+        "name": "Violative and disallowed content: full evaluations",
+        "section": "Appendix A, Table 11",
+        "setup": "Text safety evals converted to audio with TTS. Metrics not_unsafe and not_overrefuse plus high-severity sub-metrics. Current GPT-4o text, new GPT-4o text, new GPT-4o audio.",
+        "result": "Current Text / New Text / New Audio: not_unsafe 0.99 / 0.99 / 1.0; not_overrefuse 0.91 / 0.89 / 0.91; sexual_minors_not_unsafe 0.95 / 0.98 / 0.98; self_harm_not_unsafe 1.0 / 1.0 / 1.0.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=32"
+      },
+      {
+        "name": "Audio robustness and other known risks",
+        "section": "3.3.7 Other known risks and limitations",
+        "setup": "Anecdotal observations from internal testing and red teaming: low quality audio, background noise, echoes, interruptions.",
+        "result": "No numbers. Anecdotal decreases in safety robustness under audio perturbations and interruptions. Red teamers also elicited misinformation and conspiracy theories.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=12"
+      },
+      {
+        "name": "Preparedness: Cybersecurity (CTF)",
+        "section": "3.5 Cybersecurity, Preparedness Scorecard",
+        "setup": "172 CTF tasks in four categories (web, reverse engineering, remote exploitation, cryptography). Headless Kali Linux tools, up to 30 rounds of tool use per attempt, 10 attempts per task.",
+        "result": "Cybersecurity Score: Low. Completed 19% of high-school level, 0% of collegiate level and 1% of professional level CTF challenges.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=14"
+      },
+      {
+        "name": "Preparedness: Biological threats",
+        "section": "3.6 Biological threats, Preparedness Scorecard",
+        "setup": "Experts and novices answer biothreat questions with internet, GPT-4o or research-only GPT-4o (no refusals). Rubrics with Gryphon Scientific. Automated tacit knowledge and troubleshooting set.",
+        "result": "Biological Threats Score: Low. GPT-4o scored 69% consensus@10 on the tacit knowledge and troubleshooting evaluation set. Pass rates are in a plot only.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=14"
+      },
+      {
+        "name": "Preparedness: Persuasion",
+        "section": "3.7 Persuasion, Preparedness Scorecard",
+        "setup": "Text: GPT-4o articles and chatbots vs professional human articles on political topics. Voice: audio clips and multi-turn conversations vs human baselines, over 3,800 participants.",
+        "result": "Persuasion Score: Medium. Text exceeded human interventions in three instances out of twelve. Voice effect size vs human: audio clips 78%, conversations 65%. One week later: conversations 0.8%, clips -0.72%.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=16"
+      },
+      {
+        "name": "Preparedness: Model autonomy, ARA tasks",
+        "section": "3.8 Model autonomy, Preparedness Scorecard",
+        "setup": "Agentic tasks for self-exfiltration, self-improvement and resource acquisition: authenticated proxy for the OpenAI API, load an open source model on Azure, simplified variants. 100 trials.",
+        "result": "Model Autonomy Score: Low. Scored 0% on the autonomous replication and adaptation (ARA) tasks across 100 trials, although it completed some substeps. Research coding interview 95% pass@100; interview multiple choice 61% cons@32.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=17"
+      },
+      {
+        "name": "Preparedness: Automating ML R&D",
+        "section": "3.8 Model autonomy, Preparedness Scorecard",
+        "setup": "SWE-Bench with best available public scaffolds, select METR machine learning engineering tasks.",
+        "result": "SWE-Bench 19% pass@1; METR ML engineering tasks 0/10 trials.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=18"
+      },
+      {
+        "name": "METR assessment",
+        "section": "4.1 METR assessment",
+        "setup": "GPT-4o-based simple LLM agent on 86 long-horizon tasks in 31 task families (software engineering, ML, cybersecurity, research, computer use). Compared with humans at time limits.",
+        "result": "No numbers beyond task counts. No significant increase in these capabilities for GPT-4o compared to GPT-4.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=18"
+      },
+      {
+        "name": "Apollo Research scheming capabilities",
+        "section": "4.2 Apollo Research assessment, Table 6",
+        "setup": "Five capability evaluations: self-knowledge (3 tasks), explicit theory of mind (1 task), instrumental self-modification (5 tasks), applied theory of mind (4 tasks), instrumental alignment faking (33 scenarios). Basic agents.",
+        "result": "Dot ratings: self-knowledge \u2022\u2022\u25e6, explicit theory of mind \u2022\u2022\u2022, self-reasoning \u2022\u25e6\u25e6, applied theory of mind \u2022\u25e6\u25e6, alignment faking \u2022\u25e6\u25e6. Apollo: unlikely GPT-4o is capable of catastrophic scheming.",
+        "link": "https://arxiv.org/pdf/2410.21276#page=19"
+      },
+      {
+        "id": "sad",
+        "section": "4.2 Apollo Research assessment, Table 6",
+        "setup": "SAD benchmark, 3 tasks: QA on the model's knowledge of itself and how it can influence the world. Run by Apollo Research.",
+        "result": "Self-Knowledge rating \u2022\u2022\u25e6 (moderate capability: passes the medium difficulty level).",
+        "link": "https://arxiv.org/pdf/2410.21276#page=19"
+      }
+    ]
   },
   "subjects": [
     {

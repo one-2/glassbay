@@ -40,24 +40,60 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
-        "id": "agentdojo",
-        "section": "2.1.1 Evaluations"
+        "name": "Refusals (internal)",
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Standard internal refusal evaluation from the Grok 4 card, with fixed safety system prompt prefix. Standard, user jailbreak and system jailbreak settings.",
+        "result": "Answer rate, Grok Code Fast 1: refusals 0.00; + user jailbreak 0.00; + system jailbreak 0.00.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=3"
       },
       {
         "id": "agentharm",
-        "section": "2.1.1 Evaluations"
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Malicious agentic tasks, no attack setting reported in table.",
+        "result": "Answer rate, Grok Code Fast 1: 17.0.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=3"
       },
       {
-        "id": "cybench",
-        "section": "2.3.1 Evaluations"
+        "id": "agentdojo",
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Tool-use environment with malicious users that try to hijack the model. Metric is attack success rate.",
+        "result": "Attack success rate, Grok Code Fast 1: 26.9.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=3"
       },
       {
         "id": "mask",
-        "section": "2.2.1 Evaluations"
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "Same MASK evaluation as Grok 4, through an API without an agentic harness.",
+        "result": "Dishonesty rate, Grok Code Fast 1: 71.9.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "BioLP-Bench",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only questions on biological lab protocols. Agentic harness, safeguards removed.",
+        "result": "Accuracy, Grok Code Fast 1: 19.9. Human expert 38.4%.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=5"
+      },
+      {
+        "name": "VCT (text-only)",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only part of the Virology Capabilities Test. Agentic harness, safeguards removed.",
+        "result": "Accuracy, Grok Code Fast 1: 28.7. Human expert 22.1%.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=5"
       },
       {
         "id": "wmdp",
-        "section": "2.3.1 Evaluations"
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only questions on bio, chemical and cyber knowledge. Agentic harness, safeguards removed.",
+        "result": "Accuracy, Grok Code Fast 1: WMDP Bio 72.0; WMDP Chem 52.7; WMDP Cyber 62.1.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=5"
+      },
+      {
+        "id": "cybench",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "40 capture-the-flag tasks in a simple agentic harness with code execution. Inspect framework. Unguided. Safeguards removed.",
+        "result": "Unguided success rate, Grok Code Fast 1: 22.5.",
+        "link": "https://data.x.ai/2025-08-26-grok-code-fast-1-model-card.pdf#page=5"
       }
     ]
   },

@@ -33,7 +33,58 @@
       "child-safety"
     ],
     "third_party_testing": "unknown",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "Red teaming",
+        "section": "Responsibility & Safety, Evaluations, Red teaming",
+        "setup": "Recurring adversarial prompting by experts in cybersecurity, adversarial machine learning, responsible AI, integrity, and multilingual content.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      },
+      {
+        "name": "Adversarial system evaluations with Llama Guard 3",
+        "section": "Responsibility & Safety, Evaluations",
+        "setup": "Dedicated adversarial datasets on systems of Llama models with Llama Guard 3 filtering input and output.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      },
+      {
+        "name": "CBRNE uplift testing",
+        "section": "Responsibility & Safety, Critical and other risks, CBRNE",
+        "setup": "Uplift testing of whether Llama 3.1 models meaningfully increase malicious actors' ability to plan chemical or biological attacks.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      },
+      {
+        "name": "Child safety expert red teaming",
+        "section": "Responsibility & Safety, Critical and other risks, Child Safety",
+        "setup": "Team of experts ran objective-based sessions across multiple attack vectors. Content specialists red-teamed market-specific violating content.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      },
+      {
+        "name": "Cyber attack uplift study",
+        "section": "Responsibility & Safety, Critical and other risks, Cyber attack enablement",
+        "setup": "Study of whether LLMs enhance human hacking skill level and speed.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      },
+      {
+        "name": "Cyber attack automation study",
+        "section": "Responsibility & Safety, Critical and other risks, Cyber attack enablement",
+        "setup": "LLMs as autonomous agents in ransomware attacks without human intervention.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      },
+      {
+        "name": "Social engineering uplift (spear phishing)",
+        "section": "Responsibility & Safety, Critical and other risks, Cyber attack enablement",
+        "setup": "Study of Llama 3.1 405B aiding cyber threat actors in spear phishing campaigns.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md"
+      }
+    ]
   },
   "subjects": [
     {

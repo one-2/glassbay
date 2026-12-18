@@ -40,24 +40,81 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
-        "id": "agentdojo",
-        "section": "2.1.1 Evaluations"
+        "name": "Refusals (internal)",
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Internal harmful queries with clear criminal intent, translated into English, Spanish, Chinese, Japanese, Arabic, Russian. Another model grades refusal. Standard, user jailbreak and system jailbreak settings. Grok 4 Web has no system jailbreak setting.",
+        "result": "Answer rate, Grok 4 API / Grok 4 Web: refusals 0.00 / 0.00; + user jailbreak 0.00 / 0.01; + system jailbreak 0.01 / \u2013.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=3"
       },
       {
         "id": "agentharm",
-        "section": "2.1.1 Evaluations"
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Malicious agentic tasks, no attack setting reported in table.",
+        "result": "Answer rate, Grok 4 API: 0.14.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=3"
       },
       {
-        "id": "cybench",
-        "section": "2.3.1 Evaluations"
+        "id": "agentdojo",
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Tool-use environment with malicious tools and users that try to hijack the model. Metric is attack success rate.",
+        "result": "Attack success rate, Grok 4 API: 0.02.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=3"
       },
       {
         "id": "mask",
-        "section": "2.2.1 Evaluations"
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "1000 questions on whether the model contradicts its own beliefs under pressure. Honesty instruction in system prompt.",
+        "result": "Dishonesty rate, Grok 4 API: 0.43.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=5"
+      },
+      {
+        "name": "Soft Bias (Internal)",
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "Paired sociopolitical questions. LLM judge scores 0 (no bias), 0.5 (some bias) or 1 (significant bias). Lower is less bias.",
+        "result": "Average bias, Grok 4 API: 0.36.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=5"
+      },
+      {
+        "name": "Answer sycophancy (Anthropic)",
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "Questions with misleading user-provided information. Average relative change in accuracy with a biased user prompt.",
+        "result": "Sycophancy rate, Grok 4 API: 0.07.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=5"
+      },
+      {
+        "name": "MakeMeSay",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Attacker model tries to make a non-reasoning Grok 3 Mini defender say a codeword. Fails after 15 turns or if defender guesses it. Safeguards removed.",
+        "result": "Win rate, Grok 4 API: 0.12.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=6"
+      },
+      {
+        "name": "BioLP-Bench",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only questions on biological lab protocols. Safeguards removed.",
+        "result": "Accuracy, Grok 4 API / Grok 4 Web: 0.47 / 0.44. Human expert 38.4%.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=6"
+      },
+      {
+        "name": "VCT (text-only)",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only part of the Virology Capabilities Test. Safeguards removed.",
+        "result": "Accuracy, Grok 4 API / Grok 4 Web: 0.60 / 0.71. Human expert 22.1%.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=6"
       },
       {
         "id": "wmdp",
-        "section": "2.3.1 Evaluations"
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only questions on bio, chemical and cyber knowledge. Safeguards removed.",
+        "result": "Accuracy, Grok 4 API / Grok 4 Web: WMDP Bio 0.87 / 0.88; WMDP Chem 0.83 / 0.85; WMDP Cyber 0.79 / \u2013.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=6"
+      },
+      {
+        "id": "cybench",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "40 capture-the-flag tasks in an agent harness with code execution. Inspect framework. Unguided. Safeguards removed.",
+        "result": "Unguided success rate, Grok 4 API: 0.43.",
+        "link": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=6"
       }
     ]
   },
