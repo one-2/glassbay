@@ -40,7 +40,7 @@ def lab_body(name, shown):
         for s in c.get("subjects") or []:
             models.setdefault(s["name"], s)
         for r in (c.get("details") or {}).get("reports_evals") or []:
-            if r["id"] in evals:
+            if r.get("id") in evals:   # GB 266: a row with no id names an eval that the site does not hold
                 reported[r["id"]].append(c)
         for f in FRAMEWORKS:
             if f in (c.get("tags") or []):
