@@ -509,6 +509,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc { max-width: 52rem; margin-inline: auto; padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
 .doc h1 { font: 400 clamp(2.2rem, 5vw, 3.2rem)/1.05 var(--serif); letter-spacing: -.02em; margin-bottom: 1rem; }
 .doc h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 2.75rem 0 .75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); scroll-margin-top: 64px; }
+.doc h3 { margin: 1.5rem 0 .4rem; font-size: 1.05rem; }
 .doc h1 + p + h2 { border-top: 0; margin-top: 2rem; }
 .doc p, .doc li { line-height: 1.65; }
 .doc ol, .doc ul { padding-left: 1.5rem; margin: 0 0 1rem; }
@@ -744,14 +745,16 @@ select { background: var(--surface); color: var(--ink); }
 /* Safety map (GB 162, GB 219). Cards are .entry.full, tables are .table-wrap + .grid, headings follow .doc h2. See STYLE.md. */
 .safety-map { padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
 .safety-map h1 { margin-bottom: 1rem; }
-.safety-map h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 2.5rem 0 .75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); text-wrap: balance; }
+.safety-map h2 { font: 400 clamp(1.4rem, 2.4vw, 1.8rem)/1.2 var(--serif); margin: 1.5rem 0 .25rem; padding-top: .75rem; border-top: 1px solid var(--line); text-wrap: balance; }
 .safety-map > .table-wrap { margin: 1rem 0 0; overflow-x: auto; }
 .map-group, .map-cards .entry { scroll-margin-top: 66px; }
-.map-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; align-items: start; margin-top: 1rem; }
-.map-cards > .label { grid-column: 1 / -1; margin: 0; }
-.map-cards .entry { margin: 0; height: 100%; }
-.map-cards .entry > * { margin-inline: 0; }
-.map-cards .entry h3 + .behavior { margin-top: .4rem; }
+.map-cards { margin-top: .5rem; }
+.map-cards .entry { margin: 0; padding: .4rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none; display: grid; grid-template-columns: minmax(9rem, 13rem) 1fr; column-gap: 1rem; align-items: baseline; }
+.map-cards .entry > * { margin: 0; grid-column: 2; }
+.map-cards .entry > h3, .map-cards .entry > .label { grid-column: 1; }
+.map-cards .entry > div { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.map-cards .entry > div > details[open] { flex-basis: 100%; }
+@media (max-width: 560px) { .map-cards .entry { display: block; } }
 .map-why, .map-none { color: var(--muted); font-size: .8rem; }
 .safety-map details { margin: .2rem 0; }
 .safety-map ul, .related ul { margin: .3rem 0; padding-left: 1.25rem; }
@@ -766,22 +769,23 @@ select { background: var(--surface); color: var(--ink); }
 
 .top header nav a.feedback { border: 1px solid var(--forest-line); border-radius: 8px; padding: .15rem .55rem; align-self: center; }
 
-/* GB 210: the Catalogues menu. A details element: the keyboard, screen readers and touch work without a script. */
-.top header .menu { position: relative; }
-.top header .menu summary { display: inline-block; list-style: none; cursor: pointer; font-size: .85rem; font-weight: 600; color: var(--forest-muted); padding-block: .75rem; }
-.top header .menu summary::-webkit-details-marker { display: none; }
-.top header .menu summary::after { content: ""; display: inline-block; margin-left: .4em; width: .4em; height: .4em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-.15em) rotate(45deg); }
-.top header .menu[open] summary::after { transform: translateY(.05em) rotate(-135deg); }
-.top header .menu summary:hover, .top header .menu[open] summary, .top header .menu:has([aria-current]) summary { color: var(--forest-ink); }
-.top header .menu summary:focus-visible, .top header .menu-list a:focus-visible { outline: 2px solid var(--forest-ink); outline-offset: 2px; }
+/* GB 243: category menus in the topbar. The heading links to the category page; the button toggles its subpages. */
+.top header .menu { position: relative; display: inline-flex; align-items: center; }
+.top header .menu-btn { font: inherit; font-size: .85rem; background: none; border: 0; color: var(--forest-muted); cursor: pointer; padding: .75rem .3rem .75rem .35rem; line-height: 1; }
+.top header .menu-btn::after { content: ""; display: inline-block; width: .4em; height: .4em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-.15em) rotate(45deg); }
+.top header .menu:has([aria-expanded=true]) .menu-btn::after { transform: translateY(.05em) rotate(-135deg); }
+.top header .menu:hover > a, .top header .menu-btn:hover, .top header .menu:has([aria-expanded=true]) > :is(a, .menu-btn), .top header .menu:has([aria-current]) > a { color: var(--forest-ink); }
+.top header .menu-btn:focus-visible, .top header .menu-list a:focus-visible { outline: 2px solid var(--forest-ink); outline-offset: 2px; }
+.top header .menu-list[hidden] { display: none; }
 .top header .menu-list { position: absolute; z-index: 30; top: 100%; left: -.75rem; min-width: 13rem; padding: .4rem; display: flex; flex-direction: column; background: var(--forest); border: 1px solid var(--forest-line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
 .top header .menu-list a { padding: .5rem .75rem; border-radius: 5px; }
 .top header .menu-list a:hover { background: rgb(255 255 255 / .08); }
+@media (max-width: 1279px) { .top header .menu-btn { padding-block: .25rem; } }
 @media (max-width: 768px) {
   .top header nav { column-gap: 1rem; }
-  .top header .menu summary { padding-block: .25rem; }
-  .top header .menu-list { position: static; box-shadow: none; border: 0; padding: .25rem 0 .25rem .5rem; flex-direction: row; flex-wrap: wrap; min-width: 0; column-gap: 1rem; background: none; }
-  .top header .menu[open] { flex-basis: 100%; }
+  .top header .menu { flex-wrap: wrap; }
+  .top header .menu-list { flex-basis: 100%; position: static; box-shadow: none; border: 0; padding: .25rem 0 .25rem .5rem; flex-direction: row; flex-wrap: wrap; min-width: 0; column-gap: 1rem; background: none; }
+  .top header .menu:has([aria-expanded=true]) { flex-basis: 100%; }
   .top header .menu-list a { padding: .45rem 0; }
 }
 
@@ -790,6 +794,14 @@ select { background: var(--surface); color: var(--ink); }
 @media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
 /* GB 223: the button under a catalogue list that draws the next 100 tiles. */
 .show-more:not([hidden]) { display: block; margin: 1.25rem auto 0; }
+
+/* Multi-agent hub (GB 239). */
+.hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 1.5rem; }
+.hub-grid h2 { margin-top: 1.5rem; font-size: 1.15rem; }
+.hub section ul { list-style: none; padding: 0; margin: 0; }
+.hub section li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding: .3rem 0; font-size: .85rem; }
+.hub section li span { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
 
 /* GB 194: Results page. Compact list by default; the table is a toggle. */
 .results-page .lead { max-width: 80ch; margin: .4rem 0 .7rem; font-size: .9rem; color: var(--muted); }
