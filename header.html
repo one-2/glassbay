@@ -30,6 +30,7 @@
               <a href="map.html">Safety map</a>
               <a href="multiagent.html">Multi-agent work</a>
               <a href="labs.html">Labs</a>
+              <a href="lineage.html">Eval lineage</a>
               <a href="eval-datasets.html">Eval datasets</a>
               <a href="taxonomies.html">Taxonomies</a>
               <a href="results.html">Results</a>
@@ -39,6 +40,7 @@
         <a class="wide" href="https://github.com/one-2/glassbay/blob/main/CONTRIBUTING.md">Contribute</a>
         <a class="feedback" href="https://github.com/one-2/glassbay/issues/new?title=Feedback&amp;body=Page%3A%20" data-u="https://github.com/one-2/glassbay/issues/new?title=Feedback&amp;body=Page%3A%20" onclick="this.href=this.dataset.u+encodeURIComponent(location.href+'\n\nWhat is wrong or missing:\n\nWhat you expected:\n')">Send feedback</a>
       </nav>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="Dark mode" aria-pressed="false" title="Switch theme"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path class="moon" fill="currentColor" d="M6.2 1.8a6.5 6.5 0 1 0 8 8 5.3 5.3 0 0 1-8-8Z"/><g class="sun" fill="currentColor"><circle cx="8" cy="8" r="3.2"/><circle cx="8" cy="8" r="5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-dasharray=".1 4.3"/></g></svg></button>
       <script>
         // Toggle category menus; close on Escape, outside click or focus loss. "/" focuses search.
         document.querySelectorAll('header .menu').forEach(menu => {
@@ -54,5 +56,15 @@
           if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select, [contenteditable]')) return;
           if (box) { e.preventDefault(); box.focus(); }
         });
+        (() => {
+          const r = document.documentElement, b = document.getElementById('theme-toggle'), q = matchMedia('(prefers-color-scheme:dark)');
+          if (!b) return;
+          const d = () => (r.dataset.theme || (q.matches ? 'dark' : 'light')) === 'dark';
+          const s = () => { const k = d(); b.ariaPressed = k; b.title = k ? 'Switch to light mode' : 'Switch to dark mode'; };
+          try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') r.dataset.theme = t; } catch {}
+          s();
+          b.onclick = () => { const n = d() ? 'light' : 'dark'; r.dataset.theme = n; try { localStorage.setItem('theme', n); } catch {} s(); };
+          q.onchange = () => !r.dataset.theme && s();
+        })();
       </script>
     </header>
