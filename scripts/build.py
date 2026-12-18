@@ -13,6 +13,7 @@ from xml.sax.saxutils import escape
 
 import agent_index
 import hf_cards
+import labs
 from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
 from results_norm import normalise
@@ -74,6 +75,7 @@ CATEGORY_PAGES = {
         (
             (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
             (None, "multiagent.html", "Multi-agent work", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
+            (None, "labs.html", "Labs", "Per lab: its model cards, models, reported evaluations and safety framework."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
             (None, "results.html", "Results", "Per-model numbers our parser pulled from papers, by metric or by model. Unchecked."),
         ),
@@ -185,10 +187,14 @@ def category_body(name, shown, unchecked=None):
     return "    <section>\n      <ul>\n" + "".join(rows) + "      </ul>\n    </section>\n"
 
 
-def category_page(name, shown, unchecked=None):
-    """One category landing page from category.html."""
-    title, description, _ = CATEGORY_PAGES[name]
-    fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
+def category_page(name, shown, unchecked=None, fields=None):
+    """One category landing page from category.html. fields: (title, description, body) of a lab page (GB 278)."""
+    if fields:
+        title, description, body = fields
+        fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": body}
+    else:
+        title, description, _ = CATEGORY_PAGES[name]
+        fields = {"TITLE": escape(title), "DESCRIPTION": escape(description), "BODY": category_body(name, shown, unchecked)}
     text = re.sub(r"\{\{(TITLE|DESCRIPTION|BODY)\}\}", lambda m: fields[m[1]], (ROOT / "category.html").read_text())
     for key in fields:
         assert "{{" + key + "}}" not in text, "unfilled placeholder in " + name
@@ -375,7 +381,8 @@ def build(out=ROOT / "_site"):
     header = render_header(groups)
     unchecked = candidates(groups)
     fill_evaluators(groups, unchecked)  # GB 246
-    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES):
+    lab_pages = labs.pages(shown)
+    for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES) + tuple(lab_pages):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.
             current = header.replace(f'<a href="{name}">', f'<a href="{name}" aria-current="page">') if name != "entry.html" else header
@@ -384,6 +391,9 @@ def build(out=ROOT / "_site"):
                 footer = render_footer(catalog_spec_link(name))
             elif name in CATEGORY_PAGES:
                 text = category_page(name, shown, {c: g for c, g in unchecked.items() if c in shown})
+                footer = render_footer()
+            elif name in lab_pages:
+                text = category_page(name, shown, fields=lab_pages[name])
                 footer = render_footer()
             else:
                 text = (ROOT / name).read_text()
@@ -421,7 +431,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "about.html", "results.html")] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups

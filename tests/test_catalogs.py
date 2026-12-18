@@ -806,7 +806,7 @@ class SharedHeader(unittest.TestCase):
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
-            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) if n.endswith(".html")))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) + tuple(build.labs.pages(build.entries())) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
                 m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
