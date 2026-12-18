@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The Hugging Face repository with weights and code is publicly available now. Its main purpose is to provide steering vectors for language models to measure and manipulate personality traits relevant to red teaming and safety. The repository is an original release by FluffAI, not a mirror or variant",
+  "catalog": "evals",
+  "details": {},
+  "id": "fluffai-aya-trait-steering-vectors",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/FluffAI/aya-trait-steering-vectors"
+  },
+  "name": "FluffAI/aya-trait-steering-vectors",
+  "source": {
+    "published": "2026-11-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset, code, and paper are publicly linked and released; useful is true because it is an alignment benchmark measuring sycophancy and harmful compliance in language models; original is true because it is Sardor Razikov's own release and not a mirror or variant of a…",
+  "catalog": "evals",
+  "details": {},
+  "id": "zeror3-ecb",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/ZeroR3/ecb"
+  },
+  "name": "ZeroR3/ecb",
+  "source": {
+    "published": "2026-04-26"
+  },
+  "tags": [
+    "llm-evaluation",
+    "ai-safety",
+    "epistemic-autonomy",
+    "benchmark",
+    "authority-robustness",
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

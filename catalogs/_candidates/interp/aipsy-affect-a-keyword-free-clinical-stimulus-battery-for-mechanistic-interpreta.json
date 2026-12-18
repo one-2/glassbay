@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly released under an MIT licence with a direct link; useful is true because it is a stimulus battery designed specifically for mechanistic interpretability methods (probing, SAEs, steering vectors) on language models; original is true because the author…",
+  "catalog": "interp",
+  "details": {},
+  "id": "aipsy-affect-a-keyword-free-clinical-stimulus-battery-for-mechanistic-interpreta",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.23719"
+  },
+  "name": "AIPsy-Affect: A Keyword-Free Clinical Stimulus Battery for Mechanistic Interpretability of Emotion in Language Models",
+  "source": {
+    "published": "2026-04-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

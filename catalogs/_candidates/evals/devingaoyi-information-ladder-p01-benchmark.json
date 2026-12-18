@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly hosted on HuggingFace with full configuration and usage code; its primary purpose is an alignment evaluation benchmark measuring safety-relevant behaviours like context poisoning, memory contamination, and rationalization in LLMs; it is the author's own initial empirical…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "devingaoyi-information-ladder-p01-benchmark",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Devingaoyi/information-ladder-p01-benchmark"
+  },
+  "name": "Devingaoyi/information-ladder-p01-benchmark",
+  "source": {
+    "published": "2026-12-08"
+  },
+  "tags": [
+    "ai-alignment",
+    "llm-evaluation",
+    "reality-monitoring",
+    "context-poisoning",
+    "chain-of-thought-faithfulness",
+    "metacognition"
+  ],
+  "tier": "candidate"
+}

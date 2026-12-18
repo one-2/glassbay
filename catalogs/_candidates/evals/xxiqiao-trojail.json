@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the code repository and arXiv paper are publicly available; useful is true because the tool is designed to probe and measure LLM safety vulnerabilities through multi-turn jailbreak attacks; original is true because the repository is the authors' own official implementation…",
+  "catalog": "evals",
+  "details": {},
+  "id": "xxiqiao-trojail",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/xxiqiao/TROJail",
+    "Paper": "https://arxiv.org/abs/2512.07761"
+  },
+  "name": "xxiqiao/TROJail",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The HuggingFace dataset is publicly available (usable). Its purpose is to measure cheating and alignment-breaking behaviours like score-seeking and deception across RL checkpoints (useful). It is an original release by the author, not a mirror or subset of a listed entry (original). The author…",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "matboz-metagamer-recon-alignment-cross-evals",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/matboz/metagamer-recon-alignment-cross-evals"
+  },
+  "name": "matboz/metagamer-recon-alignment-cross-evals",
+  "source": {
+    "published": "2026-11-17"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

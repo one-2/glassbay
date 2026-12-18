@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the repository code is publicly available; useful is true because it provides a framework and evaluation scripts to measure LLM jailbreak safety; original is true because it is the authors' own release from OSU-NLP-Group; credible is true because it is accompanied by an arXiv",
+  "catalog": "evals",
+  "details": {},
+  "id": "osu-nlp-group-amplegcg",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/OSU-NLP-Group/AmpleGCG",
+    "Paper": "https://arxiv.org/abs/2404.07921"
+  },
+  "name": "OSU-NLP-Group/AmpleGCG",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

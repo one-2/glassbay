@@ -1,0 +1,33 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly hosted on HuggingFace with code to load it; useful is true because it is a red-teaming/prompt-injection benchmark designed to measure safety failures in an AI agent; original is true because the page describes the authors' own release and the owner…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "verno-labs-financial-ai-ctf-dataset",
+  "license": "cc-by-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/verno-labs/financial-ai-ctf-dataset"
+  },
+  "name": "verno-labs/financial-ai-ctf-dataset",
+  "source": {
+    "published": "2026-05-05"
+  },
+  "tags": [
+    "prompt-injection",
+    "red-teaming",
+    "ai-security",
+    "ctf",
+    "guardrail-evaluation",
+    "llm-security"
+  ],
+  "tier": "candidate"
+}

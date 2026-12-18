@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and data are publicly available on GitHub (usable). The project provides code and benchmarks to evaluate and optimize safety prompts for LLMs, directly measuring safety-relevant behaviour like refusal and jailbreak resistance (useful). It is the authors' own release of their…",
+  "catalog": "evals",
+  "details": {},
+  "id": "chujiezheng-llm-safeguard",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/chujiezheng/LLM-Safeguard",
+    "Paper": "https://arxiv.org/abs/2401.18018"
+  },
+  "name": "chujiezheng/LLM-Safeguard",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

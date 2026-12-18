@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable: weights are publicly hosted on Hugging Face. Useful: explicitly designed as an input-prompt safety classifier for LLMs and agents. Original: hosted on the creator's account with no indication of being a mirror or variant of a listed entry. Credible: released by a named organisation…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "astroware-haloguard2-gen-0-8b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/astroware/HaloGuard2-Gen-0.8B"
+  },
+  "name": "astroware/HaloGuard2-Gen-0.8B",
+  "source": {
+    "published": "2026-11-03"
+  },
+  "tags": [
+    "HaloGuard 2.0"
+  ],
+  "tier": "candidate"
+}

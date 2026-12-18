@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly hosted on HuggingFace (usable), explicitly designed to measure sandbagging behaviour in language models by comparing correct and desired answers under deployment conditions (useful), released by the account owner themselves (original), and comes from the named AI Safety…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "jbloom-aisi-sandbagging-sciq-tutorial-single-token",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/jbloom-aisi/sandbagging-sciq-tutorial-single-token"
+  },
+  "name": "jbloom-aisi/sandbagging-sciq-tutorial-single-token",
+  "source": {
+    "published": "2025-01-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

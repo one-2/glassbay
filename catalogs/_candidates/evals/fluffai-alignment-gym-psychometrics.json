@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly available on HuggingFace and GitHub; useful is true because it provides psychometric scoring data for red-teaming LLMs across languages and personas; original is true because it is the authors' own hackathon release and not a mirror or subset",
+  "catalog": "evals",
+  "details": {},
+  "id": "fluffai-alignment-gym-psychometrics",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/FluffAI/alignment-gym-psychometrics"
+  },
+  "name": "FluffAI/alignment-gym-psychometrics",
+  "source": {
+    "published": "2026-11-15"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

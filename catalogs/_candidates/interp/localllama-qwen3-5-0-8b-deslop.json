@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the steering vectors and validation data are publicly hosted on Hugging Face; useful is true because the artefact is explicitly designed to steer language model internals for Qwen3.5-0.8B; original is true because the repository is owned and published by LocalLLaMA with no…",
+  "catalog": "interp",
+  "details": {},
+  "id": "localllama-qwen3-5-0-8b-deslop",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/LocalLLaMA/Qwen3.5-0.8B-deslop"
+  },
+  "name": "LocalLLaMA/Qwen3.5-0.8B-deslop",
+  "source": {
+    "published": "2026-11-07"
+  },
+  "tags": [
+    "PTS Steering Vectors"
+  ],
+  "tier": "candidate"
+}
