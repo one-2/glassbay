@@ -122,7 +122,13 @@
     const real = v.filter(kind => !pending[kind][k]);
     return el('p', title(k) + (real.length ? ' · real gap: ' + real.join(', ') : '') + (yet.length ? ' · not catalogued yet (candidates): ' + yet.map(kind => kind + ' ' + pending[kind][k]).join(', ') : ''), 'map-none');
   }));
-  status.after(gapBox);
+  // GB 284: the 5 risk categories with the fewest checked evaluations, from the links above. "other" and "suite" are not risks.
+  const fewest = groups.flatMap(g => g.risks).filter(r => r.kind !== 'other' && r.kind !== 'suite')
+    .map(r => ({ kind: r.kind, n: (r.links.evals || []).length })).sort((a, b) => a.n - b.n).slice(0, 5);
+  const lead = el('p', 'Fewest checked evaluations: ');
+  fewest.forEach((r, i) => { const a = el('a', r.kind); a.href = '#' + slug(r.kind); lead.append(i ? ', ' : '', a, ' (' + r.n + ')'); });
+  lead.append('. Candidates are not counted. See Gaps for each catalogue.');
+  status.after(lead, gapBox);
 
   // Export: one row per risk and catalogue.
   const rows = [];
