@@ -74,3 +74,13 @@ const sites = JSON.parse(JSON.stringify(vm.runInContext('MODEL_SITES', context))
 assert.strictEqual(sites.length, 3);
 assert.strictEqual(new Set(sites.map(s => s[1])).size, 3);
 assert.ok(sites.every(([name, url]) => name && new URL(url).protocol === 'https:'));
+
+// pickName (GB 264)
+assert.strictEqual(context.pickName(['GPT-2', 'Llama 3'], ' llama 3 '), 'Llama 3');   // case and spaces
+assert.strictEqual(context.pickName(['GPT-2'], ''), '');   // empty
+assert.strictEqual(context.pickName([], 'GPT-2'), '');   // no names
+assert.strictEqual(context.pickName(['GPT-2'], 'GPT-'), '');   // unfinished text
+assert.strictEqual(context.pickName(['GPT-2'], null), '');   // malformed
+assert.strictEqual(context.pickName(['GPT-2', '<|endoftext|>'], '<|endoftext|>'), '<|endoftext|>');   // special token
+assert.strictEqual(context.pickName(['GPT-2'], '__proto__'), '');
+console.log('ok');

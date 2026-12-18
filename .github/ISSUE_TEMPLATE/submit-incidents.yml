@@ -3,6 +3,9 @@ description: Suggest one entry for the Datasets catalogue. An agent reviews subm
 title: "Submit (incidents): "
 labels: ["submission", "catalog:incidents"]
 body:
+  - type: markdown
+    attributes:
+      value: "An agent reviews submissions every two days. To ask a person instead, use the [escalation form](https://forms.gle/4qPtuKmdebGFTc5S7)."
   - type: input
     id: link
     attributes:

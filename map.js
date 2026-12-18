@@ -113,9 +113,27 @@
     root.append(section);
   }
 
+  // A gap is a risk with no checked entry in a catalogue. It is "not catalogued yet" when unchecked candidates link to it, else a real gap.
+  const pending = {};
+  groups.forEach(g => g.risks.forEach(r => { pending[r.kind] = r.pending || {}; }));
   const gapBox = el('details', null, 'map-gaps entry full');
-  gapBox.append(el('summary', 'Gaps'), ...Object.entries(miss).map(([k, v]) => el('p', title(k) + ': ' + v.join(', '), 'map-none')));
+  gapBox.append(el('summary', 'Gaps'), ...Object.entries(miss).map(([k, v]) => {
+    const yet = v.filter(kind => pending[kind][k]);
+    const real = v.filter(kind => !pending[kind][k]);
+    return el('p', title(k) + (real.length ? ' · real gap: ' + real.join(', ') : '') + (yet.length ? ' · not catalogued yet (candidates): ' + yet.map(kind => kind + ' ' + pending[kind][k]).join(', ') : ''), 'map-none');
+  }));
   status.after(gapBox);
+
+  // Export: one row per risk and catalogue.
+  const rows = [];
+  for (const g of groups) for (const r of g.risks) for (const key of keys) {
+    const n = h => (h.links[key] || []).length + (h.counts[key] || []).reduce((a, c) => a + c.n, 0);
+    const checked = n(r), viaGroup = n(g), candidates = (r.pending || {})[key] || 0;
+    rows.push({ group: g.name, mit: g.mit, risk: r.kind, catalogue: key, status: checked || viaGroup ? 'covered' : candidates ? 'not catalogued yet' : 'real gap', checked, via_group: viaGroup, candidates });
+  }
+  const bar = el('div', null, 'export-bar');
+  gapBox.after(bar);
+  Export.mount(bar, { all: () => rows, columns: ['group', 'mit', 'risk', 'catalogue', 'status', 'checked', 'via_group', 'candidates'].map(c => [c, r => r[c]]), name: 'glassbay-safety-map', allText: 'Risks by catalogue' });
 
   const gaps = keys.filter(k => catalogues[k].unmapped_n);
   const unmapped = el('section', null, 'map-group');
