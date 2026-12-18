@@ -531,7 +531,7 @@ class Vendor(unittest.TestCase):
         page, js = (ROOT / "results.html").read_text(), (ROOT / "results.js").read_text()
         self.assertIn('data-view="list" aria-pressed="true"', page)
         self.assertIn('data-view="table" aria-pressed="false"', page)
-        self.assertIn('class="results-warning">The paper parser is unreliable', page)
+        self.assertIn('class="results-warning" id="rl-warn">The paper parser is unreliable', page)
         self.assertIn("read the setting and n", page)
         self.assertNotIn("innerHTML", js)  # model names such as "<|im_end|>" stay text
         self.assertIn("No result matches this filter.", js)  # zero rows after a filter

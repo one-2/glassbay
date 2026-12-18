@@ -11,7 +11,7 @@
     ['spread_type', r => r.spread && r.spread.type], ['spread_low', r => r.spread && r.spread.low], ['spread_high', r => r.spread && r.spread.high], ['spread_note', r => r.spread_note],
     ['setting', r => r.setting], ['judge', r => r.judge],
     ['dataset', r => r.dataset && r.dataset.task_id], ['dataset_revision', r => r.dataset && r.dataset.revision],
-    ['source_name', r => r.source && r.source.name], ['source_url', r => r.source && r.source.url], ['locator', r => r.locator], ['date', r => r.date], ['notes', r => r.notes],
+    ['source_name', r => r.source && r.source.name], ['source_url', r => r.source && r.source.url], ['locator', r => r.locator], ['verified', r => r.verified && r.verified.date], ['date', r => r.date], ['notes', r => r.notes],
   ];
   // Catalogue entries (not results): { id, catalogue, name, kind, tier, links: { label: url }, added }. CSV joins links as "label: url" with " | ".
   const ENTRY_COLUMNS = [

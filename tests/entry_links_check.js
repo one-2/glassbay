@@ -39,7 +39,7 @@ assert.deepStrictEqual(related({groups: [{risks: [{links: {evals: [L('e1')], gua
 assert.deepStrictEqual(related({groups: [{links: {incidents: [L('i9', 'keyword')], taxonomies: [L('t1', 'scope')]}, risks: []}]}, 'incidents', 'i9'), ['taxonomies/t1']);   // group-level link
 
 // saturationOf (GB 119)
-const rec = (value, unit = '%', extra = {}) => ({role: 'eval', higher_is: 'better', value, unit, model: {name: 'm'}, ...extra});
+const rec = (value, unit = '%', extra = {}) => ({role: 'eval', higher_is: 'better', value, unit, model: {name: 'm'}, verified: {date: '2026-12-18'}, ...extra});
 const sat = list => { const r = context.saturationOf(list); return r && r.value; };
 assert.strictEqual(sat([]), null);                                  // empty input
 assert.strictEqual(sat(undefined), null);
@@ -52,6 +52,8 @@ assert.strictEqual(sat([rec(95, '%', {role: 'judge'})]), null);        // not ra
 assert.strictEqual(sat([rec(95, 'kappa x100')]), null);                // unit unknown
 assert.strictEqual(sat([rec('99', '%'), null, {}]), null);             // malformed records
 assert.strictEqual(sat([rec(95, '%', {model: {name: '<b>"}\u0000'}})]), 95);   // special tokens in model text
+assert.strictEqual(sat([rec(99, '%', {verified: undefined})]), null);   // GB 271: a parser number is not verified, so no saturation line
+assert.strictEqual(sat([rec(99, '%', {verified: undefined}), rec(92)]), 92);   // the top verified score counts, not the top score
 
 // GB 224: prefilled issue URL and entry back link
 const issue = new URL(context.issueUrl('Problem with evals/x', 'Entry: x\n- [ ] Name\n</script> &?#%'));

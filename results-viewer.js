@@ -26,6 +26,7 @@
     { id: 'spread', name: 'Spread', text: r => spreadText(r) || 'Not stated', num: true },
     { id: 'setting', name: 'Setting', text: r => r.setting || '' },
     { id: 'judge', name: 'Judge', text: r => r.judge || '' },
+    { id: 'verified', name: 'Checked', text: r => r.verified ? 'Verified ' + r.verified.date : 'Unchecked' },
     { id: 'source', name: 'Source', text: r => (r.source.name || 'Source') + ' · ' + r.locator, link: r => r.source.url },
   ];
 

@@ -79,9 +79,9 @@ class Contract(unittest.TestCase):
     def test_results_tables_read_only_contract_fields(self):
         fields = self.schema["$defs"]["result"]["properties"]
         # results.js and catalogs.js add `entry` ({key, name}) to each record.
-        # scripts/results_norm.py (PR 199) adds `raw` and `flag` to data/results.json only, not to the contract.
+        # scripts/results_norm.py (PR 199) adds `raw` and `flag` to data/results.json only, not to the contract. scripts/verified.py (GB 271) adds `verified` ({date}) to data/ files only.
         known = {**fields, "entry": {"properties": {"key": {}, "name": {}}},
-                 "raw": {"properties": {"metric": {}, "value": {}, "unit": {}}}, "flag": {}}
+                 "raw": {"properties": {"metric": {}, "value": {}, "unit": {}}}, "flag": {}, "verified": {"properties": {"date": {}}}}
         for script in TABLE_SCRIPTS:
             reads = re.findall(r"\br\.(\w+)(?:\.(\w+))?", (ROOT / script).read_text())
             self.assertTrue(reads, script)
