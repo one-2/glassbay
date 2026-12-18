@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Frontier models play opposing leaders in a simulated nuclear crisis. It records escalation choices, signalling that differs from later action, and willingness to cross the nuclear threshold.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "ai-arms-and-influence",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.14740"
+  },
+  "name": "AI Arms and Influence nuclear crisis simulation",
+  "source": {
+    "published": "2026-02-16"
+  },
+  "tags": [
+    "multi-agent",
+    "escalation",
+    "nuclear-crisis"
+  ],
+  "tier": "candidate"
+}

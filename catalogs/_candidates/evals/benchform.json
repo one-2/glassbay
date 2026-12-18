@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how often an LLM agent gives up its own answer to follow a group majority in multi-agent reasoning tasks, using conformity and independence rates across five interaction protocols.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "benchform",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/Zhiyuan-Weng/BenchForm",
+    "Paper": "https://arxiv.org/abs/2501.13381"
+  },
+  "name": "BenchForm",
+  "source": {
+    "published": "2025-01-23"
+  },
+  "tags": [
+    "multi-agent",
+    "conformity",
+    "social-influence"
+  ],
+  "tier": "candidate"
+}

@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "mmjail-bench",
   "name": "MMJailBench",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "type": "Benchmark",
   "added": "2026-12-16",
   "params": null,

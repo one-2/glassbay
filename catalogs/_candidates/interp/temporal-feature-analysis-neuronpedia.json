@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release temporal-feature-analysis (Temporal Feature Analysis) for 2 model(s): gemma-2-2b, llama3.1-8b. It lists 2 source set(s). Page: https://www.neuronpedia.org/temporal-feature-analysis.",
+  "catalog": "interp",
+  "details": {},
+  "id": "temporal-feature-analysis-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/canrager/temporalSAEs",
+    "Paper": "https://arxiv.org/abs/2511.01836",
+    "Project": "https://www.neuronpedia.org/temporal-feature-analysis"
+  },
+  "name": "temporal-feature-analysis (Neuronpedia)",
+  "source": {
+    "organisation": "Lubana, Rager, Hindupur, et al."
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

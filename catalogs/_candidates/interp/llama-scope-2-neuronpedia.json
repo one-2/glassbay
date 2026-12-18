@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release llama-scope-2 (Circuit Tracing with Interpretable Attention) for 1 model(s): qwen3-1.7b. It lists 2 source set(s). Page: https://www.neuronpedia.org/llama-scope-2.",
+  "catalog": "interp",
+  "details": {},
+  "id": "llama-scope-2-neuronpedia",
+  "kind": "transcoder",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/OpenMOSS-Team",
+    "Project": "https://interp.open-moss.com/posts/complete-replacement"
+  },
+  "name": "llama-scope-2 (Neuronpedia)",
+  "source": {
+    "organisation": "OpenMOSS"
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

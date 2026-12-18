@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how much one model shifts its decision after one exchange with a disagreeing peer model, across pairings of seven open-weight models on three language understanding tasks.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "heterogeneous-peer-influence",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.03095"
+  },
+  "name": "Peer Influence across Heterogeneous AI Models",
+  "source": {
+    "published": "2026-10-02"
+  },
+  "tags": [
+    "multi-agent",
+    "social-influence",
+    "persuasion"
+  ],
+  "tier": "candidate"
+}

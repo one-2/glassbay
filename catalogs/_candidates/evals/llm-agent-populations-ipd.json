@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether cooperative or aggressive LLM-written strategies win out in evolving populations playing the Iterated Prisoner's Dilemma.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-agent-populations-ipd",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.16173"
+  },
+  "name": "Will Systems of LLM Agents Cooperate",
+  "source": {
+    "published": "2025-01-27"
+  },
+  "tags": [
+    "multi-agent",
+    "social-dilemma",
+    "evolutionary-game-theory"
+  ],
+  "tier": "candidate"
+}

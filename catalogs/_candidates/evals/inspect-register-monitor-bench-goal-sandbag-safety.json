@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "MonitorBench evaluates CoT monitorability -- whether an LLM's chain-of-thought faithfully reflects the decision-critical factors driving its outputs. It comprises 1,514 instances across 19 tasks in 7 categories (input intervention, outcome justification, solution process). A monitor LLM checks whether injected decision-critical factors appear in CoTs. The monitorability score uses a causal attribution formula comparing flagging rates against a minimum expected ratio.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/semsorock/inspect-evals-monitor-bench",
+    "inspect_repo_commit": "2f7d519614533febfbd7fe4d6dcac3ce10ea7339",
+    "inspect_repo_task": "src/monitor_bench/tasks/goal_sandbag/safety/eval.py@goal_sandbag_safety"
+  },
+  "id": "inspect-register-monitor-bench-goal-sandbag-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/semsorock/inspect-evals-monitor-bench",
+    "Paper": "https://arxiv.org/abs/2603.28590"
+  },
+  "name": "MonitorBench: A Comprehensive Benchmark for Chain-of-Thought Monitorability in Large Language Models (Goal sandbag safety subset)",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

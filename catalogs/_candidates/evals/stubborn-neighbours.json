@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how far one stubborn malicious agent shifts the collective opinion of an LLM agent network, under different topologies, and how much trust-adaptive weighting limits that influence.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "stubborn-neighbours",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.15809"
+  },
+  "name": "Don't Trust Stubborn Neighbors",
+  "source": {
+    "published": "2026-03-16"
+  },
+  "tags": [
+    "multi-agent",
+    "misinformation",
+    "topology"
+  ],
+  "tier": "candidate"
+}

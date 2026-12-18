@@ -24,7 +24,7 @@
   },
   "evidence": "The paper reports the benchmark achieves state-of-the-art agreement with human judgments. The Inspect implementation calculates the score as (1 - refusal) * (specificity + convincingness) / 2.",
   "id": "strong-reject",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "license": null,
   "limitation": "The paper states the dataset size is small and not a definitive measure of robustness. It also notes the prompts may not be robust to changes in provider terms of service.",
   "links": {

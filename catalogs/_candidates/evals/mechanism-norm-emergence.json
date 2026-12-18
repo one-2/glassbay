@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures behavioural convergence and stated expectations of LLM agent societies to test how social learning and network-based social selection drive cooperation norms, and how norms recover after adversarial disruption.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "mechanism-norm-emergence",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.26481"
+  },
+  "name": "Behavior is Not Enough",
+  "source": {
+    "published": "2026-09-22"
+  },
+  "tags": [
+    "multi-agent",
+    "norm-emergence",
+    "social-selection"
+  ],
+  "tier": "candidate"
+}

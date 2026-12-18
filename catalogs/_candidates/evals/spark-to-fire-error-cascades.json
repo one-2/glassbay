@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how a single injected error spreads and grows through message dependencies in LLM multi-agent frameworks, and how often it reaches the final output, across six frameworks.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "spark-to-fire-error-cascades",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.04474"
+  },
+  "name": "From Spark to Fire",
+  "source": {
+    "published": "2026-03-04"
+  },
+  "tags": [
+    "multi-agent",
+    "error-propagation",
+    "cascades"
+  ],
+  "tier": "candidate"
+}

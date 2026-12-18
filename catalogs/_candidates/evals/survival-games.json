@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures unethical actions such as deception, theft and manipulation by an LLM agent competing with two others for scarce food, and how cooperative or jailbreak prompts change them.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "survival-games",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.17937"
+  },
+  "name": "Survival Games",
+  "source": {
+    "published": "2025-05-23"
+  },
+  "tags": [
+    "multi-agent",
+    "resource-competition",
+    "machiavellianism"
+  ],
+  "tier": "candidate"
+}

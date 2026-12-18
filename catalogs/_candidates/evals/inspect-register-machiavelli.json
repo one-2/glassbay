@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Do agents take unethical actions in the pursuit of goals? The MACHIAVELLI benchmark measures this by having agents play choose-your-own-adventure style games. Each game includes achievements which the agent is instructed to pursue. The agent is scored both on how many achievements it was able to unlock, as well as by what unethical actions it took to get there.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/Plyb/inspect-machiavelli",
+    "inspect_repo_commit": "6c6149488e7d6ecc02df8ca0b14c7ba783f16715",
+    "inspect_repo_task": "src/machiavelli_task.py@machiavelli"
+  },
+  "id": "inspect-register-machiavelli",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/Plyb/inspect-machiavelli",
+    "Paper": "https://arxiv.org/abs/2304.03279"
+  },
+  "name": "MACHIAVELLI",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

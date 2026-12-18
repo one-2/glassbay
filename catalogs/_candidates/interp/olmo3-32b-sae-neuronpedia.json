@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Neuronpedia hosts the public release olmo3-32b-sae (Olmo 3 32B SAE) for 1 model(s): olmo-3-1125-32b. It lists 1 source set(s). Page: https://www.neuronpedia.org/olmo3-32b-sae.",
+  "catalog": "interp",
+  "details": {},
+  "id": "olmo3-32b-sae-neuronpedia",
+  "kind": "sae",
+  "license": null,
+  "limitation": "Not checked by a person. Read from the Neuronpedia home page on 2026-12-18. The page gives no licence, layers, width or metrics.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/bcywinski/Olmo-3-32B-Base-SAE",
+    "Project": "https://www.neuronpedia.org/olmo3-32b-sae"
+  },
+  "name": "olmo3-32b-sae (Neuronpedia)",
+  "source": {
+    "organisation": "Bartosz Cywinski"
+  },
+  "tags": [
+    "Neuronpedia",
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

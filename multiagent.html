@@ -22,5 +22,23 @@
   </main>
 
   <!--FOOTER-->
+  <script>
+    // GB 269: "Swarm only" shows the swarm view: cooperative or mixed-motive environments. ?swarm=1 opens it.
+    const hub = document.querySelector('.hub'), button = document.getElementById('swarm-toggle');
+    const show = on => {
+      hub.classList.toggle('swarm-on', on);
+      button.setAttribute('aria-pressed', on);
+      for (const el of hub.querySelectorAll('[data-swarm]')) {
+        const link = el.matches('a');
+        el.dataset.all ??= link ? el.getAttribute('href') : el.textContent;
+        const value = on ? el.dataset.swarm : el.dataset.all;
+        if (link) el.setAttribute('href', value); else el.textContent = value;
+      }
+    };
+    if (button) {
+      button.onclick = () => show(button.getAttribute('aria-pressed') !== 'true');
+      if (new URLSearchParams(location.search).get('swarm') === '1') show(true);
+    }
+  </script>
 </body>
 </html>
