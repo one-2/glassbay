@@ -83,4 +83,19 @@ assert.strictEqual(context.pickName(['GPT-2'], 'GPT-'), '');   // unfinished tex
 assert.strictEqual(context.pickName(['GPT-2'], null), '');   // malformed
 assert.strictEqual(context.pickName(['GPT-2', '<|endoftext|>'], '<|endoftext|>'), '<|endoftext|>');   // special token
 assert.strictEqual(context.pickName(['GPT-2'], '__proto__'), '');
+
+// cardProviders and providerFacetOptions (GB 317)
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders(null))), []);   // empty/null input
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({}))), []);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: 'bad', subjects: 'bad'}))), []);   // malformed input
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: 'Google'}}))), ['Google DeepMind']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: '  xAI  '}}))), ['xAI']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: '__proto__'}}))), ['__proto__']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: '<|im_end|> {{x}}'}}))), ['<|im_end|> {{x}}']);   // special tokens
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: 'unknown'}, subjects: [{provider: 'OpenAI'}, null, {provider: 'OpenAI'}]}))), ['OpenAI']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.providerFacetOptions([]))), []);   // zero count
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.providerFacetOptions([
+  {source: {organisation: 'Google'}}, {source: {organisation: 'Google DeepMind'}},
+  {source: {organisation: 'Anthropic'}}, {source: {}}
+], 'DeepSeek'))), [['Google DeepMind', 'Google DeepMind'], ['Anthropic', 'Anthropic'], ['DeepSeek', 'DeepSeek'], ['unknown', 'Unknown']]);
 console.log('ok');
