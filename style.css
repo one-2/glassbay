@@ -831,3 +831,8 @@ select { background: var(--surface); color: var(--ink); }
 .rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
 .rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
 .safety-map .export-bar .export { width: fit-content; }
+/* Eval lineage demo (GB 282). */
+.lineage ul { list-style: none; padding: 0; margin: 1rem 0; }
+.hub section.lineage li { display: block; border: 1px solid var(--line); border-radius: 8px; padding: .5rem; margin: .5rem 0; font-size: .9rem; overflow-wrap: anywhere; }
+.lineage .arrow { color: var(--muted); }
+.lineage .label { font: .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
