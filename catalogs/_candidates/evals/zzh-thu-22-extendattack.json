@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The GitHub repository and ArXiv paper are public and authored by the same group. The benchmark tests a specific cybersecurity attack (resource exhaustion) on LLMs, which is a safety-relevant behaviour for safety researchers. However, it measures resource consumption and latency via math and coding…",
+  "catalog": "evals",
+  "details": {},
+  "id": "zzh-thu-22-extendattack",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/zzh-thu-22/ExtendAttack",
+    "Paper": "https://arxiv.org/abs/2506.13737"
+  },
+  "name": "zzh-thu-22/ExtendAttack",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

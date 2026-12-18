@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset and code are publicly available on HuggingFace; useful is true because it provides labelled prompt-injection data for safety evaluation and detection; original is true because the author compiled and transformed the data into a new dataset rather than mirroring it;",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "issdandavis-prompt-injection-bit-signatures",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/issdandavis/prompt-injection-bit-signatures"
+  },
+  "name": "issdandavis/prompt-injection-bit-signatures",
+  "source": {
+    "published": "2026-04-13"
+  },
+  "tags": [
+    "ai-safety",
+    "prompt-injection",
+    "jailbreak",
+    "llm-security",
+    "adversarial",
+    "scbe"
+  ],
+  "tier": "candidate"
+}

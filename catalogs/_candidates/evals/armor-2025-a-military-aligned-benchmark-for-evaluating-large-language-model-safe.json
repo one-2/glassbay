@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the arXiv paper is publicly available and describes the benchmark release; useful is true because it is a safety benchmark measuring LLM alignment with military legal/ethical rules; original is true because the authors describe their own benchmark release; credible is true…",
+  "catalog": "evals",
+  "details": {},
+  "id": "armor-2025-a-military-aligned-benchmark-for-evaluating-large-language-model-safe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.00245"
+  },
+  "name": "ARMOR 2025: A Military-Aligned Benchmark for Evaluating Large Language Model Safety Beyond Civilian Contexts",
+  "source": {
+    "published": "2026-04-30"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

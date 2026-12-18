@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and an API are publicly released on Hugging Face; useful is true because the model is explicitly designed for content moderation, rule violation detection, and action governance for agents; original is true because it is an official release by AI Singapore, not a…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "aisingapore-gemma-sea-lion-guard-v2-e4b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/aisingapore/Gemma-SEA-LION-Guard-v2-E4B"
+  },
+  "name": "aisingapore/Gemma-SEA-LION-Guard-v2-E4B",
+  "source": {
+    "published": "2026-10-21"
+  },
+  "tags": [
+    "SEA-LION-Guard v2"
+  ],
+  "tier": "candidate"
+}

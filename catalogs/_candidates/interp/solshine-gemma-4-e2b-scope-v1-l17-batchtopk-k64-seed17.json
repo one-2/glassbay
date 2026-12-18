@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the HF page provides public weights and code; useful is true because it is an SAE for reading/steering a language model's internals; original is true because it is a distinct trained release by the HF owner, not a mirror or variant of a listed entry; credible is true because…",
+  "catalog": "interp",
+  "details": {},
+  "id": "solshine-gemma-4-e2b-scope-v1-l17-batchtopk-k64-seed17",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.06410",
+    "Weights": "https://huggingface.co/Solshine/gemma-4-e2b-scope-v1-L17-batchtopk-k64-seed17"
+  },
+  "name": "Solshine/gemma-4-e2b-scope-v1-L17-batchtopk-k64-seed17",
+  "source": {
+    "published": "2026-04-30"
+  },
+  "tags": [
+    "sparse-autoencoder",
+    "mechanistic-interpretability",
+    "sae-lens",
+    "gemma-4",
+    "batch-topk",
+    "en"
+  ],
+  "tier": "candidate"
+}

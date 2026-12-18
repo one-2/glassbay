@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the repository provides public code and setup instructions; useful is true because it is an alignment eval harness measuring harmlessness and helpfulness on safety benchmarks; original is true because SafeAILab is the authoring group and repository owner; credible is true…",
+  "catalog": "evals",
+  "details": {},
+  "id": "safeailab-rain",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/SafeAILab/RAIN",
+    "Paper": "https://arxiv.org/abs/2309.07124"
+  },
+  "name": "SafeAILab/RAIN",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

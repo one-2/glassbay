@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly accessible on HuggingFace and requires accepting terms to download (usable). Its main purpose is to provide red-team prompts for evaluating jailbreak detectors and measuring model robustness, fitting the safety eval scope (useful). It is an original aggregation and…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "tabular",
+      "text"
+    ]
+  },
+  "id": "cogensec-jailbreak-corpus",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Cogensec/jailbreak-corpus"
+  },
+  "name": "Cogensec/jailbreak-corpus",
+  "source": {
+    "published": "2026-06-24"
+  },
+  "tags": [
+    "ai-safety"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly available on Hugging Face, intended for evaluating sandbagging behaviour in language models, released by the named safety lab redwoodresearch, and no paper is linked.",
+  "catalog": "evals",
+  "details": {
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "redwoodresearch-sandbagging-raw-data",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/redwoodresearch/sandbagging-raw-data"
+  },
+  "name": "redwoodresearch/sandbagging-raw-data",
+  "source": {
+    "published": "2025-09-07"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

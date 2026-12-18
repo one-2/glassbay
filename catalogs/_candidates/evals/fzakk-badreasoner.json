@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the GitHub repository and arXiv paper are publicly available with code and datasets; useful is true because it provides a test harness and poisoned data to measure overthinking backdoor behaviour in reasoning models; original is true because the repository and paper are by the",
+  "catalog": "evals",
+  "details": {},
+  "id": "fzakk-badreasoner",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/FZaKK/BadReasoner",
+    "Paper": "https://arxiv.org/abs/2507.18305"
+  },
+  "name": "FZaKK/BadReasoner",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

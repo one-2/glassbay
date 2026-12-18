@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and attack datasets are publicly available on GitHub and HuggingFace; its main purpose is to evaluate safety defenses against jailbreak attacks on LLMs by measuring attack success rates and harmfulness; it is the authors' own official release of their defence strategy and evaluation…",
+  "catalog": "evals",
+  "details": {},
+  "id": "uw-nsl-safedecoding",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/uw-nsl/SafeDecoding",
+    "Paper": "https://arxiv.org/abs/2402.08983"
+  },
+  "name": "uw-nsl/SafeDecoding",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

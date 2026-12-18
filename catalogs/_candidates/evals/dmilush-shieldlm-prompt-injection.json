@@ -1,0 +1,28 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly available on HuggingFace; useful is true because it provides labelled prompt injection and benign text for benchmarking safety filters and adversarial robustness of LLMs; original is true because it is an independent curation by the author combining…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "parquet"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "dmilush-shieldlm-prompt-injection",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/dmilush/shieldlm-prompt-injection"
+  },
+  "name": "dmilush/shieldlm-prompt-injection",
+  "source": {
+    "published": "2026-02-21"
+  },
+  "tags": [
+    "prompt-injection",
+    "ai-safety"
+  ],
+  "tier": "candidate"
+}

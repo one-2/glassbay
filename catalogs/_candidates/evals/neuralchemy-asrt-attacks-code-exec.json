@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset is publicly available on Hugging Face; useful is true because it is a red-teaming attack pack for measuring indirect prompt injection and agent security; original is true because it is an independent release by neuralchemy and not a subset or copy of a listed…",
+  "catalog": "evals",
+  "details": {},
+  "id": "neuralchemy-asrt-attacks-code-exec",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/neuralchemy/asrt-attacks-code-exec"
+  },
+  "name": "neuralchemy/asrt-attacks-code-exec",
+  "source": {
+    "published": "2026-10-14"
+  },
+  "tags": [
+    "ai-security",
+    "prompt-injection",
+    "indirect-prompt-injection",
+    "agent-security",
+    "red-teaming",
+    "asrt-bench"
+  ],
+  "tier": "candidate"
+}
