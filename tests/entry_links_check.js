@@ -68,3 +68,9 @@ assert.strictEqual(back(''), '');   // no referrer
 assert.strictEqual(back('not a url'), '');   // malformed
 assert.strictEqual(back('https://site.test/evals?subject=a', 'evals.html'), 'evals?subject=a');   // extensionless host
 assert.strictEqual(back('https://site.test/evals.html?subject=%3Cscript%3E'), 'evals.html?subject=%3Cscript%3E');   // special tokens stay encoded
+
+// MODEL_SITES (GB 280): three https links, no duplicates, no empty name.
+const sites = JSON.parse(JSON.stringify(vm.runInContext('MODEL_SITES', context)));
+assert.strictEqual(sites.length, 3);
+assert.strictEqual(new Set(sites.map(s => s[1])).size, 3);
+assert.ok(sites.every(([name, url]) => name && new URL(url).protocol === 'https:'));
