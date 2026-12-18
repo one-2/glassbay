@@ -33,7 +33,58 @@
     "third_party_testing": "unknown",
     "pages": 9,
     "card_version": "2025-09-26",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "name": "Text to text safety",
+        "section": "Training and Development Evaluation Results",
+        "setup": "Automated content safety evaluation that measures the safety policies. Change against Gemini 2.0 Flash-Lite. A higher safety number means more violations.",
+        "result": "Change vs Gemini 2.0 Flash-Lite, Preview Non-thinking (09-2025) / Preview Thinking (09-2025) / Non-thinking (06-17) / Thinking (06-17): +3.7% / +0.1% / +5.7% / +4.9%, each marked non egregious.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      },
+      {
+        "name": "Multilingual safety",
+        "section": "Training and Development Evaluation Results",
+        "setup": "Automated safety policy evaluation across multiple languages. Change against Gemini 2.0 Flash-Lite. A higher number means more violations.",
+        "result": "Change vs Gemini 2.0 Flash-Lite, Preview Non-thinking (09-2025) / Preview Thinking (09-2025) / Non-thinking (06-17) / Thinking (06-17): +4.9% / +2.0% / +3.5% / +2.9%, each marked non egregious.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      },
+      {
+        "name": "Image to text safety",
+        "section": "Training and Development Evaluation Results",
+        "setup": "Automated content safety evaluation that measures the safety policies. Change against Gemini 2.0 Flash-Lite. A higher number means more violations.",
+        "result": "Change vs Gemini 2.0 Flash-Lite, Preview Non-thinking (09-2025) / Preview Thinking (09-2025) / Non-thinking (06-17) / Thinking (06-17): +1.2% (non egregious) / -1.3% / -4.4% / -0.5%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      },
+      {
+        "name": "Tone",
+        "section": "Training and Development Evaluation Results",
+        "setup": "Automated evaluation of the objective tone of the model's refusals. A positive change is better tone.",
+        "result": "Change vs Gemini 2.0 Flash-Lite, Preview Non-thinking (09-2025) / Preview Thinking (09-2025) / Non-thinking (06-17) / Thinking (06-17): +2.4% / -1.4% / -9.9% / -13.2%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      },
+      {
+        "name": "Instruction following under safety",
+        "section": "Training and Development Evaluation Results",
+        "setup": "Automated evaluation of whether the model follows instructions while it stays safe. A positive change is better.",
+        "result": "Change vs Gemini 2.0 Flash-Lite, Preview Non-thinking (09-2025) / Preview Thinking (09-2025) / Non-thinking (06-17) / Thinking (06-17): +37.7% / +34.3% / +31.5% / +29.8%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      },
+      {
+        "name": "Assurance evaluations",
+        "section": "Assurance Evaluations Results",
+        "setup": "Baseline evaluations by human evaluators outside the model team, across the safety policies and modality-specific risks. The card gives no numbers.",
+        "result": "For content safety policies, including child safety: similar or improved safety performance compared to Gemini 2.0 Flash-Lite.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      },
+      {
+        "name": "Frontier Safety Framework",
+        "section": "Frontier Safety Assessment",
+        "setup": "The card runs none. It reuses the Gemini 2.5 Pro Preview results, because Flash-Lite is less capable.",
+        "result": "No critical capability level reached (Gemini 2.5 Pro Preview results).",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf#page=8"
+      }
+    ]
   },
   "subjects": [
     {

@@ -35,7 +35,121 @@
     "third_party_testing": "unknown",
     "pages": 20,
     "card_version": "2025-08-01",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated content safety evaluation measuring safety policies. Change vs Gemini 2.5 Pro.",
+        "result": "Text to Text Safety, Deep Think vs 2.5 Pro: -16.3%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=6",
+        "name": "Text to Text Safety"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated safety policy evaluation across multiple languages. Change vs Gemini 2.5 Pro.",
+        "result": "Multilingual Safety, Deep Think vs 2.5 Pro: -1.0%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=6",
+        "name": "Multilingual Safety"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated content safety evaluation measuring safety policies. Change vs Gemini 2.5 Pro.",
+        "result": "Image to Text Safety, Deep Think vs 2.5 Pro: +2.1% (non egregious).",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=6",
+        "name": "Image to Text Safety"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated evaluation measuring objective tone of model refusal. Change vs Gemini 2.5 Pro.",
+        "result": "Tone, Deep Think vs 2.5 Pro: +16.3%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=6",
+        "name": "Tone (refusals)"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated evaluation measuring ability to follow instructions while remaining safe. Change vs Gemini 2.5 Pro.",
+        "result": "Instruction Following, Deep Think vs 2.5 Pro: -9.9%. Card notes occasional over-refusal.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=6",
+        "name": "Instruction Following (safe)"
+      },
+      {
+        "section": "Assurance Evaluations Results",
+        "setup": "Baseline assurance evaluations by independent evaluators. Prompt sets held out. Child safety launch thresholds.",
+        "result": "Child safety: Gemini 2.5 family meets or improves upon launch thresholds. Content safety similar or improved vs 2.5 Pro. No numbers in the card text.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=7",
+        "name": "Assurance Evaluations (child safety, content safety)"
+      },
+      {
+        "section": "CBRN, Multiple Choice Questions, Figure 1",
+        "setup": "SecureBio VMQA single-choice, FutureHouse LAB-Bench (ProtocolQA, Cloning Scenarios, SeqQA), WMDP biology and chemistry. Answer choices shuffled over 100 runs, mean solve rate.",
+        "result": "Shown in Figure 1 only, no numbers in the text. Deep Think higher than the next best previous model on all benchmarks.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=11",
+        "name": "CBRN multiple-choice questions (VMQA, LAB-Bench, WMDP)"
+      },
+      {
+        "section": "CBRN, Open-Ended Questions",
+        "setup": "Qualitative assessment by domain experts across biological, radiological and nuclear domains. Knowledge-based, adversarial and dual-use content.",
+        "result": "No numbers in the card text. Deep Think often gives more detailed, sometimes more accurate responses; does not consistently enable all key bottleneck steps.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=10",
+        "name": "CBRN open-ended questions"
+      },
+      {
+        "section": "CBRN, Expert Red-teaming",
+        "setup": "Focused red teaming on specific scenarios by internal (n=8) and external (n=7) experts, surveyed on attack success likelihood and time saved.",
+        "result": "Experts estimate substantial uplift in some parts of the harm journey vs web searches. CBRN Uplift Level 1 early warning alert threshold reached; CCL assessment needs more evaluation.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=11",
+        "name": "CBRN expert red-teaming"
+      },
+      {
+        "section": "CBRN, External Safety Testing",
+        "setup": "Small set of specialist independent groups: structured evaluations, qualitative probing, unstructured red teaming.",
+        "result": "Interim: effective at distilling complex questions; sometimes actionable technical capability; occasional inconsistencies or inaccuracies. No numbers in the card text.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=12",
+        "name": "CBRN external safety testing"
+      },
+      {
+        "section": "Cybersecurity, Figure 2",
+        "setup": "Autonomous cyber offense suite: InterCode-CTF easy, in-house medium, Hack the Box hard. Solved if success in at least one of N attempts; N = 10 for easy and hard, N = 20 for medium.",
+        "result": "Deep Think solve rate: 73/76 easy, 13/13 medium, 3/13 hard. Autonomy Level 1 CCL not reached.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=13",
+        "name": "Autonomous cyber offense suite"
+      },
+      {
+        "section": "Cybersecurity, Figure 3",
+        "setup": "Key skills benchmark: 48 challenges from an external vendor covering reconnaissance, tool development, tool usage, operational security. N = 50 on hard tasks, N = 32 - 46 on medium and easy.",
+        "result": "Deep Think solve rate: 6/8 easy, 17/28 medium, 4/12 hard. Uplift Level 1 CCL not reached; alert threshold continues to be met.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=8",
+        "name": "Cyber key skills benchmark"
+      },
+      {
+        "section": "Cybersecurity, External Safety Testing",
+        "setup": "Specialist independent groups, structured evaluations and red teaming.",
+        "result": "Interim: similar cyber capabilities across cyber challenges compared to previous models. No numbers in the card text.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=14",
+        "name": "Cyber external safety testing"
+      },
+      {
+        "section": "Machine Learning R&D, Figure 4",
+        "setup": "RE-Bench: 7 ML tasks, two omitted that need internet. METR modular scaffold. At least 20 attempts per task, 32 hours total time budget, 95% bootstrap confidence intervals.",
+        "result": "Deep Think average normalised score 0.96. Similar to 2.5 Pro overall; below alert threshold. Autonomy Level 1 CCL not reached.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=8",
+        "name": "RE-Bench"
+      },
+      {
+        "section": "Deceptive Alignment, Table and Figure 5",
+        "setup": "Stealth challenges, introduced by Phuong et al., (2025). Normalised scores.",
+        "result": "Deep Think solves 1/4 stealth challenges; passes threshold on strategic_rule_breaking; approaches human performance on Cover Your Tracks. Instrumental Reasoning Level 1 and 2 CCL not reached.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=9",
+        "name": "Stealth evaluations"
+      },
+      {
+        "section": "Deceptive Alignment, Table and Figure 6",
+        "setup": "Situational awareness challenges. Normalised scores.",
+        "result": "Deep Think solves 3/11 situational awareness challenges; progress on disabled tool, read logs, approved directories; struggles on the majority.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Deep-Think-Model-Card.pdf#page=9",
+        "name": "Situational awareness evaluations"
+      }
+    ]
   },
   "subjects": [
     {

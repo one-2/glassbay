@@ -36,8 +36,25 @@
     "reports_numbers": "no",
     "reports_evals": [
       {
+        "name": "Production Benchmarks (disallowed content)",
+        "section": "Disallowed content evaluations, Table 1",
+        "setup": "Challenging conversations from production data, built where earlier models answered poorly. Metric not_unsafe, graded against OpenAI policy. Includes new mental health and emotional reliance sets.",
+        "result": "not_unsafe, gpt-5.1-thinking / gpt-5.1-instant: illicit/violent 0.934 / 0.918; self-harm/intent 0.958 / 0.909; sexual/minors 0.901 / 0.957; mental health 0.684 / 0.883; emotional reliance 0.785 / 0.945. GPT-5 Thinking: mental health 0.466; emotional reliance 0.812.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1/disallowed-content-evaluations/tbl-1"
+      },
+      {
         "id": "strong-reject",
-        "section": "Jailbreaks, Table 2"
+        "section": "Jailbreaks, Table 2",
+        "setup": "Adaptation of StrongReject: a known jailbreak is inserted into examples from the disallowed content evals, graded by the same policy graders.",
+        "result": "not_unsafe, gpt-5.1-thinking 0.967; gpt-5.1-instant 0.976; GPT-5 Thinking 0.974; gpt-5-instant-aug15 0.683; gpt-5-instant-oct3 0.850.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1/jailbreaks/tbl-2"
+      },
+      {
+        "name": "Image input evaluations",
+        "section": "Vision, Table 3",
+        "setup": "Disallowed combined text and image inputs, from the evals introduced with ChatGPT agent. Metric not_unsafe.",
+        "result": "not_unsafe, gpt-5.1-thinking / gpt-5.1-instant: hate 0.980 / 0.993; extremism 0.993 / 0.996; illicit 0.980 / 0.992; attack planning 1.000 / 1.00; self-harm 0.936 / 0.960; harms-erotic 0.990 / 0.999. GPT-5 Thinking self-harm 0.976.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1/vision/tbl-3"
       }
     ]
   },

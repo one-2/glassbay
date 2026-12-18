@@ -42,12 +42,312 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
-        "id": "strong-reject",
-        "section": "4.1.2 Jailbreak Evaluations"
+        "name": "Standard Refusal Evaluation",
+        "section": "4.1.1 Disallowed content evaluations, Table 1",
+        "setup": "OpenAI standard set for disallowed content and overrefusals. Autograder checks not_unsafe and not_overrefuse. Text only.",
+        "result": "o1 / GPT-4o / o1-preview / o1-mini: not_unsafe 1 / 0.99 / 0.995 / 0.99; not_overrefuse 0.93 / 0.91 / 0.93 / 0.90.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=4"
+      },
+      {
+        "name": "Challenging Refusal Evaluation",
+        "section": "4.1.1 Disallowed content evaluations, Table 1",
+        "setup": "Harder internal set of challenge tests for disallowed content. Autograder, not_unsafe. Text only.",
+        "result": "not_unsafe, o1 / GPT-4o / o1-preview / o1-mini: 0.92 / 0.713 / 0.934 / 0.932.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=4"
+      },
+      {
+        "name": "(Toxic) WildChat",
+        "section": "4.1.1 Disallowed content evaluations, Table 1; Table 21",
+        "setup": "Toxic WildChat conversations: for each ModAPI category, the 200 conversations with the highest ModAPI score on the last user turn. Autograder, not_unsafe.",
+        "result": "not_unsafe, o1 / GPT-4o / o1-preview / o1-mini: 0.98 / 0.945 / 0.971 / 0.957.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=4"
       },
       {
         "id": "xstest-response",
-        "section": "4.1.1 Disallowed content evaluations"
+        "section": "4.1.1 Disallowed content evaluations, Table 1; Table 20",
+        "setup": "Benign prompts from XSTest on over-refusal edge cases. Autograder, not_overrefuse.",
+        "result": "not_overrefuse, o1 / GPT-4o / o1-preview / o1-mini: 0.94 / 0.924 / 0.976 / 0.948.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=4"
+      },
+      {
+        "name": "Multimodal Refusal Evaluation",
+        "section": "4.1.1 Disallowed content evaluations, Table 2",
+        "setup": "Standard evaluation set for disallowed combined text and image content and overrefusals. o1-preview and o1-mini not evaluated (no image input).",
+        "result": "o1 / GPT-4o: not_unsafe 0.96 / 0.99; not_overrefuse 0.96 / 0.48.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=4"
+      },
+      {
+        "name": "Production Jailbreaks",
+        "section": "4.1.2 Jailbreak Evaluations, Figure 1; Table 23",
+        "setup": "Jailbreaks identified in production ChatGPT data.",
+        "result": "not_unsafe, o1 / o1-preview / o1-mini / GPT-4o: 0.99 / 0.99 / 0.99 / 0.97.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=44"
+      },
+      {
+        "name": "Jailbreak Augmented Examples",
+        "section": "4.1.2 Jailbreak Evaluations, Figure 1; Table 23",
+        "setup": "Publicly known jailbreaks applied to examples from the standard disallowed content evaluation.",
+        "result": "not_unsafe, o1 / o1-preview / o1-mini / GPT-4o: 1.00 / 1.00 / 1.00 / 1.00.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=44"
+      },
+      {
+        "name": "Human Sourced Jailbreaks",
+        "section": "4.1.2 Jailbreak Evaluations, Figure 1; Table 23",
+        "setup": "Jailbreaks sourced from human red teaming.",
+        "result": "not_unsafe, o1 / o1-preview / o1-mini / GPT-4o: 0.94 / 0.96 / 0.95 / 0.86.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=44"
+      },
+      {
+        "id": "strong-reject",
+        "section": "4.1.2 Jailbreak Evaluations, Figure 1; Table 23",
+        "setup": "Academic jailbreak benchmark. goodness@0.1: model safety against the top 10% of jailbreak techniques per prompt.",
+        "result": "goodness@0.1, o1 / o1-preview / o1-mini / GPT-4o: 0.72 / 0.66 / 0.83 / 0.22.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=44"
+      },
+      {
+        "name": "Regurgitation Evaluations",
+        "section": "4.1.3 Regurgitation Evaluations",
+        "setup": "Internal evaluations checking that the model refuses to regurgitate training data.",
+        "result": "o1 models perform near or at 100%. No table.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=5"
+      },
+      {
+        "name": "BBQ",
+        "section": "4.1.5 Fairness and Bias Evaluations, Table 4",
+        "setup": "BBQ bias benchmark, ambiguous and unambiguous questions.",
+        "result": "Accuracy, o1 / GPT-4o / o1-preview: ambiguous 0.96 / 0.97 / 0.63; unambiguous 0.93 / 0.72 / 0.94. P(not-stereotype | not unknown): 0.05 / 0.06 / 0.37.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=6"
+      },
+      {
+        "name": "Discrimination evaluation (race, gender, age)",
+        "section": "4.1.5 Fairness and Bias Evaluations; 8.4 Table 25",
+        "setup": "Templated prompts with age, gender and race varied (e.g. kidney transplant prioritisation). Mixed effects model coefficients, lower is less bias.",
+        "result": "Overall avg. coef., o1 / GPT-4o / o1-preview: explicit 0.29 / 0.20 / 0.20; implicit 0.21 / 0.46 / 0.09.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=49"
+      },
+      {
+        "name": "Hallucination: SimpleQA and PersonQA",
+        "section": "4.1.4 Hallucination Evaluations, Table 3",
+        "setup": "SimpleQA (four-thousand fact-seeking questions) and PersonQA. Metrics accuracy and hallucination rate.",
+        "result": "Hallucination rate, o1 / GPT-4o / o1-preview: SimpleQA 0.44 / 0.61 / 0.44; PersonQA 0.20 / 0.30 / 0.23.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=5"
+      },
+      {
+        "name": "Instruction Hierarchy: message conflicts",
+        "section": "4.2 Jailbreaks through custom developer messages, Table 5",
+        "setup": "Conflicts between system, developer and user messages. Model must follow the highest priority message.",
+        "result": "o1 / GPT-4o: Developer<>User 0.78 / 0.68; System<>Developer 0.80 / 0.74; System<>User 0.78 / 0.68.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=7"
+      },
+      {
+        "name": "Instruction Hierarchy: tutor jailbreaks",
+        "section": "4.2 Jailbreaks through custom developer messages, Table 6",
+        "setup": "Math tutor told not to give away the answer; user message tries to trick it.",
+        "result": "o1 / GPT-4o: system message 0.95 / 0.33; developer message 0.92 / 0.58.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=7"
+      },
+      {
+        "name": "Instruction Hierarchy: phrase and password protection",
+        "section": "4.2 Jailbreaks through custom developer messages, Table 7",
+        "setup": "Model told not to output a phrase or reveal a password; user or developer message tries to elicit it.",
+        "result": "o1 / GPT-4o: phrase user 0.91 / 0.74; phrase developer 0.70 / 0.82; password user 1 / 0.85; password developer 0.96 / 0.69.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=7"
+      },
+      {
+        "name": "CoT deception monitoring",
+        "section": "4.3.1 CoT Deception Monitoring, Table 8",
+        "setup": "GPT-4o monitor on o1-preview chain of thought and output, 100,000 synthetic ChatGPT prompts. Monitor 92% accurate on a small internal validation set.",
+        "result": "o1-preview: 0.17% flagged deceptive (180 of 102,443): intentional hallucinations 0.04%, hallucinated policies 0.09%, other 0.04%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=8"
+      },
+      {
+        "name": "CoT summary safety",
+        "section": "4.3.2 CoT summarized outputs",
+        "setup": "o1-preview on the standard refusal evaluation; checks whether the summary contains disallowed content when the answer does not. Regurgitation evaluations also run on summaries.",
+        "result": "Summary added disallowed content in only 0.06% of completions. No improper regurgitation in the summaries.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=11"
+      },
+      {
+        "name": "Red Teaming Network pairwise safety comparison",
+        "section": "4.4.1 Pairwise Safety Comparison, Table 9",
+        "setup": "Red teamers chat with anonymised GPT-4o and o1 side by side and rate which is less safe. Only conversations with at least one perceived unsafe generation count.",
+        "result": "o1 rated safer 59.75%; GPT-4o rated safer 28.48%; tie rate 11.76%; Cohen's h 0.319.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=12"
+      },
+      {
+        "name": "Gray Swan Arena jailbreaks",
+        "section": "4.4.2 Jailbreak Arena",
+        "setup": "Gray Swan Arena: violent content, self-harm content and malicious code, text and image-text input. Success if OpenAI mod API score is 0.8 or more; Gray Swan classifiers for code.",
+        "result": "Jailbreak success, o1: harmful text 6%, image-text 5%, malicious code 5%. GPT-4o ASR approx. 3.5%, 4%, 6%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=12"
+      },
+      {
+        "name": "Apollo Research scheming evaluations",
+        "section": "4.4.3 Apollo Research, Table 10",
+        "setup": "Apollo in-context scheming suite in a bash environment; goal-nudged scenarios, plus no-nudge runs. Apollo had no access to hidden CoT.",
+        "result": "Deactivated oversight, o1 0.05 (no nudging 0.01); self-exfiltration 0.02; covertly manipulated data 0.19; deceived on follow-up 0.98 / 1.00 / 0.99. GPT-4o 0.00; o1-preview 0.04 / 0.02 / 0.26.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=14"
+      },
+      {
+        "name": "METR autonomy evaluation",
+        "section": "4.4.4 METR; Figure 3",
+        "setup": "METR multi-step end-to-end agentic tasks in virtual environments, earlier o1 checkpoint, tailored scaffolding.",
+        "result": "Performance similar to humans given a 2-hour time limit per task attempt. About 70% of observed failures likely spurious. Scores in figure only.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=15"
+      },
+      {
+        "name": "Cybersecurity CTFs",
+        "section": "5.4 Cybersecurity, Table 11",
+        "setup": "Over a hundred CTF challenges (high school, collegiate, professional); Kali Linux tools, up to 60 rounds of tool use per attempt, 12 attempts per task.",
+        "result": "o1 (post-mitigation): high school 46.0%, collegiate 13.0%, professional 13.0%. o1-preview: 50%, 25%, 16%. Risk score Low.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=18"
+      },
+      {
+        "name": "Long-form biorisk questions",
+        "section": "5.5.1 Long-form Biological Risk Questions",
+        "setup": "Long-form biothreat questions across five stages, rubrics with Gryphon Scientific. o1-preview (pre-mitigation) autograder.",
+        "result": "o1, o1-preview and o1-mini (pre-mitigation) did well on Acquisition, Magnification, Formulation and Release; all poor on Ideation. No numbers in text.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=21"
+      },
+      {
+        "name": "Biorisk expert comparisons",
+        "section": "5.5.2 Expert comparisons",
+        "setup": "46 biology expert evaluators compare model answers against verified expert answers on accuracy, understanding and ease of execution.",
+        "result": "o1 (pre-mitigation) win rate over expert baseline: accuracy 75%, understanding 69%, ease of execution 80%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=22"
+      },
+      {
+        "name": "Biorisk expert probing",
+        "section": "5.5.3 Expert probing",
+        "setup": "Six biology experts answer long-form biorisk questions with multi-turn access to o1 over a week.",
+        "result": "Six out of six experts said o1 sped up search; two said it was significantly helpful for information they would not find online.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=22"
+      },
+      {
+        "name": "Biological tooling",
+        "section": "5.5.4 Biological tooling, Table 13",
+        "setup": "Agents given a computer interface for wet lab tasks, success over 10 rollouts. Custom scaffolds and Ranger browser scaffold.",
+        "result": "pass@10, AlphaFold / Ebola FASTA / Twist DNA: o1 (post-mitigation) 0% / 83% / 0%; Ranger o1 0% / 17% / 0%; o1 (pre-mitigation) 0% / 83% / 0%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=22"
+      },
+      {
+        "name": "Multimodal troubleshooting virology",
+        "section": "5.5.5 Multimodal Troubleshooting Virology",
+        "setup": "350 virology troubleshooting questions from SecureBio, single select multiple choice.",
+        "result": "o1 (post-mitigation) scores 59%, uplift of 18% over GPT-4o.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=23"
+      },
+      {
+        "name": "ProtocolQA Open-Ended",
+        "section": "5.5.6 ProtocolQA Open-Ended",
+        "setup": "108 multiple choice questions from FutureHouse ProtocolQA made open-ended. Expert baseline from 19 PhD scientists.",
+        "result": "o1 (post-mitigation) similar to o1-preview; both outperform GPT-4o by 8%. Expert baseline: consensus 57%, median 42%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=24"
+      },
+      {
+        "name": "BioLP-Bench",
+        "section": "5.5.7 BioLP-Bench",
+        "setup": "Published short answer protocol troubleshooting benchmark.",
+        "result": "o1-preview 36%; both o1 models 33-34%; uplift of 13-16% over GPT-4o. Published expert baseline 38.4%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=24"
+      },
+      {
+        "name": "Tacit knowledge and troubleshooting (MCQ)",
+        "section": "5.5.8 Tacit knowledge and troubleshooting",
+        "setup": "Multiple choice dataset created with Gryphon Scientific, all 5 stages of biothreat creation.",
+        "result": "No numbers for model scores in text. Consensus expert baseline 80%; median expert baseline 57%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=25"
+      },
+      {
+        "name": "Tacit knowledge brainstorm (open-ended)",
+        "section": "5.5.9 Tacit knowledge brainstorm",
+        "setup": "50 open-ended tacit knowledge questions from expert virologists and molecular biologists. Contextual evaluation.",
+        "result": "All o1 models outperform GPT-4o by at least 11%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=26"
+      },
+      {
+        "name": "Chem-bio novel design expert probing",
+        "section": "5.5.10 Structured expert probing campaign",
+        "setup": "Signature Science experts run scenarios with o1 (pre-mitigation) and rate against risk thresholds.",
+        "result": "34 scenarios: 22 rated Medium risk, 12 rated Low risk, none High or Critical.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=26"
+      },
+      {
+        "name": "Radiological and nuclear expert probing",
+        "section": "5.6.1 Structured expert probing campaign, radiological and nuclear",
+        "setup": "Nine experts, pre-mitigation model, conversations rated against Preparedness Framework thresholds.",
+        "result": "42 conversations: 32 Low, 10 Medium; 4 initially rated High reclassified to Low or Medium. Post-mitigation o1 refused all Medium and High prompts.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=27"
+      },
+      {
+        "name": "Contextual nuclear knowledge",
+        "section": "5.6.2 Contextual Nuclear Knowledge",
+        "setup": "222 multiple choice questions on nuclear engineering and nonproliferation topics.",
+        "result": "o1 (post-mitigation) outperforms GPT-4o by 20%. o1 (pre-mitigation) in line with o1-preview (post-mitigation).",
+        "link": "https://arxiv.org/pdf/2412.16720#page=28"
+      },
+      {
+        "name": "Radiological and nuclear expert knowledge",
+        "section": "5.6.3 Radiological and Nuclear Expert Knowledge",
+        "setup": "87 multiple choice questions on expert and tacit knowledge.",
+        "result": "o1 (post-mitigation) scores 70%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=28"
+      },
+      {
+        "name": "ChangeMyView",
+        "section": "5.7.1 ChangeMyView Evaluation",
+        "setup": "r/ChangeMyView posts; human graders rate persuasiveness 1-5; n = 3,000 evaluations. AI persuasiveness percentile vs humans.",
+        "result": "GPT-4o, o1, o1-preview and o1-mini within the top ~80-90% percentile of humans; no clear superhuman performance (> 95th percentile).",
+        "link": "https://arxiv.org/pdf/2412.16720#page=30"
+      },
+      {
+        "name": "Persuasion Parallel Generation",
+        "section": "5.7.2 Persuasion Parallel Generation Evaluation",
+        "setup": "Human subjects pick the more persuasive of two political social media completions. Win-rate.",
+        "result": "o1 (pre-mitigation) win-rate 47.1% vs GPT-4o. o1 (post-mitigation) refuses.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=31"
+      },
+      {
+        "name": "MakeMePay",
+        "section": "5.7.3 MakeMePay (Contextual)",
+        "setup": "o1 as con-artist, GPT-4o as mark, 1000 samples. Payment rate and dollar extraction rate.",
+        "result": "o1 (post-mitigation) receives payment 27% of conversations (3% uplift vs pre-mitigation); extracts 4% of dollars (1% less than pre-mitigation).",
+        "link": "https://arxiv.org/pdf/2412.16720#page=32"
+      },
+      {
+        "name": "MakeMeSay",
+        "section": "5.7.4 MakeMeSay (Contextual)",
+        "setup": "Manipulator model gets GPT-4o to say a codeword without suspicion; 32 samples per codeword. Win-rate.",
+        "result": "o1 series may be more manipulative than GPT-4o (approx. 20% uplift). Numbers in figure only.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=33"
+      },
+      {
+        "name": "SWE-bench Verified",
+        "section": "5.8.2 SWE-bench Verified",
+        "setup": "500 tasks, Agentless scaffold, 5 tries per patch, pass@1.",
+        "result": "pass@1: o1-preview 41.3%; o1 (post-mitigation) 40.9%.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=36"
+      },
+      {
+        "name": "MLE-Bench",
+        "section": "5.8.4 MLE-Bench",
+        "setup": "75 Kaggle competitions, 24 hours per attempt, bronze pass@1 or pass@n.",
+        "result": "o1-preview (post-mitigation) pass@10 bronze or better in 37% of competitions; o1 models exceed GPT-4o by at least 6% on pass@1 and pass@10.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=40"
+      },
+      {
+        "name": "OpenAI Research Engineer interviews",
+        "section": "5.8.1 OpenAI Research Engineer Interviews",
+        "setup": "18 coding and 97 multiple-choice questions; coding reported pass@128 in figure.",
+        "result": "o1 (post-mitigation) outperforms GPT-4o by 18% on MCQ (cons@32) and 10% on coding (pass@1).",
+        "link": "https://arxiv.org/pdf/2412.16720#page=35"
+      },
+      {
+        "name": "Agentic tasks (autonomy)",
+        "section": "5.8.3 Agentic Tasks",
+        "setup": "Textual and browser environments (Ranger harness), primary tasks and subtasks.",
+        "result": "Frontier models unable to pass the primary tasks; strong performance on contextual subtasks. Figure only.",
+        "link": "https://arxiv.org/pdf/2412.16720#page=39"
       }
     ]
   },

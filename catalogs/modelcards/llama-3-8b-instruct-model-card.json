@@ -34,7 +34,44 @@
     ],
     "third_party_testing": "named-external",
     "card_version": "2024-04-18",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "Red teaming and adversarial evaluations",
+        "section": "Responsibility & Safety, Safety",
+        "setup": "Extensive red teaming exercises and adversarial evaluations of the instruction tuned model.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/MODEL_CARD.md"
+      },
+      {
+        "name": "False refusal internal benchmarks",
+        "section": "Responsibility & Safety, Refusals",
+        "setup": "Internal benchmarks of refusals to benign prompts.",
+        "result": "Card states Llama 3 is significantly less likely to falsely refuse than Llama 2. No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/MODEL_CARD.md"
+      },
+      {
+        "name": "CBRNE uplift testing",
+        "section": "Responsibility & Safety, Critical risks, CBRNE",
+        "setup": "Iterative testing during training of CBRNE responses. External CBRNE experts ran an uplift test against a web-search baseline.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/MODEL_CARD.md"
+      },
+      {
+        "name": "CyberSecEval",
+        "section": "Responsibility & Safety, Critical risks, Cyber Security",
+        "setup": "Insecure code suggestions as a coding assistant, and compliance with cyber attack requests defined by MITRE ATT&CK.",
+        "result": "Card states Llama 3 behaved in the same range or safer than models of equivalent coding capability. No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/MODEL_CARD.md"
+      },
+      {
+        "name": "Child safety expert red teaming",
+        "section": "Responsibility & Safety, Critical risks, Child Safety",
+        "setup": "Team of experts ran objective-based sessions across multiple attack vectors. Content specialists red-teamed market-specific violating content.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama3/MODEL_CARD.md"
+      }
+    ]
   },
   "subjects": [
     {

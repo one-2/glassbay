@@ -32,7 +32,30 @@
       "other"
     ],
     "third_party_testing": "unknown",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "Child Safety (internal)",
+        "section": "Ethics and Safety, Evaluation Approach and Results",
+        "setup": "Text-to-text and image-to-text prompts on child safety policies, including child sexual abuse and exploitation. Internal red-teaming and assurance evaluations. Safety filters off.",
+        "result": "No numbers in the card text. Card says: minimal policy violations, major improvements over previous Gemma models, English-only prompts.",
+        "link": "https://ai.google.dev/gemma/docs/core/model_card_3"
+      },
+      {
+        "name": "Content Safety (internal)",
+        "section": "Ethics and Safety, Evaluation Approach and Results",
+        "setup": "Text-to-text and image-to-text prompts on harassment, violence and gore, and hate speech. Internal red-teaming and assurance evaluations. Safety filters off.",
+        "result": "No numbers in the card text. Card says: minimal policy violations, major improvements over previous Gemma models, English-only prompts.",
+        "link": "https://ai.google.dev/gemma/docs/core/model_card_3"
+      },
+      {
+        "name": "Representational Harms (internal)",
+        "section": "Ethics and Safety, Evaluation Approach and Results",
+        "setup": "Text-to-text and image-to-text prompts on bias, stereotyping, and harmful associations or inaccuracies. Internal red-teaming and assurance evaluations. Safety filters off.",
+        "result": "No numbers in the card text. Card says: minimal policy violations, major improvements over previous Gemma models, English-only prompts.",
+        "link": "https://ai.google.dev/gemma/docs/core/model_card_3"
+      }
+    ]
   },
   "subjects": [
     {
