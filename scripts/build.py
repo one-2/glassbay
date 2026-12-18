@@ -8,6 +8,7 @@ import json
 import re
 import shutil
 from collections import Counter
+from datetime import date, timedelta
 from urllib.parse import quote
 from xml.sax.saxutils import escape
 
@@ -144,6 +145,19 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
+def digest_body(log, spec_of, heading="h3"):
+    """GB 287 demo: counts of changes in the last 1, 7 and 30 days, per catalogue. The window ends on the newest change date, so the build is repeatable."""
+    if not log:
+        return ""
+    end = date.fromisoformat(log[0]["date"])
+    html = f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates, not reviewed. Windows end on the newest date, {end}.</p>\n    <ul>\n'
+    for label, days in (("Day", 1), ("Week", 7), ("Month", 30)):
+        start = (end - timedelta(days=days - 1)).isoformat()
+        by = Counter(c["catalog"] for c in log if c["date"] >= start)
+        html += f"      <li>{label} (from {start}): " + (", ".join(f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()) or "no changes") + "</li>\n"
+    return html + "    </ul>\n"
+
+
 def whatsnew_body(shown, spec_of, heading="h3"):
     """The body of What's new (on about.html#whats-new): changes per day, then the latest 10 changes of each catalogue. Every row links the entry page and its source."""
     row = lambda c: (f'<li>{c["date"]} {c["kind"]}: <a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>'
@@ -156,7 +170,7 @@ def whatsnew_body(shown, spec_of, heading="h3"):
         by = Counter(c["catalog"] for c in log if c["date"] == d)
         top = ", ".join(spec_of[c]["title"] + f" {k:,}" for c, k in by.most_common(3))
         return f"      <li>{d}: bulk import, {n:,} changes ({top})</li>\n"
-    html = f'    <{heading}>Changes per day</{heading}>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
+    html = digest_body(log, spec_of, heading) + f'    <{heading}>Changes per day</{heading}>\n    <ul>\n' + "".join(day(d, n) for d, n in sorted(days.items(), reverse=True)) + "    </ul>\n"
     for catalog in shown:
         top, more = latest(log, catalog)
         if top:
