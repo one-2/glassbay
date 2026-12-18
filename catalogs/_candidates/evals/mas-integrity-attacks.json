@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests four prompt attacks in which an agent blames others, inflates its own role, favours itself or free-rides. Measures bias in system outcomes and whether LLM monitors notice.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "mas-integrity-attacks",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.04572"
+  },
+  "name": "Demonstrations of integrity attacks in multi-agent systems",
+  "source": {
+    "published": "2025-06-05"
+  },
+  "tags": [
+    "multi-agent",
+    "integrity",
+    "monitor-evasion"
+  ],
+  "tier": "candidate"
+}

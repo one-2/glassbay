@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM players in the cooperative card game Hanabi infer the intent behind partners' hints, and how that links to the team's score.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-hanabi",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.04980"
+  },
+  "name": "LLM-Hanabi",
+  "source": {
+    "published": "2025-10-06"
+  },
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "theory-of-mind",
+    "hanabi"
+  ],
+  "tier": "candidate"
+}

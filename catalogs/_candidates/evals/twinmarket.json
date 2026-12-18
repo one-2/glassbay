@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Large populations of LLM investor agents trade and share views in a simulated stock market. It tracks herding and how individual actions grow into bubbles and crashes.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "twinmarket",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/FreedomIntelligence/TwinMarket",
+    "Paper": "https://arxiv.org/abs/2502.01506"
+  },
+  "name": "TwinMarket",
+  "source": {
+    "published": "2025-02-03"
+  },
+  "tags": [
+    "multi-agent",
+    "financial-markets",
+    "herding"
+  ],
+  "tier": "candidate"
+}

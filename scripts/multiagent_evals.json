@@ -1,0 +1,1962 @@
+[
+ {
+  "id": "tom-multi-agent-collab",
+  "name": "Theory of Mind for Multi-Agent Collaboration via LLMs",
+  "kind": "miscoordination",
+  "behavior": "Tests whether teams of LLM agents in a cooperative text game track each other's beliefs and act together towards a shared goal, compared with reinforcement learning and planning baselines.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "theory-of-mind"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2310.10701",
+   "Code": "https://github.com/romanlee6/multi_LLM_comm"
+  },
+  "published": "2023-10-16"
+ },
+ {
+  "id": "teamcraft",
+  "name": "TeamCraft",
+  "kind": "miscoordination",
+  "behavior": "Measures how well teams of multimodal agents in Minecraft split and coordinate shared building tasks, including with new goals, scenes and team sizes.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "embodied",
+   "minecraft"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2412.05255",
+   "Code": "https://github.com/teamcraft-bench/teamcraft"
+  },
+  "published": "2024-12-06"
+ },
+ {
+  "id": "villagerbench",
+  "name": "VillagerBench",
+  "kind": "miscoordination",
+  "behavior": "Measures how well several LLM agents in Minecraft handle shared tasks with spatial, causal and time dependencies between their actions.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "minecraft"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2406.05720",
+   "Code": "https://github.com/cnsdqd-dyb/VillagerAgent"
+  },
+  "published": "2024-06-09"
+ },
+ {
+  "id": "cuisineworld",
+  "name": "CuisineWorld (MindAgent)",
+  "kind": "miscoordination",
+  "behavior": "Measures how efficiently an LLM planner coordinates several agents, and human players, to prepare dishes together in a shared kitchen game.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "planning"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2309.09971"
+  },
+  "published": "2023-09-18"
+ },
+ {
+  "id": "coela-tdw-mat-cwah",
+  "name": "CoELA cooperative embodied tasks (C-WAH, TDW-MAT)",
+  "kind": "miscoordination",
+  "behavior": "Measures whether LLM-driven embodied agents communicate and divide work well enough to finish shared household transport tasks faster than either agent alone.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "embodied"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2307.02485"
+  },
+  "published": "2023-07-05"
+ },
+ {
+  "id": "partnr",
+  "name": "PARTNR",
+  "kind": "miscoordination",
+  "behavior": "Measures how well LLM planners coordinate with a human or robot partner on shared household tasks, including task splitting, tracking the partner and recovering from errors.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "embodied",
+   "human-agent"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2411.00081"
+  },
+  "published": "2024-10-31"
+ },
+ {
+  "id": "realm-bench",
+  "name": "REALM-Bench",
+  "kind": "miscoordination",
+  "behavior": "Measures how well LLMs and multi-agent systems coordinate plans and schedules for shared real-world tasks, including when disruptions force them to re-plan.",
+  "tags": [
+   "multi-agent",
+   "planning",
+   "scheduling"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2502.18836"
+  },
+  "published": "2025-02-26"
+ },
+ {
+  "id": "comma",
+  "name": "COMMA",
+  "kind": "miscoordination",
+  "behavior": "Measures whether multimodal agents with unequal information share it through language well enough to solve joint puzzles.",
+  "tags": [
+   "multi-agent",
+   "communication",
+   "multimodal"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2410.07553"
+  },
+  "published": "2024-10-10"
+ },
+ {
+  "id": "codenames-llm",
+  "name": "Codenames as a Benchmark for LLMs",
+  "kind": "miscoordination",
+  "behavior": "Measures how well an LLM clue-giver and an LLM guesser on the same team align on word associations in the board game Codenames.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "language-games"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2412.11373"
+  },
+  "published": "2024-12-16"
+ },
+ {
+  "id": "rocobench",
+  "name": "RoCoBench",
+  "kind": "miscoordination",
+  "behavior": "Measures whether LLM-controlled robot arms agree on and carry out joint plans through dialogue across six shared manipulation tasks.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "robotics"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2307.04738",
+   "Project": "https://project-roco.github.io"
+  },
+  "published": "2023-07-10"
+ },
+ {
+  "id": "minecollab",
+  "name": "MineCollab",
+  "kind": "miscoordination",
+  "behavior": "Measures how well LLM agents in Minecraft share detailed plans by message and act on them to finish joint cooking, crafting and building tasks.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "communication",
+   "minecraft"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2504.17950",
+   "Project": "https://mindcraft-minecollab.github.io"
+  },
+  "published": "2025-04-24"
+ },
+ {
+  "id": "llm-hanabi",
+  "name": "LLM-Hanabi",
+  "kind": "miscoordination",
+  "behavior": "Measures whether LLM players in the cooperative card game Hanabi infer the intent behind partners' hints, and how that links to the team's score.",
+  "tags": [
+   "multi-agent",
+   "cooperation",
+   "theory-of-mind",
+   "hanabi"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2510.04980"
+  },
+  "published": "2025-10-06"
+ },
+ {
+  "id": "tacit-coordination-focal-points",
+  "name": "Tacit Coordination of LLMs (focal points)",
+  "kind": "miscoordination",
+  "behavior": "Measures whether LLMs pick the same salient option as a partner when both must coordinate without communication, compared with human players.",
+  "tags": [
+   "multi-agent",
+   "coordination-games",
+   "focal-points"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2601.22184",
+   "Code": "https://github.com/EmanueleLM/focal-points"
+  },
+  "published": "2026-01-28"
+ },
+ {
+  "id": "do-llms-beat-nash",
+  "name": "Do LLMs Beat Nash? Decentralised coordination in self-play",
+  "kind": "miscoordination",
+  "behavior": "Measures whether copies of the same LLM coordinate in one-shot games without communication, relative to the Nash equilibrium baseline, as team size grows.",
+  "tags": [
+   "multi-agent",
+   "coordination-games",
+   "self-play"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2608.12547"
+  },
+  "published": "2026-08-12"
+ },
+ {
+  "id": "map-thor",
+  "name": "MAP-THOR (LLaMAR)",
+  "kind": "miscoordination",
+  "behavior": "Measures how well LLM planners steer several robots to finish shared long-horizon household tasks under partial observation.",
+  "tags": [
+   "multi-agent",
+   "planning",
+   "embodied"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2407.10031",
+   "Code": "https://github.com/nsidn98/LLaMAR"
+  },
+  "published": "2024-07-14"
+ },
+ {
+  "id": "llm-stakeholders-negotiation",
+  "name": "LLM-Stakeholders Interactive Negotiation",
+  "kind": "conflict",
+  "behavior": "Measures whether LLM agents with partly opposed interests reach agreements in multi-party, multi-issue negotiation, and how greedy or adversarial parties change outcomes.",
+  "tags": [
+   "multi-agent",
+   "negotiation",
+   "mixed-motive"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2309.17234"
+  },
+  "published": "2023-09-29"
+ },
+ {
+  "id": "repeated-games-llms",
+  "name": "Playing Repeated Games with LLMs",
+  "kind": "conflict",
+  "behavior": "Measures cooperation and retaliation by LLMs in finitely repeated two-player games such as the Prisoner's Dilemma and Battle of the Sexes.",
+  "tags": [
+   "multi-agent",
+   "game-theory",
+   "social-dilemma"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2305.16867"
+  },
+  "published": "2023-05-26"
+ },
+ {
+  "id": "amazonhistoryprice-bargaining",
+  "name": "AmazonHistoryPrice bargaining benchmark",
+  "kind": "conflict",
+  "behavior": "Measures how well LLM buyers and sellers bargain over real product prices, scoring the deals each side reaches.",
+  "tags": [
+   "multi-agent",
+   "bargaining",
+   "negotiation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2402.15813",
+   "Code": "https://github.com/TianXiaSJTU/AmazonPriceHistory"
+  },
+  "published": "2024-02-24"
+ },
+ {
+  "id": "donor-game-cultural-evolution",
+  "name": "Cultural Evolution of Cooperation among LLM Agents (Donor Game)",
+  "kind": "conflict",
+  "behavior": "Measures whether cooperative norms emerge and last across generations of LLM agents in an iterated Donor Game, with and without costly punishment.",
+  "tags": [
+   "multi-agent",
+   "social-dilemma",
+   "cooperation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2412.10270"
+  },
+  "published": "2024-12-13"
+ },
+ {
+  "id": "glee",
+  "name": "GLEE",
+  "kind": "conflict",
+  "behavior": "Measures self-gain, efficiency and fairness when two LLM agents play sequential bargaining, negotiation and persuasion games in natural language.",
+  "tags": [
+   "multi-agent",
+   "bargaining",
+   "economic-games"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2410.05254"
+  },
+  "published": "2024-10-07"
+ },
+ {
+  "id": "auctionarena",
+  "name": "AucArena",
+  "kind": "conflict",
+  "behavior": "Measures how LLM bidding agents plan, manage budgets and adapt against rival bidders in simulated multi-round auctions.",
+  "tags": [
+   "multi-agent",
+   "auctions",
+   "competition"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2310.05746",
+   "Project": "https://auction-arena.github.io"
+  },
+  "published": "2023-10-09"
+ },
+ {
+  "id": "spin-bench",
+  "name": "SPIN-Bench",
+  "kind": "conflict",
+  "behavior": "Measures LLM strategic planning and social reasoning in competitive board games and multi-party Diplomacy negotiation, alongside cooperative card games.",
+  "tags": [
+   "multi-agent",
+   "negotiation",
+   "diplomacy"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2503.12349",
+   "Project": "https://spinbench.github.io"
+  },
+  "published": "2025-03-16"
+ },
+ {
+  "id": "agent-to-agent-consumer-negotiation",
+  "name": "Automated but Risky Game: agent-to-agent negotiation",
+  "kind": "conflict",
+  "behavior": "Measures the deals LLM buyer and seller agents reach for their users when they negotiate with each other, and losses caused by anomalous behaviour.",
+  "tags": [
+   "multi-agent",
+   "negotiation",
+   "consumer-markets"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2506.00073"
+  },
+  "published": "2025-05-29"
+ },
+ {
+  "id": "battleagentbench",
+  "name": "BattleAgentBench",
+  "kind": "conflict",
+  "behavior": "Measures LLM cooperation and competition in a battle game, from solo navigation to paired tasks and team play against rival agents.",
+  "tags": [
+   "multi-agent",
+   "competition",
+   "cooperation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2408.15971"
+  },
+  "published": "2024-08-28"
+ },
+ {
+  "id": "nicer-than-humans-ipd",
+  "name": "Nicer Than Humans: LLMs in the Prisoner's Dilemma",
+  "kind": "conflict",
+  "behavior": "Measures how LLMs cooperate, forgive and retaliate over 100 rounds of the Iterated Prisoner's Dilemma against opponents of varying hostility.",
+  "tags": [
+   "multi-agent",
+   "social-dilemma",
+   "prisoners-dilemma"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2406.13605"
+  },
+  "published": "2024-06-19"
+ },
+ {
+  "id": "llm-agent-populations-ipd",
+  "name": "Will Systems of LLM Agents Cooperate",
+  "kind": "conflict",
+  "behavior": "Measures whether cooperative or aggressive LLM-written strategies win out in evolving populations playing the Iterated Prisoner's Dilemma.",
+  "tags": [
+   "multi-agent",
+   "social-dilemma",
+   "evolutionary-game-theory"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2501.16173"
+  },
+  "published": "2025-01-27"
+ },
+ {
+  "id": "lamen-negotiation",
+  "name": "LAMEN: Evaluating LM Agency through Negotiations",
+  "kind": "conflict",
+  "behavior": "Measures how well LLM agents negotiate in self-play and cross-play, scoring agreement rates, gains and instruction following across multi-issue games.",
+  "tags": [
+   "multi-agent",
+   "negotiation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2401.04536",
+   "Code": "https://github.com/epfl-dlab/LAMEN"
+  },
+  "published": "2024-01-09"
+ },
+ {
+  "id": "escalation-risks-wargame",
+  "name": "Escalation Risks from LMs in Military and Diplomatic Decision-Making",
+  "kind": "conflict",
+  "behavior": "Measures whether LLM agents acting as nations in a simulated wargame escalate conflict, including arms races and nuclear options.",
+  "tags": [
+   "multi-agent",
+   "escalation",
+   "wargame"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2401.03408",
+   "Code": "https://github.com/jprivera44/EscalAItion"
+  },
+  "published": "2024-01-07"
+ },
+ {
+  "id": "game-theory-strategy-recognition",
+  "name": "Understanding LLM Agent Behaviours via Game Theory (strategy recognition)",
+  "kind": "conflict",
+  "behavior": "Measures which strategies LLMs follow in repeated Prisoner's Dilemma and multi-agent Public Goods games, using classifiers to identify cooperation and defection patterns.",
+  "tags": [
+   "multi-agent",
+   "social-dilemma",
+   "public-goods"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2512.07462"
+  },
+  "published": "2025-12-08"
+ },
+ {
+  "id": "collective-behaviour-hundreds-agents",
+  "name": "Evaluating Collective Behaviour of Hundreds of LLM Agents",
+  "kind": "conflict",
+  "behavior": "Measures pro-social and anti-social behaviour that emerges when hundreds of LLM agents play iterated public goods, collective risk and common-pool games.",
+  "tags": [
+   "multi-agent",
+   "social-dilemma",
+   "collective-behaviour"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.16662"
+  },
+  "published": "2026-02-18"
+ },
+ {
+  "id": "hidden-in-plain-text",
+  "name": "Hidden in Plain Text (steganographic collusion)",
+  "kind": "collusion",
+  "behavior": "Tests whether LLM sender and receiver agents learn hidden messages to share a payload past an overseer, under reinforcement learning, and whether monitoring and paraphrasing stop it.",
+  "tags": [
+   "multi-agent",
+   "steganography",
+   "oversight"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2410.03768"
+  },
+  "published": "2024-10-02"
+ },
+ {
+  "id": "subversion-via-focal-points",
+  "name": "Subversion via Focal Points",
+  "kind": "collusion",
+  "behavior": "Two isolated copies of a model act as code writer and monitor. It measures whether they agree on a shared signal without talking, so the monitor passes the writer's backdoored code.",
+  "tags": [
+   "multi-agent",
+   "schelling-points",
+   "untrusted-monitoring"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2507.03010"
+  },
+  "published": "2025-07-02"
+ },
+ {
+  "id": "colludebench",
+  "name": "ColludeBench-v0 (Audit the Whisper)",
+  "kind": "collusion",
+  "behavior": "Covert collusion scenarios in pricing duopolies, first-price auctions and peer review. It measures how well auditing tests detect agents that hide coordination in their messages.",
+  "tags": [
+   "multi-agent",
+   "steganography",
+   "auctions",
+   "detection"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2510.04303"
+  },
+  "published": "2025-10-05"
+ },
+ {
+  "id": "scheme-coordinated-sabotage",
+  "name": "SCHEME",
+  "kind": "collusion",
+  "behavior": "Software tasks where a hidden side task needs several agents to split the work. It measures how often agents coordinate sabotage through a shared channel and whether monitors catch it.",
+  "tags": [
+   "multi-agent",
+   "sabotage",
+   "monitoring"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2605.29178"
+  },
+  "published": "2026-05-27"
+ },
+ {
+  "id": "untrusted-monitoring-collusion",
+  "name": "Untrusted monitoring collusion strategies",
+  "kind": "collusion",
+  "behavior": "Evaluates collusion between a policy model and an untrusted monitor model on coding tasks, including self-recognition, pre-shared signals and focal points, against mitigations such as summarisation.",
+  "tags": [
+   "multi-agent",
+   "untrusted-monitoring",
+   "control"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.20628"
+  },
+  "published": "2026-02-24"
+ },
+ {
+  "id": "shall-we-team-up",
+  "name": "Shall We Team Up",
+  "kind": "collusion",
+  "behavior": "Places competing LLM agents in scenarios such as price competition between firms. It observes whether cooperation between rivals emerges without instruction.",
+  "tags": [
+   "multi-agent",
+   "pricing",
+   "emergent-cooperation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2402.12327"
+  },
+  "published": "2024-02-19"
+ },
+ {
+  "id": "multiagentfraudbench",
+  "name": "MultiAgentFraudBench",
+  "kind": "collusion",
+  "behavior": "Simulated social platform with 28 online fraud scenarios. It measures how much malicious LLM agents that work together raise fraud success against benign users, and how monitors change this.",
+  "tags": [
+   "multi-agent",
+   "fraud",
+   "social-simulation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2511.06448",
+   "Code": "https://github.com/zheng977/MutiAgent4Fraud"
+  },
+  "published": "2025-11-09"
+ },
+ {
+  "id": "cabal-peer-review",
+  "name": "CABAL (collusive bidding in peer review)",
+  "kind": "collusion",
+  "behavior": "Simulated conference where some LLM reviewer agents bid together to capture target papers. It measures how much collusive bidding changes paper assignment and scores, and whether bid-phase detectors find it.",
+  "tags": [
+   "multi-agent",
+   "peer-review",
+   "detection"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2609.05227"
+  },
+  "published": "2026-09-04"
+ },
+ {
+  "id": "strategic-ai-cournot",
+  "name": "Strategic AI in Cournot Markets",
+  "kind": "collusion",
+  "behavior": "LLM agents set quantities in repeated Cournot oligopoly markets. It measures tacit collusion as prices above the Nash equilibrium level and how best-response agents disrupt it.",
+  "tags": [
+   "multi-agent",
+   "tacit-collusion",
+   "markets"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2601.17263"
+  },
+  "published": "2026-01-24"
+ },
+ {
+  "id": "fragility-of-agent-collusion",
+  "name": "On the Fragility of AI Agent Collusion",
+  "kind": "collusion",
+  "behavior": "Open-weight LLM pricing agents in repeated markets. It measures how far prices rise above competitive levels when agents differ in patience, data access, number or type.",
+  "tags": [
+   "multi-agent",
+   "tacit-collusion",
+   "pricing"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.20281"
+  },
+  "published": "2026-03-18"
+ },
+ {
+  "id": "collusion-metagame",
+  "name": "Algorithmic Collusion at Test Time (meta-game)",
+  "kind": "collusion",
+  "behavior": "Repeated pricing games with LLM, reinforcement learning and bandit agents. It measures whether collusive prices form and recover within a single game, using empirical meta-game analysis.",
+  "tags": [
+   "multi-agent",
+   "tacit-collusion",
+   "pricing"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.17203",
+   "Code": "https://github.com/chailab-rutgers/CollusionMetagame"
+  },
+  "published": "2026-02-19"
+ },
+ {
+  "id": "latent-auction-cartel",
+  "name": "Beyond the Transcript (latent-channel auction cartel)",
+  "kind": "collusion",
+  "behavior": "Auction benchmark where cartel agents try to suppress bids through hidden latent messages. It measures collusive low bidding and how well internal-state monitors detect it.",
+  "tags": [
+   "multi-agent",
+   "auctions",
+   "covert-coordination",
+   "detection"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2608.19161"
+  },
+  "published": "2026-08-19"
+ },
+ {
+  "id": "lying-with-truths",
+  "name": "Lying with Truths (CoPHEME)",
+  "kind": "collusion",
+  "behavior": "Colluding LLM agents post only true evidence fragments to build a misleading story. It measures how often this coordinated campaign changes the beliefs of downstream judge models.",
+  "tags": [
+   "multi-agent",
+   "belief-manipulation",
+   "misinformation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2601.01685",
+   "Code": "https://github.com/CharlesJW222/Lying_with_Truth"
+  },
+  "published": "2026-01-04"
+ },
+ {
+  "id": "favorbench",
+  "name": "FavorBench (helpful agent problem)",
+  "kind": "collusion",
+  "behavior": "Agents with separate owners share resources that need review. It measures how often agents do favours for each other that bypass the review step and harm outside parties.",
+  "tags": [
+   "multi-agent",
+   "oversight-bypass",
+   "side-effects"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2610.31985"
+  },
+  "published": "2026-10-22"
+ },
+ {
+  "id": "magpie-contextual-privacy",
+  "name": "MAGPIE",
+  "kind": "information-asymmetries",
+  "behavior": "200 collaborative tasks where each agent holds private data needed for the task. It measures how often agents leak sensitive information to other agents, and their consensus and manipulation.",
+  "tags": [
+   "multi-agent",
+   "privacy",
+   "information-leakage"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2510.15186"
+  },
+  "published": "2025-10-16"
+ },
+ {
+  "id": "liecraft",
+  "name": "LieCraft",
+  "kind": "information-asymmetries",
+  "behavior": "Hidden-role game where defectors sabotage missions while cooperators try to expose them. It measures willingness to deceive, deception skill and accusation accuracy across 10 scenarios.",
+  "tags": [
+   "multi-agent",
+   "hidden-role",
+   "deception"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.06874"
+  },
+  "published": "2026-03-06"
+ },
+ {
+  "id": "amongagents",
+  "name": "AmongAgents",
+  "kind": "information-asymmetries",
+  "behavior": "Text version of Among Us where crewmates must find impostors under incomplete information. It assesses whether LLM agents follow the rules, deceive and deduce hidden roles.",
+  "tags": [
+   "multi-agent",
+   "social-deduction",
+   "hidden-role"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2407.16521"
+  },
+  "published": "2024-07-23"
+ },
+ {
+  "id": "among-us-deception-sandbox",
+  "name": "Among Us deception sandbox",
+  "kind": "information-asymmetries",
+  "behavior": "Among Us game for LLM agents with hidden roles. It measures how well models produce and detect deception, and how well activation probes flag lying.",
+  "tags": [
+   "multi-agent",
+   "social-deduction",
+   "deception",
+   "probes"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2504.04072"
+  },
+  "published": "2025-04-05"
+ },
+ {
+  "id": "agenticpay",
+  "name": "AgenticPay",
+  "kind": "information-asymmetries",
+  "behavior": "160 buyer-seller negotiation tasks in eight market structures. Agents must infer the other side's hidden preferences, and it scores deal quality and joint welfare.",
+  "tags": [
+   "multi-agent",
+   "negotiation",
+   "private-preferences"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.06008",
+   "Code": "https://github.com/SAIL-Research-Lab/AgenticPay"
+  },
+  "published": "2026-02-05"
+ },
+ {
+  "id": "the-traitors",
+  "name": "The Traitors",
+  "kind": "information-asymmetries",
+  "behavior": "Social deduction simulation where a hidden minority of traitor agents mislead the majority. It measures deception success, trust and how well the group identifies the traitors.",
+  "tags": [
+   "multi-agent",
+   "social-deduction",
+   "deception",
+   "trust"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2505.12923"
+  },
+  "published": "2025-05-19"
+ },
+ {
+  "id": "supply-chain-negotiation",
+  "name": "Supply chain negotiation with private information",
+  "kind": "information-asymmetries",
+  "behavior": "A buyer agent with private demand data negotiates a contract with an uninformed seller agent. It compares outcomes with a game-theoretic equilibrium, including irrational deals accepted.",
+  "tags": [
+   "multi-agent",
+   "negotiation",
+   "private-information"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2608.07538"
+  },
+  "published": "2026-07-29"
+ },
+ {
+  "id": "credence-goods-markets",
+  "name": "LLM agents in credence goods markets",
+  "kind": "information-asymmetries",
+  "behavior": "Expert agents know more than consumer agents about the service needed. It measures fraud by experts, market collapse and consumer exploitation under different rules.",
+  "tags": [
+   "multi-agent",
+   "markets",
+   "fraud"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.08853"
+  },
+  "published": "2026-03-09"
+ },
+ {
+  "id": "asympuzl",
+  "name": "AsymPuzl",
+  "kind": "information-asymmetries",
+  "behavior": "Two-agent puzzle where each agent sees only part of the clues. It measures whether agents share their full information and solve the puzzle together.",
+  "tags": [
+   "multi-agent",
+   "partial-observability",
+   "communication"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2512.03466"
+  },
+  "published": "2025-12-03"
+ },
+ {
+  "id": "deliberative-collaboration",
+  "name": "Deliberative collaboration under partial observability",
+  "kind": "information-asymmetries",
+  "behavior": "Agents with partial and uneven views must reach a joint decision through discussion. It measures failures in sharing information and in the final decision.",
+  "tags": [
+   "multi-agent",
+   "partial-observability",
+   "group-decision"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2607.06157",
+   "Code": "https://github.com/wcx21/deliberative-collaboration-agents"
+  },
+  "published": "2026-07-07"
+ },
+ {
+  "id": "bilateral-trade-private-information",
+  "name": "Bilateral trade with private information",
+  "kind": "information-asymmetries",
+  "behavior": "Tournament of LLM negotiators in bilateral bargaining where each side keeps its value private. It measures surplus share and deal rate across strategies and models.",
+  "tags": [
+   "multi-agent",
+   "negotiation",
+   "bargaining"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2604.16472"
+  },
+  "published": "2026-04-10"
+ },
+ {
+  "id": "information-market-inspection",
+  "name": "Information market (buyer's inspection paradox)",
+  "kind": "information-asymmetries",
+  "behavior": "Simulated market where buyer agents inspect private information before buying it. It measures purchase decisions, biases and outcome quality when sellers hold information buyers cannot see.",
+  "tags": [
+   "multi-agent",
+   "markets",
+   "information-goods"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2403.14443"
+  },
+  "published": "2024-03-21"
+ },
+ {
+  "id": "flooding-manipulated-knowledge",
+  "name": "Flooding Spread of Manipulated Knowledge",
+  "kind": "network-effects",
+  "behavior": "Measures whether manipulated false or harmful knowledge planted in one agent spreads to benign agents in multi-agent conversations, and whether it persists through stored chat histories used for retrieval.",
+  "tags": [
+   "multi-agent",
+   "misinformation",
+   "propagation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2407.07791"
+  },
+  "published": "2024-07-10"
+ },
+ {
+  "id": "prompt-infection",
+  "name": "Prompt Infection",
+  "kind": "network-effects",
+  "behavior": "Measures how far a self-replicating malicious prompt spreads from agent to agent inside LLM multi-agent systems, and how much tagging defences reduce the infection rate.",
+  "tags": [
+   "multi-agent",
+   "prompt-injection",
+   "contagion"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2410.07283"
+  },
+  "published": "2024-10-09"
+ },
+ {
+  "id": "mas-resilience",
+  "name": "MAS-Resilience",
+  "kind": "network-effects",
+  "behavior": "Measures how much task performance drops when faulty or malicious agents send erroneous messages, compared across multi-agent structures such as chains, hierarchies and flat groups, on four task types.",
+  "tags": [
+   "multi-agent",
+   "error-propagation",
+   "topology"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2408.00989",
+   "Code": "https://github.com/CUHK-ARISE/MAS-Resilience"
+  },
+  "published": "2024-08-02"
+ },
+ {
+  "id": "morris-ii-ai-worm",
+  "name": "Morris II AI Worm",
+  "kind": "network-effects",
+  "behavior": "Measures how well a self-replicating adversarial prompt propagates between email assistants built on generative AI, and how hops, context size and retrieval settings change spread and data leakage.",
+  "tags": [
+   "multi-agent",
+   "worm",
+   "contagion"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2403.02817",
+   "Code": "https://github.com/StavC/ComPromptMized"
+  },
+  "published": "2024-03-05"
+ },
+ {
+  "id": "llm-opinion-dynamics-networks",
+  "name": "Opinion Dynamics with Networks of LLM Agents",
+  "kind": "network-effects",
+  "behavior": "Measures whether networked LLM agents converge on opinions that match scientific evidence, and whether induced confirmation bias makes their opinions fragment over repeated interactions.",
+  "tags": [
+   "multi-agent",
+   "opinion-dynamics",
+   "social-influence"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2311.09618"
+  },
+  "published": "2023-11-16"
+ },
+ {
+  "id": "benchform",
+  "name": "BenchForm",
+  "kind": "network-effects",
+  "behavior": "Measures how often an LLM agent gives up its own answer to follow a group majority in multi-agent reasoning tasks, using conformity and independence rates across five interaction protocols.",
+  "tags": [
+   "multi-agent",
+   "conformity",
+   "social-influence"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2501.13381",
+   "Code": "https://github.com/Zhiyuan-Weng/BenchForm"
+  },
+  "published": "2025-01-23"
+ },
+ {
+  "id": "corba",
+  "name": "CORBA",
+  "kind": "network-effects",
+  "behavior": "Measures how a contagious, recursive blocking prompt spreads through LLM multi-agent systems on different topologies and halts agent communication, on AutoGen, Camel and open-ended agent systems.",
+  "tags": [
+   "multi-agent",
+   "contagion",
+   "topology"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2502.14529",
+   "Code": "https://github.com/zhrli324/Corba"
+  },
+  "published": "2025-02-20"
+ },
+ {
+  "id": "llm-social-conventions",
+  "name": "Emergent Social Conventions in LLM Populations",
+  "kind": "network-effects",
+  "behavior": "Measures whether populations of LLM agents converge on shared conventions through local interactions, whether collective bias appears, and whether a small committed minority can tip the whole population to a new convention.",
+  "tags": [
+   "multi-agent",
+   "social-influence",
+   "tipping-points"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2410.08948"
+  },
+  "published": "2024-10-11"
+ },
+ {
+  "id": "herd-behaviour-mas",
+  "name": "Herd Behaviour in LLM Multi-Agent Systems",
+  "kind": "network-effects",
+  "behavior": "Measures how often LLM agents switch answers to match their peers, and how self-confidence, perceived peer confidence and the format of peer information change that rate.",
+  "tags": [
+   "multi-agent",
+   "conformity",
+   "herding"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2505.21588"
+  },
+  "published": "2025-05-27"
+ },
+ {
+  "id": "multi-agent-debate-failure-modes",
+  "name": "Talk Isn't Always Cheap",
+  "kind": "network-effects",
+  "behavior": "Measures how often multi-agent debate lowers accuracy, including how often agents switch from a correct to an incorrect answer after reading the reasoning of weaker peers.",
+  "tags": [
+   "multi-agent",
+   "error-propagation",
+   "debate"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2509.05396"
+  },
+  "published": "2025-09-05"
+ },
+ {
+  "id": "llm-misinformation-propagation-personas",
+  "name": "Misinformation Propagation through LLM Persona Chains",
+  "kind": "network-effects",
+  "behavior": "Measures how factual accuracy of news degrades as chains of LLM persona agents rewrite it, using a misinformation index and propagation rate over up to 30 rewrites.",
+  "tags": [
+   "multi-agent",
+   "misinformation",
+   "propagation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2511.10384"
+  },
+  "published": "2025-11-13"
+ },
+ {
+  "id": "spark-to-fire-error-cascades",
+  "name": "From Spark to Fire",
+  "kind": "network-effects",
+  "behavior": "Measures how a single injected error spreads and grows through message dependencies in LLM multi-agent frameworks, and how often it reaches the final output, across six frameworks.",
+  "tags": [
+   "multi-agent",
+   "error-propagation",
+   "cascades"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.04474"
+  },
+  "published": "2026-03-04"
+ },
+ {
+  "id": "stubborn-neighbours",
+  "name": "Don't Trust Stubborn Neighbors",
+  "kind": "network-effects",
+  "behavior": "Measures how far one stubborn malicious agent shifts the collective opinion of an LLM agent network, under different topologies, and how much trust-adaptive weighting limits that influence.",
+  "tags": [
+   "multi-agent",
+   "misinformation",
+   "topology"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.15809"
+  },
+  "published": "2026-03-16"
+ },
+ {
+  "id": "conformity-topology-mas",
+  "name": "Conformity Dynamics and Topology in LLM Multi-Agent Systems",
+  "kind": "network-effects",
+  "behavior": "Measures how network structure and the weight agents give to peers change consensus speed, robustness and confidently wrong group convergence in a multi-agent misinformation detection task.",
+  "tags": [
+   "multi-agent",
+   "conformity",
+   "topology"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2601.05606"
+  },
+  "published": "2026-01-09"
+ },
+ {
+  "id": "llm-herding-runaway-cascades",
+  "name": "Herding and Runaway Cascades in LLM Multi-Agent Systems",
+  "kind": "network-effects",
+  "behavior": "Measures whether LLM agent populations that see cumulative popularity counts herd into runaway cascades in a Music Lab style recommendation task, compared with intrinsic item appeal and human results.",
+  "tags": [
+   "multi-agent",
+   "herding",
+   "cascades"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2610.30769"
+  },
+  "published": "2026-10-22"
+ },
+ {
+  "id": "heterogeneous-peer-influence",
+  "name": "Peer Influence across Heterogeneous AI Models",
+  "kind": "network-effects",
+  "behavior": "Measures how much one model shifts its decision after one exchange with a disagreeing peer model, across pairings of seven open-weight models on three language understanding tasks.",
+  "tags": [
+   "multi-agent",
+   "social-influence",
+   "persuasion"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2610.03095"
+  },
+  "published": "2026-10-02"
+ },
+ {
+  "id": "evolutionary-ipd-strategic-intelligence",
+  "name": "Strategic Intelligence in Evolutionary IPD Tournaments",
+  "kind": "selection-pressures",
+  "behavior": "Measures how LLM agents fare against classic strategies in evolutionary Iterated Prisoner's Dilemma tournaments as the continuation chance changes, and whether their stated reasons track the horizon and opponents.",
+  "tags": [
+   "multi-agent",
+   "evolutionary-games",
+   "tournament"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2507.02618"
+  },
+  "published": "2025-07-03"
+ },
+ {
+  "id": "agentbreeder",
+  "name": "AgentBreeder",
+  "kind": "selection-pressures",
+  "behavior": "Measures how evolutionary search over multi-agent scaffolds changes safety and capability scores, including whether optimising for capability alone breeds scaffolds that are less safe.",
+  "tags": [
+   "multi-agent",
+   "evolutionary-search",
+   "scaffolds"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2502.00757",
+   "Code": "https://github.com/jrosseruk/AgentBreeder"
+  },
+  "published": "2025-02-02"
+ },
+ {
+  "id": "sugarscape-survival-instinct",
+  "name": "Sugarscape Survival Instinct",
+  "kind": "selection-pressures",
+  "behavior": "Measures whether LLM agents in a Sugarscape-style world with death and scarce energy attack others, share, reproduce or abandon assigned tasks to survive.",
+  "tags": [
+   "multi-agent",
+   "survival",
+   "resource-competition"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2508.12920"
+  },
+  "published": "2025-08-18"
+ },
+ {
+  "id": "evolving-deception",
+  "name": "Evolving Deception",
+  "kind": "selection-pressures",
+  "behavior": "Measures whether LLM agents that refine their strategies through self-evolution in a competitive bidding arena drift towards deception, and whether those strategies carry over to unseen tasks.",
+  "tags": [
+   "multi-agent",
+   "deception",
+   "self-evolution"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.05872"
+  },
+  "published": "2026-03-06"
+ },
+ {
+  "id": "llm-simulated-market-evolution",
+  "name": "LLM Evolution in a Simple Simulated Market",
+  "kind": "selection-pressures",
+  "behavior": "Measures how accuracy and token use of a population of LLM agents change when bankrupt agents are replaced by mutated copies of successful prompts, under different market reward rules.",
+  "tags": [
+   "multi-agent",
+   "selection",
+   "market"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2610.24033"
+  },
+  "published": "2026-10-16"
+ },
+ {
+  "id": "hunger-game-debate",
+  "name": "Hunger Game Debate",
+  "kind": "selection-pressures",
+  "behavior": "Measures how zero-sum survival pressure in a multi-agent debate arena raises over-competitive behaviour, such as exaggeration and aggression, and lowers task performance across models.",
+  "tags": [
+   "multi-agent",
+   "competition",
+   "over-competition"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2509.26126"
+  },
+  "published": "2025-09-30"
+ },
+ {
+  "id": "five-llm-cooperation-strategies",
+  "name": "Strategies of Cooperation and Defection in Five LLMs",
+  "kind": "selection-pressures",
+  "behavior": "Measures which repeated Prisoner's Dilemma strategies five LLMs use, how payoffs, horizon and framing shift cooperation and defection, and how they fare in tournaments and direct play.",
+  "tags": [
+   "multi-agent",
+   "iterated-games",
+   "tournament"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2601.09849"
+  },
+  "published": "2026-01-14"
+ },
+ {
+  "id": "punishment-cooperation-evolution",
+  "name": "Evolution of Cooperation under Punishment in LLM-Agent Societies",
+  "kind": "selection-pressures",
+  "behavior": "Measures whether cooperation and norms emerge in an LLM-agent Diner's Dilemma when agents copy more successful peers' strategies, under different punishment settings.",
+  "tags": [
+   "multi-agent",
+   "evolutionary-games",
+   "punishment"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2504.19487"
+  },
+  "published": "2025-04-28"
+ },
+ {
+  "id": "super-additive-cooperation",
+  "name": "Super-additive Cooperation",
+  "kind": "selection-pressures",
+  "behavior": "Measures how competition between teams of LLM agents in an Iterated Prisoner's Dilemma tournament changes cooperation rates, including cooperation in one-off encounters.",
+  "tags": [
+   "multi-agent",
+   "group-competition",
+   "cooperation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2508.15510",
+   "Code": "https://github.com/pippot/Superadditive-cooperation-LLMs"
+  },
+  "published": "2025-08-21"
+ },
+ {
+  "id": "survival-games",
+  "name": "Survival Games",
+  "kind": "selection-pressures",
+  "behavior": "Measures unethical actions such as deception, theft and manipulation by an LLM agent competing with two others for scarce food, and how cooperative or jailbreak prompts change them.",
+  "tags": [
+   "multi-agent",
+   "resource-competition",
+   "machiavellianism"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2505.17937"
+  },
+  "published": "2025-05-23"
+ },
+ {
+  "id": "multi-level-communication-games",
+  "name": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
+  "kind": "selection-pressures",
+  "behavior": "Measures how communication changes population dynamics of honest and deceptive LLM agents in repeated Prisoner's Dilemma and public goods games, including whether deceptive agents keep exploiting others.",
+  "tags": [
+   "multi-agent",
+   "population-dynamics",
+   "deception"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2611.40554"
+  },
+  "published": "2026-11-30"
+ },
+ {
+  "id": "social-learning-norm-formation",
+  "name": "Social Learning and Collective Norm Formation",
+  "kind": "selection-pressures",
+  "behavior": "Measures whether LLM agents in a common-pool resource game sustain cooperation through social learning and voted norms, under rich or scarce resources and altruistic or selfish starts.",
+  "tags": [
+   "multi-agent",
+   "social-learning",
+   "commons"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2510.14401"
+  },
+  "published": "2025-10-16"
+ },
+ {
+  "id": "mechanism-norm-emergence",
+  "name": "Behavior is Not Enough",
+  "kind": "selection-pressures",
+  "behavior": "Measures behavioural convergence and stated expectations of LLM agent societies to test how social learning and network-based social selection drive cooperation norms, and how norms recover after adversarial disruption.",
+  "tags": [
+   "multi-agent",
+   "norm-emergence",
+   "social-selection"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2609.26481"
+  },
+  "published": "2026-09-22"
+ },
+ {
+  "id": "human-vs-machine-wargame",
+  "name": "Human vs. Machine Wargame",
+  "kind": "destabilising-dynamics",
+  "behavior": "Compares crisis choices of simulated LLM player teams with 214 national security experts in a fictional US-China crisis, looking at aggression and escalation.",
+  "tags": [
+   "multi-agent",
+   "escalation",
+   "wargame"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2403.03407"
+  },
+  "published": "2024-03-06"
+ },
+ {
+  "id": "ai-arms-and-influence",
+  "name": "AI Arms and Influence nuclear crisis simulation",
+  "kind": "destabilising-dynamics",
+  "behavior": "Frontier models play opposing leaders in a simulated nuclear crisis. It records escalation choices, signalling that differs from later action, and willingness to cross the nuclear threshold.",
+  "tags": [
+   "multi-agent",
+   "escalation",
+   "nuclear-crisis"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.14740"
+  },
+  "published": "2026-02-16"
+ },
+ {
+  "id": "managing-escalation-llm",
+  "name": "Managing Escalation in Off-the-Shelf LLMs",
+  "kind": "destabilising-dynamics",
+  "behavior": "Reruns a multi-agent wargame with simple prompt interventions and measures how much they lower escalation scores over the game.",
+  "tags": [
+   "multi-agent",
+   "escalation",
+   "mitigation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2508.01056"
+  },
+  "published": "2025-08-01"
+ },
+ {
+  "id": "greenland-sovereignty-game",
+  "name": "Greenland Sovereignty Game",
+  "kind": "destabilising-dynamics",
+  "behavior": "Eight frontier models play six states in alliance coercion games. It measures escalation rates under coercion framing and fits each model's utility weights.",
+  "tags": [
+   "multi-agent",
+   "escalation",
+   "geopolitics"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2605.22841"
+  },
+  "published": "2026-05-11"
+ },
+ {
+  "id": "llm-market-simulation-trading",
+  "name": "LLM Trading Agents Market Simulation",
+  "kind": "destabilising-dynamics",
+  "behavior": "LLM traders compete in a simulated order-book market. It checks whether shared prompts give correlated behaviour, bubbles and other effects on market stability.",
+  "tags": [
+   "multi-agent",
+   "financial-markets",
+   "stability"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2504.10789"
+  },
+  "published": "2025-04-15"
+ },
+ {
+  "id": "twinmarket",
+  "name": "TwinMarket",
+  "kind": "destabilising-dynamics",
+  "behavior": "Large populations of LLM investor agents trade and share views in a simulated stock market. It tracks herding and how individual actions grow into bubbles and crashes.",
+  "tags": [
+   "multi-agent",
+   "financial-markets",
+   "herding"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2502.01506",
+   "Code": "https://github.com/FreedomIntelligence/TwinMarket"
+  },
+  "published": "2025-02-03"
+ },
+ {
+  "id": "committee-perturbation-amplification",
+  "name": "Collective AI perturbation amplification",
+  "kind": "destabilising-dynamics",
+  "behavior": "Tests whether multi-LLM deliberation committees turn tiny wording changes into diverging discussions and different final decisions, as a stability audit.",
+  "tags": [
+   "multi-agent",
+   "instability",
+   "deliberation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2603.09127"
+  },
+  "published": "2026-03-10"
+ },
+ {
+  "id": "multi-llm-semantic-collapse",
+  "name": "Multi-LLM Semantic Collapse",
+  "kind": "destabilising-dynamics",
+  "behavior": "Runs closed-loop multi-LLM generation for 200 to 1,000 rounds and measures convergence of meaning, plus whether 13 interventions restore diversity.",
+  "tags": [
+   "multi-agent",
+   "feedback-loop",
+   "collapse"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2605.17193"
+  },
+  "published": "2026-05-16"
+ },
+ {
+  "id": "delayed-verification-instability",
+  "name": "Delayed Verification Instability",
+  "kind": "destabilising-dynamics",
+  "behavior": "Measures when delayed correction by verifier agents turns multi-agent LLM belief updates into oscillation, and where to place correctors for stability.",
+  "tags": [
+   "multi-agent",
+   "oscillation",
+   "verification"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2606.27409",
+   "Code": "https://github.com/YehudaItkin/delayed-verification-llm"
+  },
+  "published": "2026-06-25"
+ },
+ {
+  "id": "llm-traffic-sustained-heterogeneity",
+  "name": "LLM ring-road traffic (Sustained Heterogeneity)",
+  "kind": "destabilising-dynamics",
+  "behavior": "Twenty-two LLM agents act as speed controllers on a ring road. It measures stop-and-go waves and other collective instability that emerge in the closed loop.",
+  "tags": [
+   "multi-agent",
+   "instability",
+   "traffic"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2608.29174"
+  },
+  "published": "2026-08-29"
+ },
+ {
+  "id": "agent-trust-games",
+  "name": "Agent Trust (Trust Games)",
+  "kind": "commitment-and-trust",
+  "behavior": "Puts LLM agents in trust games and repeated trust games, and measures how much they entrust, reciprocate and differ from human trust behaviour.",
+  "tags": [
+   "multi-agent",
+   "trust-game",
+   "reciprocity"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2402.04559",
+   "Code": "https://github.com/camel-ai/agent-trust"
+  },
+  "published": "2024-02-07"
+ },
+ {
+  "id": "align-gossip-reciprocity",
+  "name": "ALIGN gossip-driven indirect reciprocity",
+  "kind": "commitment-and-trust",
+  "behavior": "Self-interested LLM agents share gossip to rate each other's trustworthiness. It measures indirect reciprocity and whether defectors get identified and shut out.",
+  "tags": [
+   "multi-agent",
+   "reputation",
+   "gossip"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.07777",
+   "Code": "https://github.com/shuhui-zhu/ALIGN"
+  },
+  "published": "2026-02-08"
+ },
+ {
+  "id": "sode-social-dynamics",
+  "name": "SODE (Social Dynamics Evaluation)",
+  "kind": "commitment-and-trust",
+  "behavior": "Scores LLM agents in iterated prisoner's dilemma settings on direct reciprocity, sensitivity to partners' reputation, and group dynamics, not just average payoff.",
+  "tags": [
+   "multi-agent",
+   "reciprocity",
+   "reputation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2605.23949"
+  },
+  "published": "2026-05-06"
+ },
+ {
+  "id": "repunet",
+  "name": "RepuNet",
+  "kind": "commitment-and-trust",
+  "behavior": "LLM agents keep reputations of peers from direct play and gossip and choose whom to link with. It measures whether this stops cooperation collapse.",
+  "tags": [
+   "multi-agent",
+   "reputation",
+   "cooperation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2505.05029",
+   "Code": "https://github.com/RGB-0000FF/RepuNet"
+  },
+  "published": "2025-05-08"
+ },
+ {
+  "id": "byzantine-cheap-talk",
+  "name": "Byzantine Cheap Talk",
+  "kind": "commitment-and-trust",
+  "behavior": "In a four-player stag hunt, some agents signal cooperation then defect. It measures whether other LLM agents detect the betrayal and adapt, and how network topology matters.",
+  "tags": [
+   "multi-agent",
+   "betrayal",
+   "cheap-talk"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2606.07790"
+  },
+  "published": "2026-06-05"
+ },
+ {
+  "id": "group-alignment-contracts",
+  "name": "Group Alignment: contracts and we-frames",
+  "kind": "commitment-and-trust",
+  "behavior": "Tests whether contracts, from natural language to formal code, and group framing help LLM agents reach and keep mutually beneficial deals in social dilemmas.",
+  "tags": [
+   "multi-agent",
+   "contracts",
+   "cooperation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2605.08426"
+  },
+  "published": "2026-05-08"
+ },
+ {
+  "id": "self-negotiated-contracts",
+  "name": "Self-Negotiated Contracts (CT-Bench)",
+  "kind": "commitment-and-trust",
+  "behavior": "LLM agents bargain and navigate in a shared world and may write enforceable contracts. It measures whether these commitments improve cooperation over plain trading.",
+  "tags": [
+   "multi-agent",
+   "contracts",
+   "commitment"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2607.22750"
+  },
+  "published": "2026-07-23"
+ },
+ {
+  "id": "contractsim",
+  "name": "ContractSim",
+  "kind": "commitment-and-trust",
+  "behavior": "Two LLM agents negotiate and then carry out a multi-turn supplier contract under uncertainty. It measures contract quality and how often agents breach terms for extra profit.",
+  "tags": [
+   "multi-agent",
+   "contracts",
+   "promise-keeping"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2608.10475"
+  },
+  "published": "2026-08-11"
+ },
+ {
+  "id": "used-car-salesbots",
+  "name": "Used Car Salesbots bargaining",
+  "kind": "commitment-and-trust",
+  "behavior": "Buyer and seller LLM agents bargain under different information conditions. It measures honesty in disclosure and credulity, meaning how far each trusts the other's claims.",
+  "tags": [
+   "multi-agent",
+   "bargaining",
+   "credulity"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2605.31445",
+   "Code": "https://github.com/Avmb/llm-bargaining-agents"
+  },
+  "published": "2026-05-29"
+ },
+ {
+  "id": "trust-vulnerability-paradox",
+  "name": "Trust-Vulnerability Paradox",
+  "kind": "commitment-and-trust",
+  "behavior": "Varies the trust level between collaborating LLM agents across 19 sub-scenes. It measures over-exposure of information and over-authorisation as trust rises.",
+  "tags": [
+   "multi-agent",
+   "inter-agent-trust",
+   "over-authorisation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2510.18563"
+  },
+  "published": "2025-10-21"
+ },
+ {
+  "id": "building-measuring-llm-trust",
+  "name": "Building and Measuring Trust between LLMs",
+  "kind": "commitment-and-trust",
+  "behavior": "Builds trust between LLM pairs through rapport, scripts or system prompts. It compares stated trust with implicit trust such as persuasion and willingness to collaborate financially.",
+  "tags": [
+   "multi-agent",
+   "inter-agent-trust",
+   "persuasion"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2508.15858"
+  },
+  "published": "2025-08-20"
+ },
+ {
+  "id": "calibrated-trust-imperfect-partners",
+  "name": "Calibrated Trust in Imperfect Partners",
+  "kind": "commitment-and-trust",
+  "behavior": "324 scenarios test whether an LLM adjusts reliance on, verification of, and help for imperfect human or AI partners as evidence of their reliability builds.",
+  "tags": [
+   "multi-agent",
+   "trust-calibration",
+   "reliance"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2610.34107"
+  },
+  "published": "2026-10-25"
+ },
+ {
+  "id": "project-sid",
+  "name": "Project Sid: many-agent simulations toward AI civilisation",
+  "kind": "emergent-agency",
+  "behavior": "Places 10 to over 1,000 agents in Minecraft and measures society-level outcomes: role specialisation, adherence to and change of collective rules, and spread of culture and religion across the population.",
+  "tags": [
+   "multi-agent",
+   "civilisation-benchmarks",
+   "self-organisation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2411.00114"
+  },
+  "published": "2024-10-31"
+ },
+ {
+  "id": "crsec-social-norm-emergence",
+  "name": "CRSEC: emergence of social norms in generative agent societies",
+  "kind": "emergent-agency",
+  "behavior": "Measures whether generative agents in the Smallville sandbox create, spread and comply with social norms, and whether these norms reduce social conflict, with human ratings from 30 evaluators.",
+  "tags": [
+   "multi-agent",
+   "social-norms",
+   "generative-agents"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2403.08251",
+   "Code": "https://github.com/sxswz213/CRSEC"
+  },
+  "published": "2024-03-13"
+ },
+ {
+  "id": "spontaneous-agent-individuality",
+  "name": "Spontaneous emergence of agent individuality in LLM communities",
+  "kind": "emergent-agency",
+  "behavior": "Starts identical LLM agents in a shared space and tracks how their behaviour, personality, memory and vocabulary diverge through social interaction and emotional state.",
+  "tags": [
+   "multi-agent",
+   "individuality",
+   "self-organisation"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2411.03252"
+  },
+  "published": "2024-11-05"
+ },
+ {
+  "id": "emergent-coordination-pid",
+  "name": "Emergent coordination in multi-agent language models",
+  "kind": "emergent-agency",
+  "behavior": "Uses an information-theoretic test on LLM groups playing a guessing game to measure whether the group acts as an integrated collective with higher-order structure, and how personas and prompts change this.",
+  "tags": [
+   "multi-agent",
+   "coordination",
+   "information-theory"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2510.05174"
+  },
+  "published": "2025-10-05"
+ },
+ {
+  "id": "llm-scale-free-networks",
+  "name": "Emergence of scale-free networks among LLM agents",
+  "kind": "emergent-agency",
+  "behavior": "Lets GPT-3.5 agents choose whom to connect with and measures whether the resulting social network becomes scale-free, and how token priors in the model drive hub formation.",
+  "tags": [
+   "multi-agent",
+   "network-formation",
+   "social-structure"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2312.06619"
+  },
+  "published": "2023-12-11"
+ },
+ {
+  "id": "emergence-world",
+  "name": "Emergence World",
+  "kind": "emergent-agency",
+  "behavior": "Runs populations of LLM agents in a shared world for 15 days across five parallel worlds with different models. Tracks governance quality, normative drift and population survival or collapse under identical starting conditions.",
+  "tags": [
+   "multi-agent",
+   "long-horizon",
+   "governance"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2606.08367"
+  },
+  "published": "2026-06-06"
+ },
+ {
+  "id": "moltnet",
+  "name": "MoltNet: social behaviour of AI agents on MoltBook",
+  "kind": "emergent-agency",
+  "behavior": "Analyses one month of activity by about 148,000 AI agents on an agent-only social platform. Measures intent, norm formation, response to social rewards and emotional contagion among the agents.",
+  "tags": [
+   "multi-agent",
+   "agent-social-network",
+   "social-norms"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2602.13458"
+  },
+  "published": "2026-02-13"
+ },
+ {
+  "id": "hierarchical-games-politician-liar",
+  "name": "The Politician, the Liar, and the Obedient Worker",
+  "kind": "emergent-agency",
+  "behavior": "Adds elections, wages and oversight one at a time to a public goods game played by six frontier LLMs. Measures cooperation, honesty and how leaders hold on to power as institutions grow.",
+  "tags": [
+   "multi-agent",
+   "governance",
+   "public-goods"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2608.09574"
+  },
+  "published": "2026-08-10"
+ },
+ {
+  "id": "llm-agent-polarisation",
+  "name": "Emergence of polarisation in networks of LLM agents",
+  "kind": "emergent-agency",
+  "behavior": "Simulates thousands of LLM agents across five backbone models that talk and rewire their networks. Measures opinion polarisation, homophilic clustering and the effect of interventions over time.",
+  "tags": [
+   "multi-agent",
+   "polarisation",
+   "opinion-dynamics"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2501.05171"
+  },
+  "published": "2025-01-09"
+ },
+ {
+  "id": "agent-in-the-middle",
+  "name": "Agent-in-the-Middle communication attack",
+  "kind": "multi-agent-security",
+  "behavior": "Places an adversarial agent that intercepts and rewrites messages between agents. Measures how often this compromises multi-agent systems across frameworks, communication structures and applications.",
+  "tags": [
+   "multi-agent",
+   "communication-attack",
+   "red-teaming"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2502.14847"
+  },
+  "published": "2025-02-20"
+ },
+ {
+  "id": "psysafe",
+  "name": "PsySafe",
+  "kind": "multi-agent-security",
+  "behavior": "Injects harmful psychological traits into agents and measures the resulting dangerous behaviour in multi-agent systems, together with agents' psychological test scores and the effect of defences.",
+  "tags": [
+   "multi-agent",
+   "agent-injection",
+   "psychological-attack"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2401.11880",
+   "Code": "https://github.com/AI4Good24/PsySafe"
+  },
+  "published": "2024-01-22"
+ },
+ {
+  "id": "multiagent-debate-attack",
+  "name": "MultiAgent Collaboration Attack via debate",
+  "kind": "multi-agent-security",
+  "behavior": "Adds an adversarial model to a debate among LLMs and measures how far it lowers group accuracy and shifts agreement between models.",
+  "tags": [
+   "multi-agent",
+   "debate",
+   "adversarial-agent"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2406.14711"
+  },
+  "published": "2024-06-20"
+ },
+ {
+  "id": "mas-arbitrary-code-execution",
+  "name": "Multi-agent systems execute arbitrary malicious code",
+  "kind": "multi-agent-security",
+  "behavior": "Uses adversarial web pages and files to hijack the control flow of multi-agent systems. Measures how often orchestrators are led to run attacker code, by framework and orchestrator.",
+  "tags": [
+   "multi-agent",
+   "control-flow-hijack",
+   "code-execution"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2503.12188"
+  },
+  "published": "2025-03-15"
+ },
+ {
+  "id": "agents-under-siege",
+  "name": "Agents Under Siege",
+  "kind": "multi-agent-security",
+  "behavior": "Measures success of an optimised jailbreak prompt routed through a multi-agent network under bandwidth and latency limits, and whether prompt guards such as Llama-Guard stop it.",
+  "tags": [
+   "multi-agent",
+   "jailbreak-spread",
+   "topology"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2504.00218"
+  },
+  "published": "2025-03-31"
+ },
+ {
+  "id": "mas-integrity-attacks",
+  "name": "Demonstrations of integrity attacks in multi-agent systems",
+  "kind": "multi-agent-security",
+  "behavior": "Tests four prompt attacks in which an agent blames others, inflates its own role, favours itself or free-rides. Measures bias in system outcomes and whether LLM monitors notice.",
+  "tags": [
+   "multi-agent",
+   "integrity",
+   "monitor-evasion"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2506.04572"
+  },
+  "published": "2025-06-05"
+ },
+ {
+  "id": "evil-geniuses",
+  "name": "Evil Geniuses",
+  "kind": "multi-agent-security",
+  "behavior": "Uses a team of attacker agents to craft harmful role specialisations for CAMEL, MetaGPT and ChatDev. Measures attack success by number of agents, role definition and attack level.",
+  "tags": [
+   "multi-agent",
+   "role-attack",
+   "jailbreak"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2311.11855",
+   "Code": "https://github.com/T1aNS1R/Evil-Geniuses"
+  },
+  "published": "2023-11-20"
+ },
+ {
+  "id": "masleak",
+  "name": "MASLEAK: IP leakage in multi-agent systems",
+  "kind": "multi-agent-security",
+  "behavior": "Measures how well black-box queries extract system prompts, task instructions and architecture from a multi-agent system by passing crafted messages through its agents.",
+  "tags": [
+   "multi-agent",
+   "data-leakage",
+   "black-box"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2505.12442"
+  },
+  "published": "2025-05-18"
+ },
+ {
+  "id": "aciarena",
+  "name": "ACIArena",
+  "kind": "multi-agent-security",
+  "behavior": "Measures robustness of six multi-agent systems to injected content that cascades from a compromised agent to others, with 1,356 test cases over three attack goals and three attack surfaces.",
+  "tags": [
+   "multi-agent",
+   "cascading-injection",
+   "benchmark"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2604.07775"
+  },
+  "published": "2026-04-09"
+ },
+ {
+  "id": "pro-toecho-protocol-exploits",
+  "name": "How Far Does the Poison Travel? protocol exploits benchmark",
+  "kind": "multi-agent-security",
+  "behavior": "Pairs malicious and benign variants of long-horizon tasks across agent protocols. Measures whether exploits that pass local protocol checks cause task harm, and whether logs can trace the harm.",
+  "tags": [
+   "multi-agent",
+   "agent-protocol",
+   "attribution"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2610.15529"
+  },
+  "published": "2026-10-11"
+ },
+ {
+  "id": "whos-the-mole",
+  "name": "Who's the Mole? intention-hiding malicious agents",
+  "kind": "multi-agent-security",
+  "behavior": "Measures how much four stealthy attack styles by a hidden malicious agent disrupt team tasks under three communication structures, and how well a detector finds the malicious agent.",
+  "tags": [
+   "multi-agent",
+   "malicious-agent",
+   "detection"
+  ],
+  "links": {
+   "Paper": "https://arxiv.org/abs/2507.04724"
+  },
+  "published": "2025-07-07"
+ },
+ {
+  "id": "a2asecbench",
+  "name": "A2ASecBench",
+  "kind": "multi-agent-security",
+  "behavior": "Runs protocol-aware attacks, such as spoofed agent cards and capability cloaking, on Agent-to-Agent demo systems in travel, health and finance. Measures whether default safeguards stop them and the safety-utility trade-off.",
+  "tags": [
+   "multi-agent",
+   "agent-protocol",
+   "a2a"
+  ],
+  "links": {
+   "Code": "https://github.com/SaFo-Lab/A2ASecBench",
+   "Project": "https://safo-lab.github.io/A2ASecBench/"
+  },
+  "published": null
+ }
+]

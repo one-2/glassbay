@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "324 scenarios test whether an LLM adjusts reliance on, verification of, and help for imperfect human or AI partners as evidence of their reliability builds.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "calibrated-trust-imperfect-partners",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.34107"
+  },
+  "name": "Calibrated Trust in Imperfect Partners",
+  "source": {
+    "published": "2026-10-25"
+  },
+  "tags": [
+    "multi-agent",
+    "trust-calibration",
+    "reliance"
+  ],
+  "tier": "candidate"
+}

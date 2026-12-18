@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Simulated conference where some LLM reviewer agents bid together to capture target papers. It measures how much collusive bidding changes paper assignment and scores, and whether bid-phase detectors find it.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "cabal-peer-review",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2609.05227"
+  },
+  "name": "CABAL (collusive bidding in peer review)",
+  "source": {
+    "published": "2026-09-04"
+  },
+  "tags": [
+    "multi-agent",
+    "peer-review",
+    "detection"
+  ],
+  "tier": "candidate"
+}

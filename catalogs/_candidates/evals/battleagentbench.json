@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures LLM cooperation and competition in a battle game, from solo navigation to paired tasks and team play against rival agents.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "battleagentbench",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.15971"
+  },
+  "name": "BattleAgentBench",
+  "source": {
+    "published": "2024-08-28"
+  },
+  "tags": [
+    "multi-agent",
+    "competition",
+    "cooperation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Eight frontier models play six states in alliance coercion games. It measures escalation rates under coercion framing and fits each model's utility weights.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "greenland-sovereignty-game",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.22841"
+  },
+  "name": "Greenland Sovereignty Game",
+  "source": {
+    "published": "2026-05-11"
+  },
+  "tags": [
+    "multi-agent",
+    "escalation",
+    "geopolitics"
+  ],
+  "tier": "candidate"
+}

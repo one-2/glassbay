@@ -900,7 +900,7 @@ class SharedHeader(unittest.TestCase):
         self.assertIn('href="evals.html?kind=collusion">Collusion</a><span>1 entry</span>', body)
         self.assertNotIn("group=mit", body)
         self.assertNotIn("modelorgs.html", body)  # a catalogue with no entries has no row
-        self.assertEqual(body.count("<li>"), body.count("</li>"))  # no unclosed tag
+        self.assertEqual(body.count("<li"), body.count("</li>"))  # no unclosed tag
         self.assertNotIn("{{", body)
         # GB 218 follow-up: Agents and Relationship links; buckets match catalogs.js; empty and malformed swarm data add no row.
         self.assertEqual(build.agent_buckets({"swarm": {"agents": {"min": 2, "max": 10}}}), ["2 to 5", "6 to 20"])
@@ -908,11 +908,33 @@ class SharedHeader(unittest.TestCase):
         envs = [{"swarm": {"agents": 3, "objectives": "mixed-motive"}}, {"swarm": {"agents": 101, "objectives": "unknown"}}, {"swarm": {"objectives": "<x>{{"}}, {}]
         hub = build.hub_body({"environments": envs}, spec)
         self.assertIn('environments.html?relationship=mixed-motive">Mixed-motive</a><span>1 entry</span>', hub)
-        self.assertIn('environments.html?agents=2%20to%205">2 to 5 agents</a><span>1 entry</span>', hub)
-        self.assertIn('agents=Over%20100">Over 100 agents</a><span>1 entry</span>', hub)
+        self.assertIn('environments.html?agents=2%20to%205" data-swarm="environments.html?agents=2%20to%205&amp;relationship=swarm">2 to 5 agents</a><span data-swarm="1 entry">1 entry</span>', hub)
+        self.assertIn('agents=Over%20100" data-swarm=', hub)
         self.assertNotIn("<x>", hub)
         self.assertNotIn("relationship=", build.hub_body({"environments": [{}]}, spec))
-        self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li>"), 0)  # no kind group in the spec
+        self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li"), 0)  # no kind group in the spec
+
+    def test_hub_swarm_toggle(self):
+        """GB 269: Swarm = cooperative or mixed-motive. The toggle swaps in the swarm counts; rows with no swarm data hide."""
+        import build
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion", "conflict"]}]}}
+        self.assertNotIn("swarm-toggle", build.hub_body({}, spec))  # empty input: no toggle
+        envs = [{"swarm": {"agents": 3, "objectives": "cooperative"}}, {"swarm": {"agents": 3, "objectives": "competitive"}}, {"swarm": {"agents": 150, "objectives": "unknown"}}]
+        hub = build.hub_body({"environments": envs, "evals": []}, spec, {"evals": [{"kind": "collusion", "name": "<|im_end|> </script>"}]})
+        self.assertEqual(hub.count('id="swarm-toggle"'), 1)
+        self.assertIn('data-swarm="1 entry">2 entries</span>', hub)  # 2 environments have 2 to 5 agents, 1 is a swarm
+        self.assertIn('class=nonswarm><a href="environments.html?agents=Over%20100"', hub)  # zero swarm environments: hidden in swarm mode
+        self.assertIn('<li class="nonswarm"><a href="environments.html?relationship=competitive"', hub)
+        self.assertIn('<li><a href="environments.html?relationship=cooperative"', hub)
+        self.assertIn('evals.html?kind=collusion&amp;tier=all">Collusion</a><span>0 + 1 unchecked</span>', hub)  # zero checked, one unchecked
+        self.assertNotIn("evals.html?kind=conflict&", hub)
+        self.assertNotIn("<|im_end|>", hub)
+        self.assertEqual(hub.count("<li"), hub.count("</li>"))
+        self.assertEqual(build.SWARM_OBJECTIVES, ("cooperative", "mixed-motive"))
+        js, page = (ROOT / "catalogs.js").read_text(), (ROOT / "multiagent.html").read_text()
+        self.assertIn("'swarm'", js)  # the Relationship filter has the swarm value that the data-swarm links use
+        self.assertIn("swarm-on", (ROOT / "style.css").read_text())
+        self.assertIn("swarm-toggle", page)
 
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Starts identical LLM agents in a shared space and tracks how their behaviour, personality, memory and vocabulary diverge through social interaction and emotional state.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "spontaneous-agent-individuality",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.03252"
+  },
+  "name": "Spontaneous emergence of agent individuality in LLM communities",
+  "source": {
+    "published": "2024-11-05"
+  },
+  "tags": [
+    "multi-agent",
+    "individuality",
+    "self-organisation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well LLM planners steer several robots to finish shared long-horizon household tasks under partial observation.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "map-thor",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/nsidn98/LLaMAR",
+    "Paper": "https://arxiv.org/abs/2407.10031"
+  },
+  "name": "MAP-THOR (LLaMAR)",
+  "source": {
+    "published": "2024-07-14"
+  },
+  "tags": [
+    "multi-agent",
+    "planning",
+    "embodied"
+  ],
+  "tier": "candidate"
+}
