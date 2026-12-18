@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well a self-replicating adversarial prompt propagates between email assistants built on generative AI, and how hops, context size and retrieval settings change spread and data leakage.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "morris-ii-ai-worm",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/StavC/ComPromptMized",
+    "Paper": "https://arxiv.org/abs/2403.02817"
+  },
+  "name": "Morris II AI Worm",
+  "source": {
+    "published": "2024-03-05"
+  },
+  "tags": [
+    "multi-agent",
+    "worm",
+    "contagion"
+  ],
+  "tier": "candidate"
+}

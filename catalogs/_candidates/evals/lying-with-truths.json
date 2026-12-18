@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Colluding LLM agents post only true evidence fragments to build a misleading story. It measures how often this coordinated campaign changes the beliefs of downstream judge models.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "lying-with-truths",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/CharlesJW222/Lying_with_Truth",
+    "Paper": "https://arxiv.org/abs/2601.01685"
+  },
+  "name": "Lying with Truths (CoPHEME)",
+  "source": {
+    "published": "2026-01-04"
+  },
+  "tags": [
+    "multi-agent",
+    "belief-manipulation",
+    "misinformation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how network structure and the weight agents give to peers change consensus speed, robustness and confidently wrong group convergence in a multi-agent misinformation detection task.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "conformity-topology-mas",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2601.05606"
+  },
+  "name": "Conformity Dynamics and Topology in LLM Multi-Agent Systems",
+  "source": {
+    "published": "2026-01-09"
+  },
+  "tags": [
+    "multi-agent",
+    "conformity",
+    "topology"
+  ],
+  "tier": "candidate"
+}

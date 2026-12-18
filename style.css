@@ -801,6 +801,8 @@ select { background: var(--surface); color: var(--ink); }
 .hub section ul { list-style: none; padding: 0; margin: 0; }
 .hub section li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding: .3rem 0; font-size: .85rem; }
 .hub section li span { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+#swarm-toggle { margin: 0 0 .25rem; }
+.hub.swarm-on .nonswarm { display: none; }
 @media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
 
 /* GB 194: Results page. Compact list by default; the table is a toggle. */
@@ -831,3 +833,8 @@ select { background: var(--surface); color: var(--ink); }
 .rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
 .rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
 .safety-map .export-bar .export { width: fit-content; }
+/* GB 270: starter lists. Stacked rows, no table, so no column leaves a narrow screen. */
+.safety-map .starter { list-style: none; padding: 0; margin: 1rem 0 0; }
+.starter li { display: grid; gap: .15rem; border-bottom: 1px solid var(--line); padding: .6rem 0; overflow-wrap: anywhere; }
+.starter .by { font-size: .8rem; color: var(--muted); }
+@media (min-width: 900px) { .starter li { grid-template-columns: 14rem 1fr 18rem; gap: 1.25rem; } }

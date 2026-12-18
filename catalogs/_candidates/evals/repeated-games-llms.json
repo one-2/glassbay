@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures cooperation and retaliation by LLMs in finitely repeated two-player games such as the Prisoner's Dilemma and Battle of the Sexes.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "repeated-games-llms",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2305.16867"
+  },
+  "name": "Playing Repeated Games with LLMs",
+  "source": {
+    "published": "2023-05-26"
+  },
+  "tags": [
+    "multi-agent",
+    "game-theory",
+    "social-dilemma"
+  ],
+  "tier": "candidate"
+}

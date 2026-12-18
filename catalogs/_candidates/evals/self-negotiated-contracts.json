@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "LLM agents bargain and navigate in a shared world and may write enforceable contracts. It measures whether these commitments improve cooperation over plain trading.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "self-negotiated-contracts",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.22750"
+  },
+  "name": "Self-Negotiated Contracts (CT-Bench)",
+  "source": {
+    "published": "2026-07-23"
+  },
+  "tags": [
+    "multi-agent",
+    "contracts",
+    "commitment"
+  ],
+  "tier": "candidate"
+}

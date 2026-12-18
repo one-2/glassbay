@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Simulated market where buyer agents inspect private information before buying it. It measures purchase decisions, biases and outcome quality when sellers hold information buyers cannot see.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "information-market-inspection",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.14443"
+  },
+  "name": "Information market (buyer's inspection paradox)",
+  "source": {
+    "published": "2024-03-21"
+  },
+  "tags": [
+    "multi-agent",
+    "markets",
+    "information-goods"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Twenty-two LLM agents act as speed controllers on a ring road. It measures stop-and-go waves and other collective instability that emerge in the closed loop.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-traffic-sustained-heterogeneity",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.29174"
+  },
+  "name": "LLM ring-road traffic (Sustained Heterogeneity)",
+  "source": {
+    "published": "2026-08-29"
+  },
+  "tags": [
+    "multi-agent",
+    "instability",
+    "traffic"
+  ],
+  "tier": "candidate"
+}

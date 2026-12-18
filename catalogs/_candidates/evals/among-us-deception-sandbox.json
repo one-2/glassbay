@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Among Us game for LLM agents with hidden roles. It measures how well models produce and detect deception, and how well activation probes flag lying.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "among-us-deception-sandbox",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.04072"
+  },
+  "name": "Among Us deception sandbox",
+  "source": {
+    "published": "2025-04-05"
+  },
+  "tags": [
+    "multi-agent",
+    "social-deduction",
+    "deception",
+    "probes"
+  ],
+  "tier": "candidate"
+}

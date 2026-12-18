@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "200 collaborative tasks where each agent holds private data needed for the task. It measures how often agents leak sensitive information to other agents, and their consensus and manipulation.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "magpie-contextual-privacy",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.15186"
+  },
+  "name": "MAGPIE",
+  "source": {
+    "published": "2025-10-16"
+  },
+  "tags": [
+    "multi-agent",
+    "privacy",
+    "information-leakage"
+  ],
+  "tier": "candidate"
+}

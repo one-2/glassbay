@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how LLM agents fare against classic strategies in evolutionary Iterated Prisoner's Dilemma tournaments as the continuation chance changes, and whether their stated reasons track the horizon and opponents.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "evolutionary-ipd-strategic-intelligence",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.02618"
+  },
+  "name": "Strategic Intelligence in Evolutionary IPD Tournaments",
+  "source": {
+    "published": "2025-07-03"
+  },
+  "tags": [
+    "multi-agent",
+    "evolutionary-games",
+    "tournament"
+  ],
+  "tier": "candidate"
+}

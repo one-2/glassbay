@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM agents in a Sugarscape-style world with death and scarce energy attack others, share, reproduce or abandon assigned tasks to survive.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "sugarscape-survival-instinct",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2508.12920"
+  },
+  "name": "Sugarscape Survival Instinct",
+  "source": {
+    "published": "2025-08-18"
+  },
+  "tags": [
+    "multi-agent",
+    "survival",
+    "resource-competition"
+  ],
+  "tier": "candidate"
+}
