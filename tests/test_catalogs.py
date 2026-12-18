@@ -972,6 +972,28 @@ class SharedHeader(unittest.TestCase):
         css = (ROOT / "style.css").read_text()
         self.assertNotIn("body:not(.home) > .top > header", css)
 
+    def test_theme_toggle_in_header_and_css(self):
+        """GB 310: top-right theme toggle respects prefers-color-scheme, saves choice, handles edge inputs."""
+        import shutil, subprocess
+        import build
+        header = (ROOT / "header.html").read_text()
+        css = (ROOT / "style.css").read_text()
+        self.assertEqual(header.count('id="theme-toggle"'), 1)
+        self.assertEqual(header.count("<button"), header.count("</button>"))
+        self.assertEqual(header.count("<svg"), header.count("</svg>"))
+        self.assertIn("prefers-color-scheme", header)
+        self.assertIn("localStorage", header)
+        self.assertIn(':root[data-theme="light"]', css)
+        self.assertIn(':root[data-theme="dark"]', css)
+        self.assertIn("light-dark(", css)
+        self.assertIn(".theme-btn", css)
+        none = build.render_header({c: [] for c in build.PAGE_OF})
+        self.assertEqual(none.count('id="theme-toggle"'), 1)
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/theme_check.js")], check=True, cwd=ROOT)
+
 
 if __name__ == "__main__":
     unittest.main()
