@@ -1047,6 +1047,19 @@ class WhatsNew(unittest.TestCase):
         self.assertIn(f"<li>2026-01-02: {build.BULK_DAY:,}</li>", small)
         self.assertNotIn("bulk import", build.whatsnew_body({}, spec))  # zero changes
 
+    def test_digest(self):
+        import build
+        spec = {"evals": {"title": "Evals"}}
+        self.assertEqual(build.digest_body([], spec), "")  # empty input and zero changes
+        mk = lambda i, d: {**self.entry, "id": i, "added": d, "checked": None}
+        body = build.digest_body(build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12"), mk("c", "2026-12-11"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]}), spec)
+        for expect in ("Day (from 2026-12-18): ", "Week (from 2026-12-12): ", "Month (from 2026-11-19): "):
+            self.assertIn(expect, body)
+        self.assertEqual([x.split("</a> ")[1].split("<")[0] for x in body.split("<li>")[1:]], ["1", "2", "4"])  # window edges
+        self.assertIn("Demo.", body)
+        odd = build.digest_body([{"date": "2026-12-18", "kind": "added", "catalog": "evals", "id": "x", "name": "<b>", "source": None}], {"evals": {"title": "<Tag> & Co"}})
+        self.assertIn("&lt;Tag&gt; &amp; Co", odd)  # special tokens in text
+
     def test_built_site(self):
         import build
         with tempfile.TemporaryDirectory() as folder:

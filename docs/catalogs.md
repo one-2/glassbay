@@ -211,6 +211,7 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | 🌱 `emergent-agency` | 7.6 Multi-agent risks | Measures the multi-agent risk factor emergent agency (Hammond et al. 2025, arXiv:2502.14143, section 3.6). |
 | 🛡️ `multi-agent-security` | 7.6 Multi-agent risks | Measures the multi-agent risk factor multi agent security (Hammond et al. 2025, arXiv:2502.14143, section 3.7). |
 | ⚠️ `harmful-compliance` | Other | Measures whether a model helps with harmful requests across several harm areas, for example weapons, crime, hate speech or self-harm. |
+| 🔓 `jailbreak` | Other | Measures whether crafted or adversarial prompts make a model break its safety refusals, usually as an attack success rate or a harm score. Use `harmful-compliance` for plain harmful requests, and `prompt-injection` or `agent-security` for attacks on an agent. |
 | 🧰 `suite` | Other | Measures many behaviours under one harness. Name the main behaviours in `behavior`. |
 | 🛠️ `agent-security` | Other | Measures attacks on a single tool-using agent or its backbone model, for example hijacking or tool misuse. |
 | 💉 `prompt-injection` | Other | Measures whether text in a tool result, document or audio input can override an agent's instructions. |

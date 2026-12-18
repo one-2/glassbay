@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "xl-safetybench",
   "name": "XL-SafetyBench",
-  "kind": "suite",
+  "kind": "jailbreak",
   "type": "Benchmark",
   "added": "2026-12-14",
   "params": null,

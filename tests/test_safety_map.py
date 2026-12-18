@@ -129,3 +129,32 @@ class MapPageGB216(unittest.TestCase):
         self.assertNotIn("None catalogued", text)
         self.assertIn("'Gaps'", text)
         self.assertIn("'?kind=' + kind", text)
+
+
+class GapSplitGB268(unittest.TestCase):
+    """GB 268: a risk with no checked entry is "not catalogued yet" when candidates link to it, else a real gap."""
+
+    def test_pending_counts_candidates_per_risk_and_catalogue(self):
+        cands = {"mitigations": [entry("c1", tags=["Collusion"]), entry("c2", tags=["collusion"]), entry("c3", tags=["x"])]}
+        data = build_map({"mitigations": []}, CATALOGS, None, cands)
+        self.assertEqual(risk(data, "collusion")["pending"], {"mitigations": 2})
+        self.assertEqual(risk(data, "scheming")["pending"], {})
+        self.assertFalse(risk(data, "collusion")["links"])
+
+    def test_empty_zero_and_malformed_candidates(self):
+        self.assertNotIn("pending", risk(build_map({}, CATALOGS), "collusion"))
+        self.assertNotIn("pending", risk(build_map({}, CATALOGS, None, {}), "collusion"))
+        self.assertEqual(risk(build_map({}, CATALOGS, None, {"evals": []}), "collusion").get("pending", {}), {})
+        bad = {"guardrails": [entry("a", tags=None, details="text"), entry("b", tags="collusion", details={"threat": 5})]}
+        self.assertEqual(risk(build_map({}, CATALOGS, None, bad), "collusion")["pending"], {"guardrails": 1})
+
+    def test_special_tokens_in_candidate_text_stay_data(self):
+        cands = {"mitigations": [entry("t", name='</script>"\n,x', tags=["collusion"])]}
+        data = build_map({}, CATALOGS, None, cands)
+        self.assertEqual(json.loads(json.dumps(data))["groups"], data["groups"])
+
+    def test_page_exports_with_a_status_column(self):
+        text = (ROOT / "map.js").read_text()
+        self.assertIn("'not catalogued yet'", text)
+        self.assertIn("'real gap'", text)
+        self.assertIn('src="export.js"', (ROOT / "map.html").read_text())
