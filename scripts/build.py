@@ -13,7 +13,7 @@ from xml.sax.saxutils import escape
 
 import agent_index
 import hf_cards
-from entries import ROOT, SPEC, candidates, entries, results
+from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
 from results_norm import normalise
 from safety_map import build_map
@@ -374,6 +374,7 @@ def build(out=ROOT / "_site"):
     out.mkdir()
     header = render_header(groups)
     unchecked = candidates(groups)
+    fill_evaluators(groups, unchecked)  # GB 246
     for name in PAGES + tuple(CATALOG_PAGES) + tuple(CATEGORY_PAGES):
         if name.endswith(".html"):
             # One header for every page. The page's own nav link gets aria-current.

@@ -626,7 +626,7 @@ function saturationOf(scores) {
     const agents = swarm.agents == null ? '' : typeof swarm.agents === 'number' ? swarm.agents + ' agents' : swarm.agents.min + ' to ' + swarm.agents.max + ' agents';
     const swarmText = entry.swarm ? [agents, swarm.composition, swarm.objectives, swarm.roles ? 'roles: ' + swarm.roles.join(', ') : ''].filter(v => v && v !== 'unknown').map(nice).join(' · ') : '';
     const source = entry.source || {};
-    const sourceText = [source.authors ? source.authors.join(', ') : '', source.organisation, source.published, source.publication, source.evaluator ? source.evaluator + ' evaluator' : '']
+    const sourceText = [source.authors ? source.authors.join(', ') : '', source.organisation, source.published, source.publication, source.evaluator ? source.evaluator + ' evaluator' + (source.evaluator_by_model ? ' (written by a model, not checked)' : '') : '']
       .filter(v => v && v !== 'unknown').map((v, i) => i < 3 ? v : nice(v)).join(' · ');
     const tasks = entry.details.inspect_tasks || [];
     if (tasks.length) {

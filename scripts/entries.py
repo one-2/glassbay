@@ -319,6 +319,27 @@ def candidates(groups=None):
     return out
 
 
+# GB 246: the local model fills source.evaluator (glassriver GR 149) for entries that have none. One file: {"model": ..., "evaluators": {"<catalog>/<id>": "<value>"}}.
+# scripts/add_evaluators.py writes it from eval/evaluator_rows.json. A value that a person set always wins. A filled entry gets source.evaluator_by_model true.
+EVALUATORS = "catalogs/evaluators.json"
+
+
+def fill_evaluators(*groups):
+    """Fill source.evaluator in place, in each {catalog: [entry]} group, from EVALUATORS. Return the count filled."""
+    path = ROOT / EVALUATORS
+    filled = json.loads(path.read_text())["evaluators"] if path.exists() else {}
+    count = 0
+    for group in groups:
+        for catalog, items in group.items():
+            for entry in items:
+                value = filled.get(f"{catalog}/{entry['id']}")
+                source = entry.get("source") or {}
+                if value in ENUMS["evaluator"] and value != "unknown" and source.get("evaluator") in (None, "unknown"):
+                    entry["source"] = {**source, "evaluator": value, "evaluator_by_model": True}
+                    count += 1
+    return count
+
+
 def check_result(rec):
     """One per-model result record. It uses the Hugging Face eval-results keys, plus GlassBay extensions."""
     keys = {"model", "dataset", "metric", "value", "unit", "higher_is", "role", "n", "n_unit", "spread", "spread_note", "setting", "judge",

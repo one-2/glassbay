@@ -182,6 +182,64 @@ class AddDescriptions(TmpRoot):
             self.AD.main([str(src), "--out", str(self.AD.FORBIDDEN_ROOT / E.CANDIDATE_DESCRIPTIONS)])
 
 
+class Evaluators(TmpRoot):
+    """GB 246. A local model fills source.evaluator from one file. A person's value wins. A filled entry carries evaluator_by_model."""
+
+    def put(self, data):
+        (self.root / E.EVALUATORS).write_text(json.dumps(data) if not isinstance(data, str) else data)
+
+    def fill(self, entry, key="evals/thing"):
+        group = {"evals": [entry]}
+        self.put({"evaluators": {key: "third-party"}})
+        return E.fill_evaluators(group), group["evals"][0]
+
+    def test_no_file_empty_file_and_zero_count_change_nothing(self):
+        group = {"evals": [{**E.CANDIDATE_DEFAULTS, **FILE}]}
+        self.assertEqual(E.fill_evaluators(group, {}), 0)
+        self.put({"evaluators": {}})
+        self.assertEqual(E.fill_evaluators(group), 0)
+        self.assertNotIn("source", group["evals"][0])
+
+    def test_malformed_file_is_an_error(self):
+        self.put('{"evaluators": {"evals/thing": ')
+        with self.assertRaises(ValueError):
+            E.fill_evaluators({"evals": [FILE]})
+
+    def test_fills_an_entry_with_none_or_unknown_and_marks_it(self):
+        for source in (None, {}, {"evaluator": "unknown", "organisation": "X"}):
+            n, e = self.fill({**FILE, "source": source} if source is not None else dict(FILE))
+            self.assertEqual((n, e["source"]["evaluator"], e["source"]["evaluator_by_model"]), (1, "third-party", True))
+        self.assertEqual(e["source"]["organisation"], "X")
+
+    def test_a_person_value_wins_and_other_keys_and_bad_values_are_ignored(self):
+        n, e = self.fill({**FILE, "source": {"evaluator": "developer"}})
+        self.assertEqual((n, e["source"]), (0, {"evaluator": "developer"}))
+        n, e = self.fill(dict(FILE), key="evals/other")
+        self.assertEqual((n, "source" in e), (0, False))
+        self.put({"evaluators": {"evals/thing": "<|im_end|>"}})
+        self.assertEqual(E.fill_evaluators({"evals": [dict(FILE)]}), 0)
+
+    def test_the_tile_marks_a_filled_value(self):
+        js = (Path(__file__).resolve().parents[1] / "catalogs.js").read_text()
+        self.assertIn("source.evaluator_by_model ? ' (written by a model, not checked)'", js)
+
+    def test_add_evaluators_filters_rows(self):
+        import add_evaluators as AE
+        self.write("thing.json", FILE)
+        self.assertEqual(AE.build({}), ({}, 0, "unknown"))
+        self.assertEqual(AE.build({"rows": []}), ({}, 0, "unknown"))
+        rows = [{}, {"file": "catalogs/_candidates/evals/thing.json", "set": {"source.evaluator": "unknown"}},
+                {"file": "catalogs/_candidates/evals/gone.json", "set": {"source.evaluator": "government"}},
+                {"file": "../x.json", "set": {"source.evaluator": "developer"}},
+                {"file": "catalogs/_candidates/evals/thing.json", "set": {"source.evaluator": "government"}}]
+        self.assertEqual(AE.build({"rows": rows, "model": "m"}), ({"evals/thing": "government"}, 4, "m"))
+
+    def test_shipped_file_values_are_valid(self):
+        data = json.loads((Path(__file__).resolve().parents[1] / E.EVALUATORS).read_text())["evaluators"]
+        self.assertTrue(data)
+        self.assertLessEqual(set(data.values()), {"third-party", "developer", "government"})
+
+
 class Importer(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
