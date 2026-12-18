@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "concordia-island",
   "name": "Concordia Island",
-  "kind": "simulator",
+  "kind": "social-simulation",
   "type": "Swarm",
   "added": "2026-12-16",
   "checked": "2026-12-16",
