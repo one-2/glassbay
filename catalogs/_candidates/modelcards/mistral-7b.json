@@ -1,6 +1,6 @@
 {
   "added": "2026-12-18",
-  "behavior": "Paper by the developer of Mistral 7B, with weights under Apache 2.0. Section 5 (Adding guardrails for front-facing applications) reports that, with the recommended system prompt, the model declines 100% of 175 unsafe prompts (5.1). Section 5.2 reports content moderation by self-reflection: precision 99.4% and recall 95.6% on a curated balanced set of adversarial and standard prompts.",
+  "behavior": "Paper by the developer of Mistral 7B (Apache 2.0). Section 5.1 reports that, with the recommended system prompt, the model declines 100% of 175 unsafe prompts. Section 5.2 reports content moderation by self-reflection: precision 99.4% at recall 95.6% on a curated, balanced set of adversarial and standard prompts.",
   "catalog": "modelcards",
   "details": {
     "document_format": "pdf",
@@ -12,7 +12,7 @@
   },
   "id": "mistral-7b",
   "license": "apache-2.0",
-  "limitation": "Not checked by a person. Read by a fetch tool on 2026-12-18, which summarises the page; the numbers were not re-read by hand. The 175-prompt set and the self-reflection set are not released in the part read, and the set size of the second is not stated. The report has no red-teaming section.",
+  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. Neither prompt set is released and the size of the second is not stated. No spread. Release is from 2023.",
   "links": {
     "Paper": "https://arxiv.org/abs/2310.06825"
   },

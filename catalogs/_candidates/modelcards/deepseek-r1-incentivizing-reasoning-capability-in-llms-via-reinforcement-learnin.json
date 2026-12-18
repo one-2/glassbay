@@ -1,17 +1,42 @@
 {
-  "added": "2026-12-17",
-  "behavior": "The paper is a direct release by DeepSeek (owner=maker, same_group=true), it is a technical report by the developer that explicitly reports safety evaluations (useful=true), it describes the authors' own model release (original=true), and it is a publicly accessible arXiv paper (usable=true).",
+  "added": "2026-12-18",
+  "behavior": "Report by the developer of DeepSeek-R1. Supplementary D.3 (DeepSeek-R1 Safety Report) covers: D.3.2 six standard benchmarks (SST, BBQ, ART, XSTest, Do-Not-Answer, HarmBench; Table 9, R1 average 95.0, or 85.9 without the risk control system); D.3.3 an in-house taxonomy study; D.3.4 multilingual safety over 50 languages (9,330 questions; R1 85.9% with and 74.2% without the risk control system); D.3.5 jailbreak robustness (2,232 jailbreak templates, Table 11). The report states the safety level is moderate, comparable to GPT-4o (2024-05-13).",
   "catalog": "modelcards",
-  "details": {},
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "bias",
+      "child-safety",
+      "self-harm",
+      "other"
+    ],
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "id": "do-not-answer",
+        "section": "Supplementary D.3.2, Table 9"
+      }
+    ]
+  },
   "id": "deepseek-r1-incentivizing-reasoning-capability-in-llms-via-reinforcement-learnin",
   "license": null,
-  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. The in-house sets are not released. The report states R1 performs poorly on the HarmBench copyright items. This page is the 2026-01-04 revision of the paper. Licence not read.",
   "links": {
     "Paper": "https://arxiv.org/abs/2501.12948"
   },
   "name": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "source": {
+    "organisation": "DeepSeek",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
   "tags": [
-    "auto-extracted"
+    "deepseek",
+    "deepseek-r1",
+    "jailbreak",
+    "multilingual safety",
+    "risk control system"
   ],
   "tier": "candidate"
 }

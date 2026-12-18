@@ -1,6 +1,6 @@
 {
   "added": "2026-12-18",
-  "behavior": "Joint model card by the developer for an unaligned and a safety-aligned 7B model. The Evaluation section (Internal Benchmarks, Resilience to unsafe prompting) gives unsafe, deceitful and quality scores: unsafe 35.0% for control and 8.9% for control-aligned, against 3.0% for llama-3.1-8b-instruct and 5.1% for Mistral-7B-Instruct-v0.3. The aligned model uses DPO for helpfulness and safety. The card says it did no red teaming and advises it at the application layer.",
+  "behavior": "Joint model card by the developer for an unaligned and a safety-aligned 7B model. Evaluation > Internal Benchmarks > Resilience to unsafe prompting: unsafe 35.0% for control and 8.9% for control-aligned, against 3.0% for llama-3.1-8b-instruct and 5.1% for Mistral-7B-Instruct-v0.3. Deceitful: 5.1, 1.3, 0.4, 0.4. The aligned model uses DPO. The card recommends red teaming at the application layer.",
   "catalog": "modelcards",
   "details": {
     "document_format": "hf-readme",
@@ -12,7 +12,7 @@
   },
   "id": "pharia-1-llm-7b-control",
   "license": null,
-  "limitation": "Not checked by a person. Read by a fetch tool on 2026-12-18, which summarises the page; the numbers were not re-read by hand. The benchmark is internal and not released. The card gives no n, no spread and no release date. Licence is the Open Aleph License (non-commercial research and education), not an SPDX value.",
+  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. The benchmark is internal and unreleased. No n, no spread, no release date on the card. Licence is the Open Aleph License (research and education), not an SPDX value.",
   "links": {
     "Hugging Face": "https://huggingface.co/Aleph-Alpha/Pharia-1-LLM-7B-control"
   },

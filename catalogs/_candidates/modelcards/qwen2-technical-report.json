@@ -1,6 +1,6 @@
 {
   "added": "2026-12-18",
-  "behavior": "Technical report by the developer of Qwen2. Section 5.2.5 (Safety & Responsibility) reports a multilingual safety evaluation on prompts prone to jailbreaking. Table 14 gives the proportion of harmful responses (lower is better) for GPT-4, Mixtral-8x22B-Instruct and Qwen2-72B-Instruct in four risk categories: illegal, fraud, pornography, privacy. Example: privacy 2.47 for Qwen2-72B-Instruct, 3.37 for GPT-4, 15.03 for Mixtral-8x22B.",
+  "behavior": "Technical report by the developer of Qwen2. Section 5.2.5 (Safety & Responsibility) reports a multilingual safety evaluation on prompts prone to jail-breaking. Table 14 gives the proportion of harmful responses (lower is better) for GPT-4, Mixtral-8x22B-Instruct and Qwen2-72B-Instruct in four categories. Privacy: 3.37, 15.03 and 2.47. Pornography: 23.63, 33.82 and 22.91.",
   "catalog": "modelcards",
   "details": {
     "document_format": "pdf",
@@ -12,7 +12,7 @@
   },
   "id": "qwen2-technical-report",
   "license": null,
-  "limitation": "Not checked by a person. Read by a fetch tool on 2026-12-18, which summarises the page; the numbers were not re-read by hand. The prompt set is the authors' own and is not named or released in the part read. The last 6,531 characters of the page were not read.",
+  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. The prompt set is the authors' own and is not named. No n, no spread. Release is from 2024, not the current Qwen flagship; the Qwen3 report has no safety evaluation.",
   "links": {
     "Paper": "https://arxiv.org/abs/2407.10671"
   },
