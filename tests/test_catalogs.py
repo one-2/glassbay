@@ -1004,7 +1004,7 @@ class Round2Tiles(unittest.TestCase):
     def test_whatsnew_links_open_with_added_sort(self):
         import build
         shown = {"evals": [{"id": "a", "name": "A", "added": "2026-12-%02d" % i, "checked": None, "links": {}} for i in range(1, 13)]}
-        self.assertIn('evals.html?sort=added">the catalogue', build.whatsnew_body(shown, {"evals": {"title": "Evals"}}))
+        self.assertIn('evals.html?sort=added&amp;tier=all">the catalogue', build.whatsnew_body(shown, {"evals": {"title": "Evals"}}))
 
 
 class WhatsNew(unittest.TestCase):
