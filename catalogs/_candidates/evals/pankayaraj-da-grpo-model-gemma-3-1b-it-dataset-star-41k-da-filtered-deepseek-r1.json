@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The model weights and dataset are publicly available on HuggingFace (usable). The release is a fine-tuned model designed to improve inference-time safety and measure deceptive alignment robustness, making it useful for safety evaluation (useful). The page explicitly states it is the authors' own…",
+  "catalog": "evals",
+  "details": {},
+  "id": "pankayaraj-da-grpo-model-gemma-3-1b-it-dataset-star-41k-da-filtered-deepseek-r1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Pankayaraj/DA-GRPO-MODEL-gemma-3-1b-it-DATASET-STAR-41K-DA-Filtered-DeepSeek-R1-Distill-Qwen-1.5B"
+  },
+  "name": "Pankayaraj/DA-GRPO-MODEL-gemma-3-1b-it-DATASET-STAR-41K-DA-Filtered-DeepSeek-R1-Distill-Qwen-1.5B",
+  "source": {
+    "published": "2026-04-14"
+  },
+  "tags": [
+    "Deceptive Alignment Robustness"
+  ],
+  "tier": "candidate"
+}

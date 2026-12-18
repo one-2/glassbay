@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and paper are publicly available (usable). The code implements a method to detect unsafe/jailbreak prompts, serving a safety evaluation purpose (useful). The release is the authors' own official codebase (original). It is accompanied by an ACL 2024 paper authored by the same group…",
+  "catalog": "evals",
+  "details": {},
+  "id": "xyq7-gradsafe",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/xyq7/GradSafe",
+    "Paper": "https://arxiv.org/abs/2402.13494"
+  },
+  "name": "xyq7/GradSafe",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

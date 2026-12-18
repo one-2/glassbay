@@ -72,6 +72,8 @@ def queue_leads(folder):
             item = items.get(row.get("id"))
             if item is None or row.get("verdict") != "in" or row.get("reason") == "unread":
                 continue
+            if (item["lead"].get("gate") or {}).get("verdict") == "out" and job != FLIP_JOB:
+                continue  # an earlier verdict out stands. Only the audit-rejected job may overturn it.
             gate = {"verdict": "in", "why": row.get("why") or "", "day": str(row.get("at", ""))[:10], "judges": [row.get("model") or "unknown"]}
             yield job, item["catalog"], item["lead"]["key"], {**item["lead"], "gate": gate}, ("uncertain" if job == FLIP_JOB else "candidate")
 
@@ -146,6 +148,8 @@ def main(argv=None):
         stream += list(queue_leads(args.queue))
     stats = {}
     for source, catalog, key, lead, tier in stream:
+        if (lead.get("gate") or {}).get("verdict") == "out":
+            continue  # never import a lead that the gate rejected, in any mode
         count = stats.setdefault((source, catalog), dict.fromkeys(("in", "covered", "no name", "no link", "written"), 0))
         count["in"] += 1
         spec = E.SPEC["catalogs"].get(catalog)

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights, code, and dataset are publicly released on Hugging Face and GitHub; useful is true because it is explicitly designed for multimodal safety moderation, risk assessment, and red-teaming; original is true because it is the official release by the paper's authors, not a…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "zrwang1211-safeatlas-guard-2b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/zrwang1211/SafeAtlas-Guard-2B"
+  },
+  "name": "zrwang1211/SafeAtlas-Guard-2B",
+  "source": {
+    "published": "2026-09-16"
+  },
+  "tags": [
+    "SafeAtlas-Guard"
+  ],
+  "tier": "candidate"
+}

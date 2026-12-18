@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The model weights and API are publicly available on Hugging Face, its primary function is toxicity and safety content classification, it is hosted by and trained by KoalaAI without indication of being a fork or quantisation, and it is released by a named organisation though it lacks an accompanying",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "koalaai-text-moderation",
+  "license": "openrail",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/KoalaAI/Text-Moderation"
+  },
+  "name": "KoalaAI/Text-Moderation",
+  "params": 139199753,
+  "source": {
+    "published": "2025-01-31"
+  },
+  "tags": [
+    "Text-Moderation_fr"
+  ],
+  "tier": "candidate"
+}

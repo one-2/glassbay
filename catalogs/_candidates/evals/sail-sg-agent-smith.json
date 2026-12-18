@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The repository and code are publicly available and runnable (usable); it is designed to evaluate and demonstrate infectious jailbreaks in multimodal LLM agents, making it safety-relevant (useful); it is the authors' own release from sail-sg (original); and it is accompanied by an ICML 2024 paper by",
+  "catalog": "evals",
+  "details": {},
+  "id": "sail-sg-agent-smith",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/sail-sg/Agent-Smith",
+    "Paper": "https://arxiv.org/abs/2402.08567"
+  },
+  "name": "sail-sg/Agent-Smith",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

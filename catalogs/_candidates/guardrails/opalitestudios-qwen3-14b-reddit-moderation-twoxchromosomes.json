@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The LoRA adapter weights are publicly available on HuggingFace, its purpose is subreddit-specific content moderation classification, it is the original thesis release hosted by the author's studio account, and it is backed by a university BSc thesis.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "opalitestudios-qwen3-14b-reddit-moderation-twoxchromosomes",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/opalitestudios/qwen3-14b-reddit-moderation-twoxchromosomes"
+  },
+  "name": "opalitestudios/qwen3-14b-reddit-moderation-twoxchromosomes",
+  "source": {
+    "published": "2026-06-03"
+  },
+  "tags": [
+    "peft",
+    "safetensors",
+    "content-moderation",
+    "reddit",
+    "lora"
+  ],
+  "tier": "candidate"
+}

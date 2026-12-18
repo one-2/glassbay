@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable: the dataset is publicly hosted on HuggingFace with loadable splits and a full export. Useful: it is explicitly designed to train guardrail models for LLMs, classifying prompts for jailbreaks, toxicity, and safety risk. Original: it is a first-party release by the hosting organisation, not a",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "balidea-ai-lab-safeguardmtl",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/balidea-ai-lab/SafeguardMTL"
+  },
+  "name": "balidea-ai-lab/SafeguardMTL",
+  "source": {
+    "published": "2026-12-13"
+  },
+  "tags": [
+    "balidea-safeguards"
+  ],
+  "tier": "candidate"
+}

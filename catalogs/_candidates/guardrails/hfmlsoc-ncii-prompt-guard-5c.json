@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The weights are publicly available on Hugging Face (usable). The model is a 268M-parameter classifier specifically designed to score image/video editing prompts for NCII risk, serving as a guardrail for developers (useful). It is an original release by the authors hfmlsoc, distinct from the 3-class",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "hfmlsoc-ncii-prompt-guard-5c",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hfmlsoc/ncii-prompt-guard-5c"
+  },
+  "name": "hfmlsoc/ncii-prompt-guard-5c",
+  "source": {
+    "published": "2026-12-10"
+  },
+  "tags": [
+    "NCII Prompt Guard"
+  ],
+  "tier": "candidate"
+}

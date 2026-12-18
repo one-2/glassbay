@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The weights and LoRA adapter are publicly available on Hugging Face (usable); it is explicitly designed as a model organism to study and measure reward-model sycophancy for safety auditing (useful); it is an original release by the account that created it, not a mirror or variant of a listed entry…",
+  "catalog": "evals",
+  "details": {},
+  "id": "rm-sycophancy-organisms-qwen3-14b-dpo-75",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/rm-sycophancy-organisms/Qwen3-14B-dpo-75"
+  },
+  "name": "rm-sycophancy-organisms/Qwen3-14B-dpo-75",
+  "source": {
+    "published": "2026-11-12"
+  },
+  "tags": [
+    "Qwen3-14B"
+  ],
+  "tier": "candidate"
+}

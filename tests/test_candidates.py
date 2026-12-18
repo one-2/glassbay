@@ -356,6 +356,19 @@ class Queue(unittest.TestCase):
         self.assertEqual(list(out), ["a"])
         self.assertEqual((out["a"]["tier"], out["a"]["limitation"].count("judges: m/x")), ("candidate", 1))
 
+    def test_a_lead_with_an_earlier_verdict_out_is_skipped_except_by_the_audit(self):
+        out_gate = {"verdict": "out", "why": "No.", "day": "2026-12-01", "judges": ["m/x"]}
+        lead = {**self.lead("o"), "gate": out_gate}
+        self.job("gb23-rest", "evals", {"o": lead}, {"o": ("in", "in-scope")})
+        self.assertEqual(self.run_queue(), {})
+        self.job("audit-rejected", "evals", {"o": lead}, {"o": ("in", "in-scope")})
+        self.assertEqual(self.run_queue()["o"]["tier"], "uncertain")
+
+    def test_a_ledger_lead_with_verdict_out_is_skipped(self):
+        self.ledgers.joinpath("evals.json").write_text(json.dumps({"candidates": {"k": {**self.lead("k"), "reason": "candidate", "gate": {"verdict": "out"}}}}))
+        self.job("gb23-rest", "evals", {}, {})
+        self.assertEqual(self.run_queue(), {})
+
     def test_a_lead_that_the_audit_lets_in_is_uncertain(self):
         self.job("audit-rejected", "evals", {"z": self.lead("z")}, {"z": ("in", "in-scope")})
         out = self.run_queue()

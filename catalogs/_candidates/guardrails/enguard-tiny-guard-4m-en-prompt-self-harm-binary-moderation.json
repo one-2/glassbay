@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable: weights and inference code are publicly available on HuggingFace. Useful: it is a binary classifier for prompt self-harm moderation. Original: released by enguard as their own fine-tuned classifier. Credible: no paper is linked, but enguard is a named organisation releasing the model.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "enguard-tiny-guard-4m-en-prompt-self-harm-binary-moderation",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/enguard/tiny-guard-4m-en-prompt-self-harm-binary-moderation"
+  },
+  "name": "enguard/tiny-guard-4m-en-prompt-self-harm-binary-moderation",
+  "params": 3838640,
+  "source": {
+    "published": "2025-11-05"
+  },
+  "tags": [
+    "prompt-self-harm-binary (moderation)"
+  ],
+  "tier": "candidate"
+}

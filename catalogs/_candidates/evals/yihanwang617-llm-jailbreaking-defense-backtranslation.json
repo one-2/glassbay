@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The code and paper are publicly available (usable), it targets LLM jailbreaking defence and evaluation (useful), it is the authors' own repository (original), and it is backed by an arXiv paper (credible).",
+  "catalog": "evals",
+  "details": {},
+  "id": "yihanwang617-llm-jailbreaking-defense-backtranslation",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/YihanWang617/LLM-Jailbreaking-Defense-Backtranslation",
+    "Paper": "https://arxiv.org/abs/2402.16459"
+  },
+  "name": "YihanWang617/LLM-Jailbreaking-Defense-Backtranslation",
+  "tags": [
+    "yueliu1999/Awesome-Jailbreak-on-LLMs"
+  ],
+  "tier": "candidate"
+}

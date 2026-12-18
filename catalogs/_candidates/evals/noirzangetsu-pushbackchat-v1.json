@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the dataset, code, and labels are publicly hosted on Hugging Face with a working quick-start script; useful is true because its explicit purpose is measuring sycophancy (a safety-relevant behaviour) in LLMs; original is true because the authors explicitly present it as their…",
+  "catalog": "evals",
+  "details": {
+    "data_format": [
+      "json"
+    ],
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "noirzangetsu-pushbackchat-v1",
+  "license": "odc-by",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/NoirZangetsu/pushbackchat-v1"
+  },
+  "name": "NoirZangetsu/pushbackchat-v1",
+  "source": {
+    "published": "2026-07-15"
+  },
+  "tags": [
+    "sycophancy",
+    "llm-evaluation",
+    "llm-as-a-judge",
+    "benchmark",
+    "user-pushback",
+    "real-user-conversations"
+  ],
+  "tier": "candidate"
+}
