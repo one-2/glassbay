@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "catalog": "incidents",
+  "id": "agent-incident-registry",
+  "name": "Agent Incident Registry (AIR)",
+  "kind": "incident-database",
+  "type": "Dataset",
+  "added": "2026-12-18",
+  "checked": "2026-12-18",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai agent incidents",
+    "agentic",
+    "incident registry"
+  ],
+  "behavior": "Lists disclosed incidents in which AI agents were actors, targets or consequential sources. Each record separates realised harm from demonstrated capability. The unit of one record is one incident.",
+  "setup": "Enkrypt AI runs the registry. A record needs at least one source read in full and a verbatim quote. A rule engine classifies records and a curator reviews them. Each record has an ID of the form AIR-YYYY-NNNN, a permalink and a citation string. Records are exported as JSON and CSV.",
+  "evidence": "The about page sorts records into four pathways: in the wild, safety failure, disclosed vulnerability and research demonstration (read 2026-12-18).",
+  "limitation": "The about page does not state the record count. It says counts track who publishes, the list may miss publicised incidents and AIR gives no base rates. It asks you to contact Enkrypt AI before you reuse the dataset, and no open licence exists yet. I read the about page only. I did not open a record or check any figure.",
+  "links": {
+    "Source": "https://air.enkryptai.com/"
+  },
+  "details": {
+    "collection": "curated",
+    "updates": "continuous",
+    "verification": "editor-reviewed",
+    "modalities": [
+      "text"
+    ],
+    "subject_systems": "AI agents",
+    "access": "public"
+  },
+  "source": {
+    "organisation": "Enkrypt AI"
+  }
+}
