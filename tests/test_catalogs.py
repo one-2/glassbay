@@ -898,6 +898,9 @@ class SharedHeader(unittest.TestCase):
         self.assertIn('<td class="num">100%</td>', zero)
         self.assertNotIn("unchecked", zero)
         self.assertNotIn("<details>", zero)
+        self.assertIn('<th class="num">Checked (n)</th>', zero)  # GB 339: header aligns with its numbers
+        meta = build.category_body("meta.html", {"taxonomies": [{"id": "a"}] * 3}, {"taxonomies": [{"id": "b"}]})
+        self.assertIn("pages. 3 checked entries (1 unchecked) in Taxonomies.", meta)  # GB 333: only Taxonomies has entries
         malformed = build.category_body("testbeds.html", {"evals": [{"id": "a", "kind": None}, {"id": "b", "kind": "x<y>"}], "environments": []})
         self.assertIn("x&lt;y&gt;", malformed)
         self.assertNotIn("x<y>", malformed)

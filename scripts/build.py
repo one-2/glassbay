@@ -210,7 +210,8 @@ def category_body(name, shown, unchecked=None):
     tot_n = sum(len(shown[c]) for c in cats)
     tot_u = sum(len(unchecked.get(c, [])) for c in cats)
     noun = ("catalogue" if len(cats) == 1 else "catalogues") if all_cats else "pages"
-    head = f"{len(visible)} {noun}, {tot_n:,} checked {'entry' if tot_n == 1 else 'entries'}" + (f" ({tot_u:,} unchecked)" if tot_u else "") + "."
+    counted = f"{tot_n:,} checked {'entry' if tot_n == 1 else 'entries'}" + (f" ({tot_u:,} unchecked)" if tot_u else "")
+    head = f"{len(visible)} {noun}, {counted}." if all_cats else f"{len(visible)} pages. {counted} in {' and '.join(t for c, _, t, _ in visible if c)}."
     trows, cards = [], []
     for cat, page, title, summary in visible:
         href, label, extra = escape(page), escape(title), ""
@@ -219,9 +220,9 @@ def category_body(name, shown, unchecked=None):
             n, kinds = len(group), Counter(e.get("kind") for e in group if e.get("kind"))
             trows.append(f'<tr><td><a href="{href}">{label}</a></td><td class="num">{n:,}</td><td class="num">{u:,}</td><td class="num">{len(kinds)}</td><td class="num">{f"{round(100 * n / tot_n)}%" if tot_n else "–"}</td></tr>')
             klist = "".join(f'<li><a href="{href}?kind={quote(str(k))}">{escape(str(k))}</a> <span class="map-why">{c:,}</span></li>' for k, c in sorted(kinds.items(), key=lambda x: (-x[1], str(x[0]))))
-            extra = f'<div><span class="map-why"><a href="{href}">{n:,} checked</a></span>' + (f'<span class="map-why"><a href="{href}?tier=all">{u:,} unchecked</a></span>' if u else "") + (f'<details><summary>Kinds · {len(kinds)}</summary><ul>{klist}</ul></details>' if kinds else "") + "</div>"
+            extra = f'<div><span class="map-why"><a href="{href}">{n:,} checked</a></span>' + (f'<span class="map-why"><a href="{href}?tier=all">{u:,} unchecked</a></span>' if u else "") + (f'<details><summary>Types · {len(kinds)}</summary><ul>{klist}</ul></details>' if kinds else "") + "</div>"
         cards.append(f'<article class="entry full"><h3><a href="{href}">{label}</a></h3><p class="behavior">{escape(summary)}</p>{extra}</article>')
-    table = (f'<div class="table-wrap"><table class="grid"><caption class="sr">Summary by catalogue</caption><thead><tr><th>Catalogue</th><th>Checked (n)</th><th>Unchecked</th><th>Kinds</th><th>Share</th></tr></thead><tbody>{"".join(trows)}</tbody></table></div>\n' if len(cats) > 1 else "")
+    table = (f'<div class="table-wrap"><table class="grid"><caption class="sr">Summary by catalogue</caption><thead><tr><th>Catalogue</th><th class="num">Checked (n)</th><th class="num">Unchecked</th><th class="num">Types</th><th class="num">Share</th></tr></thead><tbody>{"".join(trows)}</tbody></table></div>\n' if len(cats) > 1 else "")
     return f'    <p id="status">{head}</p>\n{table}    <section class="map-group"><h2>{"Catalogues" if all_cats else "Pages"}</h2><div class="map-cards">{"".join(cards)}</div></section>\n'
 
 
@@ -298,7 +299,7 @@ def hub_body(shown, spec_of, unchecked=None):
     per_kind = "".join(f'        <li class="nonswarm"><a href="evals.html?kind={k}{"&amp;tier=all" if unchecked_of(k) else ""}">{escape(k.replace("-", " ").capitalize())}</a><span>{f"{n:,} + {len(unchecked_of(k)):,} unchecked" if unchecked_of(k) else label(n)}</span></li>\n'
                        for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)) or unchecked_of(k))
     if per_kind:
-        sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
+        sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk type</h2><ul>\n' + per_kind + '    </ul></section>\n'
     gaps = [k for k in kinds if shown.get("evals") and not count("evals", lambda e: e.get("kind") == k) and not unchecked_of(k)]
     if gaps:
         sections += '    <section class="nonswarm"><h2>Gaps: no evaluation yet</h2><ul>\n' + "".join(f'      <li>{escape(k.replace("-", " ").capitalize())}</li>\n' for k in gaps) + '    </ul></section>\n'
