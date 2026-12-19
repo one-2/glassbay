@@ -526,22 +526,21 @@ class Vendor(unittest.TestCase):
         for src in re.findall(r'<script[^>]*src="([^"]+)"', text):
             self.assertFalse(src.startswith(("http:", "https:", "//")), src)
 
-    def test_results_page_list_first_with_table_toggle(self):
-        """GB 194: compact list by default, a Table toggle, the parser warning kept, model text set as text only."""
-        page, js = (ROOT / "results.html").read_text(), (ROOT / "results.js").read_text()
-        self.assertIn('data-view="list" aria-pressed="true"', page)
-        self.assertIn('data-view="table" aria-pressed="false"', page)
-        self.assertIn('class="results-warning">The paper parser is unreliable', page)
-        self.assertIn("read the setting and n", page)
-        self.assertNotIn("innerHTML", js)  # model names such as "<|im_end|>" stay text
-        self.assertIn("No result matches this filter.", js)  # zero rows after a filter
-        self.assertIn("params.get('layout') === 'table' ? 'table' : 'list'", js)  # unknown layout falls back to the list
+    def test_results_page_documents_the_export(self):
+        """GB 320: the page links the three files and states what the data holds, how we got it and how reliable it is."""
+        page = (ROOT / "results.html").read_text()
+        for ext in ("csv", "json", "parquet"):
+            self.assertIn(f'href="data/export/glassbay-results.{ext}" download', page)
+        for heading in ("Download", "What the data contains", "How we got it", "How reliable it is"):
+            self.assertIn(f">{heading}</h2>", page)
+        self.assertIn("issues/52", page)  # the parser warning stays
+        self.assertNotIn("<script", page)
 
     def test_build_copies_vendor_and_viewer(self):
         import build
         with tempfile.TemporaryDirectory() as folder:
             build.build(Path(folder) / "_site")
-            for name in ("vendor/gridjs/gridjs.umd.js", "vendor/gridjs/mermaid.min.css", "results-viewer.js", "results.html", "results.js"):
+            for name in ("vendor/gridjs/gridjs.umd.js", "vendor/gridjs/mermaid.min.css", "results-viewer.js", "results.html", "data/export/glassbay-results.parquet"):
                 self.assertTrue((Path(folder) / "_site" / name).is_file(), name)
 
 
@@ -557,7 +556,7 @@ class AssetVersions(unittest.TestCase):
             for page in (*out.glob("*.html"), *out.glob("*.js")):
                 text = page.read_text()
                 ids |= set(re.findall(r"\?v=([0-9a-f]{10})\b", text))
-                for ref in re.findall(r'(?:src|href)="([^"#:]+\.(?:js|css))[^"]*"', text):
+                for ref in re.findall(r'(?:src|href)="([^"#:]+\.(?:js|css))(?=[?"])[^"]*"', text):
                     self.assertIn("?v=", re.search(r'(?:src|href)="(%s[^"]*)"' % re.escape(ref), text)[1], f"{page.name}: {ref}")
             self.assertEqual(len(ids), 1, ids)
             (out / "style.css").write_text("x{}")
@@ -678,7 +677,7 @@ class SplitData(unittest.TestCase):
     def test_empty_catalogue_and_zero_results(self):
         spec = {"emoji": "e", "title": "T"}
         files = self.split({"evals": []}, {}, {"evals": spec})
-        self.assertEqual(set(files), {"evals.json", "search.json", "search-candidates.json", "results.json"})
+        self.assertEqual(set(files), {"evals.json", "search.json", "search-candidates.json", "results.json", "export/glassbay-results.json"})
         self.assertEqual(files["search-candidates.json"], {"entries": {}})  # zero candidates
         self.assertEqual(files["evals.json"]["entries"], {"evals": []})
         self.assertEqual(files["evals.json"]["results"], {})
@@ -745,9 +744,9 @@ class SplitData(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
             build.build(out)
-            ids = {re.search(r"BUILD = '(\w+)'", (out / n).read_text())[1] for n in ("catalogs.js", "search.js", "results.js")}
+            ids = {re.search(r"BUILD = '(\w+)'", (out / n).read_text())[1] for n in ("catalogs.js", "search.js", "map.js")}
             self.assertEqual(len(ids), 1)
-            self.assertNotIn("__BUILD__", "".join((out / n).read_text() for n in ("catalogs.js", "search.js", "results.js")))
+            self.assertNotIn("__BUILD__", "".join((out / n).read_text() for n in ("catalogs.js", "search.js", "map.js")))
             self.assertRegex(ids.pop(), r"^[0-9a-f]{10}$")
 
     def test_build_has_a_file_for_every_entry_and_none_for_a_hidden_catalogue(self):
@@ -792,10 +791,10 @@ class Export(unittest.TestCase):
         self.assertEqual(got["emptySerialise"], ["id,catalogue,name,kind,tier,links,added\r\n", "[]\n"])
 
     def test_pages_load_the_export_script(self):
-        for name in ("evals", "guardrails", "interp", "datasets", "environments", "results"):
+        for name in ("evals", "guardrails", "interp", "datasets", "environments"):
             text = page_source(f"{name}.html")
             self.assertIn('src="export.js"', text, name)
-            self.assertLess(text.index('src="export.js"'), text.index('src="catalogs.js"' if name != "results" else 'src="results.js"'), name)
+            self.assertLess(text.index('src="export.js"'), text.index('src="catalogs.js"'), name)
 
 
 class SharedHeader(unittest.TestCase):
