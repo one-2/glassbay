@@ -160,4 +160,5 @@
   }
   if (!gaps.length) unmapped.append(el('p', 'Every entry is on the map.'));
   root.append(unmapped);
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
 })();
