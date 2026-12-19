@@ -125,6 +125,10 @@ class Page(unittest.TestCase):
         self.assertIn("{{verified}} of {{rows}} rows are verified", page)
         self.assertIn("<code>verified</code>", page)
         self.assertNotIn("innerHTML", page)
+        entry = (ROOT / "catalogs.js").read_text()  # GB 271: the entry page hides unverified rows by default
+        self.assertIn("everything.filter(r => r.verified)", entry)
+        self.assertIn("No verified results for this entry.", entry)  # zero verified rows
+        self.assertIn("Show unverified", entry)
         self.assertIn("{ id: 'verified', name: 'Verified'", (ROOT / "results-viewer.js").read_text())  # table view and entry viewer
         self.assertIn("['verified', r => r.verified && r.verified.date]", (ROOT / "export.js").read_text())  # CSV and JSON export
 
