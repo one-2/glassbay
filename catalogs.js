@@ -47,6 +47,28 @@ function pickName(names, text) {
   return t && names.find(n => n.toLowerCase() === t) || '';
 }
 
+// GB 317: card provider (lab) from source.organisation or subjects, merging Google aliases (scripts/labs.py).
+const LAB_ALIAS = { Google: 'Google DeepMind' };
+function cardProviders(entry) {
+  if (!entry || typeof entry !== 'object') return [];
+  const norm = s => { const n = typeof s === 'string' ? s.trim() : ''; return Object.hasOwn(LAB_ALIAS, n) ? LAB_ALIAS[n] : n; };
+  const org = norm(entry.source && entry.source.organisation);
+  if (org && org.toLowerCase() !== 'unknown') return [org];
+  const list = Array.isArray(entry.subjects) ? entry.subjects : [];
+  return [...new Set(list.map(s => norm(s && s.provider)).filter(n => n && n.toLowerCase() !== 'unknown'))];
+}
+function providerFacetOptions(list, selected = '') {
+  const counts = new Map();
+  let unknown = 0;
+  for (const e of list || []) {
+    const ps = cardProviders(e);
+    if (!ps.length) unknown++; else for (const p of ps) counts.set(p, (counts.get(p) || 0) + 1);
+  }
+  if (selected && selected !== 'unknown' && !counts.has(selected)) counts.set(selected, 0);
+  const out = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([n]) => [n, n]);
+  return unknown || selected === 'unknown' ? [...out, ['unknown', 'Unknown']] : out;
+}
+
 // Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86. Not checked.
 function saturationOf(scores) {
   let top = null, topValue = -1;
@@ -55,6 +77,11 @@ function saturationOf(scores) {
     if (v > topValue) { topValue = v; top = r; }
   }
   return topValue >= 0.9 ? top : null;
+}
+
+// GB 312: the options to show. An option with a count of 0 hides, except the chosen one and the first (All or Any).
+function visibleOptions(options, chosen, countOf) {
+  return (options || []).filter(([value]) => !value || value === chosen || countOf(value) > 0);
 }
 
 // Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
@@ -284,7 +311,8 @@ function saturationOf(scores) {
     // GB 264: type-ahead over every name. The chips show only the common ones.
     allNames: search ? () => [...new Set(all.flatMap(namesOf))].sort((a, b) => a.localeCompare(b)) : null
   });
-  const subjectFilter = topNames(subjectNames, 'subject', 'Subject', true);
+  // GB 312: "Subject" read as a search topic. The title says what it is, and a help mark explains it.
+  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model covered', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
@@ -316,6 +344,9 @@ function saturationOf(scores) {
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    provider: { key: 'provider', title: 'Provider', cls: 'c-art',
+      options: () => [['', 'Any', svg('any')], ...providerFacetOptions(all.filter(e => !shownFilters.includes('tier') || FILTERS.tier.test(e, state.tier)), state.provider)],
+      test: (e, v) => v === 'unknown' ? !cardProviders(e).length : cardProviders(e).includes(v) },
     subject: subjectFilter,
     base_model: baseFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
@@ -332,7 +363,7 @@ function saturationOf(scores) {
     setting: facet('setting', 'Setting', 'c-topic', e => e.details.setting || [], fieldValues('setting')),
     updates: facet('updates', 'Updates', 'c-art', e => e.details.updates ? [e.details.updates] : [], fieldValues('updates'))
   };
-  const ORDER = ['tier', 'type', 'kind', 'agents', 'relationship', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'base_model', 'weights', 'third_party_testing', 'safety_areas', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates'];
+  const ORDER = ['tier', 'type', 'kind', 'provider', 'agents', 'relationship', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'base_model', 'weights', 'third_party_testing', 'safety_areas', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
   const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);
@@ -347,10 +378,11 @@ function saturationOf(scores) {
   const nText = r => r.n == null ? '?' : r.n + (r.n_unit ? ' ' + r.n_unit : '');
   const spreadText = r => r.spread ? (SPREAD[r.spread.type] || r.spread.type) + ' ' + r.spread.low + ' to ' + r.spread.high : r.spread_note || '';
   const sourceLink = r => {
-    const link = el('a', r.source.name || 'Source');
-    link.href = r.source.url;
+    const src = r.source || {};
+    const link = el('a', src.name || 'Source');
+    if (src.url) link.href = src.url;
     const out = el('span', null, 'result-source');
-    out.append(link, ' · ' + r.locator);
+    out.append(link, ' · ' + (r.locator || ''));
     return out;
   };
   // The three best records of a metric. Better or worse decides the order. Without a direction, the most recent dates come first.
@@ -370,7 +402,7 @@ function saturationOf(scores) {
   // One line: model, value, setting, n, spread, role and source. The full setting is in the title.
   function resultLine(r) {
     const item = el('li');
-    item.append(el('strong', r.model.name), ' ', el('span', valueText(r), 'result-facts'));
+    item.append(el('strong', (r.model && r.model.name) || 'Unknown'), ' ', el('span', valueText(r), 'result-facts'));
     if (r.setting) {
       const setting = el('span', ' · ' + clip(r.setting, 80), 'result-facts');
       setting.title = r.setting;
@@ -396,9 +428,15 @@ function saturationOf(scores) {
   }
 
   function resultsSection(scores) {
-    const section = el('section', null, 'results-section');
-    const papersOf = list => new Set(list.map(r => r.source.url)).size;
-    section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    const section = el('section', null, 'entry full results-section');
+    section.id = 'entry-results';
+    section.setAttribute('aria-labelledby', 'results-heading');
+    const papersOf = list => new Set(list.map(r => r && r.source && r.source.url).filter(Boolean)).size;
+    const head = el('div', null, 'entry-head');
+    const heading = el('h2', 'Results');
+    heading.id = 'results-heading';
+    head.append(heading, el('span', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    section.append(head);
     const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
     const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
     warn.append(warnLink);
@@ -710,8 +748,6 @@ function saturationOf(scores) {
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
-    // Per-model results, from catalogs/_results/<catalog>/<id>.json.
-    if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
     // GB 188 mock: entries with no sample data in community-mock.json show nothing.
@@ -804,7 +840,10 @@ function saturationOf(scores) {
     $('status').remove();
     $('back').href = listBack(document.referrer, location.origin, PAGE[catalog]) || PAGE[catalog];
     $('back').textContent = '← ' + spec[catalog].title;
+    const scores = results[catalog + '/' + entry.id] || [];
     $('entry').append(card(entry, true));
+    // GB 314: results sit in a separate card after the entry information card.
+    if (scores.length) $('entry').append(resultsSection(scores));
     return;
   }
   // Older links to <catalogue>.html#<id> open the entry page.
@@ -832,6 +871,7 @@ function saturationOf(scores) {
   const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
   const matchesText = e => !textTokens.length || textScore(e) > 0;
 
+  const folded = new Set();
   function renderControls() {
     const box = $('dynamic-filters');
     const focused = box.contains(document.activeElement) ? [document.activeElement.name, document.activeElement.value] : null;
@@ -840,14 +880,28 @@ function saturationOf(scores) {
     box.replaceChildren();
     for (const name of shownFilters) {
       const filter = FILTERS[name];
-      const options = filter.options();
+      let options = filter.options();
       if (options.length < 3 && !(filter.allNames && filter.allNames().length > 1)) continue; // "All" plus one value: nothing to filter
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
+      // GB 312: hide an option with a count of 0 (after the other filters). The chosen option stays, so it can be cleared.
+      const pool = all.filter(e => matches(e, filter.key));
+      const countOf = value => pool.filter(e => !value || filter.test(e, value)).length;
+      options = visibleOptions(options, state[filter.key], countOf);
+      if (options.length < 2 && !(filter.allNames && filter.allNames().length > 1)) continue;
       const section = el('section', null, 'facet');
       // Not a heading: a heading before the page h1 breaks the heading order.
-      const title = el('div', filter.title + ' ', 'facet-title');
+      const title = el('div', null, 'facet-title');
       title.id = 'facet-' + filter.key;
       section.setAttribute('aria-labelledby', title.id);
+      // GB 312: the arrow button folds the group. A folded group shows its chosen option beside the name.
+      const fold = el('button', filter.title, 'facet-fold');
+      fold.type = 'button';
+      fold.setAttribute('aria-expanded', String(!folded.has(filter.key)));
+      fold.onclick = () => { if (!folded.delete(filter.key)) folded.add(filter.key); render(); };
+      title.append(fold, ' ');
+      const chosen = options.find(([value]) => value && value === state[filter.key]);
+      if (chosen && folded.has(filter.key)) title.append(el('span', chosen[1], 'facet-sel'), ' ');
+      section.classList.toggle('folded', folded.has(filter.key));
       if (filter.note) {
         const tip = typeof filter.note === 'string' ? filter.note : filter.note[0];
         const note = el('span', '?', 'info');
@@ -858,7 +912,6 @@ function saturationOf(scores) {
         title.append(note);
       }
       section.append(title);
-      const pool = all.filter(e => matches(e, filter.key));
       const makeChip = ([value, text, icon]) => {
         const chip = el('label', null, 'chip ' + filter.cls);
         const input = el('input');
@@ -872,7 +925,7 @@ function saturationOf(scores) {
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);
         const txt = el('span', text + ' ', 'txt');
-        txt.append(el('i', pool.filter(e => !value || filter.test(e, value)).length.toLocaleString('en-AU'), 'n'));
+        txt.append(el('i', countOf(value).toLocaleString('en-AU'), 'n'));
         chip.append(input, ico, txt);
         if (filter.key === 'kind' && value) chip.title = spec[catalog].kinds[value] || '';
         return chip;

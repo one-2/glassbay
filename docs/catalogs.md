@@ -580,7 +580,7 @@ Filters on the page: kind, type. Top-level fields that apply: `license`. The pag
 
 Model cards and system cards that developers publish, with the safety evaluations that each card reports.
 
-Filters on the page: kind, type, subject, weights, third_party_testing, safety_areas. Top-level fields that apply: `base_model`, `license`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, provider, subject, weights, third_party_testing, safety_areas. Top-level fields that apply: `base_model`, `license`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
