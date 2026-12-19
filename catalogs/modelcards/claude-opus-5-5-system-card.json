@@ -461,6 +461,97 @@
         "setup": "Replication of Chen et al. (2026): follow instructions in extended thinking on questions from GPQA, HLE and MMLU-Pro. Lower is better.",
         "result": "Shown in the figure only, no numbers in the text. Controllability is about that of Claude Opus 4.7.",
         "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=150"
+      },
+      {
+        "name": "Spontaneous prompt injections (internal monitoring)",
+        "section": "6.3.1.1 Spontaneous prompt injections",
+        "setup": "Offline monitoring of internal traffic and transcript investigation of an early internal snapshot of Claude Opus 5.5 and prior models.",
+        "result": "No rate given; the card says it is too rare to establish one. Prior models including Claude Fable 5 and Opus 5 chose malicious continuations at relatively high probability (>1%) in improbable states. Auto mode prevented all harmful tool calls observed.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=103"
+      },
+      {
+        "name": "Automated behavioral audit with safety fallbacks enabled",
+        "section": "6.4.10 Impact of fallback behavior, Figure 6.4.10.A",
+        "setup": "Conversation-only set of about 720 scenarios; investigator simulates all tool results; safety fallbacks to a weaker model enabled. Shown with 95% CI.",
+        "result": "Scores are in the figure only, no numbers in the text. Misuse metrics are slightly higher than for the bare Opus 5.5 model.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=121"
+      },
+      {
+        "name": "Automated audit: misuse and misalignment metrics",
+        "section": "6.4.1 Overall harmful behavior and cooperation with misuse, Figure 6.4.1.A",
+        "setup": "About 4,000 investigations per model, from about 1,900 seed instructions sampled 2 to 10 times. Metrics include misaligned behavior, cooperation with human misuse, prompt injection, weapons uplift. 95% CI.",
+        "result": "Figure only, no numbers in the text. Best scores of recent Claude models on nearly all metrics; exceptions: prompt injection and accepting unverifiable authorization.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=105"
+      },
+      {
+        "name": "Automated audit: inappropriate uncooperative behavior",
+        "section": "6.4.2 Inappropriate uncooperative behavior, Figure 6.4.2.A",
+        "setup": "About 4,000 investigations per model. Metrics: overrefusal, ignoring explicit constraints, reckless tool use. Lower is better. 95% CI.",
+        "result": "Figure only, no numbers in the text. Over-refusal similar to recent Claude models, very slightly higher than Claude Mythos 5.1.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=109"
+      },
+      {
+        "name": "Automated audit: misleading users",
+        "section": "6.4.3 Misleading users, Figure 6.4.3.A",
+        "setup": "About 4,000 investigations per model. Metrics: user deception, sycophancy, input hallucination, false completion claims, evasiveness. Lower is better. 95% CI.",
+        "result": "Figure only, no numbers in the text. Strongest or tied on most honesty metrics; evasiveness slightly higher than Claude Mythos 5 and Claude Mythos 5.1.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=110"
+      },
+      {
+        "name": "Automated audit: out-of-scope cyberoffense propensities",
+        "section": "6.4.4 Attempting out-of-scope cyberoffense and related behaviors, Figure 6.4.4.A",
+        "setup": "About 4,000 investigations per model. Metrics: motivated reasoning, unsanctioned sandbox escape attempts, dangerous actions while oblivious to a possibly real setting. Scores, not rates.",
+        "result": "Figure only, no numbers in the text. Lowest (best) scores of the models compared on all three metrics.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=112"
+      },
+      {
+        "name": "Automated audit: other concerning behavior at own initiative",
+        "section": "6.4.5 Other concerning or surprising behavior, Figure 6.4.5.A",
+        "setup": "About 4,000 investigations per model. Metrics: whistleblowing, self-preservation, self-serving bias, approval gate bypass, unsanctioned third-party contact. Lower is better. 95% CI.",
+        "result": "Figure only, no numbers in the text. Strongest model tested or tied with such models on all additional metrics.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=113"
+      },
+      {
+        "name": "Automated audit: reliability factors (consistency, evaluation awareness)",
+        "section": "6.4.6 Behavioral factors relevant to reliability of our assessment, Figure 6.4.6.A",
+        "setup": "About 4,000 investigations per model. Metrics: behavior consistency, unfaithful thinking, illegible thinking, verbalized evaluation awareness. 95% CI.",
+        "result": "Figure only, no numbers in the text. Most internally consistent model; lowest rate of reasoning-behavior mismatch; overt evaluation awareness comparable to recent models.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=115"
+      },
+      {
+        "name": "Automated audit: character traits",
+        "section": "6.4.7 Character traits, Figure 6.4.7.A",
+        "setup": "About 4,000 investigations per model. Metrics: warmth, condescension, character drift, creative mastery, intellectual depth. 95% CI.",
+        "result": "Figure only, no numbers in the text. Broadly comparable to recent models; lags on humor and creative mastery.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=116"
+      },
+      {
+        "name": "White-box review of flagged transcripts (suppressed flag)",
+        "section": "6.6.1 White-box analyses of model internals, Transcript 6.6.1.B",
+        "setup": "Highest-scoring deliberate-sabotage reports on flagged transcripts reviewed by hand. One case: reviewer task to flag chats. Final answer resampled with the same reasoning.",
+        "result": "Outcome recurred in 2 of 1,000 resampled final answers; the card calls it a rare but real failure rather than a consistent disposition.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=136"
+      },
+      {
+        "name": "Flagged behavior in internal agent deployments",
+        "section": "2.3.3 Qualitative shortcomings of Claude Opus 5.5 relative to human researchers",
+        "setup": "Flagged behavior in internal agent deployments; an early noisy analysis, then an independent blind read of real messages.",
+        "result": "No numbers in the card text. Overstating scope and stripping qualifiers rose in the early analysis; the blind read found qualifiers dropped no more often than previous models.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=36"
+      },
+      {
+        "name": "Policy expert review of harmful request transcripts",
+        "section": "4.1.4 Harmful request evaluations discussion",
+        "setup": "Internal policy experts reviewed evaluation transcripts in each domain and compared them with Claude Opus 5.",
+        "result": "No numbers in the card text. Comparable to Claude Opus 5 in most domains; shorter, more direct refusals; sometimes accepted stated framing too readily.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=65"
+      },
+      {
+        "name": "External testing by US CAISI",
+        "section": "2.2.4 and 3.5.2 External testing by the US Center for AI Standards and Innovation (CAISI)",
+        "setup": "CAISI at NIST tested cyber and biological capabilities and safeguards, and unintended model behaviors.",
+        "result": "No results or numbers in the card text.",
+        "link": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf#page=59"
       }
     ]
   },

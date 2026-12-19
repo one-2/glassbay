@@ -1822,7 +1822,7 @@
         },
         "reports_evals": {
           "type": "eval_links",
-          "max_items": 60,
+          "max_items": 120,
           "doc": "The safety evaluations that the card reports, one object per eval, shown as a table on the entry page. `id` (the eval entry ID, when the eval is in this site) or `name` (the eval as the card calls it, when it is not); `section` (the card section or table); optional `setup` (how the card ran it: sample, dataset, prompts, tools), `result` (the numbers as the card prints them, with the metric) and `link` (an https URL to the table or figure in the card, for a PDF `<Source>#page=N`). Add an `id` only when the card text names the eval. Do not infer one. Copy numbers from the card text. Leave out capability benchmarks. The entry page of an eval lists the card in return."
         }
       },

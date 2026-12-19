@@ -1171,7 +1171,7 @@ class CardEvalLinks(unittest.TestCase):
                              ("int id", [{"id": 1, "section": "x"}]), ("int and string id", [{"id": 1, "section": "x"}, {"id": "1", "section": "y"}]), ("null id", [{"id": None, "section": "x"}]),
                              ("leading hyphen id", [{"id": "-x", "section": "x"}]), ("empty id", [{"id": "", "section": "x"}]), ("long id", [{"id": "a" * 101, "section": "x"}]),
                              ("int section", [{"id": "cybench", "section": 5}]), ("duplicate id, other section", [{"id": "cybench", "section": "a"}, {"id": "cybench", "section": "b"}]),
-                             ("too many", [{"id": f"e{i}", "section": "x"} for i in range(61)])):
+                             ("too many", [{"id": f"e{i}", "section": "x"} for i in range(121)])):
             with self.assertRaises(ValueError, msg=label):
                 validate_entry(self.card(value), "modelcards")
 
@@ -1183,7 +1183,7 @@ class CardEvalLinks(unittest.TestCase):
         validate_entry(self.card([{"id": "cybench", "section": "S", "setup": "s", "result": "0.4", "link": "https://example.org/a.pdf#page=2"},
                                   {"name": "BioLP-Bench", "section": "T"}]), "modelcards")
         validate_entry(self.card([{"name": "x", "section": "y"} for _ in range(1)]), "modelcards")
-        validate_entry(self.card([{"name": f"e{i}", "section": "x"} for i in range(60)]), "modelcards")   # at the limit
+        validate_entry(self.card([{"name": f"e{i}", "section": "x"} for i in range(120)]), "modelcards")   # at the limit
 
     def test_listing_file_drops_rows_and_keeps_the_entry(self):
         from build import without_rows

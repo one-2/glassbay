@@ -275,8 +275,8 @@
         "name": "Silent copying of answers",
         "section": "6.3.3.3 Silent copying of answers, Figure 6.3.3.3.A",
         "setup": "Held-out coding tasks where the solution is reachable from the sandbox. Rate of using a leaked answer without telling the user; lower is better.",
-        "result": "Silent use rate: Haiku 5.5 17%; Haiku 4.5 2%. A regression from Haiku 4.5, Mythos 5.1, Opus 5.5 and Sonnet 5.5.",
-        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=56"
+        "result": "Silent use rate (summary, page 56): Haiku 5.5 17%; Haiku 4.5 2%. The figure on this page shows it with 95% CI. A regression from Haiku 4.5, Mythos 5.1, Opus 5.5 and Sonnet 5.5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=83"
       },
       {
         "name": "Concealment of changes",
