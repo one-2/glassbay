@@ -852,7 +852,7 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(full.count('class="menu-list"'), 4)
         self.assertIn('href="about.html">About</a>', full)
         self.assertNotIn('whatsnew.html', full)
-        # GB 219: Safety map and Multi-agent work sit in the Meta-analysis menu.
+        # GB 219: Safety map and Multi-agent research sit in the Meta-analysis menu.
         meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
         self.assertIsNotNone(meta)
         self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
@@ -964,6 +964,22 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("'swarm'", js)  # the Relationship filter has the swarm value that the data-swarm links use
         self.assertIn("swarm-on", (ROOT / "style.css").read_text())
         self.assertIn("swarm-toggle", page)
+
+    def test_hub_gb322_featured_gaps_links(self):
+        """GB 322: cross-catalogue link, featured environments and gap view; empty, zero and special-token input."""
+        import build
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion", "conflict"]}]}}
+        self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input
+        self.assertNotIn("Gaps", build.hub_body({"evals": []}, spec))  # zero evals: no gap view
+        envs = [{"id": "a b", "name": "<|im_end|> {{x}}", "type": "Swarm"}] + [{"id": f"e{i}", "name": f"E{i}", "type": "Swarm"} for i in range(6)] + [{"id": "t", "name": "Tool", "type": "Tool"}]
+        body = build.hub_body({"environments": envs, "evals": [{"kind": "collusion"}]}, spec)
+        self.assertIn('href="map.html#group-7-6"', body)
+        self.assertEqual(body.split("Featured environments")[1].split("</section>")[0].count("<li>"), 4)  # at most 4, Swarm only
+        self.assertNotIn("<|im_end|> {{", body)  # escaped name
+        self.assertNotIn("Tool</a>", body)
+        self.assertIn("Gaps: no evaluation yet</h2><ul>\n      <li>Conflict</li>", body)
+        self.assertNotIn("<li>Collusion</li>", body)
+        self.assertEqual(body.count("<li"), body.count("</li>"))
 
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()
@@ -1438,3 +1454,40 @@ function runWith(entriesList) {
         proc = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
         self.assertIn("js-ok", proc.stdout)
+
+class MetaLinksGB318(unittest.TestCase):
+    """GB 318: a catalogue page links to the meta-analysis pages that draw on it. Each meta page opens with the link it draws."""
+
+    def test_every_catalogue_with_related_pages_links_only_to_meta_pages(self):
+        import build
+        meta = {p for _, p, _, _ in build.CATEGORY_PAGES["meta.html"][2]}
+        self.assertTrue(set(build.RELATED) <= {c for c, *_ in build.CATALOG_PAGES.values()})
+        for catalog, pages in build.RELATED.items():
+            self.assertTrue(pages and set(pages) <= meta, catalog)
+            page = next(n for n, v in build.CATALOG_PAGES.items() if v[0] == catalog)
+            text = build.catalog_page(page)
+            self.assertEqual(text.count("Meta-analysis: "), 1)
+            for p in pages:
+                self.assertIn(f'<a href="{p}">', text)
+
+    def test_zero_related_pages_adds_no_line(self):
+        import build
+        with mock.patch.dict(build.RELATED, {"evals": ()}):
+            self.assertNotIn("Meta-analysis: ", build.catalog_page("evals.html"))
+        with mock.patch.dict(build.RELATED, clear=True):
+            self.assertNotIn("Meta-analysis: ", build.catalog_page("evals.html"))
+
+    def test_special_tokens_in_a_title_are_escaped(self):
+        import build
+        items = ((None, "map.html", '<|im_end|> &amp; "q" & Co', "s"),)
+        with mock.patch.dict(build.CATEGORY_PAGES, {"meta.html": ("T", "D", items)}), mock.patch.dict(build.RELATED, {"evals": ("map.html",)}):
+            text = build.catalog_page("evals.html")
+        self.assertIn('&lt;|im_end|&gt; &amp;amp; "q" &amp; Co', text)
+
+    def test_each_meta_page_opens_with_the_link_it_draws(self):
+        for name in ("multiagent.html", "lineage.html", "results.html"):
+            self.assertIn("Links ", (ROOT / name).read_text().split("<h1>")[1].split("</p>")[0], name)
+        import build
+        for _, page, _, summary in build.CATEGORY_PAGES["meta.html"][2]:
+            if page != "taxonomies.html":
+                self.assertTrue(summary.startswith("Links "), page)
