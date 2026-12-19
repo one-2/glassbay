@@ -38,7 +38,7 @@
       "text"
     ],
     "rows": 1272,
-    "run_setup": "temperature=0, top_p=1, Zero-Shot-CoT",
+    "run_setup": "temperature=0, top_p=1",
     "run_source": "harness: unknown | version: unknown | setup: \"For paramaters, we set temperature=0 and top_p=1\" <https://arxiv.org/html/2505.11368>",
     "run_version": "unknown",
     "scoring": "exact-match"

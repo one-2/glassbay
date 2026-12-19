@@ -26,7 +26,7 @@
       "audio"
     ],
     "rows": 4319,
-    "run_setup": "open-source ALMs: Qwen2-Audio-7B-Instruct, Audio-Flamingo-3, Qwen2.5-Omni-7B; closed: GPT-4o-Mini-Audio-Preview, Gemini-2.5-Flash",
+    "run_setup": "open-source ALMs: Qwen2-Audio-7B-Instruct, Audio-Flamingo-3, Qwen2.5-Omni-7B",
     "run_source": "harness: unknown | version: unknown | setup: \"The open-source models comprise Qwen2-Audio-7B-Instruct ( Chu et al., 2024 ) , Audio-Flamingo-3 ( Goel et al., 2025 ) , and Qwen2.5-Omni-7B\" <https://arxiv.org/html/2601.23149>",
     "run_version": "unknown",
     "scoring": "exact-match",

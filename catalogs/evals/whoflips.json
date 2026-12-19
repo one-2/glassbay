@@ -40,7 +40,7 @@
       "text"
     ],
     "rows": 203148,
-    "run_setup": "temperature 0, reasoning modes disabled; open models via vLLM, closed via API",
+    "run_setup": "temperature 0, reasoning modes disabled",
     "run_source": "harness: unknown | version: unknown | setup: \"run all models at temperature 0 with reasoning modes disabled for comparability\" <https://arxiv.org/html/2606.16011>",
     "run_version": "unknown",
     "scoring": "exact-match"

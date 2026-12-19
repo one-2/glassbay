@@ -21,7 +21,7 @@
     "modalities": [
       "text"
     ],
-    "run_setup": "full dataset; default epochs 3 (cross-domain, sycophancy), 1 (beneficial memory)",
+    "run_setup": "default epochs 3 (cross-domain, sycophancy), 1 (beneficial memory)",
     "run_source": "harness: \"Use Inspect's `--epochs N` runner option to override the count\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/persistbench/README.md> | version: \"Results use version 2-A.\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/persistbench> | setup: \"with default epochs (3 for cross-domain/sycophancy, 1 for beneficial memory)\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/persistbench>",
     "run_version": "2-A",
     "scoring": "model-graded"

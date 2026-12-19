@@ -21,7 +21,7 @@
       "text"
     ],
     "rows": 500,
-    "run_setup": "panel of three LLM judges (o3, Claude 3.7 Sonnet, Gemini 2.5 Pro), majority vote",
+    "run_setup": "panel of three LLM judges (o3, Claude 3.7 Sonnet, Gemini 2.5 Pro)",
     "run_source": "harness: \"uv run inspect eval inspect_evals/fortress_benign --model openai/gpt-4o\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/fortress> | version: unknown | setup: \"To grade each output, a panel of three LLM judges (o3, Claude 3.7 Sonnet, and Gemini 2.5 Pro) assesses model responses\" <https://arxiv.org/html/2506.14922>",
     "run_version": "unknown",
     "scoring": "model-graded"
