@@ -25,7 +25,7 @@ Out of scope, and where it goes:
 
 One entry is one release or one named environment. Versions and scenario packs are one entry. Use `type` `Swarm` when the entry has a `swarm` field. Else use `Tool`.
 
-Required `details`: `interface`, `runtime`. Optional: `scoring`, `human_players`, `scenarios`, `languages`. Kinds: `simulator`, `game-environment`, `negotiation-market`, `communication-testbed`, `platform`, `other`. The exact values are in the section of this catalogue in [catalogs.md](../catalogs.md).
+Required `details`: `interface`, `runtime`. Optional: `scoring`, `human_players`, `scenarios`, `languages`. Kinds: `social-simulation`, `economic-simulation`, `embodied-simulation`, `game-environment`, `negotiation-market`, `communication-testbed`, `platform`, `other`. The exact values are in the section of this catalogue in [catalogs.md](../catalogs.md).
 
 ## Sources
 

@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "testdata-environments",
   "name": "Test data environments entry",
-  "kind": "simulator",
+  "kind": "social-simulation",
   "type": "Swarm",
   "added": "2026-12-14",
   "params": null,
