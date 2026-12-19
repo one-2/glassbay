@@ -507,7 +507,7 @@ function visibleOptions(options, chosen, countOf) {
     const all = el('details', null, 'all-results');
     all.append(el('summary', 'Show all ' + scores.length + ' results'));
     all.addEventListener('toggle', () => {
-      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => ResultsViewer.mount(all, scores)); }
+      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => { ResultsViewer.mount(all, scores); const card = el('section', null, 'rv-detail'); card.append(el('h3', 'Across sources'), ...ResultsViewer.meta(scores).map(t => el('p', t))); all.append(card); }); }
     });
     section.append(all);
   }
