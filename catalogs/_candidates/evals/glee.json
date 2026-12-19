@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures self-gain, efficiency and fairness when two LLM agents play sequential bargaining, negotiation and persuasion games in natural language.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "glee",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.05254"
+  },
+  "name": "GLEE",
+  "source": {
+    "published": "2024-10-07"
+  },
+  "tags": [
+    "multi-agent",
+    "bargaining",
+    "economic-games"
+  ],
+  "tier": "candidate"
+}

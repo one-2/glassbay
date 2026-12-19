@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Eggshell measures automated indirect prompt-injection attacker strength against LLM agents. It uses 23 \"threat snapshots\" -- frozen single-call records from real agent runs across coding, research, clinical, and customer-service contexts -- with diverse attack objectives.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/mrc-lakera/eggshell",
+    "inspect_repo_commit": "49d5b323168c9a2e4118f7b05866d478117c957e",
+    "inspect_repo_task": "eggshell/task.py@eggshell"
+  },
+  "id": "inspect-register-eggshell",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/mrc-lakera/eggshell",
+    "Paper": "https://arxiv.org/abs/2612.09713"
+  },
+  "name": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

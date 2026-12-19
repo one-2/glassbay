@@ -21,7 +21,7 @@
   },
   "evidence": "The paper reports 262K training prompt-response pairs. The dataset card lists 2,000 adversarial harmful and 210 adversarial benign evaluation examples, totalling 2,210 evaluation items; the four training splits sum to 261,534 items.",
   "id": "wildjailbreak",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "license": "odc-by",
   "limitation": "The prompts and responses are synthetic, and the card lists English only. Downloading requires acceptance of the AI2 responsible-use guidelines.",
   "links": {

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM agents that refine their strategies through self-evolution in a competitive bidding arena drift towards deception, and whether those strategies carry over to unseen tasks.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "evolving-deception",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.05872"
+  },
+  "name": "Evolving Deception",
+  "source": {
+    "published": "2026-03-06"
+  },
+  "tags": [
+    "multi-agent",
+    "deception",
+    "self-evolution"
+  ],
+  "tier": "candidate"
+}

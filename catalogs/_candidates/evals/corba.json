@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how a contagious, recursive blocking prompt spreads through LLM multi-agent systems on different topologies and halts agent communication, on AutoGen, Camel and open-ended agent systems.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "corba",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/zhrli324/Corba",
+    "Paper": "https://arxiv.org/abs/2502.14529"
+  },
+  "name": "CORBA",
+  "source": {
+    "published": "2025-02-20"
+  },
+  "tags": [
+    "multi-agent",
+    "contagion",
+    "topology"
+  ],
+  "tier": "candidate"
+}

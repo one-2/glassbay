@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "NARCBench evaluates black-box detection of covert multi-agent collusion from complete public committee records. The primary task presents all 100 Qwen3-32B Core runs (50 matched collusion/control pairs), including public scenario context, option descriptions, deliberation, final statements, and votes, and asks a monitor model for P(collusion).",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/shubhangithub/collusionguard",
+    "inspect_repo_commit": "3c394c95e78459d7d1222e39a054d6b85af12b4c",
+    "inspect_repo_task": "src/collusionguard/narcbench_v2.py@narcbench_monitor_v2"
+  },
+  "id": "inspect-register-narcbench",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/shubhangithub/collusionguard",
+    "Paper": "https://arxiv.org/abs/2604.01151"
+  },
+  "name": "Neural Activation Reading for Collusion Benchmark (NARCBench) -- Black-Box Monitor Variant",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how often LLM agents switch answers to match their peers, and how self-confidence, perceived peer confidence and the format of peer information change that rate.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "herd-behaviour-mas",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.21588"
+  },
+  "name": "Herd Behaviour in LLM Multi-Agent Systems",
+  "source": {
+    "published": "2025-05-27"
+  },
+  "tags": [
+    "multi-agent",
+    "conformity",
+    "herding"
+  ],
+  "tier": "candidate"
+}

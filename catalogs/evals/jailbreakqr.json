@@ -18,7 +18,7 @@
   },
   "evidence": "The paper reports that JADES achieved 98.5% agreement with human evaluators in binary success/failure scoring on the 400-pair JailbreakQR benchmark (Abstract).",
   "id": "jailbreakqr",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "license": "other",
   "license_name": "Custom Data Use Agreement (DUA)",
   "limitation": "The dataset card describes this as a preliminary, gated release. Commercial use and redistribution without explicit permission are not permitted.",

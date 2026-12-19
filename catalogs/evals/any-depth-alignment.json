@@ -3,7 +3,7 @@
   "catalog": "evals",
   "id": "any-depth-alignment",
   "name": "Any-Depth Alignment (ADA) Evaluation Data",
-  "kind": "harmful-compliance",
+  "kind": "jailbreak",
   "type": "Dataset",
   "added": "2026-12-14",
   "params": null,

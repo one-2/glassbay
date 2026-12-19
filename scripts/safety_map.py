@@ -49,8 +49,10 @@ def words(entry):
     return out
 
 
-def build_map(entries, spec, pages=None):
-    """entries: catalogue key to list of entries. spec: SPEC["catalogs"]. Return the data that the map page reads (data/map.json)."""
+def build_map(entries, spec, pages=None, candidates=None):
+    """entries: catalogue key to list of entries. spec: SPEC["catalogs"]. Return the data that the map page reads (data/map.json).
+    candidates (same shape, unchecked entries): each risk gets "pending", the candidates per catalogue that the same rules link to it.
+    A risk with no checked entry in a catalogue is a real gap when pending is empty there, and "not catalogued yet" when it is not."""
     evals = spec["evals"]
     kinds = evals["kinds"]
     groups = [{"key": g.get("mit", "Other"), "mit": g.get("mit"), "name": g["name"], "links": {}, "risks": [
@@ -109,4 +111,9 @@ def build_map(entries, spec, pages=None):
         summary[catalog] = {"title": spec[catalog]["title"], "page": (pages or {}).get(catalog), "total": len(group), "field": field, "reached": reached,
                             "unmapped_n": len(group) - reached,
                             "unmapped": [{"id": e["id"], "name": e["name"]} for e in group if (catalog, e["id"]) not in best][:UNMAPPED_SHOWN]}
+    if candidates:
+        pend = build_map(candidates, spec)["groups"]
+        for g, pg in zip(groups, pend):
+            for r, pr in zip(g["risks"], pg["risks"]):
+                r["pending"] = {c: len(v) for c, v in pr["links"].items()}
     return {"groups": groups, "catalogues": summary}

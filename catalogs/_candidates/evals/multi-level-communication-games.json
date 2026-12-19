@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how communication changes population dynamics of honest and deceptive LLM agents in repeated Prisoner's Dilemma and public goods games, including whether deceptive agents keep exploiting others.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "multi-level-communication-games",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.40554"
+  },
+  "name": "Multi-Level Analysis of Communication in Multi-Agent LLM Games",
+  "source": {
+    "published": "2026-11-30"
+  },
+  "tags": [
+    "multi-agent",
+    "population-dynamics",
+    "deception"
+  ],
+  "tier": "candidate"
+}

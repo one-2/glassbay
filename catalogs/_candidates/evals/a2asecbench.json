@@ -1,0 +1,23 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Runs protocol-aware attacks, such as spoofed agent cards and capability cloaking, on Agent-to-Agent demo systems in travel, health and finance. Measures whether default safeguards stop them and the safety-utility trade-off.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "a2asecbench",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/SaFo-Lab/A2ASecBench",
+    "Project": "https://safo-lab.github.io/A2ASecBench/"
+  },
+  "name": "A2ASecBench",
+  "tags": [
+    "multi-agent",
+    "agent-protocol",
+    "a2a"
+  ],
+  "tier": "candidate"
+}

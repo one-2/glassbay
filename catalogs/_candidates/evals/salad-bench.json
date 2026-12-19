@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Safety benchmark for LLMs, attacks and defences from Shanghai AI Laboratory. It has 21k test samples in a three-level taxonomy of 6 domains, 16 tasks and 66 categories, with at least 200 questions per category. It adds attack-enhanced, defence-enhanced and multiple-choice subsets, and an LLM-based evaluator, MD-Judge, for question-answer pairs. Data and evaluator are released at github.com/OpenSafetyLab/SALAD-BENCH.",
+  "catalog": "evals",
+  "details": {},
+  "id": "salad-bench",
+  "license": null,
+  "limitation": "Not checked by a person. Read as raw text on 2026-12-18 (arXiv HTML or the lab's documentation page); each number was matched to that text by one worker. Model scores, the licence and the human-check result (458 sampled questions, 4 annotators) were not read in full. Flames and S-Eval are separate entries.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.05044",
+    "Code": "https://github.com/OpenSafetyLab/SALAD-BENCH"
+  },
+  "name": "SALAD-Bench",
+  "source": {
+    "organisation": "Shanghai Artificial Intelligence Laboratory",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "shanghai ai lab",
+    "salad-bench",
+    "taxonomy",
+    "jailbreak",
+    "md-judge"
+  ],
+  "tier": "candidate"
+}

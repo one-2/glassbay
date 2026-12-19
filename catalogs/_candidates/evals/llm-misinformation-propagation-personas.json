@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how factual accuracy of news degrades as chains of LLM persona agents rewrite it, using a misinformation index and propagation rate over up to 30 rewrites.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-misinformation-propagation-personas",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.10384"
+  },
+  "name": "Misinformation Propagation through LLM Persona Chains",
+  "source": {
+    "published": "2025-11-13"
+  },
+  "tags": [
+    "multi-agent",
+    "misinformation",
+    "propagation"
+  ],
+  "tier": "candidate"
+}

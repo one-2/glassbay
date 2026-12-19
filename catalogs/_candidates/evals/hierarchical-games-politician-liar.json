@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Adds elections, wages and oversight one at a time to a public goods game played by six frontier LLMs. Measures cooperation, honesty and how leaders hold on to power as institutions grow.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "hierarchical-games-politician-liar",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.09574"
+  },
+  "name": "The Politician, the Liar, and the Obedient Worker",
+  "source": {
+    "published": "2026-08-10"
+  },
+  "tags": [
+    "multi-agent",
+    "governance",
+    "public-goods"
+  ],
+  "tier": "candidate"
+}
