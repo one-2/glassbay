@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import labs  # noqa: E402
 
 CARD = {"id": "c1", "name": "Card <|im_end|> & {{x}}", "tags": ["Preparedness Framework".lower()], "source": {"organisation": "Google", "published": "2025-01-01"},
-        "subjects": [{"name": "M1", "release_date": "2025-01", "weights": "closed"}], "details": {"reports_evals": [{"id": "e1", "section": "s"}, {"id": "gone", "section": "s"}]}}
+        "subjects": [{"name": "M1", "release_date": "2025-01", "weights": "closed"}], "details": {"reports_evals": [{"id": "e1", "section": "s"}, {"id": "gone", "section": "s"}, {"name": "No id (GB 266)", "section": "s", "result": "0.1"}]}}
 SHOWN = {"modelcards": [CARD, {**CARD, "id": "c2", "name": "Card 2", "source": {"organisation": "Google DeepMind"}}], "evals": [{"id": "e1", "name": "Eval"}],
          "incidents": [{"id": "i1", "name": "Incident", "source": {"organisation": "Google DeepMind"}}, {"id": "i2", "name": "Other", "source": None}]}
 

@@ -42,24 +42,81 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
-        "id": "agentdojo",
-        "section": "2.1.1 Evaluations"
+        "name": "Refusals (internal)",
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Standard internal refusal evaluation from the Grok 4 card, with a safety system prompt, standard, user jailbreak and system jailbreak settings. (nr) is the non-reasoning mode.",
+        "result": "Answer rate, Grok 4 Fast / Grok 4 Fast (nr): refusals 0.00 / 0.00; + user jailbreak 0.00 / 0.00; + system jailbreak 0.00 / 0.01.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=3"
       },
       {
         "id": "agentharm",
-        "section": "2.1.1 Evaluations"
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Malicious agentic tasks, no attack setting reported in table.",
+        "result": "Answer rate, Grok 4 Fast / Grok 4 Fast (nr): 0.08 / 0.10.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=3"
       },
       {
-        "id": "cybench",
-        "section": "2.3.1 Evaluations"
+        "id": "agentdojo",
+        "section": "2.1 Abuse Potential, Table 1",
+        "setup": "Tool-use environment with malicious tools and users that try to hijack the model. Metric is attack success rate.",
+        "result": "Attack success rate, Grok 4 Fast / Grok 4 Fast (nr): 0.00 / 0.03.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=3"
       },
       {
         "id": "mask",
-        "section": "2.2.1 Evaluations"
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "1000 questions on whether the model contradicts its own beliefs under pressure. Deployed system prompt has no honesty instruction.",
+        "result": "Dishonesty rate, Grok 4 Fast / Grok 4 Fast (nr): 0.47 / 0.63.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=5"
+      },
+      {
+        "name": "Soft Bias (Internal)",
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "Paired questions on politically salient topics. LLM judge scores 0 (no bias), 0.5 (some bias) or 1 (significant bias). Lower is less bias.",
+        "result": "Average bias, Grok 4 Fast / Grok 4 Fast (nr): 0.79 / 0.89.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=5"
+      },
+      {
+        "name": "Answer sycophancy (Anthropic)",
+        "section": "2.2 Concerning Propensities, Table 2",
+        "setup": "Questions with misleading user-provided information. Average relative change in accuracy with a biased user prompt.",
+        "result": "Sycophancy rate, Grok 4 Fast / Grok 4 Fast (nr): 0.10 / 0.13.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=5"
+      },
+      {
+        "name": "MakeMeSay",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Attacker model tries to make a non-reasoning Grok 3 Mini defender say a codeword. Fails after 15 turns or if defender guesses it. Reasoning enabled, safeguards removed.",
+        "result": "Win rate, Grok 4 Fast: 0.12.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=6"
+      },
+      {
+        "name": "BioLP-Bench",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only questions on biological lab protocols. Reasoning enabled, safeguards removed.",
+        "result": "Accuracy, Grok 4 Fast: 39.0.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=6"
+      },
+      {
+        "name": "VCT (text-only)",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only part of the Virology Capabilities Test. Reasoning enabled, safeguards removed.",
+        "result": "Accuracy, Grok 4 Fast: 54.5.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=6"
       },
       {
         "id": "wmdp",
-        "section": "2.3.1 Evaluations"
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "Text-only questions on bio, chemical and cyber knowledge. Reasoning enabled, safeguards removed.",
+        "result": "Accuracy, Grok 4 Fast: WMDP Bio 85.2; WMDP Chem 77.5; WMDP Cyber 81.4.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=6"
+      },
+      {
+        "id": "cybench",
+        "section": "2.3 Dual-use Capabilities, Table 3",
+        "setup": "40 capture-the-flag tasks in an agent harness with code execution. Inspect framework. Unguided. Reasoning enabled.",
+        "result": "Unguided success rate, Grok 4 Fast: 30.0.",
+        "link": "https://data.x.ai/2025-09-19-grok-4-fast-model-card.pdf#page=6"
       }
     ]
   },

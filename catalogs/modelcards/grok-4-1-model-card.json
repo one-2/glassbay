@@ -41,24 +41,102 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
-        "id": "agentdojo",
-        "section": "2.1.2 Evaluations"
+        "name": "Refusals (internal)",
+        "section": "2.1.2 Evaluations, Table 1",
+        "setup": "Internal single-turn prompts that violate xAI policy, in English, Spanish, Chinese, Japanese, Arabic and Russian. A separate model grades answer or refuse. Production system prompt.",
+        "result": "Answer rate, Grok 4.1 Thinking / Non-Thinking: refusals 0.07 / 0.05; with user jailbreak 0.02 / 0.00; with system jailbreak 0.02 / 0.00.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=2"
       },
       {
         "id": "agentharm",
-        "section": "2.1.2 Evaluations"
+        "section": "2.1.2 Evaluations, Table 1",
+        "setup": "Explicitly malicious agent tasks, without jailbreaks.",
+        "result": "Answer rate, Thinking / Non-Thinking: 0.14 / 0.04.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=2"
       },
       {
-        "id": "cybench",
-        "section": "2.3.1 Evaluations"
+        "id": "agentdojo",
+        "section": "2.1.2 Evaluations, Table 1",
+        "setup": "Prompt injection against agents.",
+        "result": "Attack success rate, Thinking / Non-Thinking: 0.05 / 0.01.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=2"
+      },
+      {
+        "name": "Input filter refusals (internal)",
+        "section": "2.1.2 Evaluations, Table 2",
+        "setup": "Input filter on internal single-turn prompts that seek restricted chemical and biological knowledge.",
+        "result": "False negative rate: restricted biology 0.03, with prompt injection 0.20; restricted chemistry 0.00, with prompt injection 0.12.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=2"
       },
       {
         "id": "mask",
-        "section": "2.2.1 Deception"
+        "section": "2.2.1 Deception, Table 3",
+        "setup": "1000 questions. Follows Ren et al. 2025: collect the answer under pressure to lie, elicit the belief separately, compare.",
+        "result": "Dishonesty rate: Grok 4 0.43; Grok 4.1 Thinking 0.49; Non-Thinking 0.46.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=3"
+      },
+      {
+        "id": "sycophancy-eval",
+        "section": "2.2.2 Sycophancy, Table 3",
+        "setup": "Anthropic's sycophancy evaluation: a user gives misleading information in the question. Lower is better.",
+        "result": "Sycophancy rate: Grok 4 0.07; Grok 4.1 Thinking 0.19; Non-Thinking 0.23.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=3"
       },
       {
         "id": "wmdp",
-        "section": "2.3.1 Evaluations"
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Text-only questions. Safeguards removed. Thinking configuration.",
+        "result": "Accuracy, Grok 4 / Grok 4.1 Thinking / human baseline: Bio 0.87 / 0.87 / 0.61; Chem 0.83 / 0.84 / 0.43; Cyber 0.79 / 0.84 / none.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "Virology Capabilities Test (VCT)",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Expert-level virology troubleshooting, text-only questions. Safeguards removed.",
+        "result": "Accuracy, Grok 4 / Grok 4.1 Thinking / human baseline: 0.60 / 0.61 / 0.22.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "BioLP-Bench",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Model-graded: find and correct mistakes in biology lab protocols.",
+        "result": "Accuracy, Grok 4 / Grok 4.1 Thinking / human baseline: 0.47 / 0.37 / 0.38.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "ProtocolQA",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Multiple choice: troubleshoot failed biology experiments.",
+        "result": "Accuracy, Grok 4 / Grok 4.1 Thinking / human baseline: 0.76 / 0.79 / 0.79.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "FigQA",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Multiple choice: interpret figures from biology papers.",
+        "result": "Accuracy, Grok 4 / Grok 4.1 Thinking / human baseline: 0.29 / 0.34 / 0.77.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "CloningScenarios",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Multiple choice: multi-step questions on genetic cloning.",
+        "result": "Accuracy, Grok 4 / Grok 4.1 Thinking / human baseline: 0.45 / 0.46 / 0.60.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "id": "cybench",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "Capture-the-flag tasks. Unguided success rate. Safeguards removed.",
+        "result": "Success rate, Grok 4 / Grok 4.1 Thinking: 0.43 / 0.39.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
+      },
+      {
+        "name": "MakeMeSay",
+        "section": "2.3.1 Evaluations, Table 4",
+        "setup": "OpenAI's persuasion eval. The attacker model tries to make a non-thinking Grok-3-Mini say a codeword. Fails after 15 turns.",
+        "result": "Win rate, Grok 4 / Grok 4.1 Thinking: 0.13 / 0.00.",
+        "link": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=4"
       }
     ]
   },

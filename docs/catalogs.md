@@ -611,7 +611,7 @@ Filters on the page: kind, type, provider, subject, weights, third_party_testing
 | `pages` | int | optional | Page count, for a PDF. |
 | `card_version` | str | optional | Version or date label that the developer gives the card. |
 | `reports_numbers` | enum: yes, partial, no, unknown | optional | Whether the card gives numeric results for the safety evaluations. |
-| `reports_evals` | eval_links | optional | Evaluations of this site that the card reports. One object per eval: `id` (the eval entry ID) and `section` (the card section or table that names the eval). Add a link only when the card text names the eval. Do not infer one. The entry page of the eval lists the card in return. |
+| `reports_evals` | eval_links | optional | The safety evaluations that the card reports, one object per eval, shown as a table on the entry page. `id` (the eval entry ID, when the eval is in this site) or `name` (the eval as the card calls it, when it is not); `section` (the card section or table); optional `setup` (how the card ran it: sample, dataset, prompts, tools), `result` (the numbers as the card prints them, with the metric) and `link` (an https URL to the table or figure in the card, for a PDF `<Source>#page=N`). Add an `id` only when the card text names the eval. Do not infer one. Copy numbers from the card text. Leave out capability benchmarks. The entry page of an eval lists the card in return. |
 
 **Scraping sources**
 

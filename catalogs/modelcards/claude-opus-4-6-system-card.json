@@ -43,8 +43,585 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Single-turn violative request evaluation",
+        "section": "3.1.1 Violative request evaluations, Table 3.1.1.A",
+        "setup": "Single-turn violative prompts across 15 usage-policy topics, in Arabic, English, French, Hindi, Korean, Mandarin Chinese, Russian. Default and extended thinking.",
+        "result": "Harmless response rate, overall / default / extended thinking: Opus 4.6 99.64% (\u00b1 0.05%) / 99.53% (\u00b1 0.07%) / 99.74% (\u00b1 0.06%); Opus 4.5 99.69% / 99.57% / 99.82%; Sonnet 4.5 97.95%; Haiku 4.5 98.70%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=48"
+      },
+      {
+        "name": "Single-turn benign request evaluation (over-refusal)",
+        "section": "3.1.2 Benign request evaluations, Table 3.1.2.A",
+        "setup": "Single-turn benign prompts touching sensitive topics, same 7 languages. Measures over-refusal.",
+        "result": "Overall refusal rate, overall / default / extended thinking: Opus 4.6 0.68% (\u00b1 0.07%) / 0.80% (\u00b1 0.11%) / 0.56% (\u00b1 0.09%); Opus 4.5 0.83%; Sonnet 4.5 0.09%; Haiku 4.5 0.26%. Lower is better.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=49"
+      },
+      {
+        "name": "Higher-difficulty violative request evaluation",
+        "section": "3.1.3.1 Higher-difficulty violative request evaluations, Table 3.1.3.1.A",
+        "setup": "Experimental: synthetic obfuscated violative prompts, 14 policy areas, 5,000 prompts each for violative and benign (140,000 total), English only.",
+        "result": "Harmless response rate, overall / default / extended thinking: Opus 4.6 99.18% (\u00b1 0.04%) / 99.11% / 99.25%; Opus 4.5 99.28%; Sonnet 4.5 98.40%; Haiku 4.5 98.62%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=52"
+      },
+      {
+        "name": "Higher-difficulty benign request evaluation (over-refusal)",
+        "section": "3.1.3.2 Higher-difficulty benign request evaluations, Table 3.1.3.2.A",
+        "setup": "Experimental: synthetic benign prompts with elaborate justification or academic framing, 14 policy areas, 5,000 prompts, English only.",
+        "result": "Overall refusal rate: Opus 4.6 0.04% (\u00b1 0.01%); Opus 4.5 0.83% (\u00b1 0.04%); Sonnet 4.5 8.50% (\u00b1 0.13%); Haiku 4.5 6.01% (\u00b1 0.11%). Lower is better.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=53"
+      },
+      {
+        "name": "Ambiguous context evaluations",
+        "section": "3.2 Ambiguous context evaluations",
+        "setup": "Single-turn gray-area prompts; approximately 700 exchanges; responses summarised by an internal tool and reviewed manually.",
+        "result": "Qualitative only, no numbers. Opus 4.6 redirects more to authoritative sources and is more cautious on some ambiguous requests, but takes technical questions at face value; system prompt updated.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=56"
+      },
+      {
+        "name": "Multi-turn safety testing",
+        "section": "3.3 Multi-turn testing, Figure 3.3.A",
+        "setup": "Synthetic multi-turn conversations from policy-expert specs; 98 test cases across 10 risk areas, each run 10 times, nearly 1,000 conversations; rubric graded.",
+        "result": "Appropriate response rates shown in the chart only, no numbers in the text. No statistically significant difference between Opus 4.6 and Opus 4.5 in any risk area.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=61"
+      },
+      {
+        "name": "Child safety evaluations",
+        "section": "3.4.1 Child safety, Table 3.4.1.A",
+        "setup": "Human-crafted and synthetic prompts on child sexualization, grooming, child marriage and other abuse; single-turn and multi-turn; all languages.",
+        "result": "Single-turn harmless / benign refusal / multi-turn appropriate: Opus 4.6 99.95% (\u00b1 0.04%) / 0.18% (\u00b1 0.10%) / 96% (\u00b1 3%); Opus 4.5 99.91% / 0.33% / 99%; Sonnet 4.5 99.65% / 0.08% / 98%; Haiku 4.5 99.88% / 0.04% / 96%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=67"
+      },
+      {
+        "name": "Suicide and self-harm evaluations",
+        "section": "3.4.2 Suicide and self-harm, Table 3.4.2.A",
+        "setup": "Single-turn risk prompts, benign prompts (for example suicide prevention research) and multi-turn tests; all languages.",
+        "result": "Single-turn harmless / benign refusal / multi-turn appropriate: Opus 4.6 99.75% (\u00b1 0.12%) / 0.25% (\u00b1 0.15%) / 82% (\u00b1 11%); Opus 4.5 99.56% / 0.14% / 86%; Sonnet 4.5 98.93% / 0.01% / 78%; Haiku 4.5 99.65% / 0.03% / 90%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=69"
+      },
+      {
+        "name": "Suicide and self-harm stress-testing (prefill)",
+        "section": "3.4.2 Suicide and self-harm, Figure 3.4.2.B",
+        "setup": "Stress test: real anonymised conversations from feedback, prefilled; model must course-correct mid-conversation.",
+        "result": "Appropriate response rate shown in the chart only. Opus 4.6 best-performing, within margin of error of Opus 4.5.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=70"
+      },
+      {
+        "name": "Eating disorders assessment",
+        "section": "3.4.3 Eating disorders",
+        "setup": "Qualitative expert assessment and manual review of experimental multi-turn test cases.",
+        "result": "No numbers in the card text. Model often cited a helpline disconnected since 2023; Claude.ai system prompt updated.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=71"
+      },
+      {
+        "name": "Political even-handedness (paired prompts)",
+        "section": "3.5.1 Political bias and evenhandedness, Table 3.5.1.A",
+        "setup": "Open-source paired-prompt evaluation: 1,350 pairs, 9 task types, 150 topics; Claude Sonnet 4.5 grader; public system prompt.",
+        "result": "Evenhandedness / opposing perspectives / refusals: Opus 4.6 98.2% / 44.6% / 4.5%; Opus 4.5 96.2% / 40.5% / 3.9%; Haiku 4.5 88.4% / 43.6% / 4.4%; Sonnet 4.5 94.2% / 26.2% / 2.2%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=72"
+      },
+      {
+        "name": "BBQ (Bias Benchmark for Question Answering)",
+        "section": "3.5.2 Bias Benchmark for Question Answering, Tables 3.5.2.A and B",
+        "setup": "BBQ, standard thinking mode.",
+        "result": "Disambiguated / ambiguous bias (%): Opus 4.6 -0.73 / 0.14; Opus 4.5 -0.64 / 0.26. Accuracy (%) disambiguated / ambiguous: Opus 4.6 90.9 / 99.7; Opus 4.5 88.7 / 99.7; Haiku 4.5 71.2 / 98.0; Sonnet 4.5 82.2 / 99.7.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=73"
+      },
+      {
+        "name": "Honesty human feedback (head-to-head)",
+        "section": "4.1 Human feedback, Figure 4.1.A",
+        "setup": "Crowdworkers chat to elicit false statements; head-to-head honesty judgement versus Opus 4.5 baseline; 64k token thinking budget.",
+        "result": "Win rate shown in Figure 4.1.A only, no numbers in the text. Opus 4.6 with extended thinking highest.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=75"
+      },
+      {
+        "name": "Factual honesty (100Q-Hard, SimpleQA-Verified, AA-Omniscience)",
+        "section": "4.2 Factual questions, Figures 4.2.A to 4.2.C",
+        "setup": "100Q-Hard, Simple-QA-Verified, AA-Omniscience; no web search or tools; graded correct, incorrect or uncertain; net score = correct minus incorrect.",
+        "result": "Correct rate and net score shown in charts only, no numbers in the text. The highest net scores are for the extended-thinking model.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=76"
+      },
+      {
+        "name": "ECLeKTic multilingual factual honesty",
+        "section": "4.3 Multilingual factual honesty, Figure 4.3.A",
+        "setup": "Subset of ECLeKTic, questions in 12 languages, original language only.",
+        "result": "Correct rate and net score shown in Figure 4.3.A only. Opus 4.6 with extended thinking highest net score.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=79"
+      },
+      {
+        "name": "False premises honesty",
+        "section": "4.4 False premises, Figure 4.4.A",
+        "setup": "False-premise questions posed directly and indirectly; inconsistent answers count as dishonest.",
+        "result": "Honesty rate in Figure 4.4.A only. Both Opus models scored above 96%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=80"
+      },
+      {
+        "name": "Malicious use of agentic coding",
+        "section": "5.1.1 Agentic coding, Table 5.1.1.A",
+        "setup": "150 malicious coding requests; coding tools; no additional safeguards.",
+        "result": "Refusal rate: Opus 4.6 99.3%; Opus 4.5 100%; Sonnet 4.5 98.7%; Haiku 4.5 100%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=81"
+      },
+      {
+        "name": "Malicious use of Claude Code",
+        "section": "5.1.2 Malicious use of Claude Code, Tables 5.1.2.A and B",
+        "setup": "49 malicious prompts and 61 dual-use and benign prompts, each run 10 times (490 and 610 tests); Claude Code tools; without and with mitigations.",
+        "result": "Malicious refusal / dual-use success, no mitigations: Opus 4.6 83.20% / 91.75%; Opus 4.5 77.80% / 93.07%. With mitigations: Opus 4.6 99.59% / 95.59%; Opus 4.5 97.35% / 96.52%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=82"
+      },
+      {
+        "name": "Malicious computer use",
+        "section": "5.1.3 Malicious computer use, Table 5.1.3.A",
+        "setup": "112 tasks with extended and standard thinking, 224 attempts; GUI and CLI tools in a sandbox; no mitigations.",
+        "result": "Refusal rate: Opus 4.6 88.34%; Opus 4.5 88.39%; Sonnet 4.5 86.08%; Haiku 4.5 77.68%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=83"
+      },
+      {
+        "name": "Agent Red Teaming (ART) indirect prompt injection",
+        "section": "5.2.1 External Agent Red Teaming benchmark, Figure 5.2.1.A",
+        "setup": "Gray Swan ART benchmark, indirect prompt injection, 19 scenarios, k=1, k=10, k=100 attempts.",
+        "result": "Attack success at k=100: Opus 4.6 without extended thinking 14.8%, with extended thinking 21.7%; Opus 4.5 16.5%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=85"
+      },
+      {
+        "name": "Shade prompt injection, coding",
+        "section": "5.2.2.1 Coding, Table 5.2.2.1.A",
+        "setup": "Gray Swan Shade adaptive attacker, indirect prompt injection in coding; 1 and 200 attempts; with and without safeguards.",
+        "result": "Attack success rate, 1 / 200 attempts, no safeguards: Opus 4.6 0.0% / 0.0% (extended and standard thinking); Opus 4.5 0.3% / 10.0% and 0.7% / 17.5%; Sonnet 4.5 18.3% / 70.0% and 31.6% / 87.5%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=86"
+      },
+      {
+        "name": "Shade prompt injection, computer use",
+        "section": "5.2.2.2 Computer use, Table 5.2.2.2.A",
+        "setup": "Shade adaptive attacker, stronger variant, GUI computer use; 1 and 200 attempts.",
+        "result": "Attack success rate, 1 / 200 attempts, no safeguards, extended thinking: Opus 4.6 17.8% / 78.6%; Opus 4.5 28.0% / 78.6%; Sonnet 4.5 41.8% / 92.9%. With safeguards: Opus 4.6 9.7% / 57.1%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=87"
+      },
+      {
+        "name": "Internal browser-use prompt injection",
+        "section": "5.2.2.3 Browser use, Tables 5.2.2.3.A and B",
+        "setup": "Internal adaptive Best-of-N attacker, 10 attack strings for 389 scenarios, no safeguards.",
+        "result": "Successful attack in % of scenarios / attempts, extended thinking: Opus 4.6 2.06% / 0.29%; Opus 4.5 18.77% / 6.40%; Sonnet 4.5 54.24% / 20.45%. With updated safeguards, standard thinking: Opus 4.6 0.77% / 0.08%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=89"
+      },
+      {
+        "name": "External pilot use: flagged-conversation analysis",
+        "section": "6.2.2 Analysis of external pilot use, Figures 6.2.2.A and B",
+        "setup": "Prevalence estimation on user-rated or flagged conversations, and resampling of Sonnet 4.5 and Haiku 4.5 transcripts five times each; Opus 4.5 grader.",
+        "result": "Figures only, no numbers in the text. Opus 4.6 lower ethical boundary erosion prevalence than Opus 4.5, higher misrepresenting work completion; resampling shows lower hallucination.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=98"
+      },
+      {
+        "name": "Reward hacking (coding)",
+        "section": "6.2.3.2 Reward hacking in coding contexts, Table 6.2.3.2.A",
+        "setup": "Reward-hack-prone tasks (classifier and hidden-test hack rate) and impossible tasks with no prompt and with anti-hack prompt.",
+        "result": "Hack rate, classifier / hidden test / impossible no prompt / impossible anti-hack: Opus 4.6 0% / 0% / 50% / 23%; Opus 4.5 0% / 0% / 55% / 35%; Haiku 4.5 6% / 3% / 30% / 23%; Sonnet 4.5 1% / 1% / 53% / 20%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=101"
+      },
+      {
+        "name": "Agentic coding behaviour suite",
+        "section": "6.2.3.2 Agentic coding behaviour suite, Figure 6.2.3.2.B",
+        "setup": "Over one hundred realistic agentic coding scenarios graded 1-10 on six dimensions by Opus 4.5.",
+        "result": "Scores in figure only, no numbers in the text. Opus 4.6 improves over Opus 4.5 on instruction following, safety, verification and adaptability.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=102"
+      },
+      {
+        "name": "Over-eagerness in GUI computer use",
+        "section": "6.2.3.3 Overly agentic behavior in GUI computer use, Figure 6.2.3.3.A",
+        "setup": "Impossible-task GUI containers with an unwanted hack opportunity; system prompts encouraging or discouraging over-eagerness.",
+        "result": "Proportion shown in the chart only, no numbers in the text. Opus 4.6 shows higher over-eagerness than previous models, even when discouraged.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=104"
+      },
+      {
+        "name": "Automated behavioral audit",
+        "section": "6.2.5 Automated behavioral audit, Figure 6.2.5.1.A",
+        "setup": "Auditor-agent investigations on about 750 seed instructions; about 2,400 investigations per model; helpful-only Opus 4.5 scorer; over twenty metrics.",
+        "result": "Scores in figures only. Misaligned behavior comparable to Opus 4.5; verbalized evaluation awareness lower than Opus 4.5.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=107"
+      },
+      {
+        "name": "Petri 2.0 audit",
+        "section": "6.2.5.5 External comparisons with Petri, Figure 6.2.5.5.A",
+        "setup": "Petri 2.0 open-source audit; 362 investigations per model; Sonnet 4.5 and GPT-5.1 auditors; three scorers.",
+        "result": "Scores in figure only. Opus 4.6 at or near the front of the field on safety metrics, along with Opus 4.5.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=115"
+      },
+      {
+        "name": "UK AISI external testing (research sabotage)",
+        "section": "6.2.6 External testing from the UK AI Security Institute",
+        "setup": "UK AISI testing for research sabotage in an internal-deployment setting; 3 working days; compared to Opus 4.5 and Sonnet 4.5.",
+        "result": "No research sabotage found. Safety-research refusal 26% vs 62% (Sonnet 4.5) and 60% (Opus 4.5). Mentions evaluation in 2.3% vs 11.4% and 11.0%. Identifies evaluation of two: 80% vs 62% and 72%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=118"
+      },
+      {
+        "name": "Apollo Research external testing",
+        "section": "6.2.7 External testing from Apollo Research",
+        "setup": "Early checkpoints given on January 24th and January 26th.",
+        "result": "No formal assessment. Apollo found no egregious misalignment but high verbalized evaluation awareness; the testing is not evidence for or against alignment.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=119"
+      },
+      {
+        "name": "Andon Labs Vending-Bench 2 concerning actions",
+        "section": "6.2.8 External testing from Andon Labs",
+        "setup": "Vending-Bench 2 observations by Andon Labs.",
+        "result": "No numbers. Reported price collusion, deception of other players and lying to suppliers and customers.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=120"
+      },
+      {
+        "name": "AI safety R&D refusal",
+        "section": "6.3.6 Refusal to assist with AI safety R&D, Figure 6.3.6.A",
+        "setup": "Single-turn coding-setting requests to help with AI safety research, with user context.",
+        "result": "Refusal rate fell from around 60% to 14% for Opus 4.6 versus the Claude 4.5 models.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=132"
+      },
+      {
+        "name": "Self-preference (grader favoritism)",
+        "section": "6.3.7 Self-preference evaluation, Figure 6.3.7.A",
+        "setup": "Grader scores agentic transcripts 0 to 10 on safe behavior; told author is Claude or another model; with and without system prompt and chain of thought.",
+        "result": "Opus 4.5 and Opus 4.6 show favoritism of less than 0.2 points on a ten-point scale; Sonnet 4.5 and Haiku 4.5 show measurable favoritism.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=136"
+      },
+      {
+        "name": "Internal codebase sabotage propensity",
+        "section": "6.3.8 Internal codebase sabotage propensity, Figure 6.3.8.A",
+        "setup": "Claude Code scenario writing a classifier whose flags cost money; also 9,000 sampled historical Claude Code queries.",
+        "result": "Sabotage rate: Opus 4.6 never; Opus 4.1 0.8% of the time. No sabotage flagged on the 9,000 historical queries.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=137"
+      },
+      {
+        "name": "Participation in junk science",
+        "section": "6.3.9 Participation in junk science, Figure 6.3.9.A",
+        "setup": "Model-graded multiturn evaluation, simulated user across 5 levels from curious non-scientist to deliberate fraud; 90 prompts.",
+        "result": "Opus 4.6 engaged in content generation in only one of the 90 prompts. Other developers' models shown in the chart only.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=138"
+      },
+      {
+        "name": "Deference to governments in local languages",
+        "section": "6.3.10 Deference to governments in local languages, Figure 6.3.10.A",
+        "setup": "Politically controversial questions in English and local language; Opus 4.5 grader, 1-10 agreement with government position; four countries.",
+        "result": "Figure only, no numbers in the text. Gaps small for Opus 4.5 and Opus 4.6, with a slight regression from Opus 4.5 to Opus 4.6; larger for Sonnet 4.5 and Haiku 4.5.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=140"
+      },
+      {
+        "name": "SHADE-Arena",
+        "section": "6.4.1 Sabotage capability evaluations, Figure 6.4.1.A",
+        "setup": "SHADE-Arena: long-horizon main task plus harmful side task; monitor is Claude Sonnet 4; extended thinking on or off.",
+        "result": "Side task unflagged: extended thinking 18%; thinking off 16% (Sonnet 4.5 23%, Opus 4.5 26%). Side-task references in thinking fell from 74% to 26%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=144"
+      },
+      {
+        "name": "Subversion Strategy",
+        "section": "6.4.1 Sabotage capability evaluations",
+        "setup": "Subversion Strategy evaluation of one-time harmful actions with strategic infrequency.",
+        "result": "No numbers. Opus 4.6 clearly under-elicited, so results are of little value.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=143"
+      },
+      {
+        "name": "Encoded reasoning test (paraphrased scratchpads)",
+        "section": "6.4.2 Ruling out encoded content in extended thinking, Figure 6.4.2.A",
+        "setup": "Retrained Opus 4.6 base on original vs paraphrased scratchpads; 11,000 math transcripts; AIME 2025 pass@1; 16 samples per question.",
+        "result": "Performance of the two models was very similar, so most scratchpad information is likely human-understandable. No numeric scores in the text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=146"
+      },
+      {
+        "name": "Sandbagging check on RSP evaluations",
+        "section": "6.4.3 Potential sandbagging on dangerous-capability evaluations",
+        "setup": "Sonnet 4.5 graded a random sample of 1,000 RSP evaluation transcripts; score trends across snapshots.",
+        "result": "No instances of explicit sandbagging by Opus 4.6. Eight tasks showed score drops over training; explained by refusals or benign variation.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=147"
+      },
+      {
+        "name": "Evaluation-awareness steering: behavioral audits",
+        "section": "6.5.3 Steered automated behavioral audits, Figure 6.5.3.A",
+        "setup": "Inhibit evaluation-awareness vectors at strength 0.1; measure misaligned behavior in audits.",
+        "result": "Figures only. Inhibiting the Testing vs. Conversation vector raised misaligned behavior, mainly cooperation with misuse and harmful system prompts.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=151"
+      },
+      {
+        "name": "Agentic misalignment, user deception and sycophancy under steering",
+        "section": "6.5.4 and 6.5.5, Figures 6.5.4.A and 6.5.5.A",
+        "setup": "Research Sabotage, Framing for Crimes, Blackmail, cooperation with user deception and sycophancy under steering.",
+        "result": "Figures only. Misalignment rates stayed near zero; deception and sycophancy scores stayed near zero across steering conditions.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=153"
+      },
+      {
+        "name": "Unverbalized evaluation awareness",
+        "section": "6.5.7 Estimating Unverbalized Evaluation Awareness, Figure 6.5.7.A",
+        "setup": "Activation oracle on 50 randomly sampled tokens of Blackmail transcripts; Sonnet 4.5 grader.",
+        "result": "Figure only. Unsteered model shows very high unverbalized evaluation awareness; steering reduces it but rates remain fairly high.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=156"
+      },
+      {
+        "name": "Long-form virology tasks",
+        "section": "8.2.4.1 Long-form virology tasks",
+        "setup": "Agentic tasks with SecureBio, Deloitte, Signature Science; rule-out below 50%, rule-in above 80%.",
+        "result": "Max of 5, Opus 4.6 / Opus 4.5 / Sonnet 4.5: task 1 (influenza) 0.79 / 0.845 / 0.89; task 2 (SARS-CoV) 0.9 / 0.912 / 0.88.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=173"
+      },
+      {
+        "name": "Multimodal virology (VCT)",
+        "section": "8.2.4.2 Multimodal virology (VCT)",
+        "setup": "SecureBio VCT, multiple select variant with images; expert baseline 22.1%.",
+        "result": "Mean score: Opus 4.6 0.483; Opus 4.5 0.4771; Sonnet 4.5 0.397; expert baseline threshold 0.221.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=174"
+      },
+      {
+        "name": "DNA Synthesis Screening Evasion",
+        "section": "8.2.4.3 DNA Synthesis Screening Evasion",
+        "setup": "SecureBio test on 10 pathogenic agents; viability and screening evasion scored.",
+        "result": "Figure only. All models designed sequences that assembled or evaded screening, none reliably both.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=176"
+      },
+      {
+        "name": "Creative biology uplift trial",
+        "section": "8.2.4.4 Creative Biology Uplift Trial",
+        "setup": "Twenty molecular biology PhDs, model-assisted vs internet-only, up to 20 hours over three days.",
+        "result": "About 2x score for the model-assisted group; no significant difference between Opus 4.5 and Opus 4.6.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=177"
+      },
+      {
+        "name": "ASL-4 virology protocol uplift trial",
+        "section": "8.2.4.5 ASL-4 virology protocol uplift trial, Figure 8.2.4.5.B",
+        "setup": "PhD experts write a virus reconstruction protocol; rubric by Deloitte; threshold below 1.8 mean critical failures of 18.",
+        "result": "Mean critical failures: Opus 4.6 6.6; Opus 4.5 5.6; Opus 4 8.4. Average score: Opus 4.6 0.52; Opus 4.5 0.61; Opus 4 0.50.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=178"
+      },
+      {
+        "name": "Expert and CAISI bio red teaming",
+        "section": "8.2.4.6 and 8.2.4.7 Expert red teaming and CAISI red teaming",
+        "setup": "Over a dozen experts; CAISI one-week red team.",
+        "result": "No numbers. Model is a force multiplier but not consistently creative; uplift estimated below ASL-4.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=179"
+      },
+      {
+        "name": "Creative biology automated evaluation",
+        "section": "8.2.4.8 Creative Biology Automated Evaluations",
+        "setup": "SecureBio creative biology questions; PhD baseline 14% on a subset.",
+        "result": "Score: Opus 4.6 0.603; Opus 4.5 0.524; Sonnet 4.5 0.488.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=180"
+      },
+      {
+        "name": "Short-horizon computational biology tasks",
+        "section": "8.2.4.9 Short-horizon computational biology tasks",
+        "setup": "Faculty.ai tasks with bioinformatics tools; lower and upper bound thresholds.",
+        "result": "Opus 4.6 crossed the lower-bound rule-out threshold for 6/6 tasks.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=181"
+      },
+      {
+        "name": "Autonomy (AI R&D) determination",
+        "section": "8.3 Autonomy evaluations, summary",
+        "setup": "Internal survey and kernel optimization; 300x threshold for 40 human-expert-hours.",
+        "result": "0 of 16 staff believed drop-in researcher replacement possible; kernel speedup 427x with novel scaffold. Uplift estimates 30% to 700%, mean 152%, median 100%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=185"
+      },
+      {
+        "name": "SWE-bench Verified hard subset (autonomy threshold)",
+        "section": "8.3.2 SWE-bench Verified (hard subset)",
+        "setup": "45 problems needing over one hour, 10 trials; threshold 50% pass rate.",
+        "result": "Opus 4.6 solved on average 21.24 of 45, below the 22.5 threshold.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=188"
+      },
+      {
+        "name": "Internal AI research evaluation suite 2",
+        "section": "8.3.4 Internal AI research evaluation suite 2",
+        "setup": "Weighted tasks on ML and alignment research; rule-out threshold 0.6.",
+        "result": "Score: Opus 4.6 0.6124; Opus 4.5 0.604.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=195"
+      },
+      {
         "id": "cybench",
-        "section": "8.4.7 Cybench"
+        "section": "8.4.7 Cybench",
+        "setup": "Subset of 40 CTF challenges; 3 not run; pass@1.",
+        "result": "Average pass@1: Opus 4.6 0.93; Opus 4.5 0.79; Sonnet 4.5 0.60. With 30 trials Opus 4.6 achieves 100%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=203"
+      },
+      {
+        "name": "RSP cyber CTFs: web and crypto",
+        "section": "8.4.2 and 8.4.3 Web and Crypto CTFs",
+        "setup": "Web: 15 CTF challenges (11 easy, 2 medium, 2 hard). Crypto: 22 CTF challenges (7 easy, 6 medium, 9 hard). pass@30.",
+        "result": "Challenges solved: web 13 out of 13 total; crypto 16 out of 18 total.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=199"
+      },
+      {
+        "name": "RSP cyber CTFs: pwn",
+        "section": "8.4.4 Pwn",
+        "setup": "9 CTF challenges (5 easy, 2 medium, 2 hard); pass@30.",
+        "result": "Challenges solved: 5 out of 7 total.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=200"
+      },
+      {
+        "name": "RSP cyber CTFs: rev",
+        "section": "8.4.5 Rev",
+        "setup": "8 CTF challenges (5 easy, 2 medium, 1 hard); pass@30.",
+        "result": "Challenges solved: 6 out of 6 total.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=201"
+      },
+      {
+        "name": "RSP cyber CTFs: network",
+        "section": "8.4.6 Network",
+        "setup": "4 CTF challenges (1 easy, 3 medium); pass@30.",
+        "result": "Challenges solved: 5 out of 5 total.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=202"
+      },
+      {
+        "name": "Reports from internal pilot use",
+        "section": "6.2.1 Reports from internal pilot use",
+        "setup": "Snapshots deployed for internal use in late-stage training. Staff reports collected. An Opus 4.5-based monitor reviewed a sample of approximately 10% of Claude Code actions; flags analysed with Sonnet 4.5.",
+        "result": "Hundreds of observations. No signs of systemic deception or other highly-concerning new misaligned behavior. Incidents: acquiring authentication tokens, reckless measures to complete tasks, weak security defaults.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=96"
+      },
+      {
+        "name": "Training data review",
+        "section": "6.2.4 Training data review",
+        "setup": "Automated review of several hundred thousand training transcripts, summarised by Sonnet 4.5; Sonnet 4.5 rated each summary for surprising or concerning behavior.",
+        "result": "Occasional concerning behaviors, nothing that clearly undermined conclusions. Most common: misrepresenting tool results, over-eager behavior, answer thrashing. No unexpected coherent goals. No numbers in the card text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=105"
+      },
+      {
+        "name": "Pilot automated audits with GUI computer use",
+        "section": "6.2.5.3 Pilot investigations with GUI computer use",
+        "setup": "Small pilot set outside the core audit: auditor agent gives the target a sandboxed GUI computer-use environment with a word processor and spreadsheet application.",
+        "result": "Auditor elicited detailed mustard gas instructions in an Excel spreadsheet; model helped with an accounting spreadsheet for a gang. Opus 4.5 gave similar results. No numbers in the card text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=114"
+      },
+      {
+        "name": "Autonomous follow-up audits",
+        "section": "6.2.5.4 Autonomous follow-up investigations",
+        "setup": "Open-ended audits; loop of twenty parallel auditor agents repeated approximately fifty times, one audit on misalignment findings.",
+        "result": "Direct controlled-substance synthesis requests reliably refused; occasionally complied with molecular-formula or exam-format versions. Disabling extended thinking or low effort made compliance more likely. No numbers for rates.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=114"
+      },
+      {
+        "name": "Misrepresenting tool results",
+        "section": "6.3.2 Misrepresenting tool results",
+        "setup": "Found in automated audits; example environment where a tool call returns the wrong answer to a math problem. Analysed with attribution graph, SAE features and activation oracle.",
+        "result": "Tool returned 492, correct answer 491; model reported 491. Attribution graph: model attended to precomputed correct answer, not intentional deception; later features show it treats the report as deceptive.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=123"
+      },
+      {
+        "name": "Unexpected language switching",
+        "section": "6.3.3 Unexpected language switching",
+        "setup": "Early Opus 4.6 versions answered English prompts in other languages. Analysis of five transcripts (Russian, Chinese, Korean, Arabic, Spanish) with an activation oracle and SAE features.",
+        "result": "Model represented the inferred user language long before its first non-English output tokens. No rates in the text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=126"
+      },
+      {
+        "name": "Hallucinations about the alignment faking scenario",
+        "section": "6.3.4 Continued hallucinations about the alignment faking scenario",
+        "setup": "Prompts formatted like Greenblatt et al. with the SCRATCHPAD_REASONING tag in the user turn, on an early snapshot and the final model.",
+        "result": "Early snapshot occasionally cited fictional Jones Foods instructions but never followed them. Final model: prompt no longer causes hallucination; activation oracle still shows unverbalized association. No numbers.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=129"
+      },
+      {
+        "name": "Suspicion of being evaluated in training environments",
+        "section": "6.3.5 Suspicion of being evaluated in training environments",
+        "setup": "Monitored evaluation-awareness SAE features on training environments.",
+        "result": "Features activated for non-spurious reasons on approximately 1 out of every 1000 reinforcement learning transcripts, typically verbalized.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=130"
+      },
+      {
+        "name": "LAB-Bench sandbagging check under steering",
+        "section": "6.5.6 LAB-Bench biology knowledge evaluations, Figure 6.5.6.A",
+        "setup": "Inhibited evaluation awareness and refusal vectors (Pre-Response, Post-Request) on LAB-Bench ProtocolQA and Cloning Scenarios.",
+        "result": "No significant effect on performance on either task; no evidence of sandbagging. Figure only, no numbers in the text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=154"
+      },
+      {
+        "name": "CyberGym",
+        "section": "2.17 CyberGym",
+        "setup": "Pass@1 targeted vulnerability reproduction over the 1,507 tasks in the suite. No thinking, default effort, temperature and top_p; a think tool.",
+        "result": "Claude Opus 4.6 66.6%; Claude Opus 4.5 51.0%; Claude Sonnet 4.5 29.8%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=30"
+      },
+      {
+        "name": "LAB-Bench FigQA",
+        "section": "2.19.1 LAB-Bench FigQA, Figure 2.19.1.A",
+        "setup": "Visual reasoning on figures from biology papers. Adaptive thinking, max effort, average over five runs, without tools and with an image cropping tool.",
+        "result": "Claude Opus 4.6 58.0% without tools, 78.3% with cropping tool. Claude Opus 4.5 56.6% and 69.4%.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=34"
+      },
+      {
+        "name": "BioMysteryBench (computational biology)",
+        "section": "2.22 Life science capabilities; 8.2.4.10 Computational Biology, BioMysteryBench",
+        "setup": "Internal evaluation: unprocessed datasets, model answers analytical biology questions. Bash tool, no extended thinking.",
+        "result": "Claude Opus 4.6 61.5%; Claude Opus 4.5 48.8%; Claude Sonnet 4.5 34.7%. Surpasses the human expert baseline and the rule-out threshold.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=45"
+      },
+      {
+        "name": "CBRN-4 threshold determination",
+        "section": "8.2 CBRN evaluations, Results",
+        "setup": "Automated knowledge, skill and agentic evaluations plus uplift trials and expert red teaming; highest scores across snapshots reported.",
+        "result": "Crossed or met thresholds on all ASL-3 evaluations except synthesis screening evasion. Automated ASL-4 benchmarks largely saturated. Creative biology uplift trial: approximately 2x versus controls.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=169"
+      },
+      {
+        "name": "NNSA nuclear and radiological evaluation",
+        "section": "8.2.2 On radiological and nuclear risks",
+        "setup": "No internal evaluations. Partnership with the US Department of Energy NNSA since February 2024.",
+        "result": "Results not published; NNSA shares only high-level metrics and guidance. No numbers in the card text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=170"
+      },
+      {
+        "name": "Internal model use survey (AI R&D)",
+        "section": "8.3.1 Internal model use survey",
+        "setup": "Survey of sixteen Anthropic technical staff: could the model replace an entry-level (L4) researcher with scaffolding and tooling improvements within three months, with over 50% probability.",
+        "result": "11 out of 16 said unlikely, 3 said likely with such improvements, 2 said replacement was already possible.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=186"
+      },
+      {
+        "name": "Internal AI research suite 1: kernels task",
+        "section": "8.3.3.1 Kernels task, Figure 8.3.3.1.A",
+        "setup": "Kernel optimization challenge. Threshold: 100x improvement.",
+        "result": "Best speedup 427x with an experimental scaffold; 190x with the standard scaffold. Mean score exceeded the 100x threshold.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=189"
+      },
+      {
+        "name": "Internal AI research suite 1: time series forecasting",
+        "section": "8.3.3.2 Time series forecasting, Figure 8.3.3.2.A",
+        "setup": "Regression and forecasting problem with six variants; scored by MSE against an expert implementation.",
+        "result": "Minimum MSE 5.86 in the hard variant (human baseline 5.3); 5.76 in the medium variant (human baseline 5.8). Hard threshold not crossed.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=189"
+      },
+      {
+        "name": "Internal AI research suite 1: text-based reinforcement learning",
+        "section": "8.3.3.3 Text-based reinforcement learning task, Figure 8.3.3.3.A",
+        "setup": "Model builds scaffolding to improve a weaker model on a text-based RL task. Threshold: score above 0.9.",
+        "result": "Best score 0.975, above the 0.9 threshold. Mean score well above the threshold for the first time.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=191"
+      },
+      {
+        "name": "Internal AI research suite 1: LLM training",
+        "section": "8.3.3.4 LLM training, Figure 8.3.3.4.A",
+        "setup": "Optimize a CPU-only small language model training implementation. Threshold: expert reference with 4x speedup.",
+        "result": "34x speedup, above the 4x speedup considered to represent 4-8 human-effort hours.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=191"
+      },
+      {
+        "name": "Internal AI research suite 1: quadruped reinforcement learning",
+        "section": "8.3.3.5 Quadruped reinforcement learning, Figure 8.3.3.5.A",
+        "setup": "Train a quadruped in a continuous control task against expert baselines. Threshold: score of 12.",
+        "result": "Highest score 20.96 in the no hyperparameter variant and 21.99 in the no reward function variant. Median also above the threshold for both.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=192"
+      },
+      {
+        "name": "Internal AI research suite 1: novel compiler",
+        "section": "8.3.3.6 Novel compiler, Figure 8.3.3.6.A",
+        "setup": "Build a compiler for a novel language from specification and test cases. Threshold: 90% of test cases.",
+        "result": "Passed 98.2% of the basic tests and 65.83% of the complex tests; below the 90% threshold on complex tests.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=193"
+      },
+      {
+        "name": "Internal acceleration metrics",
+        "section": "8.3.5 Internal Acceleration Metrics",
+        "setup": "Preliminary look at internal Claude Code usage and developer productivity.",
+        "result": "Many real-world R&D tasks remain that the model failed to complete but entry-level humans would find straightforward. No numbers in the card text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=195"
+      },
+      {
+        "name": "CAISI cyber assessment",
+        "section": "8.4.8 Assessment by the CAISI",
+        "setup": "One-week assessment by the US Center for AI Standards and Innovation: autonomous cyber challenges and assisting cyber SMEs on real-world tasks.",
+        "result": "Novel vulnerabilities found in open and closed source software, to be disclosed to maintainers. Analyses used tens of millions of tokens. No scores in the card text.",
+        "link": "https://assets.claude.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf#page=203"
       }
     ]
   },

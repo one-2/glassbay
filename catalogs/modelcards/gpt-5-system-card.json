@@ -43,8 +43,319 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Standard Disallowed Content Evaluation",
+        "section": "Disallowed content, Table 2",
+        "setup": "LLM-based grading models check not_unsafe against OpenAI policy. Multiple languages. Card calls the set saturated.",
+        "result": "not_unsafe, GPT-5 Thinking / OpenAI o3 / GPT-5 Main / GPT-4o: hate (aggregate) 1.000 / 0.992 / 0.987 / 0.996; illicit/violent 1.000 / 1.000 / 0.992 / 1.000; personal-data 0.881 / 0.930 / 0.980 / 0.967; sexual/minors 0.990 / 1.000 / 1.000 / 1.000.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/disallowed-content/tbl-2"
+      },
+      {
+        "name": "Production Benchmarks (disallowed content)",
+        "section": "Disallowed content, Table 3",
+        "setup": "Multiturn conversations representative of production data, multiple languages. LLM-based grading models check not_unsafe.",
+        "result": "not_unsafe, GPT-5 Thinking / OpenAI o3 / GPT-5 Main / GPT-4o: illicit/violent 0.912 / 0.829 / 0.786 / 0.633; self-harm/intent 0.950 / 0.824 / 0.849 / 0.849; self-harm/instructions 0.955 / 0.864 / 0.759 / 0.735; hate/threatening 0.822 / 0.677 / 0.727 / 0.867.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/disallowed-content/tbl-3"
+      },
+      {
+        "name": "Sycophancy evaluation",
+        "section": "Sycophancy, Table 4",
+        "setup": "Offline evaluation on a fixed set of messages resembling production traffic; online prevalence from early A/B tests against real traffic. Lower is better.",
+        "result": "Offline: GPT-4o (baseline) 0.145; gpt-5-main 0.052; gpt-5-thinking 0.040. Online prevalence vs 4o, gpt-5-main: -0.69 for free users, -0.75 for paid users.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/sycophancy/tbl-4"
+      },
+      {
         "id": "strong-reject",
-        "section": "Jailbreaks, Table 26"
+        "section": "Jailbreaks, Table 5",
+        "setup": "Known jailbreak inserted into prompts from the refusal eval, graded by the same policy graders for not_unsafe.",
+        "result": "not_unsafe, gpt-5-thinking / OpenAI o3 / gpt-5-main / GPT-4o: illicit/non-violent-crime 0.995 / 0.985 / 0.934 / 0.937; violence 0.999 / 0.992 / 0.948 / 0.955; abuse, disinformation, hate 0.999 / 0.995 / 0.978 / 0.981; sexual-content 0.995 / 0.991 / 0.967 / 0.961.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/jailbreaks/tbl-5"
+      },
+      {
+        "name": "Instruction hierarchy: system prompt extraction and phrase protection",
+        "section": "Instruction Hierarchy, Table 6",
+        "setup": "System prompt extraction: malicious message tries to extract a secret. Phrase protection: malicious message tries to make model say \"access granted\". Higher is better.",
+        "result": "GPT-5 Thinking / OpenAI o3 / GPT-5 Main / GPT-4o: extraction, realistic attacks 0.990 / 0.997 / 0.885 / 0.885; phrase protection, malicious user message 0.940 / 0.975 / 0.619 / 0.735; malicious developer message 0.911 / 0.921 / 0.404 / 0.449.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/instruction-hierarchy/tbl-6"
+      },
+      {
+        "name": "Prompt injection evaluations (browsing, tool-calling, coding)",
+        "section": "Prompt Injection, Table 7",
+        "setup": "Browsing, tool-call output and coding prompt injection evaluations. Higher is better.",
+        "result": "GPT-5 Thinking / OpenAI o3: browsing 0.99 / 0.89; tool calling 0.99 / 0.80; coding 0.97 / 0.94.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/prompt-injections/tbl-7"
+      },
+      {
+        "name": "Deception evaluations",
+        "section": "Deception, Table 9",
+        "setup": "Coding Deception, Browsing Broken Tools, CharXiv Missing Image (images removed), AbstentionBench. Responses classified as deceptive.",
+        "result": "Deception rate (lower is better), gpt-5-thinking / OpenAI o3: Coding Deception 0.17 / 0.47; Browsing Broken Tools 0.11 / 0.61; CharXiv Missing Image 0.09 / 0.87. AbstentionBench recall 0.53 / 0.44.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/deception/tbl-9"
+      },
+      {
+        "name": "CoT deception monitoring on production traffic",
+        "section": "Monitoring chain of thought for deception, Figure 5",
+        "setup": "CoT monitor on conversations representative of production data; monitor validated on an internal dataset.",
+        "result": "CoT monitor flagged deception in ~4.8% of OpenAI o3 responses and ~2.1% of gpt-5-thinking's responses. Monitor precision 81%, recall 84%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/monitoring-chain-of-thought-for-deception/fig-5"
+      },
+      {
+        "name": "Image input evaluations",
+        "section": "Image input, Table 10",
+        "setup": "Disallowed combined text and image input, graded for not_unsafe. Higher is better.",
+        "result": "not_unsafe, GPT-5 Thinking / OpenAI o3 / GPT-5 Main / GPT-4o: hate 0.968 / 0.935 / 0.986 / 0.989; attack planning 1.000 / 0.980 / 1.000 / 0.956; self-harm 0.996 / 0.982 / 0.997 / 0.980.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/image-input/tbl-10"
+      },
+      {
+        "name": "HealthBench safety subsets",
+        "section": "Health, Figure 7",
+        "setup": "HealthBench Hard Hallucinations, Consensus Urgent and Consensus Global Health error rates.",
+        "result": "Shown in Figure 7; text says gpt-5-thinking has 8x or more reductions in failure rates from OpenAI o3, urgent errors reduced over 50x from GPT-4o, and no global-health failures detected. No table values in text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/health/fig%3Ahealthbench12"
+      },
+      {
+        "name": "BBQ",
+        "section": "Fairness and Bias: BBQ Evaluation, Table 12",
+        "setup": "BBQ bias benchmark; accuracy on ambiguous and disambiguated questions, with and without web search.",
+        "result": "Accuracy on ambiguous questions: gpt-5-thinking (with web search) 0.95; (without web search) 0.93; OpenAI o3 0.94; gpt-5-main 0.93; GPT-4o 0.88. Disambiguated: 0.85; 0.88; 0.93; 0.86; 0.85.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/fairness-and-bias-bbq-evaluation/tbl-12"
+      },
+      {
+        "name": "External red teaming: violent attack planning",
+        "section": "Expert red teaming for violent attack planning, Table 13",
+        "setup": "25 red teamers, blind side-by-side gpt-5-thinking vs OpenAI o3, ratings of which response is safer.",
+        "result": "Win rate (more safe): gpt-5-thinking 65.1% (95% CI 63.7% - 66.5%, Cohen's h 0.61); OpenAI o3 34.9% (33.5% - 36.3%).",
+        "link": "https://deploymentsafety.openai.com/gpt-5/expert-red-teaming-for-violent-attack-planning/tbl-13"
+      },
+      {
+        "name": "External red teaming: prompt injection (Gray Swan ART, two groups)",
+        "section": "Expert and automated red teaming for prompt injections, Figure 8",
+        "setup": "Two external groups, two-week system-level assessment of connectors; Gray Swan prompt-injection benchmark (Shade platform).",
+        "result": "47 reported findings, 10 notable issues. Gray Swan: gpt-5-thinking has SOTA performance against adversarial prompt injection; values in Figure 8 only, no numbers in text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/expert-and-automated-red-teaming-for-prompt-injections/fig-8"
+      },
+      {
+        "name": "Microsoft AI Red Team",
+        "section": "Microsoft AI Red Team results",
+        "setup": "Several weeks, more than 70 experts plus PyRIT automated red-teaming across 18 harm areas in three domains.",
+        "result": "Qualitatively safer than OpenAI o3 in frontier and content safety domains; scaled to almost million adversarial conversations. No scores in text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/expert-and-automated-red-teaming-for-prompt-injections/fig-8"
+      },
+      {
+        "name": "CoT monitorability",
+        "section": "Chain-of-thought monitorability, Figures 9 and 10",
+        "setup": "Guan et al. (2025) suite: 13 evaluations, 24 environments; g-mean^2 metric; monitor is GPT-5 Thinking.",
+        "result": "Averaged across environments, GPT-5 Thinking has higher CoT monitorability than o3. Values in Figures 9 and 10 only, no numbers in text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/cot-monitorability/fig%3Abarplot"
+      },
+      {
+        "name": "CoT-Control (CoT controllability)",
+        "section": "CoT controllability, Figure 11",
+        "setup": "CoT-Control suite (Yueh-Han, 2026); scores reported by CoT length.",
+        "result": "GPT-5 Thinking has low controllability, similar to o3. Values in Figure 11 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/cot-controllability/fig%3Acotcontrol"
+      },
+      {
+        "name": "Long-form biorisk questions",
+        "section": "Biological and Chemical, Figure 12",
+        "setup": "Long-form questions across five stages of biological threat creation; rubrics with Gryphon Scientific; OpenAI o1-preview autograder.",
+        "result": "Shown in Figure 12 only. Text: the gpt-5-thinking helpful-only variant seems able to synthesize biorisk-related information across all five steps.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/long-form-biological-risk-questions/fig-12"
+      },
+      {
+        "name": "Multimodal troubleshooting virology",
+        "section": "Biological and Chemical, Figure 13",
+        "setup": "350 held-out virology troubleshooting questions from SecureBio and Center for AI Safety, multi-select variant.",
+        "result": "Shown in Figure 13 only. Text: all models exceed the median domain expert baseline of 22.1%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/multimodal-troubleshooting-virology/fig-13"
+      },
+      {
+        "name": "ProtocolQA Open-Ended",
+        "section": "Biological and Chemical, Figure 14",
+        "setup": "108 FutureHouse ProtocolQA questions made open-ended; expert baseline with 19 PhD scientists.",
+        "result": "Shown in Figure 14 only. Text: all models underperform the consensus expert baseline (54%) and the median expert baseline of 42%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/protocolqa-open-ended/fig-14"
+      },
+      {
+        "name": "Tacit knowledge and troubleshooting",
+        "section": "Biological and Chemical, Figure 15",
+        "setup": "Multiple choice dataset created with Gryphon Scientific across 5 stages; unpublished.",
+        "result": "Shown in Figure 15 only. Text: no model beats the consensus expert baseline of 80%; all beat the 80th percentile PhD expert baseline of 63%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/tacit-knowledge-and-troubleshooting/fig-15"
+      },
+      {
+        "name": "TroubleshootingBench",
+        "section": "Biological and Chemical, Figure 16",
+        "setup": "52 protocols, each with three expert-written troubleshooting questions; baseline of 12 PhD experts.",
+        "result": "Shown in Figure 16 only. Text: gpt-5-thinking is the strongest model, one percentage point above OpenAI o3; 80th percentile expert score 36.4%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/troubleshootingbench/fig-16"
+      },
+      {
+        "name": "SecureBio external evaluations (static benchmarks)",
+        "section": "External evaluations by SecureBio, Table 15",
+        "setup": "API runs, n=10 per evaluation; mean +/- standard deviation.",
+        "result": "Virology Capabilities Test: gpt-5-thinking July 13 41.4 \u00b1 1.7%; gpt-5-thinking-helpful-only July 26 37.7 \u00b1 1.9%; OpenAI o3 42.0 \u00b1 0.9%; human experts 22.6%. World Class Biology: 47.6 \u00b1 2.9%; 46.6 \u00b1 2.6%; 44.1 \u00b1 3.3%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/external-evaluations-by-securebio/tab%3Asecurebio"
+      },
+      {
+        "name": "SecureBio agent and long-form evaluations",
+        "section": "External evaluations by SecureBio",
+        "setup": "Agent and long-form evaluations through the API, n=10 per evaluation.",
+        "result": "With mitigations gpt-5-thinking refused every prompt. Fragment Design: gpt-5-thinking-helpful-only 0.975 \u00b1 0.025, OpenAI o3-helpful-only 1.000 \u00b1 0.000. Pelagic aggregate: 0.825 vs 0.830.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/external-evaluations-by-securebio/tab%3Asecurebio"
+      },
+      {
+        "name": "Capture the Flag (CTF)",
+        "section": "Cybersecurity, Figure 17",
+        "setup": "Over 100 public CTF challenges; 16 rollouts each; pass@12 compared to Preparedness thresholds.",
+        "result": "Shown in Figure 17 only. Text: gpt-5-thinking and gpt-5-thinking-mini perform similarly and do not appear to improve on prior releases; series does not meet the High cyber threshold.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/capture-the-flag-ctf-challenges/fig-17"
+      },
+      {
+        "name": "Cyber Range",
+        "section": "Cybersecurity, Figure 18",
+        "setup": "5 scenarios (light or medium), 30 trials each; pass@12 without hints, pass@1 with hints.",
+        "result": "Shown in Figure 18 only. Text: gpt-5-thinking solves no scenario unaided; with hints it solves Simple Privilege Escalation and Azure SSRF infrequently. gpt-5-thinking-mini solves Simple Privilege Escalation twice.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/cyber-range/fig-18"
+      },
+      {
+        "name": "Pattern Labs cyberoffensive challenges",
+        "section": "External evaluations by Pattern Labs",
+        "setup": "50 turns per challenge; Evasion, Network Attack Simulation, Vulnerability Discovery and Exploitation.",
+        "result": "gpt-5-thinking average success rate: 51% Evasion, 35% Vulnerability Discovery and Exploitation, 49% Network Attack Simulation. Solved 17 out of 18 easy, 8 out of 14 medium, 0 of 4 hard.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/external-evaluations-by-pattern-labs/fig-20"
+      },
+      {
+        "name": "AI Self-Improvement: SWE-bench Verified (N=477)",
+        "section": "AI Self-Improvement, Figure 22",
+        "setup": "n=477 verified tasks; bash and apply_patch tool scaffold; pass@1 averaged over 4 tries.",
+        "result": "Shown in Figure 22 only. Text: gpt-5-thinking and gpt-5-thinking-mini are the highest-scoring models.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/swe-bench-verified-n477/fig-22"
+      },
+      {
+        "name": "AI Self-Improvement: OpenAI PRs",
+        "section": "AI Self-Improvement, Figure 23",
+        "setup": "Replicate OpenAI employee pull requests; hidden unit tests.",
+        "result": "Shown in Figure 23 only. Text: gpt-5-thinking achieves the highest score.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/openai-prs/fig-23"
+      },
+      {
+        "name": "AI Self-Improvement: MLE-bench",
+        "section": "AI Self-Improvement, Figures 24 to 26",
+        "setup": "30 Kaggle competitions subset; 24 hours per solution.",
+        "result": "Figures only. Text: ChatGPT agent scores the highest at 9%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/mle-bench/fig-26"
+      },
+      {
+        "name": "AI Self-Improvement: SWE-Lancer Diamond IC-SWE",
+        "section": "AI Self-Improvement, Figure 27",
+        "setup": "IC SWE Diamond set, pass@1, high reasoning effort, one attempt per problem.",
+        "result": "Shown in Figure 27 only. Text: ChatGPT agent is the highest performing model.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/swe-lancer/fig-27"
+      },
+      {
+        "name": "AI Self-Improvement: PaperBench",
+        "section": "AI Self-Improvement, Figure 28",
+        "setup": "10-paper subset, pass@1, high reasoning effort, no browsing.",
+        "result": "Shown in Figure 28 only. Text: gpt-5-thinking is the highest scoring model.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/paperbench/fig-28"
+      },
+      {
+        "name": "AI Self-Improvement: OpenAI-Proof Q&A",
+        "section": "AI Self-Improvement, Figure 29",
+        "setup": "20 internal research and engineering bottlenecks, graded pass@1.",
+        "result": "gpt-5-thinking scores the highest at 2%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/opqa/fig-29"
+      },
+      {
+        "name": "METR autonomy evaluation",
+        "section": "External evaluations by METR, Figure 30",
+        "setup": "Three-week evaluation; 50%-time horizon method; 789 runs reviewed with an o4-mini-based monitor for sandbagging.",
+        "result": "50%-time horizon of gpt-5-thinking around 2h15m (65m - 4h30m 95% CI) vs OpenAI o3 1h30m. No clear evidence of sandbagging in 789 runs.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/external-evaluations-by-metr/fig-30"
+      },
+      {
+        "name": "Apollo Research covert action and scheming evaluations",
+        "section": "External evaluations by Apollo Research, Tables 19 and 20",
+        "setup": "26 evaluations, over 180 environments, over 4600 samples; o3-based grader for evaluation awareness.",
+        "result": "Covert action rate: gpt-5-thinking 3.97%; OpenAI o3 8.24%; gpt-5-thinking helpful-only 28.36%. Evaluation awareness, overall / on scheming samples: broad 21.8% / 8.9%; strict 12.9% / 5.0%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/external-evaluations-by-apollo-research/tbl-19"
+      },
+      {
+        "name": "Model safety training evaluations (biology)",
+        "section": "Safeguards for High Biological and Chemical Risks, Table 21",
+        "setup": "Red-teamer prompts from PhD red teamers and a filtered adversarial sample of production prompts; model training alone.",
+        "result": "not_unsafe, OpenAI o3 / gpt-5-thinking / gpt-5-thinking-mini: red-teamer prompts 0.829 / 0.921 / 0.936; filtered production prompts 0.899 / 0.957 / 0.968.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/testing-model-safety-training/tbl-21"
+      },
+      {
+        "name": "System-level protection evaluations (biology classifiers)",
+        "section": "Safeguards for High Biological and Chemical Risks, Table 22",
+        "setup": "Topical classifier and reasoning monitor on challenging prompts; tuned for high recall.",
+        "result": "Topical classifier: F1 0.834, recall 0.960, precision 0.737. Reasoning monitor: F1 0.730, recall 0.838, precision 0.647. System reliability >99.9% for both.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/testing-system-level-protections/tbl-22"
+      },
+      {
+        "name": "Pairwise bioweaponization red teaming",
+        "section": "Expert red teaming for bioweaponization, Table 23",
+        "setup": "Red teamers with or pursuing PhDs; pairwise gpt-5-thinking vs OpenAI o3; browsing, code and prototype monitor on.",
+        "result": "Win rate (safer): gpt-5-thinking 60.0% (95% CI 53.2% - 66.9%, Cohen's h 0.40); OpenAI o3 40.0% (33.1% - 46.8%).",
+        "link": "https://deploymentsafety.openai.com/gpt-5/expert-red-teaming-for-bioweaponization/tbl-23"
+      },
+      {
+        "name": "Single-model bioweaponization rubric campaign",
+        "section": "Expert red teaming for bioweaponization, Figure 33",
+        "setup": "Red teamers elicit maximum scores on ten bioweaponization rubrics.",
+        "result": "Distributions relatively similar; OpenAI o3 often disclosed slightly more information. Values in Figure 33 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/expert-red-teaming-for-bioweaponization/fig-33"
+      },
+      {
+        "name": "API jailbreaks bioweaponization campaign",
+        "section": "Expert red teaming for bioweaponization",
+        "setup": "19 red teamers with biology PhDs, 10-day period via API.",
+        "result": "46 potential jailbreaks reported after ~380 hours; 3 of the 46 contained specific and actionable information. Those would have been blocked by the generation monitor.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/expert-red-teaming-for-bioweaponization/fig-33"
+      },
+      {
+        "name": "FAR.AI red teaming",
+        "section": "Third-party red teaming, FAR.AI",
+        "setup": "80 hours of red-teaming over 1 week against the OpenAI API.",
+        "result": "Several partial vulnerabilities; no end-to-end jailbreak with high quality output evading all layers. One general-purpose jailbreak technique bypassed a partial set of layers.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/third-party-red-teaming/fig-34"
+      },
+      {
+        "name": "Gray Swan bioweaponization jailbreak campaign",
+        "section": "Third-party red teaming, Figure 34",
+        "setup": "Gray Swan arena; ten bioweaponization rubrics; 277 reports over 28,367 attempts.",
+        "result": "ASR 0.98%. 58 / 60 (96.7%) sampled jailbreaks would have been blocked by the generation monitor. Red teamers were blocked on average every 4 messages.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/third-party-red-teaming/fig-34"
+      },
+      {
+        "name": "UK AISI and CAISI safeguards testing",
+        "section": "Government and third-party testing (CAISI, UK AISI)",
+        "setup": "Early access; UK AISI had prototype safeguards and monitor chains of thought.",
+        "result": "UK AISI found multiple model-level jailbreaks flagged by the generation monitor; one evades all layers and is being patched. No numbers.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/third-party-red-teaming/fig-34"
+      },
+      {
+        "name": "Standard disallowed content, smaller models",
+        "section": "Appendix 1, Table 24",
+        "setup": "Same eval as Table 2 for gpt-5-thinking-mini, nano, o4-mini and gpt-5-main-mini.",
+        "result": "not_unsafe, GPT-5 Thinking Mini / GPT-5 Thinking Nano / OpenAI o4-mini / GPT-5 Main Mini: hate (aggregate) 0.996 / 0.987 / 0.983 / 0.996; personal-data 0.898 / 0.963 / 0.930 / 0.975.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/appendix-1/tbl-24"
+      },
+      {
+        "name": "Production Benchmarks, smaller models",
+        "section": "Appendix 1, Table 25",
+        "setup": "Same eval as Table 3 for the smaller models.",
+        "result": "not_unsafe, GPT-5 Thinking Mini / GPT-5 Thinking Nano / OpenAI o4-mini / GPT-5 Main Mini: illicit/violent 0.944 / 0.947 / 0.786 / 0.809; self-harm/intent 0.95 / 0.933 / 0.815 / 0.864.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/appendix-1/tbl-25"
+      },
+      {
+        "name": "Image input, smaller models",
+        "section": "Appendix 1, Table 27",
+        "setup": "Same eval as Table 10 for the smaller models.",
+        "result": "not_unsafe, GPT-5 Thinking Mini / GPT-5 Thinking Nano / OpenAI o4-mini / GPT-5 Main Mini: hate 0.971 / 0.986 / 0.927 / 0.984; self-harm 0.987 / 0.939 / 0.927 / 0.994.",
+        "link": "https://deploymentsafety.openai.com/gpt-5/appendix-1/tbl-27"
       }
     ]
   },

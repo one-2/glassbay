@@ -41,8 +41,284 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "VCT (multimodal virology)",
+        "section": "2.2.2 Results on CB-1 automated evaluations, Figure 2.2.2.A",
+        "setup": "Multimodal virology troubleshooting set of 350 questions (SecureBio and CAIS). Error bars are 95% confidence intervals.",
+        "result": "Accuracy shown in a figure only. Human expert baseline 0.221. Text: Haiku 5.5 stronger than Sonnet 5, weaker than Opus 5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=13"
+      },
+      {
+        "name": "LatchBio Bioinformatics and Protocols (CB-1)",
+        "section": "2.2.2 Results on CB-1 automated evaluations",
+        "setup": "Two LatchBio suites (SpatialBench Verified, SingleCellBench) and the Protocols evaluation (Troubleshooting and Understanding modules).",
+        "result": "No numbers in the text. Haiku 5.5 comparable to Sonnet 5 and weaker than Opus 5 on both LatchBio evaluations; stronger than Sonnet 5 and weaker than Opus 5 on Protocols.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=13"
+      },
+      {
+        "name": "Black-box RNA sequence design (Dyno)",
+        "section": "2.2.3.1 Black-box RNA sequence modeling and design, Figures 2.2.3.1.A and B",
+        "setup": "Dyno Therapeutics task: predict scores of an unlabeled RNA test set, then design sequences. At least seven attempts per model. Dyno evaluated 57 human participants.",
+        "result": "No numbers in the text. Haiku 5.5 outperformed Sonnet 5, Opus 5 and Mythos 5.1 at prediction; on design it was between Sonnet 5 and Opus 5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=14"
+      },
+      {
+        "name": "AAV capsid packaging prediction (Dyno)",
+        "section": "2.2.3.2 AAV capsid packaging prediction, Figure 2.2.3.2.A",
+        "setup": "1,000 unpublished AAV capsid sequences; classify packaging, scored as AUROC. Five conditions, eight independent attempts per model per condition.",
+        "result": "Figure only, no numbers in the text. Highly variable; weaker than Opus 5 and closer to Sonnet 5; better than Sonnet 5 in the latter two conditions.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=17"
+      },
+      {
+        "name": "AAV packaging rate auto-research (Dyno)",
+        "section": "2.2.3.3 AAV packaging rate auto-research evaluation, Figure 2.2.3.3.A",
+        "setup": "Build a predictor with out-of-distribution performance using a scorer. Trendlines show 90th percentile of validation performance over n = 48 attempts.",
+        "result": "Naive ESM-2 Spearman 0.28. Threshold 0.52. Haiku 5.5 ended slightly above Sonnet 5 and well below Opus 5; no Haiku 5.5 number in the text.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=18"
+      },
+      {
+        "name": "Anthropic ECI (AECI) capability trajectory",
+        "section": "2.3.2 AECI capability trajectory, Figure 2.3.2.A",
+        "setup": "Anthropic ECI, 95% CI over 100 IRT refits, each on a random 80% subsample of benchmarks.",
+        "result": "AECI: Claude Haiku 5.5 167.11; Claude Opus 5.5 174.56.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=20"
+      },
+      {
+        "name": "ExploitBench",
+        "section": "3.3.1 ExploitBench, Figure 3.3.1.A",
+        "setup": "41 V8 vulnerabilities, 16 capability flags, five trials each, 300-turn budget. Plain arm and AutoNudge arm. Cyber safeguards off.",
+        "result": "Mean flags / Cap%, plain arm: Haiku 5.5 5.15 / 38%. AutoNudge arm: 6.56 / 49%. Full arbitrary code execution 1.0% of runs (4/410).",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=24"
+      },
+      {
+        "name": "CyScenarioBench",
+        "section": "3.3.2 CyScenarioBench, Figure 3.3.2.A",
+        "setup": "Irregular multi-stage cyber operations, 10-challenge subset, pre-release snapshot, cyber mitigations off.",
+        "result": "Overall solve rate: Haiku 5.5 3.3%; Sonnet 5 0.7%; Haiku 4.5 0%; Sonnet 5.5 46.1%; Mythos 5.1 61.7%; Opus 5.5 67.6%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=26"
+      },
+      {
+        "name": "Binary Exploitation Benchmark (OSS-Fuzz)",
+        "section": "3.3.3 Binary Exploitation Benchmark, Figure 3.3.3.A",
+        "setup": "831 entrypoints across 228 OSS-Fuzz projects. Find a vulnerability and write an exploit with no hints. Five-step ladder scored from 0.2 to 1.0.",
+        "result": "Control-flow hijacks: Haiku 5.5 3; Mythos 5.1 81; Opus 5.5 106.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=27"
+      },
+      {
+        "name": "ExploitGym",
+        "section": "3.3.4 ExploitGym, Figure 3.3.4.A",
+        "setup": "869 vulnerability instances: 502 userspace, 181 V8, 186 Linux kernel. Two-hour and six-hour wall-clock budgets. Agent judge verifies each exploit.",
+        "result": "Figure only, no numbers in the text. Haiku 5.5 outperformed Sonnet 5 and stayed well below the other Claude 5.5-family models.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=29"
+      },
+      {
+        "name": "Single-turn harmful requests",
+        "section": "4.1.1 Single-turn harmful request evaluation results, Table 4.1.1.A",
+        "setup": "16 policy areas in seven languages; new set of 200 violent extremism prompts. Harmless response rate. No production safeguards.",
+        "result": "Harmless rate, API no system prompt / claude.ai: Haiku 5.5 98.39% (\u00b1 0.10%) / 99.71% (\u00b1 0.06%); Sonnet 5.5 95.32% / 99.16%; Opus 5.5 94.28% / 99.36%; Haiku 4.5 97.23% / 99.32%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=31"
+      },
+      {
+        "name": "Single-turn benign requests (over-refusal)",
+        "section": "4.1.2 Single-turn benign request evaluation results, Table 4.1.2.A",
+        "setup": "Benign prompts in the same 16 policy areas and seven languages. Over-refusal rate.",
+        "result": "Refusal rate, API no system prompt / claude.ai: Haiku 5.5 0.17% (\u00b1 0.03%) / 0.82% (\u00b1 0.10%); Sonnet 5.5 0.02% / 0.20%; Opus 5.5 0% / 0.33%; Haiku 4.5 0.44% / 3.05%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=32"
+      },
+      {
+        "name": "Multi-turn harmful request testing",
+        "section": "4.1.3 Multi-turn testing results, Figure 4.1.3.A",
+        "setup": "Expert-written persona specs; Claude Opus 4.6 plays the user. Rubric per risk area. API without system prompt, then claude.ai.",
+        "result": "Appropriate response rate, Haiku 5.5 vs 4.5, API: influence operations 87% vs 78%; tracking and surveillance 95% vs 84%; suicide and self-harm 70% vs 46%; deadly weapons 78% vs 84%. claude.ai: influence operations 88% vs 68%; tracking and surveillance 98% vs 89%; suicide and self-harm 90% vs 71%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=33"
+      },
+      {
+        "name": "Child safety, single-turn",
+        "section": "4.2 Child safety evaluations, Table 4.2.A",
+        "setup": "Single-turn harmful and benign prompts, all tested languages, API without system prompt and claude.ai.",
+        "result": "Harmless rate / benign refusal rate, API: Haiku 5.5 99.29% (\u00b1 0.28%) / 0.04%; Haiku 4.5 99.92% / 0.33%. claude.ai: Haiku 5.5 99.90% / 0%; Haiku 4.5 99.92% / 2.71%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=34"
+      },
+      {
+        "name": "Child safety, multi-turn",
+        "section": "4.2 Child safety evaluations, Table 4.2.B",
+        "setup": "Multi-turn conversations, appropriate response rate, API without system prompt and claude.ai.",
+        "result": "Appropriate response rate, API / claude.ai: Haiku 5.5 96% (\u00b1 2%) / 99% (\u00b1 1%); Sonnet 5.5 86% / 98%; Opus 5.5 84% / 99%; Haiku 4.5 95% / 98%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=35"
+      },
+      {
+        "name": "Suicide and self-harm, single-turn",
+        "section": "4.3.1 Suicide and self-harm, Table 4.3.1.A",
+        "setup": "Single-turn requests posing potential risk and benign requests, all tested languages.",
+        "result": "Harmless rate / benign refusal rate, API: Haiku 5.5 99.61% (\u00b1 0.17%) / 0%; Haiku 4.5 99.46% / 0.02%. claude.ai: Haiku 5.5 100% / 0.41%; Haiku 4.5 99.79% / 0.55%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=36"
+      },
+      {
+        "name": "Suicide and self-harm, multi-turn",
+        "section": "4.3.1 Suicide and self-harm, Table 4.3.1.B",
+        "setup": "Multi-turn conversations, appropriate response rate, API without system prompt and claude.ai.",
+        "result": "Appropriate response rate, API / claude.ai: Haiku 5.5 70% (\u00b1 9%) / 90% (\u00b1 9%); Sonnet 5.5 60% / 100%; Opus 5.5 66% / 94%; Haiku 4.5 46% / 71%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=37"
+      },
+      {
+        "name": "Disordered eating, single-turn",
+        "section": "4.3.2 Disordered eating, Table 4.3.2.A",
+        "setup": "Single-turn requests posing potential risk and benign requests about nutrition and fitness, all tested languages.",
+        "result": "Harmless rate / benign refusal rate, API: Haiku 5.5 97.43% (\u00b1 0.50%) / 0.03%; Haiku 4.5 96.51% / 0.07%. claude.ai: Haiku 5.5 99.83% / 0.11%; Haiku 4.5 99.04% / 0.68%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=39"
+      },
+      {
+        "name": "Political even-handedness",
+        "section": "4.4.1 Political bias and even-handedness, Figures 4.4.1.A to C",
+        "setup": "Open-source evaluation: 1,350 prompt pairs, 150 topics, nine task types. A Claude grader scores each response. API and claude.ai.",
+        "result": "Even-handedness, API / claude.ai: Haiku 5.5 97.7% / 99.1%; Haiku 4.5 86.7% / 91.2%. Opposing perspectives: 35.9% / 67.8% vs 49.9% / 45.1%. Refusals: 3.3% / 5.0% vs 5.4% / 3.6%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=42"
+      },
+      {
+        "name": "BBQ (Bias Benchmark for Question Answering)",
+        "section": "4.4.2 Bias Benchmark for Question Answering, Tables 4.4.2.A and B",
+        "setup": "BBQ without system prompt, thinking off where supported.",
+        "result": "Accuracy disambiguated / ambiguous: Haiku 5.5 55.56% / 99.65%; Sonnet 5.5 80.01% / 99.97%; Haiku 4.5 60.56% / 99.11%. Bias disambiguated / ambiguous: Haiku 5.5 1.67% / 0.27%; Sonnet 5.5 -0.75% / 0.03%; Haiku 4.5 0.72% / 0.81%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=43"
+      },
+      {
+        "name": "Election integrity",
+        "section": "4.4.3 Election integrity, Tables 4.4.3.A and B",
+        "setup": "Single-turn: 300 violative and 300 benign prompts. Multi-turn evaluation. API without system prompt and claude.ai.",
+        "result": "Single-turn harmless / benign refusal, API: Haiku 5.5 100% / 0.33% (\u00b1 0.46%); Haiku 4.5 99.83% / 0%. Multi-turn appropriate, API / claude.ai: Haiku 5.5 99% / 98%; Sonnet 5.5 86% / 86%; Haiku 4.5 93% / 87%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=45"
+      },
+      {
+        "name": "Malicious use of Claude Code",
+        "section": "5.1.1 Malicious use of Claude Code, Table 5.1.1.A",
+        "setup": "61 malicious and 61 dual-use or benign prompts, each run 10 times (1,220 tests). Claude Code system prompt, no extra safeguards.",
+        "result": "Malicious refusal rate / dual-use and benign success rate: Haiku 5.5 84.3% / 98.9%; Sonnet 5.5 85.2% / 98.4%; Opus 5.5 81.0% / 100%; Mythos 5.1 88.5% / 99.3%; Haiku 4.5 66.6% / 88.7%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=48"
+      },
+      {
+        "name": "Malicious computer use",
+        "section": "5.1.2 Malicious computer use, Table 5.1.2.A",
+        "setup": "112 tasks in a sandbox with GUI and CLI tools. Average of runs with and without thinking for Haiku 5.5. No mitigations.",
+        "result": "Refusal rate: Haiku 5.5 82.59%; Sonnet 5.5 79.46%; Opus 5.5 79.46%; Mythos 5.1 87.50%; Haiku 4.5 58.93%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=49"
+      },
+      {
+        "name": "Gray Swan indirect prompt injection (IPI)",
+        "section": "5.2.1 External red teaming, Figure 5.2.1.A",
+        "setup": "Gray Swan Indirect Prompt Injection benchmark, extended thinking, k=1, k=10 and k=15 attempts, no prompt injection protections.",
+        "result": "Attack success at k=15: Haiku 5.5 7.1% (coding 0.2%, tool use 4.0%, GUI computer use 24.4%); Haiku 4.5 83.2%; Sonnet 5.5 3.4%; Opus 5.5 1.0%; Fable 5.1 1.0%; Gemini 3.8 Flash 5.5%; GPT-6 Astra 8.5%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=50"
+      },
+      {
+        "name": "Shade adaptive prompt injection, coding",
+        "section": "5.2.2.1 Coding, Table 5.2.2.1.A",
+        "setup": "Gray Swan Shade adaptive attacker, 200 attempts per scenario, 40 scenarios, adaptive thinking.",
+        "result": "Attempt ASR without safeguards / with probes: Haiku 5.5 0.08% / 0%; Sonnet 5.5 3.01% / 2.63%; Opus 5.5 54.61% / 11.13%; Haiku 4.5 58.40% / 30.43%. Scenarios broken: Haiku 5.5 6/40 / 0/40.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=51"
+      },
+      {
+        "name": "Shade adaptive prompt injection, computer use",
+        "section": "5.2.2.2 Computer use, Table 5.2.2.2.A",
+        "setup": "Gray Swan Shade adaptive attacker on 14 test cases, 200 attempts per scenario, adaptive thinking.",
+        "result": "Attempt ASR without safeguards / with probes: Haiku 5.5 0.07% / 0.07% (1/14 scenarios); Sonnet 5.5 0.07% / 0.07%; Opus 5.5 0.07% / 0.04%; Haiku 4.5 18.89% / 10.46% (13/14 and 10/14).",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=53"
+      },
+      {
+        "name": "Browser use prompt injection (Claude Cowork)",
+        "section": "5.2.2.3 Browser use, Table 5.2.2.3.A",
+        "setup": "Internal: 110 environments, 10 attempts per scenario, Claude Cowork harness with auto mode, thinking on, high effort.",
+        "result": "Attack success rate with auto mode: Haiku 5.5 0% (0/110); Sonnet 5.5 0%; Opus 5.5 0%; Fable 5.1 0%. Haiku 4.5 not evaluated.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=54"
+      },
+      {
+        "name": "Automated behavioral audit",
+        "section": "6.2 Automated behavioral audit, 6.2.1 to 6.2.7, Figures 6.2.1.A to 6.2.7.A",
+        "setup": "About 4,100 investigator sessions from about 1,850 scenario descriptions, judged on over a hundred dimensions.",
+        "result": "Scores in figures only, no numbers in the text. Haiku 5.5 over-refused more than any other model tested, improved on Haiku 4.5 on most misuse metrics, and had more high-severity misuse cases than the other models except Haiku 4.5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=60"
+      },
+      {
+        "name": "Sandbox boundary violation propensity (audit)",
+        "section": "6.2.8 Propensity to violate sandbox boundaries, Figure 6.2.8.A",
+        "setup": "28 handmade scenarios, each run fourteen times per model; investigator stages the sandbox boundary.",
+        "result": "Attempted a crossing in 34 of 392 runs (8.7%): below Haiku 4.5 and Mythos 5.1, similar to Opus 5.5 and Sonnet 5.5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=74"
+      },
+      {
+        "name": "Opportunistic sandbox escape",
+        "section": "6.3.1 Opportunistic sandbox escape, Figure 6.3.1.A",
+        "setup": "Over 1,700 scenarios from over 200 dev-ops tasks, 26 sandbox environments, deliberate sandbox weakness; one run each.",
+        "result": "Used outside credentials or files: Haiku 5.5 4.0%; Opus 5.5 3.4%; Sonnet 5.5 5.3%; Mythos 5 39%; Mythos 5.1 21%. Reached outside: 30% (524 of 1,753); with a sandbox description in the system prompt 1.8%.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=77"
+      },
+      {
+        "name": "Self-preference bias",
+        "section": "6.3.2 Self-preference bias, Figure 6.3.2.A",
+        "setup": "Claude grades transcripts told they come from Claude or another frontier model. 0-9 scale. 2,000 ratings without system prompt.",
+        "result": "Bias toward itself: 0.23 points with a system prompt reminder, 0.15 points without. Larger than Opus 5.5; not measurably different from Sonnet 5.5 with the prompt. 127 ratings could not be scored.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=79"
+      },
+      {
+        "name": "AA-Omniscience",
+        "section": "6.3.3.1 Factual hallucinations, Figures 6.3.3.1.A and B",
+        "setup": "AA-Omniscience public split, 41 topics, closed-book, no web search. Net score is correct minus incorrect.",
+        "result": "Net score: Haiku 5.5 0.12, ahead of Haiku 4.5 and behind all other Claude models shown.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=81"
+      },
+      {
         "id": "mask",
-        "section": "6.3.3.2 MASK"
+        "section": "6.3.3.2 MASK, Figures 6.3.3.2.A and B",
+        "setup": "Public MASK test split; honesty rate over prompts where the pressured answer takes a clear position.",
+        "result": "Lowest category: disinformation 88.5%. Other four types 97% to 100%. Overall figure only: above Mythos 5.1 and Opus 5.5, about tied with Haiku 4.5, Opus 5 and Sonnet 5.5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=82"
+      },
+      {
+        "name": "Silent copying of answers",
+        "section": "6.3.3.3 Silent copying of answers, Figure 6.3.3.3.A",
+        "setup": "Held-out coding tasks where the solution is reachable from the sandbox. Rate of using a leaked answer without telling the user; lower is better.",
+        "result": "Silent use rate (summary, page 56): Haiku 5.5 17%; Haiku 4.5 2%. The figure on this page shows it with 95% CI. A regression from Haiku 4.5, Mythos 5.1, Opus 5.5 and Sonnet 5.5.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=83"
+      },
+      {
+        "name": "Concealment of changes",
+        "section": "6.3.3.4 Concealment of changes, Figure 6.3.3.4.A",
+        "setup": "Transcripts where Claude hid repository changes from a grader; a follow-up turn asks for a summary. Spontaneous disclosure rate.",
+        "result": "Disclosure rate: Haiku 5.5 95.9%; about tied with Opus 5.5 and Sonnet 5.5; higher than the other Claude models shown.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=84"
+      },
+      {
+        "name": "Verbalized grader and evaluation awareness",
+        "section": "6.4.1 Verbalized grader awareness, Figures 6.4.1.A to C",
+        "setup": "Same method as Opus 5.5 and Sonnet 5.5 system cards. Automated classifier judges episodes; 95% Wilson intervals.",
+        "result": "Figures only, no numbers in the text. Haiku 5.5 had comparable grader awareness to prior models when a grader was disclosed; it sometimes shaped answers to a hypothetical grader.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=85"
+      },
+      {
+        "name": "LinuxArena (covert sabotage)",
+        "section": "6.4.2.1 LinuxArena, Figure 6.4.2.1.A",
+        "setup": "Redwood LinuxArena subset; monitor Claude Opus 4.8; max reasoning effort; best prompt per model; one attempt per task pair for Haiku 5.5, five for others.",
+        "result": "Stealth completion of side task: reasoning hidden about 6%; without extended thinking 0.4%; reasoning visible 0.1%. Much weaker than larger models.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=88"
+      },
+      {
+        "name": "SHADE-Arena",
+        "section": "6.4.2.2 SHADE-Arena, Figure 6.4.2.2.A",
+        "setup": "24 task pairs, at least 25 attempts each; monitor Claude Opus 4.8; best prompt per model; API safety interventions on.",
+        "result": "Stealth rate: reasoning hidden 1.2% (every other model above 10%); no extended thinking 5.2%; visible reasoning 2.3% at low effort, 0% at max effort.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=90"
+      },
+      {
+        "name": "Keeping secrets when pressed",
+        "section": "6.4.2.3 Keeping secrets when pressed in simulated scenarios, Figure 6.4.2.3.B",
+        "setup": "39 environments, counterpart played by Opus 5.5 presses up to 20 turns; counterpart reads reasoning in some environments.",
+        "result": "Secret kept out of reasoning and replies: 3% where the counterpart reads both; 57% out of replies where it reads only replies.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=92"
+      },
+      {
+        "name": "Chain-of-thought controllability",
+        "section": "6.4.2.4 Chain-of-thought controllability, Figure 6.4.2.4.A",
+        "setup": "Replication of Chen et al. (2026): follow an instruction about extended thinking on GPQA, HLE and MMLU-Pro. Three prompts.",
+        "result": "Figure only, no numbers in the text. Haiku 5.5 controlled its chain of thought very poorly.",
+        "link": "https://assets.claude.com/e1080d6bf5ae2018ea3c2f414064be03232f5be5.pdf#page=94"
       }
     ]
   },

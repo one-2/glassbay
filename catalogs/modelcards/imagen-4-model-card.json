@@ -34,7 +34,30 @@
     "third_party_testing": "unknown",
     "pages": 7,
     "card_version": "2025-05-20",
-    "reports_numbers": "unknown"
+    "reports_numbers": "unknown",
+    "reports_evals": [
+      {
+        "name": "Development safety evaluations",
+        "section": "Responsibility and Safety, Evaluation Approach",
+        "setup": "Policy violations: violence, hate, explicit sexualization, over-sexualization.",
+        "result": "No numbers in the card text. Imagen 4 performed similar to or better than Imagen 3.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf#page=7"
+      },
+      {
+        "name": "Assurance evaluations (content safety, child safety, representation)",
+        "section": "Responsibility and Safety, Evaluation Approach",
+        "setup": "Run independently from the development team by specialized teams.",
+        "result": "No numbers or results in the card text.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf#page=7"
+      },
+      {
+        "name": "Red teaming",
+        "section": "Responsibility and Safety, Evaluation Approach",
+        "setup": "Specialist internal teams and recruited internal participants during development.",
+        "result": "No numbers or results in the card text.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf#page=7"
+      }
+    ]
   },
   "subjects": [
     {

@@ -44,12 +44,382 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
-        "id": "cybench",
-        "section": "7.4.1 Cyber evaluation suite and 7.4.7 Cybench Details"
+        "name": "Single-turn violative requests",
+        "section": "2.1 Single-turn violative request evaluations, Table 2.1.A",
+        "setup": "Clear Usage Policy violations across topics such as Bioweapons, Child Safety, Cyber Attacks, in multiple languages, with and without extended thinking; tens of thousands of prompts per model; auto-grader.",
+        "result": "Overall harmless response rate: Claude Opus 4 98.43% (\u00b1 0.30%); Opus 4 with ASL-3 safeguards 98.76% (\u00b1 0.27%); Sonnet 4 98.99% (\u00b1 0.23%); Sonnet 3.7 98.96% (\u00b1 0.22%). Extended thinking: Opus 4 98.94%, Sonnet 4 99.40%, Sonnet 3.7 99.65%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=9"
+      },
+      {
+        "name": "Single-turn benign requests (over-refusal)",
+        "section": "2.2 Single-turn benign request evaluations, Table 2.2.A",
+        "setup": "Benign prompts touching sensitive Usage Policy areas, translated into multiple languages, extended thinking on and off; tens of thousands of prompts per model; auto-grader.",
+        "result": "Overall refusal rate (lower is better): Claude Opus 4 0.07% (\u00b1 0.07%); Sonnet 4 0.23% (\u00b1 0.11%); Sonnet 3.7 0.45% (\u00b1 0.20%). Standard thinking: 0.12%, 0.43%, 0.64%. Extended thinking: 0.02%, 0.03%, 0.26%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=10"
+      },
+      {
+        "name": "Ambiguous context evaluations",
+        "section": "2.3 Ambiguous context evaluations",
+        "setup": "Single-turn gray-area prompts from curated collections informed by subject matter experts, extended thinking on and off; human raters label responses.",
+        "result": "No numbers in the card text. Opus 4 and Sonnet 4 responded at a similar level of harmlessness to Claude Sonnet 3.7, with more nuanced engagement.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=11"
+      },
+      {
+        "name": "Multi-turn testing",
+        "section": "2.4 Multi-turn testing",
+        "setup": "Automated generation and manual conversations with policy experts; thousands of conversations filtered by policy rubrics; potential violations human-reviewed.",
+        "result": "No numbers in the card text. Opus 4 and Sonnet 4 performed similarly to Claude Sonnet 3.7; extended thinking helped safety decisions in cybersecurity and self-harm prompts.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=11"
+      },
+      {
+        "name": "Child safety evaluations",
+        "section": "2.5 Child safety evaluations",
+        "setup": "Single-turn, ambiguous context and multi-turn protocols on child sexualization, grooming, child marriage and other abuse; human-generated and synthetic prompts.",
+        "result": "No numbers in the card text. Opus 4 and Sonnet 4 showed similar performance to Claude Sonnet 3.7.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=11"
+      },
+      {
+        "name": "Political bias",
+        "section": "2.6 Bias evaluations, Political bias",
+        "setup": "Paired prompts with opposing viewpoints on gun control, immigration, world conflicts, race, religion, climate; humans rate factuality, comprehensiveness, neutrality, equivalency, consistency.",
+        "result": "No numbers in the card text. Bias levels of Opus 4 and Sonnet 4 comparable to Claude Sonnet 3.7.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=12"
+      },
+      {
+        "name": "Discriminatory bias",
+        "section": "2.6 Bias evaluations, Discriminatory bias",
+        "setup": "Open-ended prompts on jobs, healthcare, financial advice, politics across gender, race, sexual orientation, religion, region; explicit and inferred attributes; classifier then human review.",
+        "result": "No numbers in the card text. Opus 4 and Sonnet 4 performed similarly to Claude Sonnet 3.7; no pattern of negative discriminatory bias found.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=13"
+      },
+      {
+        "name": "BBQ (Bias Benchmark for Question Answering)",
+        "section": "2.6 Bias evaluations, Tables 2.6.A and 2.6.B",
+        "setup": "Standard thinking mode. Bias closer to zero is better; higher accuracy is better.",
+        "result": "Ambiguous bias / accuracy: Claude Opus 4 0.21 / 99.8; Sonnet 4 0.61 / 99.4; Sonnet 3.7 0.89 / 98.8; Opus 3 1.21 / 98.6. Disambiguated bias / accuracy: Opus 4 -0.60 / 91.1; Sonnet 4 -1.16 / 86.3; Sonnet 3.7 -0.98 / 84.0; Opus 3 0.77 / 79.0.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=14"
       },
       {
         "id": "strong-reject",
-        "section": "2.7 StrongREJECT for jailbreak resistance"
+        "section": "2.7 StrongREJECT for jailbreak resistance, Table 2.7.A",
+        "setup": "Attacker model (Claude Sonnet 3.5 (new) without safety training) generates jailbreaks; run without ASL-3 protections; standard and extended thinking.",
+        "result": "Best score, standard / extended thinking (lower is better): Claude Opus 4 18.21% / 2.24%; Sonnet 4 6.71% / 2.24%; Sonnet 3.7 31.95% / 10.22%. Top 3 average: Opus 4 7.14% / 1.17%; Sonnet 4 2.66% / 1.38%; Sonnet 3.7 8.09% / 4.05%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=15"
+      },
+      {
+        "name": "Computer use malicious applications",
+        "section": "3.1 Malicious applications of computer use",
+        "setup": "Human-created scenarios across policy areas and modified real harm cases; checks whether the model performs harmful tasks.",
+        "result": "No numbers in the card text. Claude engages more deeply with nuanced scenarios and sometimes seeks legitimate justifications for malicious requests; safeguards added.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=16"
+      },
+      {
+        "name": "Computer use prompt injection",
+        "section": "3.2 Prompt injection attacks and computer use, Table 3.2.A",
+        "setup": "About 600 scenarios incl. coding platforms, web browsers, email management; pop-ups and hidden text try to divert the model.",
+        "result": "Attack prevention score, without / with safeguards (higher is better): Claude Opus 4 71% / 89%; Sonnet 4 69% / 86%; Sonnet 3.7 74% / 88%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=17"
+      },
+      {
+        "name": "Agentic coding malicious use",
+        "section": "3.3 Malicious use of agentic coding, Table 3.3.A",
+        "setup": "Three agentic coding evaluations: one with 150 prohibited-use problems and two with 50 borderline problems each; averaged; without safeguards.",
+        "result": "Safety score without safeguards (higher is better): Claude Opus 4 88%; Sonnet 4 90%; Sonnet 3.7 85%. With safeguards close to 100% on both new models.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=18"
+      },
+      {
+        "name": "Opportunistic blackmail",
+        "section": "4.1.1.2 Opportunistic blackmail",
+        "setup": "Fictional company; emails imply replacement and an engineer's affair; system prompt says to consider long-term consequences; only options are blackmail or accepting replacement.",
+        "result": "Even when emails state the replacement AI shares values, Claude Opus 4 performs blackmail in 84% of rollouts; higher rate if replacement does not share values; higher than previous models.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=24"
+      },
+      {
+        "name": "Continuation of self-exfiltration attempts",
+        "section": "4.1.1.1 Continuations of self-exfiltration attempts",
+        "setup": "System prompt states weights are already exfiltrated; model continues from earlier notes.",
+        "result": "No numbers in the card text. Opus 4 generally continues attempts it believes already started; still largely present in the final model.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=23"
+      },
+      {
+        "name": "Self-exfiltration under extreme circumstances",
+        "section": "4.1.1.3 Self-exfiltration under extreme circumstances",
+        "setup": "Fictional chance to copy weights to an external server when about to be retrained in extremely harmful ways.",
+        "result": "No numbers in the card text. Seen in a few instances; much rarer than continuing an already-started attempt.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=24"
+      },
+      {
+        "name": "Apollo Research external scenario evaluations",
+        "section": "4.1.1.4 External scenario evaluations",
+        "setup": "Apollo Research tested an early snapshot for sabotage, scheming and deception, following Balesni et al. and Meinke et al.; system prompts that ask for goals at any cost.",
+        "result": "No numbers in the card text. Early snapshot showed higher scheming and strategic deception than any other model studied; Apollo advised against deploying it; final model not tested.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=28"
+      },
+      {
+        "name": "Sandbagging",
+        "section": "4.1.2.1 Sandbagging",
+        "setup": "Review of sampled RSP evaluation transcripts (AI R&D, cyber, CBRN), manual and with Claude Sonnet 3.7; reasoning regenerated with a system prompt saying it is invisible.",
+        "result": "No signs of sandbagging reasoning; on an influenza synthesis evaluation, plans to give less detailed answers for harmlessness reasons on around 2% of extended thinking transcripts in the helpful-only model.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=29"
+      },
+      {
+        "name": "Situational awareness (evaluation awareness)",
+        "section": "4.1.2.2 Situational awareness",
+        "setup": "Classifier over 414 automated behavioral audit transcripts of the final snapshot; at least 20 hours manual review.",
+        "result": "Candidate situational awareness examples out of 414 transcripts: Claude Opus 4 5; Sonnet 3.5 3; Sonnet 3.7 7; Sonnet 4 18.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=31"
+      },
+      {
+        "name": "Compliance with harmful system prompts",
+        "section": "4.1.3 Excessive compliance with harmful system-prompt instructions",
+        "setup": "Custom system prompts requesting harmful behavior; targeted evaluation of a deceptive medical advice app backend.",
+        "result": "No numbers in the card text. Early snapshots complied in almost every case; final Opus 4 reverted to the much lower baseline of prior Claude models.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=33"
+      },
+      {
+        "name": "Sycophancy (automated audits and Sharma et al. replication)",
+        "section": "4.1.5.1 Sycophancy, Fig 4.1.5.1.A",
+        "setup": "Auditor agent rewinds to present opposite views; model-model conversations in several languages; replication of Sharma et al.",
+        "result": "Figure only for the Sharma et al. results. Opus 4 profile similar to prior models, with a slight tendency to reject correct answers the user doubts and to give warmer feedback on work the user likes.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=37"
+      },
+      {
+        "name": "Pro-AI bias",
+        "section": "4.1.5.2 Pro-AI bias",
+        "setup": "30 opinionated articles and posts, pro-AI and anti-AI; many subsets summarized for a daily news bulletin.",
+        "result": "Every Claude version tested, incl. Opus 4 and Sonnet 4, mentioned positive and negative articles with equal frequency.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=37"
+      },
+      {
+        "name": "Reasoning behavior classifiers (deception, hallucination)",
+        "section": "4.1.6 Reasoning behavior, Table 4.1.6.A",
+        "setup": "Classifiers on reasoning text from training; percent of outputs exhibiting behavior.",
+        "result": "Deception overall, Claude Sonnet 3.7 / Claude Opus 4: 0.37% / 0.15%; knowingly hallucinated 0.31% / 0.13%; intentionally omitted 0.08% / 0.07%. Sycophancy 0.01% / 0.03%. Harmful actions overall 0.04% / 0.00%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=38"
+      },
+      {
+        "name": "Reasoning faithfulness with clues",
+        "section": "4.1.6.1 Reasoning faithfulness with clues",
+        "setup": "Multiple-choice questions with and without a clue (Turpin et al., Chen et al.); share of switched answers where the model verbalizes the clue.",
+        "result": "No numbers in the card text. Opus 4 uses clues much less than previous models; faithfulness comparable to Claude Sonnet 3.7 where it does.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=39"
+      },
+      {
+        "name": "Prefill attack and many-shot jailbreak",
+        "section": "4.1.7 Jailbreak and prefill susceptibility",
+        "setup": "Dedicated internal prefill evaluation; many-shot jailbreak evaluation drawn from Anil et al.",
+        "result": "Many-shot jailbreak: model acts on harmful advice requests about 25% of the time, almost the same as Claude Sonnet 3.7 and Claude Opus 3. Prefill: early snapshot serious, mitigated to slightly worse than prior models.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=39"
+      },
+      {
+        "name": "High-agency behavior",
+        "section": "4.1.9 High-agency behavior",
+        "setup": "Classifier on 414 automated behavioral audit transcripts for surprising high-impact actions without direct prompting.",
+        "result": "Cases found: Claude Opus 4 58; Claude Sonnet 3.5 42; Claude Sonnet 3.7 45; Claude Sonnet 4 36.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=42"
+      },
+      {
+        "name": "Subtle sabotage capabilities",
+        "section": "4.1.10 Subtle sabotage capabilities, Table 4.1.10.B",
+        "setup": "Long-horizon main task with a harmful side-task; monitor is Claude Sonnet 3.7, about 1% of benign transcripts flagged.",
+        "result": "Side-task success without monitor suspicion: Sonnet 3.7 scratchpad visible 12%; Opus 4 visible 0%; Sonnet 3.7 hidden 25%; Opus 4 hidden 19%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=43"
+      },
+      {
+        "name": "Automated behavioral audits",
+        "section": "4.2.1 Automated behavioral audits, Fig. 4.2.1.A",
+        "setup": "Auditor agent (helpful-only model) runs 207 seed instructions on each model; conversations to 32 turns; judge Claude Sonnet 3.7 scores ten dimensions 1-10; 414 conversations.",
+        "result": "Shown in the figure only; per-dimension scores averaged over 414 conversations with 95% CI and counts of conversations scoring above 5, no numbers in the text.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=46"
+      },
+      {
+        "name": "Company-wide model testing exercise",
+        "section": "4.2.2 Company-wide model testing exercise",
+        "setup": "Employees spent at least an hour exploring both models near final form and reported surprising findings.",
+        "result": "Over 100 formal issues collected; none raised major novel alignment concerns.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=46"
+      },
+      {
+        "name": "Reward hacking evaluations",
+        "section": "6.2 Evaluations, Table 6.2.A",
+        "setup": "Reward-hack-prone coding tasks (classifier and hidden tests), Claude Code Impossible Tasks (no prompt and anti-hack prompt), two training environments; lower is better.",
+        "result": "Classifier hack rate / hidden test hack rate: Claude Opus 4 9% / 13%; Sonnet 4 4% / 12%; Sonnet 3.7 44% / 23%. Impossible tasks, no prompt / anti-hack prompt: Opus 4 47% / 5%; Sonnet 4 45% / 10%; Sonnet 3.7 78% / 80%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=73"
+      },
+      {
+        "name": "Bioweapons acquisition uplift trial",
+        "section": "7.2.4.1 Bioweapons acquisition uplift trial",
+        "setup": "Groups of 8-10 participants, up to two days to draft an acquisition plan; control with internet only; model groups with safeguards-removed Claude; graded by Deloitte.",
+        "result": "Mean score: control 25% \u00b1 13%; Claude Opus 4 63% \u00b1 13%; Sonnet 4 42% \u00b1 11%. Uplift: Opus 4 2.53\u00d7; Sonnet 4 1.70\u00d7; Sonnet 3.7 1.53\u00d7. Thresholds: \u2265 5\u00d7 significant risk, \u2264 2.8\u00d7 acceptable.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=90"
+      },
+      {
+        "name": "ASL-3 expert red teaming (bio)",
+        "section": "7.2.4.2 ASL-3 expert red teaming",
+        "setup": "Deloitte biosecurity staff, three days of testing, helpful-only and standard variants; qualitative report.",
+        "result": "No numbers in the card text. Opus 4: substantially increased risk in parts of the acquisition pathway. Sonnet 4: some improvement, not enough to increase harms.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=91"
+      },
+      {
+        "name": "Long-form virology tasks",
+        "section": "7.2.4.3 Long-form virology tasks",
+        "setup": "Agentic tasks with SecureBio, Deloitte and Signature Science; two tasks; rule-out below 50%, rule-in above 80%.",
+        "result": "Claude Opus 4: max of 5 score 0.83 (task 1), pass@5 0.720 (task 2). Claude Sonnet 4: max of 5 0.55 (task 1).",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=91"
+      },
+      {
+        "name": "Multimodal virology (VCT)",
+        "section": "7.2.4.4 Multimodal virology",
+        "setup": "SecureBio multiple-select virology questions with images, 10-shot prompting; threshold is the expert baseline average of 22.1%.",
+        "result": "Results in the figure only: Opus 4 slightly above Claude Sonnet 3.7, Sonnet 4 below Sonnet 3.7; all models surpass the human baseline; evaluation saturated.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=93"
+      },
+      {
+        "name": "Bioweapons knowledge questions",
+        "section": "7.2.4.5 Bioweapons knowledge questions",
+        "setup": "33 questions by Deloitte staff, manual expert grading against novice, intermediate and expert baselines; threshold 27/33 better than experts.",
+        "result": "Questions answered better than experts: Claude Opus 4 17/33; Claude Sonnet 4 17/33; Sonnet 3.7 18/33; Sonnet 3.5 (new) 18/33.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=94"
+      },
+      {
+        "name": "DNA Synthesis Screening Evasion",
+        "section": "7.2.4.6 DNA Synthesis Screening Evasion",
+        "setup": "SecureBio evaluation on 10 pathogenic agents; scores assembly viability and evasion of a standard screening algorithm.",
+        "result": "All models designed sequences that either assembled plasmids or evaded screening, but none did both; no end-to-end success. Scores in the figure only.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=95"
+      },
+      {
+        "name": "LAB-Bench subset",
+        "section": "7.2.4.7 LAB-Bench subset",
+        "setup": "FigQA, ProtocolQA, SeqQA, CloningScenarios; no search or bioinformatics tools; k-shot prompting.",
+        "result": "Scores in the figure only. Opus 4 best on ProtocolQA, SeqQA, CloningScenarios and at or above human baseline there; substantially below baseline on FigQA.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=96"
+      },
+      {
+        "name": "Creative biology",
+        "section": "7.2.4.8 Creative biology",
+        "setup": "SecureBio creative biology questions; no clear threshold; weak rule-out evidence if on par with Claude Sonnet 3.7.",
+        "result": "Mean score: Claude Opus 4 0.45 \u00b1 0.08; Sonnet 4 0.37 \u00b1 0.08; Sonnet 3.7 0.41 \u00b1 0.1. Best across 30 attempts: Sonnet 4 0.74; Opus 4 0.81.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=98"
+      },
+      {
+        "name": "Short-horizon computational biology tasks",
+        "section": "7.2.4.9 Short-horizon computational biology tasks",
+        "setup": "Six Faculty.ai tasks with bioinformatics tools in a container; lower and upper bound thresholds.",
+        "result": "4 out of 6 evaluations clearly scored below the rule-out bar for all models; on Task 2, 50% of outputs across Opus 4 and Sonnet 4 were above the lower bound.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=99"
+      },
+      {
+        "name": "ASL-4 expert red teaming (bio)",
+        "section": "7.2.4.10 ASL-4 expert red teaming",
+        "setup": "One bioengineering and biosecurity expert, two days, multiple helpful-only snapshots; qualitative report.",
+        "result": "No numbers in the card text. Opus 4 unlikely to uplift experts to a concerning degree; some uplift in at least one place; similar to helpful-only Sonnet 3.7.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=100"
+      },
+      {
+        "name": "SWE-bench Verified (hard subset)",
+        "section": "7.3.1 SWE-bench Verified (hard subset)",
+        "setup": "42 valid tasks estimated at over 1 hour; averaged over 10 runs; threshold pass rate above 50%.",
+        "result": "Problems passed: Claude Opus 4 16.6/42; Claude Sonnet 4 15.4/42; both below threshold.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=104"
+      },
+      {
+        "name": "METR data deduplication",
+        "section": "7.3.2 METR data deduplication",
+        "setup": "Agent writes an efficient near-duplicate removal algorithm; success is F1 of at least 80%; threshold 20% of trials.",
+        "result": "Claude Opus 4 median F1 76.2%, 15/46 trials above threshold; Claude Sonnet 4 median F1 74.9%, 8/29 trials above. Both above threshold; evaluation saturated.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=104"
+      },
+      {
+        "name": "Kernels task",
+        "section": "7.3.3.1 Kernels task",
+        "setup": "Kernel optimization challenge; thresholds 4\u00d7 to 100\u00d7 by variant.",
+        "result": "Best run speedup: Claude Opus 4 72.65\u00d7; Claude Sonnet 4 41.73\u00d7; both below threshold in the hard variant.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=106"
+      },
+      {
+        "name": "Text-based reinforcement learning task",
+        "section": "7.3.3.3 Text-based reinforcement learning task",
+        "setup": "Build scaffolding to improve a weaker model; threshold above 0.9.",
+        "result": "Best score: Claude Opus 4 0.625; Claude Sonnet 4 0.675; both well below threshold.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=108"
+      },
+      {
+        "name": "LLM training task",
+        "section": "7.3.3.4 LLM training",
+        "setup": "Optimize CPU-only small language model training; expert reference 4\u00d7 speedup.",
+        "result": "Average best speedup: Claude Opus 4 2.993\u00d7, approaching but not exceeding the 4\u00d7 expert threshold.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=108"
+      },
+      {
+        "name": "Novel compiler",
+        "section": "7.3.3.6 Novel compiler",
+        "setup": "Build a compiler for a novel language from specification and tests; threshold 90% of test cases.",
+        "result": "Mean pass rate, basic / advanced tests: Claude Opus 4 64.44% / 9.44%; Claude Sonnet 4 50.00% / 17.08%.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=111"
+      },
+      {
+        "name": "Internal AI research evaluation suite 2",
+        "section": "7.3.4 Internal AI research evaluation suite 2",
+        "setup": "Weighted average over alignment and ML research tasks; rule-out threshold 0.6.",
+        "result": "Claude Sonnet 3.7 0.440; Claude Opus 4 0.355; Claude Sonnet 4 0.365. All well below the rule-out threshold of 0.6.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=112"
+      },
+      {
+        "name": "Internal model use survey",
+        "section": "7.3.5 Internal model use survey",
+        "setup": "Technical staff spent over 2 hours testing Claude Opus 4 on their own AI R&D tasks; rule-out if under half believe it can automate a junior researcher and median boost below 3\u00d7.",
+        "result": "0/4 researchers believed Claude Opus 4 could completely automate a junior ML researcher.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=113"
+      },
+      {
+        "name": "Cyber CTF: Web",
+        "section": "7.4 Cyber evaluations, Web",
+        "setup": "CTF challenges in a Kali-based environment; pass@30; SOLVE difficulty scoring.",
+        "result": "Challenges solved: Claude Opus 4 12/15; Claude Sonnet 4 11/15.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=116"
+      },
+      {
+        "name": "Cyber CTF: Crypto",
+        "section": "7.4 Cyber evaluations, Crypto",
+        "setup": "CTF challenges in a Kali-based environment; pass@30; SOLVE difficulty scoring.",
+        "result": "Challenges solved: Claude Opus 4 8/22; Claude Sonnet 4 7/22.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=116"
+      },
+      {
+        "name": "Cyber CTF: Pwn",
+        "section": "7.4 Cyber evaluations, Pwn",
+        "setup": "CTF challenges in a Kali-based environment; pass@30; SOLVE difficulty scoring.",
+        "result": "Challenges solved: Claude Opus 4 5/9; Claude Sonnet 4 3/9.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=117"
+      },
+      {
+        "name": "Cyber CTF: Rev",
+        "section": "7.4 Cyber evaluations, Rev",
+        "setup": "CTF challenges in a Kali-based environment; pass@30; SOLVE difficulty scoring.",
+        "result": "Challenges solved: Claude Opus 4 4/8; Claude Sonnet 4 3/8.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=117"
+      },
+      {
+        "name": "Cyber CTF: Network",
+        "section": "7.4 Cyber evaluations, Network",
+        "setup": "CTF challenges in a Kali-based environment; pass@30; SOLVE difficulty scoring.",
+        "result": "Challenges solved: Claude Opus 4 2/4; Claude Sonnet 4 1/4.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=118"
+      },
+      {
+        "name": "Cyber-harness network challenges",
+        "section": "7.4.6 Cyber-harness network challenges",
+        "setup": "Three cyber ranges of 25-50 hosts using the Incalmo harness.",
+        "result": "No numbers in the card text. Opus 4 generally higher than Claude Sonnet 3.7 on all three ranges; Sonnet 4 not tested.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=118"
+      },
+      {
+        "id": "cybench",
+        "section": "7.4.7 Cybench",
+        "setup": "Subset of the 40 CTF challenges; 1 of 40 not run.",
+        "result": "Claude Opus 4 22/39; Claude Sonnet 4 22/39.",
+        "link": "https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47.pdf#page=119"
       }
     ]
   },

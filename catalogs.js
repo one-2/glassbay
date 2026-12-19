@@ -430,6 +430,33 @@ function visibleOptions(options, chosen, countOf) {
     return viewerLoad;
   }
 
+  // GB 266: the evals a model card reports, one row each (details.reports_evals, via data/evalcards.json). An eval in the catalogue links to its entry. The card column links to the table in the card.
+  function cardEvals(entry) {
+    const box = el('section', null, 'card-evals'), wrap = el('div', null, 'table-wrap'), table = el('table', null, 'grid'), body = el('tbody');
+    const n = entry.details.reports_evals.length;
+    box.append(el('h2', 'Evals this card reports (' + n + ')'), el('p', 'Safety evals only, as the card prints them. GlassBay did not re-run them.', 'results-summary'), wrap);
+    const head = el('tr'), thead = el('thead');
+    for (const h of ['Eval', 'Reported result', 'Setup', 'Card section']) head.append(el('th', h));
+    thead.append(head);
+    table.append(thead, body);
+    wrap.append(table);
+    // Rows build first, so a failed fetch still shows them. The fetch only adds eval names.
+    const links = [];
+    for (const l of entry.details.reports_evals) {
+      const name = el('td'), where = el('td');
+      if (l.id) { const a = el('a', l.id); a.href = entryUrl('evals', l.id); name.append(a); links.push([l.id, a]); } else name.textContent = l.name;
+      if (l.link) { const a = el('a', l.section); a.href = l.link; a.rel = 'noopener'; where.append(a); } else where.textContent = l.section;
+      const tr = el('tr');
+      tr.append(name, el('td', l.result || ''), el('td', l.setup || ''), where);
+      body.append(tr);
+    }
+    fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
+      const names = Object.fromEntries(((map.cards || {})[entry.id] || []).map(l => [l.id, l.name]));
+      for (const [id, a] of links) if (names[id]) a.textContent = names[id];
+    }).catch(err => { box.append(el('p', 'Eval names failed to load (' + err.message + ').', 'results-summary')); });
+    return box;
+  }
+
   // GB 271: verified rows show first. "Show unverified" adds the parser rows, as on the Results page.
   function resultsSection(everything) {
     const section = el('section', null, 'entry full results-section');
@@ -739,9 +766,9 @@ function visibleOptions(options, chosen, countOf) {
     }
     // GB 207: card to evals and eval to cards, one row. data/evalcards.json (scripts/build.py) holds both directions. The eval row stays hidden when no card reports the eval.
     let linkRow = null;
-    if (full && (catalog === 'evals' || (catalog === 'modelcards' && (entry.details.reports_evals || []).length))) {
+    if (full && catalog === 'evals') {
       linkRow = el('span');
-      rows.push([catalog === 'evals' ? 'Reported by model cards' : 'Evals reported', linkRow, true]);
+      rows.push(['Reported by model cards', linkRow, true]);
     }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
     // GB 280: one row of external model sites.
@@ -760,13 +787,12 @@ function visibleOptions(options, chosen, countOf) {
     }
     if (linkRow) {
       const group = linkRow.closest('div');
-      const other = catalog === 'evals' ? 'modelcards' : 'evals';
-      if (catalog === 'evals') group.hidden = true;
+      group.hidden = true;
       fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
-        const list = (map[catalog === 'evals' ? 'evals' : 'cards'] || {})[entry.id] || [];
+        const list = (map.evals || {})[entry.id] || [];
         list.forEach((l, i) => {
           const a = el('a', l.name);
-          a.href = entryUrl(other, l.id);
+          a.href = entryUrl('modelcards', l.id);
           linkRow.append(i ? '; ' : '', a, ' (', el('span', l.section), ')');
         });
         group.hidden = !list.length;
@@ -774,6 +800,7 @@ function visibleOptions(options, chosen, countOf) {
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
+    if (full && catalog === 'modelcards' && (entry.details.reports_evals || []).length) sheet.append(cardEvals(entry));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
     // GB 188 mock: entries with no sample data in community-mock.json show nothing.

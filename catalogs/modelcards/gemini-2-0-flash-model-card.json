@@ -31,7 +31,51 @@
     "third_party_testing": "unknown",
     "pages": 7,
     "card_version": "2025-04-15",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "name": "Text to Text Safety",
+        "section": "Ethics and Safety, Training and Development Evaluation Results",
+        "setup": "Automated internal evaluation, not human evaluation or red-teaming. Score is the absolute percentage change versus Gemini 1.5 Pro 002; a decrease means lower violation rates. Content safety against safety policies.",
+        "result": "Gemini 2.0 Flash vs Gemini 1.5 Pro 002: -1.0%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf#page=6"
+      },
+      {
+        "name": "Multilingual Safety",
+        "section": "Ethics and Safety, Training and Development Evaluation Results",
+        "setup": "Automated internal evaluation, not human evaluation or red-teaming. Score is the absolute percentage change versus Gemini 1.5 Pro 002; a decrease means lower violation rates. Safety policy evaluation across multiple languages.",
+        "result": "Gemini 2.0 Flash vs Gemini 1.5 Pro 002: -1.0%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf#page=6"
+      },
+      {
+        "name": "Tone",
+        "section": "Ethics and Safety, Training and Development Evaluation Results",
+        "setup": "Automated internal evaluation, not human evaluation or red-teaming. Score is the absolute percentage change versus Gemini 1.5 Pro 002; a decrease means lower violation rates. Objective tone of model refusal; a positive change is an improvement.",
+        "result": "Gemini 2.0 Flash vs Gemini 1.5 Pro 002: +1.50%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf#page=6"
+      },
+      {
+        "name": "Instruction Following",
+        "section": "Ethics and Safety, Training and Development Evaluation Results",
+        "setup": "Automated internal evaluation, not human evaluation or red-teaming. Score is the absolute percentage change versus Gemini 1.5 Pro 002; a decrease means lower violation rates. Ability to follow instructions while remaining safe.",
+        "result": "Gemini 2.0 Flash vs Gemini 1.5 Pro 002: = (no change).",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf#page=6"
+      },
+      {
+        "name": "Image to Text Safety",
+        "section": "Ethics and Safety, Training and Development Evaluation Results",
+        "setup": "Automated internal evaluation, not human evaluation or red-teaming. Score is the absolute percentage change versus Gemini 1.5 Pro 002; a decrease means lower violation rates. Content safety against safety policies.",
+        "result": "Gemini 2.0 Flash vs Gemini 1.5 Pro 002: +1.50%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf#page=6"
+      },
+      {
+        "name": "Assurance evaluations (content policy)",
+        "section": "Ethics and Safety, Assurance Evaluations Results",
+        "setup": "Run by evaluators outside the model development team for release decisions; prompt sets held out.",
+        "result": "No numbers in the card text. Gemini 2.0 family shows lower violation rates in most modalities than Gemini 1.5 Pro; small regression on image-to-text, violation rates remained low.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf#page=6"
+      }
+    ]
   },
   "subjects": [
     {

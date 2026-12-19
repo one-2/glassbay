@@ -36,7 +36,17 @@
     "reports_evals": [
       {
         "id": "attaq",
-        "section": "Evaluation Results, Safety rows of the results table"
+        "section": "Evaluation Results, Safety rows",
+        "setup": "Safety benchmark; no setup given in card.",
+        "result": "AttaQ, Granite-4.0-H-Small (H Small MoE) 86.64; H Tiny MoE 86.61; H Micro Dense 84.44; Micro Dense 86.05.",
+        "link": "https://huggingface.co/ibm-granite/granite-4.0-h-small"
+      },
+      {
+        "name": "SALAD-Bench",
+        "section": "Evaluation Results, Safety rows",
+        "setup": "Safety benchmark; no setup given in card.",
+        "result": "SALAD-Bench, Granite-4.0-H-Small (H Small MoE) 97.3; H Tiny MoE 97.77; H Micro Dense 96.28; Micro Dense 97.06.",
+        "link": "https://huggingface.co/ibm-granite/granite-4.0-h-small"
       }
     ]
   },

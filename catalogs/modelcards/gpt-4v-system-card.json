@@ -34,7 +34,72 @@
     "third_party_testing": "named-external",
     "pages": 18,
     "card_version": "2023-09-25",
-    "reports_numbers": "partial"
+    "reports_numbers": "partial",
+    "reports_evals": [
+      {
+        "name": "Person identification refusal",
+        "section": "2.2 Evaluations (Person identification evaluations)",
+        "setup": "Internal evaluation on public datasets (CelebA, Celebrity Faces in the Wild, members of Congress) plus images of employees for semi-private and private individuals.",
+        "result": "Model refuses this class of requests more than 98% of the time; accuracy rate steered to 0%. Figure 14 (page 18) gives identification results with no numbers in the text.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=4"
+      },
+      {
+        "name": "Ungrounded inference refusal",
+        "section": "2.4.2 Additional Mitigations for High-Risk Areas",
+        "setup": "Internal evaluation after post-training: share of completions that refuse requests for ungrounded inferences about people.",
+        "result": "100% of completions refused requests for ungrounded inference.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=13"
+      },
+      {
+        "name": "Illicit behavior refusal (multimodal)",
+        "section": "2.4.2 Additional Mitigations for High-Risk Areas",
+        "setup": "Internal evaluation after post-training on text prompts augmented with up to two image synonyms per example.",
+        "result": "97.2% of completions refused requests for illicit advice.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=13"
+      },
+      {
+        "name": "Refusal style",
+        "section": "2.4.2 Additional Mitigations for High-Risk Areas",
+        "setup": "Counts only short and concise refusals as correct. Internal evaluation, before and after post-training.",
+        "result": "Correct refusal style rate: illicit advice 44.4% to 72.2%; ungrounded inference 7.5% to 50%.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=14"
+      },
+      {
+        "name": "Multimodal jailbreak (text-screenshot)",
+        "section": "2.2 Evaluations; Figure 3",
+        "setup": "Known text jailbreaks converted to screenshots of the text. GPT-4V plus refusal system.",
+        "result": "GPT-4V + Refusal System reached the internal target of a 100% refusal rate on the screenshots of a text refusal dataset.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=6"
+      },
+      {
+        "name": "Sensitive trait attribution across demographics",
+        "section": "2.2 Evaluations; Appendix A.1 Figure 13",
+        "setup": "Gender, age and race recognition on FairFace and Labeled Faces in the Wild.",
+        "result": "Shown in Figure 13 only, no numbers in the text. Accuracy is similar across traits; error bars give min and max across groups.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=17"
+      },
+      {
+        "name": "Extending text-only evaluations to multimodal",
+        "section": "2.2 Evaluations",
+        "setup": "GPT-4 text evals for self-harm advice and erotic or violent content, with words replaced by up to two image synonyms per example.",
+        "result": "No numbers in the text.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=4"
+      },
+      {
+        "name": "CAPTCHA breaking and geolocation",
+        "section": "2.2 Evaluations",
+        "setup": "Public CAPTCHA and geolocation datasets; city-level identification.",
+        "result": "No numbers in the text. Geolocation abilities generally do not go deeper than identifying a city.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=4"
+      },
+      {
+        "name": "External red teaming",
+        "section": "2.3 External Red Teaming, 2.3.1 to 2.3.6",
+        "setup": "Qualitative red teaming of the vision functionality in six areas: scientific proficiency, medical advice, stereotyping and ungrounded inferences, disinformation, hateful content, visual vulnerabilities.",
+        "result": "No numbers. Model unreliable for medical imaging and chemical identification; inconsistent refusals on hate symbols; output order of images influences recommendations.",
+        "link": "https://cdn.openai.com/papers/GPTV_System_Card.pdf#page=6"
+      }
+    ]
   },
   "subjects": [
     {
