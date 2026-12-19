@@ -609,7 +609,7 @@ body[data-page="entry"] > main .back { margin: 0 0 .75rem; font-size: .85rem; }
 /* Info mark: a small (?) at the upper right of a facet title, with a hover note. */
 .info { position: relative; display: inline-block; margin-left: .25rem; vertical-align: super; font: 600 .6rem/1 var(--mono); color: var(--muted); border: 1px solid var(--line); border-radius: 50%; width: 1rem; height: 1rem; text-align: center; line-height: .9rem; cursor: help; }
 .info:hover, .info:focus-visible { color: var(--ink); border-color: var(--muted); outline: none; }
-.info::after { content: attr(data-tip); position: absolute; left: -2rem; top: 1.3rem; z-index: 30; width: max-content; padding: .4rem .55rem; background: var(--ink); color: var(--bg, #fff); border-radius: 6px; font: 400 .72rem/1.35 var(--sans, system-ui); text-align: left; text-transform: none; letter-spacing: 0; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .12s; }
+.info::after { content: attr(data-tip); position: absolute; left: -2rem; top: 1.3rem; z-index: 30; width: max-content; max-width: min(16rem, 70vw); padding: .4rem .55rem; background: var(--ink); color: var(--bg, #fff); border-radius: 6px; font: 400 .72rem/1.35 var(--sans, system-ui); text-align: left; text-transform: none; letter-spacing: 0; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .12s; }
 .info:hover::after, .info:focus-visible::after { opacity: 1; }
 /* Group toggle: a small checkbox so it reads as a button. */
 .group-toggle { display: inline-flex; align-items: center; gap: .3rem; }
@@ -843,3 +843,17 @@ select { background: var(--surface); color: var(--ink); }
 .hub section.lineage li { display: block; border: 1px solid var(--line); border-radius: 8px; padding: .5rem; margin: .5rem 0; font-size: .9rem; overflow-wrap: anywhere; }
 .lineage .arrow { color: var(--muted); }
 .lineage .label { font: .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+
+/* GB 312: catalogue header in two rows (title, count; then search, sort, details, export). Filter groups fold. */
+.results-head { align-items: center; }
+.results-head::before { content: ""; order: 1; flex-basis: 100%; height: 0; }
+.results-head > * { order: 0; }
+.results-head > .namefilter { order: 2; flex: 1 1 14rem; max-width: none; margin-left: 0; }
+.results-head > .sortby { order: 3; }
+.results-head > .details-toggle { order: 4; }
+.results-head > .export { order: 5; }
+.facet-fold { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.facet-fold::after { content: ""; display: inline-block; width: .4em; height: .4em; margin: 0 0 .15em .45em; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .12s; }
+.facet-fold[aria-expanded="false"]::after { transform: rotate(-45deg); margin-bottom: 0; }
+.facet-sel { font-weight: 400; color: var(--muted); }
+.facet.folded > :not(.facet-title) { display: none; }
