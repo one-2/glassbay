@@ -105,6 +105,16 @@ class EntryLinks(unittest.TestCase):
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/fuzzy_check.js")], check=True, cwd=ROOT)
 
+    def test_entry_results_section_is_separate_card(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/entry_results_check.js")], check=True, cwd=ROOT)
+        css = (ROOT / "style.css").read_text()
+        self.assertIn(".results-section .entry-head h2", css)
+        self.assertNotIn(".card-sheet h2", css)
+
 
     def test_curated_link_coverage(self):
         groups = entries()

@@ -370,10 +370,11 @@ function visibleOptions(options, chosen, countOf) {
   const nText = r => r.n == null ? '?' : r.n + (r.n_unit ? ' ' + r.n_unit : '');
   const spreadText = r => r.spread ? (SPREAD[r.spread.type] || r.spread.type) + ' ' + r.spread.low + ' to ' + r.spread.high : r.spread_note || '';
   const sourceLink = r => {
-    const link = el('a', r.source.name || 'Source');
-    link.href = r.source.url;
+    const src = r.source || {};
+    const link = el('a', src.name || 'Source');
+    if (src.url) link.href = src.url;
     const out = el('span', null, 'result-source');
-    out.append(link, ' · ' + r.locator);
+    out.append(link, ' · ' + (r.locator || ''));
     return out;
   };
   // The three best records of a metric. Better or worse decides the order. Without a direction, the most recent dates come first.
@@ -393,7 +394,7 @@ function visibleOptions(options, chosen, countOf) {
   // One line: model, value, setting, n, spread, role and source. The full setting is in the title.
   function resultLine(r) {
     const item = el('li');
-    item.append(el('strong', r.model.name), ' ', el('span', valueText(r), 'result-facts'));
+    item.append(el('strong', (r.model && r.model.name) || 'Unknown'), ' ', el('span', valueText(r), 'result-facts'));
     if (r.setting) {
       const setting = el('span', ' · ' + clip(r.setting, 80), 'result-facts');
       setting.title = r.setting;
@@ -419,9 +420,15 @@ function visibleOptions(options, chosen, countOf) {
   }
 
   function resultsSection(scores) {
-    const section = el('section', null, 'results-section');
-    const papersOf = list => new Set(list.map(r => r.source.url)).size;
-    section.append(el('h2', 'Results'), el('p', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    const section = el('section', null, 'entry full results-section');
+    section.id = 'entry-results';
+    section.setAttribute('aria-labelledby', 'results-heading');
+    const papersOf = list => new Set(list.map(r => r && r.source && r.source.url).filter(Boolean)).size;
+    const head = el('div', null, 'entry-head');
+    const heading = el('h2', 'Results');
+    heading.id = 'results-heading';
+    head.append(heading, el('span', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    section.append(head);
     const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
     const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
     warn.append(warnLink);
@@ -733,8 +740,6 @@ function visibleOptions(options, chosen, countOf) {
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
-    // Per-model results, from catalogs/_results/<catalog>/<id>.json.
-    if (scores.length) sheet.append(resultsSection(scores));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
     // GB 188 mock: entries with no sample data in community-mock.json show nothing.
@@ -827,7 +832,10 @@ function visibleOptions(options, chosen, countOf) {
     $('status').remove();
     $('back').href = listBack(document.referrer, location.origin, PAGE[catalog]) || PAGE[catalog];
     $('back').textContent = '← ' + spec[catalog].title;
+    const scores = results[catalog + '/' + entry.id] || [];
     $('entry').append(card(entry, true));
+    // GB 314: results sit in a separate card after the entry information card.
+    if (scores.length) $('entry').append(resultsSection(scores));
     return;
   }
   // Older links to <catalogue>.html#<id> open the entry page.
