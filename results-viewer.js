@@ -30,6 +30,23 @@
     { id: 'source', name: 'Source', text: r => (r.source.name || 'Source') + ' · ' + r.locator, link: r => r.source.url },
   ];
 
+  // GB 297: meta-analysis lines for the rows of one metric. A line with no data is left out.
+  const meta = (list, fold = String) => {
+    const num = x => +x.toFixed(2), pct = f => Math.round(100 * list.filter(f).length / (list.length || 1)) + '%';
+    const v = list.map(r => r.value).filter(Number.isFinite), n = v.length, mean = v.reduce((a, b) => a + b, 0) / n;
+    const m = k => v.reduce((a, b) => a + (b - mean) ** k, 0) / n, sd = Math.sqrt(m(2) * n / (n - 1));
+    const by = {}; list.forEach(r => (by[r.entry.key + '|' + fold(r.model.name)] ||= []).push(r));
+    const reps = Object.values(by).map(g => g.filter(r => Number.isFinite(r.value))).filter(g => new Set(g.map(r => r.source.url)).size > 1);
+    const gap = Math.max(0, ...reps.map(g => Math.max(...g.map(r => r.value)) - Math.min(...g.map(r => r.value))));
+    const dates = list.map(r => r.date).filter(Boolean).sort();
+    return [
+      n && 'Values: ' + n + ' from ' + new Set(list.map(r => r.source.url)).size + ' sources. Mean ' + num(mean) + (n > 1 ? ', SD ' + num(sd) : '') + ', range ' + num(Math.min(...v)) + ' to ' + num(Math.max(...v)) + (n > 3 && m(2) ? ', excess kurtosis ' + num(m(4) / m(2) ** 2 - 3) : ''),
+      'Reported: ' + pct(r => r.setting) + ' give setting (' + new Set(list.map(r => r.setting)).size + ' kinds), ' + pct(r => r.n != null) + ' give n, ' + pct(r => r.spread || r.spread_note) + ' give spread',
+      reps.length && 'Replication: ' + reps.length + ' entry-model pairs have 2+ sources; largest gap ' + num(gap),
+      dates.length && 'Dates: ' + dates[0] + ' to ' + dates[dates.length - 1],
+    ].filter(Boolean);
+  };
+
   // Links come from data. Only http and https URLs become hrefs.
   const safeUrl = url => { try { return /^https?:$/.test(new URL(url, location.href).protocol) ? url : null; } catch { return null; } };
 
@@ -144,5 +161,5 @@
     return { grid, refresh, show, shown: () => current };
   }
 
-  window.ResultsViewer = { mount, COLUMNS, valueText, nText, spreadText };
+  window.ResultsViewer = { mount, COLUMNS, meta, valueText, nText, spreadText };
 })();
