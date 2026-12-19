@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the HuggingFace page hosts public weights; useful is true because the artefact is a sparse autoencoder for the LLM-JP 1.8B language model; original is true because it is hosted on the official llm-jp organisation account with no indication of being a mirror or fork; credible…",
+  "catalog": "interp",
+  "details": {},
+  "id": "llm-jp-llm-jp-3-1-8b-sae-l12-k32-16x-c1000",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/llm-jp/llm-jp-3-1.8b-sae-l12-k32-16x-c1000"
+  },
+  "name": "llm-jp/llm-jp-3-1.8b-sae-l12-k32-16x-c1000",
+  "source": {
+    "published": "2025-03-18"
+  },
+  "tags": [
+    "Sparse Autoencoders"
+  ],
+  "tier": "candidate"
+}
