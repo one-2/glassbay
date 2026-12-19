@@ -20,6 +20,7 @@ import lineage
 from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
 from results_norm import normalise
+import results_export
 from verified import mark as mark_verified
 from safety_map import build_map
 
@@ -28,7 +29,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -83,7 +84,7 @@ CATEGORY_PAGES = {
             (None, "lineage.html", "Eval lineage (demo)", "Links each evaluation to the evaluation it translates, extends or replaces, read from the entry text."),
             (None, "eval-datasets.html", "Eval datasets and licences (demo)", "Links each evaluation to the dataset it uses, with the licence of the entry."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
-            (None, "results.html", "Results", "Links models to the evaluations that report numbers for them, by metric or by model. Unchecked."),
+            (None, "results.html", "Results", "Links every per-model result to its entry and paper, as one file: CSV, JSON or Parquet, with a verified column."),
         ),
     ),
 }
@@ -400,6 +401,11 @@ def write_data(out, shown, scores, spec_of, unchecked=None):
     dump(out / "data" / "search-candidates.json", {"entries": {c: [slim(e) for e in g] for c, g in unchecked.items() if c in shown}})
     # An on-demand catalogue has no results, so the results page needs none of its names. The results page gets normalised rows (GB 194). Entry pages keep the raw rows.
     dump(out / "data" / "results.json", {"names": {f"{c}/{e['id']}": e["name"] for c, g in shown.items() if c not in lazy for e in g}, "results": normalise(scores)})
+    # GB 320: the same rows as flat files (CSV, JSON, Parquet). The results page states their counts and sizes.
+    table, folder = results_export.write(out, normalise(scores), {f"{c}/{e['id']}": e["name"] for c, g in shown.items() for e in g})
+    page = out / "results.html"
+    if page.exists():
+        page.write_text(results_export.fill(page.read_text(), table, folder))
 
 
 # Local files that pages and scripts load by name. Each reference gets ?v=<build id>.
