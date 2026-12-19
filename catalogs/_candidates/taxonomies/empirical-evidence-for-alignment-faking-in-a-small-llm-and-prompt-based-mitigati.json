@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The paper is publicly available on arXiv (usable), introduces an explicit taxonomy of AI failure modes (shallow vs deep deception) for language models (useful), is authored by the individual who released it (original), and is backed by an arXiv paper by the author (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "empirical-evidence-for-alignment-faking-in-a-small-llm-and-prompt-based-mitigati",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.21584"
+  },
+  "name": "Empirical Evidence for Alignment Faking in a Small LLM and Prompt-Based Mitigation Techniques",
+  "source": {
+    "published": "2025-06-17"
+  },
+  "tags": [
+    "scheming"
+  ],
+  "tier": "candidate"
+}

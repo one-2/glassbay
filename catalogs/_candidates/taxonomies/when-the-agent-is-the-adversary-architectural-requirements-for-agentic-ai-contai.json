@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The arXiv paper is publicly available and constitutes the release itself; its main purpose is to classify failure modes of agentic AI containment and provide a structured taxonomy of five architectural requirements to mitigate them; the authors explicitly present it as their own original analysis…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "when-the-agent-is-the-adversary-architectural-requirements-for-agentic-ai-contai",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.23425"
+  },
+  "name": "When the Agent Is the Adversary: Architectural Requirements for Agentic AI Containment After the April 2026 Frontier Model Escape",
+  "source": {
+    "published": "2026-04-25"
+  },
+  "tags": [
+    "scheming"
+  ],
+  "tier": "candidate"
+}

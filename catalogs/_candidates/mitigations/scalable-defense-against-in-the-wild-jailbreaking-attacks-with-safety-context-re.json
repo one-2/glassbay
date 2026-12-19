@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the method in sufficient detail; useful is yes because it targets jailbreaking attacks on LLMs and proposes a runtime safeguarding paradigm; original is yes because it is the authors' own proposed method and not a mirror or…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "scalable-defense-against-in-the-wild-jailbreaking-attacks-with-safety-context-re",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.15753"
+  },
+  "name": "Scalable Defense against In-the-wild Jailbreaking Attacks with Safety Context Retrieval",
+  "source": {
+    "published": "2025-05-21"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

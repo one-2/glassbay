@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The release provides a public Python library (code artefact) that ports mechanistic interpretability tools to reward models for LLMs. It is the author's own open-source release and is accompanied by a descriptive arXiv paper.",
+  "catalog": "interp",
+  "details": {},
+  "id": "reward-lens-a-mechanistic-interpretability-library-for-reward-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.26130"
+  },
+  "name": "reward-lens: A Mechanistic Interpretability Library for Reward Models",
+  "source": {
+    "published": "2026-04-28"
+  },
+  "tags": [
+    "reward-hacking"
+  ],
+  "tier": "candidate"
+}

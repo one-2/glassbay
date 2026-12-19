@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is yes because the paper is public on arXiv and states implementation is available; useful is yes because it targets harmful fine-tuning attacks on MoE LLMs and proposes a specific routing alignment method; original is yes because the authors describe their own safemoe method and…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "defending-moe-llms-against-harmful-fine-tuning-via-safety-routing-alignment",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.22745"
+  },
+  "name": "Defending MoE LLMs against Harmful Fine-Tuning via Safety Routing Alignment",
+  "source": {
+    "published": "2025-09-26"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

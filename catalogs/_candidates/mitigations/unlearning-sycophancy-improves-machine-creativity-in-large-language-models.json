@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the method; useful is yes because it targets sycophancy in LLMs and describes a mitigation method; original is yes because it is the authors' own release and not a copy of a listed entry; credible is yes because it is an…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "unlearning-sycophancy-improves-machine-creativity-in-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.41186"
+  },
+  "name": "Unlearning Sycophancy Improves Machine Creativity in Large Language Models",
+  "source": {
+    "published": "2026-11-30"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

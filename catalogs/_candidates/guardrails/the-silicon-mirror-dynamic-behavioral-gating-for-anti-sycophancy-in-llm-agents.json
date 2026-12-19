@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The page links to a published arXiv paper and provides code, making it usable; it is an independent researcher's original orchestration framework and classifier for detecting persuasion/sycophancy tactics, making it useful for LLM safety; the arXiv paper serves as the required credible source.",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "the-silicon-mirror-dynamic-behavioral-gating-for-anti-sycophancy-in-llm-agents",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.00478"
+  },
+  "name": "The Silicon Mirror: Dynamic Behavioral Gating for Anti-Sycophancy in LLM Agents",
+  "source": {
+    "published": "2026-04-01"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

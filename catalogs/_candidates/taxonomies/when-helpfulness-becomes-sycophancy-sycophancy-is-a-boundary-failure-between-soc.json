@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The arXiv paper is publicly available (usable), proposes an explicit taxonomy of alignment targets, mechanisms, and severity for sycophancy as an LLM failure mode (useful), is authored by the researchers who developed it (original), and is a peer-reviewed arXiv submission by named academics…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "when-helpfulness-becomes-sycophancy-sycophancy-is-a-boundary-failure-between-soc",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.05403"
+  },
+  "name": "When Helpfulness Becomes Sycophancy: Sycophancy is a Boundary Failure Between Social Alignment and Epistemic Integrity in Large Language Models",
+  "source": {
+    "published": "2026-05-06"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

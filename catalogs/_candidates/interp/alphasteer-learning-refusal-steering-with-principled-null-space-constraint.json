@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the page states code is available for the method; useful is true because it targets LLM internal activations for safety steering; original is true because the authors present their own method and code; credible is true because it is accompanied by an arXiv paper authored by…",
+  "catalog": "interp",
+  "details": {},
+  "id": "alphasteer-learning-refusal-steering-with-principled-null-space-constraint",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.07022"
+  },
+  "name": "AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint",
+  "source": {
+    "published": "2025-06-08"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

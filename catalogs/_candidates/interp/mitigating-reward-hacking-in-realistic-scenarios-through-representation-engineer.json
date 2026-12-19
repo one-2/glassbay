@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the page links to code and a project page; useful is true because it targets steering language model representations for reward hacking mitigation; original is true as it is the authors' primary release page; credible is true because it is an arXiv paper by the authors about…",
+  "catalog": "interp",
+  "details": {},
+  "id": "mitigating-reward-hacking-in-realistic-scenarios-through-representation-engineer",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.29129"
+  },
+  "name": "Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering",
+  "source": {
+    "published": "2026-10-21"
+  },
+  "tags": [
+    "reward-hacking"
+  ],
+  "tier": "candidate"
+}

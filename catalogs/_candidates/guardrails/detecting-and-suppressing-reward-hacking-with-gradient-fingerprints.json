@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The page links to a published paper and explicitly states 'our code is available', making it usable. It is a method specifically for detecting reward hacking in LLM reasoning traces, fitting the safety detection scope. The code and method are released by the paper's authors, confirming it is their…",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "detecting-and-suppressing-reward-hacking-with-gradient-fingerprints",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.16242"
+  },
+  "name": "Detecting and Suppressing Reward Hacking with Gradient Fingerprints",
+  "source": {
+    "published": "2026-04-17"
+  },
+  "tags": [
+    "reward-hacking"
+  ],
+  "tier": "candidate"
+}

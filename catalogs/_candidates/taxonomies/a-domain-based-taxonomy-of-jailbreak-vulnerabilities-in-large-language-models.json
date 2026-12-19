@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the arXiv paper is publicly available; useful is true because it explicitly classifies jailbreak vulnerabilities into four named categories for LLMs; original is true because it is the authors' own taxonomic work, not a mirror or variant; credible is true because it is an…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-domain-based-taxonomy-of-jailbreak-vulnerabilities-in-large-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.04976"
+  },
+  "name": "A Domain-Based Taxonomy of Jailbreak Vulnerabilities in Large Language Models",
+  "source": {
+    "published": "2025-04-07"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

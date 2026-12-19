@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The paper is publicly available on arXiv (usable), proposes a mechanism-oriented taxonomy of indirect linguistic expressions (algospeak, euphemisms, adversarial obfuscation) explicitly designed for LLM-based coded language detection and moderation evasion (useful), and represents the authors' own…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "beyond-surface-forms-a-comprehensive-mechanism-oriented-taxonomy-of-indirect-lin",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2606.27314"
+  },
+  "name": "Beyond Surface Forms: A Comprehensive, Mechanism-Oriented Taxonomy of Indirect Linguistic Encoding for LLM-Based Coded Language Detection",
+  "source": {
+    "published": "2026-06-25"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

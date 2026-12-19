@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is yes because the repository and data are publicly available on GitHub; useful is yes because it provides a lie detection classifier for LLM outputs, fitting the safety/reliability scope; original is yes because LoryPack is the author group releasing their own code and data; credible is yes",
+  "catalog": "guardrails",
+  "details": {},
+  "id": "lorypack-llm-liedetector",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/LoryPack/LLM-LieDetector"
+  },
+  "name": "LoryPack/LLM-LieDetector",
+  "source": {
+    "published": "2023-09-11"
+  },
+  "tags": [
+    "deception"
+  ],
+  "tier": "candidate"
+}

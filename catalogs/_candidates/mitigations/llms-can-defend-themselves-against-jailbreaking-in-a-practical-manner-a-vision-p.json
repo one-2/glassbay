@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is yes because the arXiv paper is publicly available and describes the method; useful is yes because it targets jailbreaking/harmful prompts in LLMs and proposes a runtime shadow-stack defence; original is yes because the authors present their own 'selfdefend' method and do not re-host…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "llms-can-defend-themselves-against-jailbreaking-in-a-practical-manner-a-vision-p",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.15727"
+  },
+  "name": "LLMs Can Defend Themselves Against Jailbreaking in a Practical Manner: A Vision Paper",
+  "source": {
+    "published": "2024-02-24"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

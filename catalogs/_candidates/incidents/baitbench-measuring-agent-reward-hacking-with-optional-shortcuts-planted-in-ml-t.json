@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the paper explicitly releases the dataset and judge implementation; useful is true because it provides an annotated dataset of agent transcripts recording reward hacking (misbehaviour); original is true because the authors state they release their own suite and dataset…",
+  "catalog": "incidents",
+  "details": {},
+  "id": "baitbench-measuring-agent-reward-hacking-with-optional-shortcuts-planted-in-ml-t",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.30724"
+  },
+  "name": "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
+  "source": {
+    "published": "2026-08-31"
+  },
+  "tags": [
+    "reward-hacking"
+  ],
+  "tier": "candidate"
+}

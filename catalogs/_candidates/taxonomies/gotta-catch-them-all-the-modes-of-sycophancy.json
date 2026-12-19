@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The paper is publicly available on arXiv (usable), it explicitly classifies a specific AI failure mode (sycophancy) into three distinct computational modes (useful), it is authored by the listed researchers themselves (original), and it is a formal arXiv paper standing behind the release (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "gotta-catch-them-all-the-modes-of-sycophancy",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.20146"
+  },
+  "name": "Gotta Catch them all: the modes of Sycophancy",
+  "source": {
+    "published": "2026-07-22"
+  },
+  "tags": [
+    "sycophancy"
+  ],
+  "tier": "candidate"
+}

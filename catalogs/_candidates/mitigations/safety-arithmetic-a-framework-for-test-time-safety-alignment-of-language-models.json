@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the arXiv paper is public and states code is available; useful is true because it is a test-time framework targeting harmful content generation in LLMs; original is true because the authors describe their own proposed framework and dataset; credible is true because it is an…",
+  "catalog": "mitigations",
+  "details": {},
+  "id": "safety-arithmetic-a-framework-for-test-time-safety-alignment-of-language-models",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.11801"
+  },
+  "name": "Safety Arithmetic: A Framework for Test-time Safety Alignment of Language Models by Steering Parameters and Activations",
+  "source": {
+    "published": "2024-06-17"
+  },
+  "tags": [
+    "harmful-compliance"
+  ],
+  "tier": "candidate"
+}

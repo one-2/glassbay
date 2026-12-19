@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "The arXiv paper is publicly available and authored by Shanghai AI Lab, making it usable and original. It explicitly lists seven risk areas and evaluation zones (green/yellow/red), satisfying the useful criterion for a risk taxonomy. The paper is from a named research lab, ensuring credibility.",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "frontier-ai-risk-management-framework-in-practice-a-risk-analysis-technical-repo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-19 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.16534"
+  },
+  "name": "Frontier AI Risk Management Framework in Practice: A Risk Analysis Technical Report",
+  "source": {
+    "published": "2025-07-22"
+  },
+  "tags": [
+    "scheming"
+  ],
+  "tier": "candidate"
+}
