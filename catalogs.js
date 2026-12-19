@@ -457,21 +457,44 @@ function visibleOptions(options, chosen, countOf) {
     return box;
   }
 
-  function resultsSection(scores) {
+  // GB 271: verified rows show first. "Show unverified" adds the parser rows, as on the Results page.
+  function resultsSection(everything) {
     const section = el('section', null, 'entry full results-section');
     section.id = 'entry-results';
     section.setAttribute('aria-labelledby', 'results-heading');
     const papersOf = list => new Set(list.map(r => r && r.source && r.source.url).filter(Boolean)).size;
-    const checked = scores.filter(r => r.verified).length;
+    const checked = everything.filter(r => r.verified).length;
+    const content = el('div');
+    let showAll = false;
+    const render = () => { content.replaceChildren(); fillResults(content, showAll ? everything : everything.filter(r => r.verified), showAll, everything.length); };
     const head = el('div', null, 'entry-head');
     const heading = el('h2', 'Results');
     heading.id = 'results-heading';
-    head.append(heading, el('span', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper') + (checked ? ', ' + checked + ' verified' : ''), 'results-summary'));
+    head.append(heading, el('span', plural(everything.length, 'result') + ' from ' + plural(papersOf(everything), 'paper') + ', ' + checked + ' verified', 'results-summary'));
     section.append(head);
-    const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
-    const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
-    warn.append(warnLink);
-    section.append(warn);
+    if (checked < everything.length) {
+      const toggle = el('label', null, 'rl-unv'), box = el('input');
+      box.type = 'checkbox';
+      box.addEventListener('change', () => { showAll = box.checked; render(); });
+      toggle.append(box, 'Show unverified');
+      section.append(toggle);
+    }
+    render();
+    section.append(content);
+    return section;
+  }
+
+  function fillResults(section, scores, showAll, total) {
+    const papersOf = list => new Set(list.map(r => r.source.url)).size;
+    if (showAll) {
+      const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
+      const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
+      warn.append(warnLink);
+      section.append(warn);
+    } else if (!scores.length) {
+      section.append(el('p', 'No verified results for this entry. ' + total + ' from the paper parser are hidden.', 'results-warning'));
+      return;
+    }
     const sat = saturationOf(scores);
     if (sat) {
       const mark = el('p', null, 'saturation-mark');
@@ -514,7 +537,6 @@ function visibleOptions(options, chosen, countOf) {
       if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => ResultsViewer.mount(all, scores)); }
     });
     section.append(all);
-    return section;
   }
 
   // GB 223. The key fact of a tile replaces the Type word, which is the same on nearly every entry of a catalogue. No entry data: Type stays.

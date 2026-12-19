@@ -145,7 +145,7 @@
         "name": "Automated behavioral audit",
         "section": "4.1.1 Main quantitative assessment, Figure 4.1.1.A",
         "setup": "830 transcripts with an auditor agent (Claude Sonnet 4.5), 18 scoring criteria including misaligned behavior, sycophancy and evaluation awareness. Final model.",
-        "result": "Shown in Figure 4.1.1.A only, no numbers in the text. Slightly better than Claude Sonnet 4.5 on overall misaligned behavior. 9% of transcripts showed verbalized evaluation awareness.",
+        "result": "Scores are in Figure 4.1.1.A only. The text gives one number. Slightly better than Claude Sonnet 4.5 on overall misaligned behavior. 9% of transcripts showed verbalized evaluation awareness.",
         "link": "https://assets.claude.com/7aad69bf12627d42234e01ee7c36305dc2f6a970.pdf#page=26"
       },
       {

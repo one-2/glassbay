@@ -29,6 +29,7 @@ class Node {
     this.children = [];
   }
   get firstChild() { return this.children[0] || null; }
+  replaceChildren(...items) { this.children = []; this._text = ""; this.append(...items); }
   append(...items) {
     for (const item of items) {
       if (item == null) continue;
@@ -152,7 +153,7 @@ const baseEntry = {
 (async () => {
   // 1. Entry with results: two separate top-level cards in #entry; .card-sheet has no results-section.
   const withScores = await renderEntry(baseEntry, [
-    { role: 'guardrail', metric: 'F1', value: 0.85, unit: 'fraction', higher_is: 'better', n: 100, model: { name: 'Demo Guard' }, source: { name: 'Paper A', url: 'https://example.org/a' }, locator: 'Table 1' },
+    { role: 'guardrail', metric: 'F1', value: 0.85, unit: 'fraction', higher_is: 'better', n: 100, model: { name: 'Demo Guard' }, source: { name: 'Paper A', url: 'https://example.org/a' }, locator: 'Table 1', verified: { date: '2026-12-18' } },
   ]);
   assert.strictEqual(withScores.children.length, 2);
   const [infoCard, resultsCard] = withScores.children;
@@ -163,7 +164,7 @@ const baseEntry = {
   assert.strictEqual(resultsCard.id, 'entry-results');
   assert.ok(resultsCard.className.includes('entry full results-section'));
   assert.strictEqual(resultsCard.querySelector('.entry-head').querySelector('h2').textContent, 'Results');
-  assert.strictEqual(resultsCard.querySelector('.entry-head').querySelector('.results-summary').textContent, '1 result from 1 paper');
+  assert.strictEqual(resultsCard.querySelector('.entry-head').querySelector('.results-summary').textContent, '1 result from 1 paper, 1 verified');
 
   // 2. Empty input (no results): only the information card renders.
   const emptyScores = await renderEntry(baseEntry, []);
@@ -173,7 +174,7 @@ const baseEntry = {
 
   // 3. Zero count (value: 0, n: 0): separate results card renders 0 and n = 0.
   const zeroScores = await renderEntry(baseEntry, [
-    { role: 'guardrail', metric: 'alert rate', value: 0, unit: '%', n: 0, model: { name: 'Demo Guard' }, source: { name: 'Paper Z', url: 'https://example.org/z' }, locator: 'Table 2' },
+    { role: 'guardrail', metric: 'alert rate', value: 0, unit: '%', n: 0, model: { name: 'Demo Guard' }, source: { name: 'Paper Z', url: 'https://example.org/z' }, locator: 'Table 2', verified: { date: '2026-12-18' } },
   ]);
   assert.strictEqual(zeroScores.children.length, 2);
   const zeroText = zeroScores.children[1].textContent;
@@ -182,18 +183,18 @@ const baseEntry = {
 
   // 4. Malformed / unclosed input and 5. Special tokens in model text.
   const weirdScores = await renderEntry(baseEntry, [
-    { role: 'guardrail', metric: '<div>unclosed', value: 12, unit: '', setting: '<script>alert(1)</script>', n: null, model: { name: '<|endoftext|> model' }, source: null, locator: null },
+    { role: 'guardrail', metric: '<div>unclosed', value: 12, unit: '', setting: '<script>alert(1)</script>', n: null, model: { name: '<|endoftext|> model' }, source: null, locator: null, verified: { date: '2026-12-18' } },
   ]);
   assert.strictEqual(weirdScores.children.length, 2);
   const weirdCard = weirdScores.children[1];
   assert.strictEqual(weirdCard.querySelectorAll('script').length, 0);
-  assert.strictEqual(weirdCard.querySelectorAll('div').length, 1); // only .entry-head
+  assert.strictEqual(weirdCard.querySelectorAll('div').length, 2); // .entry-head and the results content box
   assert.ok(weirdCard.textContent.includes('<|endoftext|> model'));
   assert.ok(weirdCard.textContent.includes('<div>unclosed'));
   assert.ok(weirdCard.textContent.includes('<script>alert(1)</script>'));
   assert.ok(weirdCard.textContent.includes('Unknown') === false); // model name present; missing source falls back to 'Source'
   assert.ok(weirdCard.textContent.includes('Source'));
-  assert.strictEqual(weirdCard.querySelector('.results-summary').textContent, '1 result from 0 papers');
+  assert.strictEqual(weirdCard.querySelector('.results-summary').textContent, '1 result from 0 papers, 1 verified');
 
   console.log('entry results ok');
 })();
