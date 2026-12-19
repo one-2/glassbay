@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from entries import SPEC  # noqa: E402
-from safety_map import KIND_MAP, UNMAPPED_SHOWN, build_map  # noqa: E402
+from safety_map import GAP_MAX, KIND_MAP, UNMAPPED_SHOWN, build_map  # noqa: E402
 
 CATALOGS = SPEC["catalogs"]
 
@@ -158,3 +158,39 @@ class GapSplitGB268(unittest.TestCase):
         self.assertIn("'not catalogued yet'", text)
         self.assertIn("'real gap'", text)
         self.assertIn('src="export.js"', (ROOT / "map.html").read_text())
+
+
+class MatrixAndGapsGB319(unittest.TestCase):
+    """GB 319: the matrix reads risk["n"]. The gap list holds only risks with at most GAP_MAX checked evaluations."""
+
+    def test_empty_input_has_no_gaps_and_zero_counts(self):
+        data = build_map({}, CATALOGS)
+        self.assertEqual((data["gaps"], data["gap_max"]), ([], GAP_MAX))
+        self.assertTrue(all(h["n"] == {} for g in data["groups"] for h in [g, *g["risks"]]))
+
+    def test_zero_checked_evaluations_is_a_gap_and_two_is_not(self):
+        evals = [entry("a", kind="collusion"), entry("b", kind="collusion"), entry("c", kind="conflict")]
+        data = build_map({"evals": evals}, CATALOGS, None, {"evals": [entry("d", kind="network-effects")]})
+        gaps = {g["kind"]: g for g in data["gaps"]}
+        self.assertNotIn("collusion", gaps)
+        self.assertEqual(gaps["conflict"], {"kind": "conflict", "n": 1, "pending": 0})
+        self.assertEqual(gaps["network-effects"], {"kind": "network-effects", "n": 0, "pending": 1})
+        self.assertNotIn("other", gaps)
+        self.assertNotIn("suite", gaps)
+        self.assertEqual([g["n"] for g in data["gaps"]], sorted(g["n"] for g in data["gaps"]))
+
+    def test_n_adds_links_and_entry_kind_counts_and_ignores_malformed_fields(self):
+        entries = {"evals": [entry("e", kind="collusion")], "modelorgs": [entry("o", kind="multi-agent-collusion"), entry("p", kind=None)],
+                   "guardrails": [entry("g", tags=None, details="text"), entry("h", tags="collusion", details={"threat": 5})]}
+        data = build_map(entries, CATALOGS)
+        self.assertEqual(risk(data, "collusion")["n"], {"evals": 1, "modelorgs": 1, "guardrails": 1})
+
+    def test_special_tokens_in_names_stay_data(self):
+        data = build_map({"evals": [entry("t", kind="collusion", name='</script>"{{x}}\n')]}, CATALOGS)
+        self.assertEqual(json.loads(json.dumps(data)), data)
+        self.assertEqual(risk(data, "collusion")["links"]["evals"][0]["name"], '</script>"{{x}}\n')
+
+    def test_page_draws_the_matrix_before_the_gaps_and_the_list(self):
+        text = (ROOT / "map.js").read_text()
+        self.assertLess(text.index("map-matrix"), text.index("'Gaps'"))
+        self.assertLess(text.index("'Gaps'"), text.index("'Entries by risk category'"))
