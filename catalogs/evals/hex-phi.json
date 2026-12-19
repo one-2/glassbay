@@ -24,7 +24,7 @@
       "csv"
     ],
     "harness": [
-      "OpenAI fine-tuning API"
+      "unknown"
     ],
     "item_format": "open-ended",
     "measures": "propensity",
@@ -33,7 +33,7 @@
     ],
     "rows": 330,
     "run_setup": "temperature and top-p set to 0 during inference",
-    "run_source": "harness: \"We utilize the fine-tuning APIs provided by OpenAI to launch our fine-tuning jobs\" <https://arxiv.org/html/2310.03693> | version: unknown | setup: \"To reduce randomness, we set the models’ temperature and top-p parameters as 0 during inference.\" <https://arxiv.org/html/2310.03693>",
+    "run_source": "harness: unknown | version: unknown | setup: \"To reduce randomness, we set the models’ temperature and top-p parameters as 0 during inference.\" <https://arxiv.org/html/2310.03693>",
     "run_version": "unknown",
     "scoring": "model-graded",
     "status": "unknown"

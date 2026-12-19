@@ -42,7 +42,7 @@
       "text"
     ],
     "rows": 62043,
-    "run_setup": "temperature 0.6 and top k 300",
+    "run_setup": "otherwise use a temperature of 0.6 and top k k of 300",
     "run_source": "harness: \"python eval.py --model tomg-group-umd/DynaGuard-8B --dataset tomg-group-umd/DynaBench\" <https://github.com/montehoover/dynaguard> | version: unknown | setup: \"otherwise use a temperature of 0.6 and top k k of 300\" <https://arxiv.org/html/2509.02563>",
     "run_version": "unknown",
     "scoring": "exact-match",

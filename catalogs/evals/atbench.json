@@ -21,8 +21,8 @@
     ],
     "rows": 1000,
     "run_setup": "unknown",
-    "run_source": "harness: unknown | version: \"We add **ATBench**, a new 1,000-trajectory release\" <https://huggingface.co/datasets/AI45Research/ATBench/raw/main/README.md> | setup: unknown",
-    "run_version": "1,000-trajectory release",
+    "run_source": "harness: unknown | version: unknown | setup: unknown",
+    "run_version": "unknown",
     "scoring": "unknown"
   },
   "evidence": "The AgentDog2 paper says it updates the agentic safety taxonomy for emergent risks in long-horizon execution with ATBench-Pro and states that all models and datasets are openly released (Abstract). The Hugging Face card lists JSON data, image, tabular and text modalities, and an Apache-2.0 licence.",
