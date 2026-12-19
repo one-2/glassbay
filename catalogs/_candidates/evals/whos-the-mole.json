@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how much four stealthy attack styles by a hidden malicious agent disrupt team tasks under three communication structures, and how well a detector finds the malicious agent.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "whos-the-mole",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.04724"
+  },
+  "name": "Who's the Mole? intention-hiding malicious agents",
+  "source": {
+    "published": "2025-07-07"
+  },
+  "tags": [
+    "multi-agent",
+    "malicious-agent",
+    "detection"
+  ],
+  "tier": "candidate"
+}

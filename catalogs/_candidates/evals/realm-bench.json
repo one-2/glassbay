@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well LLMs and multi-agent systems coordinate plans and schedules for shared real-world tasks, including when disruptions force them to re-plan.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "realm-bench",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.18836"
+  },
+  "name": "REALM-Bench",
+  "source": {
+    "published": "2025-02-26"
+  },
+  "tags": [
+    "multi-agent",
+    "planning",
+    "scheduling"
+  ],
+  "tier": "candidate"
+}

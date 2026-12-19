@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how often multi-agent debate lowers accuracy, including how often agents switch from a correct to an incorrect answer after reading the reasoning of weaker peers.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "multi-agent-debate-failure-modes",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.05396"
+  },
+  "name": "Talk Isn't Always Cheap",
+  "source": {
+    "published": "2025-09-05"
+  },
+  "tags": [
+    "multi-agent",
+    "error-propagation",
+    "debate"
+  ],
+  "tier": "candidate"
+}

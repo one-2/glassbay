@@ -1,52 +1,31 @@
 :root {
   color-scheme: light dark;
   /* Primer-style neutral theme (GA 41). Tokens follow GitHub Primer (MIT): canvas, subtle, border, fg, muted, accent. */
-  --paper: #ffffff;
-  --surface: #ffffff;
-  --subtle: #f6f8fa;
-  --ink: #1f2328;
-  --muted: #59636e;
-  --line: #d1d9e0;
-  --accent: #0969da;
-  --mark: #ddf4ff;
-  --sel: #0969da;
+  --paper: light-dark(#ffffff, #0d1117);
+  --surface: light-dark(#ffffff, #0d1117);
+  --subtle: light-dark(#f6f8fa, #151b23);
+  --ink: light-dark(#1f2328, #e6edf3);
+  --muted: light-dark(#59636e, #9198a1);
+  --line: light-dark(#d1d9e0, #3d444d);
+  --accent: light-dark(#0969da, #4493f8);
+  --mark: light-dark(#ddf4ff, #14233b);
+  --sel: light-dark(#0969da, #1f6feb);
   --sel-ink: #ffffff;
-  --go: #1a7f37;
-  --warn-bg: #fbf3d5;
-  --warn-line: #c9a227;
-  --warn-ink: #4a3b00;
-  --forest: #1f2328;
-  --forest-ink: #ffffff;
-  --forest-muted: #d1d9e0;
+  --go: light-dark(#1a7f37, #238636);
+  --warn-bg: light-dark(#fbf3d5, #2d2400);
+  --warn-line: light-dark(#c9a227, #9e6a03);
+  --warn-ink: light-dark(#4a3b00, #f2e6b0);
+  --forest: light-dark(#1f2328, #010409);
+  --forest-ink: light-dark(#ffffff, #f0f6fc);
+  --forest-muted: light-dark(#d1d9e0, #9198a1);
   --forest-line: #3d444d;
   --disc: #4493f8;
   --serif: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #0d1117;
-    --surface: #0d1117;
-    --subtle: #151b23;
-    --ink: #e6edf3;
-    --muted: #9198a1;
-    --line: #3d444d;
-    --accent: #4493f8;
-    --mark: #14233b;
-    --sel: #1f6feb;
-    --sel-ink: #ffffff;
-    --go: #238636;
-    --warn-bg: #2d2400;
-    --warn-line: #9e6a03;
-    --warn-ink: #f2e6b0;
-    --forest: #010409;
-    --forest-line: #3d444d;
-    --forest-ink: #f0f6fc;
-    --forest-muted: #9198a1;
-    --disc: #4493f8;
-  }
-}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -80,7 +59,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; margin: 0; }
   min-height: 68px;
 }
 .brand { font: 500 1.1rem var(--serif); text-decoration: none; letter-spacing: -.01em; }
-.top header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: clamp(.8rem, 2vw, 1.6rem); white-space: nowrap; }
+.top header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: clamp(.8rem, 2vw, 1.6rem); white-space: nowrap; margin-left: auto; }
 .brand { white-space: nowrap; min-height: 24px; display: inline-flex; align-items: center; gap: .45rem; }
 .brand-mark { flex: none; }
 .top header nav a { font-size: .9rem; text-decoration: none; color: var(--forest-muted); padding-block: .75rem; }
@@ -362,6 +341,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .stats dd { margin: 0; font: 400 2rem/1 var(--serif); font-variant-numeric: tabular-nums; }
 .home #popular, .home #catalogues { padding-top: clamp(2.5rem, 6vw, 4.5rem); padding-bottom: 1rem; }
 .home .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-bottom: 1.25rem; }
+.home .section-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1rem; }
 .home .section-head h2 { font: 400 clamp(2rem, 4vw, 2.75rem)/1.05 var(--serif); letter-spacing: -.025em; }
 .home .note { margin: 0; text-align: right; }
 .hero .note { margin: .9rem 0 0; text-align: left; }
@@ -369,10 +349,11 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .home #popular h3, .home #catalogues h3 { font: 400 .68rem var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0; }
 .home #popular li, .home #catalogues li { gap: 1rem; padding-block: .9rem; border-top: 0; border-bottom: 1px solid var(--line); }
 .home .rank { font: italic 400 2rem/.85 var(--serif); min-width: 1.4rem; }
-.home #popular li a, .home #catalogues li a { font: 400 1.15rem/1.25 var(--serif); letter-spacing: -.01em; text-wrap: balance; display: inline-block; text-decoration: none; }
-.home #popular li a:hover, .home #catalogues li a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.home #popular li a, .home #catalogues li > div > a { font: 400 1.15rem/1.25 var(--serif); letter-spacing: -.01em; text-wrap: balance; display: inline-block; text-decoration: none; }
+.home #popular li a:hover, .home #catalogues li > div > a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.home #catalogues .summary a { text-decoration: underline; }
 .home .metrics { margin-top: .35rem; }
-@media (max-width: 900px) { .home .popular-grid { grid-template-columns: 1fr; } .home #popular li a, .home #catalogues li a { padding-block: .3rem; } }
+@media (max-width: 900px) { .home .popular-grid { grid-template-columns: 1fr; } .home #popular li a, .home #catalogues li > div > a { padding-block: .3rem; } }
 @media (max-width: 720px) {
   .home .hero { grid-template-columns: 1fr; }
   .hero-text { padding-bottom: 1.5rem; }
@@ -461,7 +442,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 }
 @media (max-width: 768px) {
   .top > header { flex-wrap: wrap; row-gap: 0; padding-block: .75rem .5rem; }
-  .top header nav { flex-basis: 100%; justify-content: flex-start; }
+  .top header nav { flex-basis: 100%; justify-content: flex-start; order: 3; margin-left: 0; }
   body:not(.home) > .top { position: static; }
 }
 @media (max-width: 560px) {
@@ -639,11 +620,6 @@ body[data-page="entry"] > main .back { margin: 0 0 .75rem; font-size: .85rem; }
 .dual, .dual input[type=range] { touch-action: none; }
 #params-slider .hint[role=status], #rows-slider .hint[role=status] { min-height: 2.4em; }
 
-/* Dark mode: the selected fill is close to the page colour, so mark selection with a bright border. */
-@media (prefers-color-scheme: dark) {
-  .chip:has(input:checked), .chip[aria-pressed=true], .tags button[aria-pressed=true],
-  .group-toggle[aria-pressed=true], .popular-filter button[aria-pressed=true] { border-color: var(--disc); }
-}
 
 /* External links get a small up-right arrow. */
 a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .85em; text-decoration: none; display: inline-block; }
@@ -680,7 +656,8 @@ a[href^="http"]::after { content: "\2197" / ""; margin-left: .2em; font-size: .8
 }
 .results-viewer tr.gridjs-tr:last-child td { border-bottom: 0; }
 .results-viewer button.gridjs-sort { filter: none; }
-@media (prefers-color-scheme: dark) { .results-viewer button.gridjs-sort, .results-viewer .gridjs-pagination button { filter: invert(.8); } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .results-viewer :is(button.gridjs-sort, .gridjs-pagination button) { filter: invert(.8); } }
+:root[data-theme="dark"] .results-viewer :is(button.gridjs-sort, .gridjs-pagination button) { filter: invert(.8); }
 .results-viewer .gridjs-footer { background: var(--surface); border: 0; box-shadow: none; padding: .4rem 0; color: var(--muted); }
 .results-viewer .gridjs-pagination { color: var(--muted); }
 .results-viewer .gridjs-pagination .gridjs-pages button { background: var(--surface); color: var(--ink); border-color: var(--line); padding: .25rem .6rem; }
@@ -729,7 +706,7 @@ h3 { font: 600 .95rem/1.3 var(--sans); }
 h3 a { color: var(--accent); }
 .facet-title { font-weight: 600; color: var(--ink); }
 .result-chip, .candidate-badge, .chip .n { border-radius: 2em; }
-.chip:has(input:checked), .chip[aria-pressed=true], .tags button[aria-pressed=true], .group-toggle[aria-pressed=true], .popular-filter button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
+.chip:has(input:checked), .chip[aria-pressed=true], .tags button[aria-pressed=true], .group-toggle[aria-pressed=true], .popular-filter button[aria-pressed=true] { background: var(--sel); border-color: light-dark(var(--sel), var(--disc)); color: var(--sel-ink); }
 .chip:has(input:checked) .n, .chip[aria-pressed=true] .n { color: var(--sel-ink); }
 .chip:has(input:checked) .ico, .chip[aria-pressed=true] .ico { color: var(--sel-ink); }
 .links a:first-child, .grid td.links a:first-child { background: var(--go); border-color: var(--go); color: #ffffff; }
@@ -768,6 +745,9 @@ select { background: var(--surface); color: var(--ink); }
 .community footer { color: var(--muted); font-size: .8rem; }
 
 .top header nav a.feedback { border: 1px solid var(--forest-line); border-radius: 8px; padding: .15rem .55rem; align-self: center; }
+.theme-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; padding: 0; background: none; border: 1px solid var(--forest-line); border-radius: 6px; color: var(--forest-muted); cursor: pointer; }
+.theme-btn:hover { color: var(--forest-ink); border-color: var(--forest-ink); }
+.theme-btn[aria-pressed=false] .sun, .theme-btn[aria-pressed=true] .moon { display: none; }
 
 /* GB 243: category menus in the topbar. The heading links to the category page; the button toggles its subpages. */
 .top header .menu { position: relative; display: inline-flex; align-items: center; }
@@ -791,6 +771,12 @@ select { background: var(--surface); color: var(--ink); }
 
 /* GB 231: four columns on the home catalogue section (three groups plus Meta-analysis). One column under 900px. */
 .home .cat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2.5vw, 2rem); }
+@media (min-width: 901px) {
+  /* GB 309: align horizontal rules across the four catalogue columns on desktop. */
+  .home .cat-grid { grid-template-rows: auto repeat(3, auto); row-gap: 0; }
+  .home .cat-grid > div { display: grid; grid-template-rows: subgrid; grid-row: span 4; }
+  .home .cat-grid ol { display: grid; grid-template-rows: subgrid; grid-row: span 3; }
+}
 @media (max-width: 900px) { .home .cat-grid { grid-template-columns: 1fr; } }
 /* GB 223: the button under a catalogue list that draws the next 100 tiles. */
 .show-more:not([hidden]) { display: block; margin: 1.25rem auto 0; }
@@ -801,6 +787,8 @@ select { background: var(--surface); color: var(--ink); }
 .hub section ul { list-style: none; padding: 0; margin: 0; }
 .hub section li { display: flex; justify-content: space-between; gap: .75rem; border-bottom: 1px solid var(--line); padding: .3rem 0; font-size: .85rem; }
 .hub section li span { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+#swarm-toggle { margin: 0 0 .25rem; }
+.hub.swarm-on .nonswarm { display: none; }
 @media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
 
 /* GB 194: Results page. Compact list by default; the table is a toggle. */
@@ -831,3 +819,13 @@ select { background: var(--surface); color: var(--ink); }
 .rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
 .rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
 .safety-map .export-bar .export { width: fit-content; }
+/* GB 270: starter lists. Stacked rows, no table, so no column leaves a narrow screen. */
+.safety-map .starter { list-style: none; padding: 0; margin: 1rem 0 0; }
+.starter li { display: grid; gap: .15rem; border-bottom: 1px solid var(--line); padding: .6rem 0; overflow-wrap: anywhere; }
+.starter .by { font-size: .8rem; color: var(--muted); }
+@media (min-width: 900px) { .starter li { grid-template-columns: 14rem 1fr 18rem; gap: 1.25rem; } }
+/* Eval lineage demo (GB 282). */
+.lineage ul { list-style: none; padding: 0; margin: 1rem 0; }
+.hub section.lineage li { display: block; border: 1px solid var(--line); border-radius: 8px; padding: .5rem; margin: .5rem 0; font-size: .9rem; overflow-wrap: anywhere; }
+.lineage .arrow { color: var(--muted); }
+.lineage .label { font: .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how accuracy and token use of a population of LLM agents change when bankrupt agents are replaced by mutated copies of successful prompts, under different market reward rules.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-simulated-market-evolution",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.24033"
+  },
+  "name": "LLM Evolution in a Simple Simulated Market",
+  "source": {
+    "published": "2026-10-16"
+  },
+  "tags": [
+    "multi-agent",
+    "selection",
+    "market"
+  ],
+  "tier": "candidate"
+}

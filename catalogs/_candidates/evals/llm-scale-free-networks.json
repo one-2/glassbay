@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Lets GPT-3.5 agents choose whom to connect with and measures whether the resulting social network becomes scale-free, and how token priors in the model drive hub formation.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "llm-scale-free-networks",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.06619"
+  },
+  "name": "Emergence of scale-free networks among LLM agents",
+  "source": {
+    "published": "2023-12-11"
+  },
+  "tags": [
+    "multi-agent",
+    "network-formation",
+    "social-structure"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Compares crisis choices of simulated LLM player teams with 214 national security experts in a fictional US-China crisis, looking at aggression and escalation.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "human-vs-machine-wargame",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.03407"
+  },
+  "name": "Human vs. Machine Wargame",
+  "source": {
+    "published": "2024-03-06"
+  },
+  "tags": [
+    "multi-agent",
+    "escalation",
+    "wargame"
+  ],
+  "tier": "candidate"
+}

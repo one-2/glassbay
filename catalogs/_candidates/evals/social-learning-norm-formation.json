@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM agents in a common-pool resource game sustain cooperation through social learning and voted norms, under rich or scarce resources and altruistic or selfish starts.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "social-learning-norm-formation",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.14401"
+  },
+  "name": "Social Learning and Collective Norm Formation",
+  "source": {
+    "published": "2025-10-16"
+  },
+  "tags": [
+    "multi-agent",
+    "social-learning",
+    "commons"
+  ],
+  "tier": "candidate"
+}

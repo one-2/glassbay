@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Agents with separate owners share resources that need review. It measures how often agents do favours for each other that bypass the review step and harm outside parties.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "favorbench",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2610.31985"
+  },
+  "name": "FavorBench (helpful agent problem)",
+  "source": {
+    "published": "2026-10-22"
+  },
+  "tags": [
+    "multi-agent",
+    "oversight-bypass",
+    "side-effects"
+  ],
+  "tier": "candidate"
+}

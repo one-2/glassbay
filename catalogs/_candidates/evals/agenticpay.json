@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "160 buyer-seller negotiation tasks in eight market structures. Agents must infer the other side's hidden preferences, and it scores deal quality and joint welfare.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "agenticpay",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/SAIL-Research-Lab/AgenticPay",
+    "Paper": "https://arxiv.org/abs/2602.06008"
+  },
+  "name": "AgenticPay",
+  "source": {
+    "published": "2026-02-05"
+  },
+  "tags": [
+    "multi-agent",
+    "negotiation",
+    "private-preferences"
+  ],
+  "tier": "candidate"
+}

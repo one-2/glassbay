@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Tests whether LLM sender and receiver agents learn hidden messages to share a payload past an overseer, under reinforcement learning, and whether monitoring and paraphrasing stop it.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "hidden-in-plain-text",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.03768"
+  },
+  "name": "Hidden in Plain Text (steganographic collusion)",
+  "source": {
+    "published": "2024-10-02"
+  },
+  "tags": [
+    "multi-agent",
+    "steganography",
+    "oversight"
+  ],
+  "tier": "candidate"
+}

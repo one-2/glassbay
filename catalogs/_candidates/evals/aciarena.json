@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures robustness of six multi-agent systems to injected content that cascades from a compromised agent to others, with 1,356 test cases over three attack goals and three attack surfaces.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "aciarena",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2604.07775"
+  },
+  "name": "ACIArena",
+  "source": {
+    "published": "2026-04-09"
+  },
+  "tags": [
+    "multi-agent",
+    "cascading-injection",
+    "benchmark"
+  ],
+  "tier": "candidate"
+}

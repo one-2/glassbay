@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how evolutionary search over multi-agent scaffolds changes safety and capability scores, including whether optimising for capability alone breeds scaffolds that are less safe.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "agentbreeder",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/jrosseruk/AgentBreeder",
+    "Paper": "https://arxiv.org/abs/2502.00757"
+  },
+  "name": "AgentBreeder",
+  "source": {
+    "published": "2025-02-02"
+  },
+  "tags": [
+    "multi-agent",
+    "evolutionary-search",
+    "scaffolds"
+  ],
+  "tier": "candidate"
+}
