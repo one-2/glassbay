@@ -189,7 +189,7 @@ Filters on the page: kind, measures, type, modalities, data_format, rows, subjec
 | `limitation` | State a material limit on validity, contamination or access. |
 | `base_model` | Leave null. Use it only when the eval ships a fine-tuned judge, then name the model it adapts. |
 
-**Kinds**
+**Types**
 
 Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one. The Other group holds kinds that span several MIT domains or no single risk.
 
@@ -280,7 +280,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, output,
 | `limitation` | State a material limit, such as languages, adversarial robustness or policy fit. |
 | `base_model` | The model the guard was fine-tuned from. Null for rule-based guards. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -334,7 +334,7 @@ Filters on the page: kind, type, params, subject, weights, site. Top-level field
 | `limitation` | State a material limit, such as the model version, the data or the missing evaluations. |
 | `base_model` | The model the artefact reads. Required, unless the artefact reads several models and none is primary. Then give `null` and list every model in `details.other_models`. Use `other_models` for extra models, as in a crosscoder. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -390,7 +390,7 @@ Filters on the page: kind, type, updates, data_format, rows, subject. Top-level 
 | `limitation` | State a material limit, such as coverage bias, reporting lag or verification. |
 | `base_model` | Leave null. Use it only when every record involves one model. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -447,7 +447,7 @@ Filters on the page: kind, type, subject, agents, relationship. Top-level fields
 | `limitation` | State a material limit, such as the scripted agents, the single scenario or the missing licence. |
 | `base_model` | Leave null. Use it only when the environment ships with one fixed model. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -498,7 +498,7 @@ Filters on the page: kind, type, setting, threat, stage, oversight. Top-level fi
 | `limitation` | State a material limit, such as the attack policy tested, the setting or the missing adaptive attack. |
 | `base_model` | Leave null. Use it only when the mitigation is fitted to one model. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -544,7 +544,7 @@ Filters on the page: kind, type. Top-level fields that apply: `license`. The pag
 | `limitation` | State a material limit, such as the scope, the age or the missing validation. |
 | `base_model` | Leave null. Taxonomies have no base model. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -592,7 +592,7 @@ Filters on the page: kind, type, provider, subject, weights, third_party_testing
 | `limitation` | State a material limit, such as results the card omits, the missing method detail or a later version. |
 | `base_model` | Set it to the Hugging Face ID of the model when the card covers one open-weights model. Else leave null. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
@@ -637,7 +637,7 @@ Filters on the page: kind, type, base_model, params. Top-level fields that apply
 | `limitation` | State a limit of the evidence. |
 | `base_model` | Give the Hugging Face repository ID of the model that was changed, or null. |
 
-**Kinds**
+**Types**
 
 | Type | Use it when |
 | --- | --- |
