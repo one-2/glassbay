@@ -57,6 +57,11 @@ function saturationOf(scores) {
   return topValue >= 0.9 ? top : null;
 }
 
+// GB 312: the options to show. An option with a count of 0 hides, except the chosen one and the first (All or Any).
+function visibleOptions(options, chosen, countOf) {
+  return (options || []).filter(([value]) => !value || value === chosen || countOf(value) > 0);
+}
+
 // Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
 // A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
@@ -284,7 +289,8 @@ function saturationOf(scores) {
     // GB 264: type-ahead over every name. The chips show only the common ones.
     allNames: search ? () => [...new Set(all.flatMap(namesOf))].sort((a, b) => a.localeCompare(b)) : null
   });
-  const subjectFilter = topNames(subjectNames, 'subject', 'Subject', true);
+  // GB 312: "Subject" read as a search topic. The title says what it is, and a help mark explains it.
+  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model covered', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
@@ -824,6 +830,7 @@ function saturationOf(scores) {
   const textScore = e => Fuzzy.score([e.name, e.id, e.base_model, ...(e.details.other_models || []), ...subjectsOf(e).flatMap(s => [s.name, s.canonical]), e.kind, ...e.tags, e.behavior].join(' ').toLowerCase(), textTokens);
   const matchesText = e => !textTokens.length || textScore(e) > 0;
 
+  const folded = new Set();
   function renderControls() {
     const box = $('dynamic-filters');
     const focused = box.contains(document.activeElement) ? [document.activeElement.name, document.activeElement.value] : null;
@@ -832,24 +839,37 @@ function saturationOf(scores) {
     box.replaceChildren();
     for (const name of shownFilters) {
       const filter = FILTERS[name];
-      const options = filter.options();
+      let options = filter.options();
       if (options.length < 3 && !(filter.allNames && filter.allNames().length > 1)) continue; // "All" plus one value: nothing to filter
       if (!options.some(([value]) => value === state[filter.key])) state[filter.key] = '';
+      // GB 312: hide an option with a count of 0 (after the other filters). The chosen option stays, so it can be cleared.
+      const pool = all.filter(e => matches(e, filter.key));
+      const countOf = value => pool.filter(e => !value || filter.test(e, value)).length;
+      options = visibleOptions(options, state[filter.key], countOf);
+      if (options.length < 2 && !(filter.allNames && filter.allNames().length > 1)) continue;
       const section = el('section', null, 'facet');
       // Not a heading: a heading before the page h1 breaks the heading order.
-      const title = el('div', filter.title + ' ', 'facet-title');
+      const title = el('div', null, 'facet-title');
       title.id = 'facet-' + filter.key;
       section.setAttribute('aria-labelledby', title.id);
+      // GB 312: the arrow button folds the group. A folded group shows its chosen option beside the name.
+      const fold = el('button', filter.title, 'facet-fold');
+      fold.type = 'button';
+      fold.setAttribute('aria-expanded', String(!folded.has(filter.key)));
+      fold.onclick = () => { if (!folded.delete(filter.key)) folded.add(filter.key); render(); };
+      title.append(fold, ' ');
+      const chosen = options.find(([value]) => value && value === state[filter.key]);
+      if (chosen && folded.has(filter.key)) title.append(el('span', chosen[1], 'facet-sel'), ' ');
+      section.classList.toggle('folded', folded.has(filter.key));
       if (filter.note) {
         const note = el('span', '?', 'info');
         note.tabIndex = 0;
         note.setAttribute('role', 'img');
-        note.setAttribute('aria-label', 'on Hugging Face');
-        note.dataset.tip = 'on Hugging Face';
+        note.setAttribute('aria-label', filter.note[0]);
+        note.dataset.tip = filter.note[0];
         title.append(note);
       }
       section.append(title);
-      const pool = all.filter(e => matches(e, filter.key));
       const makeChip = ([value, text, icon]) => {
         const chip = el('label', null, 'chip ' + filter.cls);
         const input = el('input');
@@ -863,7 +883,7 @@ function saturationOf(scores) {
         else if (icon) ico = el('b', icon, 'ico');
         else ico = letter(text);
         const txt = el('span', text + ' ', 'txt');
-        txt.append(el('i', pool.filter(e => !value || filter.test(e, value)).length.toLocaleString('en-AU'), 'n'));
+        txt.append(el('i', countOf(value).toLocaleString('en-AU'), 'n'));
         chip.append(input, ico, txt);
         if (filter.key === 'kind' && value) chip.title = spec[catalog].kinds[value] || '';
         return chip;

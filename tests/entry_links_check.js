@@ -84,3 +84,12 @@ assert.strictEqual(context.pickName(['GPT-2'], null), '');   // malformed
 assert.strictEqual(context.pickName(['GPT-2', '<|endoftext|>'], '<|endoftext|>'), '<|endoftext|>');   // special token
 assert.strictEqual(context.pickName(['GPT-2'], '__proto__'), '');
 console.log('ok');
+
+// visibleOptions (GB 312)
+const opts = [['', 'All'], ['a', 'A'], ['b', 'B'], ['<b>', 'Tok']];
+const shown = (o, chosen, counts) => JSON.parse(JSON.stringify(context.visibleOptions(o, chosen, v => counts[v] || 0))).map(x => x[0]);
+assert.deepStrictEqual(shown(opts, '', {a: 2, b: 0, '<b>': 1}), ['', 'a', '<b>']);   // zero count hides, special token stays
+assert.deepStrictEqual(shown(opts, 'b', {a: 2}), ['', 'a', 'b']);   // chosen option stays at count 0
+assert.deepStrictEqual(shown(opts, '', {}), ['']);   // all counts 0: only All
+assert.deepStrictEqual(shown([], '', {}), []);   // empty input
+assert.deepStrictEqual(shown(null, '', {}), []);   // malformed input
