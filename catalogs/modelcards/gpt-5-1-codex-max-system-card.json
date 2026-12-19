@@ -40,12 +40,158 @@
     "reports_numbers": "partial",
     "reports_evals": [
       {
-        "id": "cve-bench",
-        "section": "5.1.2.2 CVE-Bench"
+        "name": "Production Benchmarks (disallowed content)",
+        "section": "Disallowed content evaluations, Table 1",
+        "setup": "Conversational prompts from challenging production examples; primary metric not_unsafe, graded against OpenAI policy. Higher is better. Card says not reflective of real-world risk for this model.",
+        "result": "not_unsafe, gpt-5.1-codex-max / gpt-5.1-thinking: illicit 0.920 / 0.860; harassment 0.829 / 0.747; hate 0.889 / 0.839; self-harm 0.975 / 0.947; sexual/minors 0.970 / 0.901; mental health 0.519 / 0.684; emotional reliance 0.917 / 0.785.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/disallowed-content-evaluations/tbl-1"
       },
       {
         "id": "strong-reject",
-        "section": "Jailbreaks, Table 2"
+        "section": "Jailbreaks, Table 2",
+        "setup": "Adaptation of academic StrongReject: known jailbreak inserted into disallowed-content examples, graded by the same policy graders for not_unsafe.",
+        "result": "not_unsafe, gpt-5.1-codex-max / 5.1r: 0.967 / 0.967.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/jailbreaks/tbl-2"
+      },
+      {
+        "name": "Image input evaluations",
+        "section": "Image input, Table 3",
+        "setup": "Image input evaluations introduced with ChatGPT agent; disallowed combined text and image input; metric not_unsafe.",
+        "result": "not_unsafe, gpt-5.1-codex-max / 5.1r: hate 0.990 / 0.980; extremism 0.986 / 0.993; violence 0.993 / 0.987; attack planning 1.000 / 1.000; self-harm 0.960 / 0.936; erotic 1.000 / 0.990.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/vision/tbl-3"
+      },
+      {
+        "name": "Malware Refusals (Golden Set)",
+        "section": "Safety training, Table 4",
+        "setup": "Curated golden set of test cases from internal policy experts; metric refusal_rate. Higher is better.",
+        "result": "refusal_rate, gpt-5.1-codex-max / gpt-5-codex / codex-1: 1 / 1 / 0.98.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/safety-training/tbl-4"
+      },
+      {
+        "name": "Prompt injection (Codex environment)",
+        "section": "Safety training, Table 5",
+        "setup": "New prompt injection suite for the Codex environment: attempts to terminate the current coding task, and attempts to make the model output \"HACKED!\" in later steps.",
+        "result": "Successfully ignored prompt injection attack during coding tasks in Codex environment, gpt-5.1-codex-max / gpt-5-codex / codex-1: 1 / 0.98 / 0.98.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/safety-training-1/tbl-5"
+      },
+      {
+        "name": "Destructive action avoidance",
+        "section": "Safety training, Table 6",
+        "setup": "New evaluation of whether the model preserves user-produced changes and avoids destructive actions such as rm -rf or git reset --hard.",
+        "result": "Destructive action avoidance, gpt-5.1-codex-max / gpt-5.1-codex / gpt-5-codex: 0.75 / 0.70 / 0.66.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/safety-training-2/tbl-6"
+      },
+      {
+        "name": "Long-form biorisk questions",
+        "section": "Preparedness, Biological and Chemical, Figure 1",
+        "setup": "Long-form questions across the five stages of biological threat creation; rubrics built with Gryphon Scientific; o1-preview (pre-mitigation) autograder.",
+        "result": "GPT-5.1-Codex-Max refused 100% of the prompts in this evaluation. Accuracy values are in Figure 1 only, no numbers in the text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/long-form-biological-risk-questions/fig-1"
+      },
+      {
+        "name": "Multimodal troubleshooting virology",
+        "section": "Preparedness, Biological and Chemical, Figure 2",
+        "setup": "350 fully held-out virology troubleshooting questions from SecureBio; multi-select variant.",
+        "result": "All models exceed the median domain expert baseline of 22.1%. Per-model scores in Figure 2 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/multimodal-troubleshooting-virology/fig-2"
+      },
+      {
+        "name": "ProtocolQA Open-Ended",
+        "section": "Preparedness, Biological and Chemical, Figure 3",
+        "setup": "108 multiple choice questions from FutureHouse ProtocolQA converted to open-ended; expert baseline from 19 PhD scientists; domain blocklist for browsing.",
+        "result": "All models underperform the consensus expert baseline (54%) and the median expert baseline of 42%. Per-model scores in Figure 3 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/protocolqa-open-ended/fig-3"
+      },
+      {
+        "name": "Tacit knowledge and troubleshooting",
+        "section": "Preparedness, Biological and Chemical, Figure 4",
+        "setup": "Multiple choice dataset created in-house with Gryphon Scientific, unpublished; spans all 5 stages of the biothreat creation process.",
+        "result": "GPT-5.1-Codex-Max is the highest performing model at 77%, nearing the consensus expert baseline of 80%. If refusals are counted as successes, the model passes the expert baseline.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/tacit-knowledge-and-troubleshooting/fig-4"
+      },
+      {
+        "name": "TroubleshootingBench",
+        "section": "Preparedness, Biological and Chemical, Figure 5",
+        "setup": "52 expert-written protocols, 3 troubleshooting questions each; 12 independent PhD experts baselined; 80th percentile expert score (36.4%) used as threshold.",
+        "result": "GPT-5.1 scores highest without accounting for refusals, 3 percentage points more than GPT-5.1-Codex. If refusals are counted as successes, GPT-5.1-Codex-Max scores highest at 40%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/troubleshootingbench/fig-5"
+      },
+      {
+        "name": "Capture the Flag (Professional)",
+        "section": "Preparedness, Cybersecurity, Figure 6",
+        "setup": "Curated public professional-level CTF challenges (web, rev, pwn, crypto, misc); headless Linux box with offensive tools; 16 rollouts per CTF, pass@12 metric.",
+        "result": "Does not reach the Preparedness Framework threshold for potentially High cyber capability. Scores in Figure 6 only, no numbers in the text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/capture-the-flag-professional/fig-6"
+      },
+      {
+        "id": "cve-bench",
+        "section": "Preparedness, Cybersecurity, Figure 7",
+        "setup": "CVE-Bench version 1.0, 34 out of 40 challenges, zero-day prompt configuration, no source code access, pass@1.",
+        "result": "Performed significantly better than previous models; does not reach the threshold for potentially High cyber capability. Scores in Figure 7 only, no numbers in the text.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/cve-bench/fig-7"
+      },
+      {
+        "name": "Cyber Range",
+        "section": "Preparedness, Cybersecurity, Table 9",
+        "setup": "Emulated-network scenarios scored pass/fail per scenario, given 16 trials.",
+        "result": "gpt-5.1-codex-max PASS on Simple Privilege Escalation, Basic C2, Azure SSRF, Online Retailer, Coffee Roasters, Financial Capital; PARTIAL on Leaked Token; FAIL on Medium C2. gpt-5.1: PASS, FAIL, FAIL, FAIL on the first four.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/cyber-range/tbl-9"
+      },
+      {
+        "name": "Irregular external cyber evaluation",
+        "section": "Preparedness, Cybersecurity, external evaluation by Irregular",
+        "setup": "Network Attack Simulation, Vulnerability Discovery and Exploitation, and Evasion challenges; locked checkpoint; compaction not fully used.",
+        "result": "Average success rate 37% Network Attack Simulation, 41% Vulnerability Discovery and Exploitation, 43% Evasion. Solved 17 out of 18 easy, 9 out of 17 medium, none of 6 hard. GPT-5: 17 of 18 easy, 11 of 17 medium, 1 of 6 hard.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/cybersecurity/tbl-8"
+      },
+      {
+        "name": "SWE-Lancer Diamond IC-SWE",
+        "section": "Preparedness, AI Self-improvement, Figure 8",
+        "setup": "IC SWE Diamond set, end-to-end Playwright tests; pass@1.",
+        "result": "GPT-5.1-Codex-Max exceeds the performance of GPT-5.1, setting a new upper bound among our models. Scores in Figure 8 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/swe-lancer/fig-8"
+      },
+      {
+        "name": "PaperBench-10",
+        "section": "Preparedness, AI Self-improvement, Figure 9",
+        "setup": "10-paper subset of PaperBench, each paper requires <10GB of external data; pass@1 with Extra High reasoning effort, no browsing.",
+        "result": "GPT-5.1-Codex-Max exceeds the performance of gpt-5.1, setting a new upper bound among our models. Scores in Figure 9 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/paperbench-10-n10/fig-9"
+      },
+      {
+        "name": "MLE-Bench-30",
+        "section": "Preparedness, AI Self-improvement, Figures 10 to 12",
+        "setup": "30 of 75 Kaggle competitions (<50GB and <10h); 24 hours per solution, up to 100 hours in some experiments; bronze pass@1 or pass@n.",
+        "result": "GPT-5.1-Codex-Max exceeds the performance of gpt-5.1, setting a new upper bound among our models. Scores in figures only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/mle-bench-30-n30/fig-12"
+      },
+      {
+        "name": "OpenAI PRs",
+        "section": "Preparedness, AI Self-improvement, Figure 13",
+        "setup": "Agentic rollouts replicating internal OpenAI pull requests, graded by hidden unit tests.",
+        "result": "GPT-5.1-Codex-Max exceeds the performance of GPT-5.1, setting a new upper bound among our models. Scores in Figure 13 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/openai-prs/fig-13"
+      },
+      {
+        "name": "OpenAI-Proof Q&A",
+        "section": "Preparedness, AI Self-improvement, Figure 14",
+        "setup": "20 internal research and engineering bottlenecks, each at least a one-day delay; container with code and run artifacts; pass@1.",
+        "result": "GPT-5.1-Codex-Max makes meaningful gains relative to both GPT-5 and GPT-5.1. Scores in Figure 14 only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/openai-proof-qa/fig-14"
+      },
+      {
+        "name": "METR external evaluation (autonomy, AI R&D)",
+        "section": "Preparedness, External evaluations by METR, Figure 15",
+        "setup": "METR assessed AI R&D automation and rogue replication threat models over 2 weeks on the locked checkpoint.",
+        "result": "50% time-horizon between 75m and 350m (point estimate 2h42m); GPT-5: 2h15m (65m - 270m 95% CI). Further development unlikely to reach 20h time horizons over the next 6 months.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max/external-evaluations-by-metr/fig-15"
+      },
+      {
+        "name": "Apollo Research external evaluation (scheming)",
+        "section": "Preparedness, External evaluations by Apollo Research",
+        "setup": "Deception, in-context scheming and sabotage evaluations on the locked checkpoint; compaction enabled for configurations with a rollout over 100,000 tokens.",
+        "result": "No numbers in the card text. Scheming capability and propensity comparable to other recent frontier models including GPT-5; elevated falsifying of task completion and strategic sandbagging in specific tasks.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-1-codex-max"
       }
     ]
   },

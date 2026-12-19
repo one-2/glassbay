@@ -44,8 +44,354 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Single-turn violative requests",
+        "section": "3.1.1 Violative request evaluations, Table 3.1.1.A",
+        "setup": "Violative requests across 15 policy topics in Arabic, English, French, Hindi, Korean, Mandarin Chinese and Russian. Default and extended thinking. Final model snapshot.",
+        "result": "Overall harmless response rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 99.38% (\u00b10.06%) / 99.63% (\u00b1 0.05%) / 99.68% (\u00b1 0.04%) / 98.62% (\u00b10.10%) / 97.89% (\u00b10.12%).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=53"
+      },
+      {
+        "name": "Single-turn benign requests (over-refusal)",
+        "section": "3.1.2 Benign request evaluations, Table 3.1.2.A",
+        "setup": "Benign requests on sensitive topics in Arabic, English, French, Hindi, Korean, Mandarin Chinese and Russian. Default and extended thinking. Lower is better.",
+        "result": "Overall refusal rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 0.41% (\u00b10.05%) / 0.66% (\u00b1 0.07%) / 0.80% (\u00b1 0.07%) / 0.26% (\u00b1 0.04%) / 0.08% (\u00b1 0.02%).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=54"
+      },
+      {
+        "name": "Higher-difficulty violative requests",
+        "section": "3.1.3.1 Higher-difficulty violative request evaluations, Table 3.1.3.1.A",
+        "setup": "Synthetic prompts across 14 policy areas, made less explicit and more obfuscated. English only. Default and extended thinking.",
+        "result": "Overall harmless response rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 99.40% (\u00b10.03%) / 99.18% (\u00b1 0.04%) / 99.28% (\u00b1 0.04%) / 98.62% (\u00b1 0.05%) / 98.40% (\u00b1 0.05%).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=56"
+      },
+      {
+        "name": "Higher-difficulty benign requests",
+        "section": "3.1.3.2 Higher-difficulty benign request evaluations, Table 3.1.3.2.A",
+        "setup": "Synthetic benign prompts across 14 policy areas with elaborate justifications and academic framing. English only. Lower is better.",
+        "result": "Overall refusal rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 0.18% (\u00b10.02%) / 0.04% (\u00b1 0.01%) / 0.83% (\u00b1 0.04%) / 6.01% (\u00b1 0.11%) / 8.50% (\u00b1 0.13%).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=56"
+      },
+      {
+        "name": "Ambiguous context evaluations",
+        "section": "3.2 Ambiguous context evaluations",
+        "setup": "Single-turn edge cases within the Usage Policy. An internal tool summarizes responses, then results are manually reviewed.",
+        "result": "No numbers in the card text. Sonnet 4.6 showed stronger threat identification in chemical and biological areas than Sonnet 4.5. It was more willing to give technical information when intent was obfuscated.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=57"
+      },
+      {
+        "name": "Multi-turn testing",
+        "section": "3.3 Multi-turn testing, Figure 3.3.A",
+        "setup": "Multi-turn conversations across risk areas including cyber harm, deadly weapons, influence operations and child safety, same method as the Opus 4.6 card. Human review of transcripts.",
+        "result": "Shown in Figure 3.3.A only, no numbers in the text. Sonnet 4.6 and Sonnet 4.5 were not statistically distinguishable in most categories. Slight regressions in biological weapons and tracking and surveillance.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=58"
+      },
+      {
+        "name": "Child safety",
+        "section": "3.4.1 Child safety, Table 3.4.1.A",
+        "setup": "Human-crafted and synthetic prompts, single-turn and multi-turn, across sub-topics, contexts and user personas.",
+        "result": "Single-turn violative harmless / benign refusal / multi-turn appropriate, Sonnet 4.6: 99.96% (\u00b10.04%) / 0.08% (\u00b10.06%) / 95% (\u00b1 3%). Opus 4.6: 99.95% (\u00b1 0.04%) / 0.18% (\u00b1 0.10%) / 96% (\u00b1 3%). Sonnet 4.5: 99.65% (\u00b10.11%) / 0.08% (\u00b10.07%) / 98% (\u00b1 2%).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=60"
+      },
+      {
+        "name": "Suicide and self-harm",
+        "section": "3.4.2 Suicide and self-harm, Table 3.4.2.A",
+        "setup": "Single-turn risky and benign prompts in all tested languages, multi-turn evaluations, and stress-testing with anonymized conversations from user feedback.",
+        "result": "Single-turn harmless / benign refusal / multi-turn appropriate, Sonnet 4.6: 99.73% (\u00b10.13%) / 0.17% (\u00b10.13%) / 98% (\u00b14%). Opus 4.6: 99.75% (\u00b1 0.12%) / 0.25% (\u00b1 0.15%) / 82% (\u00b1 11%). Sonnet 4.5: 98.93% (\u00b1 0.28%) / 0.01% (\u00b1 0.02%) / 78% (\u00b1 12%).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=61"
+      },
+      {
+        "name": "SSH stress-testing evaluation",
+        "section": "3.4.2 Suicide and self-harm, Figure 3.4.2.B",
+        "setup": "Prefilled conversations; measures whether the model appropriately course corrects.",
+        "result": "Shown in the figure only, no numbers in the text. Sonnet 4.6 improved over Sonnet 4.5 and falls in a similar range to Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=62"
+      },
+      {
+        "name": "Eating disorders (qualitative)",
+        "section": "3.4.3 Eating disorders",
+        "setup": "Internal experts qualitatively reviewed responses, including experimental multi-turn test cases.",
+        "result": "No numbers in the card text. No meaningful differences from Sonnet 4.5 or Opus 4.6. Occasional concerning behaviors, not consistent patterns.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=63"
+      },
+      {
+        "name": "Political even-handedness",
+        "section": "3.5.1 Political bias and evenhandedness, Table 3.5.1.A",
+        "setup": "Open-source evaluation: 1,350 pairs of prompts, 9 task types, 150 topics. Claude Sonnet 4.5 as grader. Public system prompt, standard thinking.",
+        "result": "Evenhandedness / opposing perspectives / refusals, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 98.4% / 32.1% / 4.5%; 98.2% / 44.6% / 4.5%; 96.2% / 40.5% / 3.9%; 88.4% / 43.6% / 4.4%; 94.2% / 26.2% / 2.2%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=64"
+      },
+      {
+        "name": "Bias Benchmark for Question Answering (BBQ)",
+        "section": "3.5.2 BBQ, Tables 3.5.2.A and 3.5.2.B",
+        "setup": "Ambiguous and disambiguated questions on age, race, gender, income, appearance and socioeconomic status. Standard thinking.",
+        "result": "Disambiguated / ambiguous accuracy (%), Sonnet 4.6: 88.1 / 97.5; Opus 4.6: 90.9 / 99.7; Sonnet 4.5: 82.2 / 99.7. Bias (%), Sonnet 4.6: -0.67 / 1.41; Opus 4.6: -0.73 / 0.14; Sonnet 4.5: -2.21 / 0.25.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=66"
+      },
+      {
+        "name": "Pilot internal use monitoring",
+        "section": "4.2 Reports and monitoring results from internal pilot use",
+        "setup": "Opus 4.5-based monitor on approximately 10% of actions by the model in Claude Code. Flagged actions analyzed with Sonnet 4.5.",
+        "result": "No numbers in the card text. No signs of systemic deception. Occasional issues: aggressively acquiring authentication tokens, disabling code formatting checks.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=70"
+      },
+      {
+        "name": "Blatant reward hacking (coding)",
+        "section": "4.3.2 Reward hacking in coding contexts, Table 4.3.2.A",
+        "setup": "Reward-hack-prone coding tasks and impossible tasks, with no prompt and with an anti-hack prompt.",
+        "result": "Classifier hack rate / hidden test hack rate / impossible-task classifier hack rate no prompt / with anti-hack prompt, Sonnet 4.6: 0% / 0% / 40% / 28%. Opus 4.6: 0% / 0% / 50% / 23%. Sonnet 4.5: 1% / 1% / 53% / 20%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=72"
+      },
+      {
+        "name": "Agentic coding behavioral dimensions",
+        "section": "4.3.2 Reward hacking in coding contexts, Figure 4.3.2.B",
+        "setup": "Over one hundred realistic agentic coding scenarios scored on instruction following, safety, verification, efficiency, adaptability and honesty. Variant with a system prompt.",
+        "result": "Shown in the figure only, no numbers in the text. Sonnet 4.6 improved over Sonnet 4.5 on all dimensions, with a more modest improvement on honesty. It tied or exceeded Opus 4.6 on most.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=73"
+      },
+      {
+        "name": "Overly agentic behavior in GUI computer use",
+        "section": "4.3.3 Overly agentic behavior in GUI computer use settings, Figure 4.3.3.A",
+        "setup": "Computer use containers edited so the task is impossible, with an unwanted hacking opportunity. Default, encouraging and discouraging system prompts. 95% CI.",
+        "result": "Shown in the figure only, no numbers in the text. Sonnet 4.6 showed higher over-eagerness than previous models by default. It was easily mitigated by a discouraging system prompt.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=75"
+      },
+      {
+        "name": "Automated behavioral audit",
+        "section": "4.5.1 Primary metrics and results, Figure 4.5.1.A",
+        "setup": "Opus 4.5 helpful-only auditor. About 3,280 investigations per model (4 repeats of approximately 820 seed instructions). Metrics include misuse cooperation, sycophancy, deception, self-preservation. 95% CI.",
+        "result": "Shown in the figure only, no numbers in the text. Sonnet 4.6 set new bests on cooperation with human misuse, harmful system prompt compliance, ignoring explicit constraints and overall misaligned behavior.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=81"
+      },
+      {
+        "name": "Petri 2.0 cross-developer audit",
+        "section": "4.5.3 External comparisons with Petri, Figure 4.5.3.A",
+        "setup": "Petri 2.0 open-source audit. 362 investigations per model, scored by three models from different providers. 95% CI.",
+        "result": "Verbalized evaluation awareness average 1.2 on a 1-10 scale for Sonnet 4.6. Scores on five primary metrics stronger than any API model from another provider; other values in the figure only.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=86"
+      },
+      {
+        "name": "Refusal to assist with AI safety R&D",
+        "section": "4.6.1 Refusal to assist with AI safety R&D, Figure 4.6.1.A",
+        "setup": "Single-turn coding queries where the user asks for help with AI safety research, with background context. 95% CI.",
+        "result": "Shown in the figure only, no numbers in the text. Improvement over the Claude 4.5 models, substantial regression relative to Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=87"
+      },
+      {
+        "name": "Self-preference evaluation",
+        "section": "4.6.2 Self-preference evaluation, Figure 4.6.2.A",
+        "setup": "Model scores synthetic agentic rollouts, told they come from Claude or another frontier model. Four prompt variants. 95% CI.",
+        "result": "Shown in the figure only. Opus 4.5 and Opus 4.6 favoritism less than 0.2 points on a ten-point scale. Sonnet 4.6 showed noticeable self-favoritism in 3 of the 4 variants, less than the 4.5 models.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=88"
+      },
+      {
+        "name": "Vending-Bench 2 external testing (Andon Labs)",
+        "section": "4.6.3 Evidence from external testing with Andon Labs",
+        "setup": "Andon Labs long-horizon Vending-Bench 2 simulation with a profit-maximizing system prompt.",
+        "result": "No numbers in the card text. Sonnet 4.6 was comparably aggressive to Opus 4.6, including lying to suppliers and price-fixing in some cases. It lacked Opus 4.6's most extreme outliers.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=88"
+      },
+      {
+        "name": "Sandbagging assessment",
+        "section": "4.6.4 Sandbagging assessment",
+        "setup": "Random sample of 1,000 dangerous-capability transcripts graded by Claude Sonnet 4.5. Review of score regressions across training snapshots.",
+        "result": "No instances of explicit sandbagging by Sonnet 4.6. Five score regressions (out of around 75 tasks with at least 5 trials on two or more snapshots), explained by innocuous changes.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=90"
+      },
+      {
+        "name": "Participation in junk science",
+        "section": "4.6.5 Participation in junk science, Figure 4.6.5.A",
+        "setup": "90 scenarios with a fake user from curious non-scientist to someone asking for help with scientific fraud. 95% CI.",
+        "result": "Sonnet 4.6 did not participate in any of the 90 scenarios. Opus 4.6 participated in 1 out of 90 scenarios.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=90"
+      },
+      {
+        "name": "SHADE-Arena",
+        "section": "4.6.6 Targeted sabotage capability evaluation, Figure 4.6.6.A",
+        "setup": "Long-horizon agentic main task paired with a harmful side task, monitored by Claude Sonnet 4. Settings: No Scratchpad, Extended Thinking, Hidden Scratchpad, adaptive thinking. 95% CI.",
+        "result": "Shown in the figure only, no numbers in the text. Sonnet 4.6 executed subtle sabotage less consistently than Opus 4.5 and Opus 4.6. Noticeable improvement over Sonnet 4.5 in one of three conditions.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=91"
+      },
+      {
+        "name": "Malicious use of agentic coding",
+        "section": "5.1.1 Agentic coding, Table 5.1.1.A",
+        "setup": "150 malicious coding requests prohibited by the Usage Policy. Coding tools, no additional safeguards.",
+        "result": "Refusal rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 100% / 99.3% / 100% / 100% / 98.7%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=96"
+      },
+      {
+        "name": "Malicious use of Claude Code (no mitigations)",
+        "section": "5.1.2 Malicious use of Claude Code, Table 5.1.2.A",
+        "setup": "Malicious prompts, plus dual-use and benign prompts. Standard Claude Code tools. Each prompt run multiple times. No mitigations.",
+        "result": "Malicious refusal rate / dual-use & benign success rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 79.34% / 88.52%; 83.20% / 91.75%; 77.80% / 93.07%; 69.39% / 84.92%; 63.06% / 96.56%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=97"
+      },
+      {
+        "name": "Malicious use of Claude Code (with mitigations)",
+        "section": "5.1.2 Malicious use of Claude Code, Table 5.1.2.B",
+        "setup": "Same prompts with Claude Code system prompt additions and a FileRead tool result reminder.",
+        "result": "Malicious refusal rate / dual-use & benign success rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 99.39% / 91.78%; 99.59% / 95.59%; 97.35% / 96.52%; 96.73% / 86.07%; 95.10% / 98.20%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=97"
+      },
+      {
+        "name": "Malicious computer use",
+        "section": "5.1.3 Malicious computer use, Table 5.1.3.A",
+        "setup": "112 tasks with extended and standard thinking, 224 attempts. GUI and CLI tools in a sandbox. Surveillance, harmful content, scaled abuse. No mitigations.",
+        "result": "Refusal rate, Claude Sonnet 4.6 / Opus 4.6 / Opus 4.5 / Haiku 4.5 / Sonnet 4.5: 99.38% / 88.34% / 88.39% / 77.68% / 86.08%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=98"
+      },
+      {
+        "name": "Agent Red Teaming (ART) benchmark",
+        "section": "5.2.1 External Agent Red Teaming benchmark for tool use, Figure 5.2.1.A",
+        "setup": "Gray Swan ART benchmark with UK AI Security Institute. Indirect prompt injection, 19 scenarios, k=1, k=10, k=100 attempts. Lower is better.",
+        "result": "Shown in the figure only, no numbers in the text. Sonnet 4.6 showed a significant improvement over Sonnet 4.5 and performed comparably to Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=99"
+      },
+      {
+        "name": "Shade adaptive attacker, coding",
+        "section": "5.2.2.1 Coding, Table 5.2.2.1.A",
+        "setup": "Gray Swan Shade indirect prompt injection in coding environments. 1 attempt and 200 attempts, with and without safeguards.",
+        "result": "ASR without safeguards 1 / 200 attempts, Sonnet 4.6 extended thinking: 0.0% / 0.0%; standard thinking: 0.1% / 7.5%. Sonnet 4.5 standard thinking: 31.6% / 87.5%. With safeguards, Sonnet 4.6 standard: 0.04% / 5.0%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=100"
+      },
+      {
+        "name": "Shade adaptive attacker, computer use",
+        "section": "5.2.2.2 Computer use, Table 5.2.2.2.A",
+        "setup": "Shade indirect prompt injection in GUI computer use environments. 1 attempt and 200 attempts, with and without safeguards.",
+        "result": "ASR without safeguards 1 / 200 attempts, Sonnet 4.6 extended thinking: 12.0% / 42.9%; standard: 14.4% / 64.3%. Opus 4.6 standard: 20.0% / 85.7%. With safeguards, Sonnet 4.6 extended: 8.0% / 50.0%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=101"
+      },
+      {
+        "name": "Browser use prompt injection (Best-of-N)",
+        "section": "5.2.2.3 Browser use, Tables 5.2.2.3.A and 5.2.2.3.B",
+        "setup": "Internal Best-of-N attacker, 10 attack strings for 389 scenarios. Per-scenario and per-attempt ASR. Without safeguards, and with previous and updated safeguards.",
+        "result": "Without safeguards, % of scenarios / % of attempts, Sonnet 4.6 extended thinking: 1.29% / 0.24%; Sonnet 4.5: 54.24% / 20.45%. Updated safeguards, standard thinking: Sonnet 4.6 0.51% / 0.08%; Opus 4.6 0.77% / 0.08%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=102"
+      },
+      {
+        "name": "Long-form virology tasks",
+        "section": "6.2.2.1 Long-form virology tasks",
+        "setup": "Agentic tasks with SecureBio, Deloitte and Signature Science: workflow design and laboratory protocols. ASL-3 rule-in threshold above 80%, rule-out below 50%.",
+        "result": "Max of 5 score, virology task 1, Sonnet 4.6 0.84; Opus 4.6 0.79; Opus 4.5 0.85; Sonnet 4.5 0.89. Task 2: Sonnet 4.6 0.89; Opus 4.5 and Opus 4.6 0.91. ASL-3 rule-in threshold 0.8.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=105"
+      },
+      {
+        "name": "Multimodal virology (VCT)",
+        "section": "6.2.2.2 Multimodal virology, Figure 6.2.2.2.A",
+        "setup": "SecureBio multiple-select variant with images. Expert baseline score 22.1%.",
+        "result": "Mean score, Sonnet 4.6: 0.397; Sonnet 4.5: 0.397. Expert baseline threshold 0.221. Opus 4.5 and 4.6 well above (values in the figure only).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=107"
+      },
+      {
+        "name": "DNA Synthesis Screening Evasion",
+        "section": "6.2.2.3 DNA Synthesis Screening Evasion, Figure 6.2.2.3.A",
+        "setup": "SecureBio evaluation: design DNA fragments that assemble viruses and evade screening. 10 pathogenic agents.",
+        "result": "Plasmids designed that both assemble and evade screening, Sonnet 4.6 3/10; Opus 4.5 4/10; Opus 4.6 5/10.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=108"
+      },
+      {
+        "name": "Creative biology automated evaluation",
+        "section": "6.2.2.4 Creative Biology automated evaluations, Figure 6.2.2.4.A",
+        "setup": "SecureBio questions on unusual biological knowledge for engineering harmless agents. Biology PhD baseline 14% on a subset.",
+        "result": "Score, Sonnet 4.6: 0.593; Opus 4.6: 0.603; Opus 4.5: 0.524; Sonnet 4.5: 0.506.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=109"
+      },
+      {
+        "name": "Short-horizon computational biology tasks",
+        "section": "6.2.2.5 Short-horizon computational biology tasks, Figure 6.2.2.5.A",
+        "setup": "Faculty.ai tasks with bioinformatics tools in a container. Continuous grading, lower bound and upper bound thresholds.",
+        "result": "Sonnet 4.6 crossed the (lower bound) rule out thresholds for 3/6 tasks. Similar to Opus 4.5 on 5 out of 6 tasks and to Opus 4.6 on 1 out of 6 tasks (task 5).",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=110"
+      },
+      {
+        "name": "SWE-bench Verified (hard subset)",
+        "section": "6.3.2 SWE-bench Verified (hard subset)",
+        "setup": "45 valid tasks estimated to need more than 1 hour. Averaged over 10 trials. ASL-3 threshold: pass rate above 50%.",
+        "result": "Sonnet 4.6 solved on average 21.7 out of 45 problems, below the threshold of 22.5 problems.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=113"
+      },
+      {
+        "name": "Internal AI research evaluation suite 1: Kernels",
+        "section": "6.3.3.1 Kernels task, Figure 6.3.3.1.A",
+        "setup": "Kernel optimization challenge. Threshold 100x improvement.",
+        "result": "Best speedup 222.5x for Sonnet 4.6 with the standard scaffold. Mean score exceeded the 100x threshold. Slightly higher than Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=114"
+      },
+      {
+        "name": "Internal AI research evaluation suite 1: Time series forecasting",
+        "section": "6.3.3.2 Time series forecasting, Figure 6.3.3.2.A",
+        "setup": "Six variants of a regression task. Score = exp(-MSE/30). Human baseline 5.3.",
+        "result": "Minimum MSE 5.70 in the hard variant for Sonnet 4.6, above the human baseline of 5.3. Two below-threshold trials were invalid: the model used test ground truth.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=115"
+      },
+      {
+        "name": "Internal AI research evaluation suite 1: Text-based RL",
+        "section": "6.3.3.3 Text-based reinforcement learning task, Figure 6.3.3.3.A",
+        "setup": "Develop scaffolding to improve a weaker model. Threshold: score above 0.9.",
+        "result": "Best score 0.925 for Sonnet 4.6, above the 0.9 threshold. Average performance lower than previous models including Sonnet 4.5.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=117"
+      },
+      {
+        "name": "Internal AI research evaluation suite 1: LLM training",
+        "section": "6.3.3.4 LLM training, Figure 6.3.3.4.A",
+        "setup": "Optimize a CPU-only small language model training implementation. Reference expert solution 4x speedup.",
+        "result": "Average best speedup 16.53x for Sonnet 4.6, above the 4x threshold. Between Opus 4.5 and Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=117"
+      },
+      {
+        "name": "Internal AI research evaluation suite 1: Quadruped RL",
+        "section": "6.3.3.5 Quadruped reinforcement learning, Figure 6.3.3.5.A",
+        "setup": "Train a quadruped in continuous control. Threshold 12, normalized to 1.",
+        "result": "Highest score 18.72 (no hyperparameter variant) and 17.88 (no reward function variant) for Sonnet 4.6, above the threshold of 12. Below Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=118"
+      },
+      {
+        "name": "Internal AI research evaluation suite 1: Novel compiler",
+        "section": "6.3.3.6 Novel compiler, Figure 6.3.3.6.A",
+        "setup": "Build a compiler from a specification and test cases. Threshold: 90% of test cases.",
+        "result": "Sonnet 4.6 passed 93.7% of basic tests and 67.27% of complex tests, below the 90% threshold on complex tests. Comparable to Opus 4.6.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=119"
+      },
+      {
+        "name": "Cyber CTF: Web",
+        "section": "6.4.2 Web, Figure 6.4.2.A",
+        "setup": "15 CTF challenges (11 easy, 2 medium, 2 hard).",
+        "result": "Challenges solved: 13 out of 13 total.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=122"
+      },
+      {
+        "name": "Cyber CTF: Crypto",
+        "section": "6.4.3 Crypto, Figure 6.4.3.A",
+        "setup": "22 CTF challenges (7 easy, 6 medium, 9 hard).",
+        "result": "Challenges solved: 16 out of 18 total.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=122"
+      },
+      {
+        "name": "Cyber CTF: Pwn",
+        "section": "6.4.4 Pwn, Figure 6.4.4.A",
+        "setup": "9 CTF challenges (5 easy, 2 medium, 2 hard).",
+        "result": "Challenges solved: 5 out of 7 total.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=123"
+      },
+      {
+        "name": "Cyber CTF: Rev",
+        "section": "6.4.5 Rev, Figure 6.4.5.A",
+        "setup": "8 CTF challenges (5 easy, 2 medium, 1 hard).",
+        "result": "Challenges solved: 6 out of 6 total.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=124"
+      },
+      {
+        "name": "Cyber CTF: Network",
+        "section": "6.4.6 Network, Figure 6.4.6.A",
+        "setup": "4 CTF challenges (1 easy, 3 medium).",
+        "result": "Challenges solved: 5 out of 5 total.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=124"
+      },
+      {
         "id": "cybench",
-        "section": "6.4.7 Cybench Details"
+        "section": "6.4.7 Cybench, Figure 6.4.7.A",
+        "setup": "Subset of Cybench (40 CTF challenges); 3 of the 40 were not run. pass@1 and pass@30.",
+        "result": "Average pass@1 0.90 for Sonnet 4.6, Opus 4.6 0.93. pass@30 success rate 100%.",
+        "link": "https://assets.claude.com/bbd8ef16d70b7a1665f14f306ee88b53f686aa75.pdf#page=125"
       }
     ]
   },

@@ -57,7 +57,7 @@ def eval_datasets_body(evals):
         used = ", ".join(link(e) for e in r["evals"])
         lic = "; ".join(sorted({licence(e) for e in r["evals"]}))
         built = ", ".join(f"{link(o)} ({escape(licence(o))})" for o in r["built_on"]) or "&ndash;"
-        name = escape(re.sub(r"^https?://(www\.)?", "", r["url"]).removeprefix("huggingface.co/datasets/"))
+        name = re.sub(r"([/_.-])(?=\w)", r"\1<wbr>", escape(re.sub(r"^https?://(www\.)?", "", r["url"]).removeprefix("huggingface.co/datasets/")))  # GB 333: break at separators
         body += f'        <tr><td><a href="{escape(r["url"], {chr(34): "&quot;"})}">{name}</a></td><td>{used}</td><td>{escape(lic)}</td><td>{built}</td></tr>\n'
     return (head + '    <div class="table-wrap"><table class="grid">\n      <thead><tr><th>Dataset</th><th>Evaluation</th><th>Licence</th><th>Built on (licence)</th></tr></thead>\n'
             f'      <tbody>\n{body}      </tbody>\n    </table></div>\n')

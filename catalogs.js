@@ -130,7 +130,7 @@ function visibleOptions(options, chosen, countOf) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -314,7 +314,7 @@ function visibleOptions(options, chosen, countOf) {
     allNames: search ? () => [...new Set(all.flatMap(namesOf))].sort((a, b) => a.localeCompare(b)) : null
   });
   // GB 312: "Subject" read as a search topic. The title says what it is, and a help mark explains it.
-  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model covered', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
+  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model tested', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
@@ -339,13 +339,13 @@ function visibleOptions(options, chosen, countOf) {
     }),
     // GB 269, GB 313: Swarm = cooperative and mixed-motive systems directed at a common objective.
     relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' }, note: ['Swarm: cooperative and mixed-motive systems directed at a common objective.'] }),
-    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
-    type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
-    kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
+    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', note: ['Checked: checked by an AI agent against the source; not reviewed by a person.'], options: () => [['all', 'All', svg('')], ['checked', 'Checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
+    type: { key: 'type', title: 'System type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
+    kind: { key: 'kind', title: 'Type', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    inference: facet('inference', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     provider: { key: 'provider', title: 'Provider', cls: 'c-art',
       options: () => [['', 'Any', svg('any')], ...providerFacetOptions(all.filter(e => !shownFilters.includes('tier') || FILTERS.tier.test(e, state.tier)), state.provider)],
       test: (e, v) => v === 'unknown' ? !cardProviders(e).length : cardProviders(e).includes(v) },
@@ -430,6 +430,33 @@ function visibleOptions(options, chosen, countOf) {
     return viewerLoad;
   }
 
+  // GB 266: the evals a model card reports, one row each (details.reports_evals, via data/evalcards.json). An eval in the catalogue links to its entry. The card column links to the table in the card.
+  function cardEvals(entry) {
+    const box = el('section', null, 'card-evals'), wrap = el('div', null, 'table-wrap'), table = el('table', null, 'grid'), body = el('tbody');
+    const n = entry.details.reports_evals.length;
+    box.append(el('h2', 'Evals this card reports (' + n + ')'), el('p', 'Safety evals only, as the card prints them. GlassBay did not re-run them.', 'results-summary'), wrap);
+    const head = el('tr'), thead = el('thead');
+    for (const h of ['Eval', 'Reported result', 'Setup', 'Card section']) head.append(el('th', h));
+    thead.append(head);
+    table.append(thead, body);
+    wrap.append(table);
+    // Rows build first, so a failed fetch still shows them. The fetch only adds eval names.
+    const links = [];
+    for (const l of entry.details.reports_evals) {
+      const name = el('td'), where = el('td');
+      if (l.id) { const a = el('a', l.id); a.href = entryUrl('evals', l.id); name.append(a); links.push([l.id, a]); } else name.textContent = l.name;
+      if (l.link) { const a = el('a', l.section); a.href = l.link; a.rel = 'noopener'; where.append(a); } else where.textContent = l.section;
+      const tr = el('tr');
+      tr.append(name, el('td', l.result || ''), el('td', l.setup || ''), where);
+      body.append(tr);
+    }
+    fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
+      const names = Object.fromEntries(((map.cards || {})[entry.id] || []).map(l => [l.id, l.name]));
+      for (const [id, a] of links) if (names[id]) a.textContent = names[id];
+    }).catch(err => { box.append(el('p', 'Eval names failed to load (' + err.message + ').', 'results-summary')); });
+    return box;
+  }
+
   // GB 271: verified rows show first. "Show unverified" adds the parser rows, as on the Results page.
   function resultsSection(everything) {
     const section = el('section', null, 'entry full results-section');
@@ -507,7 +534,7 @@ function visibleOptions(options, chosen, countOf) {
     const all = el('details', null, 'all-results');
     all.append(el('summary', 'Show all ' + scores.length + ' results'));
     all.addEventListener('toggle', () => {
-      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => ResultsViewer.mount(all, scores)); }
+      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => { ResultsViewer.mount(all, scores); const card = el('section', null, 'rv-detail'); card.append(el('h3', 'Across sources'), ...ResultsViewer.meta(scores).map(t => el('p', t))); all.append(card); }); }
     });
     section.append(all);
   }
@@ -543,12 +570,12 @@ function visibleOptions(options, chosen, countOf) {
     if (full) {
       const report = el('a', 'Report a problem', 'results-link report-link');
       report.href = issueUrl('Problem with ' + catalog + '/' + entry.id, 'Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + new URL(entryUrl(catalog, entry.id), location.href).href
-        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Kind or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
+        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Type or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
       head.append(report);
     }
     if (!full && !isCandidate(entry) && entry.checked) {
       const checked = el('span', 'Checked ' + formatDate(entry.checked), 'candidate-badge');
-      checked.title = 'A person checked this entry against its source on this date.';
+      checked.title = 'An AI agent checked this entry against its source on this date. A person has not reviewed it.';
       head.append(checked);
     }
     if (isCandidate(entry)) {
@@ -605,9 +632,9 @@ function visibleOptions(options, chosen, countOf) {
       const item = el('li');
       const button = el('button', name, 'tool');
       button.type = 'button';
-      button.setAttribute('aria-pressed', String(state.provider === name));
+      button.setAttribute('aria-pressed', String(state.inference === name));
       button.title = 'Serves these weights or the base model. Click to filter by provider.';
-      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?provider=' + encodeURIComponent(name); else { state.provider = state.provider === name ? '' : name; render(); } };
+      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?inference=' + encodeURIComponent(name); else { state.inference = state.inference === name ? '' : name; render(); } };
       item.append(button);
       tags.append(item);
     }
@@ -677,8 +704,8 @@ function visibleOptions(options, chosen, countOf) {
     }
     const providers = [entry.inference.join(', '), entry.inference_base.length ? entry.inference_base.join(', ') + ' (base model)' : ''].filter(Boolean).join('; ');
     const rows = [
-      ['Type', entry.type],
-      ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
+      ['System type', entry.type],
+      ['Type', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
     ];
     if (applies('params')) rows.push(['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : '', true]);
     if (applies('base_model')) rows.push([catalog === 'interp' ? 'Covered models' : others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]); // GB 281: on a tool page the model list is the coverage list
@@ -745,9 +772,9 @@ function visibleOptions(options, chosen, countOf) {
     }
     // GB 207: card to evals and eval to cards, one row. data/evalcards.json (scripts/build.py) holds both directions. The eval row stays hidden when no card reports the eval.
     let linkRow = null;
-    if (full && (catalog === 'evals' || (catalog === 'modelcards' && (entry.details.reports_evals || []).length))) {
+    if (full && catalog === 'evals') {
       linkRow = el('span');
-      rows.push([catalog === 'evals' ? 'Reported by model cards' : 'Evals reported', linkRow, true]);
+      rows.push(['Reported by model cards', linkRow, true]);
     }
     if (applies('subjects')) rows.push(['Subjects', subjects, true]);
     // GB 280: one row of external model sites.
@@ -766,13 +793,12 @@ function visibleOptions(options, chosen, countOf) {
     }
     if (linkRow) {
       const group = linkRow.closest('div');
-      const other = catalog === 'evals' ? 'modelcards' : 'evals';
-      if (catalog === 'evals') group.hidden = true;
+      group.hidden = true;
       fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
-        const list = (map[catalog === 'evals' ? 'evals' : 'cards'] || {})[entry.id] || [];
+        const list = (map.evals || {})[entry.id] || [];
         list.forEach((l, i) => {
           const a = el('a', l.name);
-          a.href = entryUrl(other, l.id);
+          a.href = entryUrl('modelcards', l.id);
           linkRow.append(i ? '; ' : '', a, ' (', el('span', l.section), ')');
         });
         group.hidden = !list.length;
@@ -780,6 +806,7 @@ function visibleOptions(options, chosen, countOf) {
     }
     const sheet = el('div', null, 'card-sheet');
     sheet.append(details, fields);
+    if (full && catalog === 'modelcards' && (entry.details.reports_evals || []).length) sheet.append(cardEvals(entry));
     article.append(head, row, body, sheet);
     if (full) article.append(relatedSection(entry));
     // GB 188 mock: entries with no sample data in community-mock.json show nothing.

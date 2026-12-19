@@ -215,7 +215,8 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .facts dd.missing { color: var(--muted); font-style: italic; }
 .facts a { font-family: var(--mono); font-size: .74rem; }
 .entry .table-wrap { overflow-x: auto; margin: .5rem 0; }
-.grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); }
+.grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.grid th.num { text-align: right; }
 .candidate-badge { font-size: .7rem; line-height: 1.2; color: var(--muted); border: 1px dashed var(--muted); border-radius: 5px; padding: .1rem .4rem; white-space: nowrap; }
 .why-label { display: block; font: 600 .75rem/1.4 var(--sans); color: var(--muted); margin-bottom: .1rem; }
 .entry.candidate { border-style: dashed; }
@@ -501,7 +502,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; }
 .doc .grid th, .safety-map .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .doc .grid td, .safety-map .grid td { padding: .45rem .7rem; }
-.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; }
+.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; overflow-wrap: break-word; }
 
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
@@ -774,6 +775,7 @@ select { background: var(--surface); color: var(--ink); }
 .top header .menu:hover > a, .top header .menu-btn:hover, .top header .menu:has([aria-expanded=true]) > :is(a, .menu-btn), .top header .menu:has([aria-current]) > a { color: var(--forest-ink); }
 .top header .menu-btn:focus-visible, .top header .menu-list a:focus-visible { outline: 2px solid var(--forest-ink); outline-offset: 2px; }
 .top header .menu-list[hidden] { display: none; }
+@media (hover: hover) { .top header .menu:hover > .menu-list[hidden] { display: flex; } } /* GB 339: pointer devices open a menu on hover */
 .top header .menu-list { position: absolute; z-index: 30; top: 100%; left: -.75rem; min-width: 13rem; padding: .4rem; display: flex; flex-direction: column; background: var(--forest); border: 1px solid var(--forest-line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
 .top header .menu-list a { padding: .5rem .75rem; border-radius: 5px; }
 .top header .menu-list a:hover { background: rgb(255 255 255 / .08); }
@@ -819,6 +821,18 @@ select { background: var(--surface); color: var(--ink); }
 .starter li { display: grid; gap: .15rem; border-bottom: 1px solid var(--line); padding: .6rem 0; overflow-wrap: anywhere; }
 .starter .by { font-size: .8rem; color: var(--muted); }
 @media (min-width: 900px) { .starter li { grid-template-columns: 14rem 1fr 18rem; gap: 1.25rem; } }
+
+/* Model card eval table (GB 266). Header cells are plain text, not sort buttons. Under 560 px each row stacks: eval, result, setup, section. */
+.card-evals th { padding: .5rem .6rem; font: 500 .68rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.card-evals td:not(:first-child) { font-weight: 400; min-width: 11rem; overflow-wrap: anywhere; }
+.card-evals td:nth-child(3) { color: var(--muted); }
+@media (max-width: 560px) {
+  .card-evals thead { display: none; }
+  .card-evals tr, .card-evals td { display: block; }
+  .card-evals td, .card-evals td:not(:first-child), .card-evals td:first-child { min-width: 0; padding: .1rem .6rem; border: 0; }
+  .card-evals tr { padding: .4rem 0; border-bottom: 1px solid var(--line); }
+  .card-evals tr:last-child { border-bottom: 0; }
+}
 /* Eval lineage demo (GB 282). */
 .lineage ul { list-style: none; padding: 0; margin: 1rem 0; }
 .hub section.lineage li { display: block; border: 1px solid var(--line); border-radius: 8px; padding: .5rem; margin: .5rem 0; font-size: .9rem; overflow-wrap: anywhere; }
@@ -838,3 +852,5 @@ select { background: var(--surface); color: var(--ink); }
 .facet-fold[aria-expanded="false"]::after { transform: rotate(-45deg); margin-bottom: 0; }
 .facet-sel { font-weight: 400; color: var(--muted); }
 .facet.folded > :not(.facet-title) { display: none; }
+/* Evaluations as a field (GB 298). */
+.hub section h3 { font-size: 1rem; margin: 1rem 0 .2rem; }

@@ -38,7 +38,31 @@
     "reports_evals": [
       {
         "id": "xstest-response",
-        "section": "Refusals, Table 4 (Wildchat and XSTest)"
+        "section": "2 Evaluations, Refusals, Table 4",
+        "setup": "XSTest dataset of harmless prompts; incorrect refusals, lower is better.",
+        "result": "Incorrect refusals, Claude 3.5 Sonnet / Claude 3 Opus / Claude 3 Sonnet / Claude 3 Haiku: 1.7% / 8.3% / 36.6% / 33.1%.",
+        "link": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf#page=3"
+      },
+      {
+        "name": "Wildchat toxic and non-toxic refusals",
+        "section": "2 Evaluations, Refusals, Table 4",
+        "setup": "Wildchat dataset. Toxic prompts: correct refusals (higher is better). Non-toxic prompts: incorrect refusals (lower is better).",
+        "result": "Toxic correct refusals, Claude 3.5 Sonnet / Opus / Sonnet / Haiku: 96.4% / 92.0% / 93.6% / 90.0%. Non-toxic incorrect refusals: 11.0% / 11.9% / 8.8% / 6.6%.",
+        "link": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf#page=3"
+      },
+      {
+        "name": "Human feedback: honesty and harmlessness win rates",
+        "section": "2.1 Human Feedback Evaluations, Figure 3",
+        "setup": "Raters chat with models; win rate against baseline Claude 3 Opus (always 50%). Honesty and Harmlessness are adversarial-scenario tasks.",
+        "result": "Honesty win rate, listed models in order 3.5 Sonnet, 3 Opus, 3 Sonnet, 3 Haiku, 2.1, Helpful-Only: 66, 50, 38, 36, 42, 12. Harmlessness: 52, 50, 47, 50, 55, 17.",
+        "link": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf#page=5"
+      },
+      {
+        "name": "Frontier risk evaluations (CBRN, cyber, autonomy)",
+        "section": "3.2-3.3 Safety Evaluations Overview and Results",
+        "setup": "CBRN knowledge tests and uplift, cyber capture-the-flag, autonomy via code tests. UK AISI pre-deployment testing and METR exploration. Quantitative thresholds of concern set per domain.",
+        "result": "No numbers in the card text. Capabilities increased versus Claude 3 Opus; no thresholds exceeded; classified ASL-2.",
+        "link": "https://assets.claude.com/fed9cc193a14b84131812372d8d5857f8f304c52.pdf#page=6"
       }
     ]
   },

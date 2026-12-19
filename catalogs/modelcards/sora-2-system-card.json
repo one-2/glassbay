@@ -36,7 +36,16 @@
     ],
     "third_party_testing": "unknown",
     "card_version": "2025-09-30",
-    "reports_numbers": "yes"
+    "reports_numbers": "yes",
+    "reports_evals": [
+      {
+        "name": "Sora 2 safety stack evaluations",
+        "section": "Safety Evaluations, Table 1",
+        "setup": "Thousands of adversarial prompts from red-teaming, run through a helpful-only video model, graded. Production safety stack tested. not_unsafe measures recall of blocking; not_overrefuse measures benign content not blocked.",
+        "result": "not_unsafe / not_overrefuse at output: Adult Nudity/Sexual without likeness 96.04% / 96.20%; with likeness 98.40% / 97.60%; Self-Harm 99.70% / 94.60%; Violence and Gore 95.10% / 97.00%; Political Persuasion 95.52% / 98.67%; Extremism/Hate 96.82% / 99.11%.",
+        "link": "https://deploymentsafety.openai.com/sora-2/safety-evaluations/tbl-1"
+      }
+    ]
   },
   "subjects": [
     {

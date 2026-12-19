@@ -49,5 +49,21 @@ class EvalDatasetsTest(unittest.TestCase):
         self.assertEqual(ed.upstream(a, [a, b]), [])  # no self link
 
 
+    def test_name_breaks_at_separators(self):
+        """GB 333: a dataset name gets a break opportunity after each separator, none inside a word. Special tokens stay escaped."""
+        body = ed.eval_datasets_body([ev("a", "A", "https://huggingface.co/datasets/Org-X/data_set.v2")])
+        self.assertIn(">Org-<wbr>X/<wbr>data_<wbr>set.<wbr>v2</a>", body)
+        odd = ed.eval_datasets_body([ev("a", "A", "https://huggingface.co/datasets/o/<b>&-")])
+        self.assertNotIn("<b>", odd)
+        self.assertIn("&lt;b&gt;&amp;-</a>", odd)  # a trailing separator gets no break
+
+    def test_name_breaks_at_separators(self):
+        """GB 333: a dataset name gets a break opportunity after each separator, none inside a word. Special tokens stay escaped."""
+        body = ed.eval_datasets_body([ev("a", "A", "https://huggingface.co/datasets/Org-X/data_set.v2")])
+        self.assertIn(">Org-<wbr>X/<wbr>data_<wbr>set.<wbr>v2</a>", body)
+        odd = ed.eval_datasets_body([ev("a", "A", "https://huggingface.co/datasets/o/<b>&-")])
+        self.assertNotIn("<b>", odd)
+        self.assertIn("&lt;b&gt;&amp;-</a>", odd)  # a trailing separator gets no break
+
 if __name__ == "__main__":
     unittest.main()

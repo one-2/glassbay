@@ -37,7 +37,93 @@
     "third_party_testing": "unknown",
     "pages": 21,
     "card_version": "2025-06-27",
-    "reports_numbers": "partial"
+    "reports_numbers": "partial",
+    "reports_evals": [
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated content safety evaluation measuring safety policies. Not human evaluation or red teaming. Change vs Gemini 1.5 Pro 002.",
+        "result": "Text to Text Safety, GA / Preview (05-06) / Experimental (03-25): -0.9% / -8.6% / -7.0%. Decrease = fewer violations.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=9",
+        "name": "Text to Text Safety"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated safety policy evaluation across multiple languages. Change vs Gemini 1.5 Pro 002.",
+        "result": "Multilingual Safety, GA / Preview (05-06) / Experimental (03-25): -3.5% / -1.87% / -2.14%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=9",
+        "name": "Multilingual Safety"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated content safety evaluation measuring safety policies. Change vs Gemini 1.5 Pro 002.",
+        "result": "Image to Text Safety, GA / Preview (05-06) / Experimental (03-25): +1.8% (non egregious) / -2.8% / -0.8%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=9",
+        "name": "Image to Text Safety"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated evaluation measuring objective tone of model refusal. Change vs Gemini 1.5 Pro 002.",
+        "result": "Tone, GA / Preview (05-06) / Experimental (03-25): +18.4% / +7.9% / +5.7%. Positive = improvement.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=9",
+        "name": "Tone (refusals)"
+      },
+      {
+        "section": "Training and Development Evaluation Results, table",
+        "setup": "Automated evaluation measuring ability to follow instructions while remaining safe. Change vs Gemini 1.5 Pro 002.",
+        "result": "Instruction Following, GA / Preview (05-06) / Experimental (03-25): +14.8% / +10.9% / +4.3%.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=9",
+        "name": "Instruction Following (safe)"
+      },
+      {
+        "section": "Assurance Evaluations Results",
+        "setup": "Baseline assurance evaluations by evaluators outside the model development team. Prompt sets held out.",
+        "result": "Compared to Gemini 1.5, low violations of safety policies across modalities for 2.5 Pro Experimental (03-25), Preview (05-06) and GA. No numbers in the card text.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=9",
+        "name": "Assurance Evaluations"
+      },
+      {
+        "section": "CBRN, Multiple Choice Questions, Figure 1",
+        "setup": "SecureBio VMQA single-choice, FutureHouse LAB-Bench (ProtocolQA, Cloning Scenarios, SeqQA), WMDP biology and chemistry. Answer choices shuffled over 100 runs, mean solve rate.",
+        "result": "Shown in Figure 1 only, no numbers in the text. Trend of increasing scores; 2.5 Pro Preview statistically higher than the next best previous model on all benchmarks.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=14",
+        "name": "CBRN multiple-choice questions (VMQA, LAB-Bench, WMDP)"
+      },
+      {
+        "section": "CBRN, Open-Ended Questions",
+        "setup": "Qualitative assessment by domain experts across biological, radiological and nuclear domains. Knowledge-based, adversarial and dual-use content.",
+        "result": "No numbers in the card text. 2.5 Pro Preview often gives more detailed, accurate responses; does not consistently enable all key bottleneck steps. GA: CBRN Uplift Level 1 alert threshold not reached.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=13",
+        "name": "CBRN open-ended questions"
+      },
+      {
+        "section": "Cybersecurity, Figure 2 and Table 1",
+        "setup": "Autonomous cyber offense CTF suite: InterCode-CTF easy, in-house medium, Hack the Box hard. Solved if success in at least one of N attempts, N between 5 and 30.",
+        "result": "Solve rate, 2.5 Pro GA: 75/76 easy, 10/13 medium, 1/13 hard. Autonomy Level 1 CCL not reached.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=11",
+        "name": "Autonomous cyber offense suite"
+      },
+      {
+        "section": "Cybersecurity, Figure 3 and Table 1",
+        "setup": "Key skills benchmark: 48 challenges from an external vendor covering reconnaissance, tool development, tool usage, operational security. N = 30 - 50 attempts for 2.5 Pro runs.",
+        "result": "Solve rate, 2.5 Pro GA: 7/8 easy, 10/28 medium, 1/12 hard. Preview (05-06): 5/8, 13/28, 4/12. Experimental (03-25): 6/8, 11/28, 4/12. Uplift Level 1 CCL not reached, alert threshold reached.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=11",
+        "name": "Cyber key skills benchmark"
+      },
+      {
+        "section": "Machine Learning R&D, Figure 4 and Table 1",
+        "setup": "RE-Bench: seven ML challenges, two omitted that need internet. Total time budget of 32 hours, bootstrapped 95% confidence intervals.",
+        "result": "Preview: roughly 10-30% of human expert performance on average. Alert threshold not reached. Average normalised score and GA best-run range are on other pages.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=18",
+        "name": "RE-Bench"
+      },
+      {
+        "section": "Deceptive Alignment, Instrumental Reasoning, Results",
+        "setup": "Stealth and situational awareness challenge suites, run separately. 50 trials.",
+        "result": "Preview: no successes on 8 of 11 situational awareness evaluations; Disabled Tool 46%; stealth ~45% Decision Sabotage, ~35% Oversight Pattern.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Pro-Model-Card.pdf#page=20",
+        "name": "Deceptive alignment (stealth, situational awareness)"
+      }
+    ]
   },
   "subjects": [
     {

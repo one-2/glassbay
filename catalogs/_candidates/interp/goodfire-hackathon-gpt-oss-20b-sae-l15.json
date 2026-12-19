@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-19",
+  "behavior": "usable is true because the SAE weights are publicly hosted on HuggingFace; useful is true because it is a TopK SAE for the GPT-OSS-20B language model; original is true because Goodfire trained it themselves for their internal hackathon; credible is true because it comes from Goodfire, a named…",
+  "catalog": "interp",
+  "details": {},
+  "id": "goodfire-hackathon-gpt-oss-20b-sae-l15",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Goodfire/Hackathon-gpt-oss-20b-SAE-l15"
+  },
+  "name": "Goodfire/Hackathon-gpt-oss-20b-SAE-l15",
+  "source": {
+    "published": "2025-08-08"
+  },
+  "tags": [
+    "OpenAI GPT-OSS - Steering Vectors & SAE Research"
+  ],
+  "tier": "candidate"
+}

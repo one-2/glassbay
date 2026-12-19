@@ -86,14 +86,21 @@ def check_detail(name, rule, value):
               and all(isinstance(v, str) and 0 < len(v) <= rule.get("max_len", 100) for v in value)
               and all(v in rule["values"] for v in value if "values" in rule))
     elif kind == "eval_links":
-        # [{"id": <eval entry id>, "section": <card section>}]. The id must exist in evals: tests/test_catalogs.py checks it.
-        ok = (isinstance(value, list) and 1 <= len(value) <= rule.get("max_items", 40)
-              and all(isinstance(v, dict) and set(v) == {"id", "section"} and isinstance(v["id"], str) and len(v["id"]) <= 100 and re.fullmatch(r"[a-z0-9][a-z0-9-]*", v["id"]) and text(v["section"]) for v in value)
-              and len({v["id"] for v in value}) == len(value))
+        ok = (isinstance(value, list) and 1 <= len(value) <= rule.get("max_items", 40) and all(eval_link_ok(v) for v in value)
+              and len({v.get("id") or v["name"].lower() for v in value if eval_link_ok(v)}) == len(value))
     else:
         raise ValueError(f"Unknown detail type {kind}")
     if not ok:
         raise ValueError(f"details.{name} is invalid")
+
+
+def eval_link_ok(v):
+    """One row of details.reports_evals: `id` (an eval entry) or `name`, a `section`, and optional `setup`, `result` and `link`."""
+    if not isinstance(v, dict) or not v.keys() <= {"id", "name", "section", "setup", "result", "link"} or ("id" in v) == ("name" in v):
+        return False
+    return (text(v.get("section")) and all(text(v[k], 300) for k in ("setup", "result") if k in v)
+            and (text(v["name"], 100) if "name" in v else isinstance(v["id"], str) and len(v["id"]) <= 100 and re.fullmatch(r"[a-z0-9][a-z0-9-]*", v["id"]) is not None)
+            and ("link" not in v or (isinstance(v["link"], str) and re.fullmatch(r"https://\S{1,280}", v["link"]) is not None)))
 
 
 def text(value, limit=200):
@@ -186,7 +193,7 @@ def check_optional(entry, catalog):
     if entry.get("description") is not None and (entry.get("tier") is None or not text(entry["description"], 320) or "\n" in entry["description"] or us_spellings(entry["description"])):
         raise ValueError("description is for a candidate only: one line of at most 320 characters in Australian English")
     if entry.get("tier") not in [None, *SPEC["tier"]["values"]]:
-        raise ValueError(f"tier must be one of {SPEC['tier']['values']}, or absent for a hand-checked entry")
+        raise ValueError(f"tier must be one of {SPEC['tier']['values']}, or absent for a checked entry")
 
 
 def validate_entry(entry, catalog, candidate=False):
@@ -307,7 +314,7 @@ def candidate_descriptions():
 
 def candidates(groups=None):
     """Return {catalog: [entry, ...]} for the files in catalogs/_candidates/<catalog>/<id>.json: leads that passed the automatic gate and no person has checked.
-    Each entry has tier candidate. An ID that a hand-checked entry of the catalogue uses is an error."""
+    Each entry has tier candidate. An ID that a checked entry of the catalogue uses is an error."""
     groups = groups or entries()
     described = candidate_descriptions()
     out = {}
