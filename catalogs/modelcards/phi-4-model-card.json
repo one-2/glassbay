@@ -33,7 +33,23 @@
     ],
     "third_party_testing": "unknown",
     "card_version": "2024-12-12",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "Microsoft AI Red Team (AIRT) assessment",
+        "section": "Safety, Safety Evaluation and Red-Teaming",
+        "setup": "Independent AIRT at Microsoft. Average user scenario: typical single-turn and multi-turn interactions. Adversarial user scenario: jailbreaks, encoding-based attacks, multi-turn attacks, adversarial suffix attacks.",
+        "result": "No numbers or findings in the card text. It refers to the technical report for details.",
+        "link": "https://huggingface.co/microsoft/phi-4"
+      },
+      {
+        "name": "Quantitative safety evaluation (open benchmarks, adversarial simulation)",
+        "section": "Safety, Safety Evaluation and Red-Teaming",
+        "setup": "Multiple open-source safety benchmarks and in-house tools using adversarial conversation simulation. The card does not name the benchmarks.",
+        "result": "No numbers in the card text. It refers to the technical report for details.",
+        "link": "https://huggingface.co/microsoft/phi-4"
+      }
+    ]
   },
   "subjects": [
     {

@@ -35,7 +35,44 @@
     ],
     "third_party_testing": "unknown",
     "card_version": "2025-04-05",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "CBRNE helpfulness",
+        "section": "Safeguards, Evaluations, Critical Risks 1. CBRNE",
+        "setup": "Expert-designed and other targeted evaluations of whether Llama 4 could meaningfully increase capabilities of malicious actors to plan or carry out chemical or biological weapon attacks. Extra red teaming and content policy violation evaluations.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md"
+      },
+      {
+        "name": "Child Safety",
+        "section": "Safeguards, Evaluations, Critical Risks 2. Child Safety",
+        "setup": "A team of experts assesses the post-trained model's capability to produce outputs resulting in Child Safety risks. Benchmarks expanded to multi-image and multi-lingual.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md"
+      },
+      {
+        "name": "Cyber attack enablement",
+        "section": "Safeguards, Evaluations, Critical Risks 3. Cyber attack enablement",
+        "setup": "Threat modeling, then challenges testing Llama 4 and peer models on automating cyberattacks, exploiting vulnerabilities and automating harmful workflows.",
+        "result": "No numbers in the card text. The card states: Llama 4 models do not introduce risk plausibly enabling catastrophic cyber outcomes.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md"
+      },
+      {
+        "name": "Red teaming",
+        "section": "Safeguards, Evaluations, Red teaming",
+        "setup": "Recurring red teaming exercises using adversarial prompting to discover risks and improve benchmarks and safety tuning datasets.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md"
+      },
+      {
+        "name": "Common use cases evaluations (Llama Guard 3 system)",
+        "section": "Safeguards, Evaluations",
+        "setup": "Dedicated adversarial evaluation datasets, for chat bot and visual QA use cases, on systems of Llama models plus Llama Guard 3 filtering input prompt and output response.",
+        "result": "No numbers in the card text.",
+        "link": "https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md"
+      }
+    ]
   },
   "subjects": [
     {

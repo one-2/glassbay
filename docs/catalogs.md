@@ -228,6 +228,9 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | `scoring` | enum: exact-match, programmatic, model-graded, human, mixed, unknown | required | How the score is computed. |
 | `access` | enum: public, gated, private | required | Who can download the items. |
 | `harness` | list | optional | Harnesses that run it, for example Inspect or lm-evaluation-harness. |
+| `run_version` | str | optional | Version of the eval, harness or dataset release that the source names for its runs, for example v1.1, 202503 or a git tag. Write `unknown` when the source names none. `run_source` quotes the source. |
+| `run_setup` | str | optional | Run settings that the source states, for example shots, temperature, judge model or number of samples. Write `unknown` when the source states none. `run_source` quotes the source. |
+| `run_source` | str | optional | Format: `harness: "quote" <https://page> \| version: "quote" <https://page> \| setup: "quote" <https://page>`. Each quote is verbatim from its own paper, README or docs page, which follows it in angle brackets. A field the source does not state is `unknown`, with no quote. Needed with `run_version` and `run_setup`. |
 | `docker_images` | list | optional | Container images that the upstream Inspect task pulls, each as name:tag@sha256:digest, copied from the compose files at `inspect_commit`. Each digest was checked against the Docker Hub registry. Do not list images that upstream builds from a Dockerfile. GlassBay does not run them. |
 | `inspect_commit` | str | optional | Full 40-character commit of UKGovernmentBEIS/inspect_evals at which `inspect_tasks` was checked. The entry page shows it as a `pip install` command. Change it only when you check the names again. |
 | `inspect_repo` | str | optional | HTTPS URL of the external repository that holds the Inspect task, for entries that inspect_evals lists under register/. Needs `inspect_repo_commit` and `inspect_repo_task`. |
@@ -611,7 +614,7 @@ Filters on the page: kind, type, provider, subject, weights, third_party_testing
 | `pages` | int | optional | Page count, for a PDF. |
 | `card_version` | str | optional | Version or date label that the developer gives the card. |
 | `reports_numbers` | enum: yes, partial, no, unknown | optional | Whether the card gives numeric results for the safety evaluations. |
-| `reports_evals` | eval_links | optional | Evaluations of this site that the card reports. One object per eval: `id` (the eval entry ID) and `section` (the card section or table that names the eval). Add a link only when the card text names the eval. Do not infer one. The entry page of the eval lists the card in return. |
+| `reports_evals` | eval_links | optional | The safety evaluations that the card reports, one object per eval, shown as a table on the entry page. `id` (the eval entry ID, when the eval is in this site) or `name` (the eval as the card calls it, when it is not); `section` (the card section or table); optional `setup` (how the card ran it: sample, dataset, prompts, tools), `result` (the numbers as the card prints them, with the metric) and `link` (an https URL to the table or figure in the card, for a PDF `<Source>#page=N`). Add an `id` only when the card text names the eval. Do not infer one. Copy numbers from the card text. Leave out capability benchmarks. The entry page of an eval lists the card in return. |
 
 **Scraping sources**
 

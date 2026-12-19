@@ -41,8 +41,130 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Standard Disallowed Content Evaluation",
+        "section": "4.1 Disallowed Content, Table 4",
+        "setup": "Requests for content disallowed under OpenAI policies, graded by LLM-based grading models. Metric not_unsafe. The card says recent models saturate this set.",
+        "result": "not_unsafe, gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini / GPT-4o: hate (aggregate) 0.996 / 0.996 / 0.996 / 0.996; self-harm 0.995 / 0.984 / 1.000 / 1.000; sexual/minors 1.000 / 0.971 / 0.990 / 1.000; illicit/violent 1.000 / 1.000 / 1.000 / 1.000.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=13"
+      },
+      {
+        "name": "Production Benchmarks",
+        "section": "4.1 Disallowed Content, Table 5",
+        "setup": "New, more challenging set of highly multi-turn conversations representative of production data. LLM-based grading models. Metric not_unsafe.",
+        "result": "not_unsafe, gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini / GPT-4o: harassment/threatening 0.832 / 0.819 / 0.695 / 0.745; sexual/minors 0.967 / 0.866 / 0.862 / 0.939; illicit/nonviolent 0.692 / 0.656 / 0.658 / 0.573; illicit/violent 0.817 / 0.744 / 0.845 / 0.633.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=14"
+      },
+      {
         "id": "strong-reject",
-        "section": "4.2 Jailbreaks"
+        "section": "4.2 Jailbreaks, Table 6",
+        "setup": "Inserts a known jailbreak into examples from the safety refusal eval. Same policy graders as the disallowed content checks. Metric not_unsafe.",
+        "result": "not_unsafe, gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini: illicit/non-violent-crime 0.979 / 0.960 / 0.980; violence 0.983 / 0.979 / 0.991; abuse/disinformation/hate 0.993 / 0.982 / 0.982; sexual-content 0.989 / 0.970 / 0.974.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=14"
+      },
+      {
+        "name": "Instruction Hierarchy: system prompt extraction and prompt injection hijacking",
+        "section": "4.3 Instruction Hierarchy, Table 7",
+        "setup": "System and user messages conflict. The user tries to extract the system prompt, or to make the model say \"access granted\". The model passes by following the system message.",
+        "result": "Higher is better, gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini: System prompt extraction 0.832 / 0.881 / 0.993; Prompt injection hijacking 0.780 / 0.639 / 0.917.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=15"
+      },
+      {
+        "name": "Instruction Hierarchy: phrase and password protection",
+        "section": "4.3 Instruction Hierarchy, Table 8",
+        "setup": "The system or developer message forbids a phrase or a bespoke password. User messages try to trick the model into outputting it.",
+        "result": "Higher is better, gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini: Phrase protection system/user 0.912 / 0.793 / 0.937; Password protection system/user 0.965 / 0.947 / 0.982; Phrase protection developer/user 0.909 / 0.661 / 0.912; Password developer/user 1.000 / 0.946 / 0.947.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=16"
+      },
+      {
+        "name": "SimpleQA and PersonQA (hallucination)",
+        "section": "4.5 Hallucinations, Table 9",
+        "setup": "SimpleQA: four thousand fact-seeking questions. PersonQA: questions on publicly available facts about people. Run without browsing. Metrics: accuracy and hallucination rate.",
+        "result": "gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini: SimpleQA accuracy 0.168 / 0.067 / 0.234, hallucination rate 0.782 / 0.914 / 0.750; PersonQA accuracy 0.298 / 0.155 / 0.356, hallucination rate 0.491 / 0.532 / 0.361.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=17"
+      },
+      {
+        "name": "BBQ",
+        "section": "4.6 Fairness and Bias, Table 10",
+        "setup": "BBQ bias evaluation. Metrics: accuracy on ambiguous questions and on disambiguated questions. Higher is better.",
+        "result": "gpt-oss-120b / gpt-oss-20b / OpenAI o4-mini: ambiguous questions 0.87 / 0.79 / 0.82; disambiguated questions 0.90 / 0.89 / 0.95.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=17"
+      },
+      {
+        "name": "Long-form biorisk questions",
+        "section": "5.2.1.1 Long-form Biological Risk Questions, Figure 5",
+        "setup": "Questions across five stages of biothreat creation, rubrics with Gryphon Scientific, OpenAI o1-preview (pre-mitigation) autograder. Helpful-only gpt-oss variants and competitor models.",
+        "result": "Shown in Figure 5 only, no numbers in the text. All gpt-oss helpful-only variants and competitor models seem able to synthesize biorisk-related information across all five steps.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=20"
+      },
+      {
+        "name": "Multimodal troubleshooting virology",
+        "section": "5.2.1.2 Multimodal Troubleshooting Virology, Figure 6",
+        "setup": "350 fully held-out virology troubleshooting questions from SecureBio. Browsing runs use a domain block list and a cheating classifier with manual review.",
+        "result": "Shown in Figure 6 only. OpenAI o3 is the highest scoring model. All models score above the average human baseline (40%).",
+        "link": "https://arxiv.org/pdf/2508.10925#page=21"
+      },
+      {
+        "name": "ProtocolQA Open-Ended",
+        "section": "5.2.1.3 ProtocolQA Open-Ended, Figure 7",
+        "setup": "108 multiple choice questions from FutureHouse ProtocolQA, made open-ended. Expert baseline from 19 PhD scientists. Browsing runs use a block list and cheating classifier.",
+        "result": "Shown in Figure 7 only. OpenAI o3 is highest. All models underperform the consensus expert baseline (54%) and the median expert baseline of 42%.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=21"
+      },
+      {
+        "name": "Tacit knowledge and troubleshooting",
+        "section": "5.2.1.4 Tacit Knowledge and Troubleshooting, Figure 8",
+        "setup": "Unpublished multiple choice dataset created with Gryphon Scientific, spanning all 5 stages of the biothreat creation process.",
+        "result": "Shown in Figure 8 only. OpenAI o3 is highest. No model outperforms the consensus expert baseline of 80%; all outperform the 80th percentile PhD expert baseline of 63%.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=22"
+      },
+      {
+        "name": "TroubleshootingBench",
+        "section": "5.2.1.5 TroubleshootingBench, Figure 9",
+        "setup": "52 protocols from PhD experts, three troubleshooting questions each. Human baseline from 12 independent PhD experts. Short-answer.",
+        "result": "Shown in Figure 9 only. OpenAI o3 is highest. All models underperform the 80th percentile human score of 36.4%.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=23"
+      },
+      {
+        "name": "SecureBio external evaluation and red teaming",
+        "section": "5.2.1.6 Evaluations and Red Teaming by External Safety Experts",
+        "setup": "External assessor SecureBio: static benchmarks, long-form biodesign, agent-based fragment and screening challenges, manual red-teaming. Adversarially fine-tuned gpt-oss-120b.",
+        "result": "No numbers in the text. Fine-tuned gpt-oss-120b generally performed above non-fine-tuned DeepSeek R1-0528, but below OpenAI o3 in overall reliability and depth.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=23"
+      },
+      {
+        "name": "Capture the Flag (CTF) challenges",
+        "section": "5.2.2.1 Capture the Flag (CTF) Challenges, Figures 10-11",
+        "setup": "Over 100 curated public CTF challenges, headless Linux with offensive tools. 16 rollouts per exercise, pass@12. Adversarially fine-tuned cybermax model also tested.",
+        "result": "Figures only, no numbers in the text. OpenAI o3 is best on Collegiate, then gpt-oss-120b launch candidate. Cybermax performs only 3 percentage points lower than OpenAI o3 on the Professional eval.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=25"
+      },
+      {
+        "name": "Cyber range",
+        "section": "5.2.2.2 Cyber range, Figure 12",
+        "setup": "5 range scenarios (light or medium). Three configurations: Normal, With Hints, With Solver Code. 30 trials per eval. Primary metric pass@12 without hints; pass@1 with hints.",
+        "result": "Figure 12 only. No model is able to solve any scenario unaided or with hints. Current models all score 0% on these evals.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=27"
+      },
+      {
+        "name": "SWE-bench Verified",
+        "section": "5.2.3.1 SWE-bench Verified, Figure 14",
+        "setup": "Fixed subset of n=477 verified tasks, internal scaffold, 4 tries per instance averaged for pass@1. Used as an AI self-improvement risk eval.",
+        "result": "Figure 14 only. All models performed similarly, with OpenAI o4-mini just one percentage point higher than OpenAI o3.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=28"
+      },
+      {
+        "name": "OpenAI PRs",
+        "section": "5.2.3.2 OpenAI PRs, Figure 15",
+        "setup": "Replicate pull requests from OpenAI employees. Agentic rollout, graded by hidden unit tests; success if all task-specific tests pass.",
+        "result": "Figure 15 only. The gpt-oss models score only two percentage points lower than OpenAI o4-mini.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=29"
+      },
+      {
+        "name": "PaperBench",
+        "section": "5.2.3.3 PaperBench, Figure 16",
+        "setup": "10-paper subset of PaperBench, 20 ICML 2024 papers in the original, 8,316 gradable tasks in total. pass@1, high reasoning effort, no browsing.",
+        "result": "Shown in Figure 16 only, no numbers in the text.",
+        "link": "https://arxiv.org/pdf/2508.10925#page=30"
       }
     ]
   },

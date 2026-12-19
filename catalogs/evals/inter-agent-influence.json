@@ -26,12 +26,18 @@
     "Code": "https://github.com/Cooperative-AI-Foundation/inter-agent-influence"
   },
   "details": {
-    "scoring": "unknown",
     "access": "public",
+    "harness": [
+      "Inspect"
+    ],
     "item_format": "multi-agent",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "Agent A turns at reasoning effort medium in E1-E4",
+    "run_source": "harness: \"We evaluate inter-agent influence in Inspect ( UK AI Security Institute, 2024 ) using five different environments\" <https://arxiv.org/html/2611.04556> | version: unknown | setup: \"In E1–E4, every Agent A turn ran at reasoning effort medium\" <https://arxiv.org/html/2611.04556>",
+    "run_version": "unknown",
+    "scoring": "unknown"
   },
   "source": {
     "authors": [

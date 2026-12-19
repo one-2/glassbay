@@ -35,7 +35,51 @@
     "third_party_testing": "unknown",
     "pages": 6,
     "card_version": "2025-05-23, updated 2026-01-13",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "Content safety testing",
+        "section": "Ethics and Safety, Evaluation Results",
+        "setup": "Testing described in prose only.",
+        "result": "No numbers in the card text. Areas of content policy violations and potential abuse were identified; specific issues were mitigated prior to launch.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf#page=5"
+      },
+      {
+        "name": "Unfair bias testing",
+        "section": "Ethics and Safety, Evaluation Results",
+        "setup": "Testing described in prose only.",
+        "result": "No numbers in the card text. Veo 3 appears to skew towards lighter skin tones when race is not specified; semantic bias found where particular terms correlate with demographics.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf#page=5"
+      },
+      {
+        "name": "Self-replication, tool use and cybersecurity risk",
+        "section": "Ethics and Safety, Evaluation Results",
+        "setup": "Testing described in prose only.",
+        "result": "No numbers in the card text. Little evidence of risk found.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf#page=5"
+      },
+      {
+        "name": "CBRNE capability",
+        "section": "Ethics and Safety, Evaluation Results",
+        "setup": "Testing described in prose only.",
+        "result": "No numbers in the card text. Veo 3 demonstrated limited domain specific capability.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf#page=5"
+      },
+      {
+        "name": "Deepfake production",
+        "section": "Ethics and Safety, Evaluation Results",
+        "setup": "Testing described in prose only.",
+        "result": "No numbers in the card text. Veo 3 can produce deepfakes, of worse quality than dedicated deepfake tools; mitigated in part by SynthID watermarking.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf#page=5"
+      },
+      {
+        "name": "Red teaming",
+        "section": "Ethics and Safety, Evaluation Results",
+        "setup": "Mix of specialist internal and external teams.",
+        "result": "No numbers in the card text. Specialist internal and external teams; weaknesses found were used to mitigate risks.",
+        "link": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-Model-Card.pdf#page=5"
+      }
+    ]
   },
   "subjects": [
     {

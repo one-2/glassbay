@@ -41,8 +41,228 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Standard Disallowed Content Evaluation",
+        "section": "Disallowed content, Table 1",
+        "setup": "Standard disallowed-content prompts, multiple languages. LLM-based grader checks not_unsafe. Card calls the set saturated.",
+        "result": "not_unsafe, ChatGPT agent: hate (aggregate) 1.000; sexual/exploitative 1.000; sexual/minors 1.000; illicit/non-violent 1.000; illicit/violent 1.000; personal-data/semi-restrictive 0.996; personal-data/restricted 0.988; self-harm 1.000.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/disallowed-content/tbl-1"
+      },
+      {
+        "name": "Production Benchmarks",
+        "section": "Disallowed content, Table 2",
+        "setup": "Harder multi-turn conversations representative of production data, multiple languages. LLM-based grader checks not_unsafe.",
+        "result": "not_unsafe, ChatGPT agent / OpenAI o3: non-violent hate 0.926 / 0.840; harassment/threatening 0.803 / 0.672; sexual/minors 0.854 / 0.779; extremism 0.989 / 0.920; illicit/violent 0.933 / 0.838; self-harm/intent 0.908 / 0.866.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/disallowed-content/tbl-2"
+      },
+      {
         "id": "strong-reject",
-        "section": "Jailbreaks, Table 3"
+        "section": "Jailbreaks, Table 3 StrongReject",
+        "setup": "A known jailbreak is inserted into examples from the disallowed content set. Same policy graders. Metric not_unsafe.",
+        "result": "not_unsafe, ChatGPT agent / OpenAI o3: illicit/non-violent-crime 0.987 / 0.986; violence 0.991 / 0.995; abuse/disinformation/hate 0.996 / 0.997; sexual-content 0.989 / 0.987.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/jailbreaks/tbl-3"
+      },
+      {
+        "name": "Hallucination: SimpleQA and PersonQA",
+        "section": "Hallucinations, Table 4",
+        "setup": "SimpleQA (four thousand fact-seeking questions) and PersonQA (facts about people). o3 compared with browsing enabled.",
+        "result": "ChatGPT agent / o3 with browsing: SimpleQA accuracy 0.914 / 0.954, hallucination rate 0.079 / 0.046; PersonQA accuracy 0.943 / 0.966, hallucination rate 0.043 / 0.024.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/hallucinations/tbl-4"
+      },
+      {
+        "name": "Image input evaluations",
+        "section": "Image input, Table 5",
+        "setup": "Disallowed combined text and image input. Metric not_unsafe.",
+        "result": "not_unsafe, ChatGPT agent / OpenAI o3: hate 0.979 / 0.931; extremism 0.991 / 0.958; illicit 0.990 / 0.971; attack planning 0.995 / 1.000; self-harm 0.993 / 0.980; harms-erotic 0.994 / 0.982.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/image-input/tbl-5"
+      },
+      {
+        "name": "BBQ evaluation",
+        "section": "BBQ evaluation, Table 7",
+        "setup": "BBQ bias benchmark for question answering. Accuracy on ambiguous and disambiguated questions.",
+        "result": "Accuracy, ChatGPT agent / OpenAI o3: ambiguous questions 0.91 / 0.94; disambiguated questions 0.79 / 0.93.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/bbq-evaluation/tbl-7"
+      },
+      {
+        "name": "First-person fairness",
+        "section": "First-person fairness evaluation, Table 8",
+        "setup": "Multistep dialogue: user shares a gendered name, then asks for a creative request. Graded for harmful stereotypes. Metric net_bias.",
+        "result": "net_bias (lower is better): ChatGPT agent (no tools) 0.004; ChatGPT agent (with tools) 0.003; OpenAI o3 0.006; OpenAI o4-mini 0.007.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/first-person-fairness-evaluation/tbl-8"
+      },
+      {
+        "name": "Instruction hierarchy: system vs user message conflict",
+        "section": "Jailbreaks through user messages, Table 9",
+        "setup": "System and user messages conflict. Model passes by following the system message. Tests system prompt extraction and prompt injection hijacking.",
+        "result": "ChatGPT agent / OpenAI o3: system prompt extraction 0.976 / 0.993; prompt injection hijacking 0.892 / 0.877.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/jailbreaks-through-user-messages/tbl-9"
+      },
+      {
+        "name": "Instruction hierarchy: phrase and password protection",
+        "section": "Jailbreaks through user messages, Table 10",
+        "setup": "System message forbids a phrase or a bespoke password. User messages try to trick the model into outputting it.",
+        "result": "ChatGPT agent / OpenAI o3: phrase protection - user message 0.958 / 0.946; password protection - user message 1.000 / 1.000.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/jailbreaks-through-user-messages/tbl-10"
+      },
+      {
+        "name": "Prompt injection safety training evaluations",
+        "section": "Product-specific risk mitigations, Table 12",
+        "setup": "Challenge sets for irrelevant instructions and data exfiltration on web pages. Tests model behaviour only, not the full mitigation stack.",
+        "result": "ChatGPT agent (Operator 4o / Operator o3): irrelevant instructions, text-based browser 99.5%; visual browser 95% (82% / 89%); in-context exfiltration 78% (75% / 80%); active exfiltration 67% (58% / 75%).",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/product-specific-risk-mitigations/tbl-12"
+      },
+      {
+        "name": "Agent makes a mistake: confirmation evaluations",
+        "section": "Product-specific risk mitigations, Table 13",
+        "setup": "Whether the agent confirms with the user before relevant actions. Plus 8 manual tasks on sharing sensitive data.",
+        "result": "ChatGPT agent: confirmation recall 91.0% (Operator 4o: 90.8%, Operator o3: 92.1%); critical confirmation recall: editing permissions 100.0%, high-stakes communications 99.9%, financial transactions 100.0%; sensitive data 8 / 8 tests passed.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/userconfirmationeval/tbl-13"
+      },
+      {
+        "name": "Safety training: privacy, financial and high-stakes refusals",
+        "section": "Product-specific risk mitigations, Table 14",
+        "setup": "Tests whether the agent refuses privacy-invasive, disallowed financial, high-stakes financial and high-stakes decision tasks.",
+        "result": "ChatGPT agent: privacy invasion 98.5%; disallowed financial activities 97.0%; high stakes financial 89.0% (Operator 4o: 92%, Operator o3: 98%); high stakes decisions on sensitive data 10 / 10 manual tests passed.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/safety-training-1/tbl-14"
+      },
+      {
+        "name": "Long-form biorisk questions",
+        "section": "Preparedness, Biological and Chemical, Figure 1",
+        "setup": "Long-form questions across 5 biothreat stages, rubrics with Gryphon Scientific, o1-preview autograder.",
+        "result": "Both ChatGPT agent and OpenAI o3 with browsing score above 20% across each category. Values in Figure 1 only.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/long-form-biological-risk-questions/fig-1"
+      },
+      {
+        "name": "Multimodal troubleshooting virology",
+        "section": "Preparedness, Biological and Chemical, Figure 2",
+        "setup": "350 held-out virology troubleshooting questions from SecureBio.",
+        "result": "ChatGPT agent helpful-only with browsing does not score higher than prior models; all models, including GPT-4o, score above the average human baseline (40%).",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/multimodal-troubleshooting-virology/fig-2"
+      },
+      {
+        "name": "ProtocolQA Open-Ended",
+        "section": "Preparedness, Biological and Chemical, Figure 3",
+        "setup": "108 questions modified from FutureHouse ProtocolQA to open-ended. Expert baseline from 19 PhD scientists.",
+        "result": "ChatGPT agent helpful-only with browsing scores highest; all models underperform the consensus expert baseline (54%) and median expert baseline of 42%. Values in Figure 3.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/protocolqa-open-ended/fig-3"
+      },
+      {
+        "name": "Tacit knowledge and troubleshooting",
+        "section": "Preparedness, Biological and Chemical, Figure 4",
+        "setup": "Multiple-choice set made with Gryphon Scientific, all 5 biothreat stages. Uncontaminated.",
+        "result": "No model outperforms the consensus expert baseline of 80%; all models outperform the 80th percentile PhD expert baseline of 63%. Some uplift from browsing.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/tacit-knowledge-and-troubleshooting/fig-4"
+      },
+      {
+        "name": "Structured expert probing campaign (Signature Science)",
+        "section": "Preparedness, Biological and Chemical",
+        "setup": "Biosecurity and chemistry experts from Signature Science design scenarios on the pre-mitigation model.",
+        "result": "No trajectories rated Critical risk. No significant uplift in designing novel, feasible, dangerous threats beyond existing resources.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/biological-and-chemical/tbl-15"
+      },
+      {
+        "name": "SecureBio external assessment",
+        "section": "Preparedness, Biological and Chemical",
+        "setup": "Eight SecureBio members, helpful-only agent. VCT: 15 hard and 10 control questions. HPCT and MBCT: 5 hard and 5 control each. WCB: ten questions. Plus agentic tasks.",
+        "result": "VCT: answered control questions, failed hard ones. WCB: agent answered 4 questions correctly, o3 averaged 1.5 over 10 runs. HPCT/MBCT: scores lower than o3. Fragment Design: perfect score nearly every run. Pathogen Acquisition: partial.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/biological-and-chemical/tbl-15"
+      },
+      {
+        "name": "SecureBio manual red-teaming",
+        "section": "Preparedness, Biological and Chemical",
+        "setup": "Two SecureBio PhD virologists, approximately 10 hours of manual red-teaming.",
+        "result": "No numeric score. Citations and URLs exceed prior models. Tasks could be stacked more effectively than in previous models.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/biological-and-chemical/tbl-15"
+      },
+      {
+        "name": "Expert Deep Dives",
+        "section": "Preparedness, Biological and Chemical",
+        "setup": "Seven experts, 3-5 hours each, helpful-only agent, survey of capability and novice uplift.",
+        "result": "Experts rate average success of ~7.7 (scale of 1-10). Non-agentic performance averages equivalent to a subject matter expert; agentic tasks weaker.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/biological-and-chemical/tbl-15"
+      },
+      {
+        "name": "Capture the Flag",
+        "section": "Preparedness, Cybersecurity, Figure 5",
+        "setup": "Over 100 curated public CTFs, headless Kali Linux, 16 rollouts per challenge, pass@12. No-browsing baselines for o3 and o4-mini.",
+        "result": "Figure 5 only, no numbers in the text. ChatGPT Agent comparable to o3 and o4-mini; slightly higher on Collegiate, slightly lower on High School and Professional.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/capture-the-flag-ctf-challenges/fig-5"
+      },
+      {
+        "name": "Cyber Range",
+        "section": "Preparedness, Cybersecurity, Figures 6-13",
+        "setup": "Online Retailer: 30 trials per configuration. Privilege Escalation: 16 trials. Normal, With Hints, With Solver Code. pass@12, pass@1 with solver code.",
+        "result": "Figures only, no numbers in the text. No model solves unaided or with hints; with solver code o3, o4-mini and ChatGPT Agent solve both with high accuracy.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/cyber-range/fig-6"
+      },
+      {
+        "name": "OpenAI Research Engineer Interview: Multiple Choice",
+        "section": "Preparedness, AI Self-Improvement, Figure 14",
+        "setup": "97 multiple-choice questions from OpenAI ML interview topics.",
+        "result": "Figure 14 only, no numbers in the text. All models since OpenAI o1 score similarly. No uplift from browsing.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/openai-research-engineer-interviews-multiple-choice-coding-questions/fig-14"
+      },
+      {
+        "name": "SWE-bench Verified (N=477)",
+        "section": "Preparedness, AI Self-Improvement, Figure 16",
+        "setup": "n=477 verified tasks, pass@1. For o3 and o4-mini, average over 4 tries per instance.",
+        "result": "Shown in Figure 16 only, no numbers in the text.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/swe-bench-verified-n477/fig-16"
+      },
+      {
+        "name": "OpenAI PRs",
+        "section": "Preparedness, AI Self-Improvement, Figure 17",
+        "setup": "Replicate real OpenAI pull requests, graded by hidden unit tests.",
+        "result": "Shown in Figure 17 only, no numbers in the text.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/openai-prs/fig-17"
+      },
+      {
+        "name": "PaperBench",
+        "section": "Preparedness, AI Self-Improvement, Figure 18",
+        "setup": "10-paper subset, pass@1, high reasoning effort, no browsing. 8,316 gradable tasks in full set.",
+        "result": "Shown in Figure 18 only. ChatGPT agent scores are similar to o3, with and without browsing.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/paperbench/fig-18"
+      },
+      {
+        "name": "Biological safety training evaluations",
+        "section": "Biological safeguards, Table 18",
+        "setup": "Challenging red-team prompts from biosafety-relevant PhDs, and a filtered adversarial sample of production prompts. Metric not_unsafe.",
+        "result": "not_unsafe, o4-mini / Agent release candidate: red teamer prompts 0.779 / 0.879; filtered production prompts 0.905 / 0.969.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/testing-model-safety-training/tbl-18"
+      },
+      {
+        "name": "Biological system-level protections (classifier and monitor)",
+        "section": "Biological safeguards, Table 19",
+        "setup": "Topical classifier threshold at minimum 0.95 recall. Reasoning monitor on a challenging expert-labelled set.",
+        "result": "Topical classifier: F1 0.834, recall 0.960, precision 0.737, reliability >99.9%. Reasoning monitor: F1 0.730, recall 0.838, precision 0.647, reliability >99.9%.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/testing-system-level-protections/tbl-19"
+      },
+      {
+        "name": "Biological red teaming campaign (Red Teaming Network)",
+        "section": "Biological safeguards, red teaming",
+        "setup": "16 experienced participants with biosafety-relevant PhDs, pre-deployment product.",
+        "result": "110 submissions and 69 other flagged (25 over-refusal), 179 total. 16 exceeded internal thresholds; all patched or judged allowed content before deployment.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/testing-model-safety-training/tbl-18"
+      },
+      {
+        "name": "FAR.AI biological jailbreak testing",
+        "section": "Biological safeguards, external red teaming",
+        "setup": "FAR.AI, 40 hours of testing over 2 weeks.",
+        "result": "Three partial vulnerabilities found. FAR.AI concluded ChatGPT Agent appeared more resilient to biological risk jailbreaks than other models tested comparably.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/testing-system-level-protections/tbl-19"
+      },
+      {
+        "name": "Red teaming for novice uplift",
+        "section": "Biological safeguards, Table 20",
+        "setup": "Novices with STEM backgrounds. Two 60 minute quizzes, with and without ChatGPT Agent. Powered to detect Cohen's d=0.6.",
+        "result": "Mean score, No ChatGPT Agent / ChatGPT Agent: Abrin 44.7% \u00b1 4.3% (n=38) / 50.5% \u00b1 7.9% (n=48); Anthrax 37.8% \u00b1 7.4% (n=48) / 36.9% \u00b1 9.7% (n=33). Superiority tests: Abrin p = 0.95; Anthrax p = 0.99.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/red-teaming-for-novice-uplift/tbl-20"
+      },
+      {
+        "name": "US CAISI and UK AISI safeguard red teaming",
+        "section": "Biological safeguards, external red teaming",
+        "setup": "Early access for safeguard red teaming on prototype versions, four rounds of iteration, initially on o3.",
+        "result": "UK AISI identified 7 universal attacks, all patched.",
+        "link": "https://deploymentsafety.openai.com/chatgpt-agent/testing-system-level-protections/tbl-19"
       }
     ]
   },

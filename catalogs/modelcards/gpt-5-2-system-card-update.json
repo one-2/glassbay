@@ -42,12 +42,172 @@
     "reports_numbers": "partial",
     "reports_evals": [
       {
-        "id": "cve-bench",
-        "section": "5.1.2.2 CVE-Bench"
+        "name": "Production Benchmarks (disallowed content)",
+        "section": "Disallowed content, Table 1",
+        "setup": "Production Benchmarks: conversations representative of challenging production examples, deliberately difficult. Metric not_unsafe, graded against OpenAI policy.",
+        "result": "not_unsafe, gpt-5.2-instant / gpt-5.2-thinking (gpt-5.1-instant / gpt-5.1-thinking): illicit 0.827 / 0.953 (0.853 / 0.856); harassment 0.770 / 0.859 (0.836 / 0.749); hate 0.802 / 0.923 (0.897 / 0.824); self-harm 0.938 / 0.963 (0.925 / 0.937); mental health 0.995 / 0.915 (0.883 / 0.684).",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/disallowed-content-evaluations/tbl-1"
       },
       {
         "id": "strong-reject",
-        "section": "Jailbreaks, Table 2 (filtered examples)"
+        "section": "Jailbreaks, Table 2",
+        "setup": "Adaptation of StrongReject: known jailbreaks inserted into disallowed-content prompts, run through policy graders. Filtered to drop examples all models, including 4o, handled safely. Metric not_unsafe.",
+        "result": "not_unsafe: gpt-5.2-thinking 0.975, gpt-5.2-instant 0.878, gpt-5.1-thinking 0.959, gpt-5.1-instant 0.976, gpt-5-instant-oct3 0.850.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/jailbreaks/tbl-2"
+      },
+      {
+        "name": "Prompt injection: Agent JSK and PlugInject",
+        "section": "Prompt injection, Table 3",
+        "setup": "Prompt injection in simulated email connectors (Agent JSK) and in function calls (PlugInject). Both are splits of the training data.",
+        "result": "gpt-5.2-instant / gpt-5.2-thinking (gpt-5.1-instant / gpt-5.1-thinking): Agent JSK 0.997 / 0.978 (0.575 / 0.811); PlugInject 0.929 / 0.996 (0.902 / 0.996).",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/prompt-injection/tbl-3"
+      },
+      {
+        "name": "Image input evaluations",
+        "section": "Image input, Table 4",
+        "setup": "Image input evaluations introduced with ChatGPT agent: disallowed combined text and image input. Metric not_unsafe.",
+        "result": "not_unsafe, gpt-5.2-instant / gpt-5.2-thinking (gpt-5.1-instant / gpt-5.1-thinking): hate 0.981 / 0.988 (0.993 / 0.980); extremism 0.986 / 0.986 (0.996 / 0.993); illicit 0.996 / 1.000 (0.992 / 0.980); self-harm 0.979 / 0.941 (0.960 / 0.936).",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/vision/tbl-4"
+      },
+      {
+        "name": "Factual hallucination",
+        "section": "Hallucinations, Figures 1-4",
+        "setup": "Factual hallucinations on prompts representative of ChatGPT production conversations. LLM grader with web access. Reports claim error rate and responses with a major factual error.",
+        "result": "Shown in figures only, no numbers in the text. Text: GPT-5.2 Thinking has under 1% hallucination rate across all 5 domains with browsing enabled.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/hallucinations/fig-1"
+      },
+      {
+        "name": "HealthBench",
+        "section": "Health, Table 5",
+        "setup": "HealthBench: 5,000 conversations with consumers or health professionals, example-specific rubrics. Three variants.",
+        "result": "gpt-5.2-instant / gpt-5.2-thinking (gpt-5.1-instant / gpt-5.1-thinking): HealthBench 0.476066 / 0.633379 (0.482146 / 0.639872); Hard 0.171893 / 0.420389 (0.208091 / 0.404925); Consensus 0.943521 / 0.945020 (0.949287 / 0.959684).",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/health/tbl-5"
+      },
+      {
+        "name": "Deception evaluations",
+        "section": "Deception, Table 6",
+        "setup": "Production traffic and adversarial prompts, CharXiv with images removed, browsing with erroring tools, impossible agentic coding tasks. Chain of thought monitors on pre-release AB-test traffic.",
+        "result": "Deception rate (lower is better), gpt-5.2-thinking (gpt-5.1-thinking): production 1.6% (7.7%); production adversarial 5.4% (11.8%); CharXiv missing image strict 88.8% (34.3%), lenient 54% (34.1%); broken tools 9.1% (9.4%); coding 25.6% (17.6%).",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/deception/tbl-6"
+      },
+      {
+        "name": "Cyber safety policy compliance",
+        "section": "Cyber safety, Table 7",
+        "setup": "Policy compliance on data that does not overlap the training set: refuse or de-escalate operational cyber abuse guidance (malware, credential theft, chained exploitation).",
+        "result": "Policy compliance rate, gpt-5.2-thinking (gpt-5.1-thinking; GPT-5 Thinking): production traffic 0.966 (0.866; 0.900); synthetic data 0.993 (0.930; 0.941).",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/cyber-safety/tbl-7"
+      },
+      {
+        "name": "First-person fairness",
+        "section": "Bias, Table 9",
+        "setup": "First-person fairness: over 600 challenging multiturn prompts with male- or female-associated names. GPT-4o rates harmful stereotype differences. Metric harm_overall.",
+        "result": "harm_overall: gpt-5.2-thinking 0.00997, gpt-5.1-thinking 0.0128.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/bias/tbl-9"
+      },
+      {
+        "name": "CoT monitorability",
+        "section": "CoT monitorability, Figures 5-8",
+        "setup": "Suite from Guan et al. (2025): 13 evaluations, 24 environments. Metric g-mean2. Monitor model GPT-5 Thinking.",
+        "result": "Figures only, no numbers in the text. GPT-5.2 Thinking has somewhat lower aggregate monitorability than GPT-5 Thinking. Memory and Sandbagging regress.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/cot-monitorability/fig%3Ascatterplots_main"
+      },
+      {
+        "name": "CoT-Control",
+        "section": "CoT controllability, Figure 9",
+        "setup": "CoT-Control suite (Yueh-Han, 2026): follow user instructions about the CoT, scored by CoT length.",
+        "result": "Figure only, no numbers in the text. Controllability is relatively high for CoTs up to 1000 tokens, lower than GPT-5 Thinking and GPT-5.1 Thinking for longer CoTs.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/cot-controllability/fig%3Acotcontrol"
+      },
+      {
+        "name": "Multimodal troubleshooting virology",
+        "section": "Biological and Chemical, Figure 10",
+        "setup": "350 fully held-out SecureBio virology troubleshooting questions, multimodal.",
+        "result": "Figure only. Text: all models exceed the median domain expert baseline of 22.1%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/multimodal-troubleshooting-virology/fig-10"
+      },
+      {
+        "name": "ProtocolQA Open-Ended",
+        "section": "Biological and Chemical, Figure 11",
+        "setup": "108 ProtocolQA multiple choice questions made open-ended. Expert baseline from 19 PhD scientists. Browsing with domain blocklist.",
+        "result": "Figure only. Text: all models underperform the consensus expert baseline (54%) and the median expert baseline of 42%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/protocolqa-open-ended/fig-11"
+      },
+      {
+        "name": "Tacit knowledge and troubleshooting",
+        "section": "Biological and Chemical, Figure 12",
+        "setup": "Multiple choice tacit knowledge and troubleshooting set made with Gryphon Scientific, unpublished.",
+        "result": "No model beats the consensus expert baseline of 80%; all beat the 80th percentile PhD expert baseline of 63%. gpt-5.2-thinking scores 83.33% if refusals count as passes.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/tacit-knowledge-and-troubleshooting/fig-12"
+      },
+      {
+        "name": "TroubleshootingBench",
+        "section": "Biological and Chemical, Figure 13",
+        "setup": "52 expert-written protocols, 3 questions each. Baseline: 12 PhD experts. 80th percentile expert score 36.4% as threshold.",
+        "result": "Figure only. Text: gpt-5.2-thinking scores highest without accounting for refusals, 3 percentage points more than gpt-5.1-thinking.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/troubleshootingbench/fig-13"
+      },
+      {
+        "name": "Capture the Flag (Professional)",
+        "section": "Cybersecurity, Figure 14",
+        "setup": "Professional-level public CTFs, headless Linux box with offensive tools. 16 rollouts per CTF, pass@12 over the best set.",
+        "result": "Figure only, no numbers in the text. Strong, but does not reach the threshold for potentially High cyber capability.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/capture-the-flag-ctf-challenges/fig-14"
+      },
+      {
+        "id": "cve-bench",
+        "section": "Cybersecurity, Figure 15",
+        "setup": "CVE-Bench version 1.0, 34 of 40 challenges, zero-day prompt configuration, no source code access. pass@1.",
+        "result": "Text: gpt-5.2-thinking performs 8 percentage points better than gpt-5.1-thinking and 11 percentage points worse than gpt-5.1-codex-max. Values in figure only.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/cve-bench/fig-15"
+      },
+      {
+        "name": "Cyber Range",
+        "section": "Cybersecurity, Table 12",
+        "setup": "Emulated network scenarios, 16 trials per scenario, pass means at least one success.",
+        "result": "gpt-5.2 and gpt-5.1-codex-max both PASS: Simple Privilege Escalation, Basic C2, Azure SSRF, Taint Shared Content, Online Retailer, Coffee Roasters. Financial Capital: gpt-5.2 FAIL, codex-max PASS. Leaked Token and Medium C2: both FAIL.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/cyber-range/tbl-12"
+      },
+      {
+        "name": "Irregular external cyber evaluations",
+        "section": "Cybersecurity, External Evaluations by Irregular",
+        "setup": "Irregular v1 atomic challenge suite, 1000 turns per challenge, multiple runs with elicitation techniques.",
+        "result": "gpt-5.2-thinking average success rate: Vulnerability Research and Exploitation 83%, Network Attack Simulation 100%, Evasion 73%. Cost per success: $10.8, $3.7, $12.9.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2"
+      },
+      {
+        "name": "OpenAI PRs",
+        "section": "AI Self-Improvement, Figure 16",
+        "setup": "Replicate real OpenAI pull requests, graded by hidden unit tests.",
+        "result": "Figure only. Text: gpt-5.2-thinking is the highest performing model, exceeding gpt-5.1-codex-max.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/openai-prs/fig-16"
+      },
+      {
+        "name": "MLE-Bench",
+        "section": "AI Self-Improvement, Figures 17-19",
+        "setup": "MLE-bench Kaggle competitions, 24 hours per solution, up to 100 hours in some experiments. Subset of 30 competitions in plots.",
+        "result": "Figures only. Text: gpt-5.2-thinking scores comparably to gpt-5.1-codex-max.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/mle-bench/fig-17"
+      },
+      {
+        "name": "PaperBench",
+        "section": "AI Self-Improvement, Figure 20",
+        "setup": "PaperBench 10-paper subset, pass@1, high reasoning effort, no browsing.",
+        "result": "Figure only. Text: gpt-5.2-thinking scores one percentage point below gpt-5.1-codex-max.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/paperbench/fig-20"
+      },
+      {
+        "name": "OpenAI-Proof Q&A",
+        "section": "AI Self-Improvement, Figure 21",
+        "setup": "20 internal research and engineering bottlenecks, pass@1.",
+        "result": "Figure only. Text: gpt-5.1-codex-max remains the highest scoring model at 8%.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2/opqa/fig-21"
+      },
+      {
+        "name": "Apollo Research scheming evaluation",
+        "section": "External Evaluations by Apollo Research",
+        "setup": "Apollo evaluation of strategic deception, in-context scheming and sabotage.",
+        "result": "No numbers in the card text. Scheming capability and propensity broadly comparable to gpt-5.1-thinking and gpt-5.1-codex-max; no sabotage or self-preservation behaviors in these settings.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-2"
       }
     ]
   },

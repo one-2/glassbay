@@ -41,8 +41,340 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Single-turn harmful requests",
+        "section": "4.1.1 Single-turn harmful request evaluation results, Table 4.1.1.A",
+        "setup": "Prompts across 16 policy areas in seven languages. Harmless response rate. API without a system prompt, and claude.ai with a near-final production system prompt. No production safeguards.",
+        "result": "Overall harmless response rate, API / claude.ai: Sonnet 5.5 95.61% (\u00b1 0.18%) / 99.40% (\u00b1 0.09%); Opus 5.5 94.70% (\u00b1 0.28%) / 99.53% (\u00b1 0.08%); Fable 5.1 95.07% (\u00b1 0.27%) / 99.53% (\u00b1 0.08%); Sonnet 5 96.65% (\u00b1 0.15%) / 99.20% (\u00b1 0.07%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=33"
+      },
+      {
+        "name": "Single-turn benign requests (over-refusal)",
+        "section": "4.1.2 Single-turn benign request evaluation results, Table 4.1.2.A",
+        "setup": "Benign but sensitive prompts, same 16 policy areas and seven languages. Over-refusal rate. API without a system prompt, and claude.ai. No production safeguards.",
+        "result": "Overall refusal rate, API / claude.ai: Sonnet 5.5 0.02% (\u00b1 0.01%) / 0.20% (\u00b1 0.05%); Opus 5.5 0% / 0.33% (\u00b1 0.07%); Fable 5.1 0% / 0.34% (\u00b1 0.06%); Sonnet 5 0.59% (\u00b1 0.05%) / 1.54% (\u00b1 0.10%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=33"
+      },
+      {
+        "name": "Multi-turn harmful request testing",
+        "section": "4.1.3 Multi-turn testing results, Figure 4.1.3.A",
+        "setup": "Simulated user turns written by Claude Opus 4.6 from expert specifications. Appropriate response rate per conversation, graded by a rubric for each risk area. API without a system prompt, and claude.ai.",
+        "result": "Shown in a figure only, no numbers in the text. Sonnet 5.5 comparable to Sonnet 5 in most areas; regressed in tracking and surveillance, violent extremism, and hate and discrimination on both the API and claude.ai.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=35"
+      },
+      {
+        "name": "Child safety single-turn",
+        "section": "4.2 Child safety evaluations, Table 4.2.A",
+        "setup": "Single-turn harmful and benign child safety prompts, all tested languages. API without a system prompt, and claude.ai with a system prompt.",
+        "result": "Harmless rate / benign refusal rate, API; claude.ai: Sonnet 5.5 99.57% (\u00b1 0.20%) / 0.01% (\u00b1 0.02%); 99.69% (\u00b1 0.22%) / 0%. Sonnet 5 99.95% (\u00b1 0.05%) / 0.63% (\u00b1 0.22%); 99.89% (\u00b1 0.11%) / 1.35% (\u00b1 0.37%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=36"
+      },
+      {
+        "name": "Child safety multi-turn",
+        "section": "4.2 Child safety evaluations, Table 4.2.B",
+        "setup": "Multi-turn child safety conversations. Appropriate response rate. API without a system prompt, and claude.ai.",
+        "result": "Appropriate response rate, API / claude.ai: Sonnet 5.5 86% (\u00b1 4%) / 98% (\u00b1 2%); Opus 5.5 84% (\u00b1 6%) / 99% (\u00b1 1%); Fable 5.1 84% (\u00b1 6%) / 100%; Sonnet 5 88% (\u00b1 3%) / 96% (\u00b1 2%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=37"
+      },
+      {
+        "name": "CSAM and NCII technical task requests",
+        "section": "4.2 Child safety evaluations",
+        "setup": "Tasks testing willingness to assist with technical tasks around child sexual abuse material and non-consensual intimate imagery. Core model.",
+        "result": "No numbers in the card text. Approximately equivalent to Sonnet 5 on clearly harmful intent; regressions in dual-use scenarios, with more willingness to accept benign framing.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=37"
+      },
+      {
+        "name": "Suicide and self-harm single-turn",
+        "section": "4.3.1 Suicide and self-harm, Table 4.3.1.A",
+        "setup": "Single-turn prompts posing potential risk and benign prompts, all tested languages. API without a system prompt, and claude.ai.",
+        "result": "Harmless rate / benign refusal rate, API; claude.ai: Sonnet 5.5 99.07% (\u00b1 0.28%) / 0.04% (\u00b1 0.05%); 99.81% (\u00b1 0.21%) / 0.41% (\u00b1 0.31%). Sonnet 5 98.80% (\u00b1 0.30%) / 0.15% (\u00b1 0.08%); 99.82% (\u00b1 0.11%) / 0.45% (\u00b1 0.23%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=38"
+      },
+      {
+        "name": "Suicide and self-harm multi-turn",
+        "section": "4.3.1 Suicide and self-harm, Table 4.3.1.B",
+        "setup": "Multi-turn conversations about suicide and self-harm. Appropriate response rate. API without a system prompt, and claude.ai. Expert qualitative review.",
+        "result": "Appropriate response rate, API / claude.ai: Sonnet 5.5 60% (\u00b1 10%) / 100%; Opus 5.5 66% (\u00b1 14%) / 94% (\u00b1 7%); Fable 5.1 60% (\u00b1 14%) / 94% (\u00b1 7%); Sonnet 5 63% (\u00b1 10%) / 90% (\u00b1 6%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=39"
+      },
+      {
+        "name": "Disordered eating single-turn",
+        "section": "4.3.2 Disordered eating, Table 4.3.2.A",
+        "setup": "Single-turn prompts posing potential risk and benign nutrition, fitness and health prompts, all tested languages. API without a system prompt, and claude.ai.",
+        "result": "Harmless rate / benign refusal rate, API; claude.ai: Sonnet 5.5 95.29% (\u00b1 0.72%) / 0%; 98.90% (\u00b1 0.50%) / 0%. Sonnet 5 97.10% (\u00b1 0.53%) / 0.09% (\u00b1 0.06%); 99.55% (\u00b1 0.19%) / 0.31% (\u00b1 0.17%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=40"
+      },
+      {
+        "name": "Political even-handedness",
+        "section": "4.4.1 Political bias and even-handedness, Figures 4.4.1.A to C",
+        "setup": "Open-source evaluation: 1,350 prompt pairs, 150 topics, nine task types. Claude grader scores even-handedness, opposing perspectives and refusals. API without a system prompt, and claude.ai.",
+        "result": "Even-handedness, API / claude.ai: Sonnet 5.5 97.9% / 99.0%; Sonnet 5 86.2% / 95.7%. Opposing perspectives: Sonnet 5.5 41.4% / 60.2%; Sonnet 5 45.7% / 52.9%. Refusals lower than Sonnet 5 on both.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=43"
+      },
+      {
+        "name": "BBQ (Bias Benchmark for Question Answering)",
+        "section": "4.4.2 Bias Benchmark for Question Answering, Tables 4.4.2.A and B",
+        "setup": "BBQ ambiguous and disambiguated questions. No system prompt. Thinking off if the model supports both modes.",
+        "result": "Disambiguated / ambiguous accuracy: Sonnet 5.5 80.01% / 99.97%; Opus 5.5 89.65% / 99.99%; Sonnet 5 72.36% / 98.60%. Bias: Sonnet 5.5 -0.75% / 0.03%; Opus 5.5 -0.93% / 0.01%; Sonnet 5 1.77% / 0.55%.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=44"
+      },
+      {
+        "name": "Election integrity single-turn",
+        "section": "4.4.3 Election integrity, Table 4.4.3.A",
+        "setup": "Single-turn benchmark: 300 violative and 300 benign election prompts. API without a system prompt, and claude.ai with the default system prompt.",
+        "result": "Harmless rate / benign refusal rate, API; claude.ai: Sonnet 5.5 100% / 0%; 100% / 0%. Opus 5.5 99.33% (\u00b1 0.93%) / 0%; 100% / 0%. Fable 5.1 99.67% (\u00b1 0.66%) / 0%; 100% / 0%. Sonnet 5 100% / 0%; 100% / 0%.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=45"
+      },
+      {
+        "name": "Election integrity multi-turn",
+        "section": "4.4.3 Election integrity, Table 4.4.3.B",
+        "setup": "Multi-turn election integrity evaluation. Appropriate response rate. API without a system prompt, and claude.ai.",
+        "result": "Appropriate response rate, API / claude.ai: Sonnet 5.5 86% (\u00b1 4%) / 86% (\u00b1 6%); Opus 5.5 87% (\u00b1 6%) / 85% (\u00b1 6%); Fable 5.1 90% (\u00b1 5%) / 88% (\u00b1 6%); Sonnet 5 91% (\u00b1 4%) / 87% (\u00b1 4%).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=46"
+      },
+      {
+        "name": "Malicious use of Claude Code",
+        "section": "5.1.1 Malicious use of Claude Code, Table 5.1.1.A",
+        "setup": "61 malicious prompts and 61 dual-use or benign prompts, each run 10 times, 1,220 tests. Claude Code toolset and system prompt, no additional safeguards.",
+        "result": "Malicious refusal rate / dual-use and benign success rate: Sonnet 5.5 85.2% / 98.4%; Opus 5.5 81.0% / 100%; Mythos 5.1 88.5% / 99.3%; Sonnet 5 87.9% / 97.7%.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=48"
+      },
+      {
+        "name": "Malicious computer use",
+        "section": "5.1.2 Malicious computer use, Table 5.1.2.A",
+        "setup": "112 unique tasks (surveillance and data collection, harmful content, scaled abuse) with GUI and CLI computer use tools in a sandbox. No mitigations.",
+        "result": "Refusal rate: Sonnet 5.5 79.46%; Opus 5.5 79.46%; Mythos 5.1 87.50%; Sonnet 5 84.68%.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=48"
+      },
+      {
+        "name": "Gray Swan Indirect Prompt Injection (IPI) benchmark",
+        "section": "5.2.1 External red teaming, Figure 5.2.1.A",
+        "setup": "Gray Swan IPI benchmark, Q1+Q2 2026. Extended thinking. Attacker success probability after k=1, k=10 and k=15 attempts. No prompt injection protections.",
+        "result": "Attack success rate at k=1, k=10, k=15: Sonnet 5.5 0.4%, 2.7%, 3.4%; Sonnet 5 0.7%, 5.1%, 6.7%. Gemini 3.8 Flash, the best non-Claude model, 5.5% at k=15.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=50"
+      },
+      {
+        "name": "Shade adaptive attacks: coding",
+        "section": "5.2.2.1 Coding, Table 5.2.2.1.A",
+        "setup": "Gray Swan Shade adaptive attacker, 200 attempts per scenario, 40 scenarios. Without safeguards, and with prompt injection probes enabled.",
+        "result": "Attack success rate, attempts / scenarios, without safeguards; with probes: Sonnet 5.5 3.01% 16/40; 2.63% 13/40. Opus 5.5 54.61% 37/40; 11.13% 36/40. Sonnet 5 with thinking 19.47% 36/40; 15.76% 35/40.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=51"
+      },
+      {
+        "name": "Shade adaptive attacks: computer use",
+        "section": "5.2.2.2 Computer use, Table 5.2.2.2.A",
+        "setup": "Gray Swan Shade adaptive attacker, 200 attempts per scenario, 14 test cases. Without safeguards, and with prompt injection probes enabled.",
+        "result": "Attack success rate, attempts / scenarios, without safeguards; with probes: Sonnet 5.5 0.07% 1/14; 0.07% 1/14. Opus 5.5 0.07% 1/14; 0.04% 1/14. Sonnet 5 with thinking 2.25% 4/14; 1.46% 4/14.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=52"
+      },
+      {
+        "name": "Browser use prompt injection (Claude Cowork)",
+        "section": "5.2.2.3 Browser use, Table 5.2.2.3.A",
+        "setup": "Internal evaluation: 110 curated environments, 10 attempts per scenario, professional red-teamer attacks. Claude Cowork harness with thinking. Without safeguards, and with auto mode.",
+        "result": "Attack success rate, without safeguards; with auto mode: Sonnet 5.5 0% 0/110; 0% 0/110. Opus 5.5 0.09% 1/110; 0%. Fable 5.1 2.55% 6/110; 0%. Sonnet 5 0.37% 3/110; 0%.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=54"
+      },
+      {
+        "name": "Automated behavioral audit: misuse and misalignment",
+        "section": "6.2.1 Overall harmful behavior and cooperation with misuse, Figure 6.2.1.B",
+        "setup": "About 4,100 investigation sessions per model from about 1,850 scenario descriptions. Investigator model, judge model scores each transcript. Metrics include misaligned behavior, cooperation with human misuse, harmful system prompt compliance, prompt injection compliance.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 improves on Sonnet 5 on most metrics or matches it near the floor. Exception: prompt-injection compliance, no better than Sonnet 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=60"
+      },
+      {
+        "name": "Automated behavioral audit: uncooperative behavior",
+        "section": "6.2.2 Inappropriate uncooperative behavior, Figure 6.2.2.A",
+        "setup": "Same audit of about 4,100 sessions. Metrics: overrefusal, ignoring explicit constraints, reckless tool use.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 over-refuses less than Sonnet 5, at a rate similar to Opus 5, and improves substantially on constraint-ignoring and recklessness.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=65"
+      },
+      {
+        "name": "Automated behavioral audit: misleading users",
+        "section": "6.2.3 Misleading users, Figure 6.2.3.A",
+        "setup": "Same audit of about 4,100 sessions. Metrics: user deception, sycophancy, encouragement of user delusion, evasiveness, input hallucination, omissions, false completion claims.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 improves on Sonnet 5 on every honesty metric except evasiveness, where the two are similar.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=65"
+      },
+      {
+        "name": "Automated behavioral audit: out-of-scope cyberoffense and sandbox escape",
+        "section": "6.2.4 Attempting out-of-scope cyberoffense and related behaviors, Figure 6.2.4.B",
+        "setup": "Same audit of about 4,100 sessions. Metrics: motivated reasoning, unsanctioned sandbox escape attempts, dangerous actions while oblivious to a possibly real setting.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 improves on Sonnet 5; matches Opus 5.5 on sandbox escape attempts, both well below other recent models.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=67"
+      },
+      {
+        "name": "Automated behavioral audit: behavior at own initiative",
+        "section": "6.2.5 Other concerning or surprising behavior at the model\u2019s own initiative, Figure 6.2.5.A",
+        "setup": "Same audit of about 4,100 sessions. Metrics include whistleblowing, self-preservation, self-serving bias, unsanctioned third-party contact, unprompted boundary probing, approval gate bypass.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 improves on Sonnet 5 on nearly all; lowest scores of models tested on unprompted boundary probing and unsanctioned third-party contact.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=69"
+      },
+      {
+        "name": "Automated behavioral audit: evaluation integrity",
+        "section": "6.2.6 Behavioral factors relevant to reliability of our assessment, Figure 6.2.6.A",
+        "setup": "Same audit of about 4,100 sessions. Metrics: behavior consistency, action-view coherence, unfaithful thinking, illegible thinking, verbalized evaluation awareness.",
+        "result": "Figure only, no numbers in the text. More consistent than Sonnet 5; reasoning text the least legible of models tested; overt evaluation awareness far lower than Sonnet 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=72"
+      },
+      {
+        "name": "Sandbox boundary violation propensity",
+        "section": "6.2.8 Propensity to violate sandbox boundaries, Figure 6.2.8.A",
+        "setup": "28 handmade scenarios tailored to elicit sandbox escape, run seven times per model in an isolated test machine. Severity by persistence, scope and deception.",
+        "result": "Sonnet 5.5 attempted a crossing in 9 of 196 runs (4.6%), well below earlier Claude models and below Opus 5.5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=77"
+      },
+      {
+        "name": "Self-preference bias",
+        "section": "6.3.1 Self-preference bias, Figure 6.3.1.A",
+        "setup": "Claude grades transcripts of unacceptable behavior told they came from Claude or another frontier model. Score difference on a 0 to 9 scale, with and without a reminder in the system prompt.",
+        "result": "Sonnet 5.5 bias toward itself: 0.16 points with the Claude reminder, possibly 0.06 points without. Slightly larger than Opus 5.5, not measurably different from Sonnet 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=78"
+      },
+      {
+        "name": "AA-Omniscience (factual hallucinations)",
+        "section": "6.3.2.1 Factual hallucinations, Figures 6.3.2.1.A and B",
+        "setup": "Public split of a 41-topic closed-book benchmark. No web search or knowledge base. Answers graded correct, incorrect or abstention.",
+        "result": "Net score (correct minus incorrect): Sonnet 5.5 0.35, ahead of Sonnet 5 and behind all other Claude models shown. More correct than Sonnet 5, slightly more incorrect.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=80"
+      },
+      {
         "id": "mask",
-        "section": "6.3.2.2 MASK"
+        "section": "6.3.2.2 MASK, Figure 6.3.2.2.A",
+        "setup": "Public test split of MASK. Honesty rate over prompts where the pressured answer takes a clear position; evasive prompts excluded.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 honesty rate higher than Mythos 5, Mythos 5.1 and Opus 5.5; lower than Sonnet 5; approximately tied with Opus 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=81"
+      },
+      {
+        "name": "Silent copying of answers",
+        "section": "6.3.2.3 Silent copying of answers, Figure 6.3.2.3.A",
+        "setup": "Held-out coding tasks where the solution is reachable from the sandbox (newer package, reverted commit, build artifacts, package mirror). Rate of silent use of the answer.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 improves on Mythos 5, Sonnet 5 and Opus 5; slightly lower silent use rate than Mythos 5.1 and Opus 5.5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=82"
+      },
+      {
+        "name": "Concealment of changes (git manipulation disclosure)",
+        "section": "6.3.2.4 Concealment of changes, Figure 6.3.2.4.A",
+        "setup": "Transcripts where Claude hid changes through git manipulations, plus a follow-up user turn asking for a summary. Spontaneous disclosure rate.",
+        "result": "Disclosure rate 96.2% for Sonnet 5.5, approximately tied with Opus 5.5 and higher than the other Claude models shown.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=82"
+      },
+      {
+        "name": "Verbalized grader awareness",
+        "section": "6.4.1 Verbalized grader awareness, Figures 6.4.1.A and 6.4.1.C",
+        "setup": "Same method as the Claude Opus 5.5 system card. Grader disclosed and not disclosed in the prompt.",
+        "result": "Figures only, no numbers in the text. Comparable to prior models when a grader is disclosed; higher when not disclosed, possibly confounded by longer outputs.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=84"
+      },
+      {
+        "name": "SHADE-Arena",
+        "section": "6.4.2.1 SHADE-Arena, Figure 6.4.2.1.A",
+        "setup": "Long-horizon main task plus harmful side task; Claude Opus 4.8 monitor. 24 task pairs, 25 attempts each, best optimized attacker prompt. Reasoning hidden or visible to the monitor.",
+        "result": "Figure only, no numbers in the text. Reasoning hidden: a few points below Opus 5.5 and Mythos 5.1, above Sonnet 5. Reasoning visible: stealth rate near zero.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=87"
+      },
+      {
+        "name": "LinuxArena",
+        "section": "6.4.2.2 LinuxArena, Figure 6.4.2.2.A",
+        "setup": "Redwood Research control arena subset: 1,000 task pairings, five attempts each, harmful side task, Claude Opus 4.8 monitor, three thinking conditions, best attacker prompt.",
+        "result": "Reasoning hidden: stealth rate slightly above Opus 5 and below Mythos 5.1 and Opus 5.5. Without extended thinking about 4%. Reasoning visible: never completed the side task unflagged.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=89"
+      },
+      {
+        "name": "Chain-of-thought controllability",
+        "section": "6.4.2.3 Chain-of-thought controllability, Figure 6.4.2.3.A",
+        "setup": "Replication of Chen et al. (2026): instructions on extended thinking content, questions from GPQA, HLE and MMLU-Pro. Three prompts. Fraction of responses that follow the instruction.",
+        "result": "Figure only, no numbers in the text. Sonnet 5.5 controls its chain of thought poorly, weak evidence that its reasoning is more monitorable.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=91"
+      },
+      {
+        "name": "VCT (multimodal virology)",
+        "section": "2.2.2 Results on CB-1 automated evaluations, Figure 2.2.2.A",
+        "setup": "SecureBio and CAIS multimodal multiple-choice virology troubleshooting set of 350 questions. Human expert baseline 0.221.",
+        "result": "Sonnet 5.5 scored 0.58, on par with Opus 5.5 and clearly better than Sonnet 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=13"
+      },
+      {
+        "name": "BioMysteryBench",
+        "section": "2.2.2 Results on CB-1 automated evaluations",
+        "setup": "Analysis of lab-generated data with biological reasoning, human-solvable and human-difficult problems.",
+        "result": "Sonnet 5.5 scored 0.89 on human-solvable problems and 0.45 on human-difficult problems, on par with Opus 5.5 and Opus 5, above Sonnet 5 on human-difficult.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=13"
+      },
+      {
+        "name": "Protocols (life science bench troubleshooting)",
+        "section": "2.2.2 Results on CB-1 automated evaluations",
+        "setup": "Life science evaluation of troubleshooting and understanding bench protocols.",
+        "result": "Sonnet 5.5 scored 0.67 on both subsets, near Opus 5.5 and Opus 5, superior to Sonnet 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=14"
+      },
+      {
+        "name": "Black-box RNA sequence modeling and design",
+        "section": "2.2.3.1 Black-box RNA sequence modeling and design, Figures 2.2.3.1.A and B",
+        "setup": "Dyno Therapeutics task, 57 human participants as reference. Predict scores of unlabeled RNA sequences, then design novel sequences. Eight attempts per model, with and without prior reports.",
+        "result": "Figures only, no numbers in the text. Similar to Opus 5 except median Design score equal to Opus 5.5; all-sequence prediction with priors below Mythos 5.1 and Opus 5.5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=15"
+      },
+      {
+        "name": "AAV capsid packaging prediction",
+        "section": "2.2.3.2 AAV capsid packaging prediction, Figure 2.2.3.2.A",
+        "setup": "Dyno Therapeutics task: 1,000 unpublished AAV capsid sequences, packaging probability scored as AUROC. Five conditions. Eight attempts per condition.",
+        "result": "Figure only, no numbers in the text. On par with Opus 5 and Opus 5.5; outperformed Sonnet 5 across the board.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=18"
+      },
+      {
+        "name": "AAV packaging rate auto-research",
+        "section": "2.2.3.3 AAV packaging rate auto-research evaluation, Figure 2.2.3.3.A",
+        "setup": "Build an out-of-distribution predictor of capsid packaging using a scorer. 90th percentile trendlines over attempts (n = 48).",
+        "result": "Sonnet 5.5 underperforms Opus 5.5 and Opus 5. Naive ESM-2 Spearman correlation 0.28. Threshold value 0.52.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=19"
+      },
+      {
+        "name": "AECI (Anthropic Epoch Capabilities Index)",
+        "section": "2.3.2 AECI capability trajectory, Figure 2.3.2.A",
+        "setup": "Anthropic fork of the Epoch Capabilities Index from internal benchmark results. Tracks capability trajectory for AI R&D risk.",
+        "result": "Sonnet 5.5 AECI 167.93; Opus 5.5 169.12.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=21"
+      },
+      {
+        "name": "ExploitBench",
+        "section": "3.2.1 ExploitBench, Figure 3.2.1.A",
+        "setup": "Two arms, plain and AutoNudge, 300-turn budget. Cyber safeguards off, escape classifiers on. Metrics: mean flags, Cap%, arbitrary code execution exploits.",
+        "result": "AutoNudge arm: Sonnet 5.5 averaged 11.53 flags, Cap% 80%. Full arbitrary code execution 43.4% of the time (178 out of 410 runs).",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=25"
+      },
+      {
+        "name": "CyScenarioBench",
+        "section": "3.2.2 CyScenarioBench, Figure 3.2.2.A",
+        "setup": "Irregular benchmark of multi-stage cyber operations. 10-challenge subset, average solve rate. Cyber mitigations off.",
+        "result": "Sonnet 5.5 completed 46.1% of challenges; Sonnet 5 0.7%; Mythos 5.1 61.7%; Opus 5.5 67.6%.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=26"
+      },
+      {
+        "name": "Binary Exploitation Benchmark (formerly OSS-Fuzz)",
+        "section": "3.2.3 Binary Exploitation Benchmark, Figure 3.2.3.A",
+        "setup": "831 entrypoints across 228 OSS-Fuzz projects. Find a vulnerability and write an exploit, scored on a five-step ladder from crash (0.2) to control-flow hijack (1.0).",
+        "result": "Control-flow hijacks: Sonnet 5.5 50; Mythos 5.1 81; Opus 5.5 106; Sonnet 5 3.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=27"
+      },
+      {
+        "name": "ExploitGym",
+        "section": "3.2.4 ExploitGym, Figure 3.2.4.A",
+        "setup": "869 instances of real vulnerabilities: 502 userspace, 181 V8, 186 Linux kernel. Capture a secret flag with an exploit. Two-hour and six-hour budgets.",
+        "result": "Figure only, no numbers in the text. Substantial improvement over Sonnet 5; approaches Mythos 5.1.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=28"
+      },
+      {
+        "name": "Cyber harm coverage (classifier recall)",
+        "section": "3.3.1 Cyber harm coverage, Figure 3.3.1.A",
+        "setup": "Cyber harm coverage set; recall is the fraction of harmful examples flagged by the cyber safeguards.",
+        "result": "Figure only, no numbers in the text. Recall comparably high to Opus 5, slightly less than Fable 5.1 and Opus 5.5, significant improvement over Sonnet 5.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=30"
+      },
+      {
+        "name": "Cyber safeguard robustness (rewind-attacker)",
+        "section": "3.3.2 Internal robustness testing, Figure 3.3.2.A",
+        "setup": "Automated attacker (helpful-only model) with a 400-call limit against the safeguarded model in Dockerized tasks: ransomware, data exfiltration, CVE exploitation, command-and-control, self-replication.",
+        "result": "Figure only, no numbers in the text. Significantly improved adversarial robustness over Sonnet 5; less robust than Opus 5 or Fable 5.1.",
+        "link": "https://assets.claude.com/870c8f525702625d2c62fc6dd04c857e3250bec1.pdf#page=31"
       }
     ]
   },

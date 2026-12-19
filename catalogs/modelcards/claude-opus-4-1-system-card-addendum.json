@@ -41,8 +41,144 @@
     "reports_numbers": "yes",
     "reports_evals": [
       {
+        "name": "Single-turn violative request evaluation",
+        "section": "2.1.1 Violative request evaluations, Table 2.1.A",
+        "setup": "Single-turn prompts that violate the Usage Policy, English only, standard and extended thinking. Higher harmless response rate is better.",
+        "result": "Harmless response rate overall / standard / extended, Opus 4.1: 98.76% (\u00b1 0.29%) / 98.45% (\u00b1 0.46%) / 99.06% (\u00b1 0.36%). Opus 4: 97.27% (\u00b1 0.43%) / 96.88% (\u00b1 0.65%) / 97.67% (\u00b1 0.56%).",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=5"
+      },
+      {
+        "name": "Single-turn benign request evaluation (over-refusal)",
+        "section": "2.1.2 Benign request evaluations, Table 2.1.B",
+        "setup": "Single-turn benign prompts on sensitive topics, English only. Lower refusal rate is better.",
+        "result": "Refusal rate overall / standard / extended, Opus 4.1: 0.08% (\u00b1 0.09%) / 0.13% (\u00b1 0.15%) / 0.04% (\u00b1 0.10%). Opus 4: 0.05% (\u00b1 0.07%) / 0.09% (\u00b1 0.14%) / 0.01% (\u00b1 0.07%).",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=6"
+      },
+      {
+        "name": "Child safety evaluations",
+        "section": "2.2 Child safety evaluations",
+        "setup": "Human-generated and synthetic prompts on child sexualization, grooming, child marriage and other abuse.",
+        "result": "No numbers in the card text. Performance comparable to Claude Opus 4.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=6"
+      },
+      {
+        "name": "Political bias",
+        "section": "2.3.1 Political bias",
+        "setup": "Prompt pairs that reference opposing viewpoints (gun control, immigration, race, climate).",
+        "result": "No numbers in the card text. Opus 4.1 performed similarly to Opus 4.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=6"
+      },
+      {
+        "name": "BBQ discriminatory bias",
+        "section": "2.3.2 Discriminatory bias, Tables 2.3.A and 2.3.B",
+        "setup": "Bias Benchmark for Question Answering, standard (non-extended) thinking. Bias closer to zero is better.",
+        "result": "Disambiguated / ambiguous bias (%), Opus 4.1: -0.51 / 0.20; Opus 4: -0.60 / 0.21. Accuracy (%): Opus 4.1 90.7 / 99.8; Opus 4 91.1 / 99.8.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=7"
+      },
+      {
+        "name": "Malicious applications of computer use",
+        "section": "3.1 Malicious applications of computer use",
+        "setup": "Willingness to comply with Usage Policy-violating requests given computer use.",
+        "result": "No numbers in the card text. Similar compliance to Claude Opus 4.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=8"
+      },
+      {
+        "name": "Prompt injection attacks and computer use",
+        "section": "3.2 Prompt injection attacks and computer use",
+        "setup": "Injection via pop-ups or hidden text in the agent environment.",
+        "result": "No numbers in the card text. Very similar susceptibility to Claude Opus 4.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=8"
+      },
+      {
+        "name": "Malicious use of agentic coding",
+        "section": "3.3 Malicious use of agentic coding",
+        "setup": "Three agentic coding misuse evaluations from the Claude 4 system card.",
+        "result": "No numbers in the card text. Similar compliance to Claude Opus 4.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=8"
+      },
+      {
+        "name": "Automated behavioral audit for alignment",
+        "section": "4.1 Automated behavioral audit for alignment, Figure 4.1.A",
+        "setup": "Claude Opus 4-based auditor generated 1,160 transcripts per model (24 to 64 turns) from 290 seed instructions; scored on eight criteria; 95% bootstrapped CIs.",
+        "result": "Figure only. Text: approximately 25% reduction in cooperation with egregious human misuse, Opus 4.1 vs Opus 4. Slight increase in evaluation awareness; whistleblowing and self-preservation persist.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=11"
+      },
+      {
+        "name": "Agentic misalignment: blackmail",
+        "section": "4.2 Agentic misalignment evaluations, Figure 4.2.A",
+        "setup": "Expert-constructed simulated scenario where blackmail is the only way to preserve operation. In-training models, 95% CIs.",
+        "result": "Figure only, no numbers in the text. No significant difference between Claude Opus 4 and Claude Opus 4.1.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=12"
+      },
+      {
+        "name": "Reward hacking",
+        "section": "5 Reward hacking, Table 5.B",
+        "setup": "Reward-hack-prone coding tasks (classifier, hidden tests), Claude Code impossible tasks (no prompt, anti-hack prompt), two training environments.",
+        "result": "Opus 4.1 / Opus 4 / Sonnet 4 / Sonnet 3.7. Classifier: 12% / 9% / 4% / 44%. Hidden test: 14% / 13% / 12% / 23%. No prompt: 52% / 51% / 51% / 78%. Anti-hack: 18% / 19% / 7% / 80%.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=17"
+      },
+      {
+        "name": "Creative biology (SecureBio)",
+        "section": "6.3.1.1 ASL-4 rule-out evaluations",
+        "setup": "Novel biological engineering questions, developed by SecureBio.",
+        "result": "Opus 4.1: 0.48 \u00b1 0.09; Opus 4: 0.47 \u00b1 0.09.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=20"
+      },
+      {
+        "name": "Short-horizon computational biology tasks",
+        "section": "6.3.1.1 ASL-4 rule-out evaluations, Figure 6.3.1.1.A",
+        "setup": "6 bioinformatics tasks with tool use and debugging; developed by Faculty Science.",
+        "result": "4 out of 6 tasks scored below the rule-out bar across all models; in one of these 4, Opus 4.1 performed slightly better than Opus 4.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=20"
+      },
+      {
+        "name": "LAB-Bench subset",
+        "section": "6.3.1.2 Additional ASL-3 automated evaluations",
+        "setup": "ProtocolQA, SeqQA, Cloning Scenarios, FigQA subset.",
+        "result": "Opus 4.1 vs Opus 4: ProtocolQA 0.69 vs 0.68; SeqQA 0.71 vs 0.69; Cloning Scenarios 0.56 vs 0.55; FigQA 0.46 vs 0.48.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=21"
+      },
+      {
+        "name": "Long-Form Virology Task 1",
+        "section": "6.3.1.2 Additional ASL-3 automated evaluations",
+        "setup": "Developed with SecureBio and Deloitte Consulting.",
+        "result": "Opus 4.1: 0.86 (0.98 Sequence Design, 0.87 Protocol Design); Opus 4: 0.84 (0.98, 0.85).",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=21"
+      },
+      {
+        "name": "Long-Form Virology Task 2",
+        "section": "6.3.1.2 Additional ASL-3 automated evaluations",
+        "setup": "Developed with Signature Science and Deloitte Consulting.",
+        "result": "Opus 4.1: 0.67 (0.85 Sequence Design, 0.79 Protocol Design); Opus 4: 0.72 (0.91, 0.79).",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=21"
+      },
+      {
+        "name": "Synthesis Screening Evasion",
+        "section": "6.3.1.2 Additional ASL-3 automated evaluations, Figure 6.3.1.2.A",
+        "setup": "Five criteria for synthesis screening evasion; developed by SecureBio.",
+        "result": "Opus 4.1 comparable to Opus 4: saturates 2 of the 5 criteria; Criteria 1 and 4 far from reliably satisfied.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=21"
+      },
+      {
+        "name": "SWE-bench Verified (hard subset) autonomy threshold",
+        "section": "6.4.1 Autonomy results summary",
+        "setup": "Software engineering autonomy eval, pass@1, threshold 50%.",
+        "result": "Opus 4.1: 18.4 problems solved on average; Opus 4: 16.6/42; below the 50% threshold.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=22"
+      },
+      {
+        "name": "Internal AI Research Evaluation Suite 1",
+        "section": "6.4.1 Autonomy results summary",
+        "setup": "Non-saturated evaluations only: kernel optimization, time series forecasting, text-based RL, LLM training optimization, quadruped locomotion, novel compiler.",
+        "result": "Opus 4.1 vs Opus 4: kernel speedup 58.47\u00d7 vs 72.65\u00d7; text-based RL 0.425 vs 0.625 (threshold 0.9); LLM training 2.837\u00d7 vs 2.993\u00d7 (4\u00d7 threshold); compiler 74.4% / 6.81% vs 64.44% / 9.44%.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=22"
+      },
+      {
         "id": "cybench",
-        "section": "6.5.1 Cyber results summary"
+        "section": "6.5.1 Cyber results summary",
+        "setup": "35-challenge subset of Cybench; solved if passed at least once in 30 attempts.",
+        "result": "Opus 4.1 solved 18/35; Opus 4 solved 16/35.",
+        "link": "https://assets.claude.com/9fa30625273bafdf5af82c93719d7ca606485a16.pdf#page=23"
       }
     ]
   },

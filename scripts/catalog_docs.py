@@ -132,7 +132,7 @@ def kinds_section(spec):
 
 def section(name, spec):
     fields = [(key, rule["type"] + (": " + ", ".join(rule["values"]) if "values" in rule else ""),
-               "required" if rule.get("required") else "optional", rule["doc"]) for key, rule in spec["fields"].items()]
+               "required" if rule.get("required") else "optional", rule["doc"].replace("|", "\\|")) for key, rule in spec["fields"].items()]
     sources = [(s["id"], s["kind"], s.get("note") or ", ".join(s.get("search") or s.get("query") or [s.get("repo", "")]) , s["review"])
                for s in spec["sources"]]
     labels = ", ".join(spec["extra_links"]) or "none"

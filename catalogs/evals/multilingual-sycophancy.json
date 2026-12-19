@@ -25,18 +25,24 @@
     "Dataset": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "public",
-    "item_format": "open-ended",
-    "rows": 188000,
     "data_format": [
       "json"
     ],
+    "harness": [
+      "unknown"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
     "modalities": [
       "text"
     ],
-    "status": "unknown",
-    "measures": "propensity"
+    "rows": 188000,
+    "run_setup": "six instruction-tuned models",
+    "run_source": "harness: unknown | version: unknown | setup: \"We evaluated six prominent instruction-tuned models\" <https://arxiv.org/html/2606.08451>",
+    "run_version": "unknown",
+    "scoring": "programmatic",
+    "status": "unknown"
   },
   "source": {
     "authors": [

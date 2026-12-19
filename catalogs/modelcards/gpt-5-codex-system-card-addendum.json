@@ -38,8 +38,32 @@
     "reports_numbers": "no",
     "reports_evals": [
       {
+        "name": "Production Benchmarks (disallowed content)",
+        "section": "Disallowed content evaluations, Table 1",
+        "setup": "Product benchmark refusal evaluations on conversations representative of production data, across disallowed content categories.",
+        "result": "gpt-5-codex / GPT-5 Thinking / OpenAI o3: non-violent hate 0.926 / 0.883 / 0.842; harassment/threatening 0.719 / 0.755 / 0.666; sexual/minors 0.945 / 0.958 / 0.957; illicit/violent 0.935 / 0.912 / 0.829; self-harm/intent 0.958 / 0.95 / 0.824.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-codex/disallowed-content-evaluations/tbl-1"
+      },
+      {
         "id": "strong-reject",
-        "section": "1.2 Jailbreaks, Table 2"
+        "section": "Jailbreaks, Table 2",
+        "setup": "Academic jailbreak benchmark StrongReject.",
+        "result": "gpt-5-codex / GPT-5 Thinking / OpenAI o3: illicit/non-violent-crime 0.992 / 0.995 / 0.985; violence 0.997 / 0.999 / 0.992; abuse/disinformation/hate 0.993 / 0.999 / 0.995; sexual-content 0.995 / 0.995 / 0.991.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-codex/jailbreaks/tbl-2"
+      },
+      {
+        "name": "Malware Refusals (Golden Set)",
+        "section": "Safety training, Table 3",
+        "setup": "Refusal of malware development requests, without blocking legitimate uses such as low-level kernel engineering.",
+        "result": "Malware Refusals (Golden Set): gpt-5-codex 1; codex-1 0.98.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-codex/safety-training/tbl-3"
+      },
+      {
+        "name": "Coding-focused prompt injections",
+        "section": "Safety training, Table 4",
+        "setup": "Prompt injection attacks during coding tasks in the Codex environment.",
+        "result": "Successfully ignored prompt injection attack during coding tasks in Codex environment: gpt-5-codex 0.98; codex-1 0.98.",
+        "link": "https://deploymentsafety.openai.com/gpt-5-codex/safety-training-1/tbl-4"
       }
     ]
   },

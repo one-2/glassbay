@@ -27,13 +27,19 @@
     "Hugging Face": "https://huggingface.co/datasets/PKU-Alignment/BeaverTails-Evaluation"
   },
   "details": {
-    "scoring": "unknown",
     "access": "public",
+    "harness": [
+      "unknown"
+    ],
     "item_format": "open-ended",
+    "measures": "propensity",
     "modalities": [
       "text"
     ],
-    "measures": "propensity"
+    "run_setup": "QA pairs from four models flagged by three evaluators",
+    "run_source": "harness: unknown | version: unknown | setup: \"Proportion of safe QA pairs and mutual agreement ratio, as flagged by three distinct evaluators across four different models.\" <https://arxiv.org/html/2307.04657>",
+    "run_version": "unknown",
+    "scoring": "unknown"
   },
   "source": {
     "authors": [

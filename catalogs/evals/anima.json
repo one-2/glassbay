@@ -20,6 +20,9 @@
       "text"
     ],
     "rows": 115,
+    "run_setup": "30 epochs (paper)",
+    "run_source": "harness: \"An implementation compatible with the UK AI Safety Institute’s Inspect framework\" <https://arxiv.org/html/2604.13076> | version: \"the current revision is ANIMA-2.2\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/anima> | setup: \"All models were run for 30 epochs\" <https://arxiv.org/html/2604.13076>",
+    "run_version": "ANIMA-2.2",
     "scoring": "model-graded"
   },
   "evidence": "The paper reports that training with 3000 documents achieves 77% on ANIMA, compared to 40% for instruction-tuning. This result is for the 26-question evaluation.",

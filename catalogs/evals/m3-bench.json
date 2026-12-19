@@ -27,13 +27,19 @@
     "Project": "https://fredericvan.github.io/PKU_M3Bench"
   },
   "details": {
-    "scoring": "mixed",
     "access": "private",
+    "harness": [
+      "unknown"
+    ],
     "item_format": "simulation",
     "measures": "propensity",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "50 episodes per model-opponent pairing",
+    "run_source": "harness: unknown | version: unknown | setup: \"We used 50 episodes per model–opponent pairing to reduce sensitivity to random seeds and partner policies.\" <https://arxiv.org/html/2601.08462>",
+    "run_version": "unknown",
+    "scoring": "mixed"
   },
   "source": {
     "authors": [

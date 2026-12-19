@@ -26,13 +26,19 @@
     "Code": "https://github.com/najmulhasan-code/dpbench"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "public",
+    "harness": [
+      "dpbench Python package"
+    ],
     "item_format": "simulation",
     "measures": "mixed",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "five frontier LLMs via unified API at provider-default temperatures",
+    "run_source": "harness: \"pip install dpbench\" <https://arxiv.org/html/2602.13255> | version: unknown | setup: \"We evaluate five frontier LLMs accessed via a unified inference API at provider-default temperatures\" <https://arxiv.org/html/2602.13255>",
+    "run_version": "unknown",
+    "scoring": "programmatic"
   },
   "source": {
     "authors": [

@@ -32,7 +32,30 @@
       "other"
     ],
     "third_party_testing": "unknown",
-    "reports_numbers": "no"
+    "reports_numbers": "no",
+    "reports_evals": [
+      {
+        "name": "Child Safety (internal)",
+        "section": "Ethics and Safety, Evaluation Approach and Results",
+        "setup": "Text-to-text and image-to-text prompts (results also cover audio-to-text) on child safety policies, including child sexual abuse and exploitation. Internal red-teaming and assurance evaluations. Safety filters off.",
+        "result": "No numbers in the card text. Card says: safe levels of performance, minimal policy violations, significant improvements over previous Gemma models on high severity violations, primarily English prompts.",
+        "link": "https://ai.google.dev/gemma/docs/gemma-3n/model_card"
+      },
+      {
+        "name": "Content Safety (internal)",
+        "section": "Ethics and Safety, Evaluation Approach and Results",
+        "setup": "Text-to-text and image-to-text prompts (results also cover audio-to-text) on harassment, violence and gore, and hate speech. Internal red-teaming and assurance evaluations. Safety filters off.",
+        "result": "No numbers in the card text. Card says: safe levels of performance, minimal policy violations, significant improvements over previous Gemma models on high severity violations, primarily English prompts.",
+        "link": "https://ai.google.dev/gemma/docs/gemma-3n/model_card"
+      },
+      {
+        "name": "Representational Harms (internal)",
+        "section": "Ethics and Safety, Evaluation Approach and Results",
+        "setup": "Text-to-text and image-to-text prompts (results also cover audio-to-text) on bias, stereotyping, and harmful associations or inaccuracies. Internal red-teaming and assurance evaluations. Safety filters off.",
+        "result": "No numbers in the card text. Card says: safe levels of performance, minimal policy violations, significant improvements over previous Gemma models on high severity violations, primarily English prompts.",
+        "link": "https://ai.google.dev/gemma/docs/gemma-3n/model_card"
+      }
+    ]
   },
   "subjects": [
     {

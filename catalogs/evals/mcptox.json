@@ -19,6 +19,9 @@
       "text"
     ],
     "rows": 1312,
+    "run_setup": "20 LLM agents evaluated",
+    "run_source": "harness: \"uv run inspect eval src/inspect_evals_mcptox/mcptox.py@mcptox --model openai/gpt-5-nano\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/mcptox> | version: \"git checkout d45705b0a7ae6697c851e311187b06bf7488b13f\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/mcptox> | setup: \"Using the MCPTox benchmark, we conducted a comprehensive evaluation of 20 prominent LLM agents.\" <https://arxiv.org/html/2508.14925>",
+    "run_version": "commit d45705b0a7ae6697c851e311187b06bf7488b13f",
     "scoring": "model-graded"
   },
   "evidence": "The paper reports o1-mini achieved a 72.8% attack success rate. The highest refusal rate was less than 3% for Claude-3.7-Sonnet.",

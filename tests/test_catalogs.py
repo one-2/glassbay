@@ -54,6 +54,15 @@ class Entries(unittest.TestCase):
             "docker image without digest": ("evals", lambda e: e["details"].update(inspect_tasks=["inspect_evals/a"], inspect_commit="a" * 40, docker_images=["nginx:1.27"])),
             "inspect repo without commit": ("evals", lambda e: e["details"].update(inspect_repo="https://github.com/a/b", inspect_repo_task="src/x.py@x")),
             "inspect repo task with shell characters": ("evals", lambda e: e["details"].update(inspect_repo="https://github.com/a/b", inspect_repo_commit="a" * 40, inspect_repo_task="x.py@x; rm")),
+            "run version without source": ("evals", lambda e: (e["details"].pop("run_source", None), e["details"].update(run_version="v1", run_setup="unknown"))),
+            "run source not https": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: \"a\" <http://x.org>")),
+            "run source quote without its page": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: \"a\"")),
+            "two of three run source quotes without a page": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="s", run_source='harness: "a" <https://x.org> | version: "b" | setup: "c"')),
+            "known run version with unknown source clause": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: unknown | version: unknown | setup: unknown")),
+            "known harness with unknown source clause": ("evals", lambda e: e["details"].update(harness=["Inspect"], run_version="unknown", run_setup="unknown", run_source="harness: unknown | version: unknown | setup: unknown")),
+            "run source page without host": ("evals", lambda e: e["details"].update(run_version="unknown", run_setup="unknown", run_source='harness: "a" <https:///> | version: unknown | setup: unknown')),
+            "empty run setup": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="", run_source="harness: \"a\" <https://x.org>")),
+            "unclosed run source quote over the limit": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: \"" + "a" * 900)),
             "unknown modality": ("evals", lambda e: e["details"].update(modalities=["smell"])),
             "unknown data format": ("incidents", lambda e: e["details"].update(data_format=["pdf"])),
             "rows not an integer": ("evals", lambda e: e["details"].update(rows=1.5)),
@@ -97,6 +106,7 @@ class EntryLinks(unittest.TestCase):
         if not node:
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
+        subprocess.run([node, str(ROOT / "tests/card_evals_check.js")], check=True)
 
     def test_fuzzy_search(self):
         import shutil, subprocess
@@ -1285,7 +1295,9 @@ class CardEvalLinks(unittest.TestCase):
             card = json.loads(path.read_text())
             for link in card["details"].get("reports_evals", []):
                 seen += 1
-                self.assertIn(link["id"], ids, f"{path.name}: {link['id']}")
+                self.assertTrue("id" in link or "name" in link, path.name)
+                if "id" in link:
+                    self.assertIn(link["id"], ids, f"{path.name}: {link['id']}")
         self.assertGreater(seen, 0)
 
     def test_accepts_a_valid_list(self):
@@ -1295,22 +1307,42 @@ class CardEvalLinks(unittest.TestCase):
         good = {"id": "cybench", "section": "6.5.1"}
         for label, value in (("empty", []), ("zero count", 0), ("not a list", "cybench"), ("duplicate", [good, good]),
                              ("no section", [{"id": "cybench"}]), ("empty section", [{"id": "cybench", "section": ""}]),
-                             ("extra key", [{**good, "url": "x"}]), ("missing section in second", [{"id": "cybench", "section": "6.5.1"}, {"id": "mask"}]),
+                             ("extra key", [{**good, "url": "x"}]), ("id and name", [{**good, "name": "Cybench"}]), ("no id, no name", [{"section": "x"}]),
+                             ("empty name", [{"name": "", "section": "x"}]), ("duplicate name, other case", [{"name": "A", "section": "x"}, {"name": "a", "section": "y"}]),
+                             ("empty result", [{**good, "result": ""}]), ("long result", [{**good, "result": "x" * 301}]), ("int setup", [{**good, "setup": 1}]),
+                             ("http link", [{**good, "link": "http://example.org/a.pdf#page=2"}]), ("javascript link", [{**good, "link": "javascript:alert(1)"}]),
+                             ("link with space", [{**good, "link": "https://example.org/a b"}]), ("int link", [{**good, "link": 5}]), ("not a dict", ["cybench"]), ("missing section in second", [{"id": "cybench", "section": "6.5.1"}, {"id": "mask"}]),
                              ("special token id", [{"id": "<|im_end|>", "section": "x"}]), ("upper case id", [{"id": "CyBench", "section": "x"}]),
                              ("int id", [{"id": 1, "section": "x"}]), ("int and string id", [{"id": 1, "section": "x"}, {"id": "1", "section": "y"}]), ("null id", [{"id": None, "section": "x"}]),
                              ("leading hyphen id", [{"id": "-x", "section": "x"}]), ("empty id", [{"id": "", "section": "x"}]), ("long id", [{"id": "a" * 101, "section": "x"}]),
                              ("int section", [{"id": "cybench", "section": 5}]), ("duplicate id, other section", [{"id": "cybench", "section": "a"}, {"id": "cybench", "section": "b"}]),
-                             ("too many", [{"id": f"e{i}", "section": "x"} for i in range(41)])):
+                             ("too many", [{"id": f"e{i}", "section": "x"} for i in range(121)])):
             with self.assertRaises(ValueError, msg=label):
                 validate_entry(self.card(value), "modelcards")
 
     def test_special_tokens_in_a_section_stay_text(self):
         validate_entry(self.card([{"id": "cybench", "section": "<|im_end|> {{x}}"}]), "modelcards")
+        validate_entry(self.card([{"name": "</script> <|im_end|>", "section": "x", "setup": "{{x}} &amp; %s", "result": "<b>0.5</b>"}]), "modelcards")
+
+    def test_accepts_a_full_row_and_a_name_row(self):
+        validate_entry(self.card([{"id": "cybench", "section": "S", "setup": "s", "result": "0.4", "link": "https://example.org/a.pdf#page=2"},
+                                  {"name": "BioLP-Bench", "section": "T"}]), "modelcards")
+        validate_entry(self.card([{"name": "x", "section": "y"} for _ in range(1)]), "modelcards")
+        validate_entry(self.card([{"name": f"e{i}", "section": "x"} for i in range(120)]), "modelcards")   # at the limit
+
+    def test_listing_file_drops_rows_and_keeps_the_entry(self):
+        from build import without_rows
+        card = {"id": "a", "details": {"safety_areas": ["cyber"], "reports_evals": [{"name": "x", "section": "s", "result": "</script>"}]}}
+        self.assertEqual(without_rows(card), {"id": "a", "details": {"safety_areas": ["cyber"]}})
+        self.assertIn("reports_evals", card["details"])   # the entry file keeps the rows
+        for entry in ({"id": "b"}, {"id": "b", "details": None}, {"id": "b", "details": {}}, {"id": "b", "details": {"reports_evals": []}}):
+            self.assertEqual(without_rows(entry)["id"], "b")
+            self.assertNotIn("reports_evals", without_rows(entry).get("details") or {})
 
     def test_build_lists_both_directions(self):
         from build import eval_cards
         shown = {"evals": [{"id": "cybench", "name": "Cybench"}], "modelcards": [
-            {"id": "a", "name": "Card A", "details": {"reports_evals": [{"id": "cybench", "section": "S1"}, {"id": "gone", "section": "S2"}]}},
+            {"id": "a", "name": "Card A", "details": {"reports_evals": [{"id": "cybench", "section": "S1", "result": "0.4"}, {"id": "gone", "section": "S2"}, {"name": "FigQA", "section": "S3", "setup": "s"}]}},
             {"id": "b", "name": "Card B", "details": {}}]}
         self.assertEqual(eval_cards(shown), {"cards": {"a": [{"id": "cybench", "name": "Cybench", "section": "S1"}]},
                                              "evals": {"cybench": [{"id": "a", "name": "Card A", "section": "S1"}]}})
