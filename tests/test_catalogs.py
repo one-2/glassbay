@@ -549,11 +549,11 @@ class Vendor(unittest.TestCase):
             self.assertFalse(src.startswith(("http:", "https:", "//")), src)
 
     def test_results_page_documents_the_export(self):
-        """GB 320: the page links the three files and states what the data holds, how we got it and how reliable it is."""
+        """GB 320: the page links the three files and states what the data holds, the method and the reliability."""
         page = (ROOT / "results.html").read_text()
         for ext in ("csv", "json", "parquet"):
             self.assertIn(f'href="data/export/glassbay-results.{ext}" download', page)
-        for heading in ("Download", "What the data contains", "How we got it", "How reliable it is"):
+        for heading in ("Download", "What the data contains", "Method", "Reliability"):
             self.assertIn(f">{heading}</h2>", page)
         self.assertIn("issues/52", page)  # the parser warning stays
         self.assertNotIn("<script", page)
@@ -634,7 +634,7 @@ class SiteCatalogues(unittest.TestCase):
             self.assertNotIn("{{", index)
             self.assertNotIn("Not built yet.", index)
             self.assertNotIn('id="plans"', index)
-            for slug, label in (("testbeds.html", "Testbeds"), ("defences.html", "Defences and probes"),
+            for slug, label in (("testbeds.html", "Testbeds"), ("defences.html", "Defences"),
                                 ("datasources.html", "Data sources"), ("meta.html", "Meta-analysis")):
                 self.assertIn(f'<h3 class="label"><a href="{slug}">{label}</a></h3>', index)
             meta_col = index.split('<h3 class="label"><a href="meta.html">Meta-analysis</a></h3>')[1].split('</div>\n      </div>')[0]
@@ -827,7 +827,7 @@ class SharedHeader(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
-            pages = sorted((Path(folder) / "_site").glob("*.html"))
+            pages = sorted(p for p in (Path(folder) / "_site").glob("*.html") if p.name not in build.REDIRECTS)  # GB 343: stubs carry no header
             self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) + tuple(build.labs.pages(build.entries())) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
@@ -858,21 +858,21 @@ class SharedHeader(unittest.TestCase):
             self.assertIn(f'href="{cat}"', full)
         for page in build.PAGE_OF.values():
             self.assertIn(f'href="{page}"', full)
-        self.assertEqual(full.count('class="menu-btn"'), 4)
-        self.assertEqual(full.count('class="menu-list"'), 4)
+        self.assertEqual(full.count('class="menu-btn"'), 5)
+        self.assertEqual(full.count('class="menu-list"'), 5)
         self.assertIn('href="about.html">About</a>', full)
         self.assertNotIn('whatsnew.html', full)
-        # GB 219: Safety map and Multi-agent research sit in the Meta-analysis menu.
+        # GB 219: Gap analysis and Multi-agent research sit in the Meta-analysis menu.
         meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
         self.assertIsNotNone(meta)
         self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
-        for sub in ("map.html", "multiagent.html", "taxonomies.html", "results.html"):  # GB 194: Results is in the Meta-analysis menu
+        for sub in ("map.html", "multiagent.html", "taxonomies.html"):
             self.assertIn(f'href="{sub}"', meta[0])
         # Zero catalogues: empty submenus drop their toggle/list, category links stay, div tags balance.
         none = build.render_header({c: [] for c in build.PAGE_OF})
         for cat in build.CATEGORY_PAGES:
             self.assertIn(f'href="{cat}"', none)
-        self.assertEqual(none.count('class="menu-btn"'), 1)  # only Meta-analysis keeps map + multiagent
+        self.assertEqual(none.count('class="menu-btn"'), 2)  # Meta-analysis keeps map + multiagent, About keeps Data export
         self.assertIn("map.html", none)
         self.assertEqual(full.count("<div"), full.count("</div>"))
         self.assertEqual(none.count("<div"), none.count("</div>"))
@@ -881,7 +881,7 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("{{", full)
 
     def test_category_pages_and_edge_inputs(self):
-        """GB 243, GB 311: 4 category summary pages match the Safety map layout and handle empty, zero-count, malformed and special-token inputs."""
+        """GB 243, GB 311: 4 category summary pages match the Gap analysis layout and handle empty, zero-count, malformed and special-token inputs."""
         import build
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -1005,7 +1005,7 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(index.count('class="results-link"'), 1)
         self.assertNotIn("noindex", (ROOT / "results.html").read_text())  # GB 194: Results is shown again, from the menu only
         self.assertIn("prefers-reduced-motion", index)
-        self.assertIn('header nav .menu-list a', index)
+        self.assertIn('header nav .menu:not(.about) .menu-list a', index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
 
     def test_home_polish_gb309(self):
@@ -1069,6 +1069,24 @@ class SharedHeader(unittest.TestCase):
         if not node:
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/theme_check.js")], check=True, cwd=ROOT)
+
+
+class RedirectsGB343(unittest.TestCase):
+    """GB 343: the three deleted pages redirect to the Evaluations page. The stubs stay out of the sitemap."""
+
+    def test_stubs_redirect_and_are_not_in_the_sitemap(self):
+        import build
+        with tempfile.TemporaryDirectory() as folder:
+            build.build(Path(folder) / "_site")
+            for old, new in build.REDIRECTS.items():
+                text = (Path(folder) / "_site" / old).read_text()
+                self.assertIn(f'url={new}"', text, old)
+                self.assertLess(len(text), 400, old)  # 2% rule: a stub stays tiny
+                self.assertNotIn(old, (Path(folder) / "_site" / "sitemap.xml").read_text())
+                self.assertTrue((Path(folder) / "_site" / new).exists())
+        self.assertNotIn("Contribute", (ROOT / "header.html").read_text())  # moved to the footer
+        self.assertIn("Contribute", (ROOT / "footer.html").read_text())
+        self.assertIn('href="results.html">Data export</a>', (ROOT / "footer.html").read_text())
 
 
 if __name__ == "__main__":
@@ -1520,9 +1538,10 @@ class MetaLinksGB318(unittest.TestCase):
         self.assertIn('&lt;|im_end|&gt; &amp;amp; "q" &amp; Co', text)
 
     def test_each_meta_page_opens_with_the_link_it_draws(self):
-        for name in ("multiagent.html", "lineage.html", "results.html", "evals-field.html"):
+        for name in ("multiagent.html",):
             self.assertIn("Links ", (ROOT / name).read_text().split("<h1>")[1].split("</p>")[0], name)
         import build
         for _, page, _, summary in build.CATEGORY_PAGES["meta.html"][2]:
             if page != "taxonomies.html":
                 self.assertTrue(summary.startswith("Links "), page)
+

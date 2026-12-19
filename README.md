@@ -14,7 +14,7 @@ Nine catalogues for AI safety research. Each has a page on the site. The [home p
 | [Model cards](https://www.stelliott.online/glassbay/modelcards.html) | `modelcards` | Model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 | [Model organisms](https://www.stelliott.online/glassbay/modelorgs.html) | `modelorgs` | Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo. |
 
-The [safety map](https://www.stelliott.online/glassbay/map.html) starts from the risk categories (Evals kinds, grouped by MIT AI Risk Repository subdomain) and lists the linked entries from the other catalogues. `scripts/safety_map.py` derives the links from existing fields and marks inferred links.
+The [gap analysis](https://www.stelliott.online/glassbay/map.html) starts from the risk categories (Evals kinds, grouped by MIT AI Risk Repository subdomain) and lists the linked entries from the other catalogues. `scripts/safety_map.py` derives the links from existing fields and marks inferred links.
 
 The [Model Organism Zoo](https://modelorganismzoo.com/) is the source of the `modelorgs` catalogue. The other catalogues started there and moved here on 2026-12-14.
 

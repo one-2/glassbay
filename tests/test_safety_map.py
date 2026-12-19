@@ -1,4 +1,4 @@
-"""GB 162: the safety map links risk categories to entries, and marks every inferred link."""
+"""GB 162: the gap analysis links risk categories to entries, and marks every inferred link."""
 import json
 import sys
 import tempfile

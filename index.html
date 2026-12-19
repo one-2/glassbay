@@ -83,7 +83,7 @@
           </ol>
         </div>
         <div>
-          <h3 class="label"><a href="defences.html">Defences and probes</a></h3>
+          <h3 class="label"><a href="defences.html">Defences</a></h3>
           <ol>
             <li><div><a href="guardrails.html"><span aria-hidden="true">🛡️</span> Guardrails</a><p class="metrics"><span data-count="guardrails">–</span> entries<span data-cand="guardrails"></span></p><p class="summary">Models and rule sets that flag unsafe inputs, outputs or agent actions.</p></div></li>
             <li><div><a href="mitigations.html"><span aria-hidden="true">🚧</span> Mitigations</a><p class="metrics"><span data-count="mitigations">–</span> entries<span data-cand="mitigations"></span></p><p class="summary">Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.</p></div></li>
@@ -100,11 +100,8 @@
         <div>
           <h3 class="label"><a href="meta.html">Meta-analysis</a></h3>
           <ol>
-            <li><div><a href="map.html"><span aria-hidden="true">🧭</span> Safety map</a><p class="summary">Links each risk category of the MIT AI Risk Repository to the evaluations, guardrails, mitigations, datasets and taxonomies that address it.</p></div></li>
+            <li><div><a href="map.html"><span aria-hidden="true">🧭</span> Gap analysis</a><p class="summary">Links each risk category of the MIT AI Risk Repository to the evaluations, guardrails, mitigations, datasets and taxonomies that address it.</p></div></li>
             <li><div><a href="multiagent.html"><span aria-hidden="true">🤝</span> Multi-agent research</a><p class="summary">Links the environments, datasets, evaluations and model organisms that involve several AI agents.</p></div></li>
-            <li><div><a href="lineage.html"><span aria-hidden="true">🌱</span> Eval lineage (demo)</a><p class="summary">Links each evaluation to the evaluation it translates, extends or replaces, read from the entry text.</p></div></li>
-            <li><div><a href="eval-datasets.html"><span aria-hidden="true">📎</span> Eval datasets and licences (demo)</a><p class="summary">Links each evaluation to the dataset it uses, with the licence of the entry.</p></div></li>
-            <li><div><a href="evals-field.html"><span aria-hidden="true">📈</span> Evaluations as a field (demo)</a><p class="summary">Links evaluations to the model cards, verified results and lab frameworks that mention them.</p></div></li>
             <li><div><a href="taxonomies.html"><span aria-hidden="true">🗺️</span> Taxonomies</a><p class="metrics"><span data-count="taxonomies">–</span> entries<span data-cand="taxonomies"></span></p><p class="summary">Threat models and risk taxonomies for AI systems.</p></div></li>
           </ol>
         </div>
@@ -118,7 +115,7 @@
     // Cycle the Browse link through the catalogues in the header. The text and the target change together. No cycling with reduced motion, or while the link has focus or the pointer.
     (() => {
       const link = document.getElementById('browse'), media = matchMedia('(prefers-reduced-motion: reduce)');
-      const items = [...document.querySelectorAll('header nav .menu-list a')].filter(a => /^[a-z]+\.html$/.test(a.getAttribute('href')) && !['map.html', 'multiagent.html', 'lineage.html'].includes(a.getAttribute('href')));
+      const items = [...document.querySelectorAll('header nav .menu:not(.about) .menu-list a')].filter(a => /^[a-z]+\.html$/.test(a.getAttribute('href')) && !['map.html', 'multiagent.html'].includes(a.getAttribute('href')));
       let i = 0, held = false;
       const show = n => { i = n; link.href = items[i].href; link.textContent = 'Browse the ' + items[i].textContent.trim().toLowerCase(); };
       if (items.length > 1) setInterval(() => { if (!media.matches && !held) show((i + 1) % items.length); }, 3000);

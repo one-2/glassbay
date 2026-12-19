@@ -1,4 +1,4 @@
-"""Safety map (GB 162): link each risk category to the catalogue entries that address it.
+"""Gap analysis (GB 162): link each risk category to the catalogue entries that address it.
 
 A risk category is an Evals kind. The kinds sit in the kind_groups of catalogs/spec.json, which are MIT AI Risk Repository subdomains.
 Every link has a basis, so the page can show how sure it is:

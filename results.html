@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Results data export · GlassBay</title>
+  <title>Data export · GlassBay</title>
   <meta name="description" content="Every per-model result GlassBay holds, as one flat file in CSV, JSON or Parquet. What the data contains, how we got it, and how reliable it is.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
@@ -17,8 +17,8 @@
 
   <main id="main" class="wrap">
     <article class="doc">
-      <h1>Results data export</h1>
-      <p>Links every per-model result to its catalogue entry and its paper, as one flat table for analysis elsewhere. All {{rows}} results we hold are in it. One row is one number from one paper.</p>
+      <h1>Data export</h1>
+      <p>This page offers every per-model result as one flat table, with a link to its catalogue entry and its paper. The table holds all {{rows}} results. One row is one number from one paper.</p>
       <p class="results-warning">{{verified}} of {{rows}} rows are verified: two labellers matched them to the paper text. A paper parser read the other {{unverified}}, and the parser is unreliable. <a href="https://github.com/one-2/glassbay/issues/52">The fix is tracked in issue 52</a>. Filter on the <code>verified</code> column.</p>
       <h2 id="download">Download</h2>
       <div class="table-wrap"><table class="grid">
@@ -52,9 +52,9 @@
           </tbody>
         </table></div>
       </details>
-      <h2 id="method">How we got it</h2>
-      <p>A language-model parser reads the papers linked from catalogue entries and writes one record for each result in a table. The record keeps the paper, the locator and the setting. The build then merges metric names that mean the same thing (for example "F1 score" and "F1") and converts rates written as fractions to %. It flags a rate that falls outside 0 to 100 %. The export holds the converted values, not the printed ones. The record format is in <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">docs/catalogs.md</a>.</p>
-      <h2 id="reliability">How reliable it is</h2>
+      <h2 id="method">Method</h2>
+      <p>A language-model parser reads the papers linked from catalogue entries and writes one record for each result in a table. The record keeps the paper, the locator and the setting. The build then merges metric names that mean the same thing (for example "F1 score" and "F1") and converts rates written as fractions to %. It flags a rate that falls outside 0 to 100 %. The export holds the converted values, not the printed ones. The record format is described in <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">docs/catalogs.md</a>.</p>
+      <h2 id="reliability">Reliability</h2>
       <ul>
         <li><strong>Verified:</strong> {{verified}} of {{rows}} rows. Two labellers matched the value to the paper text.</li>
         <li><strong>Unverified:</strong> {{unverified}} of {{rows}} rows. Nobody has compared them to the paper. Expect misread columns, wrong units and values from another table.</li>
