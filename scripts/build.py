@@ -13,6 +13,7 @@ from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 import agent_index
+import eval_datasets
 import hf_cards
 import labs
 import lineage
@@ -26,7 +27,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "results.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -79,6 +80,7 @@ CATEGORY_PAGES = {
             (None, "multiagent.html", "Multi-agent work", "Links the environments, datasets, evaluations and model organisms that involve several AI agents."),
             (None, "labs.html", "Labs", "Links each lab to its model cards, models, reported evaluations and safety framework."),
             (None, "lineage.html", "Eval lineage (demo)", "Links each evaluation to the evaluation it translates, extends or replaces, read from the entry text."),
+            (None, "eval-datasets.html", "Eval datasets and licences (demo)", "Links each evaluation to the dataset it uses, with the licence of the entry."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
             (None, "results.html", "Results", "Links models to the evaluations that report numbers for them, by metric or by model. Unchecked."),
         ),
@@ -152,17 +154,26 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
-def digest_body(log, spec_of, heading="h3"):
-    """GB 287 demo: counts of changes in the last 1, 7 and 30 days, per catalogue. The window ends on the newest change date, so the build is repeatable."""
-    if not log:
-        return ""
-    end = date.fromisoformat(log[0]["date"])
-    html = f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates, not reviewed. Windows end on the newest date, {end}.</p>\n    <ul>\n'
-    for label, days in (("Day", 1), ("Week", 7), ("Month", 30)):
-        start = (end - timedelta(days=days - 1)).isoformat()
-        by = Counter(c["catalog"] for c in log if c["date"] >= start)
-        html += f"      <li>{label} (from {start}): " + (", ".join(f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()) or "no changes") + "</li>\n"
-    return html + "    </ul>\n"
+def digest_body(log, spec_of, heading="h3", today=None):
+    """GB 287 demo: changes in the last 1, 7 and 30 days up to the build date. A day over BULK_DAY changes is one bulk line. Up to 5 newest entries per window."""
+    today = today or date.today()
+    days = Counter(c["date"] for c in log)
+    rows = ""
+    for label, n in (("Day", 1), ("Week", 7), ("Month", 30)):
+        start = (today - timedelta(days=n - 1)).isoformat()
+        win = [c for c in log if start <= c["date"] <= today.isoformat()]
+        bulk = [c for c in win if days[c["date"]] > BULK_DAY]
+        rest = [c for c in win if days[c["date"]] <= BULK_DAY]
+        by = Counter(c["catalog"] for c in rest)
+        counts = [f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()]
+        if bulk:
+            top = ", ".join(escape(spec_of[c]["title"]) + f" {k:,}" for c, k in Counter(c["catalog"] for c in bulk).most_common(3))
+            counts.append(f"bulk import: {len(bulk):,} changes ({top})")
+        checked = rest[:5]  # newest first; checked dates mostly equal added dates, so this lists added and checked
+        names = ", ".join(f'<a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>' for c in checked)
+        rows += f'        <tr><td>{label} (from {start})</td><td>{", ".join(counts) or "no changes"}</td><td>{names or "none"}</td></tr>\n'
+    return (f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates up to the build date, {today}. Not reviewed.</p>\n'
+            '    <div class="table-wrap">\n      <table class="grid">\n        <thead><tr><th>Window</th><th>Changes</th><th>Newest entries (up to 5)</th></tr></thead>\n      <tbody>\n' + rows + "      </tbody>\n      </table>\n    </div>\n")
 
 
 def whatsnew_body(shown, spec_of, heading="h3"):
@@ -446,6 +457,8 @@ def build(out=ROOT / "_site"):
                 text = text.replace("{{BODY}}", whatsnew_body(shown, SPEC["catalogs"]))
             if name == "multiagent.html":
                 text = text.replace("{{BODY}}", hub_body(shown, SPEC["catalogs"], unchecked))
+            if name == "eval-datasets.html":
+                text = text.replace("{{BODY}}", eval_datasets.eval_datasets_body(shown.get("evals", [])))
             if name == "lineage.html":
                 text = text.replace("{{BODY}}", lineage.lineage_body(shown.get("evals", [])))
             if name == "index.html":
@@ -477,7 +490,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
