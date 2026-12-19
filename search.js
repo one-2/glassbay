@@ -91,7 +91,7 @@
       }
     };
     scan({ ...entries, ...more }, false);
-    scan(cand, true); // after every hand-checked hit
+    scan(cand, true); // after every checked hit
     hits.sort((a, b) => a[2] - b[2] || b[3] - a[3]);
     const countText = hits.length === 1 ? '1 entry' : hits.length.toLocaleString('en-AU') + ' entries';
     status.textContent = hits.length ? countText : 'No matches';

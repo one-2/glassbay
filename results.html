@@ -3,16 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Results across models · GlassBay</title>
-  <meta name="description" content="Per-model results from every GlassBay entry, compared only when the metric and unit match. Each value shows its n and spread.">
+  <title>Results data export · GlassBay</title>
+  <meta name="description" content="Every per-model result GlassBay holds, as one flat file in CSV, JSON or Parquet. What the data contains, how we got it, and how reliable it is.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="vendor/gridjs/mermaid.min.css">
   <link rel="stylesheet" href="style.css">
-  <script defer src="vendor/gridjs/gridjs.umd.js"></script>
-  <script defer src="export.js"></script>
-  <script defer src="results-viewer.js"></script>
-  <script defer src="results.js"></script>
 </head>
 <body data-page="results">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -20,19 +15,54 @@
     <!--HEADER-->
   </div>
 
-  <main id="main" class="wrap results-page">
-    <h1>Results across models</h1>
-    <p>Numbers our parser pulled from papers, one row per model result. Pick a metric to compare models, or a model to see all its results. Different evals or settings can measure different things, so read the setting and n before you compare.</p>
-    <p class="results-warning">The paper parser is unreliable and these numbers are probably wrong. <a href="https://github.com/one-2/glassbay/issues/52">The fix is tracked in issue 52</a>.</p>
-    <div class="rl-bar" id="metric-pick" hidden>
-      <label class="rl-pick"><span class="sr">Metric or model</span><select id="metric"></select></label>
-      <label class="rl-search"><span class="sr">Filter rows</span><input id="rl-q" type="search" placeholder="Filter rows"></label>
-      <div class="rl-layout" role="group" aria-label="Layout"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="table" aria-pressed="false">Table</button></div>
-      <div id="export"></div>
-    </div>
-    <p id="status" aria-live="polite">…</p>
-    <div id="viewer"></div>
-    <noscript><p>This page needs JavaScript to read the results, or <a href="https://github.com/one-2/glassbay/tree/main/catalogs/_results">browse the source files</a>.</p></noscript>
+  <main id="main" class="wrap">
+    <article class="doc">
+      <h1>Results data export</h1>
+      <p>Links every per-model result to its catalogue entry and its paper, as one flat table for analysis elsewhere. All {{rows}} results we hold are in it. One row is one number from one paper.</p>
+      <p class="results-warning">{{verified}} of {{rows}} rows are verified: two labellers matched them to the paper text. A paper parser read the other {{unverified}}, and the parser is unreliable. <a href="https://github.com/one-2/glassbay/issues/52">The fix is tracked in issue 52</a>. Filter on the <code>verified</code> column.</p>
+      <h2 id="download">Download</h2>
+      <div class="table-wrap"><table class="grid">
+        <thead><tr><th>Format</th><th>Size</th><th>Use</th></tr></thead>
+        <tbody>
+          <tr><td><a class="button" href="data/export/glassbay-results.csv" download>CSV</a></td><td class="num">{{csv_kb}} KB</td><td>Spreadsheets, R, pandas. UTF-8, comma-separated, empty cell for a missing value.</td></tr>
+          <tr><td><a class="button" href="data/export/glassbay-results.json" download>JSON</a></td><td class="num">{{json_kb}} KB</td><td>A list of flat objects. A missing value is <code>null</code>.</td></tr>
+          <tr><td><a class="button" href="data/export/glassbay-results.parquet" download>Parquet</a></td><td class="num">{{parquet_kb}} KB</td><td>Typed columns: <code>value</code>, <code>n</code>, <code>spread_low</code> and <code>spread_high</code> are doubles, the rest are text.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The three files hold the same rows. One file for all catalogues: filter on <code>entry</code> (<code>evals/…</code>, <code>guardrails/…</code>) to split by catalogue.</p>
+      <h2 id="contains">What the data contains</h2>
+      <p>{{rows}} results for {{entries}} entries in {{catalogues}}. They cover {{models}} model names, {{metrics}} metrics and {{papers}} papers. Each row gives the model, the metric, the value and unit, the sample size <code>n</code>, the spread, the setting, the judge, and the paper with the table or figure it came from.</p>
+      <details>
+        <summary>All {{columns}} columns</summary>
+        <div class="table-wrap"><table class="grid">
+          <thead><tr><th>Column</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><code>entry</code>, <code>entry_name</code></td><td>The catalogue entry the result belongs to, as <code>catalogue/id</code>, and its name.</td></tr>
+            <tr><td><code>model</code>, <code>model_hf_id</code>, <code>provider</code></td><td>The model that was measured, and its Hugging Face id and provider when known.</td></tr>
+            <tr><td><code>role</code></td><td>What the model did: eval, guardrail, judge, attack, model or interp.</td></tr>
+            <tr><td><code>metric</code>, <code>value</code>, <code>unit</code>, <code>higher_is</code></td><td>What was measured, the number, its unit, and whether higher is better or worse (empty when unstated).</td></tr>
+            <tr><td><code>n</code>, <code>n_unit</code></td><td>Sample size and what it counts. Empty when the paper does not state it.</td></tr>
+            <tr><td><code>spread_type</code>, <code>spread_low</code>, <code>spread_high</code>, <code>spread_note</code></td><td>Uncertainty as ci95, sd, se or range with its bounds. The note holds a spread that does not fit those fields.</td></tr>
+            <tr><td><code>setting</code>, <code>judge</code></td><td>The experimental setting and the judge that scored the output.</td></tr>
+            <tr><td><code>dataset</code>, <code>dataset_revision</code></td><td>The dataset or task the model ran on.</td></tr>
+            <tr><td><code>source_name</code>, <code>source_url</code>, <code>locator</code></td><td>The paper, its link, and where the value appears (for example "Table 2").</td></tr>
+            <tr><td><code>date</code>, <code>notes</code></td><td>The date of the result when stated, and free notes.</td></tr>
+            <tr><td><code>verified</code></td><td>The date two labellers matched the row to the paper text. Empty when nobody did.</td></tr>
+            <tr><td><code>flag</code></td><td>"out of range" when a rate falls outside 0 to 100 %. Empty otherwise.</td></tr>
+          </tbody>
+        </table></div>
+      </details>
+      <h2 id="method">How we got it</h2>
+      <p>A language-model parser reads the papers linked from catalogue entries and writes one record for each result in a table. The record keeps the paper, the locator and the setting. The build then merges metric names that mean the same thing (for example "F1 score" and "F1") and converts rates written as fractions to %. It flags a rate that falls outside 0 to 100 %. The export holds the converted values, not the printed ones. The record format is in <a href="https://github.com/one-2/glassbay/blob/main/docs/catalogs.md">docs/catalogs.md</a>.</p>
+      <h2 id="reliability">How reliable it is</h2>
+      <ul>
+        <li><strong>Verified:</strong> {{verified}} of {{rows}} rows. Two labellers matched the value to the paper text.</li>
+        <li><strong>Unverified:</strong> {{unverified}} of {{rows}} rows. Nobody has compared them to the paper. Expect misread columns, wrong units and values from another table.</li>
+        <li><strong>Sample size:</strong> {{no_n}} of {{rows}} rows have no <code>n</code>. {{no_spread}} have no spread.</li>
+        <li><strong>Comparison:</strong> only compare rows with the same metric, unit and setting. Different evals can use the same metric name for different things.</li>
+        <li><strong>Coverage:</strong> only papers that a catalogue entry links to. It is not a survey of the field.</li>
+      </ul>
+    </article>
   </main>
 
   <!--FOOTER-->

@@ -215,7 +215,8 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .facts dd.missing { color: var(--muted); font-style: italic; }
 .facts a { font-family: var(--mono); font-size: .74rem; }
 .entry .table-wrap { overflow-x: auto; margin: .5rem 0; }
-.grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); }
+.grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.grid th.num { text-align: right; }
 .candidate-badge { font-size: .7rem; line-height: 1.2; color: var(--muted); border: 1px dashed var(--muted); border-radius: 5px; padding: .1rem .4rem; white-space: nowrap; }
 .why-label { display: block; font: 600 .75rem/1.4 var(--sans); color: var(--muted); margin-bottom: .1rem; }
 .entry.candidate { border-style: dashed; }
@@ -501,7 +502,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; }
 .doc .grid th, .safety-map .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .doc .grid td, .safety-map .grid td { padding: .45rem .7rem; }
-.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; }
+.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; overflow-wrap: break-word; }
 
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
@@ -612,7 +613,7 @@ body[data-page="entry"] > main .back { margin: 0 0 .75rem; font-size: .85rem; }
 /* Info mark: a small (?) at the upper right of a facet title, with a hover note. */
 .info { position: relative; display: inline-block; margin-left: .25rem; vertical-align: super; font: 600 .6rem/1 var(--mono); color: var(--muted); border: 1px solid var(--line); border-radius: 50%; width: 1rem; height: 1rem; text-align: center; line-height: .9rem; cursor: help; }
 .info:hover, .info:focus-visible { color: var(--ink); border-color: var(--muted); outline: none; }
-.info::after { content: attr(data-tip); position: absolute; left: -2rem; top: 1.3rem; z-index: 30; width: max-content; max-width: min(16rem, 70vw); padding: .4rem .55rem; background: var(--ink); color: var(--bg, #fff); border-radius: 6px; font: 400 .72rem/1.35 var(--sans, system-ui); text-align: left; text-transform: none; letter-spacing: 0; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .12s; }
+.info::after { content: attr(data-tip); position: absolute; left: -4rem; top: 1.3rem; z-index: 30; width: max-content; max-width: min(15rem, calc(100vw - 3rem)); padding: .4rem .55rem; background: var(--ink); color: var(--paper); border-radius: 6px; font: 400 .72rem/1.35 var(--sans, system-ui); text-align: left; text-transform: none; letter-spacing: 0; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .12s; }
 .info:hover::after, .info:focus-visible::after { opacity: 1; }
 /* Group toggle: a small checkbox so it reads as a button. */
 .group-toggle { display: inline-flex; align-items: center; gap: .3rem; }
@@ -774,6 +775,7 @@ select { background: var(--surface); color: var(--ink); }
 .top header .menu:hover > a, .top header .menu-btn:hover, .top header .menu:has([aria-expanded=true]) > :is(a, .menu-btn), .top header .menu:has([aria-current]) > a { color: var(--forest-ink); }
 .top header .menu-btn:focus-visible, .top header .menu-list a:focus-visible { outline: 2px solid var(--forest-ink); outline-offset: 2px; }
 .top header .menu-list[hidden] { display: none; }
+@media (hover: hover) { .top header .menu:hover > .menu-list[hidden] { display: flex; } } /* GB 339: pointer devices open a menu on hover */
 .top header .menu-list { position: absolute; z-index: 30; top: 100%; left: -.75rem; min-width: 13rem; padding: .4rem; display: flex; flex-direction: column; background: var(--forest); border: 1px solid var(--forest-line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
 .top header .menu-list a { padding: .5rem .75rem; border-radius: 5px; }
 .top header .menu-list a:hover { background: rgb(255 255 255 / .08); }
@@ -808,34 +810,12 @@ select { background: var(--surface); color: var(--ink); }
 .hub.swarm-on .nonswarm { display: none; }
 @media (width < 700px) { .hub-grid { grid-template-columns: 1fr; } }
 
-/* GB 194: Results page. Compact list by default; the table is a toggle. */
-.results-page { padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
-.results-page h1 { margin-bottom: 1rem; }
-.rl-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .7rem 0 .3rem; }
-.rl-bar[hidden], .rl-bar [hidden] { display: none; }
-.rl-pick { flex: 1 1 18rem; min-width: 0; }
-.rl-pick select, .rl-search input { width: 100%; height: 34px; padding: 0 .5rem; font: inherit; font-size: .85rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
-.rl-search { flex: 1 1 8rem; min-width: 0; max-width: 14rem; }
-.results-page #status:not(:empty) { margin: .2rem 0 .4rem; font: .8rem var(--sans); color: var(--muted); }
-.rl-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.rl-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .4rem 0; border-bottom: 1px solid var(--line); }
-.rl-main { min-width: 0; overflow-wrap: anywhere; }
-.rl-name { font: .875rem/1.35 var(--mono); }
-.rl-name a { color: var(--ink); text-decoration: none; }
-.rl-name a:hover { text-decoration: underline; }
-.rl-on { color: var(--muted); }
-.rl-meta { font-size: .75rem; line-height: 1.4; color: var(--muted); }
-.rl-meta a { color: inherit; }
-.rl-value { font: 600 .9rem var(--mono); white-space: nowrap; text-align: right; }
-.rl-flag { margin-left: .2rem; color: var(--warn-ink); cursor: help; }
-.rl-none { font-size: .85rem; color: var(--muted); }
-.rl-layout { display: flex; }
-.rl-layout button { height: 34px; padding: 0 .7rem; font: inherit; font-size: .85rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
-.rl-layout button:first-child { border-radius: 6px 0 0 6px; }
-.rl-layout button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
-.rl-layout button[aria-pressed=true] { background: var(--sel); border-color: var(--sel); color: var(--sel-ink); }
-.rl-bar .export > summary { display: flex; align-items: center; height: 34px; box-sizing: border-box; border-radius: 6px; font-size: .85rem; }
+/* GB 271: the "Show unverified" checkbox on entry pages. */
+.rl-unv { display: flex; align-items: center; gap: .35rem; font-size: .85rem; color: var(--muted); cursor: pointer; }
 .safety-map .export-bar .export { width: fit-content; }
+/* GB 320: download buttons in the results export table. */
+.doc td .button { display: inline-block; padding: .3rem .9rem; font-size: .85rem; white-space: nowrap; background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+.doc td .button:hover { border-color: var(--ink); }
 /* GB 270: starter lists. Stacked rows, no table, so no column leaves a narrow screen. */
 .safety-map .starter { list-style: none; padding: 0; margin: 1rem 0 0; }
 .starter li { display: grid; gap: .15rem; border-bottom: 1px solid var(--line); padding: .6rem 0; overflow-wrap: anywhere; }
@@ -860,3 +840,5 @@ select { background: var(--surface); color: var(--ink); }
 .facet-fold[aria-expanded="false"]::after { transform: rotate(-45deg); margin-bottom: 0; }
 .facet-sel { font-weight: 400; color: var(--muted); }
 .facet.folded > :not(.facet-title) { display: none; }
+/* Evaluations as a field (GB 298). */
+.hub section h3 { font-size: 1rem; margin: 1rem 0 .2rem; }

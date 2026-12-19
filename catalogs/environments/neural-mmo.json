@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "neural-mmo",
   "name": "Neural MMO",
-  "kind": "simulator",
+  "kind": "game-environment",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": null,

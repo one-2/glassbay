@@ -69,10 +69,12 @@ function providerFacetOptions(list, selected = '') {
   return unknown || selected === 'unknown' ? [...out, ['unknown', 'Unknown']] : out;
 }
 
-// Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86. Not checked.
+// Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86.
+// GB 271: only verified results count (r.verified: two labellers matched the number to the paper text). Parser numbers give no saturation line.
 function saturationOf(scores) {
   let top = null, topValue = -1;
   for (const r of scores || []) {
+    if (!r || !r.verified) continue;
     const v = r && r.role === 'eval' && r.higher_is === 'better' && typeof r.value === 'number' ? (r.unit === '%' ? r.value / 100 : r.unit === 'fraction' ? r.value : NaN) : NaN;
     if (v > topValue) { topValue = v; top = r; }
   }
@@ -128,7 +130,7 @@ function visibleOptions(options, chosen, countOf) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -312,12 +314,12 @@ function visibleOptions(options, chosen, countOf) {
     allNames: search ? () => [...new Set(all.flatMap(namesOf))].sort((a, b) => a.localeCompare(b)) : null
   });
   // GB 312: "Subject" read as a search topic. The title says what it is, and a help mark explains it.
-  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model covered', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
+  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model tested', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
-  // GB 206: swarm filters. Agents uses count buckets; an entry with a range matches each bucket the range overlaps.
-  const AGENT_BUCKETS = [['2 to 5', 2, 5], ['6 to 20', 6, 20], ['21 to 100', 21, 100], ['Over 100', 101, Infinity]];
+  // GB 206, GB 313: swarm filters. Agents uses count buckets; >100 and >1,000 show only when entries match them.
+  const AGENT_BUCKETS = [['2 to 5', 2, 5], ['6 to 20', 6, 20], ['21 to 100', 21, 100], ['Over 100', 101, Infinity], ['Over 1,000', 1001, Infinity]];
   const agentBuckets = e => {
     const a = e.swarm && e.swarm.agents;
     if (a == null) return [];
@@ -326,16 +328,24 @@ function visibleOptions(options, chosen, countOf) {
   };
   const fieldValues = name => ((spec[catalog].fields || {})[name] || {}).values;
   const FILTERS = {
-    agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
-    // GB 269: Swarm (owner definition) = cooperative or mixed-motive agents with a common objective. It is a value of this filter, so a link and the hub toggle reuse the filter.
-    relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' } }),
-    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
-    type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
-    kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
+    agents: facet('agents', 'Agents', 'c-art', agentBuckets, [], {
+      options: () => {
+        const tierPool = state.tier === 'checked' ? all.filter(e => !isCandidate(e)) : state.tier === 'candidate' ? all.filter(isCandidate) : all;
+        const used = new Set(tierPool.flatMap(e => agentBuckets(e).length ? agentBuckets(e) : ['unknown']));
+        const tail = ['Over 100', 'Over 1,000'].filter(b => used.has(b) || state.agents === b);
+        const list = ['2 to 5', '6 to 20', '21 to 100', ...tail, ...(used.has('unknown') || all.some(e => !agentBuckets(e).length) ? ['unknown'] : [])];
+        return [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
+      }
+    }),
+    // GB 269, GB 313: Swarm = cooperative and mixed-motive systems directed at a common objective.
+    relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' }, note: ['Swarm: cooperative and mixed-motive systems directed at a common objective.'] }),
+    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', note: ['Checked: checked by an AI agent against the source; not reviewed by a person.'], options: () => [['all', 'All', svg('')], ['checked', 'Checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
+    type: { key: 'type', title: 'System type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
+    kind: { key: 'kind', title: 'Type', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    inference: facet('inference', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     provider: { key: 'provider', title: 'Provider', cls: 'c-art',
       options: () => [['', 'Any', svg('any')], ...providerFacetOptions(all.filter(e => !shownFilters.includes('tier') || FILTERS.tier.test(e, state.tier)), state.provider)],
       test: (e, v) => v === 'unknown' ? !cardProviders(e).length : cardProviders(e).includes(v) },
@@ -395,6 +405,7 @@ function visibleOptions(options, chosen, countOf) {
   function resultLine(r) {
     const item = el('li');
     item.append(el('strong', (r.model && r.model.name) || 'Unknown'), ' ', el('span', valueText(r), 'result-facts'));
+    if (r.verified) { const chip = el('span', 'verified ' + r.verified.date, 'result-chip'); chip.title = 'Two labellers matched this number to the paper text on ' + r.verified.date + '.'; item.append(' ', chip); }
     if (r.setting) {
       const setting = el('span', ' · ' + clip(r.setting, 80), 'result-facts');
       setting.title = r.setting;
@@ -419,25 +430,49 @@ function visibleOptions(options, chosen, countOf) {
     return viewerLoad;
   }
 
-  function resultsSection(scores) {
+  // GB 271: verified rows show first. "Show unverified" adds the parser rows, as on the Results page.
+  function resultsSection(everything) {
     const section = el('section', null, 'entry full results-section');
     section.id = 'entry-results';
     section.setAttribute('aria-labelledby', 'results-heading');
     const papersOf = list => new Set(list.map(r => r && r.source && r.source.url).filter(Boolean)).size;
+    const checked = everything.filter(r => r.verified).length;
+    const content = el('div');
+    let showAll = false;
+    const render = () => { content.replaceChildren(); fillResults(content, showAll ? everything : everything.filter(r => r.verified), showAll, everything.length); };
     const head = el('div', null, 'entry-head');
     const heading = el('h2', 'Results');
     heading.id = 'results-heading';
-    head.append(heading, el('span', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    head.append(heading, el('span', plural(everything.length, 'result') + ' from ' + plural(papersOf(everything), 'paper') + ', ' + checked + ' verified', 'results-summary'));
     section.append(head);
-    const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
-    const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
-    warn.append(warnLink);
-    section.append(warn);
+    if (checked < everything.length) {
+      const toggle = el('label', null, 'rl-unv'), box = el('input');
+      box.type = 'checkbox';
+      box.addEventListener('change', () => { showAll = box.checked; render(); });
+      toggle.append(box, 'Show unverified');
+      section.append(toggle);
+    }
+    render();
+    section.append(content);
+    return section;
+  }
+
+  function fillResults(section, scores, showAll, total) {
+    const papersOf = list => new Set(list.map(r => r.source.url)).size;
+    if (showAll) {
+      const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
+      const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
+      warn.append(warnLink);
+      section.append(warn);
+    } else if (!scores.length) {
+      section.append(el('p', 'No verified results for this entry. ' + total + ' from the paper parser are hidden.', 'results-warning'));
+      return;
+    }
     const sat = saturationOf(scores);
     if (sat) {
       const mark = el('p', null, 'saturation-mark');
-      mark.append(el('strong', 'Possibly saturated (unchecked). '), 'Top score ' + valueText(sat) + ' by ' + sat.model.name + ' · ', sourceLink(sat));
-      mark.title = 'Rule: a top score of 90% or more, where higher is better. Other rules are in GB 86. Not checked against the source.';
+      mark.append(el('strong', 'Possibly saturated. '), 'Top verified score ' + valueText(sat) + ' by ' + sat.model.name + ' · ', sourceLink(sat));
+      mark.title = 'Rule: a verified top score of 90% or more, where higher is better. Two labellers matched the number to the paper text on ' + sat.verified.date + '. Other rules are in GB 86.';
       section.append(mark);
     }
     const ranked = scores.filter(r => RANKED.includes(r.role));
@@ -472,10 +507,9 @@ function visibleOptions(options, chosen, countOf) {
     const all = el('details', null, 'all-results');
     all.append(el('summary', 'Show all ' + scores.length + ' results'));
     all.addEventListener('toggle', () => {
-      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => ResultsViewer.mount(all, scores)); }
+      if (all.open && !all.dataset.ready) { all.dataset.ready = '1'; loadViewer().then(() => { ResultsViewer.mount(all, scores); const card = el('section', null, 'rv-detail'); card.append(el('h3', 'Across sources'), ...ResultsViewer.meta(scores).map(t => el('p', t))); all.append(card); }); }
     });
     section.append(all);
-    return section;
   }
 
   // GB 223. The key fact of a tile replaces the Type word, which is the same on nearly every entry of a catalogue. No entry data: Type stays.
@@ -509,12 +543,12 @@ function visibleOptions(options, chosen, countOf) {
     if (full) {
       const report = el('a', 'Report a problem', 'results-link report-link');
       report.href = issueUrl('Problem with ' + catalog + '/' + entry.id, 'Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + new URL(entryUrl(catalog, entry.id), location.href).href
-        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Kind or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
+        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Type or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
       head.append(report);
     }
     if (!full && !isCandidate(entry) && entry.checked) {
       const checked = el('span', 'Checked ' + formatDate(entry.checked), 'candidate-badge');
-      checked.title = 'A person checked this entry against its source on this date.';
+      checked.title = 'An AI agent checked this entry against its source on this date. A person has not reviewed it.';
       head.append(checked);
     }
     if (isCandidate(entry)) {
@@ -571,9 +605,9 @@ function visibleOptions(options, chosen, countOf) {
       const item = el('li');
       const button = el('button', name, 'tool');
       button.type = 'button';
-      button.setAttribute('aria-pressed', String(state.provider === name));
+      button.setAttribute('aria-pressed', String(state.inference === name));
       button.title = 'Serves these weights or the base model. Click to filter by provider.';
-      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?provider=' + encodeURIComponent(name); else { state.provider = state.provider === name ? '' : name; render(); } };
+      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?inference=' + encodeURIComponent(name); else { state.inference = state.inference === name ? '' : name; render(); } };
       item.append(button);
       tags.append(item);
     }
@@ -643,8 +677,8 @@ function visibleOptions(options, chosen, countOf) {
     }
     const providers = [entry.inference.join(', '), entry.inference_base.length ? entry.inference_base.join(', ') + ' (base model)' : ''].filter(Boolean).join('; ');
     const rows = [
-      ['Type', entry.type],
-      ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
+      ['System type', entry.type],
+      ['Type', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
     ];
     if (applies('params')) rows.push(['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : '', true]);
     if (applies('base_model')) rows.push([catalog === 'interp' ? 'Covered models' : others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]); // GB 281: on a tool page the model list is the coverage list
@@ -895,11 +929,12 @@ function visibleOptions(options, chosen, countOf) {
       if (chosen && folded.has(filter.key)) title.append(el('span', chosen[1], 'facet-sel'), ' ');
       section.classList.toggle('folded', folded.has(filter.key));
       if (filter.note) {
+        const tip = typeof filter.note === 'string' ? filter.note : filter.note[0];
         const note = el('span', '?', 'info');
         note.tabIndex = 0;
         note.setAttribute('role', 'img');
-        note.setAttribute('aria-label', filter.note[0]);
-        note.dataset.tip = filter.note[0];
+        note.setAttribute('aria-label', tip);
+        note.dataset.tip = tip;
         title.append(note);
       }
       section.append(title);
@@ -1014,7 +1049,7 @@ function visibleOptions(options, chosen, countOf) {
   const HUB_MIN = 0.1;
   for (const key of Object.keys(SORTS)) {
     const have = all.filter(e => SORTS[key][1](hub(e), e) != null).length;
-    if (!have || (!['released', 'name', 'added'].includes(key) && have < HUB_MIN * all.length)) delete SORTS[key];
+    if ((!have && key !== 'name') || (!['released', 'name', 'added'].includes(key) && have < HUB_MIN * all.length)) delete SORTS[key];
   }
   const sortKey = () => SORTS[state.sort] ? state.sort : Object.keys(SORTS)[0];
   const sorted = list => {

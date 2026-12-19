@@ -184,7 +184,7 @@ def check_optional(entry, catalog):
     if entry.get("description") is not None and (entry.get("tier") is None or not text(entry["description"], 320) or "\n" in entry["description"] or us_spellings(entry["description"])):
         raise ValueError("description is for a candidate only: one line of at most 320 characters in Australian English")
     if entry.get("tier") not in [None, *SPEC["tier"]["values"]]:
-        raise ValueError(f"tier must be one of {SPEC['tier']['values']}, or absent for a hand-checked entry")
+        raise ValueError(f"tier must be one of {SPEC['tier']['values']}, or absent for a checked entry")
 
 
 def validate_entry(entry, catalog, candidate=False):
@@ -298,7 +298,7 @@ def candidate_descriptions():
 
 def candidates(groups=None):
     """Return {catalog: [entry, ...]} for the files in catalogs/_candidates/<catalog>/<id>.json: leads that passed the automatic gate and no person has checked.
-    Each entry has tier candidate. An ID that a hand-checked entry of the catalogue uses is an error."""
+    Each entry has tier candidate. An ID that a checked entry of the catalogue uses is an error."""
     groups = groups or entries()
     described = candidate_descriptions()
     out = {}
