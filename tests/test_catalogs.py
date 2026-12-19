@@ -105,6 +105,16 @@ class EntryLinks(unittest.TestCase):
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/fuzzy_check.js")], check=True, cwd=ROOT)
 
+    def test_entry_results_section_is_separate_card(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/entry_results_check.js")], check=True, cwd=ROOT)
+        css = (ROOT / "style.css").read_text()
+        self.assertIn(".results-section .entry-head h2", css)
+        self.assertNotIn(".card-sheet h2", css)
+
 
     def test_curated_link_coverage(self):
         groups = entries()
@@ -842,7 +852,7 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(full.count('class="menu-list"'), 4)
         self.assertIn('href="about.html">About</a>', full)
         self.assertNotIn('whatsnew.html', full)
-        # GB 219: Safety map and Multi-agent work sit in the Meta-analysis menu.
+        # GB 219: Safety map and Multi-agent research sit in the Meta-analysis menu.
         meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
         self.assertIsNotNone(meta)
         self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
@@ -954,6 +964,22 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("'swarm'", js)  # the Relationship filter has the swarm value that the data-swarm links use
         self.assertIn("swarm-on", (ROOT / "style.css").read_text())
         self.assertIn("swarm-toggle", page)
+
+    def test_hub_gb322_featured_gaps_links(self):
+        """GB 322: cross-catalogue link, featured environments and gap view; empty, zero and special-token input."""
+        import build
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion", "conflict"]}]}}
+        self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input
+        self.assertNotIn("Gaps", build.hub_body({"evals": []}, spec))  # zero evals: no gap view
+        envs = [{"id": "a b", "name": "<|im_end|> {{x}}", "type": "Swarm"}] + [{"id": f"e{i}", "name": f"E{i}", "type": "Swarm"} for i in range(6)] + [{"id": "t", "name": "Tool", "type": "Tool"}]
+        body = build.hub_body({"environments": envs, "evals": [{"kind": "collusion"}]}, spec)
+        self.assertIn('href="map.html#group-7-6"', body)
+        self.assertEqual(body.split("Featured environments")[1].split("</section>")[0].count("<li>"), 4)  # at most 4, Swarm only
+        self.assertNotIn("<|im_end|> {{", body)  # escaped name
+        self.assertNotIn("Tool</a>", body)
+        self.assertIn("Gaps: no evaluation yet</h2><ul>\n      <li>Conflict</li>", body)
+        self.assertNotIn("<li>Collusion</li>", body)
+        self.assertEqual(body.count("<li"), body.count("</li>"))
 
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()

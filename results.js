@@ -46,7 +46,7 @@
   const V = ResultsViewer;
   const columns = [
     { id: 'entry', name: 'Entry', text: r => r.entry.name, link: r => entryUrl(r.entry.key) },
-    ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'verified', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) } : c),
+    ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'verified', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) + (showAll ? '&unverified=1' : '') } : c),
   ];
 
   // Layout: "list" (default, compact rows) or "table" (the Grid.js viewer with column filters). One text box filters the list.
@@ -101,6 +101,7 @@
   }
   const warn = document.getElementById('rl-warn');
   if (!showAll) warn.textContent = 'Showing ' + records.length + ' of ' + everything.length + ' results that two labellers matched to the paper text. A parser read the rest. Turn on "Show unverified" to see them.';
+  else warn.append(' Showing all ' + records.length + ' results; ' + everything.filter(r => r.verified).length + ' are verified.');
   const draw = () => {
     viewer.replaceChildren();
     const byModel = select.value[0] === 'o';
