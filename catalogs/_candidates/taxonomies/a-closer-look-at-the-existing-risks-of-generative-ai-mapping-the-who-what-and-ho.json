@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv paper is publicly available (usable); it explicitly constructs and presents a taxonomy of generative AI failure modes and harms for language models (useful); it is the authors' own work (original); it is an arXiv paper by the authors about this release (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "a-closer-look-at-the-existing-risks-of-generative-ai-mapping-the-who-what-and-ho",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.22073",
+    "Source": "https://airisk.mit.edu/risks#Li2025"
+  },
+  "name": "A Closer Look at the Existing Risks of Generative AI: Mapping the Who, What, and How of Real-World Incidents",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}

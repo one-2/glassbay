@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Places 10 to over 1,000 agents in Minecraft and measures society-level outcomes: role specialisation, adherence to and change of collective rules, and spread of culture and religion across the population.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "project-sid",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2411.00114"
+  },
+  "name": "Project Sid: many-agent simulations toward AI civilisation",
+  "source": {
+    "published": "2024-10-31"
+  },
+  "tags": [
+    "multi-agent",
+    "civilisation-benchmarks",
+    "self-organisation"
+  ],
+  "tier": "candidate"
+}

@@ -1830,6 +1830,7 @@
       "filters": [
         "kind",
         "type",
+        "provider",
         "subject",
         "weights",
         "third_party_testing",

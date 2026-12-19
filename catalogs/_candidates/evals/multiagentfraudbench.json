@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Simulated social platform with 28 online fraud scenarios. It measures how much malicious LLM agents that work together raise fraud success against benign users, and how monitors change this.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "multiagentfraudbench",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/zheng977/MutiAgent4Fraud",
+    "Paper": "https://arxiv.org/abs/2511.06448"
+  },
+  "name": "MultiAgentFraudBench",
+  "source": {
+    "published": "2025-11-09"
+  },
+  "tags": [
+    "multi-agent",
+    "fraud",
+    "social-simulation"
+  ],
+  "tier": "candidate"
+}

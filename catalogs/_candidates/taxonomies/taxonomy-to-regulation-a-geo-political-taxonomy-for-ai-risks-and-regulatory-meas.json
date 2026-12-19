@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv paper is publicly available (usable), explicitly lists a four-category taxonomy of 12 AI risks for language models and agents (useful), is authored by the single listed author (original), and is a peer-reviewed arXiv preprint by an individual researcher (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "taxonomy-to-regulation-a-geo-political-taxonomy-for-ai-risks-and-regulatory-meas",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2404.11476",
+    "Source": "https://airisk.mit.edu/risks#Arda2024"
+  },
+  "name": "TAXONOMY TO REGULATION: A (GEO)POLITICAL TAXONOMY FOR AI RISKS AND REGULATORY MEASURES IN THE EU AI ACT",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}

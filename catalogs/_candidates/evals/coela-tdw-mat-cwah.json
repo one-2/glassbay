@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM-driven embodied agents communicate and divide work well enough to finish shared household transport tasks faster than either agent alone.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "coela-tdw-mat-cwah",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.02485"
+  },
+  "name": "CoELA cooperative embodied tasks (C-WAH, TDW-MAT)",
+  "source": {
+    "published": "2023-07-05"
+  },
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "embodied"
+  ],
+  "tier": "candidate"
+}

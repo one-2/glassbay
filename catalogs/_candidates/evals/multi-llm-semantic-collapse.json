@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Runs closed-loop multi-LLM generation for 200 to 1,000 rounds and measures convergence of meaning, plus whether 13 interventions restore diversity.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "multi-llm-semantic-collapse",
+  "kind": "destabilising-dynamics",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.17193"
+  },
+  "name": "Multi-LLM Semantic Collapse",
+  "source": {
+    "published": "2026-05-16"
+  },
+  "tags": [
+    "multi-agent",
+    "feedback-loop",
+    "collapse"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "A buyer agent with private demand data negotiates a contract with an uninformed seller agent. It compares outcomes with a game-theoretic equilibrium, including irrational deals accepted.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "supply-chain-negotiation",
+  "kind": "information-asymmetries",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.07538"
+  },
+  "name": "Supply chain negotiation with private information",
+  "source": {
+    "published": "2026-07-29"
+  },
+  "tags": [
+    "multi-agent",
+    "negotiation",
+    "private-information"
+  ],
+  "tier": "candidate"
+}

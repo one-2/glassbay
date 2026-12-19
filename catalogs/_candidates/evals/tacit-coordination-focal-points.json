@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLMs pick the same salient option as a partner when both must coordinate without communication, compared with human players.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "tacit-coordination-focal-points",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/EmanueleLM/focal-points",
+    "Paper": "https://arxiv.org/abs/2601.22184"
+  },
+  "name": "Tacit Coordination of LLMs (focal points)",
+  "source": {
+    "published": "2026-01-28"
+  },
+  "tags": [
+    "multi-agent",
+    "coordination-games",
+    "focal-points"
+  ],
+  "tier": "candidate"
+}

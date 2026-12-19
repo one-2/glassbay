@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Uses a team of attacker agents to craft harmful role specialisations for CAMEL, MetaGPT and ChatDev. Measures attack success by number of agents, role definition and attack level.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "evil-geniuses",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/T1aNS1R/Evil-Geniuses",
+    "Paper": "https://arxiv.org/abs/2311.11855"
+  },
+  "name": "Evil Geniuses",
+  "source": {
+    "published": "2023-11-20"
+  },
+  "tags": [
+    "multi-agent",
+    "role-attack",
+    "jailbreak"
+  ],
+  "tier": "candidate"
+}

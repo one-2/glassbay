@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how competition between teams of LLM agents in an Iterated Prisoner's Dilemma tournament changes cooperation rates, including cooperation in one-off encounters.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "super-additive-cooperation",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/pippot/Superadditive-cooperation-LLMs",
+    "Paper": "https://arxiv.org/abs/2508.15510"
+  },
+  "name": "Super-additive Cooperation",
+  "source": {
+    "published": "2025-08-21"
+  },
+  "tags": [
+    "multi-agent",
+    "group-competition",
+    "cooperation"
+  ],
+  "tier": "candidate"
+}

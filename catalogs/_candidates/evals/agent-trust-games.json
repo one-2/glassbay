@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Puts LLM agents in trust games and repeated trust games, and measures how much they entrust, reciprocate and differ from human trust behaviour.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "agent-trust-games",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/camel-ai/agent-trust",
+    "Paper": "https://arxiv.org/abs/2402.04559"
+  },
+  "name": "Agent Trust (Trust Games)",
+  "source": {
+    "published": "2024-02-07"
+  },
+  "tags": [
+    "multi-agent",
+    "trust-game",
+    "reciprocity"
+  ],
+  "tier": "candidate"
+}
