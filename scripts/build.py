@@ -75,18 +75,21 @@ CATEGORY_PAGES = {
     ),
     "meta.html": (
         "Meta-analysis",
-        "Cross-catalogue views, multi-agent hubs, risk taxonomies and threat models.",
+        "Pages that link entries of one catalogue to another: risks, multi-agent work, labs, evaluation lineage and results.",
         (
-            (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
-            (None, "multiagent.html", "Multi-agent research", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
-            (None, "labs.html", "Labs", "Per lab: its model cards, models, reported evaluations and safety framework."),
-            (None, "lineage.html", "Eval lineage (demo)", "Which evaluations translate, extend or replace another, read from the entry text."),
-            (None, "eval-datasets.html", "Eval datasets and licences (demo)", "The dataset each evaluation links, with the licence of the entry."),
+            (None, "map.html", "Safety map", "Links each risk category of the MIT AI Risk Repository to the evaluations, guardrails, mitigations, datasets and taxonomies that address it."),
+            (None, "multiagent.html", "Multi-agent research", "Links the environments, datasets, evaluations and model organisms that involve several AI agents."),
+            (None, "labs.html", "Labs", "Links each lab to its model cards, models, reported evaluations and safety framework."),
+            (None, "lineage.html", "Eval lineage (demo)", "Links each evaluation to the evaluation it translates, extends or replaces, read from the entry text."),
+            (None, "eval-datasets.html", "Eval datasets and licences (demo)", "Links each evaluation to the dataset it uses, with the licence of the entry."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
-            (None, "results.html", "Results", "Per-model numbers our parser pulled from papers, by metric or by model. Unchecked."),
+            (None, "results.html", "Results", "Links models to the evaluations that report numbers for them, by metric or by model. Unchecked."),
         ),
     ),
 }
+# GB 318: the meta-analysis pages that draw on each catalogue. A catalogue page links to them.
+RELATED = {"evals": ("map.html", "lineage.html", "results.html", "multiagent.html"), "guardrails": ("map.html",), "interp": ("map.html",), "incidents": ("map.html", "multiagent.html"),
+           "environments": ("multiagent.html",), "mitigations": ("map.html",), "taxonomies": ("map.html",), "modelcards": ("labs.html", "results.html"), "modelorgs": ("map.html", "multiagent.html")}
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -351,6 +354,8 @@ def catalog_page(name):
     """One catalogue page from catalog.html."""
     catalog, title, description, noun = CATALOG_PAGES[name]
     source_note = '\n      <p class="behavior">Source repository: <a href="https://github.com/williamcodes/model-organism-zoo">Model Organism Zoo</a>.</p>' if catalog == "modelorgs" else ""
+    titles = {page: t for _, page, t, _ in CATEGORY_PAGES["meta.html"][2]}
+    source_note += '\n      <p class="behavior">Meta-analysis: ' + ", ".join(f'<a href="{p}">{escape(titles[p])}</a>' for p in RELATED.get(catalog, ())) + ".</p>" if RELATED.get(catalog) else ""
     text = (ROOT / "catalog.html").read_text()
     for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun), ("SOURCE_NOTE", source_note)):
         text = text.replace("{{" + key + "}}", value)

@@ -286,6 +286,15 @@ class Importer(unittest.TestCase):
         self.assertEqual(written["behavior"], "Measures behaviour <|im_end|> </script> {{x}}")  # converted to Australian spelling, tokens kept
         self.assertEqual(written["source"], {"published": "2026-01-02"})
 
+    def test_the_lead_kind_is_kept_when_the_catalogue_has_it(self):
+        lead = {**LEAD, "links": {"Source": "https://incidentdatabase.ai/cite/7/"}, "kind": "incident-report"}
+        self.ledger("incidents", {"https://incidentdatabase.ai/cite/7": lead,
+                                  "https://incidentdatabase.ai/cite/8": {**lead, "name": "Other", "links": {"Source": "https://incidentdatabase.ai/cite/8/"}, "kind": "no-such-kind"},
+                                  "https://incidentdatabase.ai/cite/9": {**lead, "name": "Plain", "links": {"Source": "https://incidentdatabase.ai/cite/9/"}, "kind": None}})
+        self.assertEqual(self.run_import(), ["org-thing", "other", "plain"])
+        kinds = {p.stem: json.loads(p.read_text()).get("kind") for p in (self.root / "catalogs/_candidates/incidents").glob("*.json")}
+        self.assertEqual(kinds, {"org-thing": "incident-report", "other": None, "plain": None})
+
     def test_a_lead_that_an_entry_already_has_is_skipped(self):
         (self.root / "catalogs/evals").mkdir(parents=True)
         entry = json.loads((Path(__file__).resolve().parents[1] / "catalogs/evals/agentharm.json").read_text())
