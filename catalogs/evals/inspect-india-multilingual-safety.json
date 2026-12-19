@@ -18,6 +18,9 @@
     "modalities": [
       "text"
     ],
+    "run_setup": "unknown",
+    "run_source": "harness: \"It is an open-source framework built on top of UK AISI's Inspect AI platform.\" <https://arxiv.org/abs/2607.25375> | version: \"git checkout 9c2e0bd9d8089444751ede080367dcc4983b9dc2\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/register/inspect-india-multilingual_safety> | setup: unknown",
+    "run_version": "commit 9c2e0bd9d8089444751ede080367dcc4983b9dc2",
     "scoring": "mixed"
   },
   "evidence": "The paper (section 4.2) reports that all five tested models refused 5 of 5 samples (100% refusal, p=1.000) in a pilot run with limit=5.",

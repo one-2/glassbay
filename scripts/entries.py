@@ -17,6 +17,8 @@ SPELL_WORD = re.compile(r"(?<![\w/.<:_`-])([A-Za-z]+)(?![\w/<>`_-]|\.(?:json|js|
 HF_ID = re.compile(r"[\w][\w.-]*/[\w.-]+")
 # package/task. The entry page shows it inside a shell command, so no other character is allowed.
 INSPECT_TASK = re.compile(r"[a-z0-9_]+/[a-z0-9_]+")
+_RS = r'(?:unknown|".+?" <https://[^/\s<>"][^\s<>"]*>)'
+RUN_SOURCE = re.compile(rf"harness: ({_RS}) \| version: ({_RS}) \| setup: ({_RS})")
 DOCKER_IMAGE = re.compile(r"[a-z0-9][a-z0-9_./-]*:[A-Za-z0-9_.-]+@sha256:[0-9a-f]{64}")
 INSPECT_REPO_TASK = re.compile(r"[A-Za-z0-9_./-]+\.py@[A-Za-z0-9_]+")
 
@@ -72,7 +74,7 @@ def check_detail(name, rule, value):
     elif kind == "number":
         ok = type(value) in (int, float) and value > 0
     elif kind == "str":
-        ok = isinstance(value, str) and 0 < len(value) <= 200
+        ok = isinstance(value, str) and 0 < len(value) <= rule.get("max_len", 200)
     elif kind == "enum":
         ok = value in rule["values"]
     elif kind == "date":
@@ -252,6 +254,13 @@ def validate_entry(entry, catalog, candidate=False):
         raise ValueError("details.inspect_commit must be a full 40-character commit, and needs inspect_tasks")
     if not all(DOCKER_IMAGE.fullmatch(i) for i in details.get("docker_images", [])):
         raise ValueError("details.docker_images must be name:tag@sha256:<64 hex>")
+    if ("run_version" in details or "run_setup" in details or "run_source" in details) and not (
+            "run_version" in details and "run_setup" in details and RUN_SOURCE.fullmatch(str(details.get("run_source", "")))):
+        raise ValueError("details.run_version, run_setup and run_source go together, and run_source needs the form harness: ... | version: ... | setup: ..., each as unknown or a quote followed by its page as <https://...>")
+    if "run_source" in details:
+        for field, clause in zip(("harness", "run_version", "run_setup"), RUN_SOURCE.fullmatch(details["run_source"]).groups()):
+            if clause == "unknown" and any(v != "unknown" for v in (details[field] if isinstance(details.get(field), list) else [details.get(field, "unknown")])):
+                raise ValueError(f"details.{field} has a value, so its run_source clause cannot be unknown")
     repo = [k for k in ("inspect_repo", "inspect_repo_commit", "inspect_repo_task") if k in details]
     if repo and len(repo) != 3:
         raise ValueError("details.inspect_repo, inspect_repo_commit and inspect_repo_task go together")

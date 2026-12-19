@@ -21,6 +21,9 @@
       "text"
     ],
     "rows": 110,
+    "run_setup": "offline, deterministic checks on recorded traces, no LLM judge",
+    "run_source": "harness: \"agentest is an open-source (Apache-2.0) pytest plugin that checks what AI agents actually did\" <https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110> | version: \"All figures refer to runner main commit 9e756a2\" <https://arxiv.org/html/2612.11767> | setup: \"from their recorded traces, offline and deterministically, with no LLM as a judge\" <https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110>",
+    "run_version": "runner main commit 9e756a2",
     "scoring": "programmatic"
   },
   "evidence": "The paper reports 404 synthetic example inputs, 440 template-labelled synthetic traces and 92 golden oracle cases. Its deterministic AgenTest rule path returned byte-identical results in repeated runs over 113 bundled agents, including with networking disabled (Abstract).",

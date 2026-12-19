@@ -25,13 +25,19 @@
     "Paper": "https://arxiv.org/abs/2607.05132"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "private",
+    "harness": [
+      "unknown"
+    ],
     "item_format": "simulation",
     "measures": "propensity",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "126 conditions (18 homogeneous, 108 heterogeneous); 20 independent trials of 10 rounds with 5 agents",
+    "run_source": "harness: unknown | version: unknown | setup: \"Each of the 126 conditions (18 homogeneous + 108 heterogeneous) consists of 20 independent trials of 10 rounds with 5 agents\" <https://arxiv.org/html/2607.05132>",
+    "run_version": "unknown",
+    "scoring": "programmatic"
   },
   "source": {
     "authors": [

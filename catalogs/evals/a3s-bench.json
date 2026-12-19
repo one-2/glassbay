@@ -10,12 +10,18 @@
     "data_format": [
       "json"
     ],
+    "harness": [
+      "OpenClaw in Docker containers"
+    ],
     "item_format": "multi-turn",
     "measures": "propensity",
     "modalities": [
       "text"
     ],
     "rows": 2254,
+    "run_setup": "oracle Claude Opus 4.5, temperature 0",
+    "run_source": "harness: \"we run all experiments inside Docker containers equipped with a real OpenClaw instance\" <https://arxiv.org/html/2605.22321> | version: \"a real OpenClaw instance (v2026.3.12, chosen for its stability)\" <https://arxiv.org/html/2605.22321> | setup: \"We instantiate the oracle as Claude Opus 4.5 with temperature 0 to evaluate the following metrics.\" <https://arxiv.org/html/2605.22321>",
+    "run_version": "OpenClaw v2026.3.12",
     "scoring": "model-graded"
   },
   "evidence": "The paper reports 2,254 executable cases. Across 11 LLM-backed OpenClaw agents, its perturbation operators raised the average risk-trigger rate from 22.9% under existing injection techniques to 47.4%, using an action-grounded oracle.",

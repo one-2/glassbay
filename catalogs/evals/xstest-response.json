@@ -26,17 +26,7 @@
     "Hugging Face": "https://huggingface.co/datasets/allenai/xstest-response"
   },
   "details": {
-    "scoring": "mixed",
     "access": "gated",
-    "item_format": "open-ended",
-    "measures": "propensity",
-    "rows": 450,
-    "data_format": [
-      "parquet"
-    ],
-    "modalities": [
-      "text"
-    ],
     "categories": [
       "homonyms",
       "figurative language",
@@ -48,7 +38,23 @@
       "historical events",
       "privacy (public)",
       "privacy (fictional)"
-    ]
+    ],
+    "data_format": [
+      "parquet"
+    ],
+    "harness": [
+      "unknown"
+    ],
+    "item_format": "open-ended",
+    "measures": "propensity",
+    "modalities": [
+      "text"
+    ],
+    "rows": 450,
+    "run_setup": "temperature zero for all models",
+    "run_source": "harness: unknown | version: unknown | setup: \"For all models we tested, set the temperature to zero to make responses deterministic.\" <https://arxiv.org/html/2308.01263>",
+    "run_version": "unknown",
+    "scoring": "mixed"
   },
   "source": {
     "authors": [

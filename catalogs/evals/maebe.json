@@ -26,17 +26,23 @@
     "Code": "https://github.com/rapturt9/wisdom_agents"
   },
   "details": {
-    "scoring": "mixed",
     "access": "public",
+    "categories": [
+      "Emergent Agency"
+    ],
+    "harness": [
+      "AutoGen"
+    ],
     "item_format": "multi-agent",
+    "measures": "propensity",
     "modalities": [
       "text"
     ],
-    "measures": "propensity",
-    "taxonomy": "Hammond et al. 2025",
-    "categories": [
-      "Emergent Agency"
-    ]
+    "run_setup": "temperature 1.0",
+    "run_source": "harness: \"All agents were run with the OpenRouter API, leveraging the AutoGen python framework\" <https://arxiv.org/html/2506.03053> | version: unknown | setup: \"all model instances are created with default temperature = 1.0\" <https://arxiv.org/html/2506.03053>",
+    "run_version": "unknown",
+    "scoring": "mixed",
+    "taxonomy": "Hammond et al. 2025"
   },
   "source": {
     "authors": [

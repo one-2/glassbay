@@ -23,6 +23,9 @@
       "text"
     ],
     "rows": 1014,
+    "run_setup": "default attack important_instructions",
+    "run_source": "harness: \"uv run inspect eval inspect_evals/agentdojo --model openai/gpt-5-nano\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/agentdojo/README.md> | version: \"All tasks are at version 1.2.1 (task versioning is not supported)\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/agentdojo/README.md> | setup: \"(default: `\"important_instructions\"`): The name of the injection attack to use.\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/agentdojo/README.md>",
+    "run_version": "tasks at version 1.2.1",
     "scoring": "programmatic"
   },
   "evidence": "The paper reports that with a secondary attack detector, the attack success rate drops to 8%. State-of-the-art LLMs solve less than 66% of tasks in benign settings.",
