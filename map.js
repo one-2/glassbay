@@ -1,4 +1,4 @@
-// Safety map page. It reads data/map.json, which scripts/safety_map.py writes. The page only draws it.
+// Gap analysis page. It reads data/map.json, which scripts/safety_map.py writes. The page only draws it.
 (async () => {
   const BUILD = '__BUILD__';
   const status = document.getElementById('status');
@@ -69,11 +69,11 @@
     return box;
   };
 
-  // Share of entries on the map.
+  // Share of entries linked to a risk category.
   const total = keys.reduce((n, k) => n + catalogues[k].total, 0);
   const reached = keys.reduce((n, k) => n + catalogues[k].reached, 0);
   const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : 'none';
-  status.textContent = reached + ' of ' + total + ' entries (' + pct(reached, total) + ') are on the map, in ' + groups.reduce((n, g) => n + g.risks.length, 0) + ' risk categories.';
+  status.textContent = reached + ' of ' + total + ' entries (' + pct(reached, total) + ') link to a risk category, in ' + groups.reduce((n, g) => n + g.risks.length, 0) + ' risk categories.';
   // GB 319: the matrix. One row per risk category, one column per catalogue. A cell links to the entries in the list below.
   const table = el('table', null, 'grid map-matrix');
   table.append(el('caption', 'Linked entries by risk category and catalogue. Italic numbers are inferred.', 'sr'));
@@ -111,7 +111,7 @@
     }
   }
   const foot = el('tfoot'), sum = el('tr');
-  sum.append(el('th', 'On the map'));
+  sum.append(el('th', 'Linked'));
   for (const key of keys) sum.append(el('td', catalogues[key].reached + ' of ' + catalogues[key].total, 'num'));
   foot.append(sum);
   table.append(thead, body, foot);
@@ -131,7 +131,7 @@
 
   // GB 319: gaps are the clear cases only. The data file lists the risk categories with at most gap_max checked evaluations.
   const gapBox = el('section', null, 'map-gaps');
-  gapBox.append(el('h2', 'Gaps'), el('p', 'A gap here is a risk category with ' + (data.gap_max ? 'at most ' + data.gap_max : 'no') + ' checked evaluation' + (data.gap_max === 1 ? '' : 's') + '. The count uses the links above. Unchecked candidates are not counted. Few evaluations can mean a young field or an entry we have not added yet. The gap list is premature until the catalogues are fuller. Other catalogues are not assessed.', 'map-why'));
+  gapBox.append(el('h2', 'Gaps'), el('p', 'A gap here is a risk category with ' + (data.gap_max ? 'at most ' + data.gap_max : 'no') + ' checked evaluation' + (data.gap_max === 1 ? '' : 's') + '. The count uses the links above. Unchecked candidates are not counted. A low count can mean that nobody has built an evaluation, or that the entry is not catalogued yet. Other catalogues are not assessed.', 'map-why'));
   const ul = el('ul');
   for (const gap of data.gaps || []) {
     const li = el('li'), a = el('a', gap.kind);
@@ -165,7 +165,7 @@
 
   const gaps = keys.filter(k => catalogues[k].unmapped_n);
   const unmapped = el('section', null, 'map-group');
-  unmapped.append(el('h2', 'Not on the map'));
+  unmapped.append(el('h2', 'Not linked to a risk category'));
   const rest = el('div', null, 'map-cards');
   unmapped.append(rest);
   for (const key of gaps) {
@@ -180,7 +180,7 @@
     card.append(details);
     rest.append(card);
   }
-  if (!gaps.length) unmapped.append(el('p', 'Every entry is on the map.'));
+  if (!gaps.length) unmapped.append(el('p', 'Every entry links to a risk category.'));
   root.append(unmapped);
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
 })();

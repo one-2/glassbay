@@ -800,7 +800,7 @@ function visibleOptions(options, chosen, countOf) {
         const r = await fetch('data/map.json?v=' + BUILD);
         if (!r.ok) throw new Error('HTTP ' + r.status);
         const map = await r.json(), list = relatedOf(map, catalog, entry.id);
-        note.textContent = list.length ? 'Same risk category in the safety map.' : 'No related entries.';
+        note.textContent = list.length ? 'Same risk category in the gap analysis.' : 'No related entries.';
         for (const l of list) {
           const a = el('a', l.name), li = el('li');
           a.href = entryUrl(l.catalog, l.id);
