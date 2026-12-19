@@ -15,6 +15,7 @@ from xml.sax.saxutils import escape
 import agent_index
 import eval_datasets
 import hf_cards
+import evals_field
 import labs
 import lineage
 from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
@@ -29,7 +30,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "search.js", "fuzzy.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "evals-field.html", "start.html", "eval-datasets.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -83,14 +84,15 @@ CATEGORY_PAGES = {
             (None, "labs.html", "Labs", "Links each lab to its model cards, models, reported evaluations and safety framework."),
             (None, "lineage.html", "Eval lineage (demo)", "Links each evaluation to the evaluation it translates, extends or replaces, read from the entry text."),
             (None, "eval-datasets.html", "Eval datasets and licences (demo)", "Links each evaluation to the dataset it uses, with the licence of the entry."),
+            (None, "evals-field.html", "Evaluations as a field (demo)", "Links evaluations to the model cards, verified results and lab frameworks that mention them: first reports, scores, publishers and risk areas."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
             (None, "results.html", "Results", "Links every per-model result to its entry and paper, as one file: CSV, JSON or Parquet, with a verified column."),
         ),
     ),
 }
 # GB 318: the meta-analysis pages that draw on each catalogue. A catalogue page links to them.
-RELATED = {"evals": ("map.html", "lineage.html", "results.html", "multiagent.html"), "guardrails": ("map.html",), "interp": ("map.html",), "incidents": ("map.html", "multiagent.html"),
-           "environments": ("multiagent.html",), "mitigations": ("map.html",), "taxonomies": ("map.html",), "modelcards": ("labs.html", "results.html"), "modelorgs": ("map.html", "multiagent.html")}
+RELATED = {"evals": ("map.html", "lineage.html", "evals-field.html", "results.html", "multiagent.html"), "guardrails": ("map.html",), "interp": ("map.html",), "incidents": ("map.html", "multiagent.html"),
+           "environments": ("multiagent.html",), "mitigations": ("map.html",), "taxonomies": ("map.html",), "modelcards": ("labs.html", "evals-field.html", "results.html"), "modelorgs": ("map.html", "multiagent.html")}
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -480,6 +482,8 @@ def build(out=ROOT / "_site"):
                 text = text.replace("{{BODY}}", eval_datasets.eval_datasets_body(shown.get("evals", [])))
             if name == "lineage.html":
                 text = text.replace("{{BODY}}", lineage.lineage_body(shown.get("evals", [])))
+            if name == "evals-field.html":
+                text = text.replace("{{BODY}}", evals_field.body(shown, mark_verified(scores)))
             if name == "index.html":
                 # Render the counts into the HTML so they show without JavaScript. search.js overwrites them with the same numbers.
                 text = re.sub(r'(data-count="(\w+)">)–', lambda m: m[1] + f"{len(shown.get(m[2], [])):,}", text)
@@ -509,7 +513,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "evals-field.html", "start.html", "eval-datasets.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups
