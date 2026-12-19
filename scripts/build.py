@@ -56,7 +56,7 @@ CATEGORY_PAGES = {
         ),
     ),
     "defences.html": (
-        "Defences and probes",
+        "Defences",
         "Guardrails, runtime mitigations and mechanistic interpretability artefacts for inspecting or protecting AI systems.",
         (
             ("guardrails", "guardrails.html", "Guardrails", CATALOG_PAGES["guardrails.html"][2]),

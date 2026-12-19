@@ -623,7 +623,7 @@ class SiteCatalogues(unittest.TestCase):
             self.assertNotIn("{{", index)
             self.assertNotIn("Not built yet.", index)
             self.assertNotIn('id="plans"', index)
-            for slug, label in (("testbeds.html", "Testbeds"), ("defences.html", "Defences and probes"),
+            for slug, label in (("testbeds.html", "Testbeds"), ("defences.html", "Defences"),
                                 ("datasources.html", "Data sources"), ("meta.html", "Meta-analysis")):
                 self.assertIn(f'<h3 class="label"><a href="{slug}">{label}</a></h3>', index)
             meta_col = index.split('<h3 class="label"><a href="meta.html">Meta-analysis</a></h3>')[1].split('</div>\n      </div>')[0]
