@@ -56,6 +56,7 @@ class Entries(unittest.TestCase):
             "inspect repo task with shell characters": ("evals", lambda e: e["details"].update(inspect_repo="https://github.com/a/b", inspect_repo_commit="a" * 40, inspect_repo_task="x.py@x; rm")),
             "run version without source": ("evals", lambda e: (e["details"].pop("run_source", None), e["details"].update(run_version="v1", run_setup="unknown"))),
             "run source not https": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: \"a\" <http://x.org>")),
+            "run source page without a hostname": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source='harness: "a" <https://?x> | version: unknown | setup: unknown')),
             "run source quote without its page": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: \"a\"")),
             "two of three run source quotes without a page": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="s", run_source='harness: "a" <https://x.org> | version: "b" | setup: "c"')),
             "known run version with unknown source clause": ("evals", lambda e: e["details"].update(run_version="v1", run_setup="unknown", run_source="harness: unknown | version: unknown | setup: unknown")),
