@@ -298,7 +298,7 @@ def hub_body(shown, spec_of, unchecked=None):
     per_kind = "".join(f'        <li class="nonswarm"><a href="evals.html?kind={k}{"&amp;tier=all" if unchecked_of(k) else ""}">{escape(k.replace("-", " ").capitalize())}</a><span>{f"{n:,} + {len(unchecked_of(k)):,} unchecked" if unchecked_of(k) else label(n)}</span></li>\n'
                        for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)) or unchecked_of(k))
     if per_kind:
-        sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
+        sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk type</h2><ul>\n' + per_kind + '    </ul></section>\n'
     gaps = [k for k in kinds if shown.get("evals") and not count("evals", lambda e: e.get("kind") == k) and not unchecked_of(k)]
     if gaps:
         sections += '    <section class="nonswarm"><h2>Gaps: no evaluation yet</h2><ul>\n' + "".join(f'      <li>{escape(k.replace("-", " ").capitalize())}</li>\n' for k in gaps) + '    </ul></section>\n'
