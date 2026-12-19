@@ -124,10 +124,10 @@ def table(rows, head):
 def kinds_section(spec):
     """The kinds table. With kind_groups, one row for each kind under its group, in group order."""
     if "kind_groups" not in spec:
-        return ["**Kinds**", table([(f"{spec['kind_emoji'][k]} `{k}`", v) for k, v in spec["kinds"].items()], ("Kind", "Use it when"))]
+        return ["**Kinds**", table([(f"{spec['kind_emoji'][k]} `{k}`", v) for k, v in spec["kinds"].items()], ("Type", "Use it when"))]
     rows = [(f"{spec['kind_emoji'][k]} `{k}`", (f"{g['mit']} " if "mit" in g else "") + g["name"], spec["kinds"][k])
             for g in spec["kind_groups"] for k in g["kinds"]]
-    return ["**Kinds**", spec["kind_groups_note"], table(rows, ("Kind", "Group", "Use it when"))]
+    return ["**Kinds**", spec["kind_groups_note"], table(rows, ("Type", "Group", "Use it when"))]
 
 
 def section(name, spec):
