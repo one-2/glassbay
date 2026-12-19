@@ -422,17 +422,20 @@ function saturationOf(scores) {
     thead.append(head);
     table.append(thead, body);
     wrap.append(table);
+    // Rows build first, so a failed fetch still shows them. The fetch only adds eval names.
+    const links = [];
+    for (const l of entry.details.reports_evals) {
+      const name = el('td'), where = el('td');
+      if (l.id) { const a = el('a', l.id); a.href = entryUrl('evals', l.id); name.append(a); links.push([l.id, a]); } else name.textContent = l.name;
+      if (l.link) { const a = el('a', l.section); a.href = l.link; a.rel = 'noopener'; where.append(a); } else where.textContent = l.section;
+      const tr = el('tr');
+      tr.append(name, el('td', l.result || ''), el('td', l.setup || ''), where);
+      body.append(tr);
+    }
     fetch('data/evalcards.json?v=' + BUILD).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(map => {
-      const eval_ = Object.fromEntries(((map.cards || {})[entry.id] || []).map(l => [l.id, l.name]));
-      for (const l of entry.details.reports_evals) {
-        const name = el('td'), where = el('td');
-        if (l.id) { const a = el('a', eval_[l.id] || l.id); a.href = entryUrl('evals', l.id); name.append(a); } else name.textContent = l.name;
-        if (l.link) { const a = el('a', l.section); a.href = l.link; a.rel = 'noopener'; where.append(a); } else where.textContent = l.section;
-        const tr = el('tr');
-        tr.append(name, el('td', l.result || ''), el('td', l.setup || ''), where);
-        body.append(tr);
-      }
-    }).catch(err => { box.append(el('p', 'Failed to load (' + err.message + ').', 'results-summary')); });
+      const names = Object.fromEntries(((map.cards || {})[entry.id] || []).map(l => [l.id, l.name]));
+      for (const [id, a] of links) if (names[id]) a.textContent = names[id];
+    }).catch(err => { box.append(el('p', 'Eval names failed to load (' + err.message + ').', 'results-summary')); });
     return box;
   }
 

@@ -97,6 +97,7 @@ class EntryLinks(unittest.TestCase):
         if not node:
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/entry_links_check.js")], check=True)
+        subprocess.run([node, str(ROOT / "tests/card_evals_check.js")], check=True)
 
     def test_fuzzy_search(self):
         import shutil, subprocess
