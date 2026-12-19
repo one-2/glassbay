@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "habitat-3",
   "name": "Habitat 3.0",
-  "kind": "simulator",
+  "kind": "embodied-simulation",
   "type": "Tool",
   "added": "2026-12-17",
   "params": null,

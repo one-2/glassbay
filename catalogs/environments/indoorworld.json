@@ -2,7 +2,7 @@
   "version": "1.0",
   "catalog": "environments",
   "id": "indoorworld",
-  "kind": "simulator",
+  "kind": "embodied-simulation",
   "type": "Swarm",
   "added": "2026-12-17",
   "checked": "2026-12-17",

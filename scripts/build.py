@@ -240,7 +240,7 @@ def category_page(name, shown, unchecked=None, fields=None):
     return text
 
 
-AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")))  # Same buckets as catalogs.js (GB 206)
+AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")), ("Over 1,000", 1001, float("inf")))  # Same buckets as catalogs.js (GB 206, GB 313)
 RELATIONSHIPS = ("cooperative", "competitive", "mixed-motive")
 SWARM_OBJECTIVES = ("cooperative", "mixed-motive")  # GB 269, owner definition: cooperative or mixed-motive agents with a common objective
 
