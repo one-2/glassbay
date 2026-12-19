@@ -1391,7 +1391,14 @@ function runWith(entriesList) {
   // Empty input: Over 100, Over 1,000, and unknown omitted
   const empty = await runWith([]);
   const emptyAgents = empty.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
-  assert.deepStrictEqual(emptyAgents.children[1].children.map(c => c.children[0].value), ['', '2 to 5', '6 to 20', '21 to 100']);
+  assert.strictEqual(emptyAgents, undefined, 'Agents group hides when no entry matches');
+
+  // One entry with 50 agents: only the matching bucket shows
+  const one = await runWith([
+    { id: 'o', name: 'One', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: 50, objectives: 'cooperative' } }
+  ]);
+  const oneAgents = one.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
+  assert.deepStrictEqual(oneAgents.children[1].children.map(c => c.children[0].value), ['', '21 to 100']);
 
   // Zero / small agents only + malformed swarm + special tokens: Over 100 and Over 1,000 omitted
   const small = await runWith([
