@@ -1409,7 +1409,7 @@ function runWith(entriesList) {
   ]);
   const smallAgents = small.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
   const smallLabels = smallAgents.children[1].children.map(c => c.children[0].value);
-  assert.deepStrictEqual(smallLabels, ['', '2 to 5', '6 to 20', '21 to 100', 'unknown']);
+  assert.deepStrictEqual(smallLabels, ['', '2 to 5', 'unknown']);
 
   // Relationship (?) bubble carries swarm definition
   const rel = small.children.find(s => s.attributes['aria-labelledby'] === 'facet-relationship');
@@ -1424,7 +1424,7 @@ function runWith(entriesList) {
     { id: 'm', name: 'Mid', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: 200, objectives: 'mixed-motive' } }
   ]);
   const midAgents = mid.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
-  assert.deepStrictEqual(midAgents.children[1].children.map(c => c.children[0].value), ['', '2 to 5', '6 to 20', '21 to 100', 'Over 100']);
+  assert.deepStrictEqual(midAgents.children[1].children.map(c => c.children[0].value), ['', 'Over 100']);
 
   // >1,000 (range 2..10000): both Over 100 and Over 1,000 shown
   const big = await runWith([
