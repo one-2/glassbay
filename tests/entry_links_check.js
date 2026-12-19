@@ -13,7 +13,7 @@ assert.deepStrictEqual(links({Weights: item, 'Hugging Face': item}), [['Hugging 
 assert.deepStrictEqual(links({Code: 'https://example.org/code'}), [['Code', 'https://example.org/code']]);
 const tagged = {tier: 'candidate', links: {Paper: 'https://arxiv.org/abs/2301.00001', Code: 'https://example.org/c'}, limitation: 'x. The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites.'};
 assert.strictEqual(context.paperFromTag(tagged), true);
-assert.strictEqual(context.paperFromTag({...tagged, tier: undefined}), false);   // hand-checked entry
+assert.strictEqual(context.paperFromTag({...tagged, tier: undefined}), false);   // checked entry
 assert.strictEqual(context.paperFromTag({...tagged, links: {Code: 'https://example.org/c'}}), false);   // no Paper link
 assert.strictEqual(context.paperFromTag({...tagged, limitation: 'Not checked by a person.'}), false);
 assert.strictEqual(context.paperFromTag({...tagged, limitation: undefined}), false);   // empty field

@@ -130,7 +130,7 @@ function visibleOptions(options, chosen, countOf) {
     return;
   }
   const all = entries[catalog];
-  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
+  const KEYS = ['type', 'kind', 'measures', 'modality', 'format', 'rows', 'provider', 'inference', 'subject', 'weights', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates', 'testing', 'areas', 'base', 'params', 'group', 'sort', 'tier', 'agents', 'relationship'];
   const state = { q: params.get('q') || '', groupOnly: '' };
   const openGroups = new Set();
   for (const key of KEYS) state[key] = params.get(key) || '';
@@ -314,7 +314,7 @@ function visibleOptions(options, chosen, countOf) {
     allNames: search ? () => [...new Set(all.flatMap(namesOf))].sort((a, b) => a.localeCompare(b)) : null
   });
   // GB 312: "Subject" read as a search topic. The title says what it is, and a help mark explains it.
-  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model covered', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
+  const subjectFilter = { ...topNames(subjectNames, 'subject', 'Model tested', true), note: ['The models or systems this entry tests, covers or was run on. Other models are in the search box.'] };
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
@@ -331,13 +331,13 @@ function visibleOptions(options, chosen, countOf) {
     agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
     // GB 269: Swarm (owner definition) = cooperative or mixed-motive agents with a common objective. It is a value of this filter, so a link and the hub toggle reuse the filter.
     relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' } }),
-    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
-    type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
-    kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
+    tier: { key: 'tier', title: 'Checking', cls: 'c-tool', note: ['Checked: checked by an AI agent against the source; not reviewed by a person.'], options: () => [['all', 'All', svg('')], ['checked', 'Checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
+    type: { key: 'type', title: 'System type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
+    kind: { key: 'kind', title: 'Type', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
     measures: facet('measures', 'Measures', 'c-art', e => e.details.measures ? [e.details.measures] : [], (spec[catalog].fields.measures || {}).values),
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
-    inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    inference: facet('inference', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
     provider: { key: 'provider', title: 'Provider', cls: 'c-art',
       options: () => [['', 'Any', svg('any')], ...providerFacetOptions(all.filter(e => !shownFilters.includes('tier') || FILTERS.tier.test(e, state.tier)), state.provider)],
       test: (e, v) => v === 'unknown' ? !cardProviders(e).length : cardProviders(e).includes(v) },
@@ -513,12 +513,12 @@ function visibleOptions(options, chosen, countOf) {
     if (full) {
       const report = el('a', 'Report a problem', 'results-link report-link');
       report.href = issueUrl('Problem with ' + catalog + '/' + entry.id, 'Entry: ' + entry.id + '\nCatalogue: ' + catalog + '\nPage: ' + new URL(entryUrl(catalog, entry.id), location.href).href
-        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Kind or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
+        + '\n\nTick each field that is wrong. Give the right value and a source.\n- [ ] Name\n- [ ] Type or tags\n- [ ] Description\n- [ ] Links or source\n- [ ] Facts\n- [ ] Subjects\n- [ ] Other:\n');
       head.append(report);
     }
     if (!full && !isCandidate(entry) && entry.checked) {
       const checked = el('span', 'Checked ' + formatDate(entry.checked), 'candidate-badge');
-      checked.title = 'A person checked this entry against its source on this date.';
+      checked.title = 'An AI agent checked this entry against its source on this date. A person has not reviewed it.';
       head.append(checked);
     }
     if (isCandidate(entry)) {
@@ -575,9 +575,9 @@ function visibleOptions(options, chosen, countOf) {
       const item = el('li');
       const button = el('button', name, 'tool');
       button.type = 'button';
-      button.setAttribute('aria-pressed', String(state.provider === name));
+      button.setAttribute('aria-pressed', String(state.inference === name));
       button.title = 'Serves these weights or the base model. Click to filter by provider.';
-      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?provider=' + encodeURIComponent(name); else { state.provider = state.provider === name ? '' : name; render(); } };
+      if (shownFilters.includes('inference')) button.onclick = () => { if (full) location.href = PAGE[catalog] + '?inference=' + encodeURIComponent(name); else { state.inference = state.inference === name ? '' : name; render(); } };
       item.append(button);
       tags.append(item);
     }
@@ -647,8 +647,8 @@ function visibleOptions(options, chosen, countOf) {
     }
     const providers = [entry.inference.join(', '), entry.inference_base.length ? entry.inference_base.join(', ') + ' (base model)' : ''].filter(Boolean).join('; ');
     const rows = [
-      ['Type', entry.type],
-      ['Kind', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
+      ['System type', entry.type],
+      ['Type', nice(entry.kind) + ': ' + spec[catalog].kinds[entry.kind]]
     ];
     if (applies('params')) rows.push(['Parameters', entry.params ? entry.params.toLocaleString('en-AU') + ' (' + formatParams(entry.params) + ')' : '', true]);
     if (applies('base_model')) rows.push([catalog === 'interp' ? 'Covered models' : others.length ? (entry.base_model ? 'Base model and others' : 'Models read') : 'Base model', baseLink, true]); // GB 281: on a tool page the model list is the coverage list

@@ -215,7 +215,8 @@ h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
 .facts dd.missing { color: var(--muted); font-style: italic; }
 .facts a { font-family: var(--mono); font-size: .74rem; }
 .entry .table-wrap { overflow-x: auto; margin: .5rem 0; }
-.grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); }
+.grid td.num { white-space: nowrap; text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.grid th.num { text-align: right; }
 .candidate-badge { font-size: .7rem; line-height: 1.2; color: var(--muted); border: 1px dashed var(--muted); border-radius: 5px; padding: .1rem .4rem; white-space: nowrap; }
 .why-label { display: block; font: 600 .75rem/1.4 var(--sans); color: var(--muted); margin-bottom: .1rem; }
 .entry.candidate { border-style: dashed; }
@@ -501,7 +502,7 @@ footer { padding-bottom: max(2rem, env(safe-area-inset-bottom)); }
 .doc .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; }
 .doc .grid th, .safety-map .grid th { position: static; padding: .5rem .7rem; font: 500 .68rem var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .doc .grid td, .safety-map .grid td { padding: .45rem .7rem; }
-.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; }
+.doc .grid td:first-child, .safety-map .grid td:first-child { min-width: 0; overflow-wrap: break-word; }
 
 /* Parameter slider */
 .dual { position: relative; height: 1.5rem; }
@@ -774,6 +775,7 @@ select { background: var(--surface); color: var(--ink); }
 .top header .menu:hover > a, .top header .menu-btn:hover, .top header .menu:has([aria-expanded=true]) > :is(a, .menu-btn), .top header .menu:has([aria-current]) > a { color: var(--forest-ink); }
 .top header .menu-btn:focus-visible, .top header .menu-list a:focus-visible { outline: 2px solid var(--forest-ink); outline-offset: 2px; }
 .top header .menu-list[hidden] { display: none; }
+@media (hover: hover) { .top header .menu:hover > .menu-list[hidden] { display: flex; } } /* GB 339: pointer devices open a menu on hover */
 .top header .menu-list { position: absolute; z-index: 30; top: 100%; left: -.75rem; min-width: 13rem; padding: .4rem; display: flex; flex-direction: column; background: var(--forest); border: 1px solid var(--forest-line); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .35); }
 .top header .menu-list a { padding: .5rem .75rem; border-radius: 5px; }
 .top header .menu-list a:hover { background: rgb(255 255 255 / .08); }
