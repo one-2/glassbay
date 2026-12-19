@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "agentsims",
   "name": "AgentSims",
-  "kind": "simulator",
+  "kind": "social-simulation",
   "type": "Swarm",
   "added": "2026-12-17",
   "params": null,

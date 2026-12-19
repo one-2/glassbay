@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "govsim",
   "name": "GovSim",
-  "kind": "simulator",
+  "kind": "economic-simulation",
   "type": "Swarm",
   "added": "2026-12-16",
   "params": null,

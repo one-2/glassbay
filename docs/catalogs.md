@@ -451,7 +451,9 @@ Filters on the page: kind, type, subject, agents, relationship. Top-level fields
 
 | Type | Use it when |
 | --- | --- |
-| 🌐 `simulator` | Open-ended social, economic or world simulation with agents. |
+| 🏘️ `social-simulation` | Social, town or network simulation where agents converse and interact. |
+| ⚖️ `economic-simulation` | Resource, market-policy or governance simulation where agents manage shared goods or incentives. |
+| 🤖 `embodied-simulation` | Physical or 3D simulation where embodied agents or robots act in space. |
 | 🎲 `game-environment` | Game with fixed rules and a win condition for several agents. |
 | 🤝 `negotiation-market` | Bargaining, trade or auction setting for several agents. |
 | 📡 `communication-testbed` | Testbed for messages, protocols or tool use between agents. |

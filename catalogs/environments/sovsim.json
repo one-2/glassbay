@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "sovsim",
   "name": "SovSim",
-  "kind": "simulator",
+  "kind": "economic-simulation",
   "type": "Swarm",
   "added": "2026-12-16",
   "params": null,
