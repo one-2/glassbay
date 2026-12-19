@@ -32,17 +32,18 @@
 
   // GB 297: meta-analysis lines for the rows of one metric. A line with no data is left out.
   const meta = (list, fold = String) => {
+    let u;
     const num = x => +x.toFixed(2), pct = f => Math.round(100 * list.filter(f).length / (list.length || 1)) + '%';
     const v = list.map(r => r.value).filter(Number.isFinite), n = v.length, mean = v.reduce((a, b) => a + b, 0) / n;
     const sd = Math.sqrt(v.reduce((a, b) => a + (b - mean) ** 2, 0) / (n - 1));
-    const by = {}; list.forEach(r => (by[r.entry.key + '|' + fold(r.model.name)] ||= []).push(r));
+    const by = {}; list.forEach(r => (by[r.metric + '|' + fold(r.model.name)] ||= []).push(r));
     const reps = Object.values(by).map(g => g.filter(r => Number.isFinite(r.value))).filter(g => new Set(g.map(r => r.source.url)).size > 1);
     const gap = Math.max(0, ...reps.map(g => Math.max(...g.map(r => r.value)) - Math.min(...g.map(r => r.value))));
     const k = new Set(list.map(r => r.setting).filter(Boolean)).size, dates = list.map(r => r.date).filter(Boolean).sort();
     return [
-      n && 'Values: ' + n + ' from ' + new Set(list.map(r => r.source.url)).size + ' sources, pooled over this entry\'s metrics and models. Mean ' + num(mean) + (n > 1 ? ', SD ' + num(sd) : '') + ', range ' + num(Math.min(...v)) + ' to ' + num(Math.max(...v)),
+      n && 'Values: ' + n + ' from ' + (u = new Set(list.map(r => r.source.url)).size) + (u > 1 ? ' sources' : ' source') + ', pooled over this entry\'s metrics and models. Mean ' + num(mean) + (n > 1 ? ', SD ' + num(sd) : '') + ', range ' + num(Math.min(...v)) + ' to ' + num(Math.max(...v)),
       'Reported: ' + pct(r => r.setting) + ' give setting' + (k ? ' (' + k + (k > 1 ? ' kinds)' : ' kind)') : '') + ', ' + pct(r => r.n != null) + ' give n, ' + pct(r => r.spread || r.spread_note) + ' give spread',
-      reps.length && 'Replication: ' + reps.length + ' entry-model pair' + (reps.length > 1 ? 's' : '') + ' with 2+ sources; largest gap ' + num(gap),
+      reps.length && 'Replication: ' + reps.length + ' metric-model pair' + (reps.length > 1 ? 's' : '') + ' with 2+ sources; largest gap ' + num(gap),
       dates.length && 'Dates: ' + dates[0] + ' to ' + dates[dates.length - 1],
     ].filter(Boolean);
   };
