@@ -1136,16 +1136,24 @@ class WhatsNew(unittest.TestCase):
 
     def test_digest(self):
         import build
+        from datetime import date
         spec = {"evals": {"title": "Evals"}}
-        self.assertEqual(build.digest_body([], spec), "")  # empty input and zero changes
-        mk = lambda i, d: {**self.entry, "id": i, "added": d, "checked": None}
-        body = build.digest_body(build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12"), mk("c", "2026-12-11"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]}), spec)
-        for expect in ("Day (from 2026-12-18): ", "Week (from 2026-12-12): ", "Month (from 2026-11-19): "):
-            self.assertIn(expect, body)
-        self.assertEqual([x.split("</a> ")[1].split("<")[0] for x in body.split("<li>")[1:]], ["1", "2", "4"])  # window edges
-        self.assertIn("Demo.", body)
-        odd = build.digest_body([{"date": "2026-12-18", "kind": "added", "catalog": "evals", "id": "x", "name": "<b>", "source": None}], {"evals": {"title": "<Tag> & Co"}})
-        self.assertIn("&lt;Tag&gt; &amp; Co", odd)  # special tokens in text
+        today = date(2026, 12, 18)
+        self.assertIn("no changes", build.digest_body([], spec, today=today))  # empty input and zero changes
+        mk = lambda i, d, c=None: {**self.entry, "id": i, "added": d, "checked": c}
+        log = build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12", "2026-12-14"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]})
+        rows = build.digest_body(log, spec, today=today).split("<tr><td>")[1:]
+        self.assertEqual([r.split("</a> ")[1].split("<")[0] for r in rows], ["1", "3", "4"])  # window edges
+        self.assertIn("&lt;Tag&gt; &amp; Co", rows[1])  # newest entries, escaped
+        self.assertNotIn("<Tag>", rows[1])
+        self.assertIn("entry.html", rows[0])  # the day window lists its entry
+        bulk = build.changes({"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY + 1)]})
+        body = build.digest_body(bulk, spec, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY + 1:,})", body)  # one line
+        self.assertNotIn("Evals</a>", body)
+        two = {"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY)], "tests": [mk("t1", "2026-12-17")]}
+        body = build.digest_body(build.changes(two), {**spec, "tests": {"title": "Tests"}}, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY:,}, Tests 1)", body)  # no change dropped
 
     def test_built_site(self):
         import build
