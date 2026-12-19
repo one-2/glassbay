@@ -74,7 +74,7 @@ NOTE = ("A lab is the organisation named on a model card. Everything here comes 
 
 def pages(shown):
     """{file name: (title, description, body)} for the index and each lab."""
-    out = {"labs.html": ("Labs", "Labs that publish model cards: their models, cards, reported evaluations and safety framework. " + NOTE, index_body(shown))}
+    out = {"labs.html": ("Labs", "Links each lab that publishes model cards to its models, the evaluations its cards report and its safety framework. " + NOTE, index_body(shown))}
     for name in lab_names(shown):
         out[page_name(name)] = (name, f"Model cards of {name}, the models they cover, the evaluations they report and the framework they name. " + NOTE, lab_body(name, shown))
     return out

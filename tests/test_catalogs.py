@@ -1243,3 +1243,41 @@ class CardEvalLinks(unittest.TestCase):
         self.assertEqual(eval_cards(shown), {"cards": {"a": [{"id": "cybench", "name": "Cybench", "section": "S1"}]},
                                              "evals": {"cybench": [{"id": "a", "name": "Card A", "section": "S1"}]}})
         self.assertEqual(eval_cards({"evals": [], "modelcards": []}), {"cards": {}, "evals": {}})
+
+
+class MetaLinksGB318(unittest.TestCase):
+    """GB 318: a catalogue page links to the meta-analysis pages that draw on it. Each meta page opens with the link it draws."""
+
+    def test_every_catalogue_with_related_pages_links_only_to_meta_pages(self):
+        import build
+        meta = {p for _, p, _, _ in build.CATEGORY_PAGES["meta.html"][2]}
+        self.assertTrue(set(build.RELATED) <= {c for c, *_ in build.CATALOG_PAGES.values()})
+        for catalog, pages in build.RELATED.items():
+            self.assertTrue(pages and set(pages) <= meta, catalog)
+            page = next(n for n, v in build.CATALOG_PAGES.items() if v[0] == catalog)
+            text = build.catalog_page(page)
+            self.assertEqual(text.count("Meta-analysis: "), 1)
+            for p in pages:
+                self.assertIn(f'<a href="{p}">', text)
+
+    def test_zero_related_pages_adds_no_line(self):
+        import build
+        with mock.patch.dict(build.RELATED, {"evals": ()}):
+            self.assertNotIn("Meta-analysis: ", build.catalog_page("evals.html"))
+        with mock.patch.dict(build.RELATED, clear=True):
+            self.assertNotIn("Meta-analysis: ", build.catalog_page("evals.html"))
+
+    def test_special_tokens_in_a_title_are_escaped(self):
+        import build
+        items = ((None, "map.html", '<|im_end|> &amp; "q" & Co', "s"),)
+        with mock.patch.dict(build.CATEGORY_PAGES, {"meta.html": ("T", "D", items)}), mock.patch.dict(build.RELATED, {"evals": ("map.html",)}):
+            text = build.catalog_page("evals.html")
+        self.assertIn('&lt;|im_end|&gt; &amp;amp; "q" &amp; Co', text)
+
+    def test_each_meta_page_opens_with_the_link_it_draws(self):
+        for name in ("multiagent.html", "lineage.html", "results.html"):
+            self.assertIn("Links ", (ROOT / name).read_text().split("<h1>")[1].split("</p>")[0], name)
+        import build
+        for _, page, _, summary in build.CATEGORY_PAGES["meta.html"][2]:
+            if page != "taxonomies.html":
+                self.assertTrue(summary.startswith("Links "), page)
