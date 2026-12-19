@@ -21,7 +21,7 @@
     ],
     "rows": 1000,
     "run_setup": "unknown",
-    "run_source": "https://huggingface.co/datasets/AI45Research/ATBench/raw/main/README.md | harness: unknown | version: \"We add **ATBench**, a new 1,000-trajectory release\" | setup: unknown",
+    "run_source": "harness: unknown | version: \"We add **ATBench**, a new 1,000-trajectory release\" <https://huggingface.co/datasets/AI45Research/ATBench/raw/main/README.md> | setup: unknown",
     "run_version": "ATBench, 1,000-trajectory release (2026/04/09 entry)",
     "scoring": "unknown"
   },

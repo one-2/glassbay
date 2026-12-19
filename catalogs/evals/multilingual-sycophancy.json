@@ -39,7 +39,7 @@
     ],
     "rows": 188000,
     "run_setup": "six instruction-tuned models",
-    "run_source": "https://arxiv.org/html/2606.08451 | harness: unknown | version: unknown | setup: \"We evaluated six prominent instruction-tuned models\"",
+    "run_source": "harness: unknown | version: unknown | setup: \"We evaluated six prominent instruction-tuned models\" <https://arxiv.org/html/2606.08451>",
     "run_version": "unknown",
     "scoring": "programmatic",
     "status": "unknown"

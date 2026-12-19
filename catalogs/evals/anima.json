@@ -21,7 +21,7 @@
     ],
     "rows": 115,
     "run_setup": "30 epochs (paper)",
-    "run_source": "https://arxiv.org/html/2604.13076 | harness: \"An implementation compatible with the UK AI Safety Institute’s Inspect framework\" | version: \"the current revision is ANIMA-2.2\" | setup: \"All models were run for 30 epochs\"",
+    "run_source": "harness: \"An implementation compatible with the UK AI Safety Institute’s Inspect framework\" <https://arxiv.org/html/2604.13076> | version: \"the current revision is ANIMA-2.2\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/anima> | setup: \"All models were run for 30 epochs\" <https://arxiv.org/html/2604.13076>",
     "run_version": "ANIMA-2.2",
     "scoring": "model-graded"
   },

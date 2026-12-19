@@ -39,7 +39,7 @@
       "text"
     ],
     "run_setup": "two outputs per prompt: greedy decoding and fully random sampling",
-    "run_source": "https://arxiv.org/html/2405.07940 | harness: \"In Figure 9 we show how to use our pypi package to load the RAID test set and run a detector on the texts.\" | version: unknown | setup: \"we generate two outputs per prompt, one with greedy decoding and the other with fully random sampling.\"",
+    "run_source": "harness: \"In Figure 9 we show how to use our pypi package to load the RAID test set and run a detector on the texts.\" <https://arxiv.org/html/2405.07940> | version: unknown | setup: \"we generate two outputs per prompt, one with greedy decoding and the other with fully random sampling.\" <https://arxiv.org/html/2405.07940>",
     "run_version": "unknown",
     "scoring": "programmatic"
   },

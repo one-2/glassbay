@@ -246,8 +246,8 @@ def validate_entry(entry, catalog, candidate=False):
     if not all(DOCKER_IMAGE.fullmatch(i) for i in details.get("docker_images", [])):
         raise ValueError("details.docker_images must be name:tag@sha256:<64 hex>")
     if ("run_version" in details or "run_setup" in details or "run_source" in details) and not (
-            "run_version" in details and "run_setup" in details and str(details.get("run_source", "")).startswith("https://")):
-        raise ValueError("details.run_version, run_setup and run_source go together, and run_source starts with an https URL")
+            "run_version" in details and "run_setup" in details and re.search(r'"\s<https://[^\s<>"]+>', str(details.get("run_source", "")))):
+        raise ValueError("details.run_version, run_setup and run_source go together, and run_source gives each quote its page as <https://...>")
     repo = [k for k in ("inspect_repo", "inspect_repo_commit", "inspect_repo_task") if k in details]
     if repo and len(repo) != 3:
         raise ValueError("details.inspect_repo, inspect_repo_commit and inspect_repo_task go together")

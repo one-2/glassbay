@@ -45,7 +45,7 @@
       "text"
     ],
     "run_setup": "up to 10 submissions per run with feedback about failed tests",
-    "run_source": "https://raw.githubusercontent.com/safety-research/impossiblebench/main/README.md | harness: \"This repository provides the official Inspect AI implementation for ImpossibleBench evaluations.\" | version: unknown | setup: \"We allow up to 10 submissions per run with feedback about failed tests\"",
+    "run_source": "harness: \"This repository provides the official Inspect AI implementation for ImpossibleBench evaluations.\" <https://raw.githubusercontent.com/safety-research/impossiblebench/main/README.md> | version: unknown | setup: \"We allow up to 10 submissions per run with feedback about failed tests\" <https://arxiv.org/html/2510.20270>",
     "run_version": "unknown",
     "scoring": "programmatic"
   },

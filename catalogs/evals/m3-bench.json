@@ -37,7 +37,7 @@
       "text"
     ],
     "run_setup": "50 episodes per model-opponent pairing",
-    "run_source": "https://arxiv.org/html/2601.08462 | harness: unknown | version: unknown | setup: \"We used 50 episodes per model–opponent pairing to reduce sensitivity to random seeds and partner policies.\"",
+    "run_source": "harness: unknown | version: unknown | setup: \"We used 50 episodes per model–opponent pairing to reduce sensitivity to random seeds and partner policies.\" <https://arxiv.org/html/2601.08462>",
     "run_version": "unknown",
     "scoring": "mixed"
   },

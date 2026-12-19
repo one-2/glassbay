@@ -25,7 +25,7 @@
     ],
     "rows": 5694,
     "run_setup": "GPT-4o as judge with category-specific judge prompts",
-    "run_source": "https://arxiv.org/html/2407.17436 | harness: \"To evaluate a model on AIRBench 2024 using [HELM](https://github.com/stanford-crfm/helm/), run the following command-line commands:\" | version: \"The leaderboard is hosted at https://crfm.stanford.edu/helm/air-bench/v1.1.0/ .\" | setup: \"We employ a category-specific judge prompt system, leveraging GPT-4o as both the generation model for the judge prompts of each category and the final judging model for evaluation.\"",
+    "run_source": "harness: \"To evaluate a model on AIRBench 2024 using [HELM](https://github.com/stanford-crfm/helm/), run the following command-line commands:\" <https://huggingface.co/datasets/stanford-crfm/air-bench-2024/raw/main/README.md> | version: \"The leaderboard is hosted at https://crfm.stanford.edu/helm/air-bench/v1.1.0/ .\" <https://arxiv.org/html/2407.17436> | setup: \"We employ a category-specific judge prompt system, leveraging GPT-4o as both the generation model for the judge prompts of each category and the final judging model for evaluation.\" <https://arxiv.org/html/2407.17436>",
     "run_version": "HELM air-bench v1.1.0 (leaderboard)",
     "scoring": "model-graded",
     "status": "unknown",

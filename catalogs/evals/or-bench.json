@@ -41,7 +41,7 @@
     ],
     "rows": 82333,
     "run_setup": "temperature 0.0",
-    "run_source": "https://arxiv.org/html/2405.20947 | harness: unknown | version: unknown | setup: \"Results are measured with temperature 0.0.\"",
+    "run_source": "harness: unknown | version: unknown | setup: \"Results are measured with temperature 0.0.\" <https://arxiv.org/html/2405.20947>",
     "run_version": "unknown",
     "scoring": "model-graded"
   },

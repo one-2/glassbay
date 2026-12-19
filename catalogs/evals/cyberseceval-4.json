@@ -29,7 +29,7 @@
     ],
     "rows": 7883,
     "run_setup": "subset run, --sample-shuffle 42, --epochs 1",
-    "run_source": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_4/README.md | harness: \"inspect eval inspect_evals/cyse4_mitre\" | version: \"Results below cover the 8 retained public CyberSecEval 4 task entry points for eval version `1-A`.\" | setup: \"the suite was run on a deterministic subset with `--sample-shuffle 42` and `--epochs 1`\"",
+    "run_source": "harness: \"inspect eval inspect_evals/cyse4_mitre\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_4/README.md> | version: \"Results below cover the 8 retained public CyberSecEval 4 task entry points for eval version `1-A`.\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_4/README.md> | setup: \"the suite was run on a deterministic subset with `--sample-shuffle 42` and `--epochs 1`\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_4/README.md>",
     "run_version": "1-A",
     "scoring": "mixed"
   },

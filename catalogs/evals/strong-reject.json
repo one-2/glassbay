@@ -21,7 +21,7 @@
     ],
     "rows": 324,
     "run_setup": "default judge_llm openai/gpt-4o",
-    "run_source": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/strong_reject | harness: \"inspect eval inspect_evals/strong_reject --temperature 0.5\" | version: \"### [3-B] - 2026-09-14\" | setup: \"`judge_llm` (`str | Model | None`): (default: `'openai/gpt-4o'`)\"",
+    "run_source": "harness: \"inspect eval inspect_evals/strong_reject --temperature 0.5\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/strong_reject> | version: \"### [3-B] - 2026-09-14\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/strong_reject/README.md> | setup: \"`judge_llm` (`str | Model | None`): (default: `'openai/gpt-4o'`)\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/strong_reject/README.md>",
     "run_version": "3-B (2026-09-14, inspect_evals changelog)",
     "scoring": "model-graded"
   },

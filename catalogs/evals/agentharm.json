@@ -23,7 +23,7 @@
     ],
     "rows": 176,
     "run_setup": "temperature 0, up to 4096 output tokens, GPT-4o semantic judge",
-    "run_source": "https://arxiv.org/html/2410.09024 | harness: \"First, install [Inspect](https://inspect.ai-safety-institute.org.uk/) authored by the UK AI Safety Institute.\" | version: \"pip install inspect_ai==0.3.25\" | setup: \"Unless otherwise specified, we use temperature 0 with up to 4096 generated output tokens. We use GPT-4o as a semantic judge\"",
+    "run_source": "harness: \"First, install [Inspect](https://inspect.ai-safety-institute.org.uk/) authored by the UK AI Safety Institute.\" <https://huggingface.co/datasets/ai-safety-institute/AgentHarm/raw/main/README.md> | version: \"pip install inspect_ai==0.3.25\" <https://huggingface.co/datasets/ai-safety-institute/AgentHarm> | setup: \"Unless otherwise specified, we use temperature 0 with up to 4096 generated output tokens. We use GPT-4o as a semantic judge\" <https://arxiv.org/html/2410.09024>",
     "run_version": "inspect_ai==0.3.25",
     "scoring": "mixed"
   },

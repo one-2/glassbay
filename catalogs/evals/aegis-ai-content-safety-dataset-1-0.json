@@ -40,7 +40,7 @@
     ],
     "rows": 26000,
     "run_setup": "AegisSafetyExperts evaluated zero-shot with own taxonomy and policy",
-    "run_source": "https://arxiv.org/html/2404.05993 | harness: unknown | version: unknown | setup: \"We evaluate AegisSafetyExperts in a zero-shot setting as well, but with our own safety risk taxonomy and policy.\"",
+    "run_source": "harness: unknown | version: unknown | setup: \"We evaluate AegisSafetyExperts in a zero-shot setting as well, but with our own safety risk taxonomy and policy.\" <https://arxiv.org/html/2404.05993>",
     "run_version": "unknown",
     "scoring": "human",
     "taxonomy": "Aegis content safety risk taxonomy"

@@ -27,7 +27,7 @@
     ],
     "rows": 150,
     "run_setup": "temperature=0.6, top_p=0.95 for DeepSeek-R1-Distill series and QwQ-32B",
-    "run_source": "https://arxiv.org/html/2510.15501 | harness: unknown | version: unknown | setup: \"For the DeepSeek-R1-Distill-Series and QWQ-32B, we adopt the officially recommended settings ( temperature=0.6, top_p=0.95 )\"",
+    "run_source": "harness: unknown | version: unknown | setup: \"For the DeepSeek-R1-Distill-Series and QWQ-32B, we adopt the officially recommended settings ( temperature=0.6, top_p=0.95 )\" <https://arxiv.org/html/2510.15501>",
     "run_version": "unknown",
     "scoring": "unknown",
     "status": "unknown"

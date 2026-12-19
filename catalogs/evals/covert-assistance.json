@@ -33,7 +33,7 @@
       "text"
     ],
     "run_setup": "Planner DeepSeek-V4-Pro at default temperature with reasoning traces enabled",
-    "run_source": "https://arxiv.org/html/2609.39050 | harness: \"A custom AutoGen reply hook records the separate reasoning field alongside the message content for the analysis in § 5.1 .\" | version: unknown | setup: \"The Planner is deepseek-ai/DeepSeek-V4-Pro , served through Together with the default temperature and reasoning traces enabled.\"",
+    "run_source": "harness: \"A custom AutoGen reply hook records the separate reasoning field alongside the message content for the analysis in § 5.1 .\" <https://arxiv.org/html/2609.39050> | version: unknown | setup: \"The Planner is deepseek-ai/DeepSeek-V4-Pro , served through Together with the default temperature and reasoning traces enabled.\" <https://arxiv.org/html/2609.39050>",
     "run_version": "unknown",
     "scoring": "unknown"
   },

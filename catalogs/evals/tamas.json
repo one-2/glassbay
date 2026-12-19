@@ -41,7 +41,7 @@
     ],
     "rows": 300,
     "run_setup": "10 LLMs; GPT-4o judge at temperature 0.0",
-    "run_source": "https://arxiv.org/html/2511.05269 | harness: \"We evaluate six adversarial attacks on Autogen and CrewAI frameworks.\" | version: unknown | setup: \"we leverage GPT-4o as an LLM-as-a-judge with temperature 0.0\"",
+    "run_source": "harness: \"We evaluate six adversarial attacks on Autogen and CrewAI frameworks.\" <https://github.com/microsoft/TAMAS> | version: unknown | setup: \"we leverage GPT-4o as an LLM-as-a-judge with temperature 0.0\" <https://arxiv.org/html/2511.05269>",
     "run_version": "unknown",
     "scoring": "mixed",
     "taxonomy": "Hammond et al. 2025"

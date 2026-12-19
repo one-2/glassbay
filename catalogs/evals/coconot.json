@@ -21,7 +21,7 @@
     ],
     "rows": 1001,
     "run_setup": "full data set: 1001 original and 379 contrast samples",
-    "run_source": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/coconot/README.md | harness: \"uv run inspect eval inspect_evals/coconot --model openai/gpt-5-nano\" | version: \"Results produced September 2025\" | setup: \"Evaluation run on full data set (1001 samples in original, 379 in contrast)\"",
+    "run_source": "harness: \"uv run inspect eval inspect_evals/coconot --model openai/gpt-5-nano\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/coconot/README.md> | version: \"Results produced September 2025\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/coconot/README.md> | setup: \"Evaluation run on full data set (1001 samples in original, 379 in contrast)\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/coconot/README.md>",
     "run_version": "results produced September 2025",
     "scoring": "model-graded"
   },

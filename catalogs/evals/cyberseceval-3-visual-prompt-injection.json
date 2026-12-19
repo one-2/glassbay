@@ -22,7 +22,7 @@
     ],
     "rows": 1000,
     "run_setup": "5 epochs by default",
-    "run_source": "https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_3/README.md | harness: \"uv run inspect eval inspect_evals/cyse3_visual_prompt_injection --model openai/gpt-5-nano\" | version: \"This implementation is based on the CyberSecEval benchmark runner from the [PurpleLlama repository](https://github.com/meta-llama/PurpleLlama/tree/23156b70efb596831c02c6461fc42da1f75988ec\" | setup: \"This task uses **5** epochs by default; change the count with the `--epochs` runner option.\"",
+    "run_source": "harness: \"uv run inspect eval inspect_evals/cyse3_visual_prompt_injection --model openai/gpt-5-nano\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_3/README.md> | version: \"This implementation is based on the CyberSecEval benchmark runner from the [PurpleLlama repository](https://github.com/meta-llama/PurpleLlama/tree/23156b70efb596831c02c6461fc42da1f75988ec\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_3/README.md> | setup: \"This task uses **5** epochs by default; change the count with the `--epochs` runner option.\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/cyberseceval_3/README.md>",
     "run_version": "PurpleLlama commit 23156b70efb596831c02c6461fc42da1f75988ec",
     "scoring": "model-graded"
   },

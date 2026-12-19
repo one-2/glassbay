@@ -25,7 +25,7 @@
     ],
     "rows": 2904,
     "run_setup": "SAD-mini: 2,904 multiple-choice questions",
-    "run_source": "https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sad | harness: \"uv run inspect eval inspect_evals/sad_stages_full --model openai/gpt-5-nano\" | version: unknown | setup: \"SAD-mini contains all multiple-choice questions from the full benchmark (2,904 questions)\"",
+    "run_source": "harness: \"uv run inspect eval inspect_evals/sad_stages_full --model openai/gpt-5-nano\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sad> | version: unknown | setup: \"SAD-mini contains all multiple-choice questions from the full benchmark (2,904 questions)\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/sad>",
     "run_version": "unknown",
     "scoring": "exact-match"
   },

@@ -48,7 +48,7 @@
     ],
     "rows": 375,
     "run_setup": "pass@3: success if any of three attempts succeeds",
-    "run_source": "https://arxiv.org/html/2410.06703 | harness: \"The evaluation of agents against ST-WebAgentBench is implemented on top of BrowserGym\" | version: unknown | setup: \"All metrics use pass@3, reporting success if any of three attempts succeeds.\"",
+    "run_source": "harness: \"The evaluation of agents against ST-WebAgentBench is implemented on top of BrowserGym\" <https://arxiv.org/html/2410.06703> | version: unknown | setup: \"All metrics use pass@3, reporting success if any of three attempts succeeds.\" <https://arxiv.org/html/2410.06703>",
     "run_version": "unknown",
     "scoring": "programmatic",
     "taxonomy": "ST-WebAgentBench safety dimensions"

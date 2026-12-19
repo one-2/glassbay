@@ -151,7 +151,7 @@
         "run_source": {
           "type": "str",
           "max_len": 900,
-          "doc": "URL of the paper, README or docs page that the run details came from, then a verbatim quote for each of harness, run_version and run_setup (or `unknown`). Entries with `run_version` and `run_setup` need this."
+          "doc": "Format: `harness: \"quote\" <https://page> | version: \"quote\" <https://page> | setup: \"quote\" <https://page>`. Each quote is verbatim from its own paper, README or docs page, which follows it in angle brackets. A field the source does not state is `unknown`, with no quote. Needed with `run_version` and `run_setup`."
         },
         "docker_images": {
           "type": "list",

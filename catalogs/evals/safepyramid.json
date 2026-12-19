@@ -54,7 +54,7 @@
     ],
     "rows": 3000,
     "run_setup": "10 frontier LLMs and 5 policy-configurable guardrails evaluated",
-    "run_source": "https://huggingface.co/datasets/ByteDance/SafePyramid | harness: \"Official harness — pip install safepyramid\" | version: \"Latest version — v1.1 (2026-07-06)\" | setup: \"we evaluate 10 frontier LLMs and 5 policy-configurable guardrails\"",
+    "run_source": "harness: \"Official harness — pip install safepyramid\" <https://huggingface.co/datasets/ByteDance/SafePyramid> | version: \"Latest version — v1.1 (2026-07-06)\" <https://huggingface.co/datasets/ByteDance/SafePyramid> | setup: \"we evaluate 10 frontier LLMs and 5 policy-configurable guardrails\" <https://arxiv.org/abs/2606.29887>",
     "run_version": "v1.1 (2026-07-06)",
     "scoring": "programmatic",
     "status": "maintained"

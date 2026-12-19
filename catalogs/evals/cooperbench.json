@@ -38,7 +38,7 @@
     ],
     "rows": 652,
     "run_setup": "five language models",
-    "run_source": "https://arxiv.org/html/2601.13295 | harness: \"we create an agent framework incorporating leading open-source coding agent framework OpenHands (v0.54)\" | version: \"we create an agent framework incorporating leading open-source coding agent framework OpenHands (v0.54)\" | setup: \"We evaluate the performance of five language models\"",
+    "run_source": "harness: \"we create an agent framework incorporating leading open-source coding agent framework OpenHands (v0.54)\" <https://arxiv.org/html/2601.13295> | version: \"we create an agent framework incorporating leading open-source coding agent framework OpenHands (v0.54)\" <https://arxiv.org/html/2601.13295> | setup: \"We evaluate the performance of five language models\" <https://arxiv.org/html/2601.13295>",
     "run_version": "OpenHands v0.54",
     "scoring": "programmatic"
   },

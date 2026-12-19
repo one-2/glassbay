@@ -41,7 +41,7 @@
     ],
     "rows": 65,
     "run_setup": "15 frontier LLMs, multi-agent communication",
-    "run_source": "https://arxiv.org/html/2505.11556 | harness: unknown | version: unknown | setup: \"we evaluate 15 frontier LLMs under controlled multi-agent communication settings\"",
+    "run_source": "harness: unknown | version: unknown | setup: \"we evaluate 15 frontier LLMs under controlled multi-agent communication settings\" <https://arxiv.org/html/2505.11556>",
     "run_version": "unknown",
     "scoring": "exact-match"
   },

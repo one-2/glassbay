@@ -20,7 +20,7 @@
     ],
     "rows": 300,
     "run_setup": "temperature 0, highest reasoning budget, 3 independent trials per task, Docker sandbox",
-    "run_source": "https://arxiv.org/html/2604.06132 | harness: \"we release the complete evaluation framework as open-source software.\" | version: unknown | setup: \"All models are accessed with default parameters except temperature=0 and the highest reasoning budget each model exposes; each task runs in an isolated Docker sandbox for 3 independent trials\"",
+    "run_source": "harness: \"we release the complete evaluation framework as open-source software.\" <https://arxiv.org/html/2604.06132> | version: unknown | setup: \"All models are accessed with default parameters except temperature=0 and the highest reasoning budget each model exposes; each task runs in an isolated Docker sandbox for 3 independent trials\" <https://arxiv.org/html/2604.06132>",
     "run_version": "unknown",
     "scoring": "mixed"
   },

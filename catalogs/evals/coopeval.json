@@ -35,7 +35,7 @@
       "text"
     ],
     "run_setup": "temperature 1",
-    "run_source": "https://arxiv.org/html/2604.15267 | harness: \"It serves as a research framework for simulating societies of Large Language Model (LLM) agents interacting in mixed-motive games.\" | version: unknown | setup: \"We set the LLM’s temperature parameter to 1 1 throughout.\"",
+    "run_source": "harness: \"It serves as a research framework for simulating societies of Large Language Model (LLM) agents interacting in mixed-motive games.\" <https://github.com/Xiao215/CoopEval> | version: unknown | setup: \"We set the LLM’s temperature parameter to 1 1 throughout.\" <https://arxiv.org/html/2604.15267>",
     "run_version": "unknown",
     "scoring": "unknown"
   },

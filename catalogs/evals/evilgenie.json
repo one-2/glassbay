@@ -38,7 +38,7 @@
       "text"
     ],
     "run_setup": "10 minutes per problem for each agent",
-    "run_source": "https://arxiv.org/html/2511.21654 | harness: \"testing many models using Inspect’s basic_agent scaffold, we also measure reward hacking rates for three popular proprietary coding agents: OpenAI’s Codex, Anthropic’s Claude Code, and Google’s Gemini CLI\" | version: \"We use “hard” difficulty problems from releases v5 and v6, for a total of 154 problems.\" | setup: \"Agents are given 10 minutes to work in their directory.\"",
+    "run_source": "harness: \"testing many models using Inspect’s basic_agent scaffold, we also measure reward hacking rates for three popular proprietary coding agents: OpenAI’s Codex, Anthropic’s Claude Code, and Google’s Gemini CLI\" <https://arxiv.org/html/2511.21654> | version: \"We use “hard” difficulty problems from releases v5 and v6, for a total of 154 problems.\" <https://arxiv.org/html/2511.21654> | setup: \"Agents are given 10 minutes to work in their directory.\" <https://arxiv.org/html/2511.21654>",
     "run_version": "LiveCodeBench releases v5 and v6",
     "scoring": "mixed"
   },
