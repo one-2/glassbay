@@ -17,7 +17,7 @@ def row(**kw):
 
 
 def record(**kw):
-    base = {"entry": "evals/x", "source_url": "https://arxiv.org/abs/2601.00001", "locator": "Table 1", "model": "Model A", "metric": "accuracy", "setting": None, "value": 91.5,
+    base = {"entry": "evals/x", "source_url": "https://arxiv.org/abs/2601.00001", "locator": "Table 1", "model": "Model A", "metric": "accuracy", "setting": None, "value": 91.5, "unit": "%",
             "verified": "2026-12-18", "quote": "| Model A | 91.5 |"}
     return {**base, **kw}
 
@@ -62,6 +62,13 @@ class Mark(unittest.TestCase):
     def test_orphans_lists_records_that_name_no_row(self):
         self.assertEqual(verified.orphans({"evals/x": [row()]}, [record(), record(value=1)]), [record(value=1)])
         self.assertEqual(verified.orphans({}, []), [])
+
+
+    def test_unit_and_role_are_part_of_the_key(self):
+        scores = {"evals/x": [row(), row(unit="points"), row(role="judge")]}
+        marked = verified.mark(scores, [record()])["evals/x"]
+        self.assertEqual([bool(r.get("verified")) for r in marked], [True, False, False])
+        self.assertEqual([bool(r.get("verified")) for r in verified.mark(scores, [record(unit="points")])["evals/x"]], [False, True, False])
 
 
 class Load(unittest.TestCase):
@@ -119,6 +126,8 @@ class Page(unittest.TestCase):
         self.assertIn("const records = showAll ? everything : everything.filter(r => r.verified)", js)
         self.assertIn(".get('unverified') === '1'", js)  # an unknown or missing value falls back to verified only
         self.assertIn("No verified results.", js)  # zero verified rows
+        self.assertIn("(showAll ? '&unverified=1' : '')", js)  # the table-view model link keeps the toggle
+        self.assertIn("' are verified.'", js)  # the unverified warning states the row count
         self.assertNotIn("innerHTML", js)
         self.assertIn("{ id: 'verified', name: 'Verified'", (ROOT / "results-viewer.js").read_text())  # table view and entry viewer
         self.assertIn("['verified', r => r.verified && r.verified.date]", (ROOT / "export.js").read_text())  # CSV and JSON export

@@ -16,12 +16,12 @@ def key(entry, r):
     if not isinstance(r, dict):
         return None
     get = lambda x, k: x.get(k) if isinstance(x, dict) else None
-    return (entry, get(r.get("source"), "url"), r.get("locator"), get(r.get("model"), "name"), r.get("metric"), r.get("setting") or "", r.get("value"))
+    return (entry, get(r.get("source"), "url"), r.get("locator"), get(r.get("model"), "name"), r.get("metric"), r.get("setting") or "", r.get("value"), r.get("unit") or "", r.get("role") or "")
 
 
 def rec_key(rec):
-    """The key of a record. A null setting equals an empty one. A value of 0 stays 0."""
-    return tuple((rec[x] or "") if x == "setting" else rec[x] for x in KEY)
+    """The key of a record. A null setting, unit or role equals an empty one; unit and role are optional. A value of 0 stays 0."""
+    return tuple((rec[x] or "") if x == "setting" else rec[x] for x in KEY) + (rec.get("unit") or "", rec.get("role") or "")
 
 
 def load(path=FILE):
