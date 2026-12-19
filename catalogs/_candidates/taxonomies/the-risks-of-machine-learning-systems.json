@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv paper is publicly available and serves as the release (usable=yes). It explicitly proposes a taxonomy of first- and second-order risks and system failures for ML systems, making it useful for AI safety risk classification (useful=yes). The authors are the original creators of this…",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "the-risks-of-machine-learning-systems",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2204.09852",
+    "Source": "https://airisk.mit.edu/risks#Tan2022"
+  },
+  "name": "The Risks of Machine Learning Systems",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}

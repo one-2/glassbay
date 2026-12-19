@@ -184,23 +184,29 @@ def whatsnew_body(shown, spec_of, heading="h3"):
 
 
 def category_body(name, shown, unchecked=None):
-    """Subpage list for one category landing page: title, summary and entry count."""
+    """Subpage summary table and list for one category landing page (GB 243, GB 311)."""
     unchecked = unchecked or {}
-    _, _, items = CATEGORY_PAGES[name]
-    rows = []
-    for catalog, page, title, summary in items:
-        if catalog is not None and catalog not in shown:
-            continue
-        if catalog is None:
-            meta = ""
-        else:
-            n = len(shown.get(catalog, []))
-            u = len(unchecked.get(catalog, []))
-            meta = f"<span>{n:,} {'entry' if n == 1 else 'entries'}" + (f" + {u:,} unchecked" if u else "") + "</span>"
-        rows.append(f'      <li><div><a href="{escape(page)}">{escape(title)}</a><div class="map-why">{escape(summary)}</div></div>{meta}</li>\n')
-    if not rows:
+    visible = [(c, p, t, s) for c, p, t, s in CATEGORY_PAGES[name][2] if c is None or c in shown]
+    if not visible:
         return "    <p>No pages in this category.</p>\n"
-    return "    <section>\n      <ul>\n" + "".join(rows) + "      </ul>\n    </section>\n"
+    cats = [c for c, *_ in visible if c is not None]
+    all_cats = len(cats) == len(visible)
+    tot_n = sum(len(shown[c]) for c in cats)
+    tot_u = sum(len(unchecked.get(c, [])) for c in cats)
+    noun = ("catalogue" if len(cats) == 1 else "catalogues") if all_cats else "pages"
+    head = f"{len(visible)} {noun}, {tot_n:,} checked {'entry' if tot_n == 1 else 'entries'}" + (f" ({tot_u:,} unchecked)" if tot_u else "") + "."
+    trows, cards = [], []
+    for cat, page, title, summary in visible:
+        href, label, extra = escape(page), escape(title), ""
+        if cat is not None:
+            group, u = shown[cat], len(unchecked.get(cat, []))
+            n, kinds = len(group), Counter(e.get("kind") for e in group if e.get("kind"))
+            trows.append(f'<tr><td><a href="{href}">{label}</a></td><td class="num">{n:,}</td><td class="num">{u:,}</td><td class="num">{len(kinds)}</td><td class="num">{f"{round(100 * n / tot_n)}%" if tot_n else "–"}</td></tr>')
+            klist = "".join(f'<li><a href="{href}?kind={quote(str(k))}">{escape(str(k))}</a> <span class="map-why">{c:,}</span></li>' for k, c in sorted(kinds.items(), key=lambda x: (-x[1], str(x[0]))))
+            extra = f'<div><span class="map-why"><a href="{href}">{n:,} checked</a></span>' + (f'<span class="map-why"><a href="{href}?tier=all">{u:,} unchecked</a></span>' if u else "") + (f'<details><summary>Kinds · {len(kinds)}</summary><ul>{klist}</ul></details>' if kinds else "") + "</div>"
+        cards.append(f'<article class="entry full"><h3><a href="{href}">{label}</a></h3><p class="behavior">{escape(summary)}</p>{extra}</article>')
+    table = (f'<div class="table-wrap"><table class="grid"><caption class="sr">Summary by catalogue</caption><thead><tr><th>Catalogue</th><th>Checked (n)</th><th>Unchecked</th><th>Kinds</th><th>Share</th></tr></thead><tbody>{"".join(trows)}</tbody></table></div>\n' if len(cats) > 1 else "")
+    return f'    <p id="status">{head}</p>\n{table}    <section class="map-group"><h2>{"Catalogues" if all_cats else "Pages"}</h2><div class="map-cards">{"".join(cards)}</div></section>\n'
 
 
 def category_page(name, shown, unchecked=None, fields=None):
