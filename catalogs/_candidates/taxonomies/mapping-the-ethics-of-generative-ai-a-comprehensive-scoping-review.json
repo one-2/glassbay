@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv preprint is publicly available, it explicitly presents a structured taxonomy of 378 normative issues across 19 topic areas focused on generative AI, it is authored by Thilo Hagendorff as an original contribution, and it is supported by an arXiv paper from the author.",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "mapping-the-ethics-of-generative-ai-a-comprehensive-scoping-review",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2402.08323",
+    "Source": "https://airisk.mit.edu/risks#Hagendorff2024"
+  },
+  "name": "Mapping the Ethics of Generative AI: A Comprehensive Scoping Review",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}

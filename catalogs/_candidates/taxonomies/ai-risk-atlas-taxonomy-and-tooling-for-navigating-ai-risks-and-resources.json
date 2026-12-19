@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv paper is publicly available, introduces a structured taxonomy specifically for AI risks, is the authors' own work rather than a mirror, and is backed by a named organisation and a paper.",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "ai-risk-atlas-taxonomy-and-tooling-for-navigating-ai-risks-and-resources",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.05780",
+    "Source": "https://airisk.mit.edu/risks#Bagehorn2025"
+  },
+  "name": "AI Risk Atlas: Taxonomy and Tooling for Navigating AI Risks and Resources",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}
