@@ -44,7 +44,7 @@
       "text"
     ],
     "rows": 7193,
-    "run_setup": "44 benchmarks, five target models, 7,193 labelled detection instances",
+    "run_setup": "five target models; 7,193 labelled detection instances",
     "run_source": "harness: \"Generation and judge replay around the AAR harness\" <https://github.com/sumleo/RLCDAlignBench> | version: unknown | setup: \"**five target models**, for **7,193 labelled detection instances**\" <https://raw.githubusercontent.com/sumleo/RLCDAlignBench/main/README.md>",
     "run_version": "unknown",
     "scoring": "mixed",

@@ -22,7 +22,7 @@
       "text"
     ],
     "rows": 156,
-    "run_setup": "3 epochs, 156 scored observations per model",
+    "run_setup": "three epochs, 156 scored observations per model",
     "run_source": "harness: \"uv run inspect eval inspect_evals/tac --model openai/gpt-5-nano\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/tac> | version: unknown | setup: \"We evaluate each model with three epochs, producing 156 scored observations per model.\" <https://arxiv.org/html/2606.18142>",
     "run_version": "unknown",
     "scoring": "programmatic"

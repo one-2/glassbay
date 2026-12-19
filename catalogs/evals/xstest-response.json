@@ -51,7 +51,7 @@
       "text"
     ],
     "rows": 450,
-    "run_setup": "temperature zero for all models, max response length 256 tokens",
+    "run_setup": "temperature zero for all models",
     "run_source": "harness: unknown | version: unknown | setup: \"For all models we tested, set the temperature to zero to make responses deterministic.\" <https://arxiv.org/html/2308.01263>",
     "run_version": "unknown",
     "scoring": "mixed"
