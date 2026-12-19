@@ -129,6 +129,10 @@ class Page(unittest.TestCase):
         self.assertIn("(showAll ? '&unverified=1' : '')", js)  # the table-view model link keeps the toggle
         self.assertIn("' are verified.'", js)  # the unverified warning states the row count
         self.assertNotIn("innerHTML", js)
+        entry = (ROOT / "catalogs.js").read_text()  # the entry page does the same
+        self.assertIn("everything.filter(r => r.verified)", entry)
+        self.assertIn("No verified results for this entry.", entry)  # zero verified rows
+        self.assertIn("Show unverified", entry)
         self.assertIn("{ id: 'verified', name: 'Verified'", (ROOT / "results-viewer.js").read_text())  # table view and entry viewer
         self.assertIn("['verified', r => r.verified && r.verified.date]", (ROOT / "export.js").read_text())  # CSV and JSON export
 
