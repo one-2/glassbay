@@ -40,7 +40,7 @@
     const gap = Math.max(0, ...reps.map(g => Math.max(...g.map(r => r.value)) - Math.min(...g.map(r => r.value))));
     const k = new Set(list.map(r => r.setting).filter(Boolean)).size, dates = list.map(r => r.date).filter(Boolean).sort();
     return [
-      n && 'Values: ' + n + ' from ' + new Set(list.map(r => r.source.url)).size + ' sources. Pooled over evals and models, mean ' + num(mean) + (n > 1 ? ', SD ' + num(sd) : '') + ', range ' + num(Math.min(...v)) + ' to ' + num(Math.max(...v)),
+      n && 'Values: ' + n + ' from ' + new Set(list.map(r => r.source.url)).size + ' sources, pooled over this entry\'s metrics and models. Mean ' + num(mean) + (n > 1 ? ', SD ' + num(sd) : '') + ', range ' + num(Math.min(...v)) + ' to ' + num(Math.max(...v)),
       'Reported: ' + pct(r => r.setting) + ' give setting' + (k ? ' (' + k + (k > 1 ? ' kinds)' : ' kind)') : '') + ', ' + pct(r => r.n != null) + ' give n, ' + pct(r => r.spread || r.spread_note) + ' give spread',
       reps.length && 'Replication: ' + reps.length + ' entry-model pair' + (reps.length > 1 ? 's' : '') + ' with 2+ sources; largest gap ' + num(gap),
       dates.length && 'Dates: ' + dates[0] + ' to ' + dates[dates.length - 1],

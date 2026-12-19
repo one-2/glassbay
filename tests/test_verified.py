@@ -120,16 +120,12 @@ class TrustedCore(unittest.TestCase):
 
 
 class Page(unittest.TestCase):
-    def test_results_page_shows_verified_rows_first_with_a_toggle(self):
-        page, js = (ROOT / "results.html").read_text(), (ROOT / "results.js").read_text()
-        self.assertIn('id="rl-unv"', page)
-        self.assertIn("const records = showAll ? everything : everything.filter(r => r.verified)", js)
-        self.assertIn(".get('unverified') === '1'", js)  # an unknown or missing value falls back to verified only
-        self.assertIn("No verified results.", js)  # zero verified rows
-        self.assertIn("(showAll ? '&unverified=1' : '')", js)  # the table-view model link keeps the toggle
-        self.assertIn("' are verified.'", js)  # the unverified warning states the row count
-        self.assertNotIn("innerHTML", js)
-        entry = (ROOT / "catalogs.js").read_text()  # the entry page does the same
+    def test_results_page_and_export_carry_the_verified_column(self):
+        page = (ROOT / "results.html").read_text()  # GB 320: the page is the data export, with the verified count and column
+        self.assertIn("{{verified}} of {{rows}} rows are verified", page)
+        self.assertIn("<code>verified</code>", page)
+        self.assertNotIn("innerHTML", page)
+        entry = (ROOT / "catalogs.js").read_text()  # GB 271: the entry page hides unverified rows by default
         self.assertIn("everything.filter(r => r.verified)", entry)
         self.assertIn("No verified results for this entry.", entry)  # zero verified rows
         self.assertIn("Show unverified", entry)
