@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page provides direct weights links (usable), the model is explicitly designed as a guardrail for agentic AI to detect and block operational threats (useful), it is developed by the SingGuard team/Ant Group as their own release rather than a mirror or variant of a listed entry…",
+  "catalog": "control",
+  "details": {},
+  "id": "inclusionai-singguard-nsfa-2b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/inclusionAI/SingGuard-NSFA-2B"
+  },
+  "name": "inclusionAI/SingGuard-NSFA-2B",
+  "source": {
+    "published": "2026-07-16"
+  },
+  "tags": [
+    "SingGuard-NSFA"
+  ],
+  "tier": "candidate"
+}

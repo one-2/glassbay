@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights are publicly available on Hugging Face. Useful: it is a prompt injection/jailbreak classifier for LLMs and agents. Original: the page describes the authors' own release from their account. Credible: Patronus is a named AI security company/lab.",
+  "catalog": "control",
+  "details": {},
+  "id": "patronus-studio-wolf-defender-prompt-injection-small",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/patronus-studio/wolf-defender-prompt-injection-small"
+  },
+  "name": "patronus-studio/wolf-defender-prompt-injection-small",
+  "params": 140642306,
+  "source": {
+    "published": "2026-04-15"
+  },
+  "tags": [
+    "transformers",
+    "joblib",
+    "onnx",
+    "safetensors",
+    "modernbert",
+    "fill-mask"
+  ],
+  "tier": "candidate"
+}

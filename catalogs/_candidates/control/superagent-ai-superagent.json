@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The SDK and API are publicly available now, its primary function is detecting and blocking prompt injections and unsafe agent actions, it is the original release by the superagent-ai team, and it comes from a named organisation with a public API and open-source code.",
+  "catalog": "control",
+  "details": {},
+  "id": "superagent-ai-superagent",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/superagent-ai/superagent"
+  },
+  "name": "superagent-ai/superagent",
+  "source": {
+    "published": "2023-05-10"
+  },
+  "tags": [
+    "ai",
+    "anthropic",
+    "guardrails",
+    "llm",
+    "openai",
+    "prompt-injection"
+  ],
+  "tier": "candidate"
+}

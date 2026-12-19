@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "games-for-ai-control",
+  "name": "Games for AI Control",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai control",
+    "game theory",
+    "trusted monitoring"
+  ],
+  "behavior": "A formal model of the red-team exercise that tests deployment protocols for untrusted AI. It treats the exercise as a multi-objective, partially observable stochastic game, so existing algorithms can find Pareto-optimal protocols. The kind is other because it is an analysis method.",
+  "setup": "The authors reduce the game to a special zero-sum case. They apply it to untrusted LLMs as programming assistants, with Trusted Monitoring protocols that use a weaker model and limited human oversight.",
+  "evidence": "Abstract: the work reports improvements over earlier empirical studies. The abstract gives no numbers.",
+  "limitation": "I read the abstract only. The abstract names no attack policy and gives no figures.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.07985"
+  },
+  "details": {
+    "threat": [
+      "sabotage",
+      "unsafe-code"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Charlie Griffin",
+      "Louis Thomson",
+      "Buck Shlegeris",
+      "Alessandro Abate"
+    ],
+    "published": "2024-09-12",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable: weights are publicly available on HuggingFace. Useful: it is explicitly a clinical safety guardrail designed to detect and block unsafe medication dosing leaks. Original: published by Mubit under their own organisation account. Credible: released by a named organisation (Mubit/MubitLabs)…",
+  "catalog": "control",
+  "details": {},
+  "id": "mubitlabs-mubit-qwen3-8b-clinical-guardrail",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/MubitLabs/Mubit-Qwen3-8B-Clinical-Guardrail"
+  },
+  "name": "MubitLabs/Mubit-Qwen3-8B-Clinical-Guardrail",
+  "params": 8190735360,
+  "source": {
+    "published": "2026-12-12"
+  },
+  "tags": [
+    "Enterprise Security, Policy & Multi-Agent Models"
+  ],
+  "tier": "candidate"
+}

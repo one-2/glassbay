@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face page hosts public weights and a deployable model (usable), the paper and model card explicitly state its purpose is safety content moderation for LLM inputs and outputs (useful), it is Google's own release and not a mirror or quantised variant of an already listed model (original),",
+  "catalog": "control",
+  "details": {},
+  "id": "shieldgemma-generative-ai-content-moderation-based-on-gemma",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.21772",
+    "Weights": "https://huggingface.co/google/shieldgemma-9b"
+  },
+  "name": "ShieldGemma: Generative AI Content Moderation Based on Gemma",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

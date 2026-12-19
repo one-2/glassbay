@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page provides public inference-ready weights and a loading example (usable), explicitly frames the model as a safeguard for embodied agents and contextual risk identification (useful), is presented as the authors' own checkpoint for the HomeGuard framework (original), and links to an arXiv…",
+  "catalog": "control",
+  "details": {},
+  "id": "ursulalala-homeguard-8b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Ursulalala/HomeGuard-8B"
+  },
+  "name": "Ursulalala/HomeGuard-8B",
+  "source": {
+    "published": "2026-03-23"
+  },
+  "tags": [
+    "HomeGuard"
+  ],
+  "tier": "candidate"
+}

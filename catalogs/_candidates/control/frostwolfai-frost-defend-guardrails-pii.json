@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and an HTTP API are publicly available on Hugging Face; useful is true because the model explicitly classifies prompt/response safety, threat categories, and targets AI systems; original is true because the page attributes the release to frostwolfai labs and shows no…",
+  "catalog": "control",
+  "details": {},
+  "id": "frostwolfai-frost-defend-guardrails-pii",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/FrostWolfAI/Frost-Defend-Guardrails-PII"
+  },
+  "name": "FrostWolfAI/Frost-Defend-Guardrails-PII",
+  "source": {
+    "published": "2026-11-20"
+  },
+  "tags": [
+    "Frost-Defend Guardrails + PII"
+  ],
+  "tier": "candidate"
+}

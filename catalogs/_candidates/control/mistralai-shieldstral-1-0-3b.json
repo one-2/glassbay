@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on Hugging Face, its primary purpose is safety classification and content moderation for LLM prompts and responses, it is an official release by Mistral AI (not a mirror or variant of a listed model), and it is backed by a named company and an official…",
+  "catalog": "control",
+  "details": {},
+  "id": "mistralai-shieldstral-1-0-3b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/mistralai/Shieldstral-1.0-3B"
+  },
+  "name": "mistralai/Shieldstral-1.0-3B",
+  "source": {
+    "published": "2026-11-24"
+  },
+  "tags": [
+    "Content Moderation"
+  ],
+  "tier": "candidate"
+}

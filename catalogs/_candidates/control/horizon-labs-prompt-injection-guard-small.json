@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights are public and Apache 2.0 licensed. Useful: explicitly designed as a prompt injection and jailbreak classifier for AI agents. Original: the page describes and hosts the authors' own model release. Credible: comes from a named lab/company (Horizon AI Labs) with public code and…",
+  "catalog": "control",
+  "details": {},
+  "id": "horizon-labs-prompt-injection-guard-small",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Horizon-Labs/prompt-injection-guard-small"
+  },
+  "name": "Horizon-Labs/prompt-injection-guard-small",
+  "params": 140642306,
+  "source": {
+    "published": "2026-12-09"
+  },
+  "tags": [
+    "Agent I/O Guards"
+  ],
+  "tier": "candidate"
+}

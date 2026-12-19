@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "gliner-guard-omni",
+  "name": "GLiNER Guard Omni",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-14",
+  "params": 307098645,
+  "base_model": "fastino/gliner2-multi-v1",
+  "base_model_url": "https://huggingface.co/fastino/gliner2-multi-v1",
+  "license": "apache-2.0",
+  "tags": [
+    "guardrails",
+    "pii",
+    "prompt-injection",
+    "content-safety",
+    "zero-shot",
+    "GLiNER2"
+  ],
+  "behavior": "A 307M-parameter encoder that classifies safety, harmful content, adversarial attacks, intent and tone while extracting PII spans in one forward pass. It supports custom natural-language policies and zero-shot labels without an LLM.",
+  "setup": "Install gliner2 and load hivetrace/gliner-guard-omni with GLiNER2.from_pretrained, then build a schema with the desired entity and classification labels. The paper also describes compact 145M–147M uni- and bi-encoder variants.",
+  "evidence": "The paper reports 193 requests/sec for the compact model under dynamic batching on one A100, with p99 latency below 1 s and 1.6× GLiNER2 throughput. It says Omni remains competitive on public safety benchmarks, but the abstract gives no benchmark scores.",
+  "limitation": "Out-of-taxonomy labels may work through zero-shot generalization but are not benchmarked, according to the model card.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.05277",
+    "Weights": "https://huggingface.co/hivetrace/gliner-guard-omni",
+    "Hugging Face": "https://huggingface.co/hivetrace/gliner-guard-omni"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "multi-label",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "GLiNER Guard guardrail taxonomy",
+    "categories": [
+      "safety",
+      "pii / ner",
+      "adversarial detection",
+      "harmful content",
+      "intent",
+      "tone of voice"
+    ],
+    "languages": 2,
+    "training_data": "GLiNER Guard corpus (467,273 samples; public sources plus internal data)"
+  },
+  "source": {
+    "authors": [
+      "Bogdan Minko",
+      "Sabrina Sadiekh",
+      "Evgeniy Kokuykin"
+    ],
+    "published": "2026-05-06",
+    "publication": "preprint",
+    "evaluator": "developer",
+    "citation": "@misc{minko2026glinerguardunifiedencoder, title={GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy}, author={Bogdan Minko and Sabrina Sadiekh and Evgeniy Kokuykin}, year={2026}, eprint={2605.05277}, archivePrefix={arXiv}, primaryClass={cs.CR}, url={https://arxiv.org/abs/2605.05277}}",
+    "organisation": "HiveTraceLab"
+  },
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "GLiNER Guard Omni",
+      "provider": "HiveTraceLab",
+      "hf_id": "hivetrace/gliner-guard-omni"
+    }
+  ]
+}

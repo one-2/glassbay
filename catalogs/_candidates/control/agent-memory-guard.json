@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is a public GitHub repository with pip-installable code and benchmarks (usable); it explicitly screens AI agent memory to block prompt injection and memory poisoning (useful); it is an official OWASP project, not a mirror or variant of another group's release (original); and OWASP is a",
+  "catalog": "control",
+  "details": {},
+  "id": "agent-memory-guard",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/OWASP/www-project-agent-memory-guard"
+  },
+  "name": "Agent Memory Guard",
+  "source": {
+    "published": "2026-02-16"
+  },
+  "tags": [
+    "wearetyomsmnv/Awesome-LLMSecOps"
+  ],
+  "tier": "candidate"
+}

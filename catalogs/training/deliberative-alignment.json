@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "deliberative-alignment",
+  "name": "Deliberative alignment",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "safety training",
+    "reasoning models",
+    "safety specifications"
+  ],
+  "behavior": "A training method that teaches a model its safety specifications. The model learns to recall and reason over them before it answers. The kind is other because it acts at training time.",
+  "setup": "The authors align OpenAI's o-series models without human-written chain-of-thought or answers. The abstract names no monitor.",
+  "evidence": "Abstract: the authors report better robustness to jailbreaks, lower overrefusal rates and better out-of-distribution generalisation. The abstract gives no numbers.",
+  "limitation": "The abstract names no attack policy and no figures. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.16339"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Melody Y. Guan",
+      "Manas Joglekar",
+      "Eric Wallace",
+      "Saachi Jain",
+      "Boaz Barak",
+      "Alec Helyar",
+      "Rachel Dias",
+      "Andrea Vallone",
+      "Hongyu Ren",
+      "Jason Wei",
+      "Hyung Won Chung",
+      "Sam Toyer",
+      "Johannes Heidecke",
+      "Alex Beutel",
+      "Amelia Glaese"
+    ],
+    "published": "2024-12-20",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

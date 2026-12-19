@@ -24,9 +24,9 @@ class Search(unittest.TestCase):
         self.assertEqual(local_server.search(DATA, "llama zzzznotaword"), [])
 
     def test_filters_and_limit(self):
-        hits = local_server.search(DATA, "", catalog="guardrails", tag="vLLM", limit=2)
+        hits = local_server.search(DATA, "", catalog="control", tag="vLLM", limit=2)
         self.assertTrue(0 < len(hits) <= 2)
-        self.assertTrue(all(h["catalog"] == "guardrails" and "vLLM" in h["tags"] for h in hits))
+        self.assertTrue(all(h["catalog"] == "control" and "vLLM" in h["tags"] for h in hits))
 
     def test_tags_are_counted(self):
         top = local_server.tags(DATA)[0]

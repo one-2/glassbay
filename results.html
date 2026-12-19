@@ -29,7 +29,7 @@
           <tr><td><a class="button" href="data/export/glassbay-results.parquet" download>Parquet</a></td><td class="num">{{parquet_kb}} KB</td><td>Typed columns: <code>value</code>, <code>n</code>, <code>spread_low</code> and <code>spread_high</code> are doubles, the rest are text.</td></tr>
         </tbody>
       </table></div>
-      <p>The three files hold the same rows. One file for all catalogues: filter on <code>entry</code> (<code>evals/…</code>, <code>guardrails/…</code>) to split by catalogue.</p>
+      <p>The three files hold the same rows. One file for all catalogues: filter on <code>entry</code> (<code>evals/…</code>, <code>control/…</code>) to split by catalogue.</p>
       <h2 id="contains">What the data contains</h2>
       <p>{{rows}} results for {{entries}} entries in {{catalogues}}. They cover {{models}} model names, {{metrics}} metrics and {{papers}} papers. Each row gives the model, the metric, the value and unit, the sample size <code>n</code>, the spread, the setting, the judge, and the paper with the table or figure it came from.</p>
       <details>

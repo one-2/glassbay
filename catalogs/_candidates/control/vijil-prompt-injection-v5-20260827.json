@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on HuggingFace (usable), it is explicitly a binary classifier for prompt injection and jailbreak detection targeting LLM security (useful), it is an original release by the vijil organisation fine-tuned from a base model (original), and it comes from a named",
+  "catalog": "control",
+  "details": {},
+  "id": "vijil-prompt-injection-v5-20260827",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/vijil/prompt-injection-v5-20260827"
+  },
+  "name": "vijil/prompt-injection-v5-20260827",
+  "params": 307531778,
+  "source": {
+    "published": "2026-08-28"
+  },
+  "tags": [
+    "safetensors",
+    "modernbert",
+    "prompt-injection",
+    "jailbreak",
+    "llm-security",
+    "guardrails"
+  ],
+  "tier": "candidate"
+}

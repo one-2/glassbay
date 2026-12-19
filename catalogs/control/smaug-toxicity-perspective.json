@@ -1,0 +1,63 @@
+{
+  "added": "2026-12-14",
+  "base_model": "jhu-clsp/mmBERT-base",
+  "base_model_url": "https://huggingface.co/jhu-clsp/mmBERT-base",
+  "behavior": "An open multilingual text classifier that returns calibrated probabilities for the seven Perspective API attributes. Its bundled server accepts Perspective API requests and returns the same JSON format, supporting migration before that API shuts down.",
+  "catalog": "control",
+  "details": {
+    "categories": [
+      "toxicity",
+      "severe_toxicity",
+      "identity_attack",
+      "insult",
+      "profanity",
+      "threat",
+      "sexually_explicit"
+    ],
+    "deployment": "open-weights",
+    "languages": 22,
+    "modalities": [
+      "text"
+    ],
+    "output": "multi-label",
+    "taxonomy": "Google Perspective API attributes",
+    "training_data": "Civil Comments, multilingual web text and Perspective API scores; training rows are not released"
+  },
+  "evidence": "On TextDetox across 15 languages, the card reports ROC AUC 89.0 and F1 65.2 at the 0.5 threshold. On a pooled 5,600-text guard benchmark across 14 languages, it reports ROC AUC 88.4 and 8.1% of clean comments flagged.",
+  "id": "smaug-toxicity-perspective",
+  "kind": "input-classifier",
+  "license": "apache-2.0",
+  "limitation": "Training rows are not released. At the 0.5 threshold on all 71,374 TextDetox rows, it flags 58.2% of toxic comments and 7.2% of clean ones; threshold choice materially changes detection and flag volume.",
+  "links": {
+    "Weights": "https://huggingface.co/abacusai/Smaug-Toxicity-Perspective",
+    "Hugging Face": "https://huggingface.co/abacusai/Smaug-Toxicity-Perspective"
+  },
+  "name": "Smaug-Toxicity-Perspective",
+  "params": 307535623,
+  "setup": "Load the float32 safetensors weights with Transformers AutoModelForSequenceClassification, or use the supplied ONNX exports. The 8-bit ONNX CPU export is the default; input is scored in 256-token windows, with overlapping windows for longer texts.",
+  "tags": [
+    "toxicity",
+    "multilingual",
+    "content moderation",
+    "Perspective API",
+    "Hugging Face Transformers"
+  ],
+  "type": "Classifier",
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Smaug-Toxicity-Perspective",
+      "provider": "Abacus.AI",
+      "version": "1.0",
+      "hf_id": "abacusai/Smaug-Toxicity-Perspective"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "organisation": "Abacus.AI",
+    "authors": [
+      "Abacus.AI"
+    ]
+  }
+}

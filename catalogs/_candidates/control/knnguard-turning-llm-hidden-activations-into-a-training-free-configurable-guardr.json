@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the arXiv paper presents the method and is associated with code/data platforms; useful is yes because it is explicitly a guardrail for detecting unsafe/adversarial prompts in LLMs; original is yes because the authors describe their own method and release; credible is yes…",
+  "catalog": "control",
+  "details": {},
+  "id": "knnguard-turning-llm-hidden-activations-into-a-training-free-configurable-guardr",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2607.02072"
+  },
+  "name": "kNNGuard: Turning LLM Hidden Activations into a Training-Free Configurable Guardrail",
+  "source": {
+    "published": "2026-07-02"
+  },
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

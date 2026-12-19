@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights are publicly hosted on HuggingFace. Useful: explicitly designed as a safety classifier and guardrail for content moderation and action governance. Original: developed and shared by the same organisation (aisingapore). Credible: released by a named government-affiliated lab (ai…",
+  "catalog": "control",
+  "details": {},
+  "id": "aisingapore-gemma-sea-lion-guard-v2-e2b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/aisingapore/Gemma-SEA-LION-Guard-v2-E2B"
+  },
+  "name": "aisingapore/Gemma-SEA-LION-Guard-v2-E2B",
+  "source": {
+    "published": "2026-10-21"
+  },
+  "tags": [
+    "SEA-LION-Guard v2"
+  ],
+  "tier": "candidate"
+}

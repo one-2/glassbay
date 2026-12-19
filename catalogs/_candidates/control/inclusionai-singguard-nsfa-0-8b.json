@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable: weights are publicly available on Hugging Face; useful: explicitly designed as a guardrail to detect and block unsafe agent inputs/outputs; original: released by the authors' own organisation (Ant Group AI Security Lab) under their inclusionAI account; credible: accompanied by an arXiv…",
+  "catalog": "control",
+  "details": {},
+  "id": "inclusionai-singguard-nsfa-0-8b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/inclusionAI/SingGuard-NSFA-0.8B"
+  },
+  "name": "inclusionAI/SingGuard-NSFA-0.8B",
+  "source": {
+    "published": "2026-07-16"
+  },
+  "tags": [
+    "SingGuard-NSFA"
+  ],
+  "tier": "candidate"
+}

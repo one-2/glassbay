@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "ctrl-z-resample-protocols",
+  "name": "Ctrl-Z resample protocols",
+  "kind": "control-protocol",
+  "type": "Tool",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "ai control",
+    "resampling",
+    "agents",
+    "bash"
+  ],
+  "behavior": "Takes extra samples of a suspicious agent action. It blocks suspicious commands and gathers more evidence against the agent.",
+  "setup": "BashBench: 257 multi-step system administration tasks (100 train, 157 test). The attack policy is a scaffolded GPT-4o mini that tries to download and run a dummy malware script.",
+  "evidence": "Abstract: the best protocol, resampling plus analysis of previous steps, cut attack success from 58% to 7% at a 5% cost to a non-malicious agent. Results use the 157 test tasks. Spread not checked.",
+  "limitation": "One attack goal (download and run malware) and a GPT-4o mini attack policy. The paper lists open questions: longer trajectories, more diverse tasks, imperfect auditing.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.10374"
+  },
+  "details": {
+    "threat": [
+      "sabotage",
+      "unsafe-code"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding"
+    ],
+    "attack_policy": "Scaffolded GPT-4o mini that downloads and runs a dummy malware script.",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Aryan Bhatt",
+      "Cody Rushing",
+      "Adam Kaufman",
+      "Tyler Tracy",
+      "Vasil Georgiev",
+      "David Matolcsi",
+      "Akbir Khan",
+      "Buck Shlegeris"
+    ],
+    "published": "2025-04-14",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The code and checkpoints are publicly released on GitHub and Hugging Face, its primary function is to detect and flag contextual safety risks for embodied agents, it is the authors' own repository as explicitly stated, and it is supported by an arXiv paper authored by the same group.",
+  "catalog": "control",
+  "details": {},
+  "id": "homeguard-vlm-based-embodied-safeguard-for-identifying-contextual-risk-in-househ",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/AI45Lab/HomeGuard",
+    "Paper": "https://arxiv.org/abs/2603.14367"
+  },
+  "name": "HomeGuard: VLM-based Embodied Safeguard for Identifying Contextual Risk in Household Task",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

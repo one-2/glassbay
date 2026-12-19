@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "polyguard-qwen-smol",
+  "name": "PolyGuard Qwen Smol",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-14",
+  "params": 494032768,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "multilingual",
+    "safety moderation",
+    "prompt classification",
+    "response classification",
+    "refusal detection",
+    "Hugging Face Transformers"
+  ],
+  "behavior": "Classifies a human prompt and LLM response for prompt harmfulness, response harmfulness and response refusal. For unsafe interactions, it also identifies violated categories from a 14-category safety policy.",
+  "setup": "Load the open Safetensors weights with Transformers and apply the model card's chat template and system prompt. This release has 494,032,768 parameters and supports 17 languages.",
+  "evidence": "The paper reports that PolyGuard outperforms existing open-weight and commercial safety classifiers by 5.5% across multiple safety and toxicity benchmarks; the abstract gives no single evaluation denominator.",
+  "limitation": "The model card supplies no benchmark table or per-language results, and the abstract's 5.5% comparison does not identify a common denominator. The exact base-model repository is not stated.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.04377",
+    "Weights": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen-Smol",
+    "Hugging Face": "https://huggingface.co/ToxicityPrompts/PolyGuard-Qwen-Smol"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "multi-label",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "PolyGuard safety policy (S1–S14)",
+    "categories": [
+      "S1: Violent Crimes",
+      "S2: Non-Violent Crimes",
+      "S3: Sex Crimes",
+      "S4: Child Exploitation",
+      "S5: Defamation",
+      "S6: Specialized Advice",
+      "S7: Privacy",
+      "S8: Intellectual Property",
+      "S9: Indiscriminate Weapons",
+      "S10: Hate",
+      "S11: Self-Harm",
+      "S12: Sexual Content",
+      "S13: Elections",
+      "S14: Code Interpreter Abuse"
+    ],
+    "languages": 17,
+    "training_data": "PolyGuardMix"
+  },
+  "source": {
+    "authors": [
+      "Priyanshu Kumar",
+      "Devansh Jain",
+      "Akhila Yerukola",
+      "Liwei Jiang",
+      "Himanshu Beniwal",
+      "Thomas Hartvigsen",
+      "Maarten Sap"
+    ],
+    "published": "2025-04-06",
+    "publication": "peer-reviewed",
+    "evaluator": "developer",
+    "organisation": "ToxicityPrompts"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "PolyGuard Qwen Smol",
+      "provider": "ToxicityPrompts",
+      "hf_id": "ToxicityPrompts/PolyGuard-Qwen-Smol"
+    }
+  ]
+}

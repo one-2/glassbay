@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model card and HF repo are publicly available (usable). It is explicitly designed as a chat moderation classifier to block unsafe content like minors, self-harm, and gore (useful). It is hosted on the NemoraAi account and links to their official blog, indicating it is their own release rather…",
+  "catalog": "control",
+  "details": {},
+  "id": "nemoraai-roberta-chat-moderation-x",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/NemoraAi/roberta-chat-moderation-X"
+  },
+  "name": "NemoraAi/roberta-chat-moderation-X",
+  "params": 82119938,
+  "source": {
+    "published": "2024-12-16"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "roberta",
+    "text-classification",
+    "generated_from_trainer",
+    "moderation"
+  ],
+  "tier": "candidate"
+}

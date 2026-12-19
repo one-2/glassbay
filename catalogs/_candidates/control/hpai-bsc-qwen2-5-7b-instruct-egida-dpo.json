@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on Hugging Face (usable); the model is fine-tuned via DPO to refuse adversarial/jailbreak prompts, making it a safety guardrail for LLMs (useful); it is an official release by HPAI-BSC, not a mirror or variant of a listed entry (original); and it is backed by an…",
+  "catalog": "control",
+  "details": {},
+  "id": "hpai-bsc-qwen2-5-7b-instruct-egida-dpo",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/HPAI-BSC/Qwen2.5-7B-Instruct-Egida-DPO"
+  },
+  "name": "HPAI-BSC/Qwen2.5-7B-Instruct-Egida-DPO",
+  "source": {
+    "published": "2025-04-01"
+  },
+  "tags": [
+    "Egida (LLM Safety)"
+  ],
+  "tier": "candidate"
+}

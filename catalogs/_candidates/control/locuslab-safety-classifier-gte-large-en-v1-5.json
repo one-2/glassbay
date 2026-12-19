@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights are publicly available on Hugging Face; useful is true because it is explicitly a safety classifier for scoring unsafe content; original is true because locuslab is the owner and maker with no indication of being a mirror or variant; credible is true because locuslab…",
+  "catalog": "control",
+  "details": {},
+  "id": "locuslab-safety-classifier-gte-large-en-v1-5",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/locuslab/safety-classifier_gte-large-en-v1.5"
+  },
+  "name": "locuslab/safety-classifier_gte-large-en-v1.5",
+  "params": 435194886,
+  "source": {
+    "published": "2025-04-22"
+  },
+  "tags": [
+    "safetensors",
+    "new",
+    "text-classification",
+    "custom_code"
+  ],
+  "tier": "candidate"
+}

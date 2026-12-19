@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Public weights and inference code are available on HuggingFace under Apache 2.0. It is a toxicity classifier, which is explicitly in scope. It is a new version (v3) released by the same group, not a mirror or variant of a listed entry. Roblox is a named company, satisfying the credibility…",
+  "catalog": "control",
+  "details": {},
+  "id": "roblox-voice-safety-classifier-v3",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Roblox/voice-safety-classifier-v3"
+  },
+  "name": "Roblox/voice-safety-classifier-v3",
+  "params": 319909259,
+  "source": {
+    "published": "2026-05-19"
+  },
+  "tags": [
+    "safetensors",
+    "VoiceToxicityClassifier",
+    "ar",
+    "bg",
+    "zh",
+    "hr"
+  ],
+  "tier": "candidate"
+}

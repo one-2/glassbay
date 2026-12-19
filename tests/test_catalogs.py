@@ -225,14 +225,14 @@ class OptionalFields(unittest.TestCase):
             "bad objectives": ("evals", lambda e: e["swarm"].update(objectives="common-interest")),
             "dropped swarm key": ("evals", lambda e: e["swarm"].update(topology="pairwise")),
             "agents range reversed": ("evals", lambda e: e["swarm"].update(agents={"min": 9, "max": 2})),
-            "bad evaluator": ("guardrails", lambda e: e["source"].update(evaluator="vendor")),
+            "bad evaluator": ("control", lambda e: e["source"].update(evaluator="vendor")),
             "bad publication": ("interp", lambda e: e["source"].update(publication="tweet")),
             "bad checked": ("interp", lambda e: e.update(checked="2026-12")),
             "license_name without other": ("interp", lambda e: e.update(license_name="Test data license")),
-            "new_version is itself": ("guardrails", lambda e: e.update(new_version=e["id"])),
+            "new_version is itself": ("control", lambda e: e.update(new_version=e["id"])),
             "bad eval status": ("evals", lambda e: e["details"].update(status="dead")),
             "bad item format": ("evals", lambda e: e["details"].update(item_format="swarm")),
-            "categories not a list": ("guardrails", lambda e: e["details"].update(categories=12)),
+            "categories not a list": ("control", lambda e: e["details"].update(categories=12)),
             "dropped incident field": ("incidents", lambda e: e["details"].update(harm_realized="yes")),
         }
         for label, (catalog, change) in cases.items():
@@ -331,15 +331,15 @@ class Results(unittest.TestCase):
     def test_results_live_under_the_catalogue_folder(self):
         import tempfile
         from entries import results
-        groups = {"evals": [fixture("evals")], "guardrails": [fixture("guardrails")]}
+        groups = {"evals": [fixture("evals")], "control": [fixture("control")]}
         with tempfile.TemporaryDirectory() as folder:
-            (Path(folder) / "guardrails").mkdir()
+            (Path(folder) / "control").mkdir()
             rec = self.records()[0]
             rec["role"] = "guardrail"
-            (Path(folder) / "guardrails/testdata-guardrails.json").write_text(json.dumps([rec]))
-            self.assertEqual(list(results(groups, Path(folder))), ["guardrails/testdata-guardrails"])
+            (Path(folder) / "control/testdata-control.json").write_text(json.dumps([rec]))
+            self.assertEqual(list(results(groups, Path(folder))), ["control/testdata-control"])
             with self.assertRaises(ValueError):
-                results({"evals": groups["evals"], "guardrails": []}, Path(folder))
+                results({"evals": groups["evals"], "control": []}, Path(folder))
 
 
 class HuggingFaceCards(unittest.TestCase):
@@ -369,7 +369,7 @@ class HuggingFaceCards(unittest.TestCase):
 
     def test_readme_language_is_a_list_never_a_count(self):
         from hf_cards import front_matter
-        entry = fixture("guardrails")
+        entry = fixture("control")
         entry["details"] = {**entry["details"], "languages": 3}
         self.assertNotIn("language", front_matter(entry))
         entry["details"]["languages"] = ["en", "de"]
@@ -470,7 +470,7 @@ class Language(unittest.TestCase):
         from entries import us_spellings
         found = {}
         files = ["README.md", "CONTRIBUTING.md", "llms.txt", "docs/catalogs.md", "about.html", "whatsnew.html", "category.html",
-                 *[f"{n}.html" for n in ("index", "evals", "guardrails", "interp", "datasets", "environments", "mitigations", "taxonomies", "modelcards", "modelorgs")]]
+                 *[f"{n}.html" for n in ("index", "evals", "control", "interp", "datasets", "environments", "training", "taxonomies", "modelcards", "modelorgs")]]
         for name in files:
             text = page_source(name)
             if name.endswith(".html"):
@@ -600,12 +600,13 @@ class AssetVersions(unittest.TestCase):
 
 class SiteCatalogues(unittest.TestCase):
     """GB 2, 3 and 4: the site shows every catalogue. A catalogue with "site": false stays off the site."""
-    ADDED = ("mitigations", "taxonomies", "modelcards", "modelorgs")
+    ADDED = ("training", "taxonomies", "modelcards", "modelorgs")
 
     def test_every_catalogue_has_a_page(self):
         import build
-        self.assertEqual(set(build.PAGE_OF), set(SPEC["catalogs"]))
-        self.assertEqual(build.hidden(), set())
+        # GB 345: "mitigations" holds the entries that the Training and Control rule cannot place. It is hidden and has no page.
+        self.assertEqual(build.hidden(), {"mitigations"})
+        self.assertEqual(set(build.PAGE_OF), set(SPEC["catalogs"]) - build.hidden())
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
             build.build(out)
@@ -627,6 +628,8 @@ class SiteCatalogues(unittest.TestCase):
             groups = build.build(out)
             index = (out / "index.html").read_text()
             for name, group in entries_module.candidates(groups).items():
+                if name in build.hidden():
+                    continue
                 match = re.search(rf'data-cand="{name}">([^<]*)<', index)
                 self.assertIsNotNone(match, name)
                 # A catalogue with no candidates shows nothing, not "0 unchecked".
@@ -782,6 +785,9 @@ class SplitData(unittest.TestCase):
                 if catalog == "modelcards":
                     self.assertFalse((out / "data" / "modelcards.json").exists())
                     continue
+                if catalog == "mitigations":  # GB 345: hidden in the spec
+                    self.assertFalse((out / "data" / "mitigations").exists())
+                    continue
                 self.assertEqual(sorted(p.stem for p in (out / "data" / catalog).glob("*.json")), sorted(e["id"] for e in group + unchecked[catalog]), catalog)
             self.assertNotIn("modelcards", json.loads((out / "data" / "search.json").read_text())["entries"])
 
@@ -813,7 +819,7 @@ class Export(unittest.TestCase):
         self.assertEqual(got["emptySerialise"], ["id,catalogue,name,kind,tier,links,added\r\n", "[]\n"])
 
     def test_pages_load_the_export_script(self):
-        for name in ("evals", "guardrails", "interp", "datasets", "environments"):
+        for name in ("evals", "control", "interp", "datasets", "environments"):
             text = page_source(f"{name}.html")
             self.assertIn('src="export.js"', text, name)
             self.assertLess(text.index('src="export.js"'), text.index('src="catalogs.js"'), name)

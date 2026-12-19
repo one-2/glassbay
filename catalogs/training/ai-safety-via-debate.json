@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "ai-safety-via-debate",
+  "name": "AI safety via debate",
+  "kind": "oversight-process",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "scalable oversight",
+    "debate",
+    "self-play"
+  ],
+  "behavior": "Two AI agents debate a question in a zero-sum game. A human judge picks the agent that gives the most true and useful information. The method targets tasks that are too hard for the judge to check directly.",
+  "setup": "Agents train by self-play. The judge is a human. The abstract names no trusted model or monitor.",
+  "evidence": "Abstract: the authors argue that debate with optimal play could answer harder questions than direct judging. They report an MNIST experiment where agents compete to convince a sparse classifier and raise its accuracy from low baselines. The abstract gives no numbers.",
+  "limitation": "The argument rests on optimal play. The abstract reports only a toy MNIST experiment. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1805.00899"
+  },
+  "details": {
+    "threat": [
+      "deception"
+    ],
+    "stage": "training",
+    "oversight": "human",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Geoffrey Irving",
+      "Paul Christiano",
+      "Dario Amodei"
+    ],
+    "published": "2018-05-02",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

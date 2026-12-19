@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable because weights are publicly hosted on Hugging Face with deployment code. Useful because it is explicitly a safety moderation and classification model for LLM inputs and outputs. Original because it is the official Qwen release, not a mirror or quantised copy. Credible because it comes from…",
+  "catalog": "control",
+  "details": {},
+  "id": "qwen-qwen3guard-gen-4b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Qwen/Qwen3Guard-Gen-4B"
+  },
+  "name": "Qwen/Qwen3Guard-Gen-4B",
+  "source": {
+    "published": "2025-11-07"
+  },
+  "tags": [
+    "Jailbreak project"
+  ],
+  "tier": "candidate"
+}

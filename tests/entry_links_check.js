@@ -1,7 +1,7 @@
 const fs = require('fs');
 const vm = require('vm');
 const assert = require('assert');
-const source = fs.readFileSync('catalogs.js', 'utf8').split('// Evals, Guardrails')[0];
+const source = fs.readFileSync('catalogs.js', 'utf8').split('// Evals, Control')[0];
 const context = {URL};
 vm.runInNewContext(source, context);
 const links = value => JSON.parse(JSON.stringify(context.entryLinks(value)));

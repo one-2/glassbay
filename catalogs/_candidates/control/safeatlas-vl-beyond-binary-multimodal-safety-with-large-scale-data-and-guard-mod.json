@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page explicitly states that code, data, and models are publicly released (usable), describes a multimodal safety classifier/guardrail for detecting risks in image/request/response interactions (useful), is the authors' own direct release of the SafeAtlas-VL guard models and dataset (original)…",
+  "catalog": "control",
+  "details": {},
+  "id": "safeatlas-vl-beyond-binary-multimodal-safety-with-large-scale-data-and-guard-mod",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.29098"
+  },
+  "name": "SafeAtlas-VL: Beyond Binary Multimodal Safety with Large-Scale Data and Guard Models",
+  "source": {
+    "published": "2026-08-29"
+  },
+  "tags": [
+    "SafeAtlas-Guard"
+  ],
+  "tier": "candidate"
+}

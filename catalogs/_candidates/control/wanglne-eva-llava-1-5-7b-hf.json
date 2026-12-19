@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face, the model is explicitly designed for jailbreak safety alignment (guardrail use), it is the authors' own edited release of the base model, and it is accompanied by a linked arXiv/IEEE paper by the same authors.",
+  "catalog": "control",
+  "details": {},
+  "id": "wanglne-eva-llava-1-5-7b-hf",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/wanglne/EVA-llava-1.5-7b-hf"
+  },
+  "name": "wanglne/EVA-llava-1.5-7b-hf",
+  "source": {
+    "published": "2026-08-26"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

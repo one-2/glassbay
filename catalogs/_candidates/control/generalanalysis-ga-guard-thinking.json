@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights are publicly available on Hugging Face (usable). Its primary function is explicitly defined as a guardrail model for detecting policy violations in agent inputs/outputs (useful). It is a fine-tune released by the named organisation GeneralAnalysis, not a mirror or format copy of…",
+  "catalog": "control",
+  "details": {},
+  "id": "generalanalysis-ga-guard-thinking",
+  "license": "cc-by-nc-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/GeneralAnalysis/GA_Guard_Thinking"
+  },
+  "name": "GeneralAnalysis/GA_Guard_Thinking",
+  "params": 4021820416,
+  "source": {
+    "published": "2025-10-01"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "qwen3",
+    "text-generation",
+    "Moderation",
+    "Safety"
+  ],
+  "tier": "candidate"
+}

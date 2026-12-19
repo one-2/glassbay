@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on Hugging Face, the model is explicitly designed as a security guardrail for prompt injection detection, it is an original release by ApiFort (not a mirror or variant of a listed entry), and ApiFort is a named company providing the release.",
+  "catalog": "control",
+  "details": {},
+  "id": "apifort-llmfort-jailbreak-content-injection",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-jailbreak_content_injection"
+  },
+  "name": "ApiFort/LLMFort-jailbreak_content_injection",
+  "source": {
+    "published": "2026-07-20"
+  },
+  "tags": [
+    "LLMFort-guardrails-v1.0"
+  ],
+  "tier": "candidate"
+}

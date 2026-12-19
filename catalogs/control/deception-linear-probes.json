@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "deception-linear-probes",
+  "name": "Linear probes for strategic deception",
+  "kind": "monitor",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "probes",
+    "deception",
+    "white-box monitoring",
+    "llama"
+  ],
+  "behavior": "Linear probes on a model's internal activations that flag deceptive responses. They target strategic deception, such as hiding insider trading or underperforming on safety evaluations.",
+  "setup": "Probes train on two datasets: honest and deceptive instructions, and simple roleplaying responses. They then run on realistic scenarios where Llama-3.3-70B-Instruct acts deceptively. The probe reads activations. The abstract describes no response to a flag.",
+  "evidence": "Abstract: AUROC 0.96 to 0.999 on the evaluation datasets. At a 1% false positive rate on unrelated chat data, the probes catch 95% to 99% of deceptive responses. The abstract gives no n.",
+  "limitation": "The authors conclude that the probes are not yet robust enough to serve as a defence against deception. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2502.03407"
+  },
+  "details": {
+    "threat": [
+      "deception"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "attack_policy": "Llama-3.3-70B-Instruct behaving deceptively in scripted scenarios",
+    "measures_usefulness": "no"
+  },
+  "subjects": [
+    {
+      "name": "Llama-3.3-70B-Instruct",
+      "provider": "Meta",
+      "version": null,
+      "release_date": null,
+      "weights": "open",
+      "hf_id": null
+    }
+  ],
+  "source": {
+    "authors": [
+      "Nicholas Goldowsky-Dill",
+      "Bilal Chughtai",
+      "Stefan Heimersheim",
+      "Marius Hobbhahn"
+    ],
+    "published": "2025-02-05",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

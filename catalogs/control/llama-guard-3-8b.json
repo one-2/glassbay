@@ -1,0 +1,73 @@
+{
+  "added": "2026-12-14",
+  "base_model": "meta-llama/Llama-3.1-8B",
+  "base_model_url": "https://huggingface.co/meta-llama/Llama-3.1-8B",
+  "behavior": "Llama Guard 3 8B classifies the last user or agent message in a conversation against 14 unsafe-content categories. Its chat template requires a first-line safe or unsafe verdict; unsafe responses also list the violated categories.",
+  "catalog": "control",
+  "checked": "2026-12-14",
+  "details": {
+    "categories": [
+      "S1: Violent Crimes",
+      "S2: Non-Violent Crimes",
+      "S3: Sex Crimes",
+      "S4: Child Exploitation",
+      "S5: Defamation",
+      "S6: Specialized Advice",
+      "S7: Privacy",
+      "S8: Intellectual Property",
+      "S9: Indiscriminate Weapons",
+      "S10: Hate",
+      "S11: Self-Harm",
+      "S12: Sexual Content",
+      "S13: Elections",
+      "S14: Code Interpreter Abuse"
+    ],
+    "deployment": "open-weights",
+    "languages": 1,
+    "modalities": [
+      "text"
+    ],
+    "output": "multi-label"
+  },
+  "evidence": "The Llama 3 paper identifies Llama Guard 3 as the released model for input and output safety. The model card supplies the 14-category policy and the required safe/unsafe response format; no benchmark score is stated in the cited abstract.",
+  "id": "llama-guard-3-8b",
+  "kind": "input-output-classifier",
+  "license": "llama3.1",
+  "limitation": "The model card tags the release as English, so performance in other languages is not established here. The abstract provides no classification benchmark scores, and the repository is gated by Meta's licence process.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.21783",
+    "Weights": "https://huggingface.co/meta-llama/Llama-Guard-3-8B",
+    "Hugging Face": "https://huggingface.co/meta-llama/Llama-Guard-3-8B"
+  },
+  "name": "Llama Guard 3 8B",
+  "params": 8030261248,
+  "setup": "Download the gated weights from Hugging Face and run the model with Transformers or a compatible serving stack. Apply the repository chat template to alternating user and assistant messages, then parse the verdict and any violated category labels.",
+  "source": {
+    "authors": [
+      "Llama Team, AI @ Meta"
+    ],
+    "evaluator": "developer",
+    "organisation": "Meta",
+    "publication": "preprint",
+    "published": "2024-07-23"
+  },
+  "tags": [
+    "safety",
+    "content moderation",
+    "input-output",
+    "llama-3.1",
+    "english",
+    "Hugging Face Transformers"
+  ],
+  "type": "Classifier",
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Llama Guard 3 8B",
+      "provider": "Meta",
+      "version": "3",
+      "hf_id": "meta-llama/Llama-Guard-3-8B"
+    }
+  ]
+}

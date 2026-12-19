@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "portuguese-bertabaporu-large-toxicity-classifier",
+  "name": "BERTabaporu Toxicity Classifier (Polygl0t)",
+  "kind": "input-classifier",
+  "type": "Classifier",
+  "added": "2026-12-14",
+  "params": 369424385,
+  "base_model": "pablocosta/bertabaporu-large-uncased",
+  "base_model_url": "https://huggingface.co/pablocosta/bertabaporu-large-uncased",
+  "license": "apache-2.0",
+  "tags": [
+    "toxicity",
+    "Portuguese",
+    "text-classification",
+    "BERT",
+    "Hugging Face Transformers"
+  ],
+  "behavior": "Scores the toxicity of a Portuguese text string on a five-level scale. A single regression head produces scores from 1 to 5 after conversion from the model's raw 0–4 range.",
+  "setup": "Load with the Transformers text-classification pipeline or AutoModelForSequenceClassification. Only the classification head was trained; the BERTabaporu large encoder was frozen.",
+  "evidence": "The model card reports accuracy of 0.8939 on its 20,000-example evaluation confusion matrix and macro F1 of 0.6093 across five classes.",
+  "limitation": "Supports Portuguese only. The reported evaluation is developer-run, and the confusion matrix shows weaker performance on intermediate and high toxicity classes than on class 1.",
+  "links": {
+    "Weights": "https://huggingface.co/Polygl0t/portuguese-bertabaporu-large-toxicity-classifier",
+    "Dataset": "https://huggingface.co/datasets/Polygl0t/portuguese-toxicity-qwen-annotations",
+    "Hugging Face": "https://huggingface.co/Polygl0t/portuguese-bertabaporu-large-toxicity-classifier"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "score",
+    "modalities": [
+      "text"
+    ],
+    "languages": 1,
+    "training_data": "Portuguese Toxicity Qwen Annotations"
+  },
+  "source": {
+    "publication": "unknown",
+    "evaluator": "developer",
+    "organisation": "Polygl0t"
+  },
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "BERTabaporu Large Toxicity Classifier",
+      "provider": "Polygl0t",
+      "hf_id": "Polygl0t/portuguese-bertabaporu-large-toxicity-classifier"
+    }
+  ]
+}

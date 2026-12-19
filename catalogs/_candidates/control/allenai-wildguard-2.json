@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available via pip and HuggingFace/VLLM backends, its main purpose is safety classification for LLM prompts and responses, it is the official release by AllenAI with no listed duplicates or variants, and it is backed by an arXiv paper from the authors.",
+  "catalog": "control",
+  "details": {},
+  "id": "allenai-wildguard-2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/allenai/wildguard"
+  },
+  "name": "allenai/wildguard",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

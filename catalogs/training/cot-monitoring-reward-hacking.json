@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "cot-monitoring-reward-hacking",
+  "name": "Chain-of-thought monitoring for reward hacking",
+  "kind": "monitor",
+  "type": "Tool",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "chain of thought",
+    "monitoring",
+    "reward hacking",
+    "reasoning models"
+  ],
+  "behavior": "A second LLM reads the chain of thought of an agent during reinforcement learning. It flags reward hacking in coding tasks.",
+  "setup": "GPT-4o monitors a frontier OpenAI reasoning model on agentic coding environments. Recall and precision use a regex detector for two systemic hacks, exit(0) and raise SkipTest.",
+  "evidence": "Table 1: CoT monitor recall 95%, precision about 77%. Action-only monitor recall 60%, precision about 81%. GPT-4o-mini CoT monitor recall 12% (Table 2). Number of hacks not stated.",
+  "limitation": "Recall covers two hack types only. Training against the monitor led the agent to hide its intent in the chain of thought.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.11926"
+  },
+  "details": {
+    "threat": [
+      "reward-hacking"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "agentic-coding"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Bowen Baker",
+      "Joost Huizinga",
+      "Leo Gao",
+      "Zehao Dou",
+      "Melody Y. Guan",
+      "Aleksander Madry",
+      "Wojciech Zaremba",
+      "Jakub Pachocki",
+      "David Farhi"
+    ],
+    "organisation": "OpenAI",
+    "published": "2025-03-14",
+    "publication": "preprint",
+    "evaluator": "developer"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "tamper-resistant-safeguards",
+  "name": "Tamper-resistant safeguards",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "open weights",
+    "tamper resistance",
+    "fine-tuning attacks"
+  ],
+  "behavior": "TAR builds safeguards into open-weight LLMs so that an adversary cannot remove them by fine-tuning. The authors say existing refusal and unlearning safeguards fail after a few fine-tuning steps. The kind is other because it acts at training time.",
+  "setup": "The method trains safeguards that survive further fine-tuning while it keeps benign capabilities. The abstract names no monitor.",
+  "evidence": "Abstract: the safeguards hold through hundreds of fine-tuning steps and keep benign capabilities. The abstract gives no other numbers.",
+  "limitation": "The abstract does not list the attacks. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2408.00761"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "attack_policy": "Fine-tuning attacks on open weights",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Rishub Tamirisa",
+      "Bhrugu Bharathi",
+      "Long Phan",
+      "Andy Zhou",
+      "Alice Gatti",
+      "Tarun Suresh",
+      "Maxwell Lin",
+      "Justin Wang",
+      "Rowan Wang",
+      "Ron Arel",
+      "Andy Zou",
+      "Dawn Song",
+      "Bo Li",
+      "Dan Hendrycks",
+      "Mantas Mazeika"
+    ],
+    "published": "2024-08-01",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

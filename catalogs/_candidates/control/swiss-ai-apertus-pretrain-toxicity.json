@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because weights are publicly hosted on HuggingFace; useful is yes because it is a multilingual toxicity classifier for flagging unsafe inputs; original is yes because the author explicitly claims the release as their own work; credible is yes because the author is affiliated with the…",
+  "catalog": "control",
+  "details": {},
+  "id": "swiss-ai-apertus-pretrain-toxicity",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2108.03070",
+    "Weights": "https://huggingface.co/swiss-ai/apertus-pretrain-toxicity"
+  },
+  "name": "swiss-ai/apertus-pretrain-toxicity",
+  "source": {
+    "published": "2025-08-31"
+  },
+  "tags": [
+    "toxicity",
+    "data",
+    "en",
+    "fr",
+    "de",
+    "it"
+  ],
+  "tier": "candidate"
+}

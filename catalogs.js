@@ -86,7 +86,7 @@ function visibleOptions(options, chosen, countOf) {
   return (options || []).filter(([value]) => !value || value === chosen || countOf(value) > 0);
 }
 
-// Evals, Guardrails and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
+// Evals, Control and the other catalogue pages, and the entry page. The page names its catalog in body[data-catalog].
 // A catalogue page reads data/<catalogue>.json and the entry page reads data/<catalogue>/<id>.json (scripts/build.py). See catalogs/spec.json and docs/catalogs.md.
 // Cards and filters copy the markup and text style of the Organisms page (app.js, organisms.html).
 (async () => {
@@ -100,8 +100,20 @@ function visibleOptions(options, chosen, countOf) {
   // An entry page reads one entry file. A catalogue page reads one catalogue file.
   const params = new URLSearchParams(location.search);
   const entryPage = document.body.dataset.page === 'entry';
-  const catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
-  const dataUrl = 'data/' + encodeURIComponent(catalog) + (entryPage ? '/' + encodeURIComponent(params.get('id')) : '') + '.json?v=' + BUILD;
+  let catalog = entryPage ? params.get('c') : document.body.dataset.catalog;
+  // GB 345: old entry links. Guardrails moved to Control. A Mitigations entry moved to Training or Control, so the first catalogue that holds the ID wins.
+  const MOVED = { guardrails: ['control'], mitigations: ['training', 'control'] };
+  const dataFile = c => 'data/' + encodeURIComponent(c) + (entryPage ? '/' + encodeURIComponent(params.get('id')) : '') + '.json?v=' + BUILD;
+  if (entryPage && MOVED[catalog]) {
+    for (const target of MOVED[catalog]) {
+      if ((await fetch(dataFile(target)).catch(() => ({}))).ok) {
+        catalog = target;
+        history.replaceState(null, '', 'entry.html?c=' + encodeURIComponent(catalog) + '&id=' + encodeURIComponent(params.get('id')));
+        break;
+      }
+    }
+  }
+  const dataUrl = dataFile(catalog);
   let loaded;
   try {
     loaded = await Promise.all([
@@ -121,9 +133,9 @@ function visibleOptions(options, chosen, countOf) {
   const [{ spec, size_buckets: BUCKETS, enums = {}, entries, results = {} }, popularity] = loaded;
   const $status = text => { const node = document.getElementById('status') || document.getElementById('catalog-results'); node.textContent = text; };
   // entry.html?c=<catalog>&id=<id> shows one entry in full. The catalogue pages show tiles.
-  const PAGE = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
+  const PAGE = { evals: 'evals.html', control: 'control.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
-    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html', modelorgs: 'modelorgs.html' };
+    training: 'training.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html', modelorgs: 'modelorgs.html' };
   const entryUrl = (c, id) => 'entry.html?c=' + encodeURIComponent(c) + '&id=' + encodeURIComponent(id);
   if (!entries[catalog]) {
     $status('No catalogue named ' + catalog + '. Open an entry from a catalogue.');
@@ -720,7 +732,7 @@ function visibleOptions(options, chosen, countOf) {
       const shown = value == null ? '' : Array.isArray(value) ? value.map(nice).join(', ')
         : typeof value === 'number' ? value.toLocaleString('en-AU') + (key === 'rows' ? ' (' + bucket(value) + ')' : '')
         : spec[catalog].fields[key].type === 'enum' ? nice(key === 'access' && value === 'public' ? 'open' : value) : String(value);
-      rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown, !spec[catalog].fields[key].required]);
+      rows.push([key === 'rows' ? nice(UNIT) : nice(key.replace(/_/g, ' ')), shown, !(spec[catalog].fields[key].required || (spec[catalog].fields[key].required_for || []).includes(entry.kind))]);
     }
     // GB 224: on the entry page a subject name links to the catalogue filtered by that subject.
     const subjects = subjectsOf(entry).length ? el('span') : '';

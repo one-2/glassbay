@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the page explicitly states it is an open-weights release with Hugging Face links; useful is yes because it is designed to score and stop harmful LLM response tokens; original is yes because it is a distinct new release by the same authors, not a quantised copy or variant of…",
+  "catalog": "control",
+  "details": {},
+  "id": "haloguard-2-0",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.02134"
+  },
+  "name": "HaloGuard 2.0",
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

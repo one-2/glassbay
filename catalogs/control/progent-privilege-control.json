@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "progent-privilege-control",
+  "name": "Progent",
+  "kind": "runtime-restriction",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "privilege control",
+    "agents",
+    "policy",
+    "smt"
+  ],
+  "behavior": "A framework that limits agent privileges. Symbolic policies over tool names and arguments check every tool call. It targets prompt injection and other attacks that misuse tools.",
+  "setup": "An LLM writes the initial policy from the user task and updates it during the run. An SMT solver marks each update as narrowing (applied automatically) or expanding (needs explicit approval). The abstract names LangChain and the OpenAI Agents SDK as integrations.",
+  "evidence": "Abstract: attack success rate falls significantly on AgentDojo and ASB while utility stays high. The abstract gives no numbers, n or attack policy.",
+  "limitation": "I read the abstract only. It gives no figures, so I cannot state the size of the effect or the cost to usefulness.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.11703"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection"
+    ],
+    "stage": "runtime",
+    "oversight": "hybrid",
+    "setting": [
+      "agentic-coding",
+      "computer-use"
+    ],
+    "attack_policy": "AgentDojo and ASB attacks (named in the abstract)",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Tianneng Shi",
+      "Jingxuan He",
+      "Zhun Wang",
+      "Hongwei Li",
+      "Linyu Wu",
+      "Wenbo Guo",
+      "Dawn Song"
+    ],
+    "published": "2025-04-16",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "added": "2026-12-14",
+  "base_model": "openai/gpt-oss-20b",
+  "base_model_url": "https://huggingface.co/openai/gpt-oss-20b",
+  "behavior": "Safety reasoning model that classifies text against a deployer-supplied policy and exposes its reasoning process for debugging.",
+  "catalog": "control",
+  "details": {
+    "deployment": "open-weights",
+    "modalities": [
+      "text"
+    ],
+    "output": "text-rationale"
+  },
+  "evidence": "The primary model card reports strong results on mathematics, coding, and safety benchmarks, but its abstract gives no safeguard-specific score or denominator.",
+  "id": "gpt-oss-safeguard-20b",
+  "kind": "safeguard-policy-model",
+  "license": "apache-2.0",
+  "limitation": "OpenAI recommends it for policy-based classification rather than as the core model for end-user interaction; it must use the Harmony response format.",
+  "links": {
+    "Code": "https://github.com/openai/gpt-oss-safeguard",
+    "Hugging Face": "https://huggingface.co/openai/gpt-oss-safeguard-20b",
+    "Weights": "https://huggingface.co/openai/gpt-oss-safeguard-20b"
+  },
+  "name": "gpt-oss-safeguard-20b",
+  "params": 20914757184,
+  "setup": "Download the Apache-2.0 weights and run with the Harmony response format. The 20B release has 3.6B active parameters and targets lower-latency, local, or specialized use; a 120B variant is also available.",
+  "tags": [
+    "safety",
+    "policy-classification",
+    "reasoning",
+    "open-weights"
+  ],
+  "type": "Model",
+  "version": "1.0",
+  "checked": "2026-12-14",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "gpt-oss-safeguard-20b",
+      "provider": "OpenAI",
+      "hf_id": "openai/gpt-oss-safeguard-20b"
+    }
+  ],
+  "source": {
+    "evaluator": "developer",
+    "organisation": "OpenAI",
+    "publication": "preprint"
+  }
+}

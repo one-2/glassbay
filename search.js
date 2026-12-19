@@ -5,9 +5,9 @@
 // The `q` URL parameter holds the query. popularity.json feeds the most-popular lists.
 (() => {
   const BUILD = '__BUILD__';
-  const PAGES = { evals: 'evals.html', guardrails: 'guardrails.html', interp: 'interp.html', incidents: 'datasets.html',
+  const PAGES = { evals: 'evals.html', control: 'control.html', interp: 'interp.html', incidents: 'datasets.html',
     environments: 'environments.html',
-    mitigations: 'mitigations.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html', modelorgs: 'modelorgs.html' };
+    training: 'training.html', taxonomies: 'taxonomies.html', modelcards: 'modelcards.html', modelorgs: 'modelorgs.html' };
   const LIMIT = 30;
   let data = null;
   const el = (tag, text, cls) => {
@@ -135,8 +135,8 @@
     if (!popularity) return;
     const byKey = new Map(Object.entries(entries).flatMap(([catalog, group]) => group.map(e => [catalog + '/' + e.id, [catalog, e]])));
     const link = (text, href) => { const a = el('a', text); a.href = href; return a; };
-    const NAMES = { evals: 'Evaluations', guardrails: 'Guardrails', interp: 'Interpretability', incidents: 'Datasets',
-      environments: 'Environments', mitigations: 'Mitigations', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
+    const NAMES = { evals: 'Evaluations', control: 'Control', interp: 'Interpretability', incidents: 'Datasets',
+      environments: 'Environments', training: 'Training', taxonomies: 'Taxonomies', modelcards: 'Model cards' };
     const GENERAL = /herd of models|pretraining approach|model card|technical report/i;
     const all = [...byKey.entries()].map(([key, [catalog, e]]) => [catalog, e]);
     const draw = which => {

@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, the model is explicitly designed as a safeguard for LLMs and agentic workflows, it is an original release by ServiceNow AI, and it is accompanied by a technical report on arXiv.",
+  "catalog": "control",
+  "details": {},
+  "id": "servicenow-ai-open-sources-aprielguard-8b-unifying-content-safety-and-agentic-se",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ServiceNow-AI/AprielGuard"
+  },
+  "name": "ServiceNow AI open-sources AprielGuard (8B) unifying content safety and agentic security guardrail detection",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

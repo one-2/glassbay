@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "scalable-agent-alignment-reward-modeling",
+  "name": "Scalable agent alignment via reward modelling",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "reward modelling",
+    "agent alignment",
+    "research direction"
+  ],
+  "behavior": "A research direction for agent alignment based on reward modelling. The agent learns a reward function from user interaction and then optimises it with reinforcement learning. The kind is other because it acts at training time.",
+  "setup": "The paper discusses the challenges of scaling to complex domains, possible mitigations and ways to build trust in the agents. The abstract names no monitor.",
+  "evidence": "Abstract: the paper reports no measured results and no numbers.",
+  "limitation": "The paper is a research agenda. It tests no system. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1811.07871"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "training",
+    "oversight": "hybrid",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Jan Leike",
+      "David Krueger",
+      "Tom Everitt",
+      "Miljan Martic",
+      "Vishal Maini",
+      "Shane Legg"
+    ],
+    "published": "2018-11-19",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

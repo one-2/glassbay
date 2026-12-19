@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because the LoRA adapter weights are publicly hosted on Hugging Face; useful is true because the model is explicitly named and designed as a jailbreak classifier for multi-task classification; original is true because the vllm-sr account released it as part of their own…",
+  "catalog": "control",
+  "details": {},
+  "id": "vllm-sr-lora-jailbreak-classifier-bert-base-uncased-model",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/vllm-sr/lora_jailbreak_classifier_bert-base-uncased_model"
+  },
+  "name": "vllm-sr/lora_jailbreak_classifier_bert-base-uncased_model",
+  "params": 109483778,
+  "source": {
+    "published": "2025-09-13"
+  },
+  "tags": [
+    "candle",
+    "safetensors",
+    "bert",
+    "lora",
+    "semantic-router",
+    "classification-classification"
+  ],
+  "tier": "candidate"
+}

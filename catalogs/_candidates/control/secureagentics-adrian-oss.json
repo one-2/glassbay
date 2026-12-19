@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the GitHub repository and SDKs are publicly available now; useful is true because its main purpose is runtime detection and blocking of unsafe agent actions, prompt injection, and policy drift; original is true because secureagentics is both the repository owner and the…",
+  "catalog": "control",
+  "details": {},
+  "id": "secureagentics-adrian-oss",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/secureagentics/Adrian-OSS"
+  },
+  "name": "secureagentics/Adrian-OSS",
+  "source": {
+    "published": "2026-05-11"
+  },
+  "tags": [
+    "aarm",
+    "agent-security",
+    "agentic-ai",
+    "agentic-security",
+    "agents",
+    "ai"
+  ],
+  "tier": "candidate"
+}

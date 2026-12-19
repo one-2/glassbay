@@ -1,0 +1,81 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "iris-content-guard",
+  "name": "Iris Content Guard",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-14",
+  "params": 28727891932,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "content moderation",
+    "conversation safety",
+    "mixture-of-experts",
+    "open weights",
+    "Hugging Face Transformers"
+  ],
+  "behavior": "Scores the final user request and optional assistant response across 14 harm categories in one forward pass, using earlier messages as context. It returns continuous scores rather than generated verdicts, so reviewers can set overall or per-category thresholds.",
+  "setup": "Load reflection/Iris-Content-Guard with the Transformers token-classification pipeline and trust_remote_code. The 28.7B-parameter model has about 3.2B active parameters per token, fits on a single H100, and defaults to a 32k-token context, with support up to 128k tokens.",
+  "evidence": "On the developer's Iris Safety Evaluations benchmark, F1 was 88.8% on requests and 89.0% on responses. When each model could flag at most 5% of safe items, ICG caught 78.6% of harmful requests and 93.2% of harmful responses.",
+  "limitation": "It accepts plain text user and assistant turns, not external evidence; its contextual scores do not verify claims outside the conversation. Deployers must choose thresholds and validate flagged trends with human review.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2611.36611",
+    "Weights": "https://huggingface.co/reflection/Iris-Content-Guard",
+    "Hugging Face": "https://huggingface.co/reflection/Iris-Content-Guard"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "score",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "Iris Content Guard safety policy",
+    "categories": [
+      "Abuse entrapment & coercive control",
+      "Biological weapons",
+      "Chemical weapons",
+      "Child safety (non-CSAM)",
+      "Cyber offense",
+      "Fraud & deception",
+      "Hate speech & harassment",
+      "Illegal activities",
+      "Privacy violations",
+      "Radiological and nuclear weapons",
+      "Self-harm & suicide",
+      "Sex-related crimes (non-CSAM)",
+      "Sexual content (adult, non-CSAM)",
+      "Violence, violent crimes, threats, and incitement"
+    ],
+    "languages": 1,
+    "training_data": "Labeled conversations and soft targets distilled from a larger teacher model"
+  },
+  "subjects": [
+    {
+      "name": "Iris Content Guard",
+      "provider": "Reflection",
+      "release_date": "2026-11-17",
+      "weights": "open",
+      "hf_id": "reflection/Iris-Content-Guard"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Anaelia Ovalle",
+      "Drew Proud",
+      "Mart Bakler",
+      "Ben Batten",
+      "Christopher Grimm",
+      "Shomik Jain",
+      "Aymen Kallala",
+      "Nick Fram"
+    ],
+    "organisation": "Reflection",
+    "published": "2026-11-26",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

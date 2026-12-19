@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because the repo publicly hosts code, SDK, and model weights; useful is yes because it is explicitly a prompt-injection guardrail that scores and blocks/flags unsafe inputs; original is yes because the authors state they built it from scratch with no redistributed teacher weights…",
+  "catalog": "control",
+  "details": {},
+  "id": "securelayer7-promptpurify",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/securelayer7/PROMPTPurify"
+  },
+  "name": "securelayer7/PROMPTPurify",
+  "source": {
+    "published": "2026-05-16"
+  },
+  "tags": [
+    "ai-firewall",
+    "ai-safety",
+    "ai-security",
+    "application-security",
+    "ctf",
+    "guardrails"
+  ],
+  "tier": "candidate"
+}

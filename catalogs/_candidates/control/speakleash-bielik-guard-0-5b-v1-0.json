@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and code are publicly available on Hugging Face; useful is true because it is a Polish language safety classifier designed to detect harmful content and moderate AI chatbots; original is true because speakleash is the authoring organisation and the page states it was…",
+  "catalog": "control",
+  "details": {},
+  "id": "speakleash-bielik-guard-0-5b-v1-0",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/speakleash/Bielik-Guard-0.5B-v1.0"
+  },
+  "name": "speakleash/Bielik-Guard-0.5B-v1.0",
+  "params": 442895365,
+  "source": {
+    "published": "2025-12-06"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "roberta",
+    "text-classification",
+    "custom_code",
+    "pl"
+  ],
+  "tier": "candidate"
+}

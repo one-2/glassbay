@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because weights are publicly hosted on Hugging Face with a DOI and release date; useful is true because the model is explicitly designed as a guardrail classifier for detecting policy violations in LLM inputs/outputs; original is true because it is a distinct fine-tune release by the",
+  "catalog": "control",
+  "details": {},
+  "id": "generalanalysis-ga-guard-core",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/GeneralAnalysis/GA_Guard_Core"
+  },
+  "name": "GeneralAnalysis/GA_Guard_Core",
+  "source": {
+    "published": "2025-11-19"
+  },
+  "tags": [
+    "Guardrails Models"
+  ],
+  "tier": "candidate"
+}

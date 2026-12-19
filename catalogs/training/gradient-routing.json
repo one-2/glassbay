@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "gradient-routing",
+  "name": "Gradient routing",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "training method",
+    "unlearning",
+    "scalable oversight"
+  ],
+  "behavior": "A training method that applies data-dependent masks to gradients. The masks control which parameters each data point updates, so capabilities stay in chosen parts of the network. The kind is other because it acts at training time.",
+  "setup": "The authors report three applications: interpretable partitioned representations, robust unlearning by ablating a subregion, and scalable oversight of a reinforcement learner.",
+  "evidence": "Abstract: gradient routing localises capabilities even when it applies to a limited, ad-hoc subset of the data. The abstract gives no numbers.",
+  "limitation": "The abstract gives no figures. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.04332"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Alex Cloud",
+      "Jacob Goldman-Wetzler",
+      "Evžen Wybitul",
+      "Joseph Miller",
+      "Alexander Matt Turner"
+    ],
+    "published": "2024-10-06",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

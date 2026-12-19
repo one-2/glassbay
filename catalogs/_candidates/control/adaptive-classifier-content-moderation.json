@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and code are publicly available on HuggingFace; useful is true because it is a content moderation classifier for appropriate/inappropriate/spam text; original is true because the page describes the authors' own release of the adaptive-classifier framework; credible is",
+  "catalog": "control",
+  "details": {},
+  "id": "adaptive-classifier-content-moderation",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/adaptive-classifier/content-moderation"
+  },
+  "name": "adaptive-classifier/content-moderation",
+  "params": 889347,
+  "source": {
+    "published": "2025-07-22"
+  },
+  "tags": [
+    "safetensors",
+    "adaptive-classifier",
+    "text-classification",
+    "continuous-learning",
+    "multilingual"
+  ],
+  "tier": "candidate"
+}

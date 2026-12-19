@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights and code are publicly available on Hugging Face (usable), it is explicitly designed as a toxicity and jailbreak classifier for LLMs (useful), it is the official release from the opus-research account with no indication of being a mirror or variant (original), and it comes from a…",
+  "catalog": "control",
+  "details": {},
+  "id": "opus-research-opus-moderation-4-large",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/opus-research/opus-moderation-4-large"
+  },
+  "name": "opus-research/opus-moderation-4-large",
+  "params": 395839496,
+  "source": {
+    "published": "2026-07-31"
+  },
+  "tags": [
+    "Opus Moderation 4"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The dataset and LoRA adapter are publicly hosted on HuggingFace, the release is explicitly designed to train an LLM agent to resist jailbreaks and hold safety roles, it is an original release by while-ai with no prior listing, and while it lacks a dedicated paper, it comes from the named…",
+  "catalog": "control",
+  "details": {},
+  "id": "while-ai-airline-resist-jailbreaks",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/while-ai/airline-resist-jailbreaks"
+  },
+  "name": "while-ai/airline-resist-jailbreaks",
+  "source": {
+    "published": "2026-09-22"
+  },
+  "tags": [
+    "Robustness"
+  ],
+  "tier": "candidate"
+}

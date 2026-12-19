@@ -1,0 +1,57 @@
+{
+  "added": "2026-12-14",
+  "base_model": null,
+  "base_model_url": null,
+  "behavior": "AgentWatcher attributes an agent's output to causally influential context segments, then uses a monitor LLM to classify those segments under explicit, customisable prompt-injection rules. Attribution and rule-grounded reasoning make its decisions easier to interpret than a fully black-box detector.",
+  "catalog": "control",
+  "details": {
+    "deployment": "open-weights",
+    "modalities": [
+      "text"
+    ],
+    "output": "text-rationale"
+  },
+  "evidence": "The authors report effective prompt-injection detection and maintained utility without attacks across tool-use agent benchmarks and long-context understanding datasets. The abstract gives no numerical scores or denominators.",
+  "id": "agentwatcher",
+  "kind": "agent-action-monitor",
+  "license": "apache-2.0",
+  "limitation": "Detection still depends on a monitor LLM and backend model. Numerical benchmark results require consulting the full paper rather than its abstract.",
+  "links": {
+    "Code": "https://github.com/wang-yanting/AgentWatcher",
+    "Paper": "https://arxiv.org/abs/2604.01194",
+    "Weights": "https://huggingface.co/SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507",
+    "Hugging Face": "https://huggingface.co/SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507"
+  },
+  "name": "AgentWatcher",
+  "params": null,
+  "setup": "The public reproduction code requires Python 3.10+ and CUDA GPUs for the backend LLM. Its default trained monitor is the PEFT LoRA adapter SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507; launchers cover long-context tests, AgentDojo/AgentDyn and InjecAgent.",
+  "source": {
+    "authors": [
+      "Yanting Wang",
+      "Wei Zou",
+      "Runpeng Geng",
+      "Jinyuan Jia"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-04-01",
+    "organisation": "SecureLLMSys"
+  },
+  "tags": [
+    "prompt injection",
+    "agent security",
+    "rule-based detection",
+    "context attribution",
+    "PEFT"
+  ],
+  "type": "Guardrail",
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "AgentWatcher monitor (Qwen3-4B-Instruct-2507 LoRA adapter)",
+      "provider": "SecureLLMSys",
+      "hf_id": "SecureLLMSys/AgentWatcher-Qwen3-4B-Instruct-2507"
+    }
+  ]
+}

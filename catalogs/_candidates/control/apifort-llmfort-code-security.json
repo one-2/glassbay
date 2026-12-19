@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the weights are publicly hosted on Hugging Face with a release date; useful is yes because it is a security classifier for code vulnerabilities (sqli, ssrf, xss) designed as an LLM guardrail; original is yes because ApiFort is the author and it is a distinct v1.0 adapter not…",
+  "catalog": "control",
+  "details": {},
+  "id": "apifort-llmfort-code-security",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-code_security"
+  },
+  "name": "ApiFort/LLMFort-code_security",
+  "source": {
+    "published": "2026-07-20"
+  },
+  "tags": [
+    "LLMFort-guardrails-v1.0"
+  ],
+  "tier": "candidate"
+}

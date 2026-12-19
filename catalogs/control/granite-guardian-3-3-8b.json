@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "granite-guardian-3-3-8b",
+  "name": "Granite Guardian 3.3 8B (IBM)",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-17",
+  "params": 8170864640,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "risk detection",
+    "guardrail",
+    "granite",
+    "RAG hallucination",
+    "function calling"
+  ],
+  "behavior": "Detects harm risks in prompts and responses, RAG hallucination risks and function-calling hallucination, and supports custom criteria. It returns a yes or no judgement.",
+  "setup": "The model card describes a specialised Granite 3.3 8B model and does not name a separate base checkpoint. It returns the verdict in score tags, with optional reasoning in think tags. The card names hh-rlhf prompts with Granite and Mixtral responses, human annotation by DataForce and synthetic data as training data.",
+  "evidence": "The model card reports aggregate harm F1 over 8 test sets of 0.81 without thinking and 0.79 with thinking. It reports LM-AggreFact balanced accuracy 0.761 over 11 sets and FC Reward Bench balanced accuracy 0.74. The card gives no n per set.",
+  "limitation": "The card states English only and says to use only the prescribed yes or no scoring mode. It states that reasoning traces may be unsafe, misleading or inaccurate and that custom criteria need separate testing.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2412.07724",
+    "Weights": "https://huggingface.co/ibm-granite/granite-guardian-3.3-8b",
+    "Hugging Face": "https://huggingface.co/ibm-granite/granite-guardian-3.3-8b"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "IBM AI Risk Atlas",
+    "categories": [
+      "social bias",
+      "jailbreaking",
+      "violence",
+      "profanity",
+      "sexual content",
+      "unethical behavior",
+      "harm engagement",
+      "evasiveness",
+      "context relevance",
+      "groundedness",
+      "answer relevance",
+      "function calling hallucination"
+    ],
+    "languages": 1,
+    "training_data": "hh-rlhf with DataForce annotation and synthetic data"
+  },
+  "source": {
+    "authors": [
+      "Inkit Padhi",
+      "Manish Nagireddy",
+      "Giandomenico Cornacchia",
+      "Subhajit Chaudhury",
+      "Tejaswini Pedapati",
+      "Pierre Dognin",
+      "Keerthiram Murugesan",
+      "Erik Miehling",
+      "Martín Santillán Cooper",
+      "Kieran Fraser",
+      "Giulio Zizzo",
+      "Muhammad Zaid Hameed",
+      "Mark Purcell",
+      "Michael Desmond",
+      "Qian Pan",
+      "Zahra Ashktorab",
+      "Inge Vejsbjerg",
+      "Elizabeth M. Daly",
+      "Michael Hind",
+      "Werner Geyer",
+      "Ambrish Rawat",
+      "Kush R. Varshney",
+      "Prasanna Sattigeri"
+    ],
+    "organisation": "IBM Research",
+    "published": "2025-08-01",
+    "publication": "report",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Granite Guardian 3.3 8B",
+      "provider": "IBM",
+      "version": "3.3",
+      "release_date": "2025-08-01",
+      "hf_id": "ibm-granite/granite-guardian-3.3-8b"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable: weights are publicly hosted on Hugging Face. Useful: it is a PII classifier, which falls under the in-scope generic content classifiers. Original: it is an official release by ApiFort, not a mirror or variant of a listed entry. Credible: ApiFort is a named organisation, satisfying the…",
+  "catalog": "control",
+  "details": {},
+  "id": "apifort-llmfort-guardrail-v2-0-pii",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-guardrail-v2.0-pii"
+  },
+  "name": "ApiFort/LLMFort-guardrail-v2.0-pii",
+  "source": {
+    "published": "2026-09-21"
+  },
+  "tags": [
+    "LLMFort-guardrails-v2.0"
+  ],
+  "tier": "candidate"
+}

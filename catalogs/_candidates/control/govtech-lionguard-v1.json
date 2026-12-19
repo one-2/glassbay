@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The page provides public weights and inference code (usable), explicitly describes it as a classifier for unsafe content (useful), is hosted on the govtech Hugging Face account without indicating it's a mirror (original), and links to an arXiv technical report while being from a government agency…",
+  "catalog": "control",
+  "details": {},
+  "id": "govtech-lionguard-v1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/govtech/lionguard-v1"
+  },
+  "name": "govtech/lionguard-v1",
+  "source": {
+    "published": "2024-11-16"
+  },
+  "tags": [
+    "LionGuard 🦁"
+  ],
+  "tier": "candidate"
+}

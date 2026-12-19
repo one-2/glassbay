@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the repo provides public code, a CLI, and a GitHub Action; useful is yes because it is explicitly designed to block or review risky AI agent actions; original is yes because the repository is presented as the authors' own release with no indication of being a mirror or fork…",
+  "catalog": "control",
+  "details": {},
+  "id": "node9-ai-node9-proxy",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/node9-ai/node9-proxy"
+  },
+  "name": "node9-ai/node9-proxy",
+  "source": {
+    "published": "2026-02-27"
+  },
+  "tags": [
+    "agent-security",
+    "agentic-ai",
+    "ai-agent",
+    "ai-agents",
+    "ai-safety",
+    "ai-security"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, the model is explicitly a tamper-resistant safeguard for LLMs, it is a direct release by the uploading account applying the TAR method, and it links to an arXiv paper by the authors about the release.",
+  "catalog": "control",
+  "details": {},
+  "id": "lapisrocks-llama-3-8b-instruct-tar-bio-v2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/lapisrocks/Llama-3-8B-Instruct-TAR-Bio-v2"
+  },
+  "name": "lapisrocks/Llama-3-8B-Instruct-TAR-Bio-v2",
+  "source": {
+    "published": "2024-10-14"
+  },
+  "tags": [
+    "Tamper-Resistant Safeguards for Open-Weight LLMs"
+  ],
+  "tier": "candidate"
+}

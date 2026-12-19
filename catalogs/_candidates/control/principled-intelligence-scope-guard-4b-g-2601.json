@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face (usable). The model is explicitly designed as a safety guardrail for inline policy classification in production systems (useful). It is a separate release by the account owner, not a mirror or listed variant (original). The account name…",
+  "catalog": "control",
+  "details": {},
+  "id": "principled-intelligence-scope-guard-4b-g-2601",
+  "license": "gemma",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/principled-intelligence/scope-guard-4B-g-2601"
+  },
+  "name": "principled-intelligence/scope-guard-4B-g-2601",
+  "params": 4300079472,
+  "source": {
+    "published": "2025-12-18"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "gemma3",
+    "image-text-to-text",
+    "text-generation-inference",
+    "safety"
+  ],
+  "tier": "candidate"
+}

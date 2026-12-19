@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The artefact is publicly accessible via a gated HuggingFace repository (usable), its primary function is to detect and block prompt injections and cyber misuse in LLM serving (useful), it is an original release by hirundo hosted on their own organisation account (original), and it is produced by a…",
+  "catalog": "control",
+  "details": {},
+  "id": "hirundo-io-activationguard-qwen4-35b-a3b-pi-cyber",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hirundo-io/activationguard-qwen4-35b-a3b-pi-cyber"
+  },
+  "name": "hirundo-io/activationguard-qwen4-35b-a3b-pi-cyber",
+  "source": {
+    "published": "2026-12-14"
+  },
+  "tags": [
+    "ActivationGuard"
+  ],
+  "tier": "candidate"
+}

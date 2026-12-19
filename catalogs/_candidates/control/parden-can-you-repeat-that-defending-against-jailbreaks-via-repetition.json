@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: the paper states code and data are available; useful: it is a jailbreak detection/defense method for LLMs; original: it is the authors' own proposed method and not a variant of a listed entry; credible: it is an arXiv paper authored by the creators of the method.",
+  "catalog": "control",
+  "details": {},
+  "id": "parden-can-you-repeat-that-defending-against-jailbreaks-via-repetition",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2405.07932"
+  },
+  "name": "PARDEN, Can You Repeat That? Defending against Jailbreaks via Repetition",
+  "source": {
+    "published": "2024-05-13"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

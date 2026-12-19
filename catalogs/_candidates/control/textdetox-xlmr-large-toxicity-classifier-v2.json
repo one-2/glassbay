@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The model weights are publicly available on Hugging Face, its primary purpose is multilingual toxicity classification which falls under the scope of generic content classifiers, it is an original fine-tune released by the textdetox group itself, and it is supported by a cited CLEF 2025 PAN 2025…",
+  "catalog": "control",
+  "details": {},
+  "id": "textdetox-xlmr-large-toxicity-classifier-v2",
+  "license": "openrail++",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/textdetox/xlmr-large-toxicity-classifier-v2"
+  },
+  "name": "textdetox/xlmr-large-toxicity-classifier-v2",
+  "params": 559892482,
+  "source": {
+    "published": "2026-10-16"
+  },
+  "tags": [
+    "Multilingual Toxicity Classifiers"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,24 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on Hugging Face (usable). It is a content moderation classifier for Reddit comments, which fits the scope of generic content classifiers (useful). It is the original release of the thesis work by the account holder, not a re-upload or variant of a listed entry…",
+  "catalog": "control",
+  "details": {},
+  "id": "opalitestudios-qwen3-14b-reddit-moderation-legaladvice",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/opalitestudios/qwen3-14b-reddit-moderation-legaladvice"
+  },
+  "name": "opalitestudios/qwen3-14b-reddit-moderation-legaladvice",
+  "source": {
+    "published": "2026-06-03"
+  },
+  "tags": [
+    "peft",
+    "safetensors",
+    "content-moderation",
+    "reddit",
+    "lora"
+  ],
+  "tier": "candidate"
+}

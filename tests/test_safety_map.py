@@ -29,18 +29,18 @@ class SafetyMap(unittest.TestCase):
         self.assertTrue(all(not r["links"] for g in data["groups"] for r in g["risks"]))
 
     def test_zero_entries_in_a_catalogue_counts_zero(self):
-        data = build_map({"evals": [], "guardrails": []}, CATALOGS)
-        self.assertEqual(data["catalogues"]["guardrails"], {"title": "Guardrails", "page": None, "total": 0, "field": 0, "reached": 0, "unmapped_n": 0, "unmapped": []})
+        data = build_map({"evals": [], "control": []}, CATALOGS)
+        self.assertEqual(data["catalogues"]["control"], {"title": "Control", "page": None, "total": 0, "field": 0, "reached": 0, "unmapped_n": 0, "unmapped": []})
 
     def test_field_match_beats_a_keyword_match_and_unmatched_entries_stay_visible(self):
         entries = {"evals": [entry("e", kind="collusion")],
-                   "mitigations": [entry("m", tags=["Sabotage", "AI control"], details={"threat": ["collusion"]}), entry("x", tags=["unrelated"])]}
+                   "training": [entry("m", tags=["Sabotage", "AI control"], details={"threat": ["collusion"]}), entry("x", tags=["unrelated"])]}
         data = build_map(entries, CATALOGS)
-        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "collusion")["links"]["mitigations"]], [("m", "field")])
-        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "scheming")["links"]["mitigations"]], [("m", "keyword")])
-        self.assertEqual(data["catalogues"]["mitigations"]["unmapped"], [{"id": "x", "name": "x"}])
-        self.assertEqual(data["catalogues"]["mitigations"]["reached"], 1)
-        self.assertEqual(data["catalogues"]["mitigations"]["field"], 1)
+        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "collusion")["links"]["training"]], [("m", "field")])
+        self.assertEqual([(l["id"], l["basis"]) for l in risk(data, "scheming")["links"]["training"]], [("m", "keyword")])
+        self.assertEqual(data["catalogues"]["training"]["unmapped"], [{"id": "x", "name": "x"}])
+        self.assertEqual(data["catalogues"]["training"]["reached"], 1)
+        self.assertEqual(data["catalogues"]["training"]["field"], 1)
 
     def test_model_organisms_are_counted_by_kind_not_listed(self):
         orgs = [entry("o", kind="multi-agent-collusion"), entry("m", kind="markets-and-competition"), entry("n", kind="markets-and-competition"),
@@ -58,8 +58,8 @@ class SafetyMap(unittest.TestCase):
         self.assertEqual(set(KIND_MAP["modelorgs"]), set(CATALOGS["modelorgs"]["kinds"]))
         holders = {g.get("mit", "Other") for g in CATALOGS["evals"]["kind_groups"]} | set(CATALOGS["evals"]["kinds"])
         self.assertLessEqual(set(KIND_MAP["modelorgs"].values()), holders)
-        data = build_map({"guardrails": [entry(f"u{i}") for i in range(UNMAPPED_SHOWN + 5)]}, CATALOGS)
-        summary = data["catalogues"]["guardrails"]
+        data = build_map({"control": [entry(f"u{i}") for i in range(UNMAPPED_SHOWN + 5)]}, CATALOGS)
+        summary = data["catalogues"]["control"]
         self.assertEqual((summary["unmapped_n"], len(summary["unmapped"])), (UNMAPPED_SHOWN + 5, UNMAPPED_SHOWN))
 
     def test_malformed_fields_do_not_raise(self):
@@ -135,9 +135,9 @@ class GapSplitGB268(unittest.TestCase):
     """GB 268: a risk with no checked entry is "not catalogued yet" when candidates link to it, else a real gap."""
 
     def test_pending_counts_candidates_per_risk_and_catalogue(self):
-        cands = {"mitigations": [entry("c1", tags=["Collusion"]), entry("c2", tags=["collusion"]), entry("c3", tags=["x"])]}
-        data = build_map({"mitigations": []}, CATALOGS, None, cands)
-        self.assertEqual(risk(data, "collusion")["pending"], {"mitigations": 2})
+        cands = {"training": [entry("c1", tags=["Collusion"]), entry("c2", tags=["collusion"]), entry("c3", tags=["x"])]}
+        data = build_map({"training": []}, CATALOGS, None, cands)
+        self.assertEqual(risk(data, "collusion")["pending"], {"training": 2})
         self.assertEqual(risk(data, "scheming")["pending"], {})
         self.assertFalse(risk(data, "collusion")["links"])
 
@@ -145,11 +145,11 @@ class GapSplitGB268(unittest.TestCase):
         self.assertNotIn("pending", risk(build_map({}, CATALOGS), "collusion"))
         self.assertNotIn("pending", risk(build_map({}, CATALOGS, None, {}), "collusion"))
         self.assertEqual(risk(build_map({}, CATALOGS, None, {"evals": []}), "collusion").get("pending", {}), {})
-        bad = {"guardrails": [entry("a", tags=None, details="text"), entry("b", tags="collusion", details={"threat": 5})]}
-        self.assertEqual(risk(build_map({}, CATALOGS, None, bad), "collusion")["pending"], {"guardrails": 1})
+        bad = {"control": [entry("a", tags=None, details="text"), entry("b", tags="collusion", details={"threat": 5})]}
+        self.assertEqual(risk(build_map({}, CATALOGS, None, bad), "collusion")["pending"], {"control": 1})
 
     def test_special_tokens_in_candidate_text_stay_data(self):
-        cands = {"mitigations": [entry("t", name='</script>"\n,x', tags=["collusion"])]}
+        cands = {"training": [entry("t", name='</script>"\n,x', tags=["collusion"])]}
         data = build_map({}, CATALOGS, None, cands)
         self.assertEqual(json.loads(json.dumps(data))["groups"], data["groups"])
 
@@ -181,9 +181,9 @@ class MatrixAndGapsGB319(unittest.TestCase):
 
     def test_n_adds_links_and_entry_kind_counts_and_ignores_malformed_fields(self):
         entries = {"evals": [entry("e", kind="collusion")], "modelorgs": [entry("o", kind="multi-agent-collusion"), entry("p", kind=None)],
-                   "guardrails": [entry("g", tags=None, details="text"), entry("h", tags="collusion", details={"threat": 5})]}
+                   "control": [entry("g", tags=None, details="text"), entry("h", tags="collusion", details={"threat": 5})]}
         data = build_map(entries, CATALOGS)
-        self.assertEqual(risk(data, "collusion")["n"], {"evals": 1, "modelorgs": 1, "guardrails": 1})
+        self.assertEqual(risk(data, "collusion")["n"], {"evals": 1, "modelorgs": 1, "control": 1})
 
     def test_special_tokens_in_names_stay_data(self):
         data = build_map({"evals": [entry("t", kind="collusion", name='</script>"{{x}}\n')]}, CATALOGS)

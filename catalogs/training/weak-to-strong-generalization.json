@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "weak-to-strong-generalization",
+  "name": "Weak-to-strong generalisation",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "scalable oversight",
+    "weak supervision",
+    "fine-tuning"
+  ],
+  "behavior": "A training setup where a weak model supervises a stronger model. It is an analogy for humans who supervise superhuman AI. The kind is other because it is a research method for supervision, not a runtime control.",
+  "setup": "The authors fine-tune GPT-4-family models with labels from weaker models on NLP, chess and reward-modelling tasks. They test an auxiliary confidence loss.",
+  "evidence": "Abstract: naive fine-tuning on weak labels beats the weak supervisor but falls short of the strong model. With simple methods such as an auxiliary confidence loss, GPT-4 supervised by GPT-2 reaches close to GPT-3.5-level NLP performance. The abstract gives no other numbers.",
+  "limitation": "The analogy to human supervision of superhuman models is imperfect. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2312.09390"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Collin Burns",
+      "Pavel Izmailov",
+      "Jan Hendrik Kirchner",
+      "Bowen Baker",
+      "Leo Gao",
+      "Leopold Aschenbrenner",
+      "Yining Chen",
+      "Adrien Ecoffet",
+      "Manas Joglekar",
+      "Jan Leike",
+      "Ilya Sutskever",
+      "Jeff Wu"
+    ],
+    "published": "2023-12-14",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

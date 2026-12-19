@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because weights are publicly available on HuggingFace; useful is yes because its main purpose is detecting prompt injections and unsafe agent actions; original is yes because CobuildX-AI is the owner and the group that fine-tuned the model; credible is yes because it is an…",
+  "catalog": "control",
+  "details": {},
+  "id": "cobuildx-ai-cbx-prompt-injection-detector-17m",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/CobuildX-AI/cbx-prompt-injection-detector-17M"
+  },
+  "name": "CobuildX-AI/cbx-prompt-injection-detector-17M",
+  "params": 16799239,
+  "source": {
+    "published": "2026-10-31"
+  },
+  "tags": [
+    "safetensors",
+    "modernbert",
+    "prompt-injection",
+    "security",
+    "llm-security",
+    "agents"
+  ],
+  "tier": "candidate"
+}

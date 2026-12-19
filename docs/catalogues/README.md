@@ -5,7 +5,8 @@ Four catalogues have a spec page here. The `incidents` catalogue has its own pag
 | Issue | Catalogue key | Page | Spec page | Folder |
 | --- | --- | --- | --- | --- |
 | [GB 1](https://github.com/one-2/glassbay/issues/1) | `environments` | `environments.html` | [environments.md](environments.md) | `catalogs/environments/` |
-| [GB 2](https://github.com/one-2/glassbay/issues/2) | `mitigations` | `mitigations.html` | [mitigations.md](mitigations.md) | `catalogs/mitigations/` |
+| [GB 345](https://github.com/one-2/glassbay/issues/345) | `control` | `control.html` | [control.md](control.md) | `catalogs/control/` |
+| [GB 345](https://github.com/one-2/glassbay/issues/345) | `training` | `training.html` | [training.md](training.md) | `catalogs/training/` |
 | [GB 3](https://github.com/one-2/glassbay/issues/3) | `taxonomies` | `taxonomies.html` | [taxonomies.md](taxonomies.md) | `catalogs/taxonomies/` |
 | [GB 4](https://github.com/one-2/glassbay/issues/4) | `modelcards` | `modelcards.html` | [modelcards.md](modelcards.md) | `catalogs/modelcards/` |
 

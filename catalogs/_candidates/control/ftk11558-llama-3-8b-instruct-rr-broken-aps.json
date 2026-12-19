@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The Hugging Face repository is publicly accessible with weights (usable). It is explicitly designed as a safety guardrail to prevent harmful content generation by altering model representations, fitting the guardrail scope (useful). The upload is from the account that describes the model's…",
+  "catalog": "control",
+  "details": {},
+  "id": "ftk11558-llama-3-8b-instruct-rr-broken-aps",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/FTK11558/Llama-3-8B-Instruct-RR-Broken-APS"
+  },
+  "name": "FTK11558/Llama-3-8B-Instruct-RR-Broken-APS",
+  "source": {
+    "published": "2026-06-12"
+  },
+  "tags": [
+    "APS Jailbreak"
+  ],
+  "tier": "candidate"
+}

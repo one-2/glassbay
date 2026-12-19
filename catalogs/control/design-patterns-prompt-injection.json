@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "design-patterns-prompt-injection",
+  "name": "Design patterns for securing LLM agents",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "prompt injection",
+    "design patterns",
+    "agents"
+  ],
+  "behavior": "A set of design patterns for agents with provable resistance to prompt injection. The paper analyses the trade-off between utility and security and shows the patterns in case studies. The paper is a design guide, not one tool, so the kind is other.",
+  "setup": "The abstract names no trusted or untrusted model and no monitor. It describes principled patterns and case studies.",
+  "evidence": "The abstract reports no numbers. The paper describes the patterns and case studies.",
+  "limitation": "I read the abstract only. I did not check which patterns the paper lists or whether it tests them.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.08837"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "agentic-coding",
+      "other"
+    ],
+    "measures_usefulness": "unknown"
+  },
+  "source": {
+    "authors": [
+      "Luca Beurer-Kellner",
+      "Beat Buesser",
+      "Ana-Maria Cretu",
+      "Edoardo Debenedetti",
+      "Daniel Dobos",
+      "Daniel Fabian",
+      "Marc Fischer",
+      "David Froelicher",
+      "Kathrin Grosse",
+      "Daniel Naeff",
+      "Ezinwanne Ozoani",
+      "Andrew Paverd",
+      "Florian Tramer",
+      "Vaclav Volhejn"
+    ],
+    "published": "2025-06-10",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

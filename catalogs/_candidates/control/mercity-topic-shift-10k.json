@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The dataset is publicly released on HuggingFace (usable), designed for per-token topic detection/monitoring which fits guardrail and classifier scope (useful), is created and hosted by Mercity itself (original/same_group), and is accompanied by a direct arXiv paper from the authors (credible).",
+  "catalog": "control",
+  "details": {},
+  "id": "mercity-topic-shift-10k",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Dataset": "https://huggingface.co/datasets/Mercity/topic-shift-10k"
+  },
+  "name": "Mercity/topic-shift-10k",
+  "source": {
+    "published": "2026-11-11"
+  },
+  "tags": [
+    "Online Guardrails using Sparse Autoencoders"
+  ],
+  "tier": "candidate"
+}

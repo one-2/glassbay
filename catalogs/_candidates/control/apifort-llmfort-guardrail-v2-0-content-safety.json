@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace (usable). It is a content safety classifier for LLMs/agents (useful). It is ApiFort's own adapter release, not a mirror or variant of a listed entry (original). ApiFort is a named company, satisfying the credibility requirement without a paper…",
+  "catalog": "control",
+  "details": {},
+  "id": "apifort-llmfort-guardrail-v2-0-content-safety",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-guardrail-v2.0-content-safety"
+  },
+  "name": "ApiFort/LLMFort-guardrail-v2.0-content-safety",
+  "source": {
+    "published": "2026-09-21"
+  },
+  "tags": [
+    "LLMFort-guardrails-v2.0"
+  ],
+  "tier": "candidate"
+}

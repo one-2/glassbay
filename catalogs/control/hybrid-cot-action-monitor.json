@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "hybrid-cot-action-monitor",
+  "name": "Hybrid chain-of-thought and action monitor",
+  "kind": "monitor",
+  "type": "Tool",
+  "added": "2026-12-16",
+  "checked": "2026-12-16",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "chain of thought",
+    "monitoring",
+    "sabotage",
+    "ai control"
+  ],
+  "behavior": "A weaker trusted model scores an untrusted model's reasoning and its actions separately. A weighted average of the two scores flags sabotage.",
+  "setup": "Red-team setup on BigCodeBench (1,140 coding tasks). The untrusted reasoning model pursues a harmful side task. Compared against CoT-only and action-only monitors.",
+  "evidence": "The abstract reports detection rates twice those of action-only monitoring for subtle deception. The hybrid monitor beat both baselines across tested models and tasks. Absolute rates not checked.",
+  "limitation": "Reasoning traces can contain rationalisations that fool a CoT-only monitor. The paper tests single-step coding problems and says its attack policies are not exhaustive.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.23575"
+  },
+  "details": {
+    "threat": [
+      "sabotage",
+      "deception"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "agentic-coding"
+    ],
+    "attack_policy": "Untrusted model told to pursue a harmful side task, subtle or non-subtle.",
+    "measures_usefulness": "no"
+  },
+  "source": {
+    "authors": [
+      "Benjamin Arnav",
+      "Pablo Bernabeu-Pérez",
+      "Nathan Helm-Burger",
+      "Tim Kostolansky",
+      "Hannes Whittingham",
+      "Mary Phuong"
+    ],
+    "published": "2025-05-29",
+    "publication": "preprint",
+    "evaluator": "third-party"
+  }
+}

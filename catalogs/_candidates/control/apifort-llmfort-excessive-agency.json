@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The HuggingFace page provides public weights (usable), the model is explicitly designed as a security guardrail for LLM agent tool calls (useful), it is a direct release by the ApiFort organisation with no indication of being a mirror or quantised copy (original), and it comes from a named…",
+  "catalog": "control",
+  "details": {},
+  "id": "apifort-llmfort-excessive-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-excessive_agency"
+  },
+  "name": "ApiFort/LLMFort-excessive_agency",
+  "source": {
+    "published": "2026-07-20"
+  },
+  "tags": [
+    "LLMFort-guardrails-v1.0"
+  ],
+  "tier": "candidate"
+}

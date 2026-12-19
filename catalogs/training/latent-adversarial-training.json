@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "training",
+  "id": "latent-adversarial-training",
+  "name": "Latent adversarial training",
+  "kind": "other",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "cc-by-4.0",
+  "tags": [
+    "adversarial training",
+    "latent space",
+    "backdoors"
+  ],
+  "behavior": "A training method that applies adversarial perturbations to a network's internal representations. It aims to defend against failure modes without examples that trigger them. The kind is other because it acts at training time.",
+  "setup": "The authors apply it to backdoor removal and to held-out attack classes in image classification, text classification and text generation. They compare it to standard adversarial training.",
+  "evidence": "Abstract: latent adversarial training usually improves robustness to novel attacks and clean-data performance compared with standard adversarial training. The abstract gives no numbers.",
+  "limitation": "The abstract gives no figures. I read the abstract only.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.05030"
+  },
+  "details": {
+    "threat": [
+      "other"
+    ],
+    "stage": "training",
+    "oversight": "automated",
+    "setting": [
+      "chat"
+    ],
+    "attack_policy": "Backdoors and held-out adversarial attack classes",
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Stephen Casper",
+      "Lennart Schulze",
+      "Oam Patel",
+      "Dylan Hadfield-Menell"
+    ],
+    "published": "2024-03-08",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

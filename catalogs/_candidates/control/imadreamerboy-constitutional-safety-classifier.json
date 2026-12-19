@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, it is explicitly a safety classifier for LLMs, it is a personal fine-tune by the account holder rather than a mirror or variant of a listed entry, and it links to an arXiv paper by the same authors describing the constitutional classifier…",
+  "catalog": "control",
+  "details": {},
+  "id": "imadreamerboy-constitutional-safety-classifier",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2501.18837",
+    "Weights": "https://huggingface.co/imadreamerboy/constitutional-safety-classifier"
+  },
+  "name": "imadreamerboy/constitutional-safety-classifier",
+  "source": {
+    "published": "2026-04-21"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "generated_from_trainer",
+    "trl",
+    "sft",
+    "peft"
+  ],
+  "tier": "candidate"
+}

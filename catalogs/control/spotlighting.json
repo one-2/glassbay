@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "spotlighting",
+  "name": "Spotlighting",
+  "kind": "runtime-restriction",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "prompt injection",
+    "prompt engineering",
+    "indirect injection"
+  ],
+  "behavior": "A family of prompt engineering techniques that help an LLM tell its input sources apart. It targets indirect prompt injection, where an attacker hides instructions in external data.",
+  "setup": "The abstract gives no trusted or untrusted model split and no monitor. The defence changes how the prompt marks the untrusted text. Tested on GPT-family models.",
+  "evidence": "Abstract: attack success rate falls from above 50% to below 2% with minimal impact on task efficacy. The abstract gives no n.",
+  "limitation": "I read the abstract only. The attack policy, the task set and the cost to usefulness are not stated there.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2403.14720"
+  },
+  "details": {
+    "threat": [
+      "prompt-injection"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "other"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Keegan Hines",
+      "Gary Lopez",
+      "Matthew Hall",
+      "Federico Zarfati",
+      "Yonatan Zunger",
+      "Emre Kiciman"
+    ],
+    "published": "2024-03-20",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

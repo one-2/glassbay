@@ -30,16 +30,16 @@ NOSCRIPT = (
 PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "start.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
-PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
-           "mitigations": "mitigations.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html", "modelorgs": "modelorgs.html"}
+PAGE_OF = {"evals": "evals.html", "control": "control.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
+           "training": "training.html", "taxonomies": "taxonomies.html", "modelcards": "modelcards.html", "modelorgs": "modelorgs.html"}
 # The 9 catalogue pages come from catalog.html. Per page: catalogue key, title, description, noun in the h1 ("All <noun>").
 CATALOG_PAGES = {
     "evals.html": ("evals", "Evaluations", "Benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system.", "evaluations"),
-    "guardrails.html": ("guardrails", "Guardrails", "Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.", "guardrails"),
+    "control.html": ("control", "Control", "Deployment-time controls: guardrails, classifiers, monitors, protocols and runtime limits that detect, block or limit unsafe inputs, outputs or agent actions.", "controls"),
     "interp.html": ("interp", "Interpretability", "Released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits.", "interpretability"),
     "datasets.html": ("incidents", "Datasets", "Datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms.", "datasets"),
     "environments.html": ("environments", "Environments", "Environments and simulators that run several AI agents together, for example games, markets and social simulations.", "environments"),
-    "mitigations.html": ("mitigations", "Mitigations", "Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.", "mitigations"),
+    "training.html": ("training", "Training", "Training-time mitigations: methods that change a model during training so that it resists or avoids bad behaviour.", "training mitigations"),
     "taxonomies.html": ("taxonomies", "Taxonomies", "Threat models and risk taxonomies for AI systems.", "taxonomies"),
     "modelcards.html": ("modelcards", "Model cards", "Model cards and system cards that developers publish, with the safety evaluations that each card reports.", "model cards"),
     "modelorgs.html": ("modelorgs", "Model organisms", "Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo.", "model organisms"),
@@ -57,10 +57,10 @@ CATEGORY_PAGES = {
     ),
     "defences.html": (
         "Defences",
-        "Guardrails, runtime mitigations and mechanistic interpretability artefacts for inspecting or protecting AI systems.",
+        "Deployment-time controls, training-time mitigations and mechanistic interpretability artefacts for inspecting or protecting AI systems.",
         (
-            ("guardrails", "guardrails.html", "Guardrails", CATALOG_PAGES["guardrails.html"][2]),
-            ("mitigations", "mitigations.html", "Mitigations", CATALOG_PAGES["mitigations.html"][2]),
+            ("control", "control.html", "Control", CATALOG_PAGES["control.html"][2]),
+            ("training", "training.html", "Training", CATALOG_PAGES["training.html"][2]),
             ("interp", "interp.html", "Interpretability", CATALOG_PAGES["interp.html"][2]),
         ),
     ),
@@ -76,7 +76,7 @@ CATEGORY_PAGES = {
         "Meta-analysis",
         "Pages that link entries of one catalogue to another: risks, multi-agent work, labs and taxonomies.",
         (
-            (None, "map.html", "Gap analysis", "Links each risk category of the MIT AI Risk Repository to the evaluations, guardrails, mitigations, datasets and taxonomies that address it."),
+            (None, "map.html", "Gap analysis", "Links each risk category of the MIT AI Risk Repository to the evaluations, controls, training mitigations, datasets and taxonomies that address it."),
             (None, "multiagent.html", "Multi-agent research", "Links the environments, datasets, evaluations and model organisms that involve several AI agents."),
             (None, "labs.html", "Labs", "Links each lab to its model cards, models, reported evaluations and safety framework."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
@@ -84,10 +84,12 @@ CATEGORY_PAGES = {
     ),
 }
 # GB 318: the meta-analysis pages that draw on each catalogue. A catalogue page links to them.
-RELATED = {"evals": ("map.html", "multiagent.html"), "guardrails": ("map.html",), "interp": ("map.html",), "incidents": ("map.html", "multiagent.html"),
-           "environments": ("multiagent.html",), "mitigations": ("map.html",), "taxonomies": ("map.html",), "modelcards": ("labs.html",), "modelorgs": ("map.html", "multiagent.html")}
+RELATED = {"evals": ("map.html", "multiagent.html"), "control": ("map.html",), "interp": ("map.html",), "incidents": ("map.html", "multiagent.html"),
+           "environments": ("multiagent.html",), "training": ("map.html",), "taxonomies": ("map.html",), "modelcards": ("labs.html",), "modelorgs": ("map.html", "multiagent.html")}
 # GB 343: pages that no longer exist. The build writes a redirect stub for each, so old links work.
-REDIRECTS = {"lineage.html": "evals.html", "eval-datasets.html": "evals.html", "evals-field.html": "evals.html"}
+# GB 345: Guardrails joined Control. Mitigations split into Training and Control, so the old page goes to Control (25 of its 45 checked entries).
+REDIRECTS = {"lineage.html": "evals.html", "eval-datasets.html": "evals.html", "evals-field.html": "evals.html",
+             "guardrails.html": "control.html", "mitigations.html": "control.html"}
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -507,7 +509,7 @@ def build(out=ROOT / "_site"):
     agent_index.write(shown, {c: g for c, g in unchecked.items() if c in shown}, out, SITE)
     add_versions(out)
     for old, new in REDIRECTS.items():
-        (out / old).write_text(f'<!doctype html><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={new}"><p>This page moved to <a href="{new}">{new}</a>.</p>\n')
+        (out / old).write_text(f'<!doctype html><meta charset="utf-8"><title>Moved</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url={new}"><script>location.replace("{new}" + location.search + location.hash)</script><p>This page moved to <a href="{new}">{new}</a>.</p>\n')
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "start.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]

@@ -86,8 +86,8 @@ async function renderEntry(entry, scores) {
   const byId = { entry: entryBox, status, back };
 
   const spec = {
-    guardrails: {
-      title: 'Guardrails',
+    control: {
+      title: 'Control',
       entry_fields: ['params', 'base_model', 'license', 'inference', 'subjects'],
       filters: ['kind', 'subject'],
       kinds: { classifier: 'Classifies inputs and outputs.' },
@@ -95,7 +95,7 @@ async function renderEntry(entry, scores) {
       fields: { access: { type: 'enum', required: true } },
     },
   };
-  const payload = { spec, size_buckets: [], entries: { guardrails: [entry] }, results: scores == null ? {} : { ['guardrails/' + entry.id]: scores } };
+  const payload = { spec, size_buckets: [], entries: { control: [entry] }, results: scores == null ? {} : { ['control/' + entry.id]: scores } };
 
   const document = {
     title: '',
@@ -118,7 +118,7 @@ async function renderEntry(entry, scores) {
     URL,
     URLSearchParams,
     document,
-    location: { search: '?c=guardrails&id=' + encodeURIComponent(entry.id), href: 'https://example.test/entry.html', origin: 'https://example.test', hash: '' },
+    location: { search: '?c=control&id=' + encodeURIComponent(entry.id), href: 'https://example.test/entry.html', origin: 'https://example.test', hash: '' },
     fetch: url => Promise.resolve({
       ok: url.startsWith('data/'),
       status: url.startsWith('data/') ? 200 : 404,

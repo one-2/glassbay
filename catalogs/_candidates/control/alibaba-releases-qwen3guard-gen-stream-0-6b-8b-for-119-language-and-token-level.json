@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The repository and HuggingFace/ModelScope links show public weights and code (usable), the models are explicitly designed for safety classification and real-time streaming moderation of LLM prompts and responses (useful), the page is hosted by the Qwen team who state they developed it (original)…",
+  "catalog": "control",
+  "details": {},
+  "id": "alibaba-releases-qwen3guard-gen-stream-0-6b-8b-for-119-language-and-token-level",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/QwenLM/Qwen3Guard"
+  },
+  "name": "Alibaba releases Qwen3Guard (Gen & Stream, 0.6B–8B) for 119-language and token-level streaming safety guardrails",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

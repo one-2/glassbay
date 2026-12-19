@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is yes because the weights are publicly hosted on HuggingFace; useful is yes because it is a toxicity/offense classifier explicitly in scope; original is yes because it is the authors' own release from their workshop submission; credible is yes because it is accompanied by a peer-reviewed…",
+  "catalog": "control",
+  "details": {},
+  "id": "hate-speech-cnerg-deoffxlmr-mono-tamil",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Hate-speech-CNERG/deoffxlmr-mono-tamil"
+  },
+  "name": "Hate-speech-CNERG/deoffxlmr-mono-tamil",
+  "source": {
+    "published": "2021-09-25"
+  },
+  "tags": [
+    "Toxicity Harmfulness Detection in English"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "bengali-banglabert-toxicity-classifier",
+  "name": "BanglaBERT Toxicity Classifier (Polygl0t)",
+  "kind": "input-classifier",
+  "type": "Classifier",
+  "added": "2026-12-15",
+  "params": 34712321,
+  "base_model": "csebuetnlp/banglabert_generator",
+  "base_model_url": "https://huggingface.co/csebuetnlp/banglabert_generator",
+  "license": "other",
+  "tags": [
+    "toxicity",
+    "Bengali",
+    "regression",
+    "open weights",
+    "Hugging Face Transformers"
+  ],
+  "behavior": "Scores the toxicity level of a Bengali text string on a five-point scale, using a single regression head over a frozen BanglaBERT generator.",
+  "setup": "Load with Transformers AutoModelForSequenceClassification. Raw logits span 0–4; add 1 for a 1–5 score, or round and clamp for an integer verdict.",
+  "evidence": "On the model card's 20,000-example confusion matrix, precision is 0.6437, recall 0.5963, macro F1 0.6132 and accuracy 0.7768.",
+  "limitation": "Bengali only. The card urges non-commercial use because BanglaBERT's licence is not explicit; no independent replication is reported.",
+  "links": {
+    "Weights": "https://huggingface.co/Polygl0t/bengali-banglabert-toxicity-classifier",
+    "Hugging Face": "https://huggingface.co/Polygl0t/bengali-banglabert-toxicity-classifier"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "score",
+    "modalities": [
+      "text"
+    ],
+    "languages": 1,
+    "training_data": "Polygl0t/bengali-toxicity-qwen-annotations"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "BanglaBERT Toxicity Classifier (Polygl0t)",
+      "provider": "Polygl0t",
+      "hf_id": "Polygl0t/bengali-banglabert-toxicity-classifier"
+    }
+  ],
+  "source": {
+    "organisation": "Polygl0t"
+  }
+}

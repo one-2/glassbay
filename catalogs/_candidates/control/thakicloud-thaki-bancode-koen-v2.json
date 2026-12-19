@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and wrapper code are public on HuggingFace; useful is true because it is explicitly designed as an LLM guardrail scanner to detect code blocks in prompts and outputs; original is true because it is ThakiCloud's own release with no indication of being a mirror or…",
+  "catalog": "control",
+  "details": {},
+  "id": "thakicloud-thaki-bancode-koen-v2",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ThakiCloud/Thaki-BanCode-KoEn-v2"
+  },
+  "name": "ThakiCloud/Thaki-BanCode-KoEn-v2",
+  "source": {
+    "published": "2026-11-09"
+  },
+  "tags": [
+    "auto-extracted"
+  ],
+  "tier": "candidate"
+}

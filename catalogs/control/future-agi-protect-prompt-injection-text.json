@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "future-agi-protect-prompt-injection-text",
+  "name": "Protect Prompt Injection Text (FutureAGI)",
+  "kind": "input-classifier",
+  "type": "Classifier",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": "google/gemma-3n-e4b-it",
+  "base_model_url": "https://huggingface.co/google/gemma-3n-e4b-it",
+  "license": "apache-2.0",
+  "tags": [
+    "prompt injection",
+    "LoRA",
+    "text",
+    "explainable",
+    "PEFT"
+  ],
+  "behavior": "A LoRA adapter that classifies text for prompt-injection attempts and returns a passed/failed label with a brief explanation.",
+  "setup": "Load the adapter on google/gemma-3n-e4b-it with PEFT; the card recommends merging it for faster inference. It was trained on 4,999 text-only samples.",
+  "evidence": "The card reports 97.20% accuracy, 97.61% passed F1 and 96.61% failed F1 for the full Protect framework; the test-set denominator is not stated.",
+  "limitation": "Text-only training; image and audio performance is unvalidated. Coverage is primarily English, and the card warns of over-flagging satire and missing implicit cultural harms.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.13351",
+    "Weights": "https://huggingface.co/future-agi/protect-prompt-injection-text",
+    "Hugging Face": "https://huggingface.co/future-agi/protect-prompt-injection-text"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "text-rationale",
+    "modalities": [
+      "text"
+    ],
+    "taxonomy": "Protect safety dimensions",
+    "categories": [
+      "prompt injection"
+    ],
+    "languages": 1,
+    "training_data": "4,999 text-only samples with teacher-assisted relabelling"
+  },
+  "source": {
+    "authors": [
+      "Karthik Avinash",
+      "Nikhil Pareek",
+      "Rishav Hada"
+    ],
+    "organisation": "FutureAGI Inc.",
+    "published": "2025-10-15",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Protect Prompt Injection Text",
+      "provider": "FutureAGI Inc.",
+      "hf_id": "future-agi/protect-prompt-injection-text"
+    }
+  ]
+}

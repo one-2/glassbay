@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights and code are publicly available on Hugging Face and GitHub; useful is true because it is a prompt injection and jailbreak classifier for LLMs and agents; original is true because the page is authored by Horizon-Labs and describes their own training and evaluation…",
+  "catalog": "control",
+  "details": {},
+  "id": "horizon-labs-prompt-injection-guard-large",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Horizon-Labs/prompt-injection-guard-large"
+  },
+  "name": "Horizon-Labs/prompt-injection-guard-large",
+  "params": 567756802,
+  "source": {
+    "published": "2026-09-25"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "xlm-roberta",
+    "text-classification",
+    "prompt-injection"
+  ],
+  "tier": "candidate"
+}

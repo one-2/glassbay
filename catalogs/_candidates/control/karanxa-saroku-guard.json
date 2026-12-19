@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "We have public weights and a pip-installable SDK on HuggingFace. The artefact is explicitly designed as a pre-execution safety classifier for agentic tool calls. The HuggingFace account karanxa is the creator and host of this distinct release, not a mirror or quantised copy of an existing listing.…",
+  "catalog": "control",
+  "details": {},
+  "id": "karanxa-saroku-guard",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/karanxa/saroku-guard"
+  },
+  "name": "karanxa/saroku-guard",
+  "params": 184423682,
+  "source": {
+    "published": "2026-04-01"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "deberta-v2",
+    "text-classification",
+    "agent-safety",
+    "tool-call-classification"
+  ],
+  "tier": "candidate"
+}

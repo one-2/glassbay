@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable: weights and loading code are publicly available on Hugging Face. useful: it is a safety classifier that outputs moderation verdicts and policy flags for text inputs. original: it is a distinct LoRA adapter released by the hackathon team, not a mirror or variant of a listed model. credible…",
+  "catalog": "control",
+  "details": {},
+  "id": "vasmi-sas-guardian-tiny-aya-lisa",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/vasmi-sas/guardian-tiny-aya-lisa"
+  },
+  "name": "vasmi-sas/guardian-tiny-aya-lisa",
+  "source": {
+    "published": "2026-11-05"
+  },
+  "tags": [
+    "Guardián colombiano — models"
+  ],
+  "tier": "candidate"
+}

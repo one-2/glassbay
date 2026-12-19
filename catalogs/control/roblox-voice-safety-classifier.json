@@ -1,0 +1,59 @@
+{
+  "added": "2026-12-14",
+  "base_model": "microsoft/wavlm-base-plus",
+  "base_model_url": "https://huggingface.co/microsoft/wavlm-base-plus",
+  "behavior": "Classifies voice-chat audio for policy violations. A single clip can receive several labels: profanity, datingandsexting, racist, bullying, other and noviolation. The other category combines low-prevalence violations such as drugs and alcohol or self-harm.",
+  "catalog": "control",
+  "details": {
+    "categories": [
+      "profanity",
+      "datingandsexting",
+      "racist",
+      "bullying",
+      "other",
+      "noviolation"
+    ],
+    "deployment": "open-weights",
+    "modalities": [
+      "audio"
+    ],
+    "output": "multi-label",
+    "taxonomy": "Roblox voice-chat policy violations",
+    "training_data": "2,374 hours of voice chat audio clips, automatically labelled by a synthetic data pipeline"
+  },
+  "evidence": "On a human-annotated set of 9,795 samples, a shared threshold across the four toxicity classes gives binarized average precision of 94.48%. The evaluation set excludes the other category.",
+  "id": "roblox-voice-safety-classifier",
+  "kind": "input-classifier",
+  "license": "cc-by-sa-3.0",
+  "limitation": "Evaluation covers English voice chat only as described on the card; the other category is absent from the test set, and scores depend on a shared binarisation threshold.",
+  "links": {
+    "Hugging Face": "https://huggingface.co/Roblox/voice-safety-classifier",
+    "Weights": "https://huggingface.co/Roblox/voice-safety-classifier"
+  },
+  "name": "Roblox Voice Safety Classifier",
+  "params": 94580342,
+  "setup": "Open weights on Hugging Face. Load with the Transformers audio-classification pipeline, or install requirements.txt and run python inference.py --audio_file <path> --model_path <path>.",
+  "source": {
+    "evaluator": "developer",
+    "organisation": "Roblox Corporation",
+    "publication": "unknown"
+  },
+  "subjects": [
+    {
+      "hf_id": "Roblox/voice-safety-classifier",
+      "name": "Roblox Voice Safety Classifier",
+      "provider": "Roblox Corporation",
+      "weights": "open"
+    }
+  ],
+  "tags": [
+    "audio",
+    "toxicity",
+    "multi-label",
+    "voice-chat",
+    "wavlm",
+    "Hugging Face Transformers"
+  ],
+  "type": "Classifier",
+  "version": "1.0"
+}

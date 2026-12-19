@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because weights and an API endpoint are publicly released with deployment instructions; useful is true because it is explicitly designed as a safety classifier and guardrail for content moderation, rule violation, and agent action governance; original is true because it is a direct…",
+  "catalog": "control",
+  "details": {},
+  "id": "aisingapore-gemma-sea-lion-guard-v2-31b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/aisingapore/Gemma-SEA-LION-Guard-v2-31B"
+  },
+  "name": "aisingapore/Gemma-SEA-LION-Guard-v2-31B",
+  "source": {
+    "published": "2026-10-21"
+  },
+  "tags": [
+    "SEA-LION-Guard v2"
+  ],
+  "tier": "candidate"
+}

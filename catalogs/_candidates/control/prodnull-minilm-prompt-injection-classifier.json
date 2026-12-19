@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The ONNX weights are publicly available on HuggingFace (usable). It is a classifier specifically for prompt injection in AI coding agents (useful). The HuggingFace account prodnull hosts and describes its own release (original). The model card links to an arXiv paper by the same authors that…",
+  "catalog": "control",
+  "details": {},
+  "id": "prodnull-minilm-prompt-injection-classifier",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4). The Paper link comes from a Hugging Face arXiv tag, which lists every paper the README cites. It may be a paper that the release only uses.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.22040",
+    "Weights": "https://huggingface.co/prodnull/minilm-prompt-injection-classifier"
+  },
+  "name": "prodnull/minilm-prompt-injection-classifier",
+  "source": {
+    "published": "2026-03-09"
+  },
+  "tags": [
+    "onnx",
+    "text-classification",
+    "prompt-injection",
+    "security",
+    "adversarial-robustness",
+    "en"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because the Hugging Face page provides public weights and usage code; useful is yes because it is explicitly designed as a classifier for toxicity and hallucination detection in AI outputs; original is yes because it is a fine-tune released by the account holder with no indication of…",
+  "catalog": "control",
+  "details": {},
+  "id": "grounded-ai-phi4-r1-guard",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/grounded-ai/phi4-r1-guard"
+  },
+  "name": "grounded-ai/phi4-r1-guard",
+  "params": 14659507200,
+  "source": {
+    "published": "2025-02-16"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "llama",
+    "text-generation",
+    "text-generation-inference",
+    "unsloth"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,22 @@
+name: Submit to Training
+description: Suggest one entry for the Training catalogue. An agent reviews submissions every two days.
+title: "Submit (training): "
+labels: ["submission", "catalog:training"]
+body:
+  - type: markdown
+    attributes:
+      value: "An agent reviews submissions every two days. To ask a person instead, use the [escalation form](https://forms.gle/4qPtuKmdebGFTc5S7)."
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: One public link to the item (paper, repository, dataset or model page).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: What it is, and a source for each claim. Say if you made it.
+    validations:
+      required: true

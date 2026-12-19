@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly available on HuggingFace with code and probes (usable); it is explicitly designed as a guardrail to detect and block unsafe LLM exchanges (useful); it is the authors' own release and not a duplicate or variant of a listed entry (original); and it is backed by a linked…",
+  "catalog": "control",
+  "details": {},
+  "id": "eurosafeai-eurosafe-ccpp-v1",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/EuroSafeAI/EuroSafe-CCPP-v1"
+  },
+  "name": "EuroSafeAI/EuroSafe-CCPP-v1",
+  "source": {
+    "published": "2026-11-06"
+  },
+  "tags": [
+    "EuroSafeGuard v1"
+  ],
+  "tier": "candidate"
+}

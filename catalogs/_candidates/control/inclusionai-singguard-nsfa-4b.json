@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model card provides a direct Hugging Face weights link (usable), explicitly targets agentic AI security and operational threats like prompt injection and jailbreaks (useful), is released by the named SingGuard team/Ant Group as their own work (original), and links to an arXiv paper authored by…",
+  "catalog": "control",
+  "details": {},
+  "id": "inclusionai-singguard-nsfa-4b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/inclusionAI/SingGuard-NSFA-4B"
+  },
+  "name": "inclusionAI/SingGuard-NSFA-4B",
+  "source": {
+    "published": "2026-07-16"
+  },
+  "tags": [
+    "SingGuard-NSFA"
+  ],
+  "tier": "candidate"
+}

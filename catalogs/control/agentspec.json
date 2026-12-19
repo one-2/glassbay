@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "agentspec",
+  "name": "AgentSpec",
+  "kind": "runtime-restriction",
+  "type": "Tool",
+  "added": "2026-12-17",
+  "checked": "2026-12-17",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": null,
+  "tags": [
+    "runtime enforcement",
+    "dsl",
+    "agents"
+  ],
+  "behavior": "A domain-specific language for runtime constraints on LLM agents. A rule has a trigger, predicates and an enforcement mechanism. It stops unsafe actions in code execution, embodied agents and autonomous driving.",
+  "setup": "Rules can come from a person or from an LLM. The abstract reports tests with rules written by OpenAI o1. The response to a match is enforcement of the rule.",
+  "evidence": "Abstract: unsafe code executions prevented in over 90% of cases. All hazardous actions eliminated in embodied agent tasks. 100% compliance for autonomous vehicles. Overhead in the millisecond range. o1 rules: 95.56% precision and 70.96% recall (embodied), 87.26% of risky code identified, laws kept in 5 of 8 driving scenarios. The abstract gives no n.",
+  "limitation": "I read the abstract only. The abstract states no attack policy, and the o1 recall for embodied agents is 70.96%.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2503.18666"
+  },
+  "details": {
+    "threat": [
+      "unsafe-code",
+      "other"
+    ],
+    "stage": "runtime",
+    "oversight": "automated",
+    "setting": [
+      "agentic-coding",
+      "other"
+    ],
+    "measures_usefulness": "yes"
+  },
+  "source": {
+    "authors": [
+      "Haoyu Wang",
+      "Christopher M. Poskitt",
+      "Jun Sun"
+    ],
+    "published": "2025-03-24",
+    "publication": "preprint",
+    "evaluator": "unknown"
+  }
+}

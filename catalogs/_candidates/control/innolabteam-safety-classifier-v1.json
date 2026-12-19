@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The artefact is publicly hosted on Hugging Face with weights and code (usable); its main purpose is an LLM input pre-filter for safety categories (useful); it is an original release by the listed owner/maker, not a mirror or variant of a listed entry (original); and it comes from a named corporate…",
+  "catalog": "control",
+  "details": {},
+  "id": "innolabteam-safety-classifier-v1",
+  "license": "other",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/InnoLabTeam/safety-classifier-v1"
+  },
+  "name": "InnoLabTeam/safety-classifier-v1",
+  "source": {
+    "published": "2026-09-29"
+  },
+  "tags": [
+    "onnx",
+    "modernbert",
+    "text-classification",
+    "content-moderation",
+    "safety",
+    "multi-label-classification"
+  ],
+  "tier": "candidate"
+}

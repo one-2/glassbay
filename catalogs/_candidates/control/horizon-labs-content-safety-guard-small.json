@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Weights are publicly available on Hugging Face, it is a safety classifier for LLMs, it is the authors' own release, and it comes from the named organisation Horizon-Labs.",
+  "catalog": "control",
+  "details": {},
+  "id": "horizon-labs-content-safety-guard-small",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Horizon-Labs/content-safety-guard-small"
+  },
+  "name": "Horizon-Labs/content-safety-guard-small",
+  "params": 140647696,
+  "source": {
+    "published": "2026-09-27"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "content-moderation"
+  ],
+  "tier": "candidate"
+}

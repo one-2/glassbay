@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The arXiv page links to code/data/media and Hugging Face/Replicate, indicating public availability; it is explicitly a toxicity classifier which matches the scope; it is an independent release by the author, not a variant of a listed model; and it is accompanied by an arXiv paper authored by the…",
+  "catalog": "control",
+  "details": {},
+  "id": "tiny-toxic-detector-a-compact-transformer-based-model-for-toxic-content-detectio",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2409.02114"
+  },
+  "name": "\"Tiny-Toxic-Detector: A compact transformer-based model for toxic content detection",
+  "tags": [
+    "enguard-ai/awesome-ai-guardrails"
+  ],
+  "tier": "candidate"
+}

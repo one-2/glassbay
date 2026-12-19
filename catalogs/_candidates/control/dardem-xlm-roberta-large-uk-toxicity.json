@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The model weights and code are publicly available on Hugging Face (usable). It is a binary toxicity classifier designed for safe LLM development (useful). It is an original fine-tune by the account owner, not a mirror or listed variant (original). It is accompanied by a published paper at the WOAH…",
+  "catalog": "control",
+  "details": {},
+  "id": "dardem-xlm-roberta-large-uk-toxicity",
+  "license": "openrail++",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/dardem/xlm-roberta-large-uk-toxicity"
+  },
+  "name": "dardem/xlm-roberta-large-uk-toxicity",
+  "params": 559892482,
+  "source": {
+    "published": "2024-11-08"
+  },
+  "tags": [
+    "Multilingual Toxicity Classifiers"
+  ],
+  "tier": "candidate"
+}

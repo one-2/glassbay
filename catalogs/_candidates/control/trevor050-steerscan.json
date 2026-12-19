@@ -1,0 +1,17 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because the page provides a public GitHub repository with pip install instructions and ready-to-use code; useful is true because its main purpose is to detect and flag adversarially optimised images before they reach a vision-language model; original is true because it is the…",
+  "catalog": "control",
+  "details": {},
+  "id": "trevor050-steerscan",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Code": "https://github.com/trevor050/steerscan"
+  },
+  "name": "trevor050/steerscan",
+  "tags": [
+    "ant-research/awesome-mllm-guardrails"
+  ],
+  "tier": "candidate"
+}

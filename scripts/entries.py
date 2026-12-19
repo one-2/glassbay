@@ -1,4 +1,4 @@
-"""Validate catalog entries (evals, guardrails, interp, incidents) against catalogs/spec.json."""
+"""Validate catalog entries (evals, control, interp, incidents) against catalogs/spec.json."""
 import datetime
 import json
 import re
@@ -246,7 +246,7 @@ def validate_entry(entry, catalog, candidate=False):
     for name, rule in rules.items():
         if name in details:
             check_detail(name, rule, details[name])
-        elif rule.get("required") and not candidate:
+        elif (rule.get("required") or entry["kind"] in rule.get("required_for", ())) and not candidate:
             raise ValueError(f"details.{name} is required")
     if not all(INSPECT_TASK.fullmatch(t) for t in details.get("inspect_tasks", [])):
         raise ValueError("details.inspect_tasks must be package/task names, for example inspect_evals/agentdojo")

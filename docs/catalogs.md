@@ -1,15 +1,16 @@
 # Catalogues specification v1.0
 
-GlassBay holds 9 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. A catalogue with `"site": false` in the spec is kept in the backend only. The build and the MCP server accept its entries, but the site shows no page, link, filter or count for it. A catalogue with 0 entries has no link in the top bar. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
+GlassBay holds 10 catalogues. A catalogue with `status` `planned` in the spec has no entries yet. The scope and gate of each planned catalogue are in `docs/catalogues/`. A catalogue entry is one JSON file at `catalogs/<catalog>/<id>.json`. The build validates every entry against `catalogs/spec.json`. A catalogue with `"site": false` in the spec is kept in the backend only. The build and the MCP server accept its entries, but the site shows no page, link, filter or count for it. A catalogue with 0 entries has no link in the top bar. This page is generated from that file. Run `python3 scripts/catalog_docs.py` after you change the spec.
 
 | Catalogue | Folder | Entries describe |
 | --- | --- | --- |
 | Evaluations | `catalogs/evals/` | benchmarks, test suites and harness tasks that measure alignment-relevant behaviour of a model or agent system. |
-| Guardrails | `catalogs/guardrails/` | models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions. |
+| Control | `catalogs/control/` | guardrails, classifiers, monitors, protocols and runtime limits that detect, block or limit unsafe inputs, outputs or agent actions. |
 | Interpretability | `catalogs/interp/` | released artefacts that decompose or read model internals: SAEs, transcoders, crosscoders, probes, steering vectors and circuits. |
 | Datasets | `catalogs/incidents/` | datasets of real-world or lab incidents, transcripts and audits that involve models or agent swarms. |
 | Environments | `catalogs/environments/` | environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-| Mitigations | `catalogs/mitigations/` | monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
+| Training | `catalogs/training/` | methods that change a model during training so that it resists or avoids bad behaviour. |
+| Mitigations (unplaced) | `catalogs/mitigations/` | held back. The Training and Control rule cannot place these entries: stage is pre-deployment, or the candidate has no stage. The site shows none of them. (not shown on the site) |
 | Taxonomies | `catalogs/taxonomies/` | threat models and risk taxonomies for AI systems. An eval can name one in its taxonomy field. |
 | Model cards | `catalogs/modelcards/` | model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 | Model organisms | `catalogs/modelorgs/` | models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo. |
@@ -267,21 +268,21 @@ Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et
 | big-bench | github-dir | google/BIG-bench | agent |
 | helm-scenarios | github-dir | stanford-crfm/helm | agent |
 
-## 🛡️ Guardrails
+## 🛡️ Control
 
-Models and rule sets that detect, block or flag unsafe inputs, outputs or agent actions.
+Guardrails, classifiers, monitors, protocols and runtime limits that detect, block or limit unsafe inputs, outputs or agent actions.
 
-Filters on the page: kind, type, modalities, params, inference, subject, output, evaluator. Top-level fields that apply: `params`, `base_model`, `license`, `inference`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, threat, modalities, params, inference, subject, output, evaluator. Top-level fields that apply: `params`, `base_model`, `license`, `inference`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 
 | Field | Meaning |
 | --- | --- |
-| `behavior` | State what the guard detects or blocks, and where it sits in the pipeline. |
-| `setup` | State the architecture, the policy taxonomy and the training data. Name the base model. |
-| `evidence` | Attribute reported metrics to the source. Name the test set and n for each metric. |
-| `limitation` | State a material limit, such as languages, adversarial robustness or policy fit. |
-| `base_model` | The model the guard was fine-tuned from. Null for rule-based guards. |
+| `behavior` | State what the control detects, blocks or limits, and where it sits in the pipeline. For a mitigation, state the bad action it targets. |
+| `setup` | For a guard, state the architecture, the policy taxonomy and the training data, and name the base model. For a protocol or monitor, state the trusted and untrusted models, the monitor input and the response to a flag. |
+| `evidence` | Attribute reported metrics to the source. Name the test set or attack policy, and n, for each metric. |
+| `limitation` | State a material limit, such as languages, adversarial robustness, policy fit, the attack policy tested or the missing adaptive attack. |
+| `base_model` | The model the guard was fine-tuned from. Null for rule-based guards and for a control that is not fitted to one model. |
 
 **Types**
 
@@ -294,19 +295,29 @@ Filters on the page: kind, type, modalities, params, inference, subject, output,
 | 📜 `safeguard-policy-model` | Reasons over a policy that the deployer supplies. |
 | 📏 `rule-based` | Uses patterns, lists or programmatic checks. |
 | 🧪 `training-data-filter` | Classifier that filters pretraining, instruction or fine-tuning data. |
+| 🔐 `control-protocol` | Protocol that combines a monitor, a trusted model or human audit to limit an untrusted model, such as trusted monitoring or defer to trusted. |
+| 👁️ `monitor` | Method or model that reads actions, outputs or reasoning to flag bad behaviour. A released classifier uses a classifier kind. |
+| 🧱 `runtime-restriction` | Sandbox, permission system or tool limit that bounds what an agent can do. |
+| 🧑‍⚖️ `oversight-process` | Human review or escalation process for agent actions. |
 | 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
 
-**Details fields.** Extra link labels: none.
+**Details fields.** Extra link labels: Source.
 
 | Field | Type and values | Need | Meaning |
 | --- | --- | --- | --- |
-| `deployment` | enum: open-weights, hosted-api, library, rules | required | How a user runs it. |
-| `output` | enum: binary, multi-label, score, text-rationale | required | Form of the verdict. |
-| `modalities` | list: text, image, audio, video, tabular, time-series, document | required | Modalities of the inputs it accepts. |
+| `deployment` | enum: open-weights, hosted-api, library, rules | required for `input-classifier`, `output-classifier`, `input-output-classifier`, `agent-action-monitor`, `safeguard-policy-model`, `rule-based`, `training-data-filter` | How a user runs it. |
+| `output` | enum: binary, multi-label, score, text-rationale | required for `input-classifier`, `output-classifier`, `input-output-classifier`, `agent-action-monitor`, `safeguard-policy-model`, `rule-based`, `training-data-filter` | Form of the verdict. |
+| `modalities` | list: text, image, audio, video, tabular, time-series, document | required for `input-classifier`, `output-classifier`, `input-output-classifier`, `agent-action-monitor`, `safeguard-policy-model`, `rule-based`, `training-data-filter` | Modalities of the inputs it accepts. |
 | `taxonomy` | str | optional | Name of the harm taxonomy or policy, for example MLCommons hazards. |
 | `categories` | list | optional | Category names of the taxonomy, as it writes them. |
 | `languages` | int | optional | Number of languages the source reports it supports. |
 | `training_data` | str | optional | Short name of the training data, or unknown. |
+| `threat` | list: sabotage, data-exfiltration, collusion, prompt-injection, reward-hacking, deception, unsafe-code, other | required for `control-protocol`, `monitor`, `runtime-restriction`, `oversight-process` | Bad action that the mitigation targets. |
+| `stage` | enum: runtime, post-hoc | required for `control-protocol`, `monitor`, `runtime-restriction`, `oversight-process` | When the control acts. Training-time mitigations are in Training. |
+| `oversight` | enum: automated, human, hybrid, unknown | required for `control-protocol`, `monitor`, `runtime-restriction`, `oversight-process` | Who or what makes the decision. |
+| `setting` | list: agentic-coding, computer-use, chat, multi-agent, other | optional | Deployment setting that the source tests. |
+| `attack_policy` | str | optional | Attack the source tests against, for example a red-team prompt or a fine-tuned model organism. |
+| `measures_usefulness` | enum: yes, no, unknown | optional | Whether the source reports the cost to task performance. |
 
 **Scraping sources**
 
@@ -320,6 +331,10 @@ Filters on the page: kind, type, modalities, params, inference, subject, output,
 | awesome-guardrails | awesome-list |  | agent |
 | openalex-guard | openalex | guardrail language model, safety classifier, jailbreak detection, prompt injection detection, content moderation language model | agent |
 | acl-guard | acl-anthology |  | agent |
+| arxiv-mitigations | arxiv | AI control untrusted model monitoring, trusted monitoring defer to trusted, chain-of-thought monitoring misbehavior, monitoring LLM agents sabotage, control protocol red team | agent |
+| openalex-mitigations | openalex | AI control protocol untrusted, monitoring language model agents, agent action monitor sabotage | agent |
+| github-mitigations | github-search | topic:ai-control, topic:agent-monitoring topic:llm, topic:llm-agent-safety | agent |
+| alignment-forum-control | html | Blog posts hold many control results before any paper. Read by hand. Not fetched when this spec was written. | human |
 
 ## 🔬 Interpretability
 
@@ -485,9 +500,49 @@ Filters on the page: kind, type, subject, agents, relationship. Top-level fields
 | ai-village-environments | html | Live deployment with several agents. Also a lead for the Datasets catalogue. Not fetched when this spec was written. | human |
 | las-survey | html | LargeAgentSystems.org paper survey (MIT licence; daily 06:00 UTC Airtable sync in Gigascale-Labs/las-largeagentsystems.org; 90 canon and 15 transfer entries reviewed 2026-12-16). Added 4 qualifying environments. | human |
 
-## 🚧 Mitigations
+## 🚧 Training
 
-Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.
+Methods that change a model during training so that it resists or avoids bad behaviour.
+
+Filters on the page: kind, type, setting, threat, oversight. Top-level fields that apply: `base_model`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+
+**Prose fields**
+
+| Field | Meaning |
+| --- | --- |
+| `behavior` | State what the training method does and which bad action it targets. |
+| `setup` | State the training data, the objective and any monitor or trusted model that the method uses. |
+| `evidence` | Attribute safety and usefulness numbers to the source, with n and the attack policy. |
+| `limitation` | State a material limit, such as the attack policy tested, the setting or the missing adaptive attack. |
+| `base_model` | Leave null. Use it only when the method is fitted to one model. |
+
+**Types**
+
+| Type | Use it when |
+| --- | --- |
+| 👁️ `monitor` | Method or model that reads actions, outputs or reasoning to flag bad behaviour, and that the training uses as a signal. |
+| 🧑‍⚖️ `oversight-process` | Human review or escalation process for agent actions. |
+| 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
+
+**Details fields.** Extra link labels: Source.
+
+| Field | Type and values | Need | Meaning |
+| --- | --- | --- | --- |
+| `threat` | list: sabotage, data-exfiltration, collusion, prompt-injection, reward-hacking, deception, unsafe-code, other | required | Bad action that the mitigation targets. |
+| `stage` | enum: training | required | When the mitigation acts. Always training in this catalogue. |
+| `oversight` | enum: automated, human, hybrid, unknown | required | Who or what makes the decision. |
+| `setting` | list: agentic-coding, computer-use, chat, multi-agent, other | optional | Deployment setting that the source tests. |
+| `attack_policy` | str | optional | Attack the source tests against, for example a red-team prompt or a fine-tuned model organism. |
+| `measures_usefulness` | enum: yes, no, unknown | optional | Whether the source reports the cost to task performance. |
+
+**Scraping sources**
+
+| Source | Kind | Queries or note | Review |
+| --- | --- | --- | --- |
+
+## 🚧 Mitigations (unplaced)
+
+Held back. The Training and Control rule cannot place these entries: stage is pre-deployment, or the candidate has no stage. The site shows none of them.
 
 Filters on the page: kind, type, setting, threat, stage, oversight. Top-level fields that apply: `base_model`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
@@ -506,7 +561,7 @@ Filters on the page: kind, type, setting, threat, stage, oversight. Top-level fi
 | Type | Use it when |
 | --- | --- |
 | 🔐 `control-protocol` | Protocol that combines a monitor, a trusted model or human audit to limit an untrusted model, such as trusted monitoring or defer to trusted. |
-| 👁️ `monitor` | Method or model that reads actions, outputs or reasoning to flag bad behaviour. A released classifier belongs in Guardrails. |
+| 👁️ `monitor` | Method or model that reads actions, outputs or reasoning to flag bad behaviour. A released classifier belongs in Control. |
 | 🧱 `runtime-restriction` | Sandbox, permission system or tool limit that bounds what an agent can do. |
 | 🧑‍⚖️ `oversight-process` | Human review or escalation process for agent actions. |
 | 📦 `other` | Use only when no other kind fits. Explain in `behavior`. |
@@ -526,10 +581,6 @@ Filters on the page: kind, type, setting, threat, stage, oversight. Top-level fi
 
 | Source | Kind | Queries or note | Review |
 | --- | --- | --- | --- |
-| arxiv-mitigations | arxiv | AI control untrusted model monitoring, trusted monitoring defer to trusted, chain-of-thought monitoring misbehavior, monitoring LLM agents sabotage, control protocol red team | agent |
-| openalex-mitigations | openalex | AI control protocol untrusted, monitoring language model agents, agent action monitor sabotage | agent |
-| github-mitigations | github-search | topic:ai-control, topic:agent-monitoring topic:llm, topic:llm-agent-safety | agent |
-| alignment-forum-control | html | Blog posts hold many control results before any paper. Read by hand. Not fetched when this spec was written. | human |
 
 ## 🗺️ Taxonomies
 

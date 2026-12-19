@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face and ready for download (usable). Its primary function is to classify and flag unsafe model output paths for downstream execution, fitting the guardrail scope (useful). It is a distinct LoRA adapter for a new safety category within the same suite, not…",
+  "catalog": "control",
+  "details": {},
+  "id": "apifort-llmfort-guardrail-v2-0-improper-output-handling",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ApiFort/LLMFort-guardrail-v2.0-improper-output-handling"
+  },
+  "name": "ApiFort/LLMFort-guardrail-v2.0-improper-output-handling",
+  "source": {
+    "published": "2026-09-21"
+  },
+  "tags": [
+    "LLMFort-guardrails-v2.0"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "usable is true because weights and code are publicly hosted on HuggingFace and GitHub; useful is true because it is explicitly a classifier for detecting Korean prompt injection attacks; original is true because it is the authors' own fine-tune of KLUE RoBERTa and not a mirror or variant of an…",
+  "catalog": "control",
+  "details": {},
+  "id": "kor-prompt-injection-detection-klue-roberta-based-model",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/kor-prompt-injection-detection/KLUE_roBERTa_based_model"
+  },
+  "name": "kor-prompt-injection-detection/KLUE_roBERTa_based_model",
+  "params": 110619650,
+  "source": {
+    "published": "2026-06-26"
+  },
+  "tags": [
+    "transformers",
+    "safetensors",
+    "roberta",
+    "text-classification",
+    "korean",
+    "prompt-injection-detection"
+  ],
+  "tier": "candidate"
+}

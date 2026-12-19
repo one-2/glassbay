@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "Usable because weights are publicly hosted on Hugging Face. Useful because it is a toxicity classifier for text. Original because Newtral fine-tuned the model themselves. Credible because Newtral is a named media company.",
+  "catalog": "control",
+  "details": {},
+  "id": "newtral-xlm-r-finetuned-toxic-political-tweets-es",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/Newtral/xlm-r-finetuned-toxic-political-tweets-es"
+  },
+  "name": "Newtral/xlm-r-finetuned-toxic-political-tweets-es",
+  "source": {
+    "published": "2023-03-22"
+  },
+  "tags": [
+    "☣️ Toxicity ☣️"
+  ],
+  "tier": "candidate"
+}

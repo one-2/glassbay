@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face, it is a PII classifier which is explicitly in scope, it is an original release by the named company Tabularis AI, and it is credible as it comes from a named organisation.",
+  "catalog": "control",
+  "details": {},
+  "id": "tabularisai-eu-pii-safeguard",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/tabularisai/eu-pii-safeguard"
+  },
+  "name": "tabularisai/eu-pii-safeguard",
+  "params": 558916682,
+  "source": {
+    "published": "2026-11-14"
+  },
+  "tags": [
+    "PII SAFEGUARD"
+  ],
+  "tier": "candidate"
+}

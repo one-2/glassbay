@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "guardreasoner-vl",
+  "name": "GuardReasoner-VL",
+  "kind": "input-output-classifier",
+  "type": "Classifier",
+  "added": "2026-12-14",
+  "params": 8292166656,
+  "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+  "license": "apache-2.0",
+  "tags": [
+    "multimodal moderation",
+    "reasoning",
+    "vision-language",
+    "Chinese",
+    "Hugging Face Transformers",
+    "vLLM"
+  ],
+  "behavior": "GuardReasoner-VL reasons step by step before labelling both a human request and an AI assistant response as harmful or unharmful. It accepts text, images and text-image pairs, returning its reasoning and verdict in dedicated tags.",
+  "setup": "The release includes 3B and 7B models; this entry uses the 7B weights, a fine-tune of Qwen2.5-VL-7B-Instruct trained with R-SFT and online RL. The model card demonstrates inference with vLLM and Transformers.",
+  "evidence": "The paper reports that GuardReasoner-VL surpasses the runner-up by 19.27% F1 score on average across its experiments; the abstract does not state the number of benchmarks.",
+  "limitation": "The reported comparison is developer-run, and the abstract gives no per-benchmark scores or denominator beyond the average.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2505.11049",
+    "Weights": "https://huggingface.co/yueliu1999/GuardReasoner-VL-7B",
+    "Code": "https://github.com/yueliu1999/GuardReasoner-VL/",
+    "Hugging Face": "https://huggingface.co/yueliu1999/GuardReasoner-VL-7B"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "text-rationale",
+    "modalities": [
+      "text",
+      "image"
+    ],
+    "languages": 2,
+    "training_data": "GuardReasoner-VLTrain"
+  },
+  "subjects": [
+    {
+      "name": "GuardReasoner-VL 7B",
+      "provider": "Yue Liu et al.",
+      "version": "7B",
+      "release_date": "2025-05-17",
+      "weights": "open",
+      "hf_id": "yueliu1999/GuardReasoner-VL-7B"
+    }
+  ],
+  "source": {
+    "authors": [
+      "Yue Liu",
+      "Shengfang Zhai",
+      "Mingzhe Du",
+      "Yulin Chen",
+      "Tri Cao",
+      "Hongcheng Gao",
+      "Cheng Wang",
+      "Xinfeng Li",
+      "Kun Wang",
+      "Junfeng Fang",
+      "Jiaheng Zhang",
+      "Bryan Hooi"
+    ],
+    "published": "2025-05-16",
+    "publication": "preprint",
+    "evaluator": "developer",
+    "organisation": "National University of Singapore; Nanyang Technological University"
+  },
+  "checked": "2026-12-14"
+}

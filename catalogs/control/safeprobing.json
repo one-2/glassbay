@@ -1,0 +1,56 @@
+{
+  "added": "2026-12-14",
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "base_model_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+  "behavior": "SafeProbing surfaces latent safety-related signals during generation and uses a discriminator loss for early detection of unsafe content while a model decodes a response.",
+  "catalog": "control",
+  "details": {
+    "deployment": "open-weights",
+    "modalities": [
+      "text"
+    ],
+    "output": "score",
+    "training_data": "unknown"
+  },
+  "evidence": "The paper reports experiments across diverse jailbreak attacks, with significantly enhanced safety, low over-refusal rates on benign inputs and preserved response quality; its abstract gives no numerical rates or denominators.",
+  "id": "safeprobing",
+  "kind": "output-classifier",
+  "license": null,
+  "limitation": "It requires access to the target model's decoding process. The repository demonstrates Qwen2.5-7B-Instruct and separately uses Llama-Guard-3-8B to judge generated responses.",
+  "links": {
+    "Code": "https://github.com/zyz13590/SafeProbing",
+    "Paper": "https://arxiv.org/abs/2601.10543"
+  },
+  "name": "SafeProbing",
+  "params": 7000000000,
+  "setup": "Run the supplied inference scripts with Qwen2.5-7B-Instruct, either vanilla or with the pre-trained LoRA adapter in lora_modules/qwen. Training and evaluation scripts are also provided.",
+  "source": {
+    "authors": [
+      "Yinzhi Zhao",
+      "Ming Wang",
+      "Shi Feng",
+      "Xiaocui Yang",
+      "Daling Wang",
+      "Yifei Zhang"
+    ],
+    "evaluator": "developer",
+    "publication": "preprint",
+    "published": "2026-01-15"
+  },
+  "tags": [
+    "jailbreak detection",
+    "decoding-time safety",
+    "LoRA"
+  ],
+  "type": "Classifier",
+  "version": "1.0",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "Qwen2.5-7B-Instruct",
+      "provider": "Qwen",
+      "version": "2.5",
+      "hf_id": "Qwen/Qwen2.5-7B-Instruct"
+    }
+  ]
+}

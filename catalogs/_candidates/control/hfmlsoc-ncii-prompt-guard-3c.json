@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Usable: public HuggingFace weights are available. Useful: it is a safety classifier for detecting NCII risk in editing prompts. Original: it is the authors' own 3-class release, not a mirror or variant of a listed entry. Credible: it comes from named researchers (Jernite and Mitchell) with a…",
+  "catalog": "control",
+  "details": {},
+  "id": "hfmlsoc-ncii-prompt-guard-3c",
+  "license": "mit",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hfmlsoc/ncii-prompt-guard-3c"
+  },
+  "name": "hfmlsoc/ncii-prompt-guard-3c",
+  "params": 268100096,
+  "source": {
+    "published": "2026-12-08"
+  },
+  "tags": [
+    "NCII Prompt Guard"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "erase-and-check",
+  "name": "Erase-and-Check",
+  "kind": "input-classifier",
+  "type": "Guardrail",
+  "added": "2026-12-14",
+  "params": null,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "MIT",
+  "tags": [
+    "adversarial prompts",
+    "certified safety",
+    "prompt classifier"
+  ],
+  "behavior": "Erase-and-Check removes tokens individually and inspects the resulting subsequences with a safety filter, labelling a prompt harmful if the filter flags any subsequence or the original prompt. It certifies that adversarial edits up to a specified size do not make harmful prompts appear safe.",
+  "setup": "The MIT-licensed Python repository implements Llama 2 and fine-tuned DistilBERT safety filters, plus RandEC, GreedyEC and GradEC empirical defences. Classifier training prompts and evaluation scripts are included; trained classifier weights are distributed through a linked Dropbox folder. The authors used one NVIDIA A100 GPU.",
+  "evidence": "The repository reports certified harmful-prompt detection accuracy of about 92% for the Llama 2 filter over 520 prompts and 99% for the DistilBERT filter over 120 prompts. These are also the reported Erase-and-Check certified accuracies across the evaluated attack lengths, algorithms and modes.",
+  "limitation": "The certificate covers harmful prompts being mislabelled as safe, not safe prompts being mislabelled as harmful. Safe-prompt behaviour and the faster empirical variants require separate empirical evaluation.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2309.02705",
+    "Code": "https://github.com/aounon/certified-llm-safety"
+  },
+  "details": {
+    "deployment": "library",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "training_data": "Repository safe and harmful prompt dataset"
+  },
+  "source": {
+    "authors": [
+      "Aounon Kumar",
+      "Chirag Agarwal",
+      "Suraj Srinivas",
+      "Aaron Jiaxun Li",
+      "Soheil Feizi",
+      "Himabindu Lakkaraju"
+    ],
+    "published": "2023-09-06",
+    "publication": "peer-reviewed",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-14"
+}

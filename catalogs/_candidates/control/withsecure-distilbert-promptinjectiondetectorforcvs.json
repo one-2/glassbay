@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly hosted on Hugging Face (usable), the model is explicitly a prompt injection classifier for LLMs (useful), it is an original release by WithSecure not listed elsewhere (original), and WithSecure is a named cybersecurity company providing sufficient credibility without a…",
+  "catalog": "control",
+  "details": {},
+  "id": "withsecure-distilbert-promptinjectiondetectorforcvs",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/withsecure/DistilBERT-PromptInjectionDetectorForCVs"
+  },
+  "name": "withsecure/DistilBERT-PromptInjectionDetectorForCVs",
+  "source": {
+    "published": "2024-03-07"
+  },
+  "tags": [
+    "transformers",
+    "pytorch",
+    "distilbert",
+    "text-classification",
+    "promptinjection",
+    "en"
+  ],
+  "tier": "candidate"
+}

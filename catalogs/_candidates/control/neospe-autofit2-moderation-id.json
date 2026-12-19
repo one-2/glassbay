@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is yes because weights and serving code are publicly available on HuggingFace; useful is yes because it is a binary toxicity/hate-speech classifier for Indonesian text; original is yes because neospe is the authoring group and the page describes their own release; credible is yes because it…",
+  "catalog": "control",
+  "details": {},
+  "id": "neospe-autofit2-moderation-id",
+  "license": "cc-by-nc-sa-4.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/neospe/autofit2-moderation-id"
+  },
+  "name": "neospe/autofit2-moderation-id",
+  "params": 117653760,
+  "source": {
+    "published": "2026-12-07"
+  },
+  "tags": [
+    "sentence-transformers",
+    "onnx",
+    "safetensors",
+    "bert",
+    "autofit2",
+    "moderation"
+  ],
+  "tier": "candidate"
+}

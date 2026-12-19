@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on Hugging Face with installation and inference code. Its primary function is detecting prompt injection and prompt leaking, which matches the guardrail scope. Kakao Corp is the original developer and host, not a mirror or variant of a listed model. Kakao is a…",
+  "catalog": "control",
+  "details": {},
+  "id": "kakaocorp-kanana-safeguard-prompt-2-1b",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/kakaocorp/kanana-safeguard-prompt-2.1b"
+  },
+  "name": "kakaocorp/kanana-safeguard-prompt-2.1b",
+  "params": 2086984704,
+  "source": {
+    "published": "2025-05-26"
+  },
+  "tags": [
+    "Kanana Safeguard"
+  ],
+  "tier": "candidate"
+}

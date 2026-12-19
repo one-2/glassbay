@@ -1,0 +1,21 @@
+{
+  "added": "2026-12-18",
+  "behavior": "usable is true because weights are publicly available on Hugging Face; useful is true because it is a direct classifier for jailbreaks, code injection, and privilege escalation; original is true because the page describes hipocap-org's own release with no indication of being a fork or re-upload…",
+  "catalog": "control",
+  "details": {},
+  "id": "hipocap-org-hipocap-v0-1-2b-safeguard",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/hipocap-org/Hipocap-V0.1-2B-SafeGuard"
+  },
+  "name": "hipocap-org/Hipocap-V0.1-2B-SafeGuard",
+  "params": 1720032256,
+  "source": {
+    "published": "2026-01-21"
+  },
+  "tags": [
+    "Hipocap V0.1 Safe Guard Models"
+  ],
+  "tier": "candidate"
+}

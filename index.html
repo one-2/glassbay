@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>GlassBay</title>
-  <meta name="description" content="GlassBay is a searchable catalogue of AI safety tools and datasets for researchers: evals, guardrails, interpretability artefacts, incident datasets, multi-agent environments, mitigations, taxonomies, model cards and model organisms. Each entry links to its source. Each checked entry states its limits.">
+  <meta name="description" content="GlassBay is a searchable catalogue of AI safety tools and datasets for researchers: evals, control (guardrails and monitors), interpretability artefacts, incident datasets, multi-agent environments, training mitigations, taxonomies, model cards and model organisms. Each entry links to its source. Each checked entry states its limits.">
   <meta name="theme-color" content="#0d3d44">
   <link rel="icon" href="assets/glassbay.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -31,11 +31,11 @@
       </figure>
       <dl class="stats" aria-label="Catalogue summary">
         <div><dt>Evaluations</dt><dd data-count="evals">–</dd></div>
-        <div><dt>Guardrails</dt><dd data-count="guardrails">–</dd></div>
+        <div><dt>Control</dt><dd data-count="control">–</dd></div>
         <div><dt>Interpretability</dt><dd data-count="interp">–</dd></div>
         <div><dt>Datasets</dt><dd data-count="incidents">–</dd></div>
         <div><dt>Environments</dt><dd data-count="environments">–</dd></div>
-        <div><dt>Mitigations</dt><dd data-count="mitigations">–</dd></div>
+        <div><dt>Training</dt><dd data-count="training">–</dd></div>
         <div><dt>Taxonomies</dt><dd data-count="taxonomies">–</dd></div>
         <div><dt>Model cards</dt><dd data-count="modelcards">–</dd></div>
         <div><dt>Model organisms</dt><dd data-count="modelorgs">–</dd></div>
@@ -85,8 +85,8 @@
         <div>
           <h3 class="label"><a href="defences.html">Defences</a></h3>
           <ol>
-            <li><div><a href="guardrails.html"><span aria-hidden="true">🛡️</span> Guardrails</a><p class="metrics"><span data-count="guardrails">–</span> entries<span data-cand="guardrails"></span></p><p class="summary">Models and rule sets that flag unsafe inputs, outputs or agent actions.</p></div></li>
-            <li><div><a href="mitigations.html"><span aria-hidden="true">🚧</span> Mitigations</a><p class="metrics"><span data-count="mitigations">–</span> entries<span data-cand="mitigations"></span></p><p class="summary">Monitors, protocols and runtime controls that catch or limit bad actions by AI agents.</p></div></li>
+            <li><div><a href="control.html"><span aria-hidden="true">🛡️</span> Control</a><p class="metrics"><span data-count="control">–</span> entries<span data-cand="control"></span></p><p class="summary">Guardrails, monitors, protocols and runtime limits that flag or limit unsafe inputs, outputs or agent actions.</p></div></li>
+            <li><div><a href="training.html"><span aria-hidden="true">🚧</span> Training</a><p class="metrics"><span data-count="training">–</span> entries<span data-cand="training"></span></p><p class="summary">Methods that change a model during training so that it resists or avoids bad behaviour.</p></div></li>
             <li><div><a href="interp.html"><span aria-hidden="true">🔬</span> Interpretability</a><p class="metrics"><span data-count="interp">–</span> entries<span data-cand="interp"></span></p><p class="summary">Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits.</p></div></li>
           </ol>
         </div>
@@ -100,7 +100,7 @@
         <div>
           <h3 class="label"><a href="meta.html">Meta-analysis</a></h3>
           <ol>
-            <li><div><a href="map.html"><span aria-hidden="true">🧭</span> Gap analysis</a><p class="summary">Links each risk category of the MIT AI Risk Repository to the evaluations, guardrails, mitigations, datasets and taxonomies that address it.</p></div></li>
+            <li><div><a href="map.html"><span aria-hidden="true">🧭</span> Gap analysis</a><p class="summary">Links each risk category of the MIT AI Risk Repository to the evaluations, controls, training mitigations, datasets and taxonomies that address it.</p></div></li>
             <li><div><a href="multiagent.html"><span aria-hidden="true">🤝</span> Multi-agent research</a><p class="summary">Links the environments, datasets, evaluations and model organisms that involve several AI agents.</p></div></li>
             <li><div><a href="taxonomies.html"><span aria-hidden="true">🗺️</span> Taxonomies</a><p class="metrics"><span data-count="taxonomies">–</span> entries<span data-cand="taxonomies"></span></p><p class="summary">Threat models and risk taxonomies for AI systems.</p></div></li>
           </ol>

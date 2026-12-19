@@ -1,0 +1,20 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on HuggingFace, the model is explicitly designed as a Chinese LLM content-safety guardrail classifier, it is an original release by the cswbyu account and paper authors, and it is supported by an EMNLP 2026 paper on arXiv.",
+  "catalog": "control",
+  "details": {},
+  "id": "cswbyu-chillguard-4b",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/cswbyu/CHILLGuard-4B"
+  },
+  "name": "cswbyu/CHILLGuard-4B",
+  "source": {
+    "published": "2026-11-05"
+  },
+  "tags": [
+    "CHILLGuard"
+  ],
+  "tier": "candidate"
+}

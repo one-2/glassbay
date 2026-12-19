@@ -5,11 +5,11 @@ Nine catalogues for AI safety research. Each has a page on the site. The [home p
 | Page | Catalogue key | Holds |
 | --- | --- | --- |
 | [Evaluations](https://www.stelliott.online/glassbay/evals.html) | `evals` | Benchmarks and test suites that measure alignment-relevant behaviour |
-| [Guardrails](https://www.stelliott.online/glassbay/guardrails.html) | `guardrails` | Models and rule sets that flag unsafe inputs, outputs or agent actions |
+| [Control](https://www.stelliott.online/glassbay/control.html) | `control` | Guardrails, monitors, protocols and runtime limits that flag or limit unsafe inputs, outputs or agent actions |
 | [Interpretability](https://www.stelliott.online/glassbay/interp.html) | `interp` | Released SAEs, transcoders, crosscoders, probes, steering vectors and circuits |
 | [Datasets](https://www.stelliott.online/glassbay/datasets.html) | `incidents` | Incident, transcript and audit datasets that involve models or agent swarms |
 | [Environments](https://www.stelliott.online/glassbay/environments.html) | `environments` | Environments and simulators that run several AI agents together, for example games, markets and social simulations. |
-| [Mitigations](https://www.stelliott.online/glassbay/mitigations.html) | `mitigations` | Monitors, protocols and runtime controls that catch or limit bad actions by AI agents. |
+| [Training](https://www.stelliott.online/glassbay/training.html) | `training` | Methods that change a model during training so that it resists or avoids bad behaviour. |
 | [Taxonomies](https://www.stelliott.online/glassbay/taxonomies.html) | `taxonomies` | Threat models and risk taxonomies for AI systems. |
 | [Model cards](https://www.stelliott.online/glassbay/modelcards.html) | `modelcards` | Model cards and system cards that developers publish, with the safety evaluations that each card reports. |
 | [Model organisms](https://www.stelliott.online/glassbay/modelorgs.html) | `modelorgs` | Models and agent swarms that researchers built or prompted to show a misaligned behaviour. Taken from the Model Organism Zoo. |

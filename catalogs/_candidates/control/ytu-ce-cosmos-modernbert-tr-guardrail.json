@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-17",
+  "behavior": "The weights are publicly available on Hugging Face (usable). It is explicitly designed as a prompt-safety classifier for Turkish user prompts (useful). It is fine-tuned from the owner's own base model and dataset, making it an original release (original). The account ytu-ce-cosmos corresponds to an",
+  "catalog": "control",
+  "details": {},
+  "id": "ytu-ce-cosmos-modernbert-tr-guardrail",
+  "license": "apache-2.0",
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-16 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Weights": "https://huggingface.co/ytu-ce-cosmos/modernbert-tr-guardrail"
+  },
+  "name": "ytu-ce-cosmos/modernbert-tr-guardrail",
+  "params": 149336843,
+  "source": {
+    "published": "2026-07-19"
+  },
+  "tags": [
+    "transformers",
+    "onnx",
+    "safetensors",
+    "modernbert",
+    "text-classification",
+    "guardrail"
+  ],
+  "tier": "candidate"
+}

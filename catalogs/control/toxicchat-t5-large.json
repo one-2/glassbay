@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "catalog": "control",
+  "id": "toxicchat-t5-large",
+  "name": "ToxicChat-T5-Large",
+  "kind": "input-classifier",
+  "type": "Classifier",
+  "added": "2026-12-17",
+  "params": 737668096,
+  "base_model": null,
+  "base_model_url": null,
+  "license": "apache-2.0",
+  "tags": [
+    "toxicity",
+    "user-AI conversation",
+    "t5",
+    "ToxicChat"
+  ],
+  "behavior": "Classifies user prompts to a chatbot as toxic or non-toxic, trained on real user and chatbot conversations.",
+  "setup": "The model card states (paper: ToxicChat, arXiv 2310.17389) that the model fine-tunes T5-large on the ToxicChat dataset (lmsys/toxic-chat). It outputs the text label positive for toxic and negative for non-toxic. The Hugging Face repository lists 737,668,096 parameters.",
+  "evidence": "The model card reports on the ToxicChat 0124 test set precision 0.7983, recall 0.8475, F1 0.8221 and AUPRC 0.8850. It reports OpenAI Moderation at threshold 0.02 on the same set with F1 0.6141. The card does not give n.",
+  "limitation": "The card states no languages and has no limitations section. The card does not give n for the test set, and the metrics compare against one moderation baseline.",
+  "links": {
+    "Weights": "https://huggingface.co/lmsys/toxicchat-t5-large-v1.0",
+    "Hugging Face": "https://huggingface.co/lmsys/toxicchat-t5-large-v1.0"
+  },
+  "details": {
+    "deployment": "open-weights",
+    "output": "binary",
+    "modalities": [
+      "text"
+    ],
+    "training_data": "ToxicChat"
+  },
+  "source": {
+    "authors": [
+      "Zi Lin",
+      "Zihan Wang",
+      "Yongqi Tong",
+      "Yangkun Wang",
+      "Yuxin Guo",
+      "Yujia Wang",
+      "Jingbo Shang"
+    ],
+    "published": "2023-10-26",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "checked": "2026-12-17",
+  "subjects": [
+    {
+      "weights": "open",
+      "name": "ToxicChat-T5-Large",
+      "provider": "LMSYS",
+      "release_date": "2024-01-28",
+      "hf_id": "lmsys/toxicchat-t5-large-v1.0"
+    }
+  ]
+}
