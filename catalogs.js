@@ -318,8 +318,8 @@ function visibleOptions(options, chosen, countOf) {
   const baseFilter = topNames(e => e.base_model ? [e.base_model] : [], 'base', 'Base model');
   // A candidate passed only the automatic gate (spec tier). The filter shows when the catalogue has any.
   const isCandidate = e => Boolean(e.tier);
-  // GB 206: swarm filters. Agents uses count buckets; an entry with a range matches each bucket the range overlaps.
-  const AGENT_BUCKETS = [['2 to 5', 2, 5], ['6 to 20', 6, 20], ['21 to 100', 21, 100], ['Over 100', 101, Infinity]];
+  // GB 206, GB 313: swarm filters. Agents uses count buckets; >100 and >1,000 show only when entries match them.
+  const AGENT_BUCKETS = [['2 to 5', 2, 5], ['6 to 20', 6, 20], ['21 to 100', 21, 100], ['Over 100', 101, Infinity], ['Over 1,000', 1001, Infinity]];
   const agentBuckets = e => {
     const a = e.swarm && e.swarm.agents;
     if (a == null) return [];
@@ -328,9 +328,17 @@ function visibleOptions(options, chosen, countOf) {
   };
   const fieldValues = name => ((spec[catalog].fields || {})[name] || {}).values;
   const FILTERS = {
-    agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
-    // GB 269: Swarm (owner definition) = cooperative or mixed-motive agents with a common objective. It is a value of this filter, so a link and the hub toggle reuse the filter.
-    relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' } }),
+    agents: facet('agents', 'Agents', 'c-art', agentBuckets, [], {
+      options: () => {
+        const tierPool = state.tier === 'checked' ? all.filter(e => !isCandidate(e)) : state.tier === 'candidate' ? all.filter(isCandidate) : all;
+        const used = new Set(tierPool.flatMap(e => agentBuckets(e).length ? agentBuckets(e) : ['unknown']));
+        const tail = ['Over 100', 'Over 1,000'].filter(b => used.has(b) || state.agents === b);
+        const list = ['2 to 5', '6 to 20', '21 to 100', ...tail, ...(used.has('unknown') || all.some(e => !agentBuckets(e).length) ? ['unknown'] : [])];
+        return [['', 'Any', svg('any')], ...list.map(v => [v, nice(v)])];
+      }
+    }),
+    // GB 269, GB 313: Swarm = cooperative and mixed-motive systems directed at a common objective.
+    relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' }, note: ['Swarm: cooperative and mixed-motive systems directed at a common objective.'] }),
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
@@ -899,11 +907,12 @@ function visibleOptions(options, chosen, countOf) {
       if (chosen && folded.has(filter.key)) title.append(el('span', chosen[1], 'facet-sel'), ' ');
       section.classList.toggle('folded', folded.has(filter.key));
       if (filter.note) {
+        const tip = typeof filter.note === 'string' ? filter.note : filter.note[0];
         const note = el('span', '?', 'info');
         note.tabIndex = 0;
         note.setAttribute('role', 'img');
-        note.setAttribute('aria-label', filter.note[0]);
-        note.dataset.tip = filter.note[0];
+        note.setAttribute('aria-label', tip);
+        note.dataset.tip = tip;
         title.append(note);
       }
       section.append(title);
@@ -1018,7 +1027,7 @@ function visibleOptions(options, chosen, countOf) {
   const HUB_MIN = 0.1;
   for (const key of Object.keys(SORTS)) {
     const have = all.filter(e => SORTS[key][1](hub(e), e) != null).length;
-    if (!have || (!['released', 'name', 'added'].includes(key) && have < HUB_MIN * all.length)) delete SORTS[key];
+    if ((!have && key !== 'name') || (!['released', 'name', 'added'].includes(key) && have < HUB_MIN * all.length)) delete SORTS[key];
   }
   const sortKey = () => SORTS[state.sort] ? state.sort : Object.keys(SORTS)[0];
   const sorted = list => {
