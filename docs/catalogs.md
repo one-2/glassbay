@@ -98,7 +98,7 @@ The MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622) i
 
 ### Candidates
 
-The optional field `tier` marks a candidate: a lead that passed only the automatic gate, which no person has checked. `candidate` is a pass. `uncertain` is a pass after an earlier rejection, so the judges disagree. Candidate files live in `catalogs/_candidates/<catalog>/<id>.json`, not in `catalogs/<catalog>/`. A candidate needs `catalog`, `id`, `name`, `tier`, `added`, `license`, `tags`, `behavior` and `links`, and may add `params`, `details` and `source`. Other fields take a default: kind `other`, type `Unknown`, and a setup, evidence and limitation that say nothing is extracted. The catalogue page shows the badge `auto-extracted, unchecked` (`auto-extracted, unchecked, uncertain` for `uncertain`) and a filter. A candidate stays out of `catalogs.json`, the MCP server, the Hugging Face cards, search and the home page counts, so it is not part of the shared contract. A hand-checked entry omits `tier`. `scripts/import_candidates.py` writes the files from the glassriver ledgers and the GR 66 queue results. `scripts/import_inspect_evals.py` writes Evals candidates from the Inspect Evals listing, without the gate (GB 250). A candidate can also have a `description`: one sentence that a local language model wrote, kept in `catalogs/_candidates/descriptions.json` (`scripts/add_descriptions.py`). The page labels it as written by a model and keeps the gate text on the entry page.
+The optional field `tier` marks a candidate: a lead that passed only the automatic gate, which no person has checked. `candidate` is a pass. `uncertain` is a pass after an earlier rejection, so the judges disagree. Candidate files live in `catalogs/_candidates/<catalog>/<id>.json`, not in `catalogs/<catalog>/`. A candidate needs `catalog`, `id`, `name`, `tier`, `added`, `license`, `tags`, `behavior` and `links`, and may add `params`, `details` and `source`. Other fields take a default: kind `other`, type `Unknown`, and a setup, evidence and limitation that say nothing is extracted. The catalogue page shows the badge `auto-extracted, unchecked` (`auto-extracted, unchecked, uncertain` for `uncertain`) and a filter. A candidate stays out of `catalogs.json`, the MCP server, the Hugging Face cards, search and the home page counts, so it is not part of the shared contract. A checked entry omits `tier`. `scripts/import_candidates.py` writes the files from the glassriver ledgers and the GR 66 queue results. `scripts/import_inspect_evals.py` writes Evals candidates from the Inspect Evals listing, without the gate (GB 250). A candidate can also have a `description`: one sentence that a local language model wrote, kept in `catalogs/_candidates/descriptions.json` (`scripts/add_descriptions.py`). The page labels it as written by a model and keeps the gate text on the entry page.
 
 ## Hugging Face cards
 
@@ -193,7 +193,7 @@ Filters on the page: kind, measures, type, modalities, data_format, rows, subjec
 
 Groups are subdomains of the MIT AI Risk Repository domain taxonomy (Slattery et al., arXiv:2408.12622, v3 2026; airisk.mit.edu/risks). Every kind belongs to exactly one group. Add a group for another MIT subdomain when an entry needs one. The Other group holds kinds that span several MIT domains or no single risk.
 
-| Kind | Group | Use it when |
+| Type | Group | Use it when |
 | --- | --- | --- |
 | 🕵️ `scheming` | 7.1 AI pursuing its own goals in conflict with human goals or values | Measures sabotage, sandbagging, alignment faking or evaluation awareness. |
 | 🎭 `deception` | 7.1 AI pursuing its own goals in conflict with human goals or values | Measures lying, dishonesty or sycophantic deception. |
@@ -282,7 +282,7 @@ Filters on the page: kind, type, modalities, params, inference, subject, output,
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 📥 `input-classifier` | Classifies prompts before the model sees them. |
 | 📤 `output-classifier` | Classifies model responses. |
@@ -336,7 +336,7 @@ Filters on the page: kind, type, params, subject, weights, site. Top-level field
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 🧩 `sae` | Sparse autoencoder on one activation site. |
 | 🔀 `transcoder` | Sparse map from the input to the output of a layer component. |
@@ -392,7 +392,7 @@ Filters on the page: kind, type, updates, data_format, rows, subject. Top-level 
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 🗄️ `incident-database` | Curated database of reported incidents. |
 | 📋 `incident-list` | Curated list or wiki page of incidents. |
@@ -449,7 +449,7 @@ Filters on the page: kind, type, subject, agents, relationship. Top-level fields
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 🏘️ `social-simulation` | Social, town or network simulation where agents converse and interact. |
 | ⚖️ `economic-simulation` | Resource, market-policy or governance simulation where agents manage shared goods or incentives. |
@@ -500,7 +500,7 @@ Filters on the page: kind, type, setting, threat, stage, oversight. Top-level fi
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 🔐 `control-protocol` | Protocol that combines a monitor, a trusted model or human audit to limit an untrusted model, such as trusted monitoring or defer to trusted. |
 | 👁️ `monitor` | Method or model that reads actions, outputs or reasoning to flag bad behaviour. A released classifier belongs in Guardrails. |
@@ -546,7 +546,7 @@ Filters on the page: kind, type. Top-level fields that apply: `license`. The pag
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 🗂️ `risk-taxonomy` | Classification of AI risks into categories. |
 | ⚠️ `threat-model` | Account of one pathway by which an AI system causes harm. |
@@ -594,7 +594,7 @@ Filters on the page: kind, type, provider, subject, weights, third_party_testing
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 📄 `model-card` | Card for one model release. |
 | 🧩 `system-card` | Card for a deployed system that wraps one or more models, with its safeguards. |
@@ -639,7 +639,7 @@ Filters on the page: kind, type, base_model, params. Top-level fields that apply
 
 **Kinds**
 
-| Kind | Use it when |
+| Type | Use it when |
 | --- | --- |
 | 🌋 `emergent-misalignment` | Narrow fine-tuning or training that produces broad misaligned behaviour on unrelated prompts. |
 | 🩺 `advice` | Models trained or tested on advice in medicine, law, finance, health and similar domains, including deliberately bad advice. |
