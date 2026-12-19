@@ -22,7 +22,7 @@
   const records = showAll ? everything : everything.filter(r => r.verified);
   const unverified = document.getElementById('rl-unv');
   unverified.checked = showAll;
-  if (!records.length) { status.textContent = showAll ? 'No results yet.' : 'No verified results. '; if (!showAll) { const a = document.createElement('a'); a.href = '#unverified=1'; a.textContent = 'Show unverified'; status.append(a); } window.addEventListener('hashchange', () => location.reload()); return; }
+  if (!records.length) { status.textContent = showAll ? 'No results yet.' : 'No verified results.'; return; }
 
   // Only records with the same metric and unit share a table.
   const groupKey = r => r.metric + '\u0000' + (r.unit || '');
@@ -46,7 +46,7 @@
   const V = ResultsViewer;
   const columns = [
     { id: 'entry', name: 'Entry', text: r => r.entry.name, link: r => entryUrl(r.entry.key) },
-    ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) } : c),
+    ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'verified', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) } : c),
   ];
 
   // Layout: "list" (default, compact rows) or "table" (the Grid.js viewer with column filters). One text box filters the list.
@@ -81,8 +81,8 @@
     meta.append(safe(r.source.url) ? link(src, r.source.url) : src);
     main.append(name, meta);
     const value = el('div', V.valueText(r), 'rl-value');
-    value.title = r.verified ? 'Matched to the paper text.' : 'From the paper parser. Unchecked.';
-    meta.append(' ', r.verified ? el('span', 'verified ' + r.verified.date, 'result-chip') : el('span', 'unchecked', 'candidate-badge'));
+    value.title = 'From the paper parser. Unchecked.';
+    if (r.verified) { value.title = 'Matched to the paper text.'; meta.append(' ', el('span', 'verified ' + r.verified.date, 'result-chip')); }
     if (r.flag) { const f = el('span', '?', 'rl-flag'); f.title = r.flag; value.append(f); }
     li.append(main, value);
     return li;

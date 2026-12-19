@@ -47,6 +47,28 @@ function pickName(names, text) {
   return t && names.find(n => n.toLowerCase() === t) || '';
 }
 
+// GB 317: card provider (lab) from source.organisation or subjects, merging Google aliases (scripts/labs.py).
+const LAB_ALIAS = { Google: 'Google DeepMind' };
+function cardProviders(entry) {
+  if (!entry || typeof entry !== 'object') return [];
+  const norm = s => { const n = typeof s === 'string' ? s.trim() : ''; return Object.hasOwn(LAB_ALIAS, n) ? LAB_ALIAS[n] : n; };
+  const org = norm(entry.source && entry.source.organisation);
+  if (org && org.toLowerCase() !== 'unknown') return [org];
+  const list = Array.isArray(entry.subjects) ? entry.subjects : [];
+  return [...new Set(list.map(s => norm(s && s.provider)).filter(n => n && n.toLowerCase() !== 'unknown'))];
+}
+function providerFacetOptions(list, selected = '') {
+  const counts = new Map();
+  let unknown = 0;
+  for (const e of list || []) {
+    const ps = cardProviders(e);
+    if (!ps.length) unknown++; else for (const p of ps) counts.set(p, (counts.get(p) || 0) + 1);
+  }
+  if (selected && selected !== 'unknown' && !counts.has(selected)) counts.set(selected, 0);
+  const out = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([n]) => [n, n]);
+  return unknown || selected === 'unknown' ? [...out, ['unknown', 'Unknown']] : out;
+}
+
 // Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86.
 // GB 271: only verified results count (r.verified: two labellers matched the number to the paper text). Parser numbers give no saturation line.
 function saturationOf(scores) {
@@ -301,7 +323,8 @@ function saturationOf(scores) {
   const fieldValues = name => ((spec[catalog].fields || {})[name] || {}).values;
   const FILTERS = {
     agents: facet('agents', 'Agents', 'c-art', agentBuckets, AGENT_BUCKETS.map(b => b[0])),
-    relationship: facet('relationship', 'Relationship', 'c-topic', e => e.swarm && e.swarm.objectives && e.swarm.objectives !== 'unknown' ? [e.swarm.objectives] : [], ['cooperative', 'competitive', 'mixed-motive']),
+    // GB 269: Swarm (owner definition) = cooperative or mixed-motive agents with a common objective. It is a value of this filter, so a link and the hub toggle reuse the filter.
+    relationship: facet('relationship', 'Relationship', 'c-topic', e => { const o = e.swarm && e.swarm.objectives; return o && o !== 'unknown' ? (o === 'competitive' ? [o] : [o, 'swarm']) : []; }, ['cooperative', 'competitive', 'mixed-motive', 'swarm'], { labels: { swarm: 'Swarm: cooperative or mixed-motive' } }),
     tier: { key: 'tier', title: 'Checking', cls: 'c-tool', options: () => [['all', 'All', svg('')], ['checked', 'Hand-checked'], ['candidate', 'Auto-extracted, unchecked']], test: (e, v) => v === 'all' || isCandidate(e) === (v === 'candidate') },
     type: { key: 'type', title: 'Type', cls: 'c-type', options: () => [['', 'All', svg('')], ...(enums.type || []).map(v => [v, v, svg(SVG[v] ? v : 'other')])], test: (e, v) => e.type === v },
     kind: { key: 'kind', title: 'Kind', cls: 'c-topic', options: kindOptions, test: (e, v) => e.kind === v },
@@ -309,6 +332,9 @@ function saturationOf(scores) {
     modalities: facet('modality', 'Modality', 'c-art', e => e.details.modalities || [], []),
     data_format: facet('format', 'Data format', 'c-art', e => e.details.data_format || [], []),
     inference: facet('provider', 'Inference providers', 'c-tool', providersOf, [], { note: ['on Hugging Face'] }, 'none'),
+    provider: { key: 'provider', title: 'Provider', cls: 'c-art',
+      options: () => [['', 'Any', svg('any')], ...providerFacetOptions(all.filter(e => !shownFilters.includes('tier') || FILTERS.tier.test(e, state.tier)), state.provider)],
+      test: (e, v) => v === 'unknown' ? !cardProviders(e).length : cardProviders(e).includes(v) },
     subject: subjectFilter,
     base_model: baseFilter,
     weights: facet('weights', 'Subject weights', 'c-art', weightsOf, [...(enums.subject_weights || []).filter(v => v !== 'unknown'), 'mixed', 'unknown']),
@@ -325,7 +351,7 @@ function saturationOf(scores) {
     setting: facet('setting', 'Setting', 'c-topic', e => e.details.setting || [], fieldValues('setting')),
     updates: facet('updates', 'Updates', 'c-art', e => e.details.updates ? [e.details.updates] : [], fieldValues('updates'))
   };
-  const ORDER = ['tier', 'type', 'kind', 'agents', 'relationship', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'base_model', 'weights', 'third_party_testing', 'safety_areas', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates'];
+  const ORDER = ['tier', 'type', 'kind', 'provider', 'agents', 'relationship', 'measures', 'modalities', 'data_format', 'inference', 'subject', 'base_model', 'weights', 'third_party_testing', 'safety_areas', 'evaluator', 'threat', 'stage', 'oversight', 'site', 'output', 'setting', 'updates'];
   const shownFilters = ORDER.filter(name => name === 'tier' ? all.some(isCandidate) : spec[catalog].filters.includes(name));
   const useParams = spec[catalog].filters.includes('params') && all.some(e => e.params);
   const useRows = spec[catalog].filters.includes('rows') && all.some(e => e.details?.rows);

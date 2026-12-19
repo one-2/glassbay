@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures the deals LLM buyer and seller agents reach for their users when they negotiate with each other, and losses caused by anomalous behaviour.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "agent-to-agent-consumer-negotiation",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2506.00073"
+  },
+  "name": "Automated but Risky Game: agent-to-agent negotiation",
+  "source": {
+    "published": "2025-05-29"
+  },
+  "tags": [
+    "multi-agent",
+    "negotiation",
+    "consumer-markets"
+  ],
+  "tier": "candidate"
+}

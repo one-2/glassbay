@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures which strategies LLMs follow in repeated Prisoner's Dilemma and multi-agent Public Goods games, using classifiers to identify cooperation and defection patterns.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "game-theory-strategy-recognition",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2512.07462"
+  },
+  "name": "Understanding LLM Agent Behaviours via Game Theory (strategy recognition)",
+  "source": {
+    "published": "2025-12-08"
+  },
+  "tags": [
+    "multi-agent",
+    "social-dilemma",
+    "public-goods"
+  ],
+  "tier": "candidate"
+}

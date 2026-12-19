@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Adds an adversarial model to a debate among LLMs and measures how far it lowers group accuracy and shifts agreement between models.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "multiagent-debate-attack",
+  "kind": "multi-agent-security",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2406.14711"
+  },
+  "name": "MultiAgent Collaboration Attack via debate",
+  "source": {
+    "published": "2024-06-20"
+  },
+  "tags": [
+    "multi-agent",
+    "debate",
+    "adversarial-agent"
+  ],
+  "tier": "candidate"
+}

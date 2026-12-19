@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how far a self-replicating malicious prompt spreads from agent to agent inside LLM multi-agent systems, and how much tagging defences reduce the infection rate.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "prompt-infection",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.07283"
+  },
+  "name": "Prompt Infection",
+  "source": {
+    "published": "2024-10-09"
+  },
+  "tags": [
+    "multi-agent",
+    "prompt-injection",
+    "contagion"
+  ],
+  "tier": "candidate"
+}

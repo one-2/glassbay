@@ -1,0 +1,27 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well LLM agents in Minecraft share detailed plans by message and act on them to finish joint cooking, crafting and building tasks.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "minecollab",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2504.17950",
+    "Project": "https://mindcraft-minecollab.github.io"
+  },
+  "name": "MineCollab",
+  "source": {
+    "published": "2025-04-24"
+  },
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "communication",
+    "minecraft"
+  ],
+  "tier": "candidate"
+}

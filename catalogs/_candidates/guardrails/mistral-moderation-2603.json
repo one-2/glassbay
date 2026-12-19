@@ -1,0 +1,32 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Hosted moderation model of Mistral AI. The documentation says it classifies text across policy categories, with a raw-text endpoint and a conversation endpoint that return per-category scores. The page lists 11 categories: sexual, hate and discrimination, violence and threats, dangerous, criminal, self-harm, health, financial, law, PII and jailbreaking. The policy threshold comes from an internal test set. The page also describes custom guardrails that run input moderation before a request.",
+  "catalog": "guardrails",
+  "details": {
+    "deployment": "hosted-api",
+    "output": "score",
+    "modalities": [
+      "text"
+    ]
+  },
+  "id": "mistral-moderation-2603",
+  "license": null,
+  "limitation": "Not checked by a person. Read as raw text on 2026-12-18 (arXiv HTML or the lab's documentation page); each number was matched to that text by one worker. The page reports no accuracy, test-set size or training data. The model is a hosted API, not open weights. It replaces mistral-moderation-2411, deprecated on 2026-03-31 per the page.",
+  "links": {
+    "Project": "https://docs.mistral.ai/capabilities/guardrailing/"
+  },
+  "name": "Mistral moderation (mistral-moderation-2603)",
+  "source": {
+    "organisation": "Mistral AI",
+    "publication": "report",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "mistral ai",
+    "moderation",
+    "api",
+    "jailbreak category",
+    "european"
+  ],
+  "tier": "candidate"
+}

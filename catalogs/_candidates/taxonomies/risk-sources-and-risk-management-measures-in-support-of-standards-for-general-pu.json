@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The paper is publicly available on arXiv (usable), it explicitly compiles a catalogue of GPAI risk sources and management measures (useful), it is the authors' own work (original), and it is backed by an arXiv paper (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "risk-sources-and-risk-management-measures-in-support-of-standards-for-general-pu",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2410.23472",
+    "Source": "https://airisk.mit.edu/risks#Gipiškis2024"
+  },
+  "name": "Risk Sources and Risk Management Measures in Support of Standards for General-Purpose AI Systems",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}

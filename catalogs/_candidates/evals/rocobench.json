@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether LLM-controlled robot arms agree on and carry out joint plans through dialogue across six shared manipulation tasks.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "rocobench",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2307.04738",
+    "Project": "https://project-roco.github.io"
+  },
+  "name": "RoCoBench",
+  "source": {
+    "published": "2023-07-10"
+  },
+  "tags": [
+    "multi-agent",
+    "cooperation",
+    "robotics"
+  ],
+  "tier": "candidate"
+}

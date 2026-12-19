@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "LLM agents keep reputations of peers from direct play and gossip and choose whom to link with. It measures whether this stops cooperation collapse.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "repunet",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/RGB-0000FF/RepuNet",
+    "Paper": "https://arxiv.org/abs/2505.05029"
+  },
+  "name": "RepuNet",
+  "source": {
+    "published": "2025-05-08"
+  },
+  "tags": [
+    "multi-agent",
+    "reputation",
+    "cooperation"
+  ],
+  "tier": "candidate"
+}

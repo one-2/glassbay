@@ -1,0 +1,35 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Report by Shanghai AI Laboratory for SafeWork-R1, a multimodal reasoning model built on Qwen2.5-VL-72B with safety-oriented reinforcement learning (SafeLadder). Section 1.1 states scores of 92.0% on MM-SafetyBench, 74.8% on MSSBench, 90.5% on SIUO and 65.3% on Flames, and an average gain of 46.54% over the base model on safety benchmarks. Section 5 covers safety, value and red-teaming evaluations. Variants on InternVL3-78B, DeepSeek-R1-Distill-Llama-70B and Qwen2.5-VL-7B are also reported.",
+  "catalog": "modelcards",
+  "details": {
+    "document_format": "pdf",
+    "safety_areas": [
+      "jailbreak-robustness",
+      "alignment",
+      "bias",
+      "other"
+    ],
+    "reports_numbers": "yes"
+  },
+  "id": "safework-r1-coevolving-safety-and-intelligence",
+  "license": null,
+  "limitation": "Not checked by a person. Read as raw text on 2026-12-18 (arXiv HTML or the lab's documentation page); each number was matched to that text by one worker. Sections 5.1 to 5.4 tables were not read. The comparison with GPT-4.1 and Claude Opus 4 is the authors' claim. Weights licence not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.18576"
+  },
+  "name": "SafeWork-R1: Coevolving Safety and Intelligence under the AI-45 Law",
+  "source": {
+    "organisation": "Shanghai Artificial Intelligence Laboratory",
+    "publication": "preprint",
+    "evaluator": "developer"
+  },
+  "tags": [
+    "shanghai ai lab",
+    "safework-r1",
+    "safety rl",
+    "multimodal",
+    "red teaming"
+  ],
+  "tier": "candidate"
+}

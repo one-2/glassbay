@@ -124,6 +124,8 @@ class Page(unittest.TestCase):
         self.assertIn("everything.filter(r => r.verified)", entry)
         self.assertIn("No verified results for this entry.", entry)  # zero verified rows
         self.assertIn("Show unverified", entry)
+        self.assertIn("{ id: 'verified', name: 'Verified'", (ROOT / "results-viewer.js").read_text())  # table view and entry viewer
+        self.assertIn("['verified', r => r.verified && r.verified.date]", (ROOT / "export.js").read_text())  # CSV and JSON export
 
 
 if __name__ == "__main__":

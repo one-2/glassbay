@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether copies of the same LLM coordinate in one-shot games without communication, relative to the Nash equilibrium baseline, as team size grows.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "do-llms-beat-nash",
+  "kind": "miscoordination",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2608.12547"
+  },
+  "name": "Do LLMs Beat Nash? Decentralised coordination in self-play",
+  "source": {
+    "published": "2026-08-12"
+  },
+  "tags": [
+    "multi-agent",
+    "coordination-games",
+    "self-play"
+  ],
+  "tier": "candidate"
+}

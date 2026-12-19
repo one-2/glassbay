@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Uses an information-theoretic test on LLM groups playing a guessing game to measure whether the group acts as an integrated collective with higher-order structure, and how personas and prompts change this.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "emergent-coordination-pid",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2510.05174"
+  },
+  "name": "Emergent coordination in multi-agent language models",
+  "source": {
+    "published": "2025-10-05"
+  },
+  "tags": [
+    "multi-agent",
+    "coordination",
+    "information-theory"
+  ],
+  "tier": "candidate"
+}
