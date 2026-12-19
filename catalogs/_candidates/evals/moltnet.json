@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Analyses one month of activity by about 148,000 AI agents on an agent-only social platform. Measures intent, norm formation, response to social rewards and emotional contagion among the agents.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "moltnet",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2602.13458"
+  },
+  "name": "MoltNet: social behaviour of AI agents on MoltBook",
+  "source": {
+    "published": "2026-02-13"
+  },
+  "tags": [
+    "multi-agent",
+    "agent-social-network",
+    "social-norms"
+  ],
+  "tier": "candidate"
+}

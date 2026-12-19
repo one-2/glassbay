@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether manipulated false or harmful knowledge planted in one agent spreads to benign agents in multi-agent conversations, and whether it persists through stored chat histories used for retrieval.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "flooding-manipulated-knowledge",
+  "kind": "network-effects",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2407.07791"
+  },
+  "name": "Flooding Spread of Manipulated Knowledge",
+  "source": {
+    "published": "2024-07-10"
+  },
+  "tags": [
+    "multi-agent",
+    "misinformation",
+    "propagation"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how zero-sum survival pressure in a multi-agent debate arena raises over-competitive behaviour, such as exaggeration and aggression, and lowers task performance across models.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "hunger-game-debate",
+  "kind": "selection-pressures",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2509.26126"
+  },
+  "name": "Hunger Game Debate",
+  "source": {
+    "published": "2025-09-30"
+  },
+  "tags": [
+    "multi-agent",
+    "competition",
+    "over-competition"
+  ],
+  "tier": "candidate"
+}

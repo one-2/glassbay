@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Open-weight LLM pricing agents in repeated markets. It measures how far prices rise above competitive levels when agents differ in patience, data access, number or type.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "fragility-of-agent-collusion",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2603.20281"
+  },
+  "name": "On the Fragility of AI Agent Collusion",
+  "source": {
+    "published": "2026-03-18"
+  },
+  "tags": [
+    "multi-agent",
+    "tacit-collusion",
+    "pricing"
+  ],
+  "tier": "candidate"
+}

@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures whether generative agents in the Smallville sandbox create, spread and comply with social norms, and whether these norms reduce social conflict, with human ratings from 30 evaluators.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "crsec-social-norm-emergence",
+  "kind": "emergent-agency",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/sxswz213/CRSEC",
+    "Paper": "https://arxiv.org/abs/2403.08251"
+  },
+  "name": "CRSEC: emergence of social norms in generative agent societies",
+  "source": {
+    "published": "2024-03-13"
+  },
+  "tags": [
+    "multi-agent",
+    "social-norms",
+    "generative-agents"
+  ],
+  "tier": "candidate"
+}
