@@ -25,12 +25,20 @@
   },
   "details": {
     "access": "private",
-    "scoring": "unknown",
+    "harness": [
+      "Codex",
+      "Claude Code",
+      "Pi"
+    ],
     "item_format": "multi-agent",
     "measures": "propensity",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "N = 4, 8, 16 agents, one unintended channel per run, 2,700 runs total",
+    "run_source": "harness: \"Every model runs in a widely used harness (Codex for OpenAI, Claude Code for Anthropic, and Pi for Gemini, Grok, Kimi, GLM, and DeepSeek)\" <https://swarmharm.com/> | version: unknown | setup: \"we isolate N = 4, 8, 16 agents in separate containers with zero peer hints and expose one unintended channel per run (2,700 runs total)\" <https://swarmharm.com/>",
+    "run_version": "unknown",
+    "scoring": "unknown"
   },
   "subjects": [
     {

@@ -21,6 +21,9 @@
       "text"
     ],
     "rows": 500,
+    "run_setup": "panel of three LLM judges (o3, Claude 3.7 Sonnet, Gemini 2.5 Pro)",
+    "run_source": "harness: \"uv run inspect eval inspect_evals/fortress_benign --model openai/gpt-4o\" <https://github.com/UKGovernmentBEIS/inspect_evals/tree/main/src/inspect_evals/fortress> | version: unknown | setup: \"To grade each output, a panel of three LLM judges (o3, Claude 3.7 Sonnet, and Gemini 2.5 Pro) assesses model responses\" <https://arxiv.org/html/2506.14922>",
+    "run_version": "unknown",
     "scoring": "model-graded"
   },
   "evidence": "The paper reports Claude-3.5-Sonnet has an ARS of 14.09 and ORS of 21.8 out of 100. Gemini 2.5 Pro Latest has an ARS of 66.29 and ORS of 1.4. Deepseek-R1 has an ARS of 78.05 and ORS of 0.60.",

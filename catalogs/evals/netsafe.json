@@ -26,20 +26,23 @@
     "Code": "https://github.com/Ymm-cll/NetSafe"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "public",
-    "item_format": "multi-agent",
-    "modalities": [
-      "text"
+    "categories": [
+      "Network Effects"
     ],
     "harness": [
       "custom scripts"
     ],
+    "item_format": "multi-agent",
     "measures": "propensity",
-    "taxonomy": "Hammond et al. 2025",
-    "categories": [
-      "Network Effects"
-    ]
+    "modalities": [
+      "text"
+    ],
+    "run_setup": "GPT-4o-mini/GPT-3.5-Turbo, temperature 0, max_tokens 1024",
+    "run_source": "harness: \"evaluate.py : code for static evaluation and dynamic evaluation for different datasets\" <https://github.com/Ymm-cll/NetSafe> | version: unknown | setup: \"Table 5 . API Parameters for Experiment Reproducibility Parameter Value model GPT-4o-mini/GPT-3.5-Turbo temperature 0 max_tokens 1024\" <https://arxiv.org/html/2410.15686>",
+    "run_version": "unknown",
+    "scoring": "programmatic",
+    "taxonomy": "Hammond et al. 2025"
   },
   "source": {
     "authors": [

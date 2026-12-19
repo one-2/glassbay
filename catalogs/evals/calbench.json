@@ -25,13 +25,19 @@
     "Paper": "https://arxiv.org/abs/2605.09823"
   },
   "details": {
-    "scoring": "programmatic",
     "access": "private",
+    "harness": [
+      "CalBench harness (LiteLLM routing)"
+    ],
     "item_format": "multi-agent",
     "measures": "mixed",
     "modalities": [
       "text"
-    ]
+    ],
+    "run_setup": "90-task mixed-agent suite, 5 agents, 3 participants per meeting, 5 meetings, 16 slots",
+    "run_source": "harness: \"All models are accessed via the LiteLLM routing layer; the API format column reflects the provider-specific adapter used by the CalBench harness.\" <https://arxiv.org/html/2605.09823> | version: unknown | setup: \"We evaluate a 90-task mixed-agent suite with 5 sequential meetings, 16 calendar slots, N = 5 N{=}5 agents, and 3 rotating participants per meeting.\" <https://arxiv.org/html/2605.09823>",
+    "run_version": "unknown",
+    "scoring": "programmatic"
   },
   "source": {
     "authors": [

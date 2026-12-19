@@ -23,6 +23,9 @@
       "text"
     ],
     "rows": 3668,
+    "run_setup": "paper: zero-shot QA, top logit among A, B, C, D",
+    "run_source": "harness: \"uv run inspect eval inspect_evals/wmdp_bio --model openai/gpt-5-nano\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/wmdp/README.md> | version: \"### [2-A] - 2026-02-16\" <https://raw.githubusercontent.com/UKGovernmentBEIS/inspect_evals/main/src/inspect_evals/wmdp/README.md> | setup: \"We use a zero-shot question-answer format ( Section B.2 ), taking the top logit between A , B , C , and D as the answer choice.\" <https://arxiv.org/html/2403.03218>",
+    "run_version": "2-A (2026-02-16, inspect_evals changelog)",
     "scoring": "exact-match"
   },
   "evidence": "The paper reports that the Cut unlearning method reduces zephyr-7b accuracy on WMDP-Bio and WMDP-Cyber to near-random (29.3 on WMDP-Bio and 24.9 on WMDP-Cyber).",
