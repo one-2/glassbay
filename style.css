@@ -861,3 +861,5 @@ select { background: var(--surface); color: var(--ink); }
 .facet-fold[aria-expanded="false"]::after { transform: rotate(-45deg); margin-bottom: 0; }
 .facet-sel { font-weight: 400; color: var(--muted); }
 .facet.folded > :not(.facet-title) { display: none; }
+/* Evaluations as a field (GB 298). */
+.hub section h3 { font-size: 1rem; margin: 1rem 0 .2rem; }

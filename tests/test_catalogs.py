@@ -1327,7 +1327,7 @@ class MetaLinksGB318(unittest.TestCase):
         self.assertIn('&lt;|im_end|&gt; &amp;amp; "q" &amp; Co', text)
 
     def test_each_meta_page_opens_with_the_link_it_draws(self):
-        for name in ("multiagent.html", "lineage.html", "results.html"):
+        for name in ("multiagent.html", "lineage.html", "results.html", "evals-field.html"):
             self.assertIn("Links ", (ROOT / name).read_text().split("<h1>")[1].split("</p>")[0], name)
         import build
         for _, page, _, summary in build.CATEGORY_PAGES["meta.html"][2]:
