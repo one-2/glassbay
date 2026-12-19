@@ -1125,8 +1125,11 @@ class WhatsNew(unittest.TestCase):
         self.assertIn("entry.html", rows[0])  # the day window lists its entry
         bulk = build.changes({"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY + 1)]})
         body = build.digest_body(bulk, spec, today=today)
-        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} evals", body)  # one line
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY + 1:,})", body)  # one line
         self.assertNotIn("Evals</a>", body)
+        two = {"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY)], "tests": [mk("t1", "2026-12-17")]}
+        body = build.digest_body(build.changes(two), {**spec, "tests": {"title": "Tests"}}, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY:,}, Tests 1)", body)  # no change dropped
 
     def test_built_site(self):
         import build

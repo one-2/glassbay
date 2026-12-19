@@ -162,8 +162,8 @@ def digest_body(log, spec_of, heading="h3", today=None):
         by = Counter(c["catalog"] for c in rest)
         counts = [f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()]
         if bulk:
-            top = Counter(c["catalog"] for c in bulk).most_common(1)[0]
-            counts.append(f"bulk import: {top[1]:,} {escape(spec_of[top[0]]['title'].lower())}")
+            top = ", ".join(escape(spec_of[c]["title"]) + f" {k:,}" for c, k in Counter(c["catalog"] for c in bulk).most_common(3))
+            counts.append(f"bulk import: {len(bulk):,} changes ({top})")
         checked = rest[:5]  # newest first; checked dates mostly equal added dates, so this lists added and checked
         names = ", ".join(f'<a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>' for c in checked)
         rows += f'        <tr><td>{label} (from {start})</td><td>{", ".join(counts) or "no changes"}</td><td>{names or "none"}</td></tr>\n'
