@@ -112,7 +112,6 @@
     query.closest('label').hidden = layout === 'table';
     if (layout === 'table') viewerApi = V.mount(viewer, list, { columns: columns.filter(c => c.id !== (byModel ? '' : 'metric')), onChange: exporter.update });
     else drawList(list, byModel);
-    // GB 297: the meta-analysis card, for a metric view.
     if (!byModel) { const card = el('section', null, 'rv-detail'); card.append(el('h3', 'Across sources'), ...V.meta(list, fold).map(t => el('p', t))); viewer.append(card); }
     exporter.update();
   };
