@@ -78,7 +78,7 @@ CATEGORY_PAGES = {
         "Cross-catalogue views, multi-agent hubs, risk taxonomies and threat models.",
         (
             (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
-            (None, "multiagent.html", "Multi-agent work", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
+            (None, "multiagent.html", "Multi-agent research", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
             (None, "labs.html", "Labs", "Per lab: its model cards, models, reported evaluations and safety framework."),
             (None, "lineage.html", "Eval lineage (demo)", "Which evaluations translate, extend or replace another, read from the entry text."),
             (None, "eval-datasets.html", "Eval datasets and licences (demo)", "The dataset each evaluation links, with the licence of the entry."),
@@ -152,17 +152,26 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
-def digest_body(log, spec_of, heading="h3"):
-    """GB 287 demo: counts of changes in the last 1, 7 and 30 days, per catalogue. The window ends on the newest change date, so the build is repeatable."""
-    if not log:
-        return ""
-    end = date.fromisoformat(log[0]["date"])
-    html = f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates, not reviewed. Windows end on the newest date, {end}.</p>\n    <ul>\n'
-    for label, days in (("Day", 1), ("Week", 7), ("Month", 30)):
-        start = (end - timedelta(days=days - 1)).isoformat()
-        by = Counter(c["catalog"] for c in log if c["date"] >= start)
-        html += f"      <li>{label} (from {start}): " + (", ".join(f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()) or "no changes") + "</li>\n"
-    return html + "    </ul>\n"
+def digest_body(log, spec_of, heading="h3", today=None):
+    """GB 287 demo: changes in the last 1, 7 and 30 days up to the build date. A day over BULK_DAY changes is one bulk line. Up to 5 newest entries per window."""
+    today = today or date.today()
+    days = Counter(c["date"] for c in log)
+    rows = ""
+    for label, n in (("Day", 1), ("Week", 7), ("Month", 30)):
+        start = (today - timedelta(days=n - 1)).isoformat()
+        win = [c for c in log if start <= c["date"] <= today.isoformat()]
+        bulk = [c for c in win if days[c["date"]] > BULK_DAY]
+        rest = [c for c in win if days[c["date"]] <= BULK_DAY]
+        by = Counter(c["catalog"] for c in rest)
+        counts = [f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()]
+        if bulk:
+            top = ", ".join(escape(spec_of[c]["title"]) + f" {k:,}" for c, k in Counter(c["catalog"] for c in bulk).most_common(3))
+            counts.append(f"bulk import: {len(bulk):,} changes ({top})")
+        checked = rest[:5]  # newest first; checked dates mostly equal added dates, so this lists added and checked
+        names = ", ".join(f'<a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>' for c in checked)
+        rows += f'        <tr><td>{label} (from {start})</td><td>{", ".join(counts) or "no changes"}</td><td>{names or "none"}</td></tr>\n'
+    return (f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates up to the build date, {today}. Not reviewed.</p>\n'
+            '    <div class="table-wrap">\n      <table class="grid">\n        <thead><tr><th>Window</th><th>Changes</th><th>Newest entries (up to 5)</th></tr></thead>\n      <tbody>\n' + rows + "      </tbody>\n      </table>\n    </div>\n")
 
 
 def whatsnew_body(shown, spec_of, heading="h3"):
@@ -257,7 +266,14 @@ def hub_body(shown, spec_of, unchecked=None):
     for catalog, text, query, test in views:
         if catalog in shown and shown[catalog]:
             rows += f'      <li class="nonswarm"><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a><span>{label(count(catalog, test))}</span></li>\n'
-    sections = f'    <section class="nonswarm"><h2>Catalogues</h2><ul>{rows}    </ul></section>\n' if rows else ''
+    # GB 322: lead with the cross-catalogue link and featured work; the gap view follows the evaluation rows.
+    sections = '    <section><h2>Across catalogues</h2><ul>\n      <li><a href="map.html#group-7-6">Safety map: multi-agent risks (7.6)</a></li>\n    </ul></section>\n' if kinds and shown.get("evals") else ''
+    featured = [e for e in shown.get("environments", []) if e.get("type") == "Swarm" and e.get("id") and e.get("name")][:4]
+    if featured:
+        items = "".join(f'      <li><a href="entry.html?c=environments&amp;id={quote(e["id"])}">{escape(e["name"])}</a></li>\n' for e in featured)
+        sections += f'    <section><h2>Featured environments</h2><ul>\n{items}    </ul></section>\n'
+    if rows:
+        sections += f'    <section class="nonswarm"><h2>Catalogues</h2><ul>{rows}    </ul></section>\n'
     # Environments: the Relationship and Agents filters of GB 206. Each count matches the list the link opens.
     envs = shown.get("environments", [])
     swarm = lambda e: (e.get("swarm") or {}).get("objectives")
@@ -279,6 +295,9 @@ def hub_body(shown, spec_of, unchecked=None):
                        for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)) or unchecked_of(k))
     if per_kind:
         sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
+    gaps = [k for k in kinds if shown.get("evals") and not count("evals", lambda e: e.get("kind") == k) and not unchecked_of(k)]
+    if gaps:
+        sections += '    <section class="nonswarm"><h2>Gaps: no evaluation yet</h2><ul>\n' + "".join(f'      <li>{escape(k.replace("-", " ").capitalize())}</li>\n' for k in gaps) + '    </ul></section>\n'
     if not sections:
         return '    <ul>\n    </ul>\n'
     toggle = ('    <button type="button" class="group-toggle" id="swarm-toggle" aria-pressed="false" title="Swarm: cooperative or mixed-motive agents with a common objective. Only environments record this.">'

@@ -32,6 +32,9 @@ KIND_MAP = {"modelorgs": {
     "bias-and-spurious-correlations": "Other", "personas-and-personality": "Other", "training-methods": "Other", "baselines": "Other"}}
 # The page lists this many unmapped entries of a catalogue. The count covers all of them.
 UNMAPPED_SHOWN = 50
+# GB 319: a gap is a risk category with at most this many checked evaluations. "other" and "suite" are not risks.
+GAP_MAX = 1
+NOT_RISKS = ("other", "suite")
 
 
 def slug(text):
@@ -104,6 +107,8 @@ def build_map(entries, spec, pages=None, candidates=None):
         for holder in [g, *g["risks"]]:
             holder["links"] = {c: sorted(v.values(), key=lambda link: link["name"].lower()) for c, v in holder["links"].items()}
             holder["counts"] = {c: [{"kind": k, "n": n} for k, n in sorted(v.items(), key=lambda kv: (-kv[1], kv[0]))] for (h, c), v in counts.items() if h == id(holder)}
+            # GB 319: entries per catalogue (linked entries plus the entry-kind counts), for the matrix.
+            holder["n"] = {c: len(holder["links"].get(c, [])) + sum(k["n"] for k in holder["counts"].get(c, [])) for c in {*holder["links"], *holder["counts"]}}
     summary = {}
     for catalog, group in entries.items():
         field = sum(best.get((catalog, e["id"]), 9) == 0 for e in group)
@@ -116,4 +121,7 @@ def build_map(entries, spec, pages=None, candidates=None):
         for g, pg in zip(groups, pend):
             for r, pr in zip(g["risks"], pg["risks"]):
                 r["pending"] = {c: len(v) for c, v in pr["links"].items()}
-    return {"groups": groups, "catalogues": summary}
+    # GB 319: the clear gaps. Risks with at most GAP_MAX checked evaluations, fewest first. pending = unchecked candidate evaluations that the same rules link.
+    gaps = sorted(({"kind": r["kind"], "n": r["n"].get("evals", 0), "pending": (r.get("pending") or {}).get("evals", 0)}
+                   for g in groups for r in g["risks"] if entries.get("evals") and r["kind"] not in NOT_RISKS and r["n"].get("evals", 0) <= GAP_MAX), key=lambda x: (x["n"], x["kind"]))
+    return {"groups": groups, "catalogues": summary, "gaps": gaps, "gap_max": GAP_MAX}

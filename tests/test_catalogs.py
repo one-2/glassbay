@@ -105,6 +105,16 @@ class EntryLinks(unittest.TestCase):
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/fuzzy_check.js")], check=True, cwd=ROOT)
 
+    def test_entry_results_section_is_separate_card(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/entry_results_check.js")], check=True, cwd=ROOT)
+        css = (ROOT / "style.css").read_text()
+        self.assertIn(".results-section .entry-head h2", css)
+        self.assertNotIn(".card-sheet h2", css)
+
 
     def test_curated_link_coverage(self):
         groups = entries()
@@ -842,7 +852,7 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(full.count('class="menu-list"'), 4)
         self.assertIn('href="about.html">About</a>', full)
         self.assertNotIn('whatsnew.html', full)
-        # GB 219: Safety map and Multi-agent work sit in the Meta-analysis menu.
+        # GB 219: Safety map and Multi-agent research sit in the Meta-analysis menu.
         meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
         self.assertIsNotNone(meta)
         self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
@@ -954,6 +964,22 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("'swarm'", js)  # the Relationship filter has the swarm value that the data-swarm links use
         self.assertIn("swarm-on", (ROOT / "style.css").read_text())
         self.assertIn("swarm-toggle", page)
+
+    def test_hub_gb322_featured_gaps_links(self):
+        """GB 322: cross-catalogue link, featured environments and gap view; empty, zero and special-token input."""
+        import build
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion", "conflict"]}]}}
+        self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input
+        self.assertNotIn("Gaps", build.hub_body({"evals": []}, spec))  # zero evals: no gap view
+        envs = [{"id": "a b", "name": "<|im_end|> {{x}}", "type": "Swarm"}] + [{"id": f"e{i}", "name": f"E{i}", "type": "Swarm"} for i in range(6)] + [{"id": "t", "name": "Tool", "type": "Tool"}]
+        body = build.hub_body({"environments": envs, "evals": [{"kind": "collusion"}]}, spec)
+        self.assertIn('href="map.html#group-7-6"', body)
+        self.assertEqual(body.split("Featured environments")[1].split("</section>")[0].count("<li>"), 4)  # at most 4, Swarm only
+        self.assertNotIn("<|im_end|> {{", body)  # escaped name
+        self.assertNotIn("Tool</a>", body)
+        self.assertIn("Gaps: no evaluation yet</h2><ul>\n      <li>Conflict</li>", body)
+        self.assertNotIn("<li>Collusion</li>", body)
+        self.assertEqual(body.count("<li"), body.count("</li>"))
 
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()
@@ -1130,16 +1156,24 @@ class WhatsNew(unittest.TestCase):
 
     def test_digest(self):
         import build
+        from datetime import date
         spec = {"evals": {"title": "Evals"}}
-        self.assertEqual(build.digest_body([], spec), "")  # empty input and zero changes
-        mk = lambda i, d: {**self.entry, "id": i, "added": d, "checked": None}
-        body = build.digest_body(build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12"), mk("c", "2026-12-11"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]}), spec)
-        for expect in ("Day (from 2026-12-18): ", "Week (from 2026-12-12): ", "Month (from 2026-11-19): "):
-            self.assertIn(expect, body)
-        self.assertEqual([x.split("</a> ")[1].split("<")[0] for x in body.split("<li>")[1:]], ["1", "2", "4"])  # window edges
-        self.assertIn("Demo.", body)
-        odd = build.digest_body([{"date": "2026-12-18", "kind": "added", "catalog": "evals", "id": "x", "name": "<b>", "source": None}], {"evals": {"title": "<Tag> & Co"}})
-        self.assertIn("&lt;Tag&gt; &amp; Co", odd)  # special tokens in text
+        today = date(2026, 12, 18)
+        self.assertIn("no changes", build.digest_body([], spec, today=today))  # empty input and zero changes
+        mk = lambda i, d, c=None: {**self.entry, "id": i, "added": d, "checked": c}
+        log = build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12", "2026-12-14"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]})
+        rows = build.digest_body(log, spec, today=today).split("<tr><td>")[1:]
+        self.assertEqual([r.split("</a> ")[1].split("<")[0] for r in rows], ["1", "3", "4"])  # window edges
+        self.assertIn("&lt;Tag&gt; &amp; Co", rows[1])  # newest entries, escaped
+        self.assertNotIn("<Tag>", rows[1])
+        self.assertIn("entry.html", rows[0])  # the day window lists its entry
+        bulk = build.changes({"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY + 1)]})
+        body = build.digest_body(bulk, spec, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY + 1:,})", body)  # one line
+        self.assertNotIn("Evals</a>", body)
+        two = {"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY)], "tests": [mk("t1", "2026-12-17")]}
+        body = build.digest_body(build.changes(two), {**spec, "tests": {"title": "Tests"}}, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY:,}, Tests 1)", body)  # no change dropped
 
     def test_built_site(self):
         import build
