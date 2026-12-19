@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv paper is publicly available and authored by the researchers themselves, providing an explicit 7-category hierarchy of 29 sub-categories for evaluating LLM alignment and trustworthiness, which serves as a risk/failure mode taxonomy for AI safety researchers.",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "trustworthy-llms-a-survey-and-guideline-for-evaluating-large-language-models-ali",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2308.05374",
+    "Source": "https://airisk.mit.edu/risks#Liu2024"
+  },
+  "name": "Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}

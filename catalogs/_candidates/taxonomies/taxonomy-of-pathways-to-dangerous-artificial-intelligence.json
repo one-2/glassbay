@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv paper is publicly available, making it usable; it explicitly aims to systematically classify pathways to malevolent AI, making it useful; it is the author's own original work; and it is an arXiv paper by its author, making it credible.",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "taxonomy-of-pathways-to-dangerous-artificial-intelligence",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/1511.03246",
+    "Source": "https://airisk.mit.edu/risks#Yampolskiy2016"
+  },
+  "name": "Taxonomy of Pathways to Dangerous Artificial Intelligence",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}
