@@ -118,7 +118,8 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates", "provider"}
+        self.assertIn("provider", SPEC["catalogs"]["modelcards"]["filters"])
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -634,6 +635,7 @@ class SiteCatalogues(unittest.TestCase):
                     self.assertIn(f'href="{cat}"', footer, page)
                 for cat_page in build.PAGE_OF.values():
                     self.assertNotIn(f'href="{cat_page}"', footer, page)
+                self.assertNotIn("modelorganismzoo", footer, page)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -859,7 +861,7 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("{{", full)
 
     def test_category_pages_and_edge_inputs(self):
-        """GB 243: 4 category landing pages handle empty, zero-count, malformed and special-token inputs."""
+        """GB 243, GB 311: 4 category summary pages match the Safety map layout and handle empty, zero-count, malformed and special-token inputs."""
         import build
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -867,22 +869,39 @@ class SharedHeader(unittest.TestCase):
             for slug, (title, _, items) in build.CATEGORY_PAGES.items():
                 text = (out / slug).read_text()
                 self.assertIn(f"<h1>{title}</h1>", text)
+                self.assertIn('<p id="status">', text)
+                self.assertIn('class="map-group"', text)
+                self.assertIn('class="map-cards"', text)
+                self.assertIn('<article class="entry full">', text)
+                if sum(1 for c, *_ in items if c is not None) > 1:
+                    self.assertIn('class="table-wrap"', text)
+                    self.assertIn('<table class="grid">', text)
                 self.assertNotIn("{{", text)
                 self.assertIn(slug, (out / "sitemap.xml").read_text())
                 for _, page, label, _ in items:
                     self.assertIn(f'href="{page}">{label}</a>', text)
-        # Empty input, zero count, and special tokens / malformed items
+        # Empty input, zero count, malformed/unclosed input, and special tokens
         self.assertIn("No pages in this category.", build.category_body("testbeds.html", {}))
         zero = build.category_body("testbeds.html", {"evals": [], "environments": [{"id": "a"}], "modelorgs": []})
-        self.assertIn("<span>0 entries</span>", zero)
-        self.assertIn("<span>1 entry</span>", zero)
+        self.assertIn("0 checked", zero)
+        self.assertIn("1 checked", zero)
+        self.assertIn('<td class="num">0%</td>', zero)
+        self.assertIn('<td class="num">100%</td>', zero)
         self.assertNotIn("unchecked", zero)
+        self.assertNotIn("<details>", zero)
+        malformed = build.category_body("testbeds.html", {"evals": [{"id": "a", "kind": None}, {"id": "b", "kind": "x<y>"}], "environments": []})
+        self.assertIn("x&lt;y&gt;", malformed)
+        self.assertNotIn("x<y>", malformed)
+        for tag in ("article", "details", "tr"):
+            self.assertEqual(malformed.count(f"<{tag}"), malformed.count(f"</{tag}>"))
         with mock.patch.dict(build.CATEGORY_PAGES, {"testbeds.html": ("T & <x>", "D {{y}} <|im_end|>", (("evals", "evals.html", "E <b>", "S <|im_end|> {{z}}"),))}):
-            rendered = build.category_page("testbeds.html", {"evals": []}, None)
+            rendered = build.category_page("testbeds.html", {"evals": [{"kind": "k<|im_end|><b>"}]}, None)
             self.assertIn("T &amp; &lt;x&gt;", rendered)
             self.assertIn("&lt;|im_end|&gt;", rendered)
+            self.assertIn("k&lt;|im_end|&gt;&lt;b&gt;", rendered)
             self.assertNotIn("<x>", rendered)
             self.assertNotIn("<b>", rendered)
+            self.assertNotIn("<|im_end|>", rendered)
 
     def test_hub_page_and_slash_shortcut(self):
         """GB 218: the hub is in the Meta-analysis menu (GB 219), counts come from entries, '/' focuses the search box."""
@@ -950,6 +969,24 @@ class SharedHeader(unittest.TestCase):
         self.assertIn('header nav .menu-list a', index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
 
+    def test_home_polish_gb309(self):
+        import build
+        index = (ROOT / "index.html").read_text()
+        hero = index.split('<section class="hero wrap"', 1)[1].split("</section>", 1)[0]
+        catalogues = index.split('<section id="catalogues"', 1)[1].split("</section>", 1)[0]
+        self.assertNotIn("whats-new", hero)
+        self.assertIn('href="about.html#whats-new"', catalogues)
+        zoo = "https://github.com/williamcodes/model-organism-zoo"
+        modelorg_item = catalogues.split('href="modelorgs.html"', 1)[1].split("</li>", 1)[0]
+        self.assertIn(zoo, modelorg_item)
+        self.assertNotIn("modelorganismzoo", (ROOT / "footer.html").read_text())
+        self.assertIn(zoo, build.catalog_page("modelorgs.html"))
+        self.assertNotIn(zoo, build.catalog_page("evals.html"))
+        self.assertNotIn("{{", build.catalog_page("evals.html"))
+        css = (ROOT / "style.css").read_text()
+        self.assertIn("grid-template-rows: subgrid", css)
+        self.assertIn(".home #catalogues li > div > a", css)
+
     def test_pages_have_skip_link_canonical_and_og(self):
         import build
         site = ROOT / "_site"
@@ -971,6 +1008,28 @@ class SharedHeader(unittest.TestCase):
     def test_no_height_override_by_page_class(self):
         css = (ROOT / "style.css").read_text()
         self.assertNotIn("body:not(.home) > .top > header", css)
+
+    def test_theme_toggle_in_header_and_css(self):
+        """GB 310: top-right theme toggle respects prefers-color-scheme, saves choice, handles edge inputs."""
+        import shutil, subprocess
+        import build
+        header = (ROOT / "header.html").read_text()
+        css = (ROOT / "style.css").read_text()
+        self.assertEqual(header.count('id="theme-toggle"'), 1)
+        self.assertEqual(header.count("<button"), header.count("</button>"))
+        self.assertEqual(header.count("<svg"), header.count("</svg>"))
+        self.assertIn("prefers-color-scheme", header)
+        self.assertIn("localStorage", header)
+        self.assertIn(':root[data-theme="light"]', css)
+        self.assertIn(':root[data-theme="dark"]', css)
+        self.assertIn("light-dark(", css)
+        self.assertIn(".theme-btn", css)
+        none = build.render_header({c: [] for c in build.PAGE_OF})
+        self.assertEqual(none.count('id="theme-toggle"'), 1)
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/theme_check.js")], check=True, cwd=ROOT)
 
 
 if __name__ == "__main__":

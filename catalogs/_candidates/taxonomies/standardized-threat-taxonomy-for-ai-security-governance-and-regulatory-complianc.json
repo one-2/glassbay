@@ -1,0 +1,18 @@
+{
+  "added": "2026-12-18",
+  "behavior": "The arXiv preprint is publicly available (usable), explicitly lists nine domains and 53 sub-threats for AI risks and attacks (useful), is authored by Hernan Huwyler and is not a mirror of a listed entry (original), and is backed by an arXiv paper by the author (credible).",
+  "catalog": "taxonomies",
+  "details": {},
+  "id": "standardized-threat-taxonomy-for-ai-security-governance-and-regulatory-complianc",
+  "license": null,
+  "limitation": "Not checked by a person. Passed the automatic gate on 2026-12-18 (judges: nvidia/Qwen3.6-35B-A3B-NVFP4).",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2511.21901",
+    "Source": "https://airisk.mit.edu/risks#Huwyler2025"
+  },
+  "name": "Standardized Threat Taxonomy for AI Security, Governance, and Regulatory Compliance",
+  "tags": [
+    "mit-ai-risk-repository"
+  ],
+  "tier": "candidate"
+}
