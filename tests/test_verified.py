@@ -120,6 +120,8 @@ class Page(unittest.TestCase):
         self.assertIn(".get('unverified') === '1'", js)  # an unknown or missing value falls back to verified only
         self.assertIn("No verified results.", js)  # zero verified rows
         self.assertNotIn("innerHTML", js)
+        self.assertIn("{ id: 'verified', name: 'Verified'", (ROOT / "results-viewer.js").read_text())  # table view and entry viewer
+        self.assertIn("['verified', r => r.verified && r.verified.date]", (ROOT / "export.js").read_text())  # CSV and JSON export
 
 
 if __name__ == "__main__":
