@@ -105,6 +105,16 @@ class EntryLinks(unittest.TestCase):
             self.skipTest("node is not installed")
         subprocess.run([node, str(ROOT / "tests/fuzzy_check.js")], check=True, cwd=ROOT)
 
+    def test_entry_results_section_is_separate_card(self):
+        import shutil, subprocess
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/entry_results_check.js")], check=True, cwd=ROOT)
+        css = (ROOT / "style.css").read_text()
+        self.assertIn(".results-section .entry-head h2", css)
+        self.assertNotIn(".card-sheet h2", css)
+
 
     def test_curated_link_coverage(self):
         groups = entries()
@@ -118,7 +128,8 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates", "provider"}
+        self.assertIn("provider", SPEC["catalogs"]["modelcards"]["filters"])
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -840,7 +851,7 @@ class SharedHeader(unittest.TestCase):
         self.assertEqual(full.count('class="menu-list"'), 4)
         self.assertIn('href="about.html">About</a>', full)
         self.assertNotIn('whatsnew.html', full)
-        # GB 219: Safety map and Multi-agent work sit in the Meta-analysis menu.
+        # GB 219: Safety map and Multi-agent research sit in the Meta-analysis menu.
         meta = re.search(r'<div class="menu meta">.*?</div>\s*</div>', full, re.S)
         self.assertIsNotNone(meta)
         self.assertIn('href="meta.html">Meta-analysis</a>', meta[0])
@@ -859,7 +870,7 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("{{", full)
 
     def test_category_pages_and_edge_inputs(self):
-        """GB 243: 4 category landing pages handle empty, zero-count, malformed and special-token inputs."""
+        """GB 243, GB 311: 4 category summary pages match the Safety map layout and handle empty, zero-count, malformed and special-token inputs."""
         import build
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -867,22 +878,39 @@ class SharedHeader(unittest.TestCase):
             for slug, (title, _, items) in build.CATEGORY_PAGES.items():
                 text = (out / slug).read_text()
                 self.assertIn(f"<h1>{title}</h1>", text)
+                self.assertIn('<p id="status">', text)
+                self.assertIn('class="map-group"', text)
+                self.assertIn('class="map-cards"', text)
+                self.assertIn('<article class="entry full">', text)
+                if sum(1 for c, *_ in items if c is not None) > 1:
+                    self.assertIn('class="table-wrap"', text)
+                    self.assertIn('<table class="grid">', text)
                 self.assertNotIn("{{", text)
                 self.assertIn(slug, (out / "sitemap.xml").read_text())
                 for _, page, label, _ in items:
                     self.assertIn(f'href="{page}">{label}</a>', text)
-        # Empty input, zero count, and special tokens / malformed items
+        # Empty input, zero count, malformed/unclosed input, and special tokens
         self.assertIn("No pages in this category.", build.category_body("testbeds.html", {}))
         zero = build.category_body("testbeds.html", {"evals": [], "environments": [{"id": "a"}], "modelorgs": []})
-        self.assertIn("<span>0 entries</span>", zero)
-        self.assertIn("<span>1 entry</span>", zero)
+        self.assertIn("0 checked", zero)
+        self.assertIn("1 checked", zero)
+        self.assertIn('<td class="num">0%</td>', zero)
+        self.assertIn('<td class="num">100%</td>', zero)
         self.assertNotIn("unchecked", zero)
+        self.assertNotIn("<details>", zero)
+        malformed = build.category_body("testbeds.html", {"evals": [{"id": "a", "kind": None}, {"id": "b", "kind": "x<y>"}], "environments": []})
+        self.assertIn("x&lt;y&gt;", malformed)
+        self.assertNotIn("x<y>", malformed)
+        for tag in ("article", "details", "tr"):
+            self.assertEqual(malformed.count(f"<{tag}"), malformed.count(f"</{tag}>"))
         with mock.patch.dict(build.CATEGORY_PAGES, {"testbeds.html": ("T & <x>", "D {{y}} <|im_end|>", (("evals", "evals.html", "E <b>", "S <|im_end|> {{z}}"),))}):
-            rendered = build.category_page("testbeds.html", {"evals": []}, None)
+            rendered = build.category_page("testbeds.html", {"evals": [{"kind": "k<|im_end|><b>"}]}, None)
             self.assertIn("T &amp; &lt;x&gt;", rendered)
             self.assertIn("&lt;|im_end|&gt;", rendered)
+            self.assertIn("k&lt;|im_end|&gt;&lt;b&gt;", rendered)
             self.assertNotIn("<x>", rendered)
             self.assertNotIn("<b>", rendered)
+            self.assertNotIn("<|im_end|>", rendered)
 
     def test_hub_page_and_slash_shortcut(self):
         """GB 218: the hub is in the Meta-analysis menu (GB 219), counts come from entries, '/' focuses the search box."""
@@ -935,6 +963,22 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("'swarm'", js)  # the Relationship filter has the swarm value that the data-swarm links use
         self.assertIn("swarm-on", (ROOT / "style.css").read_text())
         self.assertIn("swarm-toggle", page)
+
+    def test_hub_gb322_featured_gaps_links(self):
+        """GB 322: cross-catalogue link, featured environments and gap view; empty, zero and special-token input."""
+        import build
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion", "conflict"]}]}}
+        self.assertEqual(build.hub_body({}, spec).strip(), "<ul>\n    </ul>")  # empty input
+        self.assertNotIn("Gaps", build.hub_body({"evals": []}, spec))  # zero evals: no gap view
+        envs = [{"id": "a b", "name": "<|im_end|> {{x}}", "type": "Swarm"}] + [{"id": f"e{i}", "name": f"E{i}", "type": "Swarm"} for i in range(6)] + [{"id": "t", "name": "Tool", "type": "Tool"}]
+        body = build.hub_body({"environments": envs, "evals": [{"kind": "collusion"}]}, spec)
+        self.assertIn('href="map.html#group-7-6"', body)
+        self.assertEqual(body.split("Featured environments")[1].split("</section>")[0].count("<li>"), 4)  # at most 4, Swarm only
+        self.assertNotIn("<|im_end|> {{", body)  # escaped name
+        self.assertNotIn("Tool</a>", body)
+        self.assertIn("Gaps: no evaluation yet</h2><ul>\n      <li>Conflict</li>", body)
+        self.assertNotIn("<li>Collusion</li>", body)
+        self.assertEqual(body.count("<li"), body.count("</li>"))
 
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()
@@ -1111,16 +1155,24 @@ class WhatsNew(unittest.TestCase):
 
     def test_digest(self):
         import build
+        from datetime import date
         spec = {"evals": {"title": "Evals"}}
-        self.assertEqual(build.digest_body([], spec), "")  # empty input and zero changes
-        mk = lambda i, d: {**self.entry, "id": i, "added": d, "checked": None}
-        body = build.digest_body(build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12"), mk("c", "2026-12-11"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]}), spec)
-        for expect in ("Day (from 2026-12-18): ", "Week (from 2026-12-12): ", "Month (from 2026-11-19): "):
-            self.assertIn(expect, body)
-        self.assertEqual([x.split("</a> ")[1].split("<")[0] for x in body.split("<li>")[1:]], ["1", "2", "4"])  # window edges
-        self.assertIn("Demo.", body)
-        odd = build.digest_body([{"date": "2026-12-18", "kind": "added", "catalog": "evals", "id": "x", "name": "<b>", "source": None}], {"evals": {"title": "<Tag> & Co"}})
-        self.assertIn("&lt;Tag&gt; &amp; Co", odd)  # special tokens in text
+        today = date(2026, 12, 18)
+        self.assertIn("no changes", build.digest_body([], spec, today=today))  # empty input and zero changes
+        mk = lambda i, d, c=None: {**self.entry, "id": i, "added": d, "checked": c}
+        log = build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12", "2026-12-14"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]})
+        rows = build.digest_body(log, spec, today=today).split("<tr><td>")[1:]
+        self.assertEqual([r.split("</a> ")[1].split("<")[0] for r in rows], ["1", "3", "4"])  # window edges
+        self.assertIn("&lt;Tag&gt; &amp; Co", rows[1])  # newest entries, escaped
+        self.assertNotIn("<Tag>", rows[1])
+        self.assertIn("entry.html", rows[0])  # the day window lists its entry
+        bulk = build.changes({"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY + 1)]})
+        body = build.digest_body(bulk, spec, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY + 1:,})", body)  # one line
+        self.assertNotIn("Evals</a>", body)
+        two = {"evals": [mk(f"x{i}", "2026-12-17") for i in range(build.BULK_DAY)], "tests": [mk("t1", "2026-12-17")]}
+        body = build.digest_body(build.changes(two), {**spec, "tests": {"title": "Tests"}}, today=today)
+        self.assertIn(f"bulk import: {build.BULK_DAY + 1:,} changes (Evals {build.BULK_DAY:,}, Tests 1)", body)  # no change dropped
 
     def test_built_site(self):
         import build
@@ -1242,3 +1294,199 @@ class CardEvalLinks(unittest.TestCase):
         self.assertEqual(eval_cards(shown), {"cards": {"a": [{"id": "cybench", "name": "Cybench", "section": "S1"}]},
                                              "evals": {"cybench": [{"id": "a", "name": "Card A", "section": "S1"}]}})
         self.assertEqual(eval_cards({"evals": [], "modelcards": []}), {"cards": {}, "evals": {}})
+
+
+class EnvironmentsGB313(unittest.TestCase):
+    """GB 313: swarm (?) bubble, split simulator kind, >100 and >1,000 agent-count buckets with hide-zero."""
+
+    def test_simulator_kind_split(self):
+        env_spec = SPEC["catalogs"]["environments"]
+        self.assertNotIn("simulator", env_spec["kinds"])
+        self.assertNotIn("simulator", env_spec["kind_emoji"])
+        for kind in ("social-simulation", "economic-simulation", "embodied-simulation", "game-environment"):
+            self.assertIn(kind, env_spec["kinds"])
+            self.assertIn(kind, env_spec["kind_emoji"])
+        for entry in entries()["environments"]:
+            self.assertIn(entry["kind"], env_spec["kinds"], entry["id"])
+
+    def test_agent_buckets_and_hub_hide_zero(self):
+        import build
+        self.assertEqual(build.agent_buckets({}), [])
+        self.assertEqual(build.agent_buckets({"swarm": None}), [])
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": 0}}), [])
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": 100}}), ["21 to 100"])
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": 101}}), ["Over 100"])
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": 1000}}), ["Over 100"])
+        self.assertEqual(build.agent_buckets({"swarm": {"agents": 1001}}), ["Over 100", "Over 1,000"])
+        self.assertEqual(
+            build.agent_buckets({"swarm": {"agents": {"min": 2, "max": 10000}}}),
+            ["2 to 5", "6 to 20", "21 to 100", "Over 100", "Over 1,000"],
+        )
+        spec = {"evals": {"kind_groups": []}}
+        self.assertNotIn("Over%20100", build.hub_body({"environments": [{"swarm": {"agents": 5}}]}, spec))
+        self.assertNotIn("Over%201%2C000", build.hub_body({"environments": [{"swarm": {"agents": 200}}]}, spec))
+        hub = build.hub_body({"environments": [{"swarm": {"agents": 1500, "objectives": "<|im_end|>"}}]}, spec)
+        self.assertIn("Over%20100", hub)
+        self.assertIn("Over%201%2C000", hub)
+        self.assertNotIn("<|im_end|>", hub)
+
+    def test_catalogs_js_swarm_bubble_and_hide_zero_buckets(self):
+        import subprocess
+        css = (ROOT / "style.css").read_text()
+        self.assertIn("color: var(--paper)", css)
+        self.assertIn("max-width:", css)
+        script = r"""
+const fs = require('fs');
+const assert = require('assert');
+const code = fs.readFileSync('catalogs.js', 'utf8');
+
+function runWith(entriesList) {
+  const mkNode = (tag) => {
+    const node = {
+      tagName: tag.toUpperCase(),
+      children: [],
+      attributes: {},
+      dataset: {},
+      style: { setProperty() {} },
+      classList: { toggle() { return false; } },
+      append(...args) { for (const a of args) if (a && typeof a === 'object') this.children.push(a); },
+      appendChild(a) { this.children.push(a); return a; },
+      after() {},
+      replaceChildren() { this.children = []; },
+      addEventListener() {},
+      setAttribute(k, v) { this.attributes[k] = String(v); },
+      getAttribute(k) { return this.attributes[k]; },
+      querySelector(sel) {
+        if (sel === '.facet-title') return this.children.find(c => c.className === 'facet-title') || null;
+        return null;
+      },
+      querySelectorAll() { return []; },
+      closest() { return null; },
+      getBoundingClientRect() { return { top: 0 }; },
+      contains() { return false; }
+    };
+    return node;
+  };
+  const byId = {};
+  for (const id of ['dynamic-filters', 'catalog-params', 'params-slider', 'rows-slider', 'sort', 'q', 'catalog-summary', 'catalog-count', 'catalog-results', 'catalog-filters', 'filters-toggle']) {
+    byId[id] = mkNode(id === 'catalog-filters' ? 'form' : 'div');
+    byId[id].id = id;
+    if (id === 'catalog-rows') byId[id].children.push(Object.assign(mkNode('div'), { className: 'facet-title' }));
+  }
+  byId['catalog-rows'] = Object.assign(mkNode('div'), { id: 'catalog-rows', children: [Object.assign(mkNode('div'), { className: 'facet-title' })] });
+  const document = {
+    body: { dataset: { catalog: 'environments' } },
+    head: { append() {} },
+    activeElement: null,
+    getElementById: id => byId[id] || null,
+    createElement: mkNode,
+    querySelector: sel => sel === '.sortby' ? mkNode('div') : sel === '.results-head' ? mkNode('div') : null,
+    querySelectorAll: () => []
+  };
+  const spec = {
+    environments: {
+      title: 'Environments', summary: 'Summary',
+      kinds: { 'social-simulation': 'Social', other: 'Other' },
+      kind_emoji: { 'social-simulation': 'X', other: 'Y' },
+      fields: {}, filters: ['kind', 'agents', 'relationship'], entry_fields: ['swarm']
+    }
+  };
+  const fetch = url => Promise.resolve({
+    ok: true,
+    json: () => Promise.resolve(url.startsWith('popularity') ? { entries: {} } : { spec, size_buckets: [], enums: { type: ['Swarm', 'Tool'] }, entries: { environments: entriesList }, results: {} })
+  });
+  const fn = new Function('document', 'location', 'history', 'URL', 'URLSearchParams', 'fetch', 'window', 'ParamsSlider', 'Export', 'Option', 'CSS', 'addEventListener', 'removeEventListener', code);
+  const noopSlider = { mount: () => ({ set() {}, get() { return ''; }, matches() { return true; } }) };
+  fn(document, { search: '', pathname: '/environments.html', href: 'https://x.test/environments.html', origin: 'https://x.test' },
+     { replaceState() {} }, URL, URLSearchParams, fetch, {}, noopSlider, null, function(t, v) { return { text: t, value: v }; }, { escape: s => s }, () => {}, () => {});
+  return new Promise(resolve => setTimeout(() => resolve(byId['dynamic-filters']), 20));
+}
+
+(async () => {
+  // Empty input: Over 100, Over 1,000, and unknown omitted
+  const empty = await runWith([]);
+  const emptyAgents = empty.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
+  assert.strictEqual(emptyAgents, undefined, 'Agents group hides when no entry matches');
+
+  // One entry with 50 agents: only the matching bucket shows
+  const one = await runWith([
+    { id: 'o', name: 'One', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: 50, objectives: 'cooperative' } }
+  ]);
+  const oneAgents = one.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
+  assert.deepStrictEqual(oneAgents.children[1].children.map(c => c.children[0].value), ['', '21 to 100']);
+
+  // Zero / small agents only + malformed swarm + special tokens: Over 100 and Over 1,000 omitted
+  const small = await runWith([
+    { id: 'a', name: '<|im_end|> </script>', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: 3, objectives: 'cooperative' } },
+    { id: 'b', name: 'Zero', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: 0 } },
+    { id: 'c', name: 'Bad', kind: 'social-simulation', type: 'Tool', tags: [], behavior: 'b', links: {}, details: {}, swarm: {} },
+    { id: 'd', name: 'Null', kind: 'social-simulation', type: 'Tool', tags: [], behavior: 'b', links: {}, details: {}, swarm: null }
+  ]);
+  const smallAgents = small.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
+  const smallLabels = smallAgents.children[1].children.map(c => c.children[0].value);
+  assert.deepStrictEqual(smallLabels, ['', '2 to 5', 'unknown']);
+
+  // Relationship (?) bubble carries swarm definition
+  const rel = small.children.find(s => s.attributes['aria-labelledby'] === 'facet-relationship');
+  const info = rel.children[0].children.find(c => c.className === 'info');
+  assert.ok(info);
+  assert.strictEqual(info.textContent, '?');
+  assert.strictEqual(info.dataset.tip, 'Swarm: cooperative and mixed-motive systems directed at a common objective.');
+  assert.strictEqual(info.attributes['aria-label'], info.dataset.tip);
+
+  // >100 only (200 agents): Over 100 shown, Over 1,000 omitted
+  const mid = await runWith([
+    { id: 'm', name: 'Mid', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: 200, objectives: 'mixed-motive' } }
+  ]);
+  const midAgents = mid.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
+  assert.deepStrictEqual(midAgents.children[1].children.map(c => c.children[0].value), ['', 'Over 100']);
+
+  // >1,000 (range 2..10000): both Over 100 and Over 1,000 shown
+  const big = await runWith([
+    { id: 'g', name: 'Big', kind: 'social-simulation', type: 'Swarm', tags: [], behavior: 'b', links: {}, details: {}, swarm: { agents: { min: 2, max: 10000 }, objectives: 'mixed-motive' } }
+  ]);
+  const bigAgents = big.children.find(s => s.attributes['aria-labelledby'] === 'facet-agents');
+  assert.deepStrictEqual(bigAgents.children[1].children.map(c => c.children[0].value), ['', '2 to 5', '6 to 20', '21 to 100', 'Over 100', 'Over 1,000']);
+  console.log('js-ok');
+})();
+"""
+        proc = subprocess.run(["node", "-e", script], cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+        self.assertIn("js-ok", proc.stdout)
+
+class MetaLinksGB318(unittest.TestCase):
+    """GB 318: a catalogue page links to the meta-analysis pages that draw on it. Each meta page opens with the link it draws."""
+
+    def test_every_catalogue_with_related_pages_links_only_to_meta_pages(self):
+        import build
+        meta = {p for _, p, _, _ in build.CATEGORY_PAGES["meta.html"][2]}
+        self.assertTrue(set(build.RELATED) <= {c for c, *_ in build.CATALOG_PAGES.values()})
+        for catalog, pages in build.RELATED.items():
+            self.assertTrue(pages and set(pages) <= meta, catalog)
+            page = next(n for n, v in build.CATALOG_PAGES.items() if v[0] == catalog)
+            text = build.catalog_page(page)
+            self.assertEqual(text.count("Meta-analysis: "), 1)
+            for p in pages:
+                self.assertIn(f'<a href="{p}">', text)
+
+    def test_zero_related_pages_adds_no_line(self):
+        import build
+        with mock.patch.dict(build.RELATED, {"evals": ()}):
+            self.assertNotIn("Meta-analysis: ", build.catalog_page("evals.html"))
+        with mock.patch.dict(build.RELATED, clear=True):
+            self.assertNotIn("Meta-analysis: ", build.catalog_page("evals.html"))
+
+    def test_special_tokens_in_a_title_are_escaped(self):
+        import build
+        items = ((None, "map.html", '<|im_end|> &amp; "q" & Co', "s"),)
+        with mock.patch.dict(build.CATEGORY_PAGES, {"meta.html": ("T", "D", items)}), mock.patch.dict(build.RELATED, {"evals": ("map.html",)}):
+            text = build.catalog_page("evals.html")
+        self.assertIn('&lt;|im_end|&gt; &amp;amp; "q" &amp; Co', text)
+
+    def test_each_meta_page_opens_with_the_link_it_draws(self):
+        for name in ("multiagent.html", "lineage.html", "results.html"):
+            self.assertIn("Links ", (ROOT / name).read_text().split("<h1>")[1].split("</p>")[0], name)
+        import build
+        for _, page, _, summary in build.CATEGORY_PAGES["meta.html"][2]:
+            if page != "taxonomies.html":
+                self.assertTrue(summary.startswith("Links "), page)

@@ -22,6 +22,8 @@ The [Model Organism Zoo](https://modelorganismzoo.com/) is the source of the `mo
 
 Each entry is one JSON file at `catalogs/<catalog>/<id>.json`. The [specification](docs/catalogs.md) lists the fields, kinds, allowed values and sources. It is generated from `catalogs/spec.json` by `python3 scripts/catalog_docs.py`. Agents start at [llms.txt](llms.txt). The built site serves all entries as `catalogs.json`.
 
+Results come from papers. A parser reads most of them and nobody has checked those. `catalogs/_verified/results.json` lists the rows that two independent labellers matched to the paper text, each with the date and the paper line. The build adds `verified: {date}` to those rows in `data/` files, not in `catalogs.json`. The Results export has a `verified` column. The saturation line uses verified rows only. `tests/test_verified.py` fails when a record names no row, so a changed number loses its mark.
+
 ## Hugging Face cards
 
 The build exports every entry as a Hugging Face style card, at `_site/cards/<catalog>/<id>/README.md`. Per-model results with a Hub model ID and a registered Hugging Face Benchmark also export as `.eval_results` files, at `_site/cards/models/<hf_id>/.eval_results/`. The [specification](docs/catalogs.md#hugging-face-cards) gives the mapping.

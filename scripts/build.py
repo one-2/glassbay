@@ -13,6 +13,7 @@ from urllib.parse import quote
 from xml.sax.saxutils import escape
 
 import agent_index
+import eval_datasets
 import hf_cards
 import labs
 import lineage
@@ -20,6 +21,7 @@ from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
 from results_norm import normalise
 import results_export
+from verified import mark as mark_verified
 from safety_map import build_map
 
 # Shown only when JavaScript is off. Every page loads its data with JavaScript.
@@ -27,7 +29,7 @@ NOSCRIPT = (
     '\n    <noscript><p class="note">This page needs JavaScript. Without it, read the raw data: '
     '<a href="catalogs.json">catalogs.json</a> or the <a href="https://github.com/one-2/glassbay/tree/main/catalogs">source files on GitHub</a>.</p></noscript>'
 )
-PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "search.js", "fuzzy.js", "params-slider.js",
+PAGES = ("index.html", "entry.html", "results.html", "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "map.js", "catalogs.js", "export.js", "results-viewer.js", "search.js", "fuzzy.js", "params-slider.js",
          "style.css", "llms.txt", "popularity.json", "community.js", "community-mock.json")
 # Catalogue key to the page that lists it. A catalogue with 0 entries has no link in the top bar.
 PAGE_OF = {"evals": "evals.html", "guardrails": "guardrails.html", "interp": "interp.html", "incidents": "datasets.html", "environments": "environments.html",
@@ -74,17 +76,21 @@ CATEGORY_PAGES = {
     ),
     "meta.html": (
         "Meta-analysis",
-        "Cross-catalogue views, multi-agent hubs, risk taxonomies and threat models.",
+        "Pages that link entries of one catalogue to another: risks, multi-agent work, labs, evaluation lineage and results.",
         (
-            (None, "map.html", "Safety map", "Risk categories from the MIT AI Risk Repository, each with its linked entries."),
-            (None, "multiagent.html", "Multi-agent work", "Environments, datasets, evaluations and model organisms that involve several AI agents."),
-            (None, "labs.html", "Labs", "Per lab: its model cards, models, reported evaluations and safety framework."),
-            (None, "lineage.html", "Eval lineage (demo)", "Which evaluations translate, extend or replace another, read from the entry text."),
+            (None, "map.html", "Safety map", "Links each risk category of the MIT AI Risk Repository to the evaluations, guardrails, mitigations, datasets and taxonomies that address it."),
+            (None, "multiagent.html", "Multi-agent research", "Links the environments, datasets, evaluations and model organisms that involve several AI agents."),
+            (None, "labs.html", "Labs", "Links each lab to its model cards, models, reported evaluations and safety framework."),
+            (None, "lineage.html", "Eval lineage (demo)", "Links each evaluation to the evaluation it translates, extends or replaces, read from the entry text."),
+            (None, "eval-datasets.html", "Eval datasets and licences (demo)", "Links each evaluation to the dataset it uses, with the licence of the entry."),
             ("taxonomies", "taxonomies.html", "Taxonomies", CATALOG_PAGES["taxonomies.html"][2]),
-            (None, "results.html", "Results", "Every per-model result as one file: CSV, JSON or Parquet, with what it contains and how reliable it is."),
+            (None, "results.html", "Results", "Links every per-model result to its entry and paper, as one file: CSV, JSON or Parquet, with a verified column."),
         ),
     ),
 }
+# GB 318: the meta-analysis pages that draw on each catalogue. A catalogue page links to them.
+RELATED = {"evals": ("map.html", "lineage.html", "results.html", "multiagent.html"), "guardrails": ("map.html",), "interp": ("map.html",), "incidents": ("map.html", "multiagent.html"),
+           "environments": ("multiagent.html",), "mitigations": ("map.html",), "taxonomies": ("map.html",), "modelcards": ("labs.html", "results.html"), "modelorgs": ("map.html", "multiagent.html")}
 SITE = "https://www.stelliott.online/glassbay/"  # Canonical host. llms.txt and local_server.py use the same one.
 HF_REPO = re.compile(r"https://huggingface\.co/(?!collections/|datasets/|spaces/)([^/]+/[^/#?]+)")
 
@@ -150,17 +156,26 @@ def latest(log, catalog):
     return own[:LATEST], max(len(own) - LATEST, 0)
 
 
-def digest_body(log, spec_of, heading="h3"):
-    """GB 287 demo: counts of changes in the last 1, 7 and 30 days, per catalogue. The window ends on the newest change date, so the build is repeatable."""
-    if not log:
-        return ""
-    end = date.fromisoformat(log[0]["date"])
-    html = f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates, not reviewed. Windows end on the newest date, {end}.</p>\n    <ul>\n'
-    for label, days in (("Day", 1), ("Week", 7), ("Month", 30)):
-        start = (end - timedelta(days=days - 1)).isoformat()
-        by = Counter(c["catalog"] for c in log if c["date"] >= start)
-        html += f"      <li>{label} (from {start}): " + (", ".join(f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()) or "no changes") + "</li>\n"
-    return html + "    </ul>\n"
+def digest_body(log, spec_of, heading="h3", today=None):
+    """GB 287 demo: changes in the last 1, 7 and 30 days up to the build date. A day over BULK_DAY changes is one bulk line. Up to 5 newest entries per window."""
+    today = today or date.today()
+    days = Counter(c["date"] for c in log)
+    rows = ""
+    for label, n in (("Day", 1), ("Week", 7), ("Month", 30)):
+        start = (today - timedelta(days=n - 1)).isoformat()
+        win = [c for c in log if start <= c["date"] <= today.isoformat()]
+        bulk = [c for c in win if days[c["date"]] > BULK_DAY]
+        rest = [c for c in win if days[c["date"]] <= BULK_DAY]
+        by = Counter(c["catalog"] for c in rest)
+        counts = [f'<a href="{PAGE_OF[c]}?sort=added&amp;tier=all">{escape(spec_of[c]["title"])}</a> {k:,}' for c, k in by.most_common()]
+        if bulk:
+            top = ", ".join(escape(spec_of[c]["title"]) + f" {k:,}" for c, k in Counter(c["catalog"] for c in bulk).most_common(3))
+            counts.append(f"bulk import: {len(bulk):,} changes ({top})")
+        checked = rest[:5]  # newest first; checked dates mostly equal added dates, so this lists added and checked
+        names = ", ".join(f'<a href="entry.html?c={c["catalog"]}&amp;id={escape(c["id"])}">{escape(c["name"])}</a>' for c in checked)
+        rows += f'        <tr><td>{label} (from {start})</td><td>{", ".join(counts) or "no changes"}</td><td>{names or "none"}</td></tr>\n'
+    return (f'    <{heading}>Digest (demo)</{heading}>\n    <p class="results-warning">Demo. Counts of entry added and checked dates up to the build date, {today}. Not reviewed.</p>\n'
+            '    <div class="table-wrap">\n      <table class="grid">\n        <thead><tr><th>Window</th><th>Changes</th><th>Newest entries (up to 5)</th></tr></thead>\n      <tbody>\n' + rows + "      </tbody>\n      </table>\n    </div>\n")
 
 
 def whatsnew_body(shown, spec_of, heading="h3"):
@@ -185,23 +200,29 @@ def whatsnew_body(shown, spec_of, heading="h3"):
 
 
 def category_body(name, shown, unchecked=None):
-    """Subpage list for one category landing page: title, summary and entry count."""
+    """Subpage summary table and list for one category landing page (GB 243, GB 311)."""
     unchecked = unchecked or {}
-    _, _, items = CATEGORY_PAGES[name]
-    rows = []
-    for catalog, page, title, summary in items:
-        if catalog is not None and catalog not in shown:
-            continue
-        if catalog is None:
-            meta = ""
-        else:
-            n = len(shown.get(catalog, []))
-            u = len(unchecked.get(catalog, []))
-            meta = f"<span>{n:,} {'entry' if n == 1 else 'entries'}" + (f" + {u:,} unchecked" if u else "") + "</span>"
-        rows.append(f'      <li><div><a href="{escape(page)}">{escape(title)}</a><div class="map-why">{escape(summary)}</div></div>{meta}</li>\n')
-    if not rows:
+    visible = [(c, p, t, s) for c, p, t, s in CATEGORY_PAGES[name][2] if c is None or c in shown]
+    if not visible:
         return "    <p>No pages in this category.</p>\n"
-    return "    <section>\n      <ul>\n" + "".join(rows) + "      </ul>\n    </section>\n"
+    cats = [c for c, *_ in visible if c is not None]
+    all_cats = len(cats) == len(visible)
+    tot_n = sum(len(shown[c]) for c in cats)
+    tot_u = sum(len(unchecked.get(c, [])) for c in cats)
+    noun = ("catalogue" if len(cats) == 1 else "catalogues") if all_cats else "pages"
+    head = f"{len(visible)} {noun}, {tot_n:,} checked {'entry' if tot_n == 1 else 'entries'}" + (f" ({tot_u:,} unchecked)" if tot_u else "") + "."
+    trows, cards = [], []
+    for cat, page, title, summary in visible:
+        href, label, extra = escape(page), escape(title), ""
+        if cat is not None:
+            group, u = shown[cat], len(unchecked.get(cat, []))
+            n, kinds = len(group), Counter(e.get("kind") for e in group if e.get("kind"))
+            trows.append(f'<tr><td><a href="{href}">{label}</a></td><td class="num">{n:,}</td><td class="num">{u:,}</td><td class="num">{len(kinds)}</td><td class="num">{f"{round(100 * n / tot_n)}%" if tot_n else "–"}</td></tr>')
+            klist = "".join(f'<li><a href="{href}?kind={quote(str(k))}">{escape(str(k))}</a> <span class="map-why">{c:,}</span></li>' for k, c in sorted(kinds.items(), key=lambda x: (-x[1], str(x[0]))))
+            extra = f'<div><span class="map-why"><a href="{href}">{n:,} checked</a></span>' + (f'<span class="map-why"><a href="{href}?tier=all">{u:,} unchecked</a></span>' if u else "") + (f'<details><summary>Kinds · {len(kinds)}</summary><ul>{klist}</ul></details>' if kinds else "") + "</div>"
+        cards.append(f'<article class="entry full"><h3><a href="{href}">{label}</a></h3><p class="behavior">{escape(summary)}</p>{extra}</article>')
+    table = (f'<div class="table-wrap"><table class="grid"><caption class="sr">Summary by catalogue</caption><thead><tr><th>Catalogue</th><th>Checked (n)</th><th>Unchecked</th><th>Kinds</th><th>Share</th></tr></thead><tbody>{"".join(trows)}</tbody></table></div>\n' if len(cats) > 1 else "")
+    return f'    <p id="status">{head}</p>\n{table}    <section class="map-group"><h2>{"Catalogues" if all_cats else "Pages"}</h2><div class="map-cards">{"".join(cards)}</div></section>\n'
 
 
 def category_page(name, shown, unchecked=None, fields=None):
@@ -218,7 +239,7 @@ def category_page(name, shown, unchecked=None, fields=None):
     return text
 
 
-AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")))  # Same buckets as catalogs.js (GB 206)
+AGENT_BUCKETS = (("2 to 5", 2, 5), ("6 to 20", 6, 20), ("21 to 100", 21, 100), ("Over 100", 101, float("inf")), ("Over 1,000", 1001, float("inf")))  # Same buckets as catalogs.js (GB 206, GB 313)
 RELATIONSHIPS = ("cooperative", "competitive", "mixed-motive")
 SWARM_OBJECTIVES = ("cooperative", "mixed-motive")  # GB 269, owner definition: cooperative or mixed-motive agents with a common objective
 
@@ -249,7 +270,14 @@ def hub_body(shown, spec_of, unchecked=None):
     for catalog, text, query, test in views:
         if catalog in shown and shown[catalog]:
             rows += f'      <li class="nonswarm"><a href="{PAGE_OF[catalog]}?{query}">{escape(text)}</a><span>{label(count(catalog, test))}</span></li>\n'
-    sections = f'    <section class="nonswarm"><h2>Catalogues</h2><ul>{rows}    </ul></section>\n' if rows else ''
+    # GB 322: lead with the cross-catalogue link and featured work; the gap view follows the evaluation rows.
+    sections = '    <section><h2>Across catalogues</h2><ul>\n      <li><a href="map.html#group-7-6">Safety map: multi-agent risks (7.6)</a></li>\n    </ul></section>\n' if kinds and shown.get("evals") else ''
+    featured = [e for e in shown.get("environments", []) if e.get("type") == "Swarm" and e.get("id") and e.get("name")][:4]
+    if featured:
+        items = "".join(f'      <li><a href="entry.html?c=environments&amp;id={quote(e["id"])}">{escape(e["name"])}</a></li>\n' for e in featured)
+        sections += f'    <section><h2>Featured environments</h2><ul>\n{items}    </ul></section>\n'
+    if rows:
+        sections += f'    <section class="nonswarm"><h2>Catalogues</h2><ul>{rows}    </ul></section>\n'
     # Environments: the Relationship and Agents filters of GB 206. Each count matches the list the link opens.
     envs = shown.get("environments", [])
     swarm = lambda e: (e.get("swarm") or {}).get("objectives")
@@ -271,6 +299,9 @@ def hub_body(shown, spec_of, unchecked=None):
                        for k in kinds if (n := count("evals", lambda e: e.get("kind") == k)) or unchecked_of(k))
     if per_kind:
         sections += '    <section class="nonswarm"><h2>Evaluations by multi-agent risk kind</h2><ul>\n' + per_kind + '    </ul></section>\n'
+    gaps = [k for k in kinds if shown.get("evals") and not count("evals", lambda e: e.get("kind") == k) and not unchecked_of(k)]
+    if gaps:
+        sections += '    <section class="nonswarm"><h2>Gaps: no evaluation yet</h2><ul>\n' + "".join(f'      <li>{escape(k.replace("-", " ").capitalize())}</li>\n' for k in gaps) + '    </ul></section>\n'
     if not sections:
         return '    <ul>\n    </ul>\n'
     toggle = ('    <button type="button" class="group-toggle" id="swarm-toggle" aria-pressed="false" title="Swarm: cooperative or mixed-motive agents with a common objective. Only environments record this.">'
@@ -324,6 +355,8 @@ def catalog_page(name):
     """One catalogue page from catalog.html."""
     catalog, title, description, noun = CATALOG_PAGES[name]
     source_note = '\n      <p class="behavior">Source repository: <a href="https://github.com/williamcodes/model-organism-zoo">Model Organism Zoo</a>.</p>' if catalog == "modelorgs" else ""
+    titles = {page: t for _, page, t, _ in CATEGORY_PAGES["meta.html"][2]}
+    source_note += '\n      <p class="behavior">Meta-analysis: ' + ", ".join(f'<a href="{p}">{escape(titles[p])}</a>' for p in RELATED.get(catalog, ())) + ".</p>" if RELATED.get(catalog) else ""
     text = (ROOT / "catalog.html").read_text()
     for key, value in (("TITLE", title), ("DESCRIPTION", description), ("CATALOG", catalog), ("NOUN", noun), ("SOURCE_NOTE", source_note)):
         text = text.replace("{{" + key + "}}", value)
@@ -340,6 +373,7 @@ def write_data(out, shown, scores, spec_of, unchecked=None):
     data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names.
     unchecked: {catalogue: [candidate, ...]}. Only the catalogue and entry files hold them, not search.json or results.json."""
     unchecked = unchecked or {}
+    scores = mark_verified(scores)  # GB 271: rows that a person matched to the paper. catalogs.json keeps the contract rows.
     dump = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
     base = {"size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"]}
     for catalog, group in shown.items():
@@ -441,6 +475,8 @@ def build(out=ROOT / "_site"):
                 text = text.replace("{{BODY}}", whatsnew_body(shown, SPEC["catalogs"]))
             if name == "multiagent.html":
                 text = text.replace("{{BODY}}", hub_body(shown, SPEC["catalogs"], unchecked))
+            if name == "eval-datasets.html":
+                text = text.replace("{{BODY}}", eval_datasets.eval_datasets_body(shown.get("evals", [])))
             if name == "lineage.html":
                 text = text.replace("{{BODY}}", lineage.lineage_body(shown.get("evals", [])))
             if name == "index.html":
@@ -472,7 +508,7 @@ def build(out=ROOT / "_site"):
     add_versions(out)
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
-    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
+    pages = [SITE] + [SITE + n for n in (*CATALOG_PAGES, *CATEGORY_PAGES, "whatsnew.html", "map.html", "multiagent.html", "lineage.html", "start.html", "eval-datasets.html", "about.html", "results.html", *lab_pages)] + [f"{SITE}entry.html?c={c}&id={e['id']}" for c, g in shown.items() for e in g]
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in pages) + "</urlset>\n")
     return groups

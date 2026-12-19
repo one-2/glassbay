@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "agentsociety",
   "name": "AgentSociety",
-  "kind": "simulator",
+  "kind": "social-simulation",
   "type": "Swarm",
   "added": "2026-12-16",
   "params": null,

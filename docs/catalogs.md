@@ -451,7 +451,9 @@ Filters on the page: kind, type, subject, agents, relationship. Top-level fields
 
 | Kind | Use it when |
 | --- | --- |
-| 🌐 `simulator` | Open-ended social, economic or world simulation with agents. |
+| 🏘️ `social-simulation` | Social, town or network simulation where agents converse and interact. |
+| ⚖️ `economic-simulation` | Resource, market-policy or governance simulation where agents manage shared goods or incentives. |
+| 🤖 `embodied-simulation` | Physical or 3D simulation where embodied agents or robots act in space. |
 | 🎲 `game-environment` | Game with fixed rules and a win condition for several agents. |
 | 🤝 `negotiation-market` | Bargaining, trade or auction setting for several agents. |
 | 📡 `communication-testbed` | Testbed for messages, protocols or tool use between agents. |
@@ -578,7 +580,7 @@ Filters on the page: kind, type. Top-level fields that apply: `license`. The pag
 
 Model cards and system cards that developers publish, with the safety evaluations that each card reports.
 
-Filters on the page: kind, type, subject, weights, third_party_testing, safety_areas. Top-level fields that apply: `base_model`, `license`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
+Filters on the page: kind, type, provider, subject, weights, third_party_testing, safety_areas. Top-level fields that apply: `base_model`, `license`, `subjects`. The page shows no other optional top-level field, and hides an empty optional row. Where `inference` applies, entries with a `Weights` link show the inference providers of that Hugging Face repository and of the base model, from `inference.json`.
 
 **Prose fields**
 

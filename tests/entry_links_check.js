@@ -39,7 +39,7 @@ assert.deepStrictEqual(related({groups: [{risks: [{links: {evals: [L('e1')], gua
 assert.deepStrictEqual(related({groups: [{links: {incidents: [L('i9', 'keyword')], taxonomies: [L('t1', 'scope')]}, risks: []}]}, 'incidents', 'i9'), ['taxonomies/t1']);   // group-level link
 
 // saturationOf (GB 119)
-const rec = (value, unit = '%', extra = {}) => ({role: 'eval', higher_is: 'better', value, unit, model: {name: 'm'}, ...extra});
+const rec = (value, unit = '%', extra = {}) => ({role: 'eval', higher_is: 'better', value, unit, model: {name: 'm'}, verified: {date: '2026-12-18'}, ...extra});
 const sat = list => { const r = context.saturationOf(list); return r && r.value; };
 assert.strictEqual(sat([]), null);                                  // empty input
 assert.strictEqual(sat(undefined), null);
@@ -52,6 +52,8 @@ assert.strictEqual(sat([rec(95, '%', {role: 'judge'})]), null);        // not ra
 assert.strictEqual(sat([rec(95, 'kappa x100')]), null);                // unit unknown
 assert.strictEqual(sat([rec('99', '%'), null, {}]), null);             // malformed records
 assert.strictEqual(sat([rec(95, '%', {model: {name: '<b>"}\u0000'}})]), 95);   // special tokens in model text
+assert.strictEqual(sat([rec(99, '%', {verified: undefined})]), null);   // GB 271: a parser number is not verified, so no saturation line
+assert.strictEqual(sat([rec(99, '%', {verified: undefined}), rec(92)]), 92);   // the top verified score counts, not the top score
 
 // GB 224: prefilled issue URL and entry back link
 const issue = new URL(context.issueUrl('Problem with evals/x', 'Entry: x\n- [ ] Name\n</script> &?#%'));
@@ -83,4 +85,28 @@ assert.strictEqual(context.pickName(['GPT-2'], 'GPT-'), '');   // unfinished tex
 assert.strictEqual(context.pickName(['GPT-2'], null), '');   // malformed
 assert.strictEqual(context.pickName(['GPT-2', '<|endoftext|>'], '<|endoftext|>'), '<|endoftext|>');   // special token
 assert.strictEqual(context.pickName(['GPT-2'], '__proto__'), '');
+
+// cardProviders and providerFacetOptions (GB 317)
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders(null))), []);   // empty/null input
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({}))), []);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: 'bad', subjects: 'bad'}))), []);   // malformed input
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: 'Google'}}))), ['Google DeepMind']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: '  xAI  '}}))), ['xAI']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: '__proto__'}}))), ['__proto__']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: '<|im_end|> {{x}}'}}))), ['<|im_end|> {{x}}']);   // special tokens
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.cardProviders({source: {organisation: 'unknown'}, subjects: [{provider: 'OpenAI'}, null, {provider: 'OpenAI'}]}))), ['OpenAI']);
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.providerFacetOptions([]))), []);   // zero count
+assert.deepStrictEqual(JSON.parse(JSON.stringify(context.providerFacetOptions([
+  {source: {organisation: 'Google'}}, {source: {organisation: 'Google DeepMind'}},
+  {source: {organisation: 'Anthropic'}}, {source: {}}
+], 'DeepSeek'))), [['Google DeepMind', 'Google DeepMind'], ['Anthropic', 'Anthropic'], ['DeepSeek', 'DeepSeek'], ['unknown', 'Unknown']]);
 console.log('ok');
+
+// visibleOptions (GB 312)
+const opts = [['', 'All'], ['a', 'A'], ['b', 'B'], ['<b>', 'Tok']];
+const shown = (o, chosen, counts) => JSON.parse(JSON.stringify(context.visibleOptions(o, chosen, v => counts[v] || 0))).map(x => x[0]);
+assert.deepStrictEqual(shown(opts, '', {a: 2, b: 0, '<b>': 1}), ['', 'a', '<b>']);   // zero count hides, special token stays
+assert.deepStrictEqual(shown(opts, 'b', {a: 2}), ['', 'a', 'b']);   // chosen option stays at count 0
+assert.deepStrictEqual(shown(opts, '', {}), ['']);   // all counts 0: only All
+assert.deepStrictEqual(shown([], '', {}), []);   // empty input
+assert.deepStrictEqual(shown(null, '', {}), []);   // malformed input

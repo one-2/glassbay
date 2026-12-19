@@ -109,6 +109,8 @@ def candidate(lead, catalog, added, taken, tier="candidate"):
            "behavior": E.australian(why),
            "limitation": f"Not checked by a person. Passed the automatic gate on {gate['day']} (judges: {', '.join(gate['judges'])})."
                          + (" An earlier gate run rejected it, so the judges disagree." if tier == "uncertain" else "") + paper_note(lead)}
+    if lead.get("kind") in spec.get("kinds", {}):  # GB 260: an incident-report lead says so. No kind, or an unknown one, keeps the default "other".
+        out["kind"] = lead["kind"]
     if isinstance(lead.get("params"), int) and lead["params"] > 0:
         out["params"] = lead["params"]
     if E.is_date(lead.get("released")):

@@ -3,7 +3,7 @@
   "catalog": "environments",
   "id": "agentic-mobility",
   "name": "AgenticMobility",
-  "kind": "simulator",
+  "kind": "economic-simulation",
   "type": "Swarm",
   "added": "2026-12-16",
   "checked": "2026-12-16",
