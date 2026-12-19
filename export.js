@@ -1,4 +1,4 @@
-// Export of results as CSV or JSON, in the browser. No library. Used by the results page (results.js) and the catalogue pages (catalogs.js).
+// Export of results as CSV or JSON, in the browser. No library. Used by the catalogue pages (catalogs.js).
 // A record has the shape in docs/catalogs.md, plus `entry` ({ key, name }) as results.js and catalogs.js add it.
 // Export.mount(container, { all: () => records, shown: () => records, name }) adds a small Export menu.
 // "All" exports every result. "Shown" exports exactly the records the page shows after the filters of the user.
