@@ -69,10 +69,12 @@ function providerFacetOptions(list, selected = '') {
   return unknown || selected === 'unknown' ? [...out, ['unknown', 'Unknown']] : out;
 }
 
-// Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86. Not checked.
+// Possibly saturated (GB 119). Rule: an eval-role result where higher is better, in % or as a fraction, has a top score of 90% or more. Other rules: GB 86.
+// GB 271: only verified results count (r.verified: two labellers matched the number to the paper text). Parser numbers give no saturation line.
 function saturationOf(scores) {
   let top = null, topValue = -1;
   for (const r of scores || []) {
+    if (!r || !r.verified) continue;
     const v = r && r.role === 'eval' && r.higher_is === 'better' && typeof r.value === 'number' ? (r.unit === '%' ? r.value / 100 : r.unit === 'fraction' ? r.value : NaN) : NaN;
     if (v > topValue) { topValue = v; top = r; }
   }
@@ -395,6 +397,7 @@ function visibleOptions(options, chosen, countOf) {
   function resultLine(r) {
     const item = el('li');
     item.append(el('strong', (r.model && r.model.name) || 'Unknown'), ' ', el('span', valueText(r), 'result-facts'));
+    if (r.verified) { const chip = el('span', 'verified ' + r.verified.date, 'result-chip'); chip.title = 'Two labellers matched this number to the paper text on ' + r.verified.date + '.'; item.append(' ', chip); }
     if (r.setting) {
       const setting = el('span', ' · ' + clip(r.setting, 80), 'result-facts');
       setting.title = r.setting;
@@ -424,10 +427,11 @@ function visibleOptions(options, chosen, countOf) {
     section.id = 'entry-results';
     section.setAttribute('aria-labelledby', 'results-heading');
     const papersOf = list => new Set(list.map(r => r && r.source && r.source.url).filter(Boolean)).size;
+    const checked = scores.filter(r => r.verified).length;
     const head = el('div', null, 'entry-head');
     const heading = el('h2', 'Results');
     heading.id = 'results-heading';
-    head.append(heading, el('span', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper'), 'results-summary'));
+    head.append(heading, el('span', plural(scores.length, 'result') + ' from ' + plural(papersOf(scores), 'paper') + (checked ? ', ' + checked + ' verified' : ''), 'results-summary'));
     section.append(head);
     const warn = el('p', 'The paper parser is unreliable and these numbers are probably wrong. ', 'results-warning');
     const warnLink = el('a', 'The fix is tracked in issue 52'); warnLink.href = 'https://github.com/one-2/glassbay/issues/52';
@@ -436,8 +440,8 @@ function visibleOptions(options, chosen, countOf) {
     const sat = saturationOf(scores);
     if (sat) {
       const mark = el('p', null, 'saturation-mark');
-      mark.append(el('strong', 'Possibly saturated (unchecked). '), 'Top score ' + valueText(sat) + ' by ' + sat.model.name + ' · ', sourceLink(sat));
-      mark.title = 'Rule: a top score of 90% or more, where higher is better. Other rules are in GB 86. Not checked against the source.';
+      mark.append(el('strong', 'Possibly saturated. '), 'Top verified score ' + valueText(sat) + ' by ' + sat.model.name + ' · ', sourceLink(sat));
+      mark.title = 'Rule: a verified top score of 90% or more, where higher is better. Two labellers matched the number to the paper text on ' + sat.verified.date + '. Other rules are in GB 86.';
       section.append(mark);
     }
     const ranked = scores.filter(r => RANKED.includes(r.role));

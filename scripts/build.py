@@ -20,6 +20,7 @@ import lineage
 from entries import ROOT, SPEC, candidates, entries, fill_evaluators, results
 from model_names import annotate
 from results_norm import normalise
+from verified import mark as mark_verified
 from safety_map import build_map
 
 # Shown only when JavaScript is off. Every page loads its data with JavaScript.
@@ -371,6 +372,7 @@ def write_data(out, shown, scores, spec_of, unchecked=None):
     data/search.json: the fields that search and the home page read. data/results.json: every result and the entry names.
     unchecked: {catalogue: [candidate, ...]}. Only the catalogue and entry files hold them, not search.json or results.json."""
     unchecked = unchecked or {}
+    scores = mark_verified(scores)  # GB 271: rows that a person matched to the paper. catalogs.json keeps the contract rows.
     dump = lambda path, obj: path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
     base = {"size_buckets": SPEC["size_buckets"], "enums": SPEC["shared_enums"]}
     for catalog, group in shown.items():

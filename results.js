@@ -16,9 +16,13 @@
     return;
   }
   const { names, results = {} } = data;
-  // One record for each result, with the entry it belongs to.
-  const records = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
-  if (!records.length) { status.textContent = 'No results yet.'; return; }
+  // One record for each result, with the entry it belongs to. GB 271: only verified rows show, unless the hash has unverified=1. The toggle reloads.
+  const showAll = new URLSearchParams(location.hash.slice(1)).get('unverified') === '1';
+  const everything = Object.entries(results).flatMap(([key, list]) => list.map(r => ({ ...r, entry: { key, name: names[key] || key } })));
+  const records = showAll ? everything : everything.filter(r => r.verified);
+  const unverified = document.getElementById('rl-unv');
+  unverified.checked = showAll;
+  if (!records.length) { status.textContent = showAll ? 'No results yet.' : 'No verified results.'; return; }
 
   // Only records with the same metric and unit share a table.
   const groupKey = r => r.metric + '\u0000' + (r.unit || '');
@@ -42,7 +46,7 @@
   const V = ResultsViewer;
   const columns = [
     { id: 'entry', name: 'Entry', text: r => r.entry.name, link: r => entryUrl(r.entry.key) },
-    ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) } : c),
+    ...V.COLUMNS.filter(c => ['model', 'role', 'metric', 'value', 'n', 'spread', 'setting', 'judge', 'verified', 'source'].includes(c.id)).map(c => c.id === 'model' ? { ...c, link: r => '#model=' + encodeURIComponent(fold(r.model.name)) + (showAll ? '&unverified=1' : '') } : c),
   ];
 
   // Layout: "list" (default, compact rows) or "table" (the Grid.js viewer with column filters). One text box filters the list.
@@ -78,6 +82,7 @@
     main.append(name, meta);
     const value = el('div', V.valueText(r), 'rl-value');
     value.title = 'From the paper parser. Unchecked.';
+    if (r.verified) { value.title = 'Matched to the paper text.'; meta.append(' ', el('span', 'verified ' + r.verified.date, 'result-chip')); }
     if (r.flag) { const f = el('span', '?', 'rl-flag'); f.title = r.flag; value.append(f); }
     li.append(main, value);
     return li;
@@ -94,6 +99,9 @@
     page();
     viewer.append(listShown.length ? ul : el('p', 'No result matches this filter.', 'rl-none'), more);
   }
+  const warn = document.getElementById('rl-warn');
+  if (!showAll) warn.textContent = 'Showing ' + records.length + ' of ' + everything.length + ' results that two labellers matched to the paper text. A parser read the rest. Turn on "Show unverified" to see them.';
+  else warn.append(' Showing all ' + records.length + ' results; ' + everything.filter(r => r.verified).length + ' are verified.');
   const draw = () => {
     viewer.replaceChildren();
     const byModel = select.value[0] === 'o';
@@ -121,13 +129,15 @@
     const params = new URLSearchParams(select.value[0] === 'o' ? { model: key } : { metric });
     if (select.value[0] === 'm' && unit) params.set('unit', unit);
     if (layout === 'table') params.set('layout', 'table');
+    if (showAll) params.set('unverified', '1');
     return '#' + params;
   };
   const go = () => { draw(); if (location.hash !== toHash()) location.hash = toHash(); };
   select.addEventListener('change', () => { query.value = ''; go(); });
   toggles.forEach(b => b.addEventListener('click', () => { layout = b.dataset.view; go(); }));
   const defaultKey = select.value;
-  const apply = () => { const h = fromHash(); const key = h.key || defaultKey; if (key !== select.value || h.layout !== layout) { select.value = key; layout = h.layout; draw(); } };
+  unverified.addEventListener('change', () => { const p = new URLSearchParams(toHash().slice(1)); unverified.checked ? p.set('unverified', '1') : p.delete('unverified'); location.hash = p; });
+  const apply = () => { if ((new URLSearchParams(location.hash.slice(1)).get('unverified') === '1') !== showAll) return location.reload(); const h = fromHash(); const key = h.key || defaultKey; if (key !== select.value || h.layout !== layout) { select.value = key; layout = h.layout; draw(); } };
   window.addEventListener('hashchange', apply);
   document.getElementById('metric-pick').hidden = false;
   const h = fromHash();

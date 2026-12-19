@@ -829,6 +829,7 @@ select { background: var(--surface); color: var(--ink); }
 .rl-value { font: 600 .9rem var(--mono); white-space: nowrap; text-align: right; }
 .rl-flag { margin-left: .2rem; color: var(--warn-ink); cursor: help; }
 .rl-none { font-size: .85rem; color: var(--muted); }
+.rl-unv { display: flex; align-items: center; gap: .35rem; font-size: .85rem; color: var(--muted); cursor: pointer; }
 .rl-layout { display: flex; }
 .rl-layout button { height: 34px; padding: 0 .7rem; font: inherit; font-size: .85rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); cursor: pointer; }
 .rl-layout button:first-child { border-radius: 6px 0 0 6px; }
