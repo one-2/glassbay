@@ -118,7 +118,8 @@ class Spec(unittest.TestCase):
     def test_every_kind_has_an_emoji_and_every_filter_exists(self):
         sizes = SPEC["size_buckets"]
         self.assertEqual(len(sizes), 8)
-        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates"}
+        known = {"kind", "type", "modalities", "data_format", "rows", "inference", "params", "subject", "weights", "evaluator", "measures", "threat", "stage", "oversight", "agents", "relationship", "base_model", "third_party_testing", "safety_areas", "site", "output", "setting", "updates", "provider"}
+        self.assertIn("provider", SPEC["catalogs"]["modelcards"]["filters"])
         for name, spec in SPEC["catalogs"].items():
             self.assertEqual(set(spec["kinds"]), set(spec["kind_emoji"]), name)
             self.assertTrue(spec["emoji"], name)
@@ -860,7 +861,7 @@ class SharedHeader(unittest.TestCase):
         self.assertNotIn("{{", full)
 
     def test_category_pages_and_edge_inputs(self):
-        """GB 243: 4 category landing pages handle empty, zero-count, malformed and special-token inputs."""
+        """GB 243, GB 311: 4 category summary pages match the Safety map layout and handle empty, zero-count, malformed and special-token inputs."""
         import build
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -868,22 +869,39 @@ class SharedHeader(unittest.TestCase):
             for slug, (title, _, items) in build.CATEGORY_PAGES.items():
                 text = (out / slug).read_text()
                 self.assertIn(f"<h1>{title}</h1>", text)
+                self.assertIn('<p id="status">', text)
+                self.assertIn('class="map-group"', text)
+                self.assertIn('class="map-cards"', text)
+                self.assertIn('<article class="entry full">', text)
+                if sum(1 for c, *_ in items if c is not None) > 1:
+                    self.assertIn('class="table-wrap"', text)
+                    self.assertIn('<table class="grid">', text)
                 self.assertNotIn("{{", text)
                 self.assertIn(slug, (out / "sitemap.xml").read_text())
                 for _, page, label, _ in items:
                     self.assertIn(f'href="{page}">{label}</a>', text)
-        # Empty input, zero count, and special tokens / malformed items
+        # Empty input, zero count, malformed/unclosed input, and special tokens
         self.assertIn("No pages in this category.", build.category_body("testbeds.html", {}))
         zero = build.category_body("testbeds.html", {"evals": [], "environments": [{"id": "a"}], "modelorgs": []})
-        self.assertIn("<span>0 entries</span>", zero)
-        self.assertIn("<span>1 entry</span>", zero)
+        self.assertIn("0 checked", zero)
+        self.assertIn("1 checked", zero)
+        self.assertIn('<td class="num">0%</td>', zero)
+        self.assertIn('<td class="num">100%</td>', zero)
         self.assertNotIn("unchecked", zero)
+        self.assertNotIn("<details>", zero)
+        malformed = build.category_body("testbeds.html", {"evals": [{"id": "a", "kind": None}, {"id": "b", "kind": "x<y>"}], "environments": []})
+        self.assertIn("x&lt;y&gt;", malformed)
+        self.assertNotIn("x<y>", malformed)
+        for tag in ("article", "details", "tr"):
+            self.assertEqual(malformed.count(f"<{tag}"), malformed.count(f"</{tag}>"))
         with mock.patch.dict(build.CATEGORY_PAGES, {"testbeds.html": ("T & <x>", "D {{y}} <|im_end|>", (("evals", "evals.html", "E <b>", "S <|im_end|> {{z}}"),))}):
-            rendered = build.category_page("testbeds.html", {"evals": []}, None)
+            rendered = build.category_page("testbeds.html", {"evals": [{"kind": "k<|im_end|><b>"}]}, None)
             self.assertIn("T &amp; &lt;x&gt;", rendered)
             self.assertIn("&lt;|im_end|&gt;", rendered)
+            self.assertIn("k&lt;|im_end|&gt;&lt;b&gt;", rendered)
             self.assertNotIn("<x>", rendered)
             self.assertNotIn("<b>", rendered)
+            self.assertNotIn("<|im_end|>", rendered)
 
     def test_hub_page_and_slash_shortcut(self):
         """GB 218: the hub is in the Meta-analysis menu (GB 219), counts come from entries, '/' focuses the search box."""
