@@ -17,7 +17,7 @@ SPELL_WORD = re.compile(r"(?<![\w/.<:_`-])([A-Za-z]+)(?![\w/<>`_-]|\.(?:json|js|
 HF_ID = re.compile(r"[\w][\w.-]*/[\w.-]+")
 # package/task. The entry page shows it inside a shell command, so no other character is allowed.
 INSPECT_TASK = re.compile(r"[a-z0-9_]+/[a-z0-9_]+")
-_RS = r'(?:unknown|".+?" <https://[^/\s<>"][^\s<>"]*>)'
+_RS = r'(?:unknown|".+?" <https://[A-Za-z0-9][A-Za-z0-9.-]*(?:[:/?#][^\s<>"]*)?>)'
 RUN_SOURCE = re.compile(rf"harness: ({_RS}) \| version: ({_RS}) \| setup: ({_RS})")
 DOCKER_IMAGE = re.compile(r"[a-z0-9][a-z0-9_./-]*:[A-Za-z0-9_.-]+@sha256:[0-9a-f]{64}")
 INSPECT_REPO_TASK = re.compile(r"[A-Za-z0-9_./-]+\.py@[A-Za-z0-9_]+")
