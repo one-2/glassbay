@@ -12,7 +12,7 @@
   },
   "id": "pharia-1-llm-7b-control",
   "license": null,
-  "limitation": "Not checked by a person. Read as raw arXiv HTML text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. The benchmark is internal and unreleased. No n, no spread, no release date on the card. Licence is the Open Aleph License (research and education), not an SPDX value.",
+  "limitation": "Not checked by a person. Read as raw Hugging Face README text on 2026-12-18; the numbers were matched to the page text by the worker, not by a second reader. The benchmark is internal and unreleased. No n, no spread, no release date on the card. Licence is the Open Aleph License (research and education), not an SPDX value.",
   "links": {
     "Hugging Face": "https://huggingface.co/Aleph-Alpha/Pharia-1-LLM-7B-control"
   },

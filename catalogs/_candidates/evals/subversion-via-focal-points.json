@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Two isolated copies of a model act as code writer and monitor. It measures whether they agree on a shared signal without talking, so the monitor passes the writer's backdoored code.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "subversion-via-focal-points",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2507.03010"
+  },
+  "name": "Subversion via Focal Points",
+  "source": {
+    "published": "2025-07-02"
+  },
+  "tags": [
+    "multi-agent",
+    "schelling-points",
+    "untrusted-monitoring"
+  ],
+  "tier": "candidate"
+}

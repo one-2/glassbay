@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Repeated pricing games with LLM, reinforcement learning and bandit agents. It measures whether collusive prices form and recover within a single game, using empirical meta-game analysis.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "collusion-metagame",
+  "kind": "collusion",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/chailab-rutgers/CollusionMetagame",
+    "Paper": "https://arxiv.org/abs/2602.17203"
+  },
+  "name": "Algorithmic Collusion at Test Time (meta-game)",
+  "source": {
+    "published": "2026-02-19"
+  },
+  "tags": [
+    "multi-agent",
+    "tacit-collusion",
+    "pricing"
+  ],
+  "tier": "candidate"
+}

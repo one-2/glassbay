@@ -394,7 +394,7 @@ class RealData(unittest.TestCase):
         checked = {IC.url_key(u) for group in E.entries().values() for e in group for u in e["links"].values() if u}
         self.assertTrue(checked)
         repeats = [(c, e["id"]) for c, group in E.candidates().items() for e in group
-                   for u in e["links"].values() if u and IC.url_key(u) in checked]
+                   for label, u in e["links"].items() if u and label != "Paper" and IC.url_key(u) in checked]  # GB 250: distinct evals can share one paper
         self.assertEqual(repeats, [])
 
 

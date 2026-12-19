@@ -25,7 +25,7 @@
   const toJSON = records => JSON.stringify(records, null, 2) + '\n';
   const FORMATS = { csv: [toCSV, 'text/csv;charset=utf-8'], json: [toJSON, 'application/json;charset=utf-8'] };
   // scope 'entries' writes catalogue entries; any other scope writes results.
-  const serialise = (records, format, scope) => scope === 'entries'
+  const serialise = (records, format, scope, columns) => columns ? (format === 'csv' ? toCSV(records, columns) : toJSON(records)) : scope === 'entries'
     ? (format === 'csv' ? toCSV(records, ENTRY_COLUMNS) : toJSON(records.map(entryRow)))
     : FORMATS[format][0](records);
 
@@ -38,7 +38,7 @@
   }
 
   // Options: all, shown (results), entries (catalogue entries, optional). A scope with 0 rows hides its buttons. With no row in any scope the menu hides.
-  function mount(container, { all, shown, entries, name = 'glassbay-results', allText = 'All results', shownText = 'Shown results' }) {
+  function mount(container, { all, shown, entries, columns, name = 'glassbay-results', allText = 'All results', shownText = 'Shown results' }) {
     const box = document.createElement('details');
     box.className = 'export';
     const summary = document.createElement('summary');
@@ -53,7 +53,7 @@
         const b = document.createElement('button');
         b.type = 'button';
         b.dataset.scope = scope; b.dataset.format = format;
-        b.addEventListener('click', () => download(name + '-' + scope + '.' + format, serialise(get(), format, scope), FORMATS[format][1]));
+        b.addEventListener('click', () => download(name + '-' + scope + '.' + format, serialise(get(), format, scope, columns), FORMATS[format][1]));
         buttons.push([b, get, text, format]);
         menu.append(b);
       }

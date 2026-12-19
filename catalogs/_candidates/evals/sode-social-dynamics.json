@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Scores LLM agents in iterated prisoner's dilemma settings on direct reciprocity, sensitivity to partners' reputation, and group dynamics, not just average payoff.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "sode-social-dynamics",
+  "kind": "commitment-and-trust",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Paper": "https://arxiv.org/abs/2605.23949"
+  },
+  "name": "SODE (Social Dynamics Evaluation)",
+  "source": {
+    "published": "2026-05-06"
+  },
+  "tags": [
+    "multi-agent",
+    "reciprocity",
+    "reputation"
+  ],
+  "tier": "candidate"
+}

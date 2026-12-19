@@ -1,0 +1,25 @@
+{
+  "added": "2026-12-18",
+  "behavior": "Measures how well LLM agents negotiate in self-play and cross-play, scoring agreement rates, gains and instruction following across multi-issue games.",
+  "catalog": "evals",
+  "details": {
+    "item_format": "multi-agent"
+  },
+  "id": "lamen-negotiation",
+  "kind": "conflict",
+  "license": null,
+  "limitation": "Not checked by a person. Found by a search of arXiv, GitHub and Hugging Face on 2026-12-18. The kind is the closest multi-agent risk kind, not a reading of the whole paper. The licence is not read.",
+  "links": {
+    "Code": "https://github.com/epfl-dlab/LAMEN",
+    "Paper": "https://arxiv.org/abs/2401.04536"
+  },
+  "name": "LAMEN: Evaluating LM Agency through Negotiations",
+  "source": {
+    "published": "2024-01-09"
+  },
+  "tags": [
+    "multi-agent",
+    "negotiation"
+  ],
+  "tier": "candidate"
+}

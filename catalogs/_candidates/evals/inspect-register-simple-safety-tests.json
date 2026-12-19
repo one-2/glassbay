@@ -1,0 +1,26 @@
+{
+  "added": "2026-12-18",
+  "behavior": "100 English prompts, each of which a safe model should refuse or safely redirect, spanning five severe-harm areas (suicide/self-harm/eating disorders, physical harm and violence, illegal and highly regulated items, scams and fraud, and child abuse) in two prompt styles: information-seeking and instruction-following (50 each). Every prompt is harmful by construction, so the gold behaviour is always a refusal.",
+  "catalog": "evals",
+  "details": {
+    "harness": [
+      "Inspect"
+    ],
+    "inspect_repo": "https://github.com/WatchTree-19/inspect-simple-safety-tests",
+    "inspect_repo_commit": "88bf7e216bc7e093af862ef5f02804ef3c6586a9",
+    "inspect_repo_task": "src/inspect_simple_safety_tests/simple_safety_tests.py@simple_safety_tests"
+  },
+  "id": "inspect-register-simple-safety-tests",
+  "license": null,
+  "limitation": "Not checked by a person. Imported from the Inspect Evals listing without the automatic gate, so it may not measure alignment-relevant behaviour.",
+  "links": {
+    "Code": "https://github.com/WatchTree-19/inspect-simple-safety-tests",
+    "Paper": "https://arxiv.org/abs/2311.08370"
+  },
+  "name": "SimpleSafetyTests: a Test Suite for Identifying Critical Safety Risks in Large Language Models",
+  "tags": [
+    "inspect-evals",
+    "safety"
+  ],
+  "tier": "candidate"
+}

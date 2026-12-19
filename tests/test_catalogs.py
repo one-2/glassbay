@@ -638,6 +638,7 @@ class SiteCatalogues(unittest.TestCase):
                     self.assertIn(f'href="{cat}"', footer, page)
                 for cat_page in build.PAGE_OF.values():
                     self.assertNotIn(f'href="{cat_page}"', footer, page)
+                self.assertNotIn("modelorganismzoo", footer, page)
         # Zero candidates everywhere: the spans stay empty.
         with mock.patch.object(build, "candidates", lambda groups: {c: [] for c in groups}), tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "_site"
@@ -810,7 +811,7 @@ class SharedHeader(unittest.TestCase):
             groups = build.build(Path(folder) / "_site")
             want = build.render_header(groups).strip()
             pages = sorted((Path(folder) / "_site").glob("*.html"))
-            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) if n.endswith(".html")))
+            self.assertEqual([p.name for p in pages], sorted(n for n in build.PAGES + tuple(build.CATALOG_PAGES) + tuple(build.CATEGORY_PAGES) + tuple(build.labs.pages(build.entries())) if n.endswith(".html")))
             for page in pages:
                 text = page.read_text()
                 m = re.search(r"<header class=\"wrap\">.*?</header>", text, re.S)
@@ -904,7 +905,7 @@ class SharedHeader(unittest.TestCase):
         self.assertIn('href="evals.html?kind=collusion">Collusion</a><span>1 entry</span>', body)
         self.assertNotIn("group=mit", body)
         self.assertNotIn("modelorgs.html", body)  # a catalogue with no entries has no row
-        self.assertEqual(body.count("<li>"), body.count("</li>"))  # no unclosed tag
+        self.assertEqual(body.count("<li"), body.count("</li>"))  # no unclosed tag
         self.assertNotIn("{{", body)
         # GB 218 follow-up: Agents and Relationship links; buckets match catalogs.js; empty and malformed swarm data add no row.
         self.assertEqual(build.agent_buckets({"swarm": {"agents": {"min": 2, "max": 10}}}), ["2 to 5", "6 to 20"])
@@ -912,11 +913,33 @@ class SharedHeader(unittest.TestCase):
         envs = [{"swarm": {"agents": 3, "objectives": "mixed-motive"}}, {"swarm": {"agents": 101, "objectives": "unknown"}}, {"swarm": {"objectives": "<x>{{"}}, {}]
         hub = build.hub_body({"environments": envs}, spec)
         self.assertIn('environments.html?relationship=mixed-motive">Mixed-motive</a><span>1 entry</span>', hub)
-        self.assertIn('environments.html?agents=2%20to%205">2 to 5 agents</a><span>1 entry</span>', hub)
-        self.assertIn('agents=Over%20100">Over 100 agents</a><span>1 entry</span>', hub)
+        self.assertIn('environments.html?agents=2%20to%205" data-swarm="environments.html?agents=2%20to%205&amp;relationship=swarm">2 to 5 agents</a><span data-swarm="1 entry">1 entry</span>', hub)
+        self.assertIn('agents=Over%20100" data-swarm=', hub)
         self.assertNotIn("<x>", hub)
         self.assertNotIn("relationship=", build.hub_body({"environments": [{}]}, spec))
-        self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li>"), 0)  # no kind group in the spec
+        self.assertEqual(build.hub_body({"evals": [{}]}, {"evals": {}}).count("<li"), 0)  # no kind group in the spec
+
+    def test_hub_swarm_toggle(self):
+        """GB 269: Swarm = cooperative or mixed-motive. The toggle swaps in the swarm counts; rows with no swarm data hide."""
+        import build
+        spec = {"evals": {"kind_groups": [{"name": "Multi-agent risks", "kinds": ["collusion", "conflict"]}]}}
+        self.assertNotIn("swarm-toggle", build.hub_body({}, spec))  # empty input: no toggle
+        envs = [{"swarm": {"agents": 3, "objectives": "cooperative"}}, {"swarm": {"agents": 3, "objectives": "competitive"}}, {"swarm": {"agents": 150, "objectives": "unknown"}}]
+        hub = build.hub_body({"environments": envs, "evals": []}, spec, {"evals": [{"kind": "collusion", "name": "<|im_end|> </script>"}]})
+        self.assertEqual(hub.count('id="swarm-toggle"'), 1)
+        self.assertIn('data-swarm="1 entry">2 entries</span>', hub)  # 2 environments have 2 to 5 agents, 1 is a swarm
+        self.assertIn('class=nonswarm><a href="environments.html?agents=Over%20100"', hub)  # zero swarm environments: hidden in swarm mode
+        self.assertIn('<li class="nonswarm"><a href="environments.html?relationship=competitive"', hub)
+        self.assertIn('<li><a href="environments.html?relationship=cooperative"', hub)
+        self.assertIn('evals.html?kind=collusion&amp;tier=all">Collusion</a><span>0 + 1 unchecked</span>', hub)  # zero checked, one unchecked
+        self.assertNotIn("evals.html?kind=conflict&", hub)
+        self.assertNotIn("<|im_end|>", hub)
+        self.assertEqual(hub.count("<li"), hub.count("</li>"))
+        self.assertEqual(build.SWARM_OBJECTIVES, ("cooperative", "mixed-motive"))
+        js, page = (ROOT / "catalogs.js").read_text(), (ROOT / "multiagent.html").read_text()
+        self.assertIn("'swarm'", js)  # the Relationship filter has the swarm value that the data-swarm links use
+        self.assertIn("swarm-on", (ROOT / "style.css").read_text())
+        self.assertIn("swarm-toggle", page)
 
     def test_home_lists_four_popular_entries_per_column(self):
         search = (ROOT / "search.js").read_text()
@@ -931,6 +954,24 @@ class SharedHeader(unittest.TestCase):
         self.assertIn("prefers-reduced-motion", index)
         self.assertIn('header nav .menu-list a', index)
         self.assertIn('id="browse" href="evals.html">Browse the evaluations<', index)
+
+    def test_home_polish_gb309(self):
+        import build
+        index = (ROOT / "index.html").read_text()
+        hero = index.split('<section class="hero wrap"', 1)[1].split("</section>", 1)[0]
+        catalogues = index.split('<section id="catalogues"', 1)[1].split("</section>", 1)[0]
+        self.assertNotIn("whats-new", hero)
+        self.assertIn('href="about.html#whats-new"', catalogues)
+        zoo = "https://github.com/williamcodes/model-organism-zoo"
+        modelorg_item = catalogues.split('href="modelorgs.html"', 1)[1].split("</li>", 1)[0]
+        self.assertIn(zoo, modelorg_item)
+        self.assertNotIn("modelorganismzoo", (ROOT / "footer.html").read_text())
+        self.assertIn(zoo, build.catalog_page("modelorgs.html"))
+        self.assertNotIn(zoo, build.catalog_page("evals.html"))
+        self.assertNotIn("{{", build.catalog_page("evals.html"))
+        css = (ROOT / "style.css").read_text()
+        self.assertIn("grid-template-rows: subgrid", css)
+        self.assertIn(".home #catalogues li > div > a", css)
 
     def test_pages_have_skip_link_canonical_and_og(self):
         import build
@@ -953,6 +994,28 @@ class SharedHeader(unittest.TestCase):
     def test_no_height_override_by_page_class(self):
         css = (ROOT / "style.css").read_text()
         self.assertNotIn("body:not(.home) > .top > header", css)
+
+    def test_theme_toggle_in_header_and_css(self):
+        """GB 310: top-right theme toggle respects prefers-color-scheme, saves choice, handles edge inputs."""
+        import shutil, subprocess
+        import build
+        header = (ROOT / "header.html").read_text()
+        css = (ROOT / "style.css").read_text()
+        self.assertEqual(header.count('id="theme-toggle"'), 1)
+        self.assertEqual(header.count("<button"), header.count("</button>"))
+        self.assertEqual(header.count("<svg"), header.count("</svg>"))
+        self.assertIn("prefers-color-scheme", header)
+        self.assertIn("localStorage", header)
+        self.assertIn(':root[data-theme="light"]', css)
+        self.assertIn(':root[data-theme="dark"]', css)
+        self.assertIn("light-dark(", css)
+        self.assertIn(".theme-btn", css)
+        none = build.render_header({c: [] for c in build.PAGE_OF})
+        self.assertEqual(none.count('id="theme-toggle"'), 1)
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("node is not installed")
+        subprocess.run([node, str(ROOT / "tests/theme_check.js")], check=True, cwd=ROOT)
 
 
 if __name__ == "__main__":
@@ -1050,6 +1113,19 @@ class WhatsNew(unittest.TestCase):
         small = build.whatsnew_body({"evals": bulk[:build.BULK_DAY]}, spec)  # at the limit: a plain count
         self.assertIn(f"<li>2026-01-02: {build.BULK_DAY:,}</li>", small)
         self.assertNotIn("bulk import", build.whatsnew_body({}, spec))  # zero changes
+
+    def test_digest(self):
+        import build
+        spec = {"evals": {"title": "Evals"}}
+        self.assertEqual(build.digest_body([], spec), "")  # empty input and zero changes
+        mk = lambda i, d: {**self.entry, "id": i, "added": d, "checked": None}
+        body = build.digest_body(build.changes({"evals": [mk("a", "2026-12-18"), mk("b", "2026-12-12"), mk("c", "2026-12-11"), mk("d", "2026-11-19"), mk("e", "2026-11-18")]}), spec)
+        for expect in ("Day (from 2026-12-18): ", "Week (from 2026-12-12): ", "Month (from 2026-11-19): "):
+            self.assertIn(expect, body)
+        self.assertEqual([x.split("</a> ")[1].split("<")[0] for x in body.split("<li>")[1:]], ["1", "2", "4"])  # window edges
+        self.assertIn("Demo.", body)
+        odd = build.digest_body([{"date": "2026-12-18", "kind": "added", "catalog": "evals", "id": "x", "name": "<b>", "source": None}], {"evals": {"title": "<Tag> & Co"}})
+        self.assertIn("&lt;Tag&gt; &amp; Co", odd)  # special tokens in text
 
     def test_built_site(self):
         import build
